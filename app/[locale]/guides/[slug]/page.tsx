@@ -177,6 +177,22 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-202',
 ]);
 
+const SUMMER_ARIA_DEDICATED_GUIDE_IDS: ReadonlySet<string> = new Set(['g-17', 'g-185']);
+function shouldExcludeWinterClosedAria(guideId: string): boolean {
+  if (SUMMER_ARIA_DEDICATED_GUIDE_IDS.has(guideId)) return false;
+  return (
+    NYE_VERTICAL_GUIDE_IDS.has(guideId) ||
+    guideId === 'g-199' ||
+    guideId === 'g-156' ||
+    guideId === 'g-157' ||
+    guideId === 'g-159' ||
+    guideId === 'g-160' ||
+    guideId === 'g-161' ||
+    guideId === 'g-164' ||
+    guideId === 'g-new-years-eve-2027'
+  );
+}
+
 function resolvePrimaryVenueForGuide(guideId: string): Venue | undefined {
   const rawVenueSlug = SINGLE_VENUE_GUIDE_RAW_SLUGS[guideId];
   if (!rawVenueSlug) return undefined;
@@ -292,7 +308,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: getLocaleDef(loc)?.ogLocale || 'en_US',
       publishedTime: guide.datePublished,
       modifiedTime: guide.dateModified,
-      authors: [guide.author],
+      authors: [getGuideUiLabels35(loc).officialBadge],
     },
     twitter: {
       card: 'summary_large_image',
@@ -357,8 +373,12 @@ export default async function GuidePage({ params }: Props) {
   }));
 
   const isExclusiveSingleVenue = EXCLUSIVE_SINGLE_VENUE_GUIDE_IDS.has(guide.id);
+  const excludeAria = shouldExcludeWinterClosedAria(guide.id);
   const primaryVenue = resolvePrimaryVenueForGuide(guide.id);
-  const allVenues = getVenues();
+  const rawAllVenues = getVenues();
+  const allVenues = excludeAria
+    ? rawAllVenues.filter((v) => v.id !== 'v-aria' && v.slugs.en !== 'aria-club-milano')
+    : rawAllVenues;
   const relatedVenues = isExclusiveSingleVenue
     ? (primaryVenue ? [primaryVenue] : [])
     : primaryVenue
@@ -429,7 +449,7 @@ export default async function GuidePage({ params }: Props) {
     author: [
       {
         '@type': 'Organization',
-        name: guide.author || 'Nightlife Milan Concierge Editorial Desk',
+        name: ui.officialBadge,
         url: baseUrl,
       },
     ],

@@ -12,6 +12,7 @@ import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getLocalizedText } from '@/lib/seo';
 import { getVenueAuthoritySpec } from '@/lib/venueAuthority33';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
+import { getGuideUiLabels35 } from '@/lib/i18n/flagshipGuides35';
 import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 import {
   getVenueCardPhoto4x5,
@@ -318,26 +319,25 @@ export default function EditorialPageSections({ locale, path }: Props) {
   // Render only a concise, zero-duplication Concierge Action Box.
   // ---------------------------------------------------------------------------
   if (cleanPath.startsWith('/guides/') && cleanPath !== '/guides') {
+    const guideUi = getGuideUiLabels35(locale);
     return (
     <>
-      <aside className="w-full border-t border-[#F6F1E7]/14 bg-[#0B0A09] text-[#F6F1E7]" aria-label={isIt ? 'Assistenza Concierge Guida' : 'Guide Concierge Desk'}>
+      <aside className="w-full border-t border-[#F6F1E7]/14 bg-[#0B0A09] text-[#F6F1E7]" aria-label={guideUi.directDesk}>
         <div className="mx-auto max-w-[1440px] border-x border-[#F6F1E7]/14 px-5 py-12 sm:px-10 lg:px-14">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-[#EAE3D5]/32 bg-[#050505] p-7 text-[#F6F1E7]">
             <div className="max-w-2xl">
               <h2 className="font-display text-2xl font-bold uppercase text-[#F6F1E7] mb-2">
-                {isIt ? 'Vuoi Applicare Questa Guida alla Tua Serata a Milano?' : 'Want to Apply This Guide to Your Night Out in Milan?'}
+                {guideUi.bookHeading}
               </h2>
               <p className="font-sans text-[13px] font-bold uppercase tracking-[0.04em] text-[#EAE3D5] mb-2">
-                {isIt ? 'DESK UFFICIALE NIGHTLIFE MILAN · SUPPORTO IMMEDIATO' : 'OFFICIAL NIGHTLIFE MILAN DESK · INSTANT SUPPORT'}
+                {guideUi.verifiedTitle}
               </p>
               <p className="max-w-[48ch] font-sans text-base text-[#C2B9AA]">
-                {isIt
-                  ? `Scrivici su WhatsApp al ${SITE_CONTACT.whatsapp.number} indicando data, locale preferito e numero di persone per ricevere subito mappe Tavoli VIP, listino bottiglie e accredito in lista nominale.`
-                  : `Message us on WhatsApp at ${SITE_CONTACT.whatsapp.number} with your date, preferred venue, and group size for instant VIP Table floorplans, bottle menus, and guest-list access.`}
+                {guideUi.bookDesc}
               </p>
             </div>
             <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 shrink-0 items-center justify-center bg-[#25D366] px-7 py-3.5 font-sans tabular-nums text-[13px] font-bold uppercase tracking-[0.04em] text-[#050505] hover:bg-[#2EE472]">
-              WhatsApp {SITE_CONTACT.whatsapp.number} ↗
+              {guideUi.whatsappCta} ↗
             </a>
           </div>
         </div>

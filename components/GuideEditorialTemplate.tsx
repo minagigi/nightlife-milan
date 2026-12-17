@@ -2,7 +2,6 @@ import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import {
   GuideDirectCheckoutSection,
-  GuideMidPageConfigurator,
   GuideStickyConversionRibbon,
 } from '@/components/guides/GuideSalesModules';
 import Image from 'next/image';
@@ -12,7 +11,6 @@ import TasteMotionLayer from '@/components/TasteMotionLayer';
 import TasteHeroCrossfade from '@/components/TasteHeroCrossfade';
 import TastePillarExplorer from '@/components/TastePillarExplorer';
 import GuideShareButtons from '@/components/GuideShareButtons';
-import { VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import type { Guide, Venue } from '@/lib/types';
 import type { LocaleCode } from '@/lib/i18n/locales';
@@ -26,6 +24,7 @@ import {
 import { getGuideSalesCroCopy35 } from '@/lib/i18n/guideSalesCro35';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { getZoneLocalized35 } from '@/lib/i18n/zonesAndGenres35';
 import { getLocalizedText } from '@/lib/seo';
 import type { TasteExplorerData } from '@/lib/tasteExplorerData';
 
@@ -243,90 +242,19 @@ export default function GuideEditorialTemplate({
       </section>
 
       {salesContext && (
-        <>
-          <BnplPaymentStrip locale={locale} placement="after-hero" />
-          <GuideDirectCheckoutSection locale={locale} salesContext={salesContext} />
-          <GuideStickyConversionRibbon locale={locale} salesContext={salesContext} />
-        </>
+        <GuideStickyConversionRibbon locale={locale} salesContext={salesContext} />
       )}
 
-      {canonicalHubBanner && (
-        <section
-          data-canonical-hub-banner="true"
-          className="bg-[#141311] text-[#FFFFFF] border-t border-b border-[#2A2824] py-6 sm:py-7"
-        >
-          <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-            <div className="min-w-0">
-              <p className="text-[13px] uppercase tracking-[0.12em] text-[#25D366] font-bold m-0 mb-1">
-                {canonicalHubBanner.eyebrow}
-              </p>
-              <p className="text-[15px] text-[#E6E2DA] leading-snug m-0 max-w-3xl">
-                {canonicalHubBanner.description}
-              </p>
-            </div>
-            <div className="flex flex-wrap items-center gap-3 shrink-0">
-              <Link
-                href={canonicalHubBanner.primaryHref}
-                locale={locale}
-                className="inline-flex items-center gap-2 min-h-[44px] bg-[#25D366] text-[#050505] hover:bg-[#20bd5a] px-5 py-2.5 text-[14px] font-bold transition-colors"
-              >
-                <span>{canonicalHubBanner.primaryAnchor}</span>
-                <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </Link>
-              {canonicalHubBanner.secondaryHref && canonicalHubBanner.secondaryAnchor && (
-                <Link
-                  href={canonicalHubBanner.secondaryHref}
-                  locale={locale}
-                  className="inline-flex items-center gap-2 min-h-[44px] border border-[#F6F1E7]/40 text-[#F6F1E7] hover:border-[#25D366] hover:text-[#25D366] px-4 py-2.5 text-[14px] font-semibold transition-colors"
-                >
-                  <span>{canonicalHubBanner.secondaryAnchor}</span>
-                  <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-                </Link>
-              )}
-              {canonicalHubBanner.tertiaryHref && canonicalHubBanner.tertiaryAnchor && (
-                <Link
-                  href={canonicalHubBanner.tertiaryHref}
-                  locale={locale}
-                  className="inline-flex items-center gap-2 min-h-[44px] border border-[#F6F1E7]/40 text-[#F6F1E7] hover:border-[#25D366] hover:text-[#25D366] px-4 py-2.5 text-[14px] font-semibold transition-colors"
-                >
-                  <span>{canonicalHubBanner.tertiaryAnchor}</span>
-                  <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-                </Link>
-              )}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 2. Carta Calda Executive Brief & Editorial Index (#F6F1E7 Warm Paper) */}
-      <section className="bg-[#F6F1E7] text-[#050505] py-12 sm:py-16">
+      {/* 2. Carta Calda Editorial Index (#F6F1E7 Warm Paper) */}
+      <section className="bg-[#F6F1E7] text-[#050505] py-10 sm:py-14">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pb-8 mb-8" data-taste-stagger>
-            <div className="bg-[#EAE3D5] p-4 sm:p-5">
-              <p className="text-lg sm:text-xl font-bold text-[#050505] tabular-nums m-0">{metricCountValue}</p>
-              <p className="text-[14px] text-[#3B3935] mt-1 m-0">{metricCountLabel}</p>
-            </div>
-            <div className="bg-[#EAE3D5] p-4 sm:p-5">
-              <p className="text-lg sm:text-xl font-bold text-[#050505] tabular-nums m-0">{metricRateValue}</p>
-              <p className="text-[14px] text-[#3B3935] mt-1 m-0">{metricRateLabel}</p>
-            </div>
-            <div className="bg-[#EAE3D5] p-4 sm:p-5">
-              <p className="text-lg sm:text-xl font-bold text-[#050505] tabular-nums m-0">{formattedDate}</p>
-              <p className="text-[14px] text-[#3B3935] mt-1 m-0">{guide.author}</p>
-            </div>
-            <div className="bg-[#EAE3D5] p-4 sm:p-5">
-              <p className="text-lg sm:text-xl font-bold text-[#050505] tabular-nums m-0">{ui.directDesk}</p>
-              <p className="text-[14px] text-[#3B3935] mt-1 m-0">WhatsApp +39 351 912 7047</p>
-            </div>
-          </div>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-4 flex flex-col gap-4" data-taste-reveal>
+            <div className="lg:col-span-4 flex flex-col gap-3.5" data-taste-reveal>
               <h2 className="font-display font-bold text-[#050505] m-0">{t.toc}</h2>
               <p className="text-[15px] text-[#3B3935] leading-relaxed m-0">
                 {ui.bookDesc}
               </p>
-              <GuideShareButtons url={guideUrl} title={title} variant="light" />
+              <GuideShareButtons url={guideUrl} title={title} locale={locale} variant="light" />
             </div>
 
             <nav aria-label={t.toc} className="lg:col-span-8">
@@ -334,6 +262,16 @@ export default function GuideEditorialTemplate({
                 className="flex snap-x gap-2.5 overflow-x-auto pb-2 sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:pb-0"
                 data-taste-stagger
               >
+                {tocSections.map((sec) => (
+                  <a
+                    key={sec.id}
+                    href={`#${sec.id}`}
+                    className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505]/20 bg-[#EAE3D5] px-4 py-3 text-[14px] font-medium text-[#050505] transition-colors hover:bg-[#050505] hover:text-[#FFFFFF] sm:px-5 sm:py-4 sm:text-[15px]"
+                  >
+                    <span>{sec.title.replace(/^\d+\.\s*/, '')}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                ))}
                 {salesContext && (
                   <a
                     href="#prenota-ora-guida"
@@ -343,23 +281,6 @@ export default function GuideEditorialTemplate({
                     <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
                   </a>
                 )}
-                <a
-                  href={secondaryJumpHref}
-                  className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505] bg-[#050505] px-4 py-3 text-[14px] font-bold text-[#F6F1E7] transition-colors hover:bg-[#1E1C19] sm:px-5 sm:py-4 sm:text-[15px]"
-                >
-                  <span>{isPillarExplorer ? explorerData!.heading : t.relatedVenues}</span>
-                  <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
-                </a>
-                {tocSections.map((sec) => (
-                  <a
-                    key={sec.id}
-                    href={`#${sec.id}`}
-                    className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505]/20 bg-[#EAE3D5] px-4 py-3 text-[14px] font-medium text-[#050505] transition-colors hover:bg-[#050505] hover:text-[#FFFFFF] sm:px-5 sm:py-4 sm:text-[15px]"
-                  >
-                    <span>{sec.title}</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
-                ))}
                 {guide.faqs && guide.faqs.length > 0 && (
                   <a
                     href="#faq-guide"
@@ -369,6 +290,13 @@ export default function GuideEditorialTemplate({
                     <span aria-hidden="true">→</span>
                   </a>
                 )}
+                <a
+                  href={secondaryJumpHref}
+                  className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505] bg-[#050505] px-4 py-3 text-[14px] font-bold text-[#F6F1E7] transition-colors hover:bg-[#1E1C19] sm:px-5 sm:py-4 sm:text-[15px]"
+                >
+                  <span>{isPillarExplorer ? explorerData!.heading : t.relatedVenues}</span>
+                  <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
+                </a>
               </div>
             </nav>
           </div>
@@ -411,78 +339,11 @@ export default function GuideEditorialTemplate({
         </section>
       )}
 
-      {/* 4. Interactive Directory (g-117/g-118) OR Visual Partner Clubs Showcase (g-1..g-116) */}
-      {isPillarExplorer && explorerData ? (
-        <TastePillarExplorer data={explorerData} locale={locale} />
-      ) : (
-        <section
-          id="partner-clubs"
-          aria-labelledby="guide-partner-clubs-heading"
-          className="bg-[#050505] text-[#FFFFFF] py-14 sm:py-20"
-          data-no-lightbox="true"
-        >
-          <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-8" data-taste-reveal>
-              <div className="lg:col-span-7">
-                <h2 id="guide-partner-clubs-heading" className="taste-section-display font-bold text-[#FFFFFF] m-0">
-                  {t.relatedVenues}
-                </h2>
-              </div>
-              <div className="lg:col-span-5 lg:text-right">
-                <a href={effectiveWaUrl} target="_blank" rel="noopener noreferrer" className="taste-btn-primary">
-                  <MessageCircle className="w-4 h-4 shrink-0" />
-                  <span>{ui.whatsappCta}</span>
-                </a>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" data-taste-stagger>
-              {effectivePartnerCards.map(({ venue, coverSrc }) => {
-                const venueName = getLocalizedText(venue.localizedContent.name, locale);
-                const venueSlug = getLocalizedVenueSlug35(venue.id, locale);
-                const venueHref = `${langPrefix}/${getLocalizedDir35('clubs', locale)}/${venueSlug}`;
-                return (
-                  <Link
-                    key={venue.id}
-                    href={venueHref}
-                    locale={locale}
-                    className="group bg-[#141311] hover:bg-[#1E1C19] transition-colors flex flex-col overflow-clip"
-                  >
-                    <div className="relative aspect-[4/5] w-full overflow-clip bg-[#050505]">
-                      <Image
-                        src={coverSrc}
-                        alt={venueName}
-                        fill
-                        unoptimized
-                        quality={92}
-                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="p-5 flex items-center justify-between gap-4">
-                      <div className="min-w-0">
-                        <div className="text-base font-bold text-[#FFFFFF] group-hover:text-[#25D366] transition-colors truncate">
-                          {venueName}
-                        </div>
-                        <div className="text-[14px] text-[#C9C7C2] flex items-center gap-1.5 mt-1">
-                          <MapPin className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
-                          <span>{venue.zone.replace(/_/g, ' ')}</span>
-                        </div>
-                      </div>
-                      <ArrowUpRight className="w-4 h-4 text-[#F6F1E7] group-hover:text-[#25D366] shrink-0" aria-hidden="true" />
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 5. Alternating Magazine Spread Chapters (#F6F1E7 Carta Calda <-> #050505 Obsidian) */}
+      {/* 4. Alternating Magazine Spread Chapters (#F6F1E7 Carta Calda <-> #050505 Obsidian) */}
       {guide.sections.map((section, index) => {
         const secHeading = getLocalizedText(section.heading, locale)
           .replace(/^#+\s*/, '')
+          .replace(/^\d+\.\s*/, '')
           .replace(/\u2014/g, ' - ');
         const rawNormalizedSec = normalizeGuideSectionHtml(
           getLocalizedText(section.content, locale),
@@ -552,7 +413,7 @@ export default function GuideEditorialTemplate({
                               </div>
                               <div className="text-[14px] text-[#C9C7C2] flex items-center gap-1.5 mt-0.5">
                                 <MapPin className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
-                                <span>{venue.zone.replace(/_/g, ' ')}</span>
+                                <span>{getZoneLocalized35(venue.zone.toLowerCase().replace(/_/g, '-'), locale)?.name || venue.zone.replace(/_/g, ' ')}</span>
                               </div>
                             </div>
                             <span className="text-[14px] text-[#25D366] font-semibold shrink-0" aria-hidden="true">→</span>
@@ -642,8 +503,11 @@ export default function GuideEditorialTemplate({
               )}
             </div>
           </section>
-          {salesContext && index === 1 && (
-            <GuideMidPageConfigurator locale={locale} salesContext={salesContext} />
+          {salesContext && index === 0 && (
+            <div className="border-t border-[#050505]/15">
+              <BnplPaymentStrip locale={locale} placement="after-hero" />
+              <GuideDirectCheckoutSection locale={locale} salesContext={salesContext} />
+            </div>
           )}
           </div>
         );
@@ -717,12 +581,128 @@ export default function GuideEditorialTemplate({
         </section>
       )}
 
-      {/* 7. VIP Quote Calculator & Curated Photo Related Guides (#050505 Obsidian) */}
+      {/* 7. Partner Clubs Showcase, Hub Link & Related Guides (#050505 Obsidian — Zero Configurators) */}
+      {isPillarExplorer && explorerData ? (
+        <TastePillarExplorer data={explorerData} locale={locale} />
+      ) : (
+        <section
+          id="partner-clubs"
+          aria-labelledby="guide-partner-clubs-heading"
+          className="bg-[#050505] text-[#FFFFFF] py-14 sm:py-20"
+          data-no-lightbox="true"
+        >
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-8" data-taste-reveal>
+              <div className="lg:col-span-7">
+                <h2 id="guide-partner-clubs-heading" className="taste-section-display font-bold text-[#FFFFFF] m-0">
+                  {t.relatedVenues}
+                </h2>
+              </div>
+              <div className="lg:col-span-5 lg:text-right">
+                <a href={effectiveWaUrl} target="_blank" rel="noopener noreferrer" className="taste-btn-primary">
+                  <MessageCircle className="w-4 h-4 shrink-0" />
+                  <span>{ui.whatsappCta}</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" data-taste-stagger>
+              {effectivePartnerCards.map(({ venue, coverSrc }) => {
+                const venueName = getLocalizedText(venue.localizedContent.name, locale);
+                const venueSlug = getLocalizedVenueSlug35(venue.id, locale);
+                const venueHref = `${langPrefix}/${getLocalizedDir35('clubs', locale)}/${venueSlug}`;
+                const zoneName =
+                  getZoneLocalized35(venue.zone.toLowerCase().replace(/_/g, '-'), locale)?.name ||
+                  venue.zone.replace(/_/g, ' ');
+                return (
+                  <Link
+                    key={venue.id}
+                    href={venueHref}
+                    locale={locale}
+                    className="group bg-[#141311] hover:bg-[#1E1C19] transition-colors flex flex-col overflow-clip"
+                  >
+                    <div className="relative aspect-[4/5] w-full overflow-clip bg-[#050505]">
+                      <Image
+                        src={coverSrc}
+                        alt={venueName}
+                        fill
+                        unoptimized
+                        quality={92}
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="p-5 flex items-center justify-between gap-4">
+                      <div className="min-w-0">
+                        <div className="text-base font-bold text-[#FFFFFF] group-hover:text-[#25D366] transition-colors truncate">
+                          {venueName}
+                        </div>
+                        <div className="text-[14px] text-[#C9C7C2] flex items-center gap-1.5 mt-1">
+                          <MapPin className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
+                          <span>{zoneName}</span>
+                        </div>
+                      </div>
+                      <ArrowUpRight className="w-4 h-4 text-[#F6F1E7] group-hover:text-[#25D366] shrink-0" aria-hidden="true" />
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {canonicalHubBanner && (
+        <section
+          data-canonical-hub-banner="true"
+          className="bg-[#141311] text-[#FFFFFF] border-t border-b border-[#2A2824] py-6 sm:py-7"
+        >
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div className="min-w-0">
+              <p className="text-[13px] uppercase tracking-[0.12em] text-[#25D366] font-bold m-0 mb-1">
+                {canonicalHubBanner.eyebrow}
+              </p>
+              <p className="text-[15px] text-[#E6E2DA] leading-snug m-0 max-w-3xl">
+                {canonicalHubBanner.description}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <Link
+                href={canonicalHubBanner.primaryHref}
+                locale={locale}
+                className="inline-flex items-center gap-2 min-h-[44px] bg-[#25D366] text-[#050505] hover:bg-[#20bd5a] px-5 py-2.5 text-[14px] font-bold transition-colors"
+              >
+                <span>{canonicalHubBanner.primaryAnchor}</span>
+                <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </Link>
+              {canonicalHubBanner.secondaryHref && canonicalHubBanner.secondaryAnchor && (
+                <Link
+                  href={canonicalHubBanner.secondaryHref}
+                  locale={locale}
+                  className="inline-flex items-center gap-2 min-h-[44px] border border-[#F6F1E7]/40 text-[#F6F1E7] hover:border-[#25D366] hover:text-[#25D366] px-4 py-2.5 text-[14px] font-semibold transition-colors"
+                >
+                  <span>{canonicalHubBanner.secondaryAnchor}</span>
+                  <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                </Link>
+              )}
+              {canonicalHubBanner.tertiaryHref && canonicalHubBanner.tertiaryAnchor && (
+                <Link
+                  href={canonicalHubBanner.tertiaryHref}
+                  locale={locale}
+                  className="inline-flex items-center gap-2 min-h-[44px] border border-[#F6F1E7]/40 text-[#F6F1E7] hover:border-[#25D366] hover:text-[#25D366] px-4 py-2.5 text-[14px] font-semibold transition-colors"
+                >
+                  <span>{canonicalHubBanner.tertiaryAnchor}</span>
+                  <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                </Link>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="bg-[#050505] text-[#FFFFFF] py-14 sm:py-20">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
-          {!exclusiveSingleVenue && <VipQuoteCalculator locale={locale} />}
-
-          <div className={exclusiveSingleVenue ? '' : 'pt-14 mt-14'} data-no-lightbox="true">
+          <div data-no-lightbox="true">
             <h2 className="taste-section-display font-bold text-[#FFFFFF] mb-8">
               {t.otherGuides}
             </h2>

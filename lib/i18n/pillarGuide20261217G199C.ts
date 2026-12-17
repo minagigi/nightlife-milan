@@ -2,1807 +2,2038 @@ import type { OpusLocaleC, OpusWaveGuideLexicon } from './opus3WavesTypes2026121
 
 export const GSC_GUIDE_G199_TOURISTS_NIGHTS_LEX_C: Record<OpusLocaleC, OpusWaveGuideLexicon> = {
   "mt": {
-    "title": "L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti",
-    "disp": "Serati għat-Turisti",
-    "exc": "Serati għat-Turisti f'Milan (L-Ewwel tas-Sena 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Prenotazzjoni bil-kard (20%) fuq nightlifemilan.com.",
-    "primaryAnc": "programm uffiċjali tas-serati internazzjonali, rooftops u dinner shows f'Milan",
-    "h2_s1": "L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti: Prezzijiet Uffiċjali, Postijiet Reali u Prenotazzjoni Diretta bil-Kard",
-    "h3_s1_intro": "Għaliex vjaġġaturi fl-Italja li jfittxu serati awtentiċi f'Milan fil-festi u s-sena kollha jibbukkjaw Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta qabel ma jimtlew il-postijiet f'Diċembru",
-    "lead_pre": "L-ippjanar ta' L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti b'mejda assenjata, prezzijiet verifikati u dħul bla xkiel jibda fuq il-",
-    "lead_post": "fejn Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) u 55 Milano, Bobino & Carlsberg ØL jiġu konfermati esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay). 365 · Milan & L-Ewwel tas-Sena 2027: 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Tne-Ħad 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Ħam-Sib 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ċena kantata Taljana · 2 swali · Via Messina 38). Kull ordni toħroġ mill-ewwel kodiċi QR personali u tqassim tal-mejda mill-concierge.",
-    "deep_p2": "365 + L-Ewwel tas-Sena 2027 (Milan, l-Italja): 365 · Milan & L-Ewwel tas-Sena 2027: 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Tne-Ħad 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Ħam-Sib 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ċena kantata Taljana · 2 swali · Via Messina 38). F'Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) id-disinn tas-sala jgħaqqad iċ-ċena gala u ż-żfin ta' nofsillejl taħt saqaf wieħed, sabiex vjaġġaturi fl-Italja li jfittxu serati awtentiċi f'Milan fil-festi u s-sena kollha jibqgħu fis-sħana bejn id-deżerta u l-countdown ta' 00:00. 1) Voya Rooftop Milano · 20 sular f'għoli ta' 85 metru (Viale Achille Papa 30, M5 Portello / CityLife: 6 platti frott tal-baħar · Ċena Gala Servuta 300 -> 360 EUR, tfal sa 11-il sena 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Ċena Gala Servuta 300 -> 360 EUR, Dħul Klabb 23:30 80 -> 96 EUR, Mejda VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mistednin) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dħul Klabb 23:30 70 -> 84 EUR, Mejda VIP Privé Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Ċena Gala Servuta + inbid bla limitu waqt iċ-ċena 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 swali Dħul Klabb 23:30 40 -> 48 EUR, Mejda VIP Privé 350-1.500 EUR).",
-    "deep_p3": "Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa. Min iqabbel L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti jiffoka biss fuq postijiet verament miftuħa: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Tne-Ħad 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ċena kantata Taljana & 2 swali). Kull total online jinkludi b'mod trasparenti s-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%).",
-    "h3_s1_t1": "Tabella Uffiċjali tal-Prezzijiet u Pakketti: Serati għat-Turisti",
-    "thT1Formula": "Format tas-Serata, Jiem u Festi",
+    "title": "Serati għall-Viżitaturi Milan 2027: Voya & Just Me",
+    "disp": "Serati għall-Viżitatur",
+    "exc": "Serati għall-Viżitaturi Milan 2027: Voya & Just Me: paragun reali, menus, etajiet fis-sala, metro ta’ billejl u prenotazzjoni bil-karta (20%) fuq nightlifemilan.com.",
+    "primaryAnc": "prenotazzjoni uffiċjali Serati għall-Viżitatur fuq nightlifemilan.com",
+    "h2_s1": "Serati għall-Viżitaturi Milan 2027: Voya & Just Me: Paragun Reali, Postijiet Ħielsa u Tabella Uffiċjali tal-Prezzijiet",
+    "h3_s1_intro": "Kif tagħżel sewwa għal Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) mingħajr stennija fil-kesħa",
+    "lead_pre": "L-ippjanar tal-lejl tal-31 ta’ Diċembru madwar Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) jibda b’informazzjoni verifikata dwar il-kċina, l-akustika u n-nies fis-sala permezz ta’",
+    "lead_post": "fejn jinġabru f’ħin reali Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) u Philipp's Milano (Via Daniele Manin 21) flimkien ma’ alternattivi magħżula bħal Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Fil-qafas ta’ Serati għall-Viżitatur, is-swali CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) jgħaqqdu ċ-ċena gala u l-festa ta’ nofsillejl taħt saqaf wieħed imsaħħan. Kull post jiġi kkonfermat esklussivament bi ħlas sigur bil-karta fuq nightlifemilan.com jew permezz ta’ link uffiċjali fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay jew 3 pagamenti mingħajr imgħax permezz ta’ Klarna u Scalapay sa 2.500 EUR) bil-ħruġ immedjat ta’ kodiċi QR personali.",
+    "deep_p2": "Aġġornament f’Milan fis-17 ta’ Diċembru 2026: għal lejlet l-Ewwel tas-Sena kemm TOM. The Ordinary Market kif ukoll Radio Rooftop huma mibjugħa kollha għalkollox, filwaqt li l-ispazju tas-sajf Aria Club f’San Siro jibqa’ magħluq matul ix-xitwa kollha sar-rebbiegħa. Min qed ifittex Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) isib postijiet konfermati fi swali msaħħna f’CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) bi tranżizzjoni diretta miċ-ċena għaż-żfin.",
+    "h3_s1_t1": "Tabella Uffiċjali tal-Pakketti u Prezzijiet għall-31 ta’ Diċembru (Serati għall-Viżitatur)",
+    "thT1Formula": "Pakkett Konfermat u Ħinijiet",
+    "h3_s1_t2": "Kif taqra t-tabella u tibbukkja direttament fil-Kaxxa Uffiċjali hawn taħt",
+    "deep_p3": "L-unika tabella ta’ paragun hawn fuq tiġbor għal Serati għall-Viżitatur l-indirizzi, il-ħinijiet, il-prezzijiet uffiċjali f’Voya Rooftop Milano (85 m, Viale Achille Papa 30) u t-total finali bil-karta li jinkludi b’mod ċar is-Servizz ta’ Concierge u Transaction Fees (20%; 15% biss fuq il-pakkett Alpin ta’ ħamest ijiem f’Aprica). Billi tagħfas Ibbukkja Online fuq ir-ringiela magħżula tinżel direttament fil-Kaxxa Uffiċjali hawn taħt mingħajr spejjeż moħbija fil-bieb.",
+    "h2_s2": "Kif Tiżvolġi s-Serata: Kċina, Spettaklu Ħaj u Mużika sal-05:00",
+    "h3_s2_1": "Kċina interna stabbli, allerġiji tal-ikel u servizz tal-inbid mal-mejda",
+    "s2_p1": "Meta tevalwa Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta), kċina interna stabbli f’Voya Rooftop Milano (85 m, Viale Achille Papa 30) u Just Me Milano (Torre Branca, Viale Luigi Camoens 2) tiżgura ritmu komdu bejn l-antipasti, l-ewwel platti sħan Taljani, il-platt prinċipali u d-deżerta artiġjanali qabel il-23:45. Kull bżonn alimentari — menu veġetarjan, platti mingħajr glutina għal min ibati bis-celiac, mingħajr lattosju jew allerġiji għall-frott tal-baħar — biżżejjed jitniżżel fin-noti tal-ordni sad-29 ta’ Diċembru. Mill-lat gastronomiku u akustiku, il-postijiet magħżula għal Serati għall-Viżitatur bħal Voya Rooftop Milano (85 m, Viale Achille Papa 30) u Just Me Milano (Torre Branca, Viale Luigi Camoens 2) jgħaqqdu t-tradizzjoni festiva Milaniża — panettone artiġjanali servut mal-mejda, għads sħun ta’ xorti tajba wara s-siegħa ta’ billejl u tazzi Franciacorta jew xampanja — ma’ livell ta’ ħoss bilanċjat waqt iċ-ċena biex tkunu tistgħu titkellmu bil-kumdità qabel tiftaħ il-pista.",
+    "h3_s2_2": "Mill-mużika ħajja waqt iċ-ċena għax-xarba ta’ nofsillejl taħt l-istess saqaf sħun",
+    "s2_p2": "It-tieni vantaġġ ewlieni f’Voya Rooftop Milano (85 m, Viale Achille Papa 30) u Philipp's Milano (Via Daniele Manin 21) għal Serati għall-Viżitatur huwa li tqatta’ l-lejl kollu taħt l-istess saqaf imsaħħan. Filwaqt li min jibbukkja restorant komuni mingħajr sala taż-żfin isib ruħu fit-23:40 fiċ-ċpar kiesaħ ifittex taxi, hawnhekk l-ispettaklu ħaj jibni l-atmosfera bejn il-platti, iwassal għall-għadd ta’ nofsillejl f’00:00 bit-tazza f’idejk u jkompli bid-DJ sal-05:00 ta’ filgħodu mingħajr kju ieħor għall-kowtijiet.",
+    "h3_s2_3": "Ħames pariri prattiċi għal ċena komda u l-qabża fis-sena l-ġdida",
+    "s2_bullets": [
+      "Wasal għaċ-ċena gala bejn is-19:45 u t-20:30 f’Voya Rooftop Milano (85 m, Viale Achille Papa 30) biex tħalli l-kowtijiet bil-kwiet u tirċievi l-ewwel platt sħun.",
+      "Niżżel allerġiji tal-ikel, menu veġetarjan jew l-isem komuni tal-grupp fin-noti tal-ħlas jew fuq WhatsApp +39 351 912 7047.",
+      "B’biljett tax-xarba tat-23:15 jew dħul tal-klabb tat-23:30 f’Just Me Milano (Torre Branca, Viale Luigi Camoens 2) jew Philipp's Milano (Via Daniele Manin 21), idħol mill-inqas għoxrin minuta qabel nofsillejl.",
+      "Żomm il-kodiċi QR personali lest fuq il-mowbajl flimkien ma’ passaport jew karta tal-identità fiżika oriġinali.",
+      "Jekk il-ħbieb iħallsu b’karti separati iżda jridu joqogħdu fl-istess mejda taċ-ċena, iktbu l-istess isem tal-grupp fin-noti."
+    ],
+    "h2_s3": "Età Reali tal-Pubbliku, Pjanta tas-Sala u Differenza bejn Ċena u Privé VIP",
+    "h3_s3_1": "Min jattendi verament f’kull sala: faxex ta’ età u atmosfera",
+    "s3_p1": "Żball komuni fl-Ewwel tas-Sena huwa li tibbukkja biss minn poster mingħajr ma tkun taf l-età tal-imwejjed ta’ ħdejk. Għal Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) il-profil tal-età (21-55) madwar Voya Rooftop Milano (85 m, Viale Achille Papa 30) jinżamm b’mod ċar fil-bieb: Pineta fi Via Messina 38 jilqa’ biss żgħażagħ bejn 18 u 29 sena, Just Me taħt Torre Branca u Philipp’s f’Porta Nuova jiġbru pubbliku eleganti ta’ 28–48 sena, l-20 sular ta’ Voya Rooftop jilqa’ koppji, mistednin internazzjonali u gruppi universitarji, filwaqt li Carlsberg ØL huwa ideali għall-familji bit-tfal.",
+    "h3_s3_2": "Kif jaħdmu l-imwejjed VIP wara nofsillejl u l-100% kreditu fi fliexken",
+    "s3_p2": "Il-gruppi li jixtiequ spazju privat sa sbiħ il-jum f’Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) jew Philipp's Milano (Via Daniele Manin 21) jagħżlu pakkett imħallat ta’ ċena flimkien ma’ privé jew mejda VIP separata mit-23:30. Filwaqt li parti mill-imwejjed taċ-ċena biss tiġi rranġata madwar it-23:45 għall-pista ċentrali, mejda VIP riżervata tibqa’ tagħkom sal-05:00 u tibdel 100% tan-nefqa minima fi fliexken tax-xampanja u spirti mil-lista uffiċjali b’wejter dedikat u dħul prijoritarju.",
+    "h3_s3_3": "L-għażla taż-żona t-tajba tal-mejda fuq il-pjanta tas-sala",
+    "s3_bullets": [
+      "Mejda taċ-ċena gala servuta: ideali għal koppji u gruppi żgħar iffukati fuq ikel tajjeb 20:00–23:45 u żfin ħieles wara.",
+      "Pakkett imħallat ċena + mejda VIP il-lejl kollu: iżomm is-sufani privati tagħkom mill-antipasti sal-ħamsa ta’ filgħodu.",
+      "Privé ħdejn iż-żfin jew gallarija panoramika: bilanċ tajjeb bejn l-enerġija tal-mużika, kumdità u servizz tal-fliexken.",
+      "Super Privé ħdejn il-palk jew id-DJ: veduta ogħla, privatezza mill-folla u l-ogħla prijorità fis-servizz.",
+      "Post individwali Single Pass f’mejda kondiviża: maħsub għal vjaġġaturi waħedhom, koppji jew tliet ħbieb fl-istess faxxa ta’ età."
+    ],
+    "h2_s4": "Kif Tagħżel Skont il-Grupp Tiegħek u Dati Oħra tal-Festi f’Milan",
+    "h3_s4_1": "Koppji, gruppi ta’ ħbieb imħallta, vjaġġaturi waħedhom jew familji bit-tfal",
+    "s4_p1": "Kull grupp jgħix Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) bi prijoritajiet differenti. Koppja li tapprezza konverżazzjoni kwieta waqt l-ikel tippreferi l-veduta panoramika jew is-swali storiċi ta’ Voya Rooftop Milano (85 m, Viale Achille Papa 30); grupp ta’ tmienja sa tnax-il ħabib b’gosti mużikali differenti jieħu gost bi spazji wesgħin jew żewġ swali separati bħal Philipp's Milano (Via Daniele Manin 21) u Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), filwaqt li vjaġġaturi waħedhom jevitaw l-ispiża ta’ mejda sħiħa permezz ta’ postijiet individwali skont l-età.",
+    "h3_s4_2": "Mhux biss il-31 ta’ Diċembru: il-Milied 25/12, l-Ewwel tas-Sena Ortodoss 13/01 u serati tax-xitwa",
+    "s4_p2": "Jekk tqatta’ diversi ġranet tal-festi f’Milan madwar Serati għall-Viżitatur u Voya Rooftop Milano (85 m, Viale Achille Papa 30), il-programm konfermat ikopri l-ġimgħa kollha: il-Ħamis 25 ta’ Diċembru 2026 l-20 sular ta’ Voya Rooftop iservi l-menu uffiċjali tal-Milied f’għoli ta’ 85 metru fuq CityLife, Just Me jiftaħ sebat iljieli fil-ġimgħa taħt Torre Branca, u l-Erbgħa 13 ta’ Jannar 2027 jospita l-Ewwel tas-Sena Ortodoss uffiċjali.",
+    "h3_s4_3": "Gwida qasira biex tiddeċiedi f’żewġ minuti",
+    "s4_bullets": [
+      "Trid veduta ta’ 360 grad fl-20 sular (85 metru) u ċena tal-ħut ta’ sitt platti: agħżel Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Qed tfittex spettaklu ħaj waqt iċ-ċena u klabb ewlieni sa filgħodu: qabbel Voya Rooftop Milano (85 m, Viale Achille Papa 30) u Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Il-grupp kollu għandu bejn 18 u 29 sena u tridu nbid bla limitu waqt iċ-ċena flimkien ma’ żewġ swali: ibbukkja Pineta fi Via Messina 38.",
+      "Tivvjaġġa bi tfal taħt it-12-il sena u trid ċena komda bilqiegħda fiċ-ċentru: agħżel Carlsberg ØL f’Porta Nuova jew il-menu tat-tfal ta’ Voya.",
+      "Għadek indeciz bejn żewġ swali: ibgħat l-għadd ta’ persuni u l-età medja fuq WhatsApp +39 351 912 7047."
+    ],
+    "h2_s5": "Ilbies għall-Irġiel u n-Nisa, Dokument Fiżiku Oriġinali u Postijiet Mibjugħa Kollha",
+    "h3_s5_1": "X’għandek tilbes (u x’għandek tevita) għal dħul bla xkiel fl-Ewwel tas-Sena",
+    "s5_p1": "Fil-lejl tal-31 ta’ Diċembru l-ilbies pulit u eleganti fid-dħul ta’ Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) u Philipp's Milano (Via Daniele Manin 21) jipproteġi l-atmosfera tal-festa għal kull mistieden. Għall-irġiel l-għażla sigura hija libsa skura jew ġakketta pulita bi qmis u żarbun eleganti nadif; ilbies sportiv, flokkijiet bil-barnuża, brieret, basktijiet sportivi u żraben tal-ġiri ma jitħallewx jidħlu. Għan-nisa jixirqu ilbiesi ta’ filgħaxija, bellus jew ħarir u takkuna komda jew stivali eleganti, b’kamra tal-kowtijiet mgħassa ġewwa.",
+    "h3_s5_2": "Passaport jew karta tal-identità fiżika oriġinali obbligatorja fid-dħul",
+    "s5_p2": "Skont ir-regolamenti Taljani tas-sigurtà pubblika, l-istaff tas-sigurtà f’Voya Rooftop Milano (85 m, Viale Achille Papa 30) u fis-swali tal-età 21-55 irid jiċċekkja dokument fiżiku oriġinali validu (passaport, karta tal-identità jew liċenzja tas-sewqan). Ritratti tad-dokument fuq il-mowbajl ma jiġux aċċettati.",
+    "s5_bullets": [
+      "Ġorr dejjem passaport, karta tal-identità jew liċenzja tas-sewqan fiżika oriġinali — ritratt fuq il-mowbajl ma jgħaddix.",
+      "Mur fil-korsija tar-riżervazzjonijiet mal-grupp tiegħek bil-kodiċi QR miftuħ b’dawl qawwi fuq l-iskrin.",
+      "Ixrob bil-moderazzjoni qabel tasal: il-liġi Taljana tobbliga lid-direzzjoni tirrifjuta d-dħul lil persuni fis-sakra.",
+      "Ħalli l-kowtijiet tax-xitwa fil-kamra tal-kowtijiet mgħassa ġewwa malli tidħol."
+    ],
+    "h3_s5_3": "Trasparenza sħiħa dwar postijiet mibjugħa kollha jew magħluqa fix-xitwa",
+    "s5_p3": "Biex ma taħlix ħin fuq reklami qodma madwar Serati għall-Viżitatur, ninfurmawk b’mod miftuħ li għall-31 ta’ Diċembru 2026 kemm TOM. The Ordinary Market kif ukoll Radio Rooftop huma mibjugħa kollha, filwaqt li l-ġnien tas-sajf Aria Club f’San Siro huwa magħluq fix-xitwa kollha. Il-prenotazzjoni ta’ Voya Rooftop Milano (85 m, Viale Achille Papa 30) jew tal-alternattivi fil-Kaxxa Uffiċjali ta’ din il-gwida tiggarantixxi dħul konfermat.",
+    "h2_s6": "Metro ta’ Billejl, Taxis, Xufier Privat NCC u Passi tal-Prenotazzjoni bil-Karta",
+    "h3_s6_1": "Kif jaħdem il-ħlas immedjat bil-karta u x’jinkludi t-total",
+    "s6_p1": "Fuq nightlifemilan.com ma nużawx kappari fi flus kontanti fit-triq u lanqas listi tal-karti mingħajr garanzija: postok għal Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) jissakkar mill-ewwel online bil-karta tal-ħlas, Apple Pay, Google Pay jew fi 3 pagamenti mingħajr imgħax permezz ta’ Klarna u Scalapay (sa 2.500 EUR). It-total muri qabel il-ħlas jinkludi b’mod trasparenti l-prezz uffiċjali tal-post flimkien mas-Servizz ta’ Concierge u Transaction Fees (20%; 15% biss fuq il-pakkett Alpin ta’ Aprica) mingħajr ħlasijiet żejda fil-bieb.",
+    "s6_steps": [
+      "Agħżel il-post (Voya Rooftop Milano (85 m, Viale Achille Papa 30) jew alternattiva) u l-pakkett fil-Kaxxa Uffiċjali fuq din il-paġna.",
+      "Daħħal l-għadd eżatt ta’ mistednin u niżżel fin-noti kull allerġija jew l-isem komuni tal-mejda.",
+      "Ikkonferma l-ħlas sigur bil-karta (jew fi 3 pagamenti Klarna / Scalapay) fil-munita preferuta tiegħek.",
+      "Irċievi mill-ewwel il-kodiċi QR personali bl-email flimkien ma’ appoġġ dirett fuq WhatsApp (+39 351 912 7047)."
+    ],
+    "h3_s6_2": "Kif tivvjaġġa f’Milan fil-lejl tal-Ewwel tas-Sena: metro ATM, taxis u vannijiet NCC",
+    "s6_p2": "Bejn it-23:00 u t-03:30 id-domanda għat-taxis fiċ-ċentru ta’ Milan tkun għolja ħafna, għalhekk postijiet ħdejn il-waqfiet tal-metro (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) qrib Voya Rooftop Milano (85 m, Viale Achille Papa 30) joffru vantaġġ prattiku kbir. In-netwerk ATM jestendi s-servizz ta’ billejl fuq il-linji M1, M2, M3, M4 (dirett mill-ajruport ta’ Linate sa San Babila) u M5 (CityLife Portello, Cenisio, Monumentale, Domodossola u Garibaldi), bl-appoġġ tax-xarabanks ta’ billejl sal-għodwa tal-1 ta’ Jannar.",
+    "s6_bullets": [
+      "Waqfiet ewlenin tal-metro għal din il-gwida: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — kollha ftit minuti mixi mid-daħla.",
+      "Jekk tibbukkja vann NCC jew xufier privat għar-ritorn bejn it-03:30 u l-05:00, afthem il-ħin u l-kantuniera sa minn waranofsinhar.",
+      "Min jasal bil-karozza privata jsib garaxxijiet miftuħa 24 siegħa f’Porta Nuova, Cadorna/Sempione u CityLife Portello.",
+      "Għal bidliet fl-ismijiet jew għajnuna dwar ir-rotta it-tim tagħna jwieġeb kuljum fuq WhatsApp +39 351 912 7047 u concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabella Prattika: Indirizzi, Waqfiet tal-Metro, Ħinijiet tad-Dħul u Ilbies",
+    "logisticsHeaders": [
+      "Post",
+      "Indirizz u Waqfa tal-Metro",
+      "Wasla Rakkomandata",
+      "Ilbies Mitlub"
+    ],
+    "s6_p3": "Aqsam it-tabella prattika t’hawn fuq fiċ-chat tal-grupp tiegħek sabiex kulħadd ikollu l-indirizz eżatt, l-eqreb waqfa tal-metro u l-ħin tad-dħul rakkomandat għal Serati għall-Viżitatur (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). It-tim tagħna jinsab disponibbli fil-kuntatti uffiċjali hawn taħt. Qabel tħallu l-lukanda lejn Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi), aċċertaw li kull membru tal-grupp ikun salva n-numru eżatt tat-triq fuq il-mowbajl, ikollu batterija biżżejjed għall-kodiċi QR u jilbes żarbun eleganti iżda komdu għaċ-ċena u ż-żfin f’CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "X’inhu l-aktar mod sigur biex tibbukkja Serati għall-Viżitaturi (Milan, Voya Rooftop, Just Me, Philipp's, Pineta) mingħajr problemi fil-bieb?",
+    "faq1_a": "Qabbel Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) u Philipp's Milano (Via Daniele Manin 21) fit-tabella uffiċjali tal-ewwel kapitlu u ibbukkja direttament fil-Kaxxa Uffiċjali ta’ din il-paġna biex tirċievi mill-ewwel il-kodiċi QR personali tiegħek.",
+    "faq2_q": "Il-mistednin taċ-ċena gala jridu joħorġu qabel nofsillejl u jerġgħu joqogħdu fil-kju?",
+    "faq2_a": "Le. F’Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) u Philipp's Milano (Via Daniele Manin 21) il-mistednin kollha taċ-ċena u tal-buffet jibqgħu fis-sħana ġewwa għax-xarba ta’ nofsillejl f’00:00 u għall-festa kollha sal-05:00.",
+    "faq3_q": "Il-kċina tħejji menus mingħajr glutina, veġetarjani jew għall-allerġiji fil-31 ta’ Diċembru?",
+    "faq3_a": "Iva. Ikteb l-allerġiji jew id-dieta fin-noti tal-ħlas (jew fuq WhatsApp +39 351 912 7047) sad-29 ta’ Diċembru sabiex il-kċina sservi l-platti adattati fl-istess ħin mal-mejda tiegħek.",
+    "faq4_q": "Nistgħu nħallsu fi flus kontanti fil-bieb fil-31 ta’ Diċembru minflok nibbukkjaw bil-karta online?",
+    "faq4_a": "Il-postijiet tal-Ewwel tas-Sena jiġu kkonfermati biss bil-karta online (Visa, Mastercard, Amex, Apple Pay, Google Pay jew 3 pagamenti Klarna / Scalapay sa 2.500 EUR); it-total jinkludi s-Servizz ta’ Concierge u Transaction Fees (20%).",
+    "faq5_q": "Ritratt tal-passaport fuq il-mowbajl huwa biżżejjed fil-kontroll tas-sigurtà?",
+    "faq5_a": "Le. Ir-regolamenti Taljani jirrikjedu passaport, karta tal-identità jew liċenzja tas-sewqan fiżika oriġinali valida, speċjalment fis-swali riservati għall-età 18–29 sena.",
+    "faq6_q": "Kif nistgħu nirritornaw l-lukanda bl-aktar mod faċli wara t-03:00 minn Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Uża l-eqreb waqfiet tal-metro (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) waqt is-servizz estiż ta’ billejl tal-ATM, ħu taxi mill-postijiet uffiċjali wara t-03:30 jew ibbukkja xufier privat NCC minn qabel.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20 sular f'għoli ta' 85 metru · 6 platti frott tal-baħar, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Ikla panoramika tal-ħut ta’ 6 platti fl-20 sular (85 m) · Menu tat-tfal (0-11-il sena)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Ibbukkja Issa · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Tne-Ħad 7/7 · Aperitivo, Ċena Gala Servuta & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Ikla gala servuta ta’ 5 platti bi spettaklu dirett (19:30-05:30) · Dħul fil-klabb mill-23:30 b’xarba",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Ibbukkja Issa · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Ħam-Sib Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Ikla gala servuta ta’ 5 platti bi spettaklu dirett (20:30-05:00) · Dħul għall-brindisi fit-23:15 u festa",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Ibbukkja Issa · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Ċena kantata Taljana + 2 swali + 31.12 (inbid bla limitu waqt iċ-ċena)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25 ta’ Diċembru 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25 ta’ Diċembru 2026 · Ikla gala servuta ta’ 5 platti bi spettaklu dirett (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Ibbukkja Issa · Voya (25 ta’ Diċembru 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Terrazzin imsaħħan Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Familji u Tfal",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Ċena Gala Servuta & Menu tat-Tfal",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Kif Tagħżel Skont il-Grupp u l-Ħin tal-Wasla (Serati għat-Turisti)",
-    "thT2": [
-      "Profil tal-Mistednin u Prijorità",
-      "Post Rakkomandat f'Milan u Pakkett",
-      "Prezz Lista u Total Kard (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Tne-Ħad 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13 ta’ Jannar 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13 ta’ Jannar 2027 · DJ Nazar Radchuk · Ikla gala servuta ta’ 5 platti bi spettaklu dirett",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 lingwa",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Ibbukkja Issa · Just Me (13 ta’ Jannar 2027)"
       }
     ],
-    "h2_s2": "Menus, Kreditu tal-Fliexken u Skeda tal-Lejl: Serati għat-Turisti",
-    "h3_s2_1": "Platti Gala, Inbid Inkluż u Xampanja f'Nofsillejl f'Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milan, l-Italja): 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (85 m · 6 platti frott tal-baħar · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Tne-Ħad 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Ħam-Sib 30 EUR / Mejda VIP Privé 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Ċena kantata Taljana · 2 swali · 160/40 EUR) · Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%).",
-    "h3_s2_2": "Ir-Ritmu tas-Serata mill-20:00 sal-05:00 ta' Filgħodu",
-    "s2_p2": "Il-ħin tal-wasla jiddeċiedi l-kumdità għal vjaġġaturi fl-Italja li jfittxu serati awtentiċi f'Milan fil-festi u s-sena kollha. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (l-Italja -> Milan): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%)). Il-mistednin taċ-ċena jidħlu bejn l-19:45 u l-20:30, filwaqt li l-biljetti tal-klabb u l-imwejjed VIP jaslu bejn it-23:15 u t-23:45 biex jixorbu ġewwa s-sala.",
-    "h3_s2_3": "Punti Prattiċi Ewlenin (Serati għat-Turisti)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milan & L-Ewwel tas-Sena 2027: 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Tne-Ħad 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Ħam-Sib 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ċena kantata Taljana · 2 swali · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) · Klarna / Scalapay 3x).",
-      "Tne-Ħad 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20 sular f'għoli ta' 85 metru; Ħam-Sib @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Ċena kantata Taljana · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (l-Italja -> Milan): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Atmosfera, Għażla tal-Pubbliku u Kwalità s-Sena Kollha: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Għaliex Tim Attiv 52 Ġimgħa fis-Sena Jiggarantixxi Lejl Perfett",
-    "s3_p1": "Postijiet bi kċina, awdjo u servizz VIP matul is-sena kollha joffru fil-31 ta' Diċembru 2026 organizzazzjoni bla difett. Aperitivo (19:30-21:00) -> Ċena kantata Taljana / Couture Dinner Show (20:30-23:30) -> Club & Mejda VIP Privé (23:30-05:00). L-akustika, id-dawl u s-sigurtà f'Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta jilħqu l-ogħla livell ta' Milan.",
-    "h3_s3_2": "Tqassim tal-Imwejjed, Bilanċ tal-Età u Kumdità Akustika (vjaġġaturi fl-Italja li jfittxu serati awtentiċi f'Milan fil-festi u s-sena kollha)",
-    "s3_p2": "Il-pubbliku t-tajjeb jiswa daqs il-menu. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Ċena Gala Servuta 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Mejda VIP Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Terrazzin imsaħħan: Ċena Gala Servuta 120 -> 144 EUR, Dħul Klabb 23:30 35-50 -> 42-60 EUR, Mejda VIP Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: adulti 75 -> 90 EUR, tfal taħt it-12-il sena 40 -> 48 EUR · Menu tat-Tfal: Pizza, Pasta, Cotoletta). Permezz ta' palkijiet Super Privé, mezzanini u mwejjed panoramiċi, Voya, Just Me, Philipp's & Pineta u 55 Milano, Bobino & Carlsberg ØL joffru konverżazzjoni komda waqt l-ikel u enerġija qawwija wara nofsillejl.",
-    "h3_s3_3": "Strateġija għall-Imwejjed VIP u Fliexken Magnum (Serati għat-Turisti)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Ċena kantata Taljana / Couture Dinner Show (20:30-23:30) -> Club & Mejda VIP Privé (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Ċena Gala Servuta 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Mejda VIP Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Terrazzin imsaħħan: Ċena Gala Servuta 120 -> 144 EUR, Dħul Klabb 23:30 35-50 -> 42-60 EUR, Mejda VIP Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: adulti 75 -> 90 EUR, tfal taħt it-12-il sena 40 -> 48 EUR · Menu tat-Tfal: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Paragun Dirett f'Milan: Voya, Just Me, Philipp's & Pineta vs 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Veduta f'85 Metru, Couture Dinner Show jew Klabb Ikoniku fil-Park",
-    "s4_p1": "Il-paragun bejn Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta u 55 Milano, Bobino & Carlsberg ØL jgħin lil kull grupp jagħżel f'minuti l-mużika, l-ilbies u l-baġit ideali. Voya Rooftop Milano · 20 sular f'għoli ta' 85 metru (Viale Achille Papa 30, M5 Portello / CityLife: 6 platti frott tal-baħar · Ċena Gala Servuta 300 -> 360 EUR, tfal sa 11-il sena 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Ċena Gala Servuta 300 -> 360 EUR, Dħul Klabb 23:30 80 -> 96 EUR, Mejda VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Gruppi ta' Ħbieb, Koppji, Familji u Vjaġġaturi Internazzjonali",
-    "s4_p2": "Prezzijiet ċari u t-tqassim tas-swali jlestu d-deċiżjoni dwar L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mistednin) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dħul Klabb 23:30 70 -> 84 EUR, Mejda VIP Privé Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Ċena Gala Servuta + inbid bla limitu waqt iċ-ċena 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 swali Dħul Klabb 23:30 40 -> 48 EUR, Mejda VIP Privé 350-1.500 EUR). Nirrakkomandaw kap wieħed tal-mejda biex iħallas bil-kard jew jikkoordina fuq WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Regoli ta' Għażla Malajr (Serati għat-Turisti)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Tne-Ħad 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ċena kantata Taljana & 2 swali).",
-      "Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati)."
-    ],
-    "s5_p1": "Id-dħul għal Serati għat-Turisti f'Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) jitlob Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Ilbies Smart Elegant, ġakketta skura jew libsa ta' filgħaxija skont is-sala; żraben sportivi, tracksuits u jeans imqattgħin ma jidħlux anke b'QR imħallas. Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati); il-cloakroom intern jieħu l-kowtijiet eżatt wara l-iskannjar tal-QR.",
-    "s5_p2": "Ir-rispett tal-ħin tal-wasla jiffranka lil vjaġġaturi fl-Italja li jfittxu serati awtentiċi f'Milan fil-festi u s-sena kollha il-folol ta' nofsillejl madwar Parco Sempione, Porta Nuova u CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Jekk kategorija tinbiegħ kollha, il-concierge indipendenti tagħna Super Partes jgħidlek b'onestà u jissuġġerixxi biss imwejjed miftuħa addattati.",
-    "s6_p1": "Kull ċena, biljett tal-klabb u mejda VIP f'din il-gwida (L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti) tiġi bbukkjata esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay), bis-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) murija qabel il-ħlas (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) u konferma diġitali immedjata.",
-    "s6_p2": "Il-vjaġġ lejn Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) u 55 Milano, Bobino & Carlsberg ØL huwa faċli permezz ta' M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Uża taxis bojod liċenzjati, xufier privat NCC Mercedes V-Class jew il-metro ta' bil-lejl ATM M1-M5 u karozzi NM1-NM4 mingħajr ma tidħol fiż-żoni ZTL. Għal wasliet mill-ajruporti Malpensa MXP, Linate M4 jew Bergamo BGY ibbukkja xufier privat fuq WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kif jaħdmu l-prezzijiet u l-prenotazzjoni bil-kard online (20%) għal Serati għat-Turisti?",
-    "faq1_a": "365 · Milan & L-Ewwel tas-Sena 2027: 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Tne-Ħad 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Ħam-Sib 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ċena kantata Taljana · 2 swali · Via Messina 38). Kull ċena, biljett tal-klabb u mejda VIP f'din il-gwida (L-Aqwa Serati, Dinner Shows u Rooftops f'Milan għat-Turisti) tiġi bbukkjata esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay), bis-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) murija qabel il-ħlas (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) u konferma diġitali immedjata.",
-    "faq2_q": "Liema postijiet miftuħa f'Milan huma l-aħjar għal Serati għat-Turisti fil-31 ta' Diċembru 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Tne-Ħad 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ċena kantata Taljana & 2 swali). Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa.",
-    "faq3_q": "Liema dress code, dokument u trasport japplikaw f'Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Libsa skura jew ilbies ta’ filgħaxija eleganti"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Ilbies formali jew stil tas-snin għoxrin Great Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Libsa mfassla jew libsa ta’ filgħaxija lussuża"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Eleganza ta’ filgħaxija (dettalji ħomor u suwed, 18-29 sena)"
+      ]
+    ]
   },
   "sk": {
-    "title": "Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov",
-    "disp": "Večery pre Turistov",
-    "exc": "Večery pre Turistov v Miláne (Silvester 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Rezervácia kartou (20%) na nightlifemilan.com.",
-    "primaryAnc": "oficiálny prehľad medzinárodných večerov, rooftopov a dinner show v Miláne",
-    "h2_s1": "Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov: Oficiálne ceny, reálna kapacita a priama rezervácia kartou",
-    "h3_s1_intro": "Prečo si cestovatelia v Taliansku hľadajúci autentické milánske večery cez sviatky aj po celý rok rezervujú Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta pred decembrovým vypredaním kapacít",
-    "lead_pre": "Plánovanie večera Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov s prideleným stolom, overeným cenníkom a plynulým vstupom sa začína na",
-    "lead_post": "kde sa Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) aj 55 Milano, Bobino & Carlsberg ØL potvrdzujú výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay). 365 · Miláno & Silvester 2027: 1) Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Po-Ne 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Št-So 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Talianska spievaná večera · 2 sály · Via Messina 38). Každá objednávka ihneď vytvorí menný QR kód a priradenie stola cez concierge.",
-    "deep_p2": "365 + Silvester 2027 (Miláno, Taliansko): 365 · Miláno & Silvester 2027: 1) Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Po-Ne 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Št-So 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Talianska spievaná večera · 2 sály · Via Messina 38). V podniku Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) spája dispozícia sály slávnostnú večeru s polnočným parketom pod jednou strechou, takže cestovatelia v Taliansku hľadajúci autentické milánske večery cez sviatky aj po celý rok zostávajú v teple medzi dezertom a odpočítavaním o 00:00. 1) Voya Rooftop Milano · 20. poschodie vo výške 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-chodové morské menu · Servírovaná gala večera 300 -> 360 EUR, deti do 11 rokov 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servírovaná gala večera 300 -> 360 EUR, Klubový vstup 23:30 80 -> 96 EUR, VIP Privé stôl 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 hostia) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubový vstup 23:30 70 -> 84 EUR, VIP Privé stôl Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servírovaná gala večera + neobmedzené víno počas večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sály Klubový vstup 23:30 40 -> 48 EUR, VIP Privé stôl 350-1.500 EUR).",
-    "deep_p3": "Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený. Záujemcovia o Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov porovnávajú iba skutočne otvorené podniky: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Po-Ne 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Talianska spievaná večera & 2 sály). Všetky online sumy vopred zahŕňajú Služba Concierge a transakčné poplatky (20%).",
-    "h3_s1_t1": "Oficiálny prehľad cien a balíkov: Večery pre Turistov",
-    "thT1Formula": "Večerný formát, dni a sviatky",
+    "title": "Večery pre turistov Miláno 2027: Voya & Just Me",
+    "disp": "Večery pre turistov",
+    "exc": "Večery pre turistov Miláno 2027: Voya & Just Me: reálne porovnanie, menu, vek hostí, nočné metro a rezervácia kartou (20 %) na nightlifemilan.com.",
+    "primaryAnc": "oficiálna rezervácia Večery pre turistov na nightlifemilan.com",
+    "h2_s1": "Večery pre turistov Miláno 2027: Voya & Just Me: Reálne Porovnanie, Voľné Miesta a Oficiálny Cenník",
+    "h3_s1_intro": "Ako správne vybrať pre Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) bez čakania v zime",
+    "lead_pre": "Plánovanie noci 31. decembra so zameraním na Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) stojí na overených informáciách o kuchyni, akustike sály a zložení hostí cez",
+    "lead_post": "kde sú na jednom mieste porovnané Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) a Philipp's Milano (Via Daniele Manin 21) spolu s vybranými alternatívami ako Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). V rámci Večery pre turistov spájajú priestory CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) slávnostnú večeru a polnočný klub pod jednou vykurovanou strechou. Všetky miesta sa potvrdzujú výhradne bezpečnou platbou kartou na nightlifemilan.com alebo cez oficiálny odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay či 3 bezúročné splátky cez Klarna a Scalapay do 2.500 EUR) s okamžitým vystavením osobného QR kódu.",
+    "deep_p2": "Aktuálny stav v Miláne k 17. decembru 2026: na silvestrovský večer sú podniky TOM. The Ordinary Market a Radio Rooftop úplne vypredané, zatiaľ čo letný areál Aria Club v San Sire zostáva počas celej zimy až do jari zatvorený. Záujemcovia o Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) majú naopak k dispozícii overené miesta vo vykurovaných sálach CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) s plynulým prechodom od večere na parket.",
+    "h3_s1_t1": "Oficiálny Prehľad Balíčkov a Cien na 31. Decembra (Večery pre turistov)",
+    "thT1Formula": "Potvrdený balík a časy",
+    "h3_s1_t2": "Ako čítať tabuľku a rezervovať priamo v Oficiálnej Pokladni nižšie",
+    "deep_p3": "Jediná porovnávacia tabuľka vyššie zhŕňa pre Večery pre turistov presné adresy, časy, oficiálne ceny v Voya Rooftop Milano (85 m, Viale Achille Papa 30) aj konečnú sumu kartou, ktorá transparentne zahŕňa Concierge službu a Transaction Fees (20 %; 15 % iba pri päťdňovom alpskom pobyte v Aprice). Kliknutím na Rezervovať online vo vybranom riadku prejdete priamo k Oficiálnej Pokladni nižšie bez skrytých poplatkov pri vstupe.",
+    "h2_s2": "Ako Prebieha Večer v Praxi: Kuchyňa, Živý Program a Hudba do 05:00",
+    "h3_s2_1": "Vlastná stála kuchyňa, potravinové alergie a podávanie vína pri stole",
+    "s2_p1": "Pri výbere pre Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) rozhoduje stála vlastná kuchyňa v Voya Rooftop Milano (85 m, Viale Achille Papa 30) a Just Me Milano (Torre Branca, Viale Luigi Camoens 2), kde sa predjedlá, teplé talianske prvé chody, hlavný chod aj remeselný dezert podávajú v pokojnom reštauračnom tempe pred 23:45. Akékoľvek stravovacie požiadavky — vegetariánske menu, bezlepková diéta pri celiakii, bezlaktózová úprava či alergie na morské plody — stačí uviesť do poznámky objednávky do 29. decembra. Z gastronomického aj akustického hľadiska spájajú podniky vybrané pre Večery pre turistov, ako sú Voya Rooftop Milano (85 m, Viale Achille Papa 30) a Just Me Milano (Torre Branca, Viale Luigi Camoens 2), pravú milánsku sviatočnú tradíciu — remeselné panettone na stole, teplú novoročnú šošovicu pre šťastie po jednej hodine ráno a poháre Franciacorty či šampanského — s vyváženým ozvučením počas večere pre pokojný rozhovor pred plným otvorením parketu.",
+    "h3_s2_2": "Od živého vystúpenia počas večere k polnočnému prípitku pod jednou strechou",
+    "s2_p2": "Druhou zásadnou výhodou rezervácie v Voya Rooftop Milano (85 m, Viale Achille Papa 30) alebo Philipp's Milano (Via Daniele Manin 21) pre Večery pre turistov je zotrvanie po celú noc v jednej vykurovanej budove. Kto zvolí bežnú reštauráciu bez tanečného parketu, stojí o 23:40 v hmle na ulici a márne zháňa voľný taxík; tu živé vystúpenia postupne gradujú medzi chodmi, vyvrcholia spoločným odpočtom o 00:00 s pohárom v ruke a nadviažu na DJ program až do 05:00 ráno bez ďalšieho radu pri šatni.",
+    "h3_s2_3": "Päť praktických rád pre pokojnú večeru a prechod do nového roka",
+    "s2_bullets": [
+      "Príďte na slávnostnú večeru medzi 19:45 a 20:30 do Voya Rooftop Milano (85 m, Viale Achille Papa 30), aby ste pohodlne odložili kabáty a dostali teplé predjedlo.",
+      "Potravinové alergie, vegetariánske menu alebo spoločné meno skupiny napíšte priamo do poznámky pri platbe alebo na WhatsApp +39 351 912 7047.",
+      "S lístkom na prípitok o 23:15 alebo klubový vstup o 23:30 do Just Me Milano (Torre Branca, Viale Luigi Camoens 2) či Philipp's Milano (Via Daniele Manin 21) vstúpte aspoň dvadsať minút pred polnocou.",
+      "Majte v telefóne pripravený osobný QR kód z e-mailu spolu s fyzickým originálom pasu alebo občianskeho preukazu.",
+      "Ak priatelia platia samostatnými kartami, ale chcú pri večeri sedieť spolu, uveďte do poznámky rovnaký názov skupiny."
+    ],
+    "h2_s3": "Skutočný Vek Hostí, Plán Sály a Rozdiel medzi Večerou a VIP Boxom",
+    "h3_s3_1": "Kto skutočne navštevuje jednotlivé sály: vekové skupiny a atmosféra",
+    "s3_p1": "Častou chybou na Silvestra je výber iba podľa plagátu bez znalosti skutočného veku pri susedných stoloch. V rámci Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) je vekový profil (21-55) okolo Voya Rooftop Milano (85 m, Viale Achille Papa 30) pri vstupe starostlivo strážený: Pineta na Via Messina 38 vpúšťa výhradne hostí vo veku 18–29 rokov, Just Me pod vežou Torre Branca a Philipp’s pri Porta Nuova priťahujú elegantnú spoločnosť 28–48 rokov, 20. poschodie Voya Rooftop vyhľadávajú páry, zahraniční hostia a vysokoškolské skupiny, zatiaľ čo Carlsberg ØL skvele vyhovuje rodinám s deťmi.",
+    "h3_s3_2": "Ako fungujú VIP stoly po polnoci a 100 % kredit na fľaše",
+    "s3_p2": "Skupiny, ktoré chcú mať vlastné súkromné zázemie až do rána v Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) alebo Philipp's Milano (Via Daniele Manin 21), volia kombinovaný balíček večera plus lóža alebo samostatný VIP stôl od 23:30. Zatiaľ čo časť stolov určených len na večeru sa okolo 23:45 upravuje pre hlavný parket, rezervovaná VIP lóža zostáva vaša až do 05:00 a premieňa 100 % minimálnej útraty na fľaše šampanského a prémiových destilátov z oficiálneho lístka s vlastným čašníkom a prednostným vstupom.",
+    "h3_s3_3": "Výber správnej zóny stola na pláne podniku",
+    "s3_bullets": [
+      "Stôl na servírovanú večeru: výborný pre páry a menšie skupiny zamerané na gastronómiu od 20:00 do 23:45 a voľný tanec potom.",
+      "Kombinovaný balíček večera + VIP lóža na celú noc: zachová vaše súkromné sedenie od predjedla až do piatej ráno.",
+      "Privé pri parkete alebo panoramatický balkón: vyvážené spojenie hudobnej energie, pohodlných sedačiek a fľašového servisu.",
+      "Super Privé pri pódiu alebo DJ pulte: vyvýšený výhľad, odstup od davu a najvyššia priorita obsluhy.",
+      "Individuálne miesto Single Pass pri zdieľanom stole: určené pre jednotlivcov, dvojice či trojice v rovnakej vekovej skupine."
+    ],
+    "h2_s4": "Ako Vybrať Podľa Vašej Skupiny a Ďalšie Sviatočné Termíny v Miláne",
+    "h3_s4_1": "Páry, zmiešané partie priateľov, jednotlivci alebo rodiny s deťmi",
+    "s4_p1": "Každá spoločnosť prežíva Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) s inými prioritami. Pár oceňujúci pokojný rozhovor pri jedle dá prednosť panoramatickému výhľadu alebo historickým salónom Voya Rooftop Milano (85 m, Viale Achille Papa 30); partia ôsmich až dvanástich priateľov s rôznym hudobným vkusom uvíta priestranné sály či dva oddelené parkety ako v Philipp's Milano (Via Daniele Manin 21) a Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), zatiaľ čo jednotlivci a dvojice využijú individuálne miesta podľa veku.",
+    "h3_s4_2": "Viac než len 31. december: Vianoce 25. 12., 13. január a zimné večery",
+    "s4_p2": "Ak trávite v Miláne okolo Večery pre turistov a Voya Rooftop Milano (85 m, Viale Achille Papa 30) viac sviatočných dní, overený program pokrýva celý týždeň: vo štvrtok 25. decembra 2026 podáva 20. poschodie Voya Rooftop oficiálne vianočné menu vo výške 85 metrov nad CityLife, Just Me otvára sedem večerov v týždni pod Torre Branca a v stredu 13. januára 2027 hostí oficiálny Pravoslávny Nový rok.",
+    "h3_s4_3": "Rýchly prehľad pre rozhodnutie za dve minúty",
+    "s4_bullets": [
+      "Chcete 360-stupňový výhľad na 20. poschodí (85 metrov) a šesťchodové morské menu: zvoľte Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Hľadáte výrazný živý program počas večere a špičkový klub až do rána: porovnajte Voya Rooftop Milano (85 m, Viale Achille Papa 30) a Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Celá partia má 18–29 rokov a chcete neobmedzené víno k večeri plus dve hudobné sály: rezervujte Pineta na Via Messina 38.",
+      "Cestujete s deťmi do 12 rokov a prajete si pokojnú večeru pri stole v centre: vyberte Carlsberg ØL pri Porta Nuova alebo detské menu vo Voya.",
+      "Stále váhate medzi dvoma sálami: pošlite počet osôb a vekový priemer na WhatsApp +39 351 912 7047 pre nestranné odporúčanie."
+    ],
+    "h2_s5": "Spoločenské Oblečenie pre Mužov a Ženy, Fyzický Doklad a Vypredané Kluby",
+    "h3_s5_1": "Čo si obliecť (a čomu sa vyhnúť) pre hladký vstup na Silvestra",
+    "s5_p1": "Počas silvestrovského večera chráni upravené spoločenské oblečenie pri vstupe do Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) a Philipp's Milano (Via Daniele Manin 21) slávnostnú atmosféru pre všetkých prítomných. Pre mužov je istotou tmavý oblek alebo padnúce sako s košeľou a čistou spoločenskou obuvou; teplákové súpravy, mikiny s kapucňou, šiltovky, športové ľadvinky a bežecké tenisky nie sú vpustené. Pre ženy sa skvele hodia večerné šaty, zamatové či hodvábne kostýmy a pohodlné podpätky alebo elegantné členkové topánky so stráženou vnútornou šatňou.",
+    "h3_s5_2": "Povinný fyzický originál pasu alebo občianskeho preukazu pri kontrole",
+    "s5_p2": "Podľa talianskych bezpečnostných predpisov musí strážna služba pri vstupe do Voya Rooftop Milano (85 m, Viale Achille Papa 30) a sál s vekovým rozpätím 21-55 skontrolovať platný fyzický originál dokladu (cestovný pas, občiansky preukaz alebo vodičský preukaz). Fotografia dokladu v telefóne pri kontrole nestačí.",
+    "s5_bullets": [
+      "Vždy majte pri sebe fyzický originál pasu, občianskeho alebo vodičského preukazu — snímka v telefóne neplatí.",
+      "Pristúpte k rezervačnému koridoru spoločne so skupinou a otvoreným QR kódom s vysokým jasom obrazovky.",
+      "Pred príchodom pite s mierou: talianske predpisy ukladajú podnikom povinnosť odmietnuť vstup zjavne podguráženým osobám.",
+      "Zimné kabáty odložte ihneď po vstupe do stráženej vnútornej šatne."
+    ],
+    "h3_s5_3": "Otvorená informácia o vypredaných a v zime zatvorených podnikoch",
+    "s5_p3": "Aby ste nestrácali čas neaktuálnymi ponukami okolo Večery pre turistov, uvádzame otvorene, že na 31. decembra 2026 sú TOM. The Ordinary Market aj Radio Rooftop úplne vypredané a letná záhrada Aria Club v San Sire je počas celej zimy zatvorená. Rezervácia Voya Rooftop Milano (85 m, Viale Achille Papa 30) alebo porovnávaných podnikov v Oficiálnej Pokladni tohto sprievodcu zaručuje istý vstup.",
+    "h2_s6": "Nočné Metro, Taxíky, Súkromný Vodič NCC a Kroky Rezervácie Kartou",
+    "h3_s6_1": "Ako funguje okamžitá platba kartou a čo zahŕňa konečná suma",
+    "s6_p1": "Na nightlifemilan.com nepoužívame hotovostné zálohy na ulici ani neisté papierové zoznamy: vaše miesto pre Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) sa okamžite potvrdí online platobnou kartou, Apple Pay, Google Pay alebo v 3 bezúročných splátkach cez Klarna a Scalapay (do 2.500 EUR). Zobrazená konečná suma pred platbou zahŕňa oficiálnu cenu podniku aj Concierge službu a Transaction Fees (20 %; 15 % iba pri päťdňovom alpskom pobyte v Aprice) bez akýchkoľvek doplatkov pri dverách.",
+    "s6_steps": [
+      "Vyberte v Oficiálnej Pokladni na tejto stránke podnik (Voya Rooftop Milano (85 m, Viale Achille Papa 30) alebo alternatívu) a požadovaný balíček.",
+      "Zadajte presný počet hostí a do poznámky pripíšte prípadné alergie alebo spoločné meno stola.",
+      "Dokončite zabezpečenú platbu kartou (alebo 3 splátky cez Klarna / Scalapay) vo zvolenej mene.",
+      "Okamžite dostanete e-mailom osobný QR kód a priamu podporu na WhatsApp (+39 351 912 7047) až do vstupu."
+    ],
+    "h3_s6_2": "Doprava po Miláne počas silvestrovskej noci: nočné metro ATM, taxi a NCC",
+    "s6_p2": "Medzi 23:00 a 03:30 je dopyt po taxíkoch v centre Milána maximálny, preto podniky pri staniciach metra (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) v blízkosti Voya Rooftop Milano (85 m, Viale Achille Papa 30) prinášajú obrovskú praktickú výhodu. Mestská sieť ATM predlžuje na Silvestra prevádzku liniek M1, M2, M3, M4 (priamo z letiska Linate na San Babila) a M5 (CityLife Portello, Cenisio, Monumentale, Domodossola a Garibaldi), doplnenú nočnými autobusmi až do rána 1. januára.",
+    "s6_bullets": [
+      "Hlavné stanice metra pre tohto sprievodcu: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — všetky pár minút chôdze od vchodu.",
+      "Ak si objednávate vozidlo NCC na návrat medzi 03:30 a 05:00, dohodnite si čas a presné miesto vyzdvihnutia už popoludní.",
+      "Pre príchod vlastným autom sú k dispozícii nonstop kryté garáže v Porta Nuova, Cadorna/Sempione a CityLife Portello.",
+      "Pre zmeny mien a otázky k trase sme denne k dispozícii na WhatsApp +39 351 912 7047 a concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktická Tabuľka: Adresy, Stanice Metra, Časy Príchodu a Oblečenie",
+    "logisticsHeaders": [
+      "Podnik",
+      "Adresa a stanica metra",
+      "Odporúčaný príchod",
+      "Predpísané oblečenie"
+    ],
+    "s6_p3": "Zdieľajte praktickú tabuľku vyššie v skupinovom chate vašej partie, aby mal každý presnú adresu, najbližšiu stanicu metra a odporúčaný čas príchodu pre Večery pre turistov (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Náš tím je vám k dispozícii na oficiálnych kontaktoch nižšie. Pred odchodom z hotela do Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) skontrolujte, či má každý člen partie v telefóne uloženú presnú adresu vchodu, nabitú batériu pre QR kód a elegantnú, no pohodlnú obuv vhodnú na večeru aj tanec v CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Aký je najspoľahlivejší spôsob rezervácie pre Večery pre turistov (Miláno, Voya Rooftop, Just Me, Philipp's, Pineta) bez komplikácií pri vstupe?",
+    "faq1_a": "Porovnajte Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) a Philipp's Milano (Via Daniele Manin 21) v oficiálnej tabuľke prvej kapitoly a rezervujte priamo v Oficiálnej Pokladni na tejto stránke s okamžitým doručením osobného QR kódu.",
+    "faq2_q": "Musia hostia slávnostnej večere pred polnocou opustiť podnik a znovu čakať v rade?",
+    "faq2_a": "Nie. V Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) aj Philipp's Milano (Via Daniele Manin 21) zostávajú všetci hostia večere a rautu vo vykurovanom interiéri na polnočný prípitok o 00:00 aj celú klubovú noc do 05:00.",
+    "faq3_q": "Pripravuje kuchyňa bezlepkové, vegetariánske alebo alergické menu na 31. decembra?",
+    "faq3_a": "Áno. Uveďte alergie alebo diétu v poznámke pri platbe (alebo na WhatsApp +39 351 912 7047) do 29. decembra, aby kuchyňa servírovala upravené chody súčasne s vaším stolom.",
+    "faq4_q": "Je možné 31. decembra zaplatiť v hotovosti priamo pri vstupe namiesto online rezervácie kartou?",
+    "faq4_a": "Silvestrovské miesta sa potvrdzujú výhradne kartou online (Visa, Mastercard, Amex, Apple Pay, Google Pay alebo 3 splátky Klarna / Scalapay do 2.500 EUR); konečná suma zahŕňa Concierge službu a Transaction Fees (20 %).",
+    "faq5_q": "Stačí pri bezpečnostnej kontrole fotografia pasu na displeji telefónu?",
+    "faq5_a": "Nie. Talianske predpisy vyžadujú platný fyzický originál pasu, občianskeho alebo vodičského preukazu, najmä v sálach s vekovou hranicou 18–29 rokov.",
+    "faq6_q": "Ako sa po 03:00 najľahšie vrátime do hotela z Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Využite najbližšie stanice metra (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) počas predĺženej nočnej prevádzky ATM, oficiálne stanovištia taxi po 03:30 alebo vopred objednaný voz NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. poschodie vo výške 85 metrov · 6-chodové morské menu, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramatická 6-chodová morská večera na 20. poschodí (85 m) · Detské menu (0-11 rokov)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Rezervovať · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Po-Ne 7/7 · Aperitivo, Servírovaná gala večera & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Servírovaná 5-chodová galavečera so živým vystúpením (19:30-05:30) · Klubový vstup od 23:30 s nápojom",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Rezervovať · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Št-So Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Servírovaná 5-chodová galavečera so živým vystúpením (20:30-05:00) · Vstup na prípitok o 23:15 a párty",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Rezervovať · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Talianska spievaná večera + 2 sály + 31.12 (neobmedzené víno počas večere)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. decembra 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. decembra 2026 · Servírovaná 5-chodová galavečera so živým vystúpením (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Rezervovať · Voya (25. decembra 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Vyhrievaná terasa Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Rodiny a deti",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Servírovaná gala večera & Detské menu",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Výber balíka podľa profilu skupiny a času príchodu (Večery pre Turistov)",
-    "thT2": [
-      "Profil hostí a priorita",
-      "Odporúčaný podnik v Miláne a balík",
-      "Cenník a spolu kartou (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Po-Ne 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. januára 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. januára 2027 · DJ Nazar Radchuk · Servírovaná 5-chodová galavečera so živým vystúpením",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 jazykov",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Rezervovať · Just Me (13. januára 2027)"
       }
     ],
-    "h2_s2": "Menu, fľašový kredit a harmonogram noci: Večery pre Turistov",
-    "h3_s2_1": "Chody gala večere, víno v cene a polnočný prípitok v Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Miláno, Taliansko): 1) Voya Rooftop 20. poschodie vo výške 85 metrov (85 m · 6-chodové morské menu · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Po-Ne 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Št-So 30 EUR / VIP Privé stôl 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Talianska spievaná večera · 2 sály · 160/40 EUR) · Služba Concierge a transakčné poplatky (20%).",
-    "h3_s2_2": "Rytmus večera od príchodu na večeru o 20:00 až do 05:00 ráno",
-    "s2_p2": "Čas príchodu určuje pohodlie pre cestovatelia v Taliansku hľadajúci autentické milánske večery cez sviatky aj po celý rok. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Taliansko -> Miláno): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Služba Concierge a transakčné poplatky (20%)). Hostia večere prichádzajú medzi 19:45 a 20:30 s rýchlou šatňou, kým klubové vstupy a VIP stoly prichádzajú medzi 23:15 a 23:45 na prípitok vnútri sály.",
-    "h3_s2_3": "Dôležité organizačné body (Večery pre Turistov)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Miláno & Silvester 2027: 1) Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Po-Ne 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Št-So 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Talianska spievaná večera · 2 sály · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Služba Concierge a transakčné poplatky (20%) · Klarna / Scalapay 3x).",
-      "Po-Ne 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. poschodie vo výške 85 metrov; Št-So @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Talianska spievaná večera · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Taliansko -> Miláno): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Služba Concierge a transakčné poplatky (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Atmosféra, výber hostí a celoročná úroveň: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Prečo tím fungujúci 52 týždňov v roku zaručuje bezchybný Silvester",
-    "s3_p1": "Podniky s vlastnou kuchyňou, zvukom a VIP servisom po celý rok zvládajú 31. decembra 2026 bez zaváhania. Aperitivo (19:30-21:00) -> Talianska spievaná večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé stôl (23:30-05:00). Akustika, svetlá a bezpečnosť v Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta držia špičkový milánsky štandard.",
-    "h3_s3_2": "Rozmiestnenie stolov, veková rovnováha a akustický komfort (cestovatelia v Taliansku hľadajúci autentické milánske večery cez sviatky aj po celý rok)",
-    "s3_p2": "Správna spoločnosť je rovnako dôležitá ako menu. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servírovaná gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé stôl 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Vyhrievaná terasa: Servírovaná gala večera 120 -> 144 EUR, Klubový vstup 23:30 35-50 -> 42-60 EUR, VIP Privé stôl 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: dospelí 75 -> 90 EUR, deti do 12 rokov 40 -> 48 EUR · Detské menu: Pizza, Pasta, Cotoletta). Vďaka vyvýšeným lóžam Super Privé, galérii a panoramatickým stolom ponúkajú Voya, Just Me, Philipp's & Pineta a 55 Milano, Bobino & Carlsberg ØL príjemnú konverzáciu pri jedle a silnú klubovú energiu po polnoci.",
-    "h3_s3_3": "Stratégia VIP stolov a fliaš Magnum (Večery pre Turistov)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Talianska spievaná večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé stôl (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servírovaná gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé stôl 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Vyhrievaná terasa: Servírovaná gala večera 120 -> 144 EUR, Klubový vstup 23:30 35-50 -> 42-60 EUR, VIP Privé stôl 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: dospelí 75 -> 90 EUR, deti do 12 rokov 40 -> 48 EUR · Detské menu: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Priame porovnanie v Miláne: Voya, Just Me, Philipp's & Pineta vs. 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Panoráma vo výške 85 metrov, Couture Dinner Show alebo ikonický klub v parku",
-    "s4_p1": "Porovnanie Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta a 55 Milano, Bobino & Carlsberg ØL v priebehu chvíle ukáže ideálnu hudbu, dress code aj rozpočet pre vašu partiu. Voya Rooftop Milano · 20. poschodie vo výške 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-chodové morské menu · Servírovaná gala večera 300 -> 360 EUR, deti do 11 rokov 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servírovaná gala večera 300 -> 360 EUR, Klubový vstup 23:30 80 -> 96 EUR, VIP Privé stôl 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Skupiny priateľov, páry, rodiny a zahraniční cestovatelia",
-    "s4_p2": "Jasné ceny a plán sál uzatvárajú výber pre Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 hostia) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubový vstup 23:30 70 -> 84 EUR, VIP Privé stôl Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servírovaná gala večera + neobmedzené víno počas večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sály Klubový vstup 23:30 40 -> 48 EUR, VIP Privé stôl 350-1.500 EUR). Odporúčame jedného zástupcu stola na spoločnú platbu kartou alebo koordináciu cez WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rýchle pravidlá výberu (Večery pre Turistov)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Po-Ne 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Talianska spievaná večera & 2 sály).",
-      "Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje)."
-    ],
-    "s5_p1": "Kontrola pri vstupe na Večery pre Turistov v Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) vyžaduje Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Dress code Smart Elegant, tmavé sako alebo večerné šaty podľa klubu; športové tenisky, tepláky a roztrhané džínsy znamenajú odmietnutie aj so zaplateným QR kódom. Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje); strážená vnútorná šatňa preberá kabáty ihneď po načítaní QR kódu.",
-    "s5_p2": "Dodržanie časového okna chráni cestovatelia v Taliansku hľadajúci autentické milánske večery cez sviatky aj po celý rok pred polnočným náporom pri Parco Sempione, Porta Nuova a CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Ak sa sektor vypredá, náš nezávislý concierge Super Partes to férovo oznámi a odporučí len skutočne voľné vhodné stoly.",
-    "s6_p1": "Každá večera, klubový vstup aj VIP stôl v tomto sprievodcovi (Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov) sa rezervuje výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s prehľadne uvedenými Služba Concierge a transakčné poplatky (20%) pred platbou (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) a okamžitým potvrdením.",
-    "s6_p2": "Cesta do Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) a 55 Milano, Bobino & Carlsberg ØL je jednoduchá cez M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Využite licencované biele taxi, súkromného vodiča NCC Mercedes triedy V alebo nočné metro ATM M1-M5 a linky NM1-NM4 mimo kamier ZTL. Pri prílete na Malpensu MXP, Linate M4 alebo Bergamo BGY objednajte súkromného vodiča cez WhatsApp +39 351 912 7047.",
-    "faq1_q": "Ako fungujú ceny a online rezervácia kartou (20%) pre Večery pre Turistov?",
-    "faq1_a": "365 · Miláno & Silvester 2027: 1) Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Po-Ne 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Št-So 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Talianska spievaná večera · 2 sály · Via Messina 38). Každá večera, klubový vstup aj VIP stôl v tomto sprievodcovi (Najlepšie Večery, Dinner Show a Rooftopy v Miláne pre Turistov) sa rezervuje výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s prehľadne uvedenými Služba Concierge a transakčné poplatky (20%) pred platbou (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) a okamžitým potvrdením.",
-    "faq2_q": "Ktoré otvorené podniky v Miláne sú najlepšie pre Večery pre Turistov dňa 31. decembra 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Po-Ne 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Talianska spievaná večera & 2 sály). Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený.",
-    "faq3_q": "Aký dress code, doklad totožnosti a doprava platia v Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tmavý oblek alebo elegantné večerné šaty"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Spoločenské oblečenie alebo štýl 20. rokov Veľký Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Strihaný oblek alebo večerná róba"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Upravená večerná elegancia (červeno-čierne prvky, 18-29 rokov)"
+      ]
+    ]
   },
   "sl": {
-    "title": "Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste",
-    "disp": "Večeri za Turiste",
-    "exc": "Večeri za Turiste v Milanu (Silvestrovanje 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "uradni koledar mednarodnih klubskih večerov, rooftopov in dinner showov v Milanu",
-    "h2_s1": "Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste: Uradne cene, dejanska razpoložljivost in neposredna rezervacija s kartico",
-    "h3_s1_intro": "Zakaj popotniki v Italiji, ki iščejo pristne milanske večere med prazniki in vse leto rezervirajo Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta pred decembrsko razprodajo mest",
-    "lead_pre": "Načrtovanje dogodka Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste z dodeljeno mizo, preverjenimi cenami in mirnim vstopom se začne na",
-    "lead_post": "kjer se Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) in 55 Milano, Bobino & Carlsberg ØL potrdita izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay). 365 · Milano & Silvestrovanje 2027: 1) Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sob 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pojoča večerja · 2 dvorani · Via Messina 38). Vsako naročilo takoj ustvari osebno QR kodo in razporeditev mize prek concierge ekipe.",
-    "deep_p2": "365 + Silvestrovanje 2027 (Milano, Italija): 365 · Milano & Silvestrovanje 2027: 1) Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sob 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pojoča večerja · 2 dvorani · Via Messina 38). V lokalu Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) zasnova dvorane povezuje slavnostno večerjo in polnočno plesišče pod eno streho, zato popotniki v Italiji, ki iščejo pristne milanske večere med prazniki in vse leto ostanejo na toplem med sladico in odštevanjem ob 00:00. 1) Voya Rooftop Milano · 20. nadstropje na višini 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-hodni morski meni · Postrežena gala večerja 300 -> 360 EUR, otroci do 11 let 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Postrežena gala večerja 300 -> 360 EUR, Klubski vstop ob 23:30 80 -> 96 EUR, VIP Privé miza 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubski vstop ob 23:30 70 -> 84 EUR, VIP Privé miza Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Postrežena gala večerja + neomejeno vino med večerjo 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 dvorani Klubski vstop ob 23:30 40 -> 48 EUR, VIP Privé miza 350-1.500 EUR).",
-    "deep_p3": "Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt. Gostje, ki primerjajo Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste, izbirajo le med dejansko odprtimi lokacijami: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pojoča večerja & 2 dvorani). Vsi spletni zneski vnaprej vključujejo Storitev Concierge in transakcijski stroški (20%).",
-    "h3_s1_t1": "Uradna tabela cen in paketov: Večeri za Turiste",
-    "thT1Formula": "Večerni format, dnevi in prazniki",
+    "title": "Večeri za obiskovalce Milano 2027: Voya & Just Me",
+    "disp": "Večeri za obiskovalce",
+    "exc": "Večeri za obiskovalce Milano 2027: Voya & Just Me: realna primerjava, jedilniki, starost gostov, nočni metro in rezervacija s kartico (20 %) na nightlifemilan.com.",
+    "primaryAnc": "uradna rezervacija Večeri za obiskovalce na nightlifemilan.com",
+    "h2_s1": "Večeri za obiskovalce Milano 2027: Voya & Just Me: Realna Primerjava, Prosta Mesta in Uradni Cenik",
+    "h3_s1_intro": "Kako pravilno izbrati za Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) brez čakanja na mrazu",
+    "lead_pre": "Načrtovanje noči 31. decembra okoli teme Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) temelji na preverjenih podatkih o kuhinji, akustiki dvorane in obiskovalcih prek",
+    "lead_post": "kjer so na enem mestu zbrani Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) in Philipp's Milano (Via Daniele Manin 21) skupaj z izbranimi alternativami, kot je Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). V okviru Večeri za obiskovalce prostori CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) združujejo slavnostno večerjo in polnočno zabavo pod eno ogrevano streho. Vsako mesto se potrdi izključno z varnim kartičnim plačilom na nightlifemilan.com ali prek uradne povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ali 3 brezobrestni obroki prek Klarna in Scalapay do 2.500 EUR) s takojšnjo izdajo osebne kode QR.",
+    "deep_p2": "Stanje v Milanu na dan 17. decembra 2026: za silvestrski večer sta TOM. The Ordinary Market in Radio Rooftop v celoti razprodana, poletno prizorišče Aria Club v San Siru pa ostaja zaprto vso zimo do pomladi. Gostje, ki iščejo Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), imajo nasprotno na voljo potrjena mesta v ogrevanih dvoranah CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) z neposrednim prehodom od večerje na plesišče.",
+    "h3_s1_t1": "Uradna Preglednica Paketov in Cen za 31. December (Večeri za obiskovalce)",
+    "thT1Formula": "Potrjen paket in urnik",
+    "h3_s1_t2": "Kako brati preglednico in rezervirati neposredno v Uradni Blagajni spodaj",
+    "deep_p3": "Edina primerjalna preglednica zgoraj združuje za Večeri za obiskovalce točne naslove, ure, uradne cene v Voya Rooftop Milano (85 m, Viale Achille Papa 30) in končni kartični znesek, ki pregledno vključuje storitev Concierge in Transaction Fees (20 %; 15 % samo pri petdnevnem alpskem paketu v Aprici). S klikom na Rezerviraj na spletu v izbrani vrstici se pomaknete neposredno v Uradno Blagajno spodaj brez skritih doplačil pri vratih.",
+    "h2_s2": "Kako Poteka Večer v Praksi: Kuhinja, Nastopi v Živo in Glasba do 05:00",
+    "h3_s2_1": "Stalna lastna kuhinja, prehranske alergije in postrežba vina pri mizi",
+    "s2_p1": "Pri izbiri za Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) stalna lastna kuhinja v Voya Rooftop Milano (85 m, Viale Achille Papa 30) in Just Me Milano (Torre Branca, Viale Luigi Camoens 2) zagotavlja umirjeno postrežbo predjedi, toplih italijanskih prvih hodov, glavne jedi in slaščičarske sladice pred 23:45. Prehranske zahteve — vegetarijanski meni, brezglutenske jedi za celiakijo, brez laktoze ali alergije na morske sadeže — zadošča vpisati v opombe naročila do 29. decembra. Z gastronomskega in akustičnega vidika izbrana prizorišča za Večeri za obiskovalce, kot sta Voya Rooftop Milano (85 m, Viale Achille Papa 30) in Just Me Milano (Torre Branca, Viale Luigi Camoens 2), združujejo pristno milansko praznično tradicijo — obrtniški panettone na mizi, toplo novoletno lečo za srečo po eni uri zjutraj ter kozarce Franciacorte ali šampanjca — z uravnoteženo glasnostjo med večerjo za prijeten pogovor pred polnim odprtjem plesišča.",
+    "h3_s2_2": "Od živega programa med večerjo do polnočne zdravice pod isto toplo streho",
+    "s2_p2": "Druga velika prednost rezervacije v Voya Rooftop Milano (85 m, Viale Achille Papa 30) ali Philipp's Milano (Via Daniele Manin 21) za Večeri za obiskovalce je bivanje vso noč pod isto ogrevano streho. Medtem ko gostje običajnih restavracij ob 23:40 v hladni megli iščejo prost taksi, tukaj nastopi v živo stopnjujejo vzdušje med hodi, dosežejo vrhunec ob polnočnem odštevanju ob 00:00 s kozarcem v roki in se nadaljujejo z DJ programom do 05:00 zjutraj brez ponovne vrste pri garderobi.",
+    "h3_s2_3": "Pet praktičnih nasvetov za sproščeno večerjo in vstop v novo leto",
+    "s2_bullets": [
+      "Na slavnostno večerjo v Voya Rooftop Milano (85 m, Viale Achille Papa 30) pridite med 19:45 in 20:30 za mirno oddajo plaščev in toplo predjed.",
+      "Prehranske alergije, vegetarijanski meni ali skupno ime družbe vpišite v opombe pri plačilu ali na WhatsApp +39 351 912 7047.",
+      "Z vstopnico za polnočno zdravico ob 23:15 ali klubski vstop ob 23:30 v Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ali Philipp's Milano (Via Daniele Manin 21) vstopite vsaj dvajset minut pred polnočjo.",
+      "Na telefonu imejte pripravljeno osebno kodo QR skupaj s fizičnim izvirnikom potnega lista ali osebne izkaznice.",
+      "Če prijatelji plačajo z ločenimi karticami, a želijo pri večerji sedeti skupaj, vpišite v opombe isto ime skupine."
+    ],
+    "h2_s3": "Dejanska Starost Občinstva, Tloris Dvorane ter Razlika med Večerjo in VIP Separejem",
+    "h3_s3_1": "Kdo dejansko obiskuje posamezne dvorane: starostne skupine in vzdušje",
+    "s3_p1": "Pogosta napaka za novo leto je rezervacija zgolj na podlagi plakata brez poznavanja dejanske starosti pri sosednjih mizah. Pri Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) je starostni profil (21-55) okoli Voya Rooftop Milano (85 m, Viale Achille Papa 30) na vhodu jasno varovan: Pineta na Via Messina 38 sprejema izključno goste, stare 18–29 let, Just Me pod stolpom Torre Branca in Philipp’s pri Porta Nuova združujeta urejeno občinstvo 28–48 let, 20. nadstropje Voya Rooftop privablja pare, mednarodne goste in študentske družbe, Carlsberg ØL pa odlično ustreza družinam z otroki.",
+    "h3_s3_2": "Kako delujejo VIP mize po polnoči in 100 % dobropis za steklenice",
+    "s3_p2": "Družbe, ki želijo zasebni prostor vse do jutra v Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ali Philipp's Milano (Via Daniele Manin 21), izberejo kombinirani paket večerje s separejem ali ločeno VIP mizo od 23:30 dalje. Medtem ko se del miz, namenjenih samo večerji, okoli 23:45 preuredi za osrednje plesišče, rezervirani VIP separe ostane vaš do 05:00 in pretvori 100 % minimalne porabe v steklenice šampanjca in žganih pijač z uradnega cenika z lastnim natakarjem in prednostnim vstopom.",
+    "h3_s3_3": "Izbira pravega območja mize na tlorisu dvorane",
+    "s3_bullets": [
+      "Miza za streženo slavnostno večerjo: odlična za pare in manjše družbe s poudarkom na kulinariki 20:00–23:45 in prostem plesu po njej.",
+      "Kombinirani paket večerja + VIP separe vso noč: ohrani vaše zasebno sedišče od predjedi do petih zjutraj.",
+      "Privé ob plesišču ali panoramski balkon: uravnotežena kombinacija glasbene energije, udobnih zof in postrežbe steklenic.",
+      "Super Privé ob odru ali DJ pultu: dvignjen razgled, zasebnost pred gnečo in najvišja prednost pri postrežbi.",
+      "Posamezno mesto Single Pass pri skupni mizi: ustvarjeno za posameznike, pare ali trojice v isti starostni skupini."
+    ],
+    "h2_s4": "Kako Izbrati Glede na Vašo Družbo in Drugi Praznični Datumi v Milanu",
+    "h3_s4_1": "Pari, mešane družbe prijateljev, posamezniki ali družine z otroki",
+    "s4_p1": "Vsaka družba doživlja Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) z drugačnimi prednostmi. Par, ki ceni miren pogovor ob večerji, bo izbral panoramski razgled ali zgodovinske salone Voya Rooftop Milano (85 m, Viale Achille Papa 30); skupina osmih do dvanajstih prijateljev z različnimi glasbenimi okusi bo uživala v prostornih dvoranah ali dveh ločenih plesiščih, kot sta Philipp's Milano (Via Daniele Manin 21) in Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), posamezniki pa se z individualnimi mesti po starosti izognejo strošku celotnega separeja.",
+    "h3_s4_2": "Več kot le 31. december: božič 25. 12., pravoslavno novo leto 13. 1. in zimski večeri",
+    "s4_p2": "Če v Milanu okoli Večeri za obiskovalce in Voya Rooftop Milano (85 m, Viale Achille Papa 30) preživite več prazničnih dni, preverjeni program pokriva ves teden: v četrtek, 25. decembra 2026, 20. nadstropje Voya Rooftop streže uradni božični meni 85 metrov nad CityLife, Just Me odpira vrata sedem večerov na teden pod Torre Branca, v sredo, 13. januarja 2027, pa gosti uradno Pravoslavno novo leto.",
+    "h3_s4_3": "Kratek vodnik za odločitev v dveh minutah",
+    "s4_bullets": [
+      "Želite 360-stopinjski razgled v 20. nadstropju (85 metrov) in šest-hodni morski meni: izberite Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Iščete živi nastop med večerjo in vrhunski klub do jutra: primerjajte Voya Rooftop Milano (85 m, Viale Achille Papa 30) in Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Celotna družba je stara 18–29 let in želite neomejeno vino ob večerji ter dve glasbeni dvorani: rezervirajte Pineta na Via Messina 38.",
+      "Potujete z otroki, mlajšimi od 12 let, in želite mirno večerjo za mizo v središču: izberite Carlsberg ØL pri Porta Nuova ali otroški meni Voya.",
+      "Še kolebate med dvema dvoranama: pošljite število oseb in povprečno starost na WhatsApp +39 351 912 7047 za nepristranski nasvet."
+    ],
+    "h2_s5": "Večerna Obleka za Moške in Ženske, Fizični Dokument ter Razprodani Klubi",
+    "h3_s5_1": "Kaj obleči (in čemu se izogniti) za gladek vstop na silvestrovo",
+    "s5_p1": "Na silvestrski večer urejena večerna obleka na vhodu v Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) in Philipp's Milano (Via Daniele Manin 21) varuje praznično vzdušje za vse goste. Za moške je zanesljiva izbira temna obleka ali suknjič s srajco in čistimi elegantnimi čevlji; trenirke, puloverji s kapuco, kape, športne torbice in tekaški copati so zavrnjeni. Za ženske so primerne večerne obleke, žametni ali svileni kompleti ter udobne pete ali elegantni gležnjarji z varovano notranjo garderobo.",
+    "h3_s5_2": "Obvezen fizični izvirnik potnega lista ali osebne izkaznice na vhodu",
+    "s5_p2": "V skladu z italijanskimi varnostnimi predpisi mora varnostna služba na vhodu v Voya Rooftop Milano (85 m, Viale Achille Papa 30) in dvorane starostne skupine 21-55 preveriti veljaven fizični izvirnik dokumenta (potni list, osebno izkaznico ali vozniško dovoljenje). Fotografije dokumentov na zaslonu telefona niso sprejete.",
+    "s5_bullets": [
+      "Vedno imejte s seboj fizični izvirnik potnega lista, osebne izkaznice ali vozniškega dovoljenja — slika na telefonu ne velja.",
+      "Stopite do vrste za rezervacije skupaj s svojo družbo in odprto kodo QR pri visoki svetlosti zaslona.",
+      "Pred prihodom pijte zmerno: italijanska zakonodaja zavezuje vodstvo, da zavrne vstop vidno vinjenim osebam.",
+      "Zimske plašče takoj po vstopu oddajte v varovano notranjo garderobo."
+    ],
+    "h3_s5_3": "Popolna preglednost glede razprodanih in pozimi zaprtih prizorišč",
+    "s5_p3": "Da ne izgubljate časa s starimi oglasi okoli Večeri za obiskovalce, odkrito navajamo, da sta za 31. december 2026 tako TOM. The Ordinary Market kot Radio Rooftop razprodana, poletni vrt Aria Club v San Siru pa je zaprt vso zimo. Rezervacija Voya Rooftop Milano (85 m, Viale Achille Papa 30) ali primerjanih možnosti v Uradni Blagajni tega vodnika zagotavlja zanesljiv vstop.",
+    "h2_s6": "Nočni Metro, Taksiji, Zasebni Voznik NCC in Koraki Kartične Rezervacije",
+    "h3_s6_1": "Kako deluje takojšnje plačilo s kartico in kaj vključuje končni znesek",
+    "s6_p1": "Na nightlifemilan.com ne uporabljamo gotovinskih akontacij na ulici niti nezanesljivih papirnatih seznamov: vaše mesto za Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) je takoj potrjeno prek spleta s plačilno kartico, Apple Pay, Google Pay ali v 3 brezobrestnih obrokih prek Klarna in Scalapay (do 2.500 EUR). Prikazani znesek pred plačilom pregledno vključuje uradno ceno lokala ter storitev Concierge in Transaction Fees (20 %; 15 % samo pri petdnevnem alpskem paketu v Aprici) brez dodatnih stroškov na vhodu.",
+    "s6_steps": [
+      "V Uradni Blagajni na tej strani izberite prizorišče (Voya Rooftop Milano (85 m, Viale Achille Papa 30) ali alternativo) in želeni paket.",
+      "Vnesite točno število gostov in v opombe dodajte morebitne alergije ali skupno ime mize.",
+      "Dokončajte varno plačilo s kartico (ali 3 obroke Klarna / Scalapay) v izbrani valuti.",
+      "Takoj po e-pošti prejmete osebno kodo QR in neposredno podporo na WhatsApp (+39 351 912 7047) do vstopa."
+    ],
+    "h3_s6_2": "Prevoz po Milanu na silvestrsko noč: nočni metro ATM, taksiji in kombiji NCC",
+    "s6_p2": "Med 23:00 in 03:30 je povpraševanje po taksijih v središču Milana izjemno veliko, zato prizorišča ob postajah metroja (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) blizu Voya Rooftop Milano (85 m, Viale Achille Papa 30) prinašajo veliko praktično prednost. Mestno omrežje ATM na silvestrovo podaljša nočno obratovanje linij M1, M2, M3, M4 (neposredno z letališča Linate do San Babila) in M5 (CityLife Portello, Cenisio, Monumentale, Domodossola in Garibaldi), podprto z nočnimi avtobusi do jutra 1. januarja.",
+    "s6_bullets": [
+      "Glavne postaje metroja za ta vodnik: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — vse le nekaj minut hoje od vhoda.",
+      "Če za povratek med 03:30 in 05:00 naročite kombi NCC ali zasebnega voznika, se o uri in vogalu ulice dogovorite že popoldne.",
+      "Za prihod z lastnim avtomobilom so 24 ur odprte garažne hiše v Porta Nuova, Cadorna/Sempione in CityLife Portello.",
+      "Za spremembe imen in vprašanja glede poti smo vsak dan dosegljivi na WhatsApp +39 351 912 7047 in concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Preglednica: Naslovi, Postaje Metroja, Ura Prihoda in Obleka",
+    "logisticsHeaders": [
+      "Prizorišče",
+      "Naslov in postaja metroja",
+      "Priporočen prihod",
+      "Pravila oblačenja"
+    ],
+    "s6_p3": "Delite zgornjo praktično preglednico v skupinski klepet vaše družbe, da bodo imeli vsi točen naslov, najbližjo postajo metroja in priporočeno uro prihoda za Večeri za obiskovalce (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Naša ekipa je dosegljiva na spodnjih uradnih kontaktih. Pred odhodom iz hotela proti Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) preverite, ali ima vsak član družbe na telefonu shranjen točen naslov vhoda, dovolj baterije za kodo QR ter elegantno, a udobno obutev za večerjo in ples v prostorih CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Kateri je najzanesljivejši način rezervacije za Večeri za obiskovalce (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) brez zapletov pri vratih?",
+    "faq1_a": "Primerjajte Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) in Philipp's Milano (Via Daniele Manin 21) v uradni preglednici prvega poglavja in rezervirajte neposredno v Uradni Blagajni na tej strani za takojšen prejem osebne kode QR.",
+    "faq2_q": "Ali morajo gostje slavnostne večerje pred polnočjo zapustiti dvorano in znova čakati v vrsti?",
+    "faq2_a": "Ne. V Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) in Philipp's Milano (Via Daniele Manin 21) vsi gostje večerje in bifeja ostanejo v toplem prostoru za polnočno zdravico ob 00:00 in vso klubsko zabavo do 05:00.",
+    "faq3_q": "Ali kuhinja pripravlja brezglutenske, vegetarijanske ali alergijske menije 31. decembra?",
+    "faq3_a": "Da. Alergije ali dieto vpišite v opombe pri plačilu (ali na WhatsApp +39 351 912 7047) do 29. decembra, da kuhinja prilagojene jedi postreže hkrati z vašo mizo.",
+    "faq4_q": "Ali lahko 31. decembra plačamo z gotovino na vhodu namesto spletne rezervacije s kartico?",
+    "faq4_a": "Novoletna mesta se potrdijo izključno s kartico na spletu (Visa, Mastercard, Amex, Apple Pay, Google Pay ali 3 obroki Klarna / Scalapay do 2.500 EUR); končni znesek vključuje storitev Concierge in Transaction Fees (20 %).",
+    "faq5_q": "Ali zadostuje fotografija potnega lista na zaslonu telefona pri varnostnem pregledu?",
+    "faq5_a": "Ne. Italijanski predpisi zahtevajo veljaven fizični izvirnik potnega lista, osebne izkaznice ali vozniškega dovoljenja, zlasti v dvoranah s starostno mejo 18–29 let.",
+    "faq6_q": "Kako se po 03:00 najlažje vrnemo v hotel iz Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Uporabite najbližje postaje metroja (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) med podaljšanim nočnim obratovanjem ATM, uradna postajališča za taksije po 03:30 ali vnaprej naročenega voznika NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. nadstropje na višini 85 metrov · 6-hodni morski meni, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska 6-hodna morska večerja v 20. nadstropju (85 m) · Otroški meni (0-11 let)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Rezerviraj · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Pon-Ned 7/7 · Aperitivo, Postrežena gala večerja & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Postrežena 5-hodna slavnostna večerja z nastopom v živo (19:30-05:30) · Klubski vstop od 23:30 s pijačo",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Rezerviraj · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Čet-Sob Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Postrežena 5-hodna slavnostna večerja z nastopom v živo (20:30-05:00) · Vstop za polnočni nazdrav ob 23:15 in zabava",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Rezerviraj · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Italijanska pojoča večerja + 2 dvorani + 31.12 (neomejeno vino med večerjo)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. december 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. december 2026 · Postrežena 5-hodna slavnostna večerja z nastopom v živo (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Rezerviraj · Voya (25. december 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Ogrevana terasa Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Družine in otroci",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Postrežena gala večerja & Otroški meni",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Izbira paketa glede na profil družbe in uro prihoda (Večeri za Turiste)",
-    "thT2": [
-      "Profil gostov in prioriteta",
-      "Priporočena lokacija v Milanu in paket",
-      "Cenik in skupaj s kartico (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Pon-Ned 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. januar 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. januar 2027 · DJ Nazar Radchuk · Postrežena 5-hodna slavnostna večerja z nastopom v živo",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 jezikov",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Rezerviraj · Just Me (13. januar 2027)"
       }
     ],
-    "h2_s2": "Meniji, dobroimetje za steklenice in časovnica noči: Večeri za Turiste",
-    "h3_s2_1": "Hodi gala večerje, vključeno vino in polnočni šampanjec v Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Italija): 1) Voya Rooftop 20. nadstropje na višini 85 metrov (85 m · 6-hodni morski meni · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Čet-Sob 30 EUR / VIP Privé miza 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Italijanska pojoča večerja · 2 dvorani · 160/40 EUR) · Storitev Concierge in transakcijski stroški (20%).",
-    "h3_s2_2": "Ritem večera od sprejema na večerjo ob 20:00 do 05:00 zjutraj",
-    "s2_p2": "Ura prihoda določa udobje za popotniki v Italiji, ki iščejo pristne milanske večere med prazniki in vse leto. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Storitev Concierge in transakcijski stroški (20%)). Gostje večerje vstopajo med 19:45 in 20:30 s hitro garderobo, klubske vstopnice in VIP mize pa prispejo med 23:15 in 23:45 za nazdravljanje v dvorani.",
-    "h3_s2_3": "Ključni organizacijski napotki (Večeri za Turiste)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Silvestrovanje 2027: 1) Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sob 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pojoča večerja · 2 dvorani · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Storitev Concierge in transakcijski stroški (20%) · Klarna / Scalapay 3x).",
-      "Pon-Ned 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. nadstropje na višini 85 metrov; Čet-Sob @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Italijanska pojoča večerja · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Storitev Concierge in transakcijski stroški (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Vzdušje, izbor gostov in celoletna kakovost: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Zakaj ekipa, ki deluje 52 tednov na leto, zagotavlja brezhibno silvestrovanje",
-    "s3_p1": "Lokali z lastno kuhinjo, ozvočenjem in VIP postrežbo skozi vse leto na 31. december 2026 delujejo brezhibno. Aperitivo (19:30-21:00) -> Italijanska pojoča večerja / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé miza (23:30-05:00). Akustika, osvetlitev in varnost v Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta sledijo najvišjemu milanskemu standardu.",
-    "h3_s3_2": "Postavitev miz, starostno ravnovesje in zvočno udobje (popotniki v Italiji, ki iščejo pristne milanske večere med prazniki in vse leto)",
-    "s3_p2": "Prava družba je prav tako pomembna kot meni. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Postrežena gala večerja 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé miza 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Ogrevana terasa: Postrežena gala večerja 120 -> 144 EUR, Klubski vstop ob 23:30 35-50 -> 42-60 EUR, VIP Privé miza 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, otroci pod 12 let 40 -> 48 EUR · Otroški meni: Pizza, Pasta, Cotoletta). Z dvignjenimi ložami Super Privé, galerijami in panoramskimi mizami Voya, Just Me, Philipp's & Pineta in 55 Milano, Bobino & Carlsberg ØL omogočata sproščen pogovor ob večerji in vrhunsko zabavo po polnoči.",
-    "h3_s3_3": "Strategija VIP miz in steklenic Magnum (Večeri za Turiste)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Italijanska pojoča večerja / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé miza (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Postrežena gala večerja 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé miza 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Ogrevana terasa: Postrežena gala večerja 120 -> 144 EUR, Klubski vstop ob 23:30 35-50 -> 42-60 EUR, VIP Privé miza 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, otroci pod 12 let 40 -> 48 EUR · Otroški meni: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Neposredna primerjava v Milanu: Voya, Just Me, Philipp's & Pineta proti 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Razgled na 85 metrih, Couture Dinner Show ali ikonični klub v parku",
-    "s4_p1": "Primerjava Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta in 55 Milano, Bobino & Carlsberg ØL v nekaj minutah razkrije idealno glasbo, dress code in proračun za vašo družbo. Voya Rooftop Milano · 20. nadstropje na višini 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-hodni morski meni · Postrežena gala večerja 300 -> 360 EUR, otroci do 11 let 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Postrežena gala večerja 300 -> 360 EUR, Klubski vstop ob 23:30 80 -> 96 EUR, VIP Privé miza 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Družbe prijateljev, pari, družine in mednarodni popotniki",
-    "s4_p2": "Pregledne cene in tloris dvoran zaključujejo odločitev za Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubski vstop ob 23:30 70 -> 84 EUR, VIP Privé miza Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Postrežena gala večerja + neomejeno vino med večerjo 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 dvorani Klubski vstop ob 23:30 40 -> 48 EUR, VIP Privé miza 350-1.500 EUR). Priporočamo enega predstavnika mize za skupno plačilo s kartico ali uskladitev na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Hitra pravila izbire (Večeri za Turiste)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pojoča večerja & 2 dvorani).",
-      "Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne)."
-    ],
-    "s5_p1": "Kontrola na vhodu za Večeri za Turiste v Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) zahteva Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Kodeks oblačenja Smart Elegant, temen suknjič ali večerna obleka glede na dvorano; športni copati, trenirke in strgane kavbojke pomenijo zavrnitev tudi s plačano QR kodo. Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne); varovana notranja garderoba prevzame plašče takoj po skeniranju QR kode.",
-    "s5_p2": "Prihod v navedenem terminu obvaruje popotniki v Italiji, ki iščejo pristne milanske večere med prazniki in vse leto pred polnočno gnečo okoli Parco Sempione, Porta Nuova in CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Če je sektor razprodan, naš neodvisni Super Partes concierge to pošteno sporoči in predlaga le dejansko proste ustrezne mize.",
-    "s6_p1": "Vsaka večerja, klubska vstopnica in VIP miza v tem vodniku (Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste) se rezervira izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay), z jasno prikazano Storitev Concierge in transakcijski stroški (20%) pred plačilom (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) in takojšnjo potrditvijo.",
-    "s6_p2": "Dostop do Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) in 55 Milano, Bobino & Carlsberg ØL je preprost prek M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Uporabite uradne bele taksije, zasebnega voznika NCC Mercedes razreda V ali nočni metro ATM M1-M5 in avtobuse NM1-NM4 zunaj območij kamer ZTL. Ob prihodu na letališča Malpensa MXP, Linate M4 ali Bergamo BGY naročite zasebnega voznika na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako delujejo cene in spletna rezervacija s kartico (20%) za Večeri za Turiste?",
-    "faq1_a": "365 · Milano & Silvestrovanje 2027: 1) Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sob 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pojoča večerja · 2 dvorani · Via Messina 38). Vsaka večerja, klubska vstopnica in VIP miza v tem vodniku (Najboljši Večeri, Dinner Show in Rooftopi v Milanu za Turiste) se rezervira izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay), z jasno prikazano Storitev Concierge in transakcijski stroški (20%) pred plačilom (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) in takojšnjo potrditvijo.",
-    "faq2_q": "Katere odprte lokacije v Milanu so najboljše za Večeri za Turiste na 31. december 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pojoča večerja & 2 dvorani). Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt.",
-    "faq3_q": "Kakšen kodeks oblačenja, osebni dokument in prevoz veljajo za Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Temna obleka ali elegantna večerna toaleta"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Večerna eleganca ali slog dvajsetih Veliki Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojena obleka ali večerna obleka visoke mode"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Urejena večerna eleganca (rdeče-črni poudarki, 18-29 let)"
+      ]
+    ]
   },
   "sv": {
-    "title": "Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister",
-    "disp": "Kvällar för Turister",
-    "exc": "Kvällar för Turister i Milano (Nyår 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kortbokning online (20%) på nightlifemilan.com.",
-    "primaryAnc": "officiell guide till internationella klubbkvällar, takbarer och dinner shows i Milano",
-    "h2_s1": "Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister: Officiella Priser, Verklig Tillgång & Direkt Kortbokning",
-    "h3_s1_intro": "Varför resenärer i Italien som söker äkta milanesiska utekvällar både under helgerna och året runt säkrar Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta innan decemberplatserna tar slut",
-    "lead_pre": "Planeringen av Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister med fast bord, verifierade priser och smidig entré börjar på",
-    "lead_post": "där Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) och 55 Milano, Bobino & Carlsberg ØL bekräftas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay). 365 · Milano & Nyår 2027: 1) Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mån-Sön 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lör 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sångmiddag · 2 salar · Via Messina 38). Varje beställning skapar direkt en personlig QR-kod och bordsplacering via concierge.",
-    "deep_p2": "365 + Nyår 2027 (Milano, Italien): 365 · Milano & Nyår 2027: 1) Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mån-Sön 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lör 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sångmiddag · 2 salar · Via Messina 38). Hos Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) förenar arkitekturen galamiddag och midnattsdansgolv under samma tak, så att resenärer i Italien som söker äkta milanesiska utekvällar både under helgerna och året runt stannar i värmen mellan desserten och tolvslaget kl. 00:00. 1) Voya Rooftop Milano · 20:e våningen på 85 meters höjd (Viale Achille Papa 30, M5 Portello / CityLife: 6-rätters skaldjursmeny · Serverad Galamiddag 300 -> 360 EUR, barn upp till 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serverad Galamiddag 300 -> 360 EUR, Klubbentré kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gäster) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbentré kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serverad Galamiddag + obegränsat vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salar Klubbentré kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR).",
-    "deep_p3": "Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt. Gäster som jämför Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister väljer enbart bland faktiskt öppna adresser: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mån-Sön 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sångmiddag & 2 salar). Alla onlinetotaler inkluderar Conciergeservice & transaktionsavgift (20%) öppet i förväg.",
-    "h3_s1_t1": "Officiell Pris- och Paketöversikt: Kvällar för Turister",
-    "thT1Formula": "Kvällsformat, Veckodagar & Helger",
+    "title": "Kvällar för besökare Milano 2027: Voya & Just Me",
+    "disp": "Kvällar för besökare",
+    "exc": "Kvällar för besökare Milano 2027: Voya & Just Me: ärlig jämförelse, menyer, åldersgrupper, nattmetro och direkt kortbokning (20 %) på nightlifemilan.com.",
+    "primaryAnc": "officiell bokning för Kvällar för besökare på nightlifemilan.com",
+    "h2_s1": "Kvällar för besökare Milano 2027: Voya & Just Me: Ärlig Jämförelse, Tillgänglighet och Officiell Pristabell",
+    "h3_s1_intro": "Hur du väljer rätt för Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) utan köer i vinterkylan",
+    "lead_pre": "Planeringen av nyårsafton den 31 december kring Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) bygger på verifierade fakta om kök, akustik och publik genom",
+    "lead_post": "där Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) och Philipp's Milano (Via Daniele Manin 21) jämförs i realtid tillsammans med utvalda alternativ som Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Inom ramen för Kvällar för besökare förenar lokalerna CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) galamiddag och midnattsklubb under ett och samma uppvärmda tak. Varje plats bekräftas uteslutande med säker kortbetalning på nightlifemilan.com eller via officiell betalningslänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 räntefria delbetalningar via Klarna och Scalapay upp till 2.500 EUR) med omedelbar personlig QR-voucher.",
+    "deep_p2": "Lägesrapport i Milano den 17 december 2026: inför nyårsafton är både TOM. The Ordinary Market och Radio Rooftop helt slutsålda, medan sommararenan Aria Club i San Siro håller vinterstängt fram till våren. Gäster som söker Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) har däremot bekräftade platser i uppvärmda salonger vid CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) med sömlös övergång från middagsbord till dansgolv.",
+    "h3_s1_t1": "Officiell Paket- och Pristabell för 31 December (Kvällar för besökare)",
+    "thT1Formula": "Bekräftat paket & tider",
+    "h3_s1_t2": "Så läser du tabellen och bokar direkt i den Officiella Kassan nedan",
+    "deep_p3": "Den enda jämförelsetabellen ovan samlar för Kvällar för besökare gatuadresser, tider, officiella priser hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) samt slutbeloppet med kort som öppet inkluderar Concierge-service och Transaction Fees (20 %; 15 % enbart på femdagarspaketet i Aprica). Genom att klicka på Boka online på önskad rad rullar sidan direkt ner till den Officiella Kassan utan dolda avgifter i dörren.",
+    "h2_s2": "Så Förlöper Kvällen i Praktiken: Kök, Liveshow och Musik till 05:00",
+    "h3_s2_1": "Permanent eget kök, matallergier och vinservering vid bordet",
+    "s2_p1": "När du utvärderar Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) garanterar ett permanent eget kök hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) och Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ett lugnt serveringstempo mellan förrätter, varma italienska mellanrätter, huvudrätt och hantverksdessert före kl. 23:45. Kostönskemål — vegetarisk meny, glutenfritt för celiaki, laktosfritt eller skaldjursallergi — räcker att ange i ordernoteringen senast den 29 december. Ur ett gastronomiskt och akustiskt perspektiv förenar de utvalda adresserna för Kvällar för besökare som Voya Rooftop Milano (85 m, Viale Achille Papa 30) och Just Me Milano (Torre Branca, Viale Luigi Camoens 2) äkta milanesisk nyårstradition — hantverksbakad panettone vid bordet, varma lyckolinser efter kl. 01:00 samt Franciacorta eller champagne — med en välbalanserad ljudnivå under middagen så att samtalet flyter naturligt innan dansgolvet öppnar för fullt.",
+    "h3_s2_2": "Från livemusik under middagen till tolvslagets skål under samma varma tak",
+    "s2_p2": "Den andra stora fördelen hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) och Philipp's Milano (Via Daniele Manin 21) för Kvällar för besökare är att tillbringa hela natten under samma uppvärmda tak. Medan gäster på vanliga restauranger står ute i den kalla dimman kl. 23:40 och letar efter ledig taxi, bygger liveartisterna här upp stämningen mellan rätterna, leder nedräkningen kl. 00:00 med glaset i hand och lämnar över till DJ fram till kl. 05:00 utan ny garderobskö.",
+    "h3_s2_3": "Fem praktiska råd för en avslappnad galamiddag och midnatt",
+    "s2_bullets": [
+      "Anländ till galamiddagen mellan kl. 19:45 och 20:30 hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) för lugn garderobsinlämning och varm förrätt.",
+      "Skriv matallergier, vegetarisk meny eller sällskapets gemensamma gruppnamn i betalningsnoteringen eller på WhatsApp +39 351 912 7047.",
+      "Med biljett för skål kl. 23:15 eller klubbentré kl. 23:30 hos Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eller Philipp's Milano (Via Daniele Manin 21), gå in minst tjugo minuter före tolvslaget.",
+      "Ha din personliga QR-kod redo i mobilen tillsammans med fysiskt originalpass eller ID-kort.",
+      "Om vänner betalar med separata kort men vill sitta vid samma middagsbord anger ni samma gruppnamn i noteringen."
+    ],
+    "h2_s3": "Publikens Verkliga Ålder, Bordsplan samt Skillnaden mellan Middag och VIP-Bord",
+    "h3_s3_1": "Vilka som faktiskt besöker varje lokal: åldersgränser och stämning",
+    "s3_p1": "Ett vanligt misstag på nyår är att boka enbart efter en affisch utan att känna till medelåldern vid grannborden. Kring Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) hålls åldersprofilen (21-55) vid Voya Rooftop Milano (85 m, Viale Achille Papa 30) tydlig i entrén: Pineta på Via Messina 38 tar enbart emot gäster 18–29 år, Just Me under Torre Branca och Philipp’s vid Porta Nuova samlar en välklädd publik på 28–48 år, 20:e våningen på Voya Rooftop lockar par, internationella gäster och studentgrupper, medan Carlsberg ØL passar utmärkt för barnfamiljer.",
+    "h3_s3_2": "Hur VIP-bord efter midnatt och 100 % dryckeskredit fungerar",
+    "s3_p2": "Sällskap som vill behålla en egen privat soffgrupp ända till gryningen hos Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eller Philipp's Milano (Via Daniele Manin 21) väljer ett kombinerat paket med middag plus loge eller ett separat VIP-bord från kl. 23:30. Medan vissa rena middagsbord möbleras om kring kl. 23:45 för dansgolvet, förblir ett bokat VIP-bord ert fram till kl. 05:00 och omvandlar 100 % av minimibeloppet till champagne- och spritflaskor från den officiella prislistan med egen servitör och företräde i entrén.",
+    "h3_s3_3": "Att välja rätt bordszon på lokalens planritning",
+    "s3_bullets": [
+      "Bordsserverad galamiddag: utmärkt för par och mindre sällskap som prioriterar gastronomi kl. 20:00–23:45 och fri dans därefter.",
+      "Kombinationspaket middag + VIP-bord hela natten: behåller er privata soffgrupp från förrätt till kl. 05:00 på morgonen.",
+      "Dansgolvs-privé eller panoramabalkong: perfekt balans mellan musikenergi, bekväma soffor och flaskservice.",
+      "Scen- eller DJ-Super Privé: upphöjd överblick, avskildhet från trängseln och högsta serviceprioritet.",
+      "Single Pass enkelplats vid delat bord: skapad för ensamresenärer, par eller tre vänner i samma åldersgrupp."
+    ],
+    "h2_s4": "Så Väljer Du Rätt för Ditt Sällskap och Andra Helgdatum i Milano",
+    "h3_s4_1": "Par, blandade kompisgäng, ensamresenärer eller barnfamiljer",
+    "s4_p1": "Varje sällskap upplever Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) med olika prioriteringar. Ett par som uppskattar samtal i lugn och ro under middagen föredrar panoramautsikten eller de historiska salongerna hos Voya Rooftop Milano (85 m, Viale Achille Papa 30); ett gäng på åtta till tolv vänner med blandad musiksmak trivs i rymliga lokaler eller två separata dansgolv som hos Philipp's Milano (Via Daniele Manin 21) och Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), medan ensamresenärer undviker kostnaden för ett helt bord genom åldersindelade enkelplatser.",
+    "h3_s4_2": "Mer än 31 december: juldagen 25/12, ortodoxt nyår 13/1 och vinterkvällar",
+    "s4_p2": "Om ni tillbringar flera helgdagar i Milano kring Kvällar för besökare och Voya Rooftop Milano (85 m, Viale Achille Papa 30) täcker det verifierade programmet hela veckan: torsdagen den 25 december 2026 serverar 20:e våningen på Voya Rooftop sin officiella julmeny 85 meter över CityLife, Just Me har öppet sju kvällar i veckan under Torre Branca och onsdagen den 13 januari 2027 firas det officiella Ortodoxa Nyåret.",
+    "h3_s4_3": "Snabbguide för att bestämma er på två minuter",
+    "s4_bullets": [
+      "Vill du ha 360 graders utsikt på 20:e våningen (85 meter) och sexrätters skaldjursmeny: välj Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Söker du påkostad liveshow under middagen och toppklubb till gryningen: jämför Voya Rooftop Milano (85 m, Viale Achille Papa 30) och Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Är hela gänget 18–29 år och vill ha obegränsat måltidsvin plus två dansgolv: boka Pineta på Via Messina 38.",
+      "Reser du med barn under 12 år och önskar lugn sittande middag i centrum: välj Carlsberg ØL vid Porta Nuova eller Voyas barnmeny.",
+      "Tvekar du mellan två salonger: skicka antal personer och snittålder till WhatsApp +39 351 912 7047 för opartiskt råd."
+    ],
+    "h2_s5": "Klädkod för Herrar och Damer, Fysisk Originallegitimation och Slutsålda Klubbar",
+    "h3_s5_1": "Vad du bör bära (och undvika) för smidig entré på nyårsafton",
+    "s5_p1": "På nyårsafton skyddar en vårdad festklädsel vid ingången till Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) och Philipp's Milano (Via Daniele Manin 21) helgstämningen för alla gäster. För herrar är mörk kostym eller kavaj med skjorta och putsade skor det säkra valet; träningsoveraller, huvtröjor, kepsar, sportväskor och löparskor nekas i dörren. För damer passar aftonklänning, sammets- eller sidenensemble och bekväma klackar eller eleganta boots utmärkt, med bevakad garderob inomhus.",
+    "h3_s5_2": "Obligatoriskt fysiskt originalpass eller ID-kort vid säkerhetskontrollen",
+    "s5_p2": "Enligt italienska säkerhetsföreskrifter måste vakterna vid entrén till Voya Rooftop Milano (85 m, Viale Achille Papa 30) och salongerna för åldersgruppen 21-55 kontrollera en giltig fysisk originalhandling (pass, nationellt ID-kort eller körkort). Foton av dokument på mobilskärmen godtas inte.",
+    "s5_bullets": [
+      "Ta alltid med giltigt fysiskt originalpass, ID-kort eller körkort — foto i mobilen accepteras inte.",
+      "Gå till bokningskön tillsammans med ditt sällskap med QR-koden öppen och hög skärmljusstyrka.",
+      "Drick måttligt före ankomst: italiensk lag kräver att entrévärdarna nekar märkbart berusade personer inträde.",
+      "Lämna vinterjackor i den bevakade inomhusgarderoben direkt efter inpassering."
+    ],
+    "h3_s5_3": "Full öppenhet om slutsålda och vinterstängda lokaler",
+    "s5_p3": "För att bespara dig tid på inaktuella annonser kring Kvällar för besökare anger vi öppet att både TOM. The Ordinary Market och Radio Rooftop är helt slutsålda för 31 december 2026, och att sommarträdgården Aria Club i San Siro är stängd hela vintern. Bokning av Voya Rooftop Milano (85 m, Viale Achille Papa 30) eller alternativen i denna guides Officiella Kassa garanterar bekräftad entré.",
+    "h2_s6": "Nattmetro, Taxi, Privat Chaufför NCC och Stegen för Kortbokning",
+    "h3_s6_1": "Hur omedelbar kortbetalning fungerar och vad totalsumman inkluderar",
+    "s6_p1": "På nightlifemilan.com används varken kontantdepositioner på gatan eller osäkra papperslistor: din plats för Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) låses omedelbart online med betalkort, Apple Pay, Google Pay eller i 3 räntefria delbetalningar via Klarna och Scalapay (upp till 2.500 EUR). Totalsumman som visas före betalning inkluderar öppet lokalens officiella pris samt Concierge-service och Transaction Fees (20 %; 15 % enbart på femdagarspaketet i Aprica) utan tillägg i dörren.",
+    "s6_steps": [
+      "Välj lokal (Voya Rooftop Milano (85 m, Viale Achille Papa 30) eller alternativ) och paket i den Officiella Kassan på denna sida.",
+      "Ange exakt antal gäster och skriv eventuella allergier eller bordets gemensamma namn i noteringen.",
+      "Slutför den säkra kortbetalningen (eller 3 delbetalningar med Klarna / Scalapay) i önskad valuta.",
+      "Du får omedelbart din personliga QR-kod via e-post samt direkt WhatsApp-support (+39 351 912 7047) fram till entrén."
+    ],
+    "h3_s6_2": "Resa genom Milano på nyårsnatten: ATM-nattmetro, taxi och NCC-bilar",
+    "s6_p2": "Mellan kl. 23:00 och 03:30 är trycket på taxi i centrala Milano extremt högt, så lokaler nära tunnelbanestationer (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) kring Voya Rooftop Milano (85 m, Viale Achille Papa 30) ger en stor praktisk fördel. Stadens ATM-nät förlänger nattrafiken på linjerna M1, M2, M3, M4 (direkt från Linate flygplats till San Babila) och M5 (CityLife Portello, Cenisio, Monumentale, Domodossola och Garibaldi), kompletterat av nattbussar fram till morgonen den 1 januari.",
+    "s6_bullets": [
+      "Viktigaste metrostationerna för denna guide: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — samtliga på några minuters promenad från entrén.",
+      "Om ni bokar NCC-minibuss eller privatchaufför för hemresan kl. 03:30–05:00, avtala tid och gathörn redan under eftermiddagen.",
+      "För egen bil finns dygnet-runt-öppna parkeringshus i Porta Nuova, Cadorna/Sempione och CityLife Portello.",
+      "För namnändringar och vägbeskrivning svarar vi dagligen på WhatsApp +39 351 912 7047 och concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktisk Tabell: Adresser, Metrostationer, Ankomsttider och Klädsel",
+    "logisticsHeaders": [
+      "Plats",
+      "Adress & tunnelbana",
+      "Rekommenderad ankomst",
+      "Klädkod"
+    ],
+    "s6_p3": "Dela den praktiska tabellen ovan i sällskapets gruppchatt så att alla har exakt gatuadress, närmaste metrostation och rekommenderad ankomsttid för Kvällar för besökare (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Vårt team finns tillgängligt via de officiella kontaktvägarna nedan. Innan ni lämnar hotellet mot Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi), kontrollera att alla i sällskapet har sparat exakt gatuadress i mobilen, har laddat batteri för QR-koden och bär eleganta men bekväma skor för både middag och dans i CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Vilket är det tryggaste sättet att boka Kvällar för besökare (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) utan problem vid dörren?",
+    "faq1_a": "Jämför Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) och Philipp's Milano (Via Daniele Manin 21) i första kapitlets officiella tabell och boka direkt i den Officiella Kassan på denna sida för omedelbar leverans av personlig QR-kod.",
+    "faq2_q": "Måste galamiddagens gäster lämna lokalen före midnatt och köa på nytt?",
+    "faq2_a": "Nej. Hos Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) och Philipp's Milano (Via Daniele Manin 21) stannar alla middags- och buffégäster kvar inomhus i värmen för tolvslaget kl. 00:00 och hela klubbnatten till kl. 05:00.",
+    "faq3_q": "Ordnar köket glutenfria, vegetariska eller allergianpassade menyer den 31 december?",
+    "faq3_a": "Ja. Ange allergier eller kost i betalningsnoteringen (eller på WhatsApp +39 351 912 7047) senast 29 december så serverar köket anpassade rätter samtidigt som ditt bord.",
+    "faq4_q": "Kan man betala kontant i dörren den 31 december i stället för att boka med kort online?",
+    "faq4_a": "Nyårsplatser bekräftas uteslutande med kort online (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 delbetalningar via Klarna / Scalapay upp till 2.500 EUR); beloppet inkluderar Concierge-service och Transaction Fees (20 %).",
+    "faq5_q": "Räcker ett foto av passet på mobilskärmen vid säkerhetskontrollen?",
+    "faq5_a": "Nej. Italienska regler kräver giltigt fysiskt originalpass, nationellt ID-kort eller körkort, särskilt vid salonger med åldersgräns 18–29 år.",
+    "faq6_q": "Hur tar vi oss enklast tillbaka till hotellet efter kl. 03:00 från Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Använd närmaste metrostationer (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) under ATM:s förlängda nattrafik, officiella taxistolpar efter kl. 03:30 eller förbokad NCC-chaufför.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20:e våningen på 85 meters höjd · 6-rätters skaldjursmeny, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisk 6-rätters skaldjursmiddag på 20:e våningen (85 m) · Barnmeny (0-11 år)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Boka direkt · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Mån-Sön 7/7 · Aperitivo, Serverad Galamiddag & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Serverad 5-rätters galamiddag med liveframträdande (19:30-05:30) · Klubbinträde från 23:30 inkl. drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Boka direkt · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Tor-Lör Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Serverad 5-rätters galamiddag med liveframträdande (20:30-05:00) · Inträde till tolvslagsskål kl. 23:15 & fest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Boka direkt · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Italiensk sångmiddag + 2 salar + 31.12 (obegränsat vin under middagen)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25 december 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25 december 2026 · Serverad 5-rätters galamiddag med liveframträdande (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Boka direkt · Voya (25 december 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Uppvärmd terrass Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Familjer & Barn",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Serverad Galamiddag & Barnmeny",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Välj Rätt Paket efter Sällskap och Ankomsttid (Kvällar för Turister)",
-    "thT2": [
-      "Gästprofil & Prioritet",
-      "Rekommenderad Adress i Milano & Paket",
-      "Listpris & Korttotal (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Mån-Sön 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13 januari 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13 januari 2027 · DJ Nazar Radchuk · Serverad 5-rätters galamiddag med liveframträdande",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 språk",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Boka direkt · Just Me (13 januari 2027)"
       }
     ],
-    "h2_s2": "Menyer, Flaskkredit och Kvällens Tidslinje: Kvällar för Turister",
-    "h3_s2_1": "Galarätter, Inkluderat Vin och Midnattschampagne på Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Italien): 1) Voya Rooftop 20:e våningen på 85 meters höjd (85 m · 6-rätters skaldjursmeny · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mån-Sön 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Tor-Lör 30 EUR / VIP Privé-bord 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Italiensk sångmiddag · 2 salar · 160/40 EUR) · Conciergeservice & transaktionsavgift (20%).",
-    "h3_s2_2": "Kvällens Rytm från Middagsankomst kl. 20:00 till kl. 05:00",
-    "s2_p2": "Ankomsttiden avgör komforten för resenärer i Italien som söker äkta milanesiska utekvällar både under helgerna och året runt. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italien -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Conciergeservice & transaktionsavgift (20%)). Middagsgäster checkar in kl. 19:45-20:30 med snabb garderob, medan klubb- och VIP-gäster anländer kl. 23:15-23:45 för att skåla inomhus.",
-    "h3_s2_3": "Praktiska Hållpunkter (Kvällar för Turister)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Nyår 2027: 1) Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mån-Sön 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lör 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sångmiddag · 2 salar · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Conciergeservice & transaktionsavgift (20%) · Klarna / Scalapay 3x).",
-      "Mån-Sön 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20:e våningen på 85 meters höjd; Tor-Lör @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Italiensk sångmiddag · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italien -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Conciergeservice & transaktionsavgift (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Stämning, Publikurval och Helårskvalitet: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Varför ett Team i Drift 52 Veckor om Året Garanterar ett Prickfritt Nyår",
-    "s3_p1": "Adresser med eget kök, ljud och VIP-service året runt levererar den 31 december 2026 på högsta nivå. Aperitivo (19:30-21:00) -> Italiensk sångmiddag / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-bord (23:30-05:00). Akustik, ljusshow och säkerhet på Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta håller främsta Milano-klass.",
-    "h3_s3_2": "Bordsplacering, Åldersbalans och Ljudkomfort för resenärer i Italien som söker äkta milanesiska utekvällar både under helgerna och året runt",
-    "s3_p2": "Rätt publik betyder lika mycket som menyn. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Serverad Galamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Uppvärmd terrass: Serverad Galamiddag 120 -> 144 EUR, Klubbentré kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: vuxna 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnmeny: Pizza, Pasta, Cotoletta). Med upphöjda Super Privé-loger, entresol och panoramabord ger Voya, Just Me, Philipp's & Pineta och 55 Milano, Bobino & Carlsberg ØL behaglig samtalston under middagen och full klubbenergi efter midnatt.",
-    "h3_s3_3": "Strategi för VIP-Bord och Magnumflaskor (Kvällar för Turister)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Italiensk sångmiddag / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-bord (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Serverad Galamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Uppvärmd terrass: Serverad Galamiddag 120 -> 144 EUR, Klubbentré kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: vuxna 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnmeny: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direkt Jämförelse i Milano: Voya, Just Me, Philipp's & Pineta vs 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Skyline på 85 Meters Höjd, Couture Dinner Show eller Ikonisk Parkklubb",
-    "s4_p1": "Att ställa Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta bredvid 55 Milano, Bobino & Carlsberg ØL visar på några minuter vilken adress som matchar sällskapets musik, klädkod och budget. Voya Rooftop Milano · 20:e våningen på 85 meters höjd (Viale Achille Papa 30, M5 Portello / CityLife: 6-rätters skaldjursmeny · Serverad Galamiddag 300 -> 360 EUR, barn upp till 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serverad Galamiddag 300 -> 360 EUR, Klubbentré kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Kompisgäng, Par, Familjer och Internationella Resenärer",
-    "s4_p2": "Tydliga priser och bordsplan fullbordar valet av Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gäster) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbentré kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serverad Galamiddag + obegränsat vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salar Klubbentré kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR). Låt en bordskapten samla kortbetalningen eller koordinera via WhatsApp +39 351 912 7047 så att hela sällskapet sitter ihop.",
-    "h3_s4_3": "Snabba Valregler (Kvällar för Turister)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mån-Sön 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sångmiddag & 2 salar).",
-      "Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna)."
-    ],
-    "s5_p1": "Dörrpolicyn för Kvällar för Turister på Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) kräver Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Klädkod Smart Elegant, mörk kavaj eller aftonklänning beroende på klubb; löparskor, mjukisbyxor och trasiga jeans nekas inträde även med betald QR-biljett. Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna); bemannad inomhusgarderob tar emot ytterkläder direkt efter QR-skanning.",
-    "s5_p2": "Att följa ankomstfönstret besparar resenärer i Italien som söker äkta milanesiska utekvällar både under helgerna och året runt trängseln vid tolvslaget kring Parco Sempione, Porta Nuova och CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Är en kategori slutsåld meddelar vår oberoende Super Partes concierge det ärligt och föreslår bara faktiskt lediga passande bord.",
-    "s6_p1": "Varje middag, klubbiljett och VIP-bord i denna guide (Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister) bokas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay) med Conciergeservice & transaktionsavgift (20%) tydligt redovisad före betalning (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) och omedelbar digital bekräftelse.",
-    "s6_p2": "Resan till Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) och 55 Milano, Bobino & Carlsberg ØL är enkel via M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Åk med auktoriserade vita taxibilar, privat NCC-chaufför i Mercedes V-Klass eller ATM nattmetro M1-M5 och nattbussar NM1-NM4 utanför ZTL-kamerorna. Vid ankomst till Malpensa MXP, Linate M4 eller Bergamo BGY bokas privatchaufför på WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hur fungerar priser och kortbokning online (20%) för Kvällar för Turister?",
-    "faq1_a": "365 · Milano & Nyår 2027: 1) Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mån-Sön 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lör 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sångmiddag · 2 salar · Via Messina 38). Varje middag, klubbiljett och VIP-bord i denna guide (Bästa Kvällarna, Dinner Shows & Rooftops i Milano för Turister) bokas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay) med Conciergeservice & transaktionsavgift (20%) tydligt redovisad före betalning (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) och omedelbar digital bekräftelse.",
-    "faq2_q": "Vilka öppna adresser i Milano passar bäst för Kvällar för Turister den 31 december 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mån-Sön 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sångmiddag & 2 salar). Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt.",
-    "faq3_q": "Vilken klädkod, ID-regel och transport gäller på Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Mörk kostym eller elegant kvällsklädsel"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Festklädsel eller 1920-talsstil Den store Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skräddarsydd kostym eller aftonklänning"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Vårdad kvällselegans (röda och svarta inslag, 18-29 år)"
+      ]
+    ]
   },
   "no": {
-    "title": "Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister",
-    "disp": "Kvelder for Turister",
-    "exc": "Kvelder for Turister i Milano (Nyttår 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kortbestilling på nett (20%) via nightlifemilan.com.",
-    "primaryAnc": "offisiell oversikt over internasjonale klubbkvelder, takterrasser og dinner shows i Milano",
-    "h2_s1": "Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister: Offisielle Priser, Faktisk Kapasitet & Direkte Kortbestilling",
-    "h3_s1_intro": "Hvorfor reisende i Italia som ønsker autentiske kvelder i Milano både i ferien og året rundt sikrer seg Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta før desemberkvotene blir utsolgt",
-    "lead_pre": "Planlegging av Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister med fast bord, verifiserte priser og trygg inngang starter på",
-    "lead_post": "der Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) og 55 Milano, Bobino & Carlsberg ØL bekreftes kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay). 365 · Milano & Nyttår 2027: 1) Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Man-Søn 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lør 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sangmiddag · 2 saler · Via Messina 38). Hver bestilling gir umiddelbart personlig QR-kode og bordplassering via concierge.",
-    "deep_p2": "365 + Nyttår 2027 (Milano, Italia): 365 · Milano & Nyttår 2027: 1) Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Man-Søn 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lør 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sangmiddag · 2 saler · Via Messina 38). Hos Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) forener lokalet gallamiddag og midnattsdansegulv under samme tak, slik at reisende i Italia som ønsker autentiske kvelder i Milano både i ferien og året rundt holder seg inne i varmen mellom desserten og nedtellingen kl. 00:00. 1) Voya Rooftop Milano · 20. etasje i 85 meters høyde (Viale Achille Papa 30, M5 Portello / CityLife: 6-retters sjømatmeny · Servert Gallamiddag 300 -> 360 EUR, barn opptil 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servert Gallamiddag 300 -> 360 EUR, Klubbinngang kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gjester) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbinngang kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servert Gallamiddag + fri vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 saler Klubbinngang kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR).",
-    "deep_p3": "Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt. Gjester som sammenligner Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister vurderer kun reelt åpne steder: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Man-Søn 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sangmiddag & 2 saler). Alle nettotaler inkluderer Concierge-tjeneste & transaksjonsgebyr (20%) åpent på forhånd.",
-    "h3_s1_t1": "Offisiell Pris- og Pakkeoversikt: Kvelder for Turister",
-    "thT1Formula": "Kveldsformat, Ukedager & Høytider",
+    "title": "Kvelder for reisende Milano 2027: Voya & Just Me",
+    "disp": "Kvelder for reisende",
+    "exc": "Kvelder for reisende Milano 2027: Voya & Just Me: reell sammenligning, menyer, aldersgrupper, nattmetro og direkte kortbestilling (20 %) på nightlifemilan.com.",
+    "primaryAnc": "offisiell bestilling for Kvelder for reisende på nightlifemilan.com",
+    "h2_s1": "Kvelder for reisende Milano 2027: Voya & Just Me: Reell Sammenligning, Ledige Plasser og Offisiell Pristabell",
+    "h3_s1_intro": "Hvordan velge riktig for Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) uten kø i vinterkulden",
+    "lead_pre": "Planleggingen av nyttårsaften 31. desember rundt Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) starter med bekreftede fakta om kjøkken, akustikk og publikum gjennom",
+    "lead_post": "der Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) sammenlignes i sanntid sammen med utvalgte alternativer som Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Innenfor Kvelder for reisende forener salene CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) gallamiddag og midnattsklubb under ett og samme oppvarmede tak. Hver plass bekreftes utelukkende med trygg kortbetaling på nightlifemilan.com eller via offisiell betalingslenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 rentefrie avdrag via Klarna og Scalapay opptil 2.500 EUR) med umiddelbar personlig QR-kode.",
+    "deep_p2": "Status i Milano per 17. desember 2026: til nyttårsaften er både TOM. The Ordinary Market og Radio Rooftop helt utsolgt, mens sommerarenaen Aria Club ved San Siro holder vinterstengt frem til våren. Gjester som ønsker Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), finner derimot bekreftede plasser i oppvarmede saler ved CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) med direkte overgang fra middagsbord til dansegulv.",
+    "h3_s1_t1": "Offisiell Pakke- og Pristabell for 31. Desember (Kvelder for reisende)",
+    "thT1Formula": "Bekreftet pakke & tider",
+    "h3_s1_t2": "Slik leser du tabellen og bestiller direkte i den Offisielle Kassen under",
+    "deep_p3": "Den eneste sammenligningstabellen ovenfor samler for Kvelder for reisende gateadresser, klokkeslett, offisielle priser hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) og sluttbeløpet med kort som åpent inkluderer Concierge-tjeneste og Transaction Fees (20 %; 15 % kun på femdagerspakken i Aprica). Ved å klikke Bestill på nett på ønsket rad ruller siden direkte ned til den Offisielle Kassen uten skjulte gebyrer i døren.",
+    "h2_s2": "Slik Foregår Kvelden i Praksis: Kjøkken, Liveshow og Musikk til 05:00",
+    "h3_s2_1": "Fast eget kjøkken, matallergier og vinservering ved bordet",
+    "s2_p1": "Når du vurderer Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), sikrer et fast eget kjøkken hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2) et rolig serveringstempo mellom forretter, varme italienske mellomretter, hovedrett og håndverksdessert før kl. 23:45. Kostholdsbehov — vegetarmeny, glutenfritt for cøliaki, laktosefritt eller skalldyrallergi — holder det å skrive i bestillingsnotatet innen 29. desember. Fra et gastronomisk og akustisk ståsted forener de utvalgte stedene for Kvelder for reisende som Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ekte milanesisk nyttårstradisjon — håndverksbakt panettone ved bordet, varme lykkelinser etter kl. 01:00 samt Franciacorta eller champagne — med et balansert lydnivå under middagen slik at praten går lett før dansegulvet åpner for fullt.",
+    "h3_s2_2": "Fra livemusikk under middagen til midnattsskålen under samme varme tak",
+    "s2_p2": "Den andre store fordelen hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Philipp's Milano (Via Daniele Manin 21) for Kvelder for reisende er å tilbringe hele natten under samme oppvarmede tak. Mens gjester på vanlige restauranter står ute i kald tåke kl. 23:40 og leter etter ledig taxi, bygger liveartistene her opp stemningen mellom rettene, leder nedtellingen kl. 00:00 med glasset i hånden og overlater gulvet til DJ frem til kl. 05:00 uten ny garderobekø.",
+    "h3_s2_3": "Fem praktiske råd for en behagelig gallamiddag og nyttårsfeiring",
+    "s2_bullets": [
+      "Møt opp til gallamiddagen mellom kl. 19:45 og 20:30 hos Voya Rooftop Milano (85 m, Viale Achille Papa 30) for rolig garderobelevering og varm forrett.",
+      "Skriv matallergier, vegetarmeny eller følgets felles gruppenavn i betalingsnotatet eller på WhatsApp +39 351 912 7047.",
+      "Med billett til midnattsskål kl. 23:15 eller klubbinngang kl. 23:30 hos Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eller Philipp's Milano (Via Daniele Manin 21), gå inn minst tjue minutter før midnatt.",
+      "Ha din personlige QR-kode klar på mobilen sammen med fysisk originalpass eller ID-kort.",
+      "Hvis venner betaler med hvert sitt kort, men ønsker å sitte ved samme middagsbord, skriver dere samme gruppenavn i notatet."
+    ],
+    "h2_s3": "Publikums Faktiske Alder, Bordkart samt Forskjellen på Middag og VIP-Bord",
+    "h3_s3_1": "Hvem som faktisk besøker hvert lokale: aldersgrenser og stemning",
+    "s3_p1": "En vanlig feil på nyttårsaften er å bestille kun ut fra en plakat uten å kjenne snittalderen ved nabobordene. Rundt Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) holdes aldersprofilen (21-55) ved Voya Rooftop Milano (85 m, Viale Achille Papa 30) tydelig i døren: Pineta i Via Messina 38 slipper kun inn gjester mellom 18 og 29 år, Just Me under Torre Branca og Philipp’s ved Porta Nuova samler et velkledd publikum på 28–48 år, 20. etasje på Voya Rooftop tiltrekker par, internasjonale gjester og studentgrupper, mens Carlsberg ØL passer utmerket for barnefamilier.",
+    "h3_s3_2": "Hvordan VIP-bord etter midnatt og 100 % flaskekreditt fungerer",
+    "s3_p2": "Grupper som ønsker en egen privat sittegruppe helt til morgengry hos Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eller Philipp's Milano (Via Daniele Manin 21), velger en kombinert pakke med middag pluss losje eller et eget VIP-bord fra kl. 23:30. Mens enkelte rene middagsbord omgjøres rundt kl. 23:45 for dansegulvet, forblir et reservert VIP-bord deres frem til kl. 05:00 og gjør om 100 % av minimumsbeløpet til champagne- og brennevinsflasker fra den offisielle menyen med egen kelner og prioritert inngang.",
+    "h3_s3_3": "Å velge riktig bordsone på lokalets plantegning",
+    "s3_bullets": [
+      "Bordservert gallamiddag: ideelt for par og mindre grupper som vektlegger god mat kl. 20:00–23:45 og fri dans etterpå.",
+      "Kombinasjonspakke middag + VIP-bord hele natten: beholder deres private sittegruppe fra forrett til kl. 05:00 om morgenen.",
+      "Dansegulvs-privé eller panoramabalkong: god balanse mellom musikkenergi, egne sofaer og flaskeservice.",
+      "Scene- eller DJ-Super Privé: opphøyd utsikt, skjermet plassering og høyeste serviceprioritet.",
+      "Single Pass enkeltplass ved delt bord: laget for alenereisende, par eller tre venner i samme aldersgruppe."
+    ],
+    "h2_s4": "Slik Velger Du Riktig for Følget Ditt og Andre Høytidsdatoer i Milano",
+    "h3_s4_1": "Par, blandede vennegjenger, alenereisende eller barnefamilier",
+    "s4_p1": "Hvert følge opplever Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) med ulike prioriteringer. Et par som setter pris på rolig samtale under middagen, foretrekker panoramautsikten eller de historiske salongene hos Voya Rooftop Milano (85 m, Viale Achille Papa 30); en vennegjeng på åtte til tolv personer med ulik musikksmak trives i romslige lokaler eller to adskilte dansegulv som hos Philipp's Milano (Via Daniele Manin 21) og Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), mens alenereisende unngår prisen for et helt bord gjennom aldersinndelte enkeltplasser.",
+    "h3_s4_2": "Mer enn 31. desember: første juledag 25/12, ortodoks nyttår 13/1 og vinterkvelder",
+    "s4_p2": "Hvis dere tilbringer flere helligdager i Milano rundt Kvelder for reisende og Voya Rooftop Milano (85 m, Viale Achille Papa 30), dekker det bekreftede programmet hele uken: torsdag 25. desember 2026 serverer 20. etasje på Voya Rooftop sin offisielle julemeny 85 meter over CityLife, Just Me holder åpent syv kvelder i uken under Torre Branca, og onsdag 13. januar 2027 feires offisielt Ortodoks Nyttår.",
+    "h3_s4_3": "Hurtigguide for å bestemme dere på to minutter",
+    "s4_bullets": [
+      "Vil du ha 360 graders utsikt i 20. etasje (85 meter) og seksretters sjømatmeny: velg Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Ser du etter påkostet liveshow under middagen og toppklubb til morgengry: sammenlign Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Er hele gjengen 18–29 år og ønsker ubegrenset vin til middagen pluss to musikksaler: bestill Pineta i Via Messina 38.",
+      "Reiser du med barn under 12 år og ønsker rolig sittende middag i sentrum: velg Carlsberg ØL ved Porta Nuova eller Voyas barnemeny.",
+      "Er du fortsatt usikker mellom to saler: send antall personer og snittalder til WhatsApp +39 351 912 7047 for et nøytralt råd."
+    ],
+    "h2_s5": "Kleskode for Herrer og Damer, Fysisk Originallegitimasjon og Utsolgte Klubber",
+    "h3_s5_1": "Hva du bør ha på deg (og unngå) for smidig inngang på nyttårsaften",
+    "s5_p1": "På nyttårsaften beskytter pent festantrekk ved inngangen til Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) høytidsstemningen for alle gjester. For herrer er mørk dress eller blazer med skjorte og pene sko det trygge valget; joggedresser, hettegensere, capser, sportslommer og løpesko avvises i døren. For damer passer selskapskjole, fløyels- eller silkeantrekk og behagelige hæler eller pene støvletter svært godt, med betjent garderobe innendørs.",
+    "h3_s5_2": "Obligatorisk fysisk originalpass eller ID-kort i sikkerhetskontrollen",
+    "s5_p2": "Etter italienske sikkerhetsforskrifter må vaktene ved inngangen til Voya Rooftop Milano (85 m, Viale Achille Papa 30) og salene med aldersgrense 21-55 kontrollere gyldig fysisk originallegitimasjon (pass, nasjonalt ID-kort eller førerkort). Bilder av dokumenter på mobilskjermen godtas ikke.",
+    "s5_bullets": [
+      "Ta alltid med gyldig fysisk originalpass, ID-kort eller førerkort — bilde på mobilen godtas ikke.",
+      "Gå samlet med følget til reservasjonskøen med QR-koden åpen og høy lysstyrke på skjermen.",
+      "Drikk med måte før ankomst: italiensk lov pålegger dørvaktene å nekte tydelig berusede personer adgang.",
+      "Lever vinterjakker i den betjente innendørsgarderoben rett etter innsjekking."
+    ],
+    "h3_s5_3": "Full åpenhet om utsolgte og vinterstengte utesteder",
+    "s5_p3": "For at du ikke skal kaste bort tid på utdaterte annonser rundt Kvelder for reisende, opplyser vi åpent at både TOM. The Ordinary Market og Radio Rooftop er utsolgt for 31. desember 2026, og at sommerhagen Aria Club ved San Siro er stengt hele vinteren. Bestilling av Voya Rooftop Milano (85 m, Viale Achille Papa 30) eller alternativene i den Offisielle Kassen i denne guiden garanterer bekreftet adgang.",
+    "h2_s6": "Nattmetro, Taxi, Privat Sjåfør NCC og Trinnene ved Kortbestilling",
+    "h3_s6_1": "Hvordan umiddelbar kortbetaling fungerer og hva totalbeløpet dekker",
+    "s6_p1": "På nightlifemilan.com brukes verken kontantdepositum på gaten eller usikre papirlister: plassen din for Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) sikres umiddelbart på nett med betalingskort, Apple Pay, Google Pay eller i 3 rentefrie avdrag via Klarna og Scalapay (opptil 2.500 EUR). Sluttbeløpet som vises før betaling, inkluderer lokalets offisielle pris samt Concierge-tjeneste og Transaction Fees (20 %; 15 % kun på femdagerspakken i Aprica) uten tillegg i døren.",
+    "s6_steps": [
+      "Velg lokale (Voya Rooftop Milano (85 m, Viale Achille Papa 30) eller alternativ) og pakke i den Offisielle Kassen på denne siden.",
+      "Skriv inn nøyaktig antall gjester og legg til eventuelle allergier eller bordets felles navn i notatfeltet.",
+      "Fullfør den sikre kortbetalingen (eller 3 avdrag med Klarna / Scalapay) i ønsket valuta.",
+      "Du mottar straks din personlige QR-kode på e-post samt direkte WhatsApp-støtte (+39 351 912 7047) frem til inngangen."
+    ],
+    "h3_s6_2": "Transport i Milano på nyttårsnatten: ATM-nattmetro, taxi og NCC-biler",
+    "s6_p2": "Mellom kl. 23:00 og 03:30 er etterspørselen etter taxi i Milano sentrum svært høy, så lokaler nær metrostasjoner (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) rundt Voya Rooftop Milano (85 m, Viale Achille Papa 30) gir en stor praktisk fordel. Byens ATM-nett forlenger nattdriften på linjene M1, M2, M3, M4 (direkte fra Linate lufthavn til San Babila) og M5 (CityLife Portello, Cenisio, Monumentale, Domodossola og Garibaldi), støttet av nattbusser frem til morgenen 1. januar.",
+    "s6_bullets": [
+      "Viktigste metrostasjoner for denne guiden: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — alle få minutters gange fra døren.",
+      "Bestiller dere NCC-minibuss eller privatsjåfør for hjemturen kl. 03:30–05:00, avtal klokkeslett og gatehjørne allerede på ettermiddagen.",
+      "For egen bil finnes døgnåpne parkeringshus i Porta Nuova, Cadorna/Sempione og CityLife Portello.",
+      "For navneendringer og veibeskrivelse svarer vi daglig på WhatsApp +39 351 912 7047 og concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktisk Tabell: Adresser, Metrostasjoner, Ankomsttider og Antrekk",
+    "logisticsHeaders": [
+      "Sted",
+      "Adresse & T-banestasjon",
+      "Anbefalt ankomst",
+      "Antrekk"
+    ],
+    "s6_p3": "Del den praktiske tabellen ovenfor i gruppechatten deres slik at alle har nøyaktig gateadresse, nærmeste metrostasjon og anbefalt oppmøtetid for Kvelder for reisende (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Teamet vårt er tilgjengelig på de offisielle kontaktene nedenfor. Før dere drar fra hotellet mot Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi), sjekk at alle i følget har lagret nøyaktig gateadresse på mobilen, har nok strøm til QR-koden og har valgt pent, men behagelig fottøy til både middag og dans i CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Hva er den tryggeste måten å bestille Kvelder for reisende (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) på uten problemer i døren?",
+    "faq1_a": "Sammenlign Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) i den offisielle tabellen i første kapittel og bestill direkte i den Offisielle Kassen på denne siden for umiddelbar levering av personlig QR-kode.",
+    "faq2_q": "Må gjester på gallamiddagen forlate lokalet før midnatt og stille seg i kø på nytt?",
+    "faq2_a": "Nei. Hos Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) blir alle middags- og buffégjester værende innendørs i varmen for midnattsskålen kl. 00:00 og hele klubbnatten til kl. 05:00.",
+    "faq3_q": "Lager kjøkkenet glutenfrie, vegetariske eller allergitilpassede menyer 31. desember?",
+    "faq3_a": "Ja. Oppgi allergier eller diett i betalingsnotatet (eller på WhatsApp +39 351 912 7047) innen 29. desember, så serverer kjøkkenet tilpassede retter samtidig med bordet ditt.",
+    "faq4_q": "Kan man betale kontant i døren 31. desember i stedet for å bestille med kort på nett?",
+    "faq4_a": "Nyttårsplasser bekreftes utelukkende med kort på nett (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 avdrag via Klarna / Scalapay opptil 2.500 EUR); beløpet inkluderer Concierge-tjeneste og Transaction Fees (20 %).",
+    "faq5_q": "Holder det med et bilde av passet på mobilskjermen i sikkerhetskontrollen?",
+    "faq5_a": "Nei. Italienske regler krever gyldig fysisk originalpass, nasjonalt ID-kort eller førerkort, særlig i saler med aldersgrense 18–29 år.",
+    "faq6_q": "Hvordan kommer vi oss enklest tilbake til hotellet etter kl. 03:00 fra Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Bruk nærmeste metrostasjoner (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) under ATMs utvidede nattdrift, offisielle taxiholdeplasser etter kl. 03:30 eller forhåndsbestilt NCC-sjåfør.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. etasje i 85 meters høyde · 6-retters sjømatmeny, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisk 6-retters sjømatmiddag i 20. etasje (85 m) · Barnemeny (0-11 år)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Bestill nå · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Man-Søn 7/7 · Aperitivo, Servert Gallamiddag & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Servert 5-retters gallamiddag med liveopptreden (19:30-05:30) · Klubbinngang fra kl. 23:30 inkl. drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Bestill nå · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Tor-Lør Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Servert 5-retters gallamiddag med liveopptreden (20:30-05:00) · Inngang til midnattsskål kl. 23:15 & fest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Bestill nå · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Italiensk sangmiddag + 2 saler + 31.12 (fri vin under middagen)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. desember 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. desember 2026 · Servert 5-retters gallamiddag med liveopptreden (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Bestill nå · Voya (25. desember 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Oppvarmet terrasse Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Familier & Barn",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Servert Gallamiddag & Barnemeny",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Velg Riktig Pakke etter Gruppeprofil og Ankomsttid (Kvelder for Turister)",
-    "thT2": [
-      "Gjesteprofil & Prioritet",
-      "Anbefalt Sted i Milano & Pakke",
-      "Listepris & Korttotal (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Man-Søn 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. januar 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. januar 2027 · DJ Nazar Radchuk · Servert 5-retters gallamiddag med liveopptreden",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 språk",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Bestill nå · Just Me (13. januar 2027)"
       }
     ],
-    "h2_s2": "Menyer, Flaskekreditt og Kveldens Tidsplan: Kvelder for Turister",
-    "h3_s2_1": "Gallaretter, Inkludert Vin og Midnattschampagne hos Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Italia): 1) Voya Rooftop 20. etasje i 85 meters høyde (85 m · 6-retters sjømatmeny · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Man-Søn 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Tor-Lør 30 EUR / VIP Privé-bord 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Italiensk sangmiddag · 2 saler · 160/40 EUR) · Concierge-tjeneste & transaksjonsgebyr (20%).",
-    "h3_s2_2": "Kveldens Rytme fra Middagsankomst kl. 20:00 til kl. 05:00",
-    "s2_p2": "Ankomsttiden avgjør komforten for reisende i Italia som ønsker autentiske kvelder i Milano både i ferien og året rundt. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italia -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge-tjeneste & transaksjonsgebyr (20%)). Middagsgjester sjekker inn kl. 19:45-20:30 med rask garderobe, mens klubb- og VIP-gjester ankommer kl. 23:15-23:45 for å skåle innendørs.",
-    "h3_s2_3": "Praktiske Sjekkpunkter (Kvelder for Turister)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Nyttår 2027: 1) Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Man-Søn 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lør 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sangmiddag · 2 saler · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-tjeneste & transaksjonsgebyr (20%) · Klarna / Scalapay 3x).",
-      "Man-Søn 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. etasje i 85 meters høyde; Tor-Lør @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Italiensk sangmiddag · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italia -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge-tjeneste & transaksjonsgebyr (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Stemning, Gjesteseleksjon og Helårskvalitet: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Hvorfor et Team i Drift 52 Uker i Året Sikrer en Feilfri Nyttårsaften",
-    "s3_p1": "Steder med eget kjøkken, lyd og VIP-service hele året leverer 31. desember 2026 på øverste nivå. Aperitivo (19:30-21:00) -> Italiensk sangmiddag / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-bord (23:30-05:00). Akustikk, lysdesign og sikkerhet hos Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta følger Milanos høyeste standard.",
-    "h3_s3_2": "Bordplassering, Aldersbalanse og Lydkomfort for reisende i Italia som ønsker autentiske kvelder i Milano både i ferien og året rundt",
-    "s3_p2": "Riktig publikum betyr like mye som menyen. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servert Gallamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Oppvarmet terrasse: Servert Gallamiddag 120 -> 144 EUR, Klubbinngang kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: voksne 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnemeny: Pizza, Pasta, Cotoletta). Med hevede Super Privé-losjer, mesanin og panoramabord gir Voya, Just Me, Philipp's & Pineta og 55 Milano, Bobino & Carlsberg ØL god samtale under middagen og full klubbenergi etter midnatt.",
-    "h3_s3_3": "Strategi for VIP-Bord og Magnumflasker (Kvelder for Turister)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Italiensk sangmiddag / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-bord (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servert Gallamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Oppvarmet terrasse: Servert Gallamiddag 120 -> 144 EUR, Klubbinngang kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: voksne 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnemeny: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direkte Sammenligning i Milano: Voya, Just Me, Philipp's & Pineta vs. 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Skyline i 85 Meters Høyde, Couture Dinner Show eller Ikonisk Parkklubb",
-    "s4_p1": "Ved å sette Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta opp mot 55 Milano, Bobino & Carlsberg ØL ser ethvert følge raskt hvilket sted som matcher musikk, kleskode og budsjett. Voya Rooftop Milano · 20. etasje i 85 meters høyde (Viale Achille Papa 30, M5 Portello / CityLife: 6-retters sjømatmeny · Servert Gallamiddag 300 -> 360 EUR, barn opptil 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servert Gallamiddag 300 -> 360 EUR, Klubbinngang kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Vennegjenger, Par, Familier og Internasjonale Reisende",
-    "s4_p2": "Tydelige priser og bordkart fullfører valget av Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gjester) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbinngang kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servert Gallamiddag + fri vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 saler Klubbinngang kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR). La én bordkaptein samle kortbetalingen eller koordinere på WhatsApp +39 351 912 7047 slik at hele følget sitter samlet.",
-    "h3_s4_3": "Raske Valgregler (Kvelder for Turister)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Man-Søn 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sangmiddag & 2 saler).",
-      "Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke)."
-    ],
-    "s5_p1": "Dørpolitikken for Kvelder for Turister hos Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) krever Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Kleskode Smart Elegant, mørk blazer eller selskapskjole etter sted; joggesko, treningsklær og hullete jeans avvises selv med betalt QR-billett. Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke); betjent innendørs garderobe tar imot yttertøy rett etter QR-skanning.",
-    "s5_p2": "Å holde ankomstvinduet skåner reisende i Italia som ønsker autentiske kvelder i Milano både i ferien og året rundt for trengselen ved midnatt rundt Parco Sempione, Porta Nuova og CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Er en kategori utsolgt, opplyser vår uavhengige Super Partes concierge det ærlig og foreslår kun reelt ledige passende bord.",
-    "s6_p1": "Hver middag, klubbillett og VIP-reservasjon i denne guiden (Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister) bestilles kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-tjeneste & transaksjonsgebyr (20%) tydelig vist før betaling (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) og umiddelbar digital kvittering.",
-    "s6_p2": "Reisen til Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) og 55 Milano, Bobino & Carlsberg ØL er enkel via M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Bruk autoriserte hvite drosjer, privat NCC-sjåfør i Mercedes V-Klasse eller ATM nattmetro M1-M5 og nattbusser NM1-NM4 utenom ZTL-kamerasoner. Ved landing på Malpensa MXP, Linate M4 eller Bergamo BGY avtales privatsjåfør på WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hvordan fungerer priser og kortbestilling på nett (20%) for Kvelder for Turister?",
-    "faq1_a": "365 · Milano & Nyttår 2027: 1) Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Man-Søn 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Tor-Lør 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italiensk sangmiddag · 2 saler · Via Messina 38). Hver middag, klubbillett og VIP-reservasjon i denne guiden (Beste Kvelder, Dinner Shows & Rooftops i Milano for Turister) bestilles kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-tjeneste & transaksjonsgebyr (20%) tydelig vist før betaling (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) og umiddelbar digital kvittering.",
-    "faq2_q": "Hvilke åpne steder i Milano passer best til Kvelder for Turister den 31. desember 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Man-Søn 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italiensk sangmiddag & 2 saler). Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt.",
-    "faq3_q": "Hvilken kleskode, ID-regel og transport gjelder hos Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Mørk dress eller elegant kveldsantrekk"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Selskapsantrekk eller 1920-tallsstil Den store Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skreddersydd dress eller selskapskjole"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Velstelt kveldseleganse (røde og sorte detaljer, 18-29 år)"
+      ]
+    ]
   },
   "is": {
-    "title": "Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn)",
-    "disp": "Kvöld Ferðamanna",
-    "exc": "Kvöld Ferðamanna í Mílanó (Gamlárskvöld 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kortabókun á netinu (20%) á nightlifemilan.com.",
-    "primaryAnc": "opinber dagskrá alþjóðlegra klúbbakvölda, þakbara og kvöldverðarsýninga í Mílanó",
-    "h2_s1": "Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn): Opinber Verð, Raunverulegt Framboð & Bein Kortabókun",
-    "h3_s1_intro": "Af hverju ferðalangar á Ítalíu sem leita að ekta kvöldlífi í Mílanó bæði um hátíðir og allt árið tryggja sér Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta áður en selst upp í desember",
-    "lead_pre": "Skipulagning á Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn) með fráteknu borði, staðfestu verði og greiðum aðgangi hefst á",
-    "lead_post": "þar sem Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) og 55 Milano, Bobino & Carlsberg ØL eru staðfest eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay). 365 · Mílanó & Gamlárskvöld 2027: 1) Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mán-Sun 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Fim-Lau 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ítalskur söngkvöldverður · 2 salir · Via Messina 38). Hver pöntun myndar samstundis persónulegan QR-kóða og borðaskipan í gegnum concierge.",
-    "deep_p2": "365 + Gamlárskvöld 2027 (Mílanó, Ítalía): 365 · Mílanó & Gamlárskvöld 2027: 1) Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mán-Sun 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Fim-Lau 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ítalskur söngkvöldverður · 2 salir · Via Messina 38). Á Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) tengir hönnun salarins hátíðarkvöldverð og miðnæturdansgólf undir sama þaki svo ferðalangar á Ítalíu sem leita að ekta kvöldlífi í Mílanó bæði um hátíðir og allt árið halda sig í hlýjunni milli eftirréttar og niðurtalningar kl. 00:00. 1) Voya Rooftop Milano · 20. hæð í 85 metra hæð (Viale Achille Papa 30, M5 Portello / CityLife: 6 rétta sjávarréttaseðill · Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, börn allt að 11 ára 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, Klúbbaaðgangur kl. 23:30 80 -> 96 EUR, VIP Privé-borð 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gestir) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klúbbaaðgangur kl. 23:30 70 -> 84 EUR, VIP Privé-borð Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Framreiddur Hátíðarkvöldverður + ótakmarkað vín með kvöldverði 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salir Klúbbaaðgangur kl. 23:30 40 -> 48 EUR, VIP Privé-borð 350-1.500 EUR).",
-    "deep_p3": "Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna. Gestir sem bera saman Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn) skoða eingöngu raunverulega opna staði: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mán-Sun 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ítalskur söngkvöldverður & 2 salir). Allar netupphæðir innihalda Concierge-þjónusta og færslugjald (20%) fyrirfram.",
-    "h3_s1_t1": "Opinber Verð- og Pakkatafla: Kvöld Ferðamanna",
-    "thT1Formula": "Kvöldsnið, dagar og hátíðir",
+    "title": "Kvöld fyrir gesti Mílanó 2027: Voya & Just Me",
+    "disp": "Kvöld fyrir gesti",
+    "exc": "Kvöld fyrir gesti Mílanó 2027: Voya & Just Me: raunhæfur samanburður, matseðlar, aldurshópar, næturmetró og bein kortabókun (20%) á nightlifemilan.com.",
+    "primaryAnc": "opinber bókun fyrir Kvöld fyrir gesti á nightlifemilan.com",
+    "h2_s1": "Kvöld fyrir gesti Mílanó 2027: Voya & Just Me: Raunhæfur Samanburður, Laus Sæti og Opinber Verðtafla",
+    "h3_s1_intro": "Hvernig þú velur rétt fyrir Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) án biðraða í vetrarkuldanum",
+    "lead_pre": "Skipulagning gamlárskvölds 31. desember í kringum Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) byggir á staðfestum upplýsingum um eldhús, hljóðvist og gestahóp í gegnum",
+    "lead_post": "þar sem Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) eru borin saman í rauntíma ásamt völdum valkostum eins og Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Í tengslum við Kvöld fyrir gesti sameina salirnir CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) hátíðarkvöldverð og miðnæturklúbb undir einu upphituðu þaki. Hvert sæti er staðfest eingöngu með öruggri kortagreiðslu á nightlifemilan.com eða með opinberum greiðslutengli á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eða 3 vaxtalausar greiðslur í gegnum Klarna og Scalapay allt að 2.500 EUR) með tafarlausri útgáfu persónulegs QR-kóða.",
+    "deep_p2": "Staðan í Mílanó þann 17. desember 2026: fyrir gamlárskvöld er bæði uppselt á TOM. The Ordinary Market og Radio Rooftop, en sumarstaðurinn Aria Club í San Siro er lokaður allan veturinn fram á vor. Gestir sem leita að Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) finna hins vegar staðfest sæti í upphituðum sölum hjá CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) með beinni yfirfærslu frá kvöldverði yfir á dansgólfið.",
+    "h3_s1_t1": "Opinber Pakka- og Verðtafla fyrir 31. Desember (Kvöld fyrir gesti)",
+    "thT1Formula": "Staðfestur pakki og tímar",
+    "h3_s1_t2": "Hvernig lesa á töfluna og bóka beint í Opinberu Greiðslugáttinni hér að neðan",
+    "deep_p3": "Eina samanburðartaflan hér að ofan tekur saman fyrir Kvöld fyrir gesti heimilisföng, tímasetningar, opinber verð hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30) og lokaupphæð með korti sem sýnir skýrt Concierge-þjónustu og Transaction Fees (20%; 15% eingöngu á fimm daga Alpapakkanum í Aprica). Með því að smella á Bóka á netinu í völdu línunni ferðu beint niður í Opinberu Greiðslugáttina án falinna gjalda við dyrnar.",
+    "h2_s2": "Framvinda Kvöldsins: Eldhús, Lifandi Sýning og Tónlist til 05:00",
+    "h3_s2_1": "Fast innanhússeldhús, fæðuofnæmi og vínþjónusta við borðið",
+    "s2_p1": "Þegar valkostir fyrir Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) eru skoðaðir tryggir fast eldhús á staðnum hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2) rólega framreiðslu á forréttum, heitum ítölskum milliréttum, aðalrétti og handgerðum eftirrétti fyrir kl. 23:45. Mataróskir — grænmetisseðill, glútenlaust fyrir selíakíu, laktósalaust eða skelfisksofnæmi — nægir að skrá í athugasemdir pöntunar fyrir 29. desember. Frá sjónarhóli matargerðar og hljóðvistar sameina valdir staðir fyrir Kvöld fyrir gesti eins og Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ekta mílanska hátíðarhefð — handbakað panettone við borðið, heitar gæfulinsubaunir eftir klukkan eitt um nóttina og Franciacorta eða kampavín — með stilltu hljóðstigi yfir kvöldverðinum svo samræður gangi áreynslulaust áður en dansgólfið opnar af fullum krafti.",
+    "h3_s2_2": "Frá lifandi tónlist yfir kvöldverði að miðnætti undir sama hlýja þaki",
+    "s2_p2": "Hinn stóri kosturinn hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Philipp's Milano (Via Daniele Manin 21) fyrir Kvöld fyrir gesti er að dvelja alla nóttina undir sama upphitaða þaki. Á meðan gestir venjulegra veitingastaða standa úti í kaldri þoku kl. 23:40 í leit að leigubíl, byggja listamennirnir hér upp stemninguna milli rétta, leiða niðurtalninguna kl. 00:00 með glas í hönd og afhenda plötusnúðnum sviðið til kl. 05:00 án nýrrar fatahengisbiðraðar.",
+    "h3_s2_3": "Fimm hagnýt ráð fyrir þægilegan hátíðarkvöldverð og áramót",
+    "s2_bullets": [
+      "Mætið í hátíðarkvöldverðinn milli kl. 19:45 og 20:30 hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30) fyrir rólega afhendingu yfirhafna og heitan forrétt.",
+      "Skráið fæðuofnæmi, grænmetisseðil eða sameiginlegt nafn hópsins í athugasemdir við greiðslu eða á WhatsApp +39 351 912 7047.",
+      "Með miða í miðnæturskál kl. 23:15 eða klúbbaðgang kl. 23:30 hjá Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eða Philipp's Milano (Via Daniele Manin 21), komið inn að minnsta kosti tuttugu mínútum fyrir miðnætti.",
+      "Hafið persónulega QR-kóðann tilbúinn í símanum ásamt frumriti vegabréfs eða persónuskilríkja.",
+      "Ef vinir greiða með sitt hvoru kortinu en vilja sitja við sama kvöldverðarborð skráið þið sama hópnafn í athugasemdir."
+    ],
+    "h2_s3": "Raunverulegur Aldur Gesta, Salarkort og Munurinn á Kvöldverði og VIP-Stúku",
+    "h3_s3_1": "Hverjir sækja hvern sal í raun: aldursmörk og stemning",
+    "s3_p1": "Algeng mistök um áramót eru að bóka eingöngu út frá veggspjaldi án þess að þekkja aldurinn við næstu borð. Í kringum Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) er aldursdreifingin (21-55) við Voya Rooftop Milano (85 m, Viale Achille Papa 30) skýr við innganginn: Pineta við Via Messina 38 tekur eingöngu á móti gestum á aldrinum 18–29 ára, Just Me undir Torre Branca og Philipp’s við Porta Nuova laða að sér glæsilegan hóp 28–48 ára, 20. hæðin á Voya Rooftop hentar pörum, alþjóðlegum gestum og háskólahópum, en Carlsberg ØL tekur vel á móti fjölskyldum með börn.",
+    "h3_s3_2": "Hvernig VIP-borð eftir miðnætti og 100% flöskuinneign virka",
+    "s3_p2": "Hópar sem vilja halda sínu eigin einkasvæði fram í birtingu hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) eða Philipp's Milano (Via Daniele Manin 21) velja samsettan pakka með kvöldverði og stúku eða sérstakt VIP-borð frá kl. 23:30. Á meðan hluta almennra kvöldverðarborða er breytt um kl. 23:45 fyrir aðaldansgólfið helst bókað VIP-borð ykkar til kl. 05:00 og breytir 100% lágmarksupphæðarinnar í kampavíns- og brennivínsflöskur af opinbera matseðlinum með einkaaðstoð og forgangsinngangi.",
+    "h3_s3_3": "Val á réttu borðsvæði á grunnmynd salarins",
+    "s3_bullets": [
+      "Borðþjónaður hátíðarkvöldverður: tilvalinn fyrir pör og litla hópa sem leggja áherslu á matargerð kl. 20:00–23:45 og frjálsan dans á eftir.",
+      "Samsettur pakki kvöldverður + VIP-stúka alla nóttina: heldur einkasófasettinu ykkar frá forrétti til klukkan fimm að morgni.",
+      "Privé við dansgólf eða útsýnissvalir: gott jafnvægi milli tónlistarstemningar, þægilegra sófa og flöskuþjónustu.",
+      "Sviðs- eða DJ-Super Privé: upphækkað útsýni, næði frá þvögunni og mesti forgangur í þjónustu.",
+      "Single Pass stakt sæti við sameiginlegt borð: hannað fyrir einstaklinga, pör eða þrjá vini á sama aldri."
+    ],
+    "h2_s4": "Hvernig Á að Velja fyrir Hópinn Þinn og Aðrir Hátíðardagar í Mílanó",
+    "h3_s4_1": "Pör, blandaðir vinahópar, einstaklingar eða fjölskyldur með börn",
+    "s4_p1": "Hver hópur upplifir Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) með ólíkum áherslum. Par sem metur rólegt samtal yfir matnum kýs útsýnið yfir borgina eða sögulega sali Voya Rooftop Milano (85 m, Viale Achille Papa 30); átta til tólf manna vinahópur með ólíkan tónlistarsmekk nýtur sín í rúmgóðum sölum eða tveimur aðskildum tónlistarrýmum eins og Philipp's Milano (Via Daniele Manin 21) og Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), en einstaklingar komast hjá kostnaði við heila stúku með aldursskiptum stökum sætum.",
+    "h3_s4_2": "Meira en 31. desember: jóladagur 25/12, rétttrúnaðaráramót 13/1 og vetrarkvöld",
+    "s4_p2": "Ef þið dveljið fleiri hátíðardaga í Mílanó í kringum Kvöld fyrir gesti og Voya Rooftop Milano (85 m, Viale Achille Papa 30) nær staðfest dagskrá yfir alla vikuna: fimmtudaginn 25. desember 2026 býður 20. hæð Voya Rooftop upp á opinberan jólamatseðil í 85 metra hæð yfir CityLife, Just Me er opið sjö kvöld í viku undir Torre Branca og miðvikudaginn 13. janúar 2027 fer þar fram opinber Rétttrúnaðaráramótahátíð.",
+    "h3_s4_3": "Tveggja mínútna leiðarvísir til að taka skjóta ákvörðun",
+    "s4_bullets": [
+      "Viltu 360 gráðu útsýni á 20. hæð (85 metrar) og sex rétta sjávarréttaseðil: veldu Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Leitarðu að glæsilegri lifandi sýningu yfir kvöldverði og toppklúbbi fram í birtingu: berðu saman Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Er allur hópurinn 18–29 ára og viljið ótakmarkað vín með matnum auk tveggja tónlistarsala: bókaðu Pineta við Via Messina 38.",
+      "Ferðastu með börn yngri en 12 ára og óskar eftir rólegum kvöldverði í miðbænum: veldu Carlsberg ØL við Porta Nuova eða barnaseðil Voya.",
+      "Ertu enn í vafa á milli tveggja sala: sendu fjölda gesta og meðalaldur á WhatsApp +39 351 912 7047 fyrir hlutlausa ráðgjöf."
+    ],
+    "h2_s5": "Klæðaburður Karla og Kvenna, Frumrit Skilríkja og Uppseldir Staðir",
+    "h3_s5_1": "Hverju á að klæðast (og hvað ber að forðast) fyrir greiðan aðgang á gamlárskvöld",
+    "s5_p1": "Á gamlárskvöld verndar snyrtilegur hátíðarklæðnaður við inngang Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) stemninguna fyrir alla gesti. Fyrir karla eru dökk jakkaföt eða stakur jakki með skyrtu og fínum skóm öruggasta valið; íþróttagöllum, hettupeysum, derhúfum, íþróttatöskum og hlaupaskóm er vísað frá. Fyrir konur henta síðkjólar, flauels- eða silkiklæðnaður og þægilegir hælar eða fín stígvél afar vel, með vöktuðu fatahengi innandyra.",
+    "h3_s5_2": "Skylda að framvísa frumriti vegabréfs eða persónuskilríkja við dyrnar",
+    "s5_p2": "Samkvæmt ítölskum öryggisreglum verða dyraverðir við Voya Rooftop Milano (85 m, Viale Achille Papa 30) og sali fyrir aldurshópinn 21-55 að skoða gilt frumrit skilríkja (vegabréf, nafnskírteini eða ökuskírteini). Myndir af skilríkjum á símaskjá eru ekki teknar gildar.",
+    "s5_bullets": [
+      "Hafðu alltaf meðferðis gilt frumrit vegabréfs, nafnskírteinis eða ökuskírteinis — mynd á síma gildir ekki.",
+      "Gakktu að bókunarrein ásamt hópnum þínum með QR-kóðann opinn og birtustig skjásins í hámarki.",
+      "Drekktu í hófi fyrir komu: ítölsk lög skylda dyraverði til að synja ölvuðu fólki um inngöngu.",
+      "Skildu vetrarúlpur eftir í vöktaða fatahenginu innandyra strax eftir komu."
+    ],
+    "h3_s5_3": "Fullt gagnsæi um uppselda staði og vetrardvöl sumarstaða",
+    "s5_p3": "Til að spara þér tíma í úreltar auglýsingar í kringum Kvöld fyrir gesti tökum við skýrt fram að fyrir 31. desember 2026 er bæði uppselt á TOM. The Ordinary Market og Radio Rooftop og sumargarðurinn Aria Club í San Siro er lokaður allan veturinn. Bókun á Voya Rooftop Milano (85 m, Viale Achille Papa 30) eða valkostum í Opinberu Greiðslugátt þessarar handbókar tryggir staðfestan aðgang.",
+    "h2_s6": "Næturmetró, Leigubílar, Einkabílstjóri NCC og Skref Kortabókunar",
+    "h3_s6_1": "Hvernig bein kortagreiðsla virkar og hvað heildarupphæðin felur í sér",
+    "s6_p1": "Á nightlifemilan.com eru hvorki notaðar reiðufjárgreiðslur á götunni né ótryggir pappírslistar: sætið þitt fyrir Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) er tryggt samstundis á netinu með greiðslukorti, Apple Pay, Google Pay eða í 3 vaxtalausum greiðslum með Klarna og Scalapay (allt að 2.500 EUR). Heildarupphæðin sem birtist fyrir greiðslu inniheldur opinbert verð staðarins ásamt Concierge-þjónustu og Transaction Fees (20%; 15% eingöngu á fimm daga Alpapakkanum í Aprica) án aukagjalda við dyrnar.",
+    "s6_steps": [
+      "Veldu stað (Voya Rooftop Milano (85 m, Viale Achille Papa 30) eða valkost) og pakka í Opinberu Greiðslugáttinni á þessari síðu.",
+      "Sláðu inn nákvæman fjölda gesta og skráðu ofnæmi eða sameiginlegt nafn borðsins í athugasemdir.",
+      "Ljúktu öruggri kortagreiðslu (eða 3 greiðslum með Klarna / Scalapay) í völdum gjaldmiðli.",
+      "Þú færð strax persónulegan QR-kóða í tölvupósti ásamt beinni aðstoð á WhatsApp (+39 351 912 7047) fram að inngangi."
+    ],
+    "h3_s6_2": "Samgöngur í Mílanó á gamlársnótt: ATM-næturmetró, leigubílar og NCC-bílar",
+    "s6_p2": "Milli kl. 23:00 og 03:30 er mikil eftirspurn eftir leigubílum í miðborg Mílanó, þannig að staðir nálægt metróstöðvum (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) í kringum Voya Rooftop Milano (85 m, Viale Achille Papa 30) veita mikið hagræði. Samgöngukerfi ATM lengir næturakstur á línum M1, M2, M3, M4 (beint frá Linate-flugvelli að San Babila) og M5 (CityLife Portello, Cenisio, Monumentale, Domodossola og Garibaldi) ásamt næturstrætisvögnum fram á morgun 1. janúar.",
+    "s6_bullets": [
+      "Helstu metróstöðvar fyrir þessa handbók: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — allar í nokkurra mínútna göngufæri frá dyrum.",
+      "Ef þið pantið NCC-smárútu eða einkabílstjóra fyrir heimferð kl. 03:30–05:00 skuluð þið ákveða tíma og götuhorn strax síðdegis.",
+      "Fyrir eigin bíl eru opin bílastæðahús allan sólarhringinn í Porta Nuova, Cadorna/Sempione og CityLife Portello.",
+      "Fyrir nafnabreytingar og leiðbeiningar svörum við daglega á WhatsApp +39 351 912 7047 og concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Hagnýt Tafla: Heimilisföng, Metróstöðvar, Komutímar og Klæðnaður",
+    "logisticsHeaders": [
+      "Staður",
+      "Heimilisfang og neðanjarðarlest",
+      "Ráðlögð koma",
+      "Klæðaburður"
+    ],
+    "s6_p3": "Deildu hagnýtu töflunni hér að ofan í hópspjallið ykkar svo allir hafi nákvæmt heimilisfang, næstu metróstöð og ráðlagðan komutíma fyrir Kvöld fyrir gesti (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Teymið okkar er til taks í opinberu tengiliðunum hér að neðan. Áður en lagt er af stað frá hótelinu til Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) skuluð þið ganga úr skugga um að allir í hópnum hafi vistað nákvæmt heimilisfang í símanum, séu með næga rafhlöðu fyrir QR-kóðann og klæðist fínum en þægilegum skóm fyrir bæði kvöldverð og dans í CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Hver er öruggasta leiðin til að bóka Kvöld fyrir gesti (Mílanó, Voya Rooftop, Just Me, Philipp's, Pineta) án vandræða við dyrnar?",
+    "faq1_a": "Berðu saman Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) í opinberu töflunni í fyrsta kafla og bókaðu beint í Opinberu Greiðslugáttinni á þessari síðu til að fá strax persónulegan QR-kóða.",
+    "faq2_q": "Þurfa gestir hátíðarkvöldverðarins að yfirgefa staðinn fyrir miðnætti og fara aftur í röð?",
+    "faq2_a": "Nei. Hjá Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) og Philipp's Milano (Via Daniele Manin 21) dvelja allir kvöldverðar- og hlaðborðsgestir innandyra í hlýjunni fyrir miðnæturskálina kl. 00:00 og alla klúbbnóttina til kl. 05:00.",
+    "faq3_q": "Útbýr eldhúsið glútenlausa, grænmetis- eða ofnæmismatseðla þann 31. desember?",
+    "faq3_a": "Já. Skráðu ofnæmi eða mataræði í athugasemdir við greiðslu (eða á WhatsApp +39 351 912 7047) fyrir 29. desember svo eldhúsið beri fram aðlagaða rétti samtímis borðinu þínu.",
+    "faq4_q": "Er hægt að greiða með reiðufé við dyrnar þann 31. desember í stað þess að bóka með korti á netinu?",
+    "faq4_a": "Áramótasæti eru eingöngu staðfest með korti á netinu (Visa, Mastercard, Amex, Apple Pay, Google Pay eða 3 greiðslur Klarna / Scalapay allt að 2.500 EUR); upphæðin inniheldur Concierge-þjónustu og Transaction Fees (20%).",
+    "faq5_q": "Dugir mynd af vegabréfi á símaskjá við öryggiseftirlitið?",
+    "faq5_a": "Nei. Ítalskar reglur krefjast gilds frumrits vegabréfs, nafnskírteinis eða ökuskírteinis, sérstaklega í sölum með 18–29 ára aldursmarki.",
+    "faq6_q": "Hvernig komumst við auðveldast aftur á hótelið eftir kl. 03:00 frá Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Notaðu næstu metróstöðvar (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) í framlengdum næturakstri ATM, opinberar leigubílastöðvar eftir kl. 03:30 eða fyrirfram bókaðan NCC-bílstjóra.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. hæð í 85 metra hæð · 6 rétta sjávarréttaseðill, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 rétta sjávarréttakvöldverður á 20. hæð (85 m útsýni) · Barnaseðill (0-11 ára)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Bóka á netinu · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Mán-Sun 7/7 · Aperitivo, Framreiddur Hátíðarkvöldverður & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu (19:30-05:30) · Klúbbaaðgangur frá 23:30 með drykk",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Bóka á netinu · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Fim-Lau Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu (20:30-05:00) · Aðgangur í miðnætursskál kl. 23:15 og veislu",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Bóka á netinu · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Ítalskur söngkvöldverður + 2 salir + 31.12 (ótakmarkað vín með kvöldverði)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. desember 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. desember 2026 · Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Bóka á netinu · Voya (25. desember 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Upphituð verönd Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Fjölskyldur og börn",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Framreiddur Hátíðarkvöldverður & Barnamatseðill",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Val á Pakka eftir Hópstærð og Komutíma (Kvöld Ferðamanna)",
-    "thT2": [
-      "Gestasnið & Forgangur",
-      "Valinn Staður í Mílanó & Pakki",
-      "Listaverð & Kortasamtala (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Mán-Sun 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. janúar 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. janúar 2027 · DJ Nazar Radchuk · Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 tungumál",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Bóka á netinu · Just Me (13. janúar 2027)"
       }
     ],
-    "h2_s2": "Matseðlar, Flöskuinneign og Dagskrá Kvöldsins: Kvöld Ferðamanna",
-    "h3_s2_1": "Hátíðarréttir, Innifalið Vín og Miðnæturkampavín á Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Mílanó, Ítalía): 1) Voya Rooftop 20. hæð í 85 metra hæð (85 m · 6 rétta sjávarréttaseðill · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mán-Sun 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Fim-Lau 30 EUR / VIP Privé-borð 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Ítalskur söngkvöldverður · 2 salir · 160/40 EUR) · Concierge-þjónusta og færslugjald (20%).",
-    "h3_s2_2": "Taktur Kvöldsins frá Kvöldverði kl. 20:00 til kl. 05:00 að Morgni",
-    "s2_p2": "Komutíminn ræður þægindum fyrir ferðalangar á Ítalíu sem leita að ekta kvöldlífi í Mílanó bæði um hátíðir og allt árið. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Ítalía -> Mílanó): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge-þjónusta og færslugjald (20%)). Kvöldverðargestir mæta kl. 19:45-20:30 með hraðri fatahengisþjónustu, en klúbba- og VIP-gestir mæta kl. 23:15-23:45 til að skála innandyra.",
-    "h3_s2_3": "Hagnýt Atriði (Kvöld Ferðamanna)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Mílanó & Gamlárskvöld 2027: 1) Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mán-Sun 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Fim-Lau 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ítalskur söngkvöldverður · 2 salir · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-þjónusta og færslugjald (20%) · Klarna / Scalapay 3x).",
-      "Mán-Sun 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. hæð í 85 metra hæð; Fim-Lau @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Ítalskur söngkvöldverður · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Ítalía -> Mílanó): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge-þjónusta og færslugjald (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Stemning, Gestaval og Heilsársgæði: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Af Hverju Teymi sem Starfar 52 Vikur á Ári Tryggir Fullkomið Gamlárskvöld",
-    "s3_p1": "Staðir með eigið eldhús, hljóðkerfi og VIP-þjónustu allt árið skila 31. desember 2026 hnökralausri upplifun. Aperitivo (19:30-21:00) -> Ítalskur söngkvöldverður / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-borð (23:30-05:00). Hljómburður, lýsing og öryggi á Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta fylgja hæμstu Mílanó-stöðlum.",
-    "h3_s3_2": "Staðsetning Borða, Aldursjafnvægi og Hljóðþægindi (ferðalangar á Ítalíu sem leita að ekta kvöldlífi í Mílanó bæði um hátíðir og allt árið)",
-    "s3_p2": "Rétti gestahópurinn skiptir jafnmiklu máli og matseðillinn. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Framreiddur Hátíðarkvöldverður 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-borð 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Upphituð verönd: Framreiddur Hátíðarkvöldverður 120 -> 144 EUR, Klúbbaaðgangur kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-borð 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: fullorðnir 75 -> 90 EUR, börn yngri en 12 ára 40 -> 48 EUR · Barnamatseðill: Pizza, Pasta, Cotoletta). Með upphækkuðum Super Privé-stúkum, svölum og útsýnisborðum tryggja Voya, Just Me, Philipp's & Pineta og 55 Milano, Bobino & Carlsberg ØL gott spjall yfir matnum og kraftmikla stemningu eftir miðnætti.",
-    "h3_s3_3": "VIP-Borða- og Magnum-Áætlun (Kvöld Ferðamanna)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Ítalskur söngkvöldverður / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé-borð (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Framreiddur Hátíðarkvöldverður 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-borð 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Upphituð verönd: Framreiddur Hátíðarkvöldverður 120 -> 144 EUR, Klúbbaaðgangur kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-borð 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: fullorðnir 75 -> 90 EUR, börn yngri en 12 ára 40 -> 48 EUR · Barnamatseðill: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Beinn Samanburður í Mílanó: Voya, Just Me, Philipp's & Pineta vs. 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Útsýni í 85 Metra Hæð, Couture Dinner Show eða Þekktur Garðklúbbur",
-    "s4_p1": "Með því að bera Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta saman við 55 Milano, Bobino & Carlsberg ØL sér hver hópur fljótt hvaða staður passar við tónlist, klæðaburð og fjárhag. Voya Rooftop Milano · 20. hæð í 85 metra hæð (Viale Achille Papa 30, M5 Portello / CityLife: 6 rétta sjávarréttaseðill · Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, börn allt að 11 ára 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, Klúbbaaðgangur kl. 23:30 80 -> 96 EUR, VIP Privé-borð 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Vinahópar, Pör, Fjölskyldur og Erlendir Ferðamenn",
-    "s4_p2": "Gagnsæ verð og salarkort fullkomna valið á Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gestir) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klúbbaaðgangur kl. 23:30 70 -> 84 EUR, VIP Privé-borð Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Framreiddur Hátíðarkvöldverður + ótakmarkað vín með kvöldverði 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salir Klúbbaaðgangur kl. 23:30 40 -> 48 EUR, VIP Privé-borð 350-1.500 EUR). Við mælum með einum borðstjóra til að ljúka kortagreiðslu eða samræma sæti á WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Fljótlegar Valreglur (Kvöld Ferðamanna)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mán-Sun 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ítalskur söngkvöldverður & 2 salir).",
-      "Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar)."
-    ],
-    "s5_p1": "Dyraeftirlit fyrir Kvöld Ferðamanna á Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) krefst Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Klæðaburður Smart Elegant, dökkur jakki eða kvöldkjóll eftir stað; íþróttaskór, gallabuxur með götum og íþróttagallar eru frávísaðir jafnvel með greiddum QR-miða. Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar); vaktað fatahengi tekur við yfirhöfnum strax eftir QR-skönnun.",
-    "s5_p2": "Að virða komugluggann hlífir ferðalangar á Ítalíu sem leita að ekta kvöldlífi í Mílanó bæði um hátíðir og allt árið við miðnæturösinni við Parco Sempione, Porta Nuova og CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Sé flokkur uppseldur segir óháð Super Partes móttaka okkar satt og rétt frá og leggur aðeins til laus borð sem henta.",
-    "s6_p1": "Hver kvöldverður, klúbbamiði og VIP-borð í þessari handbók (Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn)) er bókað eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) með Concierge-þjónusta og færslugjald (20%) skýrt sýndu fyrir greiðslu (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) og tafarlausri staðfestingu.",
-    "s6_p2": "Aðgengi að Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) og 55 Milano, Bobino & Carlsberg ØL er greitt um M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Notaðu leyfisbundna hvíta leigubíla, einkabílstjóra NCC á Mercedes V-Class eða ATM næturmetró M1-M5 og næturvagna NM1-NM4 utan ZTL-myndavélasvæða. Við komu á Malpensa MXP, Linate M4 eða Bergamo BGY má panta einkabílstjóra á WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hvernig virka verð og kortabókun á netinu (20%) fyrir Kvöld Ferðamanna?",
-    "faq1_a": "365 · Mílanó & Gamlárskvöld 2027: 1) Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Mán-Sun 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Fim-Lau 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Ítalskur söngkvöldverður · 2 salir · Via Messina 38). Hver kvöldverður, klúbbamiði og VIP-borð í þessari handbók (Bestu Kvöldin, Dinner Show & Þakbarir í Mílanó (Ferðamenn)) er bókað eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) með Concierge-þjónusta og færslugjald (20%) skýrt sýndu fyrir greiðslu (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) og tafarlausri staðfestingu.",
-    "faq2_q": "Hvaða opnu staðir í Mílanó henta best fyrir Kvöld Ferðamanna þann 31. desember 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Mán-Sun 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Ítalskur söngkvöldverður & 2 salir). Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna.",
-    "faq3_q": "Hvaða klæðaburður, skilríki og samgöngur gilda á Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Dökk jakkaföt eða glæsilegur kvöldklæðnaður"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Hátíðarklæðnaður eða þriðja áratugar Gatsby-glæsileiki"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Sérsniðin jakkaföt eða hátískukvöldkjóll"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Snyrtilegur kvöldklæðnaður (rauðir og svartir tónar, 18-29 ára)"
+      ]
+    ]
   },
   "uk": {
-    "title": "Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів",
+    "title": "Вечори для туристів Мілан 2027: Voya & Just Me",
     "disp": "Вечори для туристів",
-    "exc": "Вечори для туристів у Мілані (Новий рік 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Онлайн-бронь карткою (20%) на nightlifemilan.com.",
-    "primaryAnc": "офіційна афіша міжнародних вечірок, панорамних терас та вечерь-шоу в Мілані",
-    "h2_s1": "Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів: Офіційні ціни, реальні місця та пряме бронювання карткою",
-    "h3_s1_intro": "Чому мандрівники Італією, які шукають яскраві міланські вечори на свята та цілий рік бронюють Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta до грудневого закриття квот",
-    "lead_pre": "Організація програми «Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів» із закріпленим столом, перевіреними тарифами та спокійним входом починається на",
-    "lead_post": "де Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) та 55 Milano, Bobino & Carlsberg ØL підтверджуються виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay). 365 · Мілан & Новий рік 2027: 1) Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пн-Нд 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чт-Сб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Італійська співоча вечеря · 2 зали · Via Messina 38). Кожне замовлення миттєво формує іменний QR-код і розподіл столу через консьєрж-службу.",
-    "deep_p2": "365 + Новий рік 2027 (Мілан, Італія): 365 · Мілан & Новий рік 2027: 1) Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пн-Нд 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чт-Сб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Італійська співоча вечеря · 2 зали · Via Messina 38). У Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) архітектура зали органічно поєднує гала-вечерю та опівнічний танцпол під одним дахом, тому мандрівники Італією, які шукають яскраві міланські вечори на свята та цілий рік проводять усю ніч у теплі без переїздів крізь зимовий туман до 00:00. 1) Voya Rooftop Milano · 20 поверх на висоті 85 метрів (Viale Achille Papa 30, M5 Portello / CityLife: 6 страв із морепродуктів · Сервірована гала-вечеря 300 -> 360 EUR, діти до 11 років 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервірована гала-вечеря 300 -> 360 EUR, Клубний вхід з 23:30 80 -> 96 EUR, VIP-стіл Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гості) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубний вхід з 23:30 70 -> 84 EUR, VIP-стіл Privé Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервірована гала-вечеря + безлімітне вино під час вечері 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 зали Клубний вхід з 23:30 40 -> 48 EUR, VIP-стіл Privé 350-1.500 EUR).",
-    "deep_p3": "Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку. Обираючи Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів, гості порівнюють лише реально відкриті заклади: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пн-Нд 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Італійська співоча вечеря & 2 зали). Підсумкова сума онлайн заздалегідь включає Сервіс консьєржа та комісія транзакції (20%).",
-    "h3_s1_t1": "Офіційна таблиця цін і форматів: Вечори для туристів",
-    "thT1Formula": "Вечірній формат, дні тижня та свята",
+    "exc": "Вечори для туристів Мілан 2027: Voya & Just Me: чесне порівняння, меню, вік гостей, нічне метро та бронювання карткою (20%) на nightlifemilan.com.",
+    "primaryAnc": "офіційне бронювання Вечори для туристів на nightlifemilan.com",
+    "h2_s1": "Вечори для туристів Мілан 2027: Voya & Just Me: Реальне Порівняння, Вільні Місця та Офіційна Таблиця Цін",
+    "h3_s1_intro": "Як правильно обрати варіант для теми «Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta)» без черг на холоді",
+    "lead_pre": "Планування ночі 31 грудня навколо запиту «Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta)» спирається на перевірені факти про кухню, акустику залу та склад гостей через",
+    "lead_post": "де в реальному часі зібрані Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) і Philipp's Milano (Via Daniele Manin 21) разом із перевіреними альтернативами на кшталт Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). У межах напряму Вечори для туристів простори CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) поєднують святкову гала-вечерю та опівнічний клуб під одним теплим дахом. Кожне місце підтверджується виключно захищеною оплатою карткою на nightlifemilan.com або за офіційним платіжним посиланням у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay чи 3 платежі без відсотків через Klarna і Scalapay до 2.500 EUR) із миттєвою видачею іменного QR-ваучера.",
+    "deep_p2": "Актуальний стан у Мілані станом на 17 грудня 2026 року: на новорічну ніч проєкти TOM. The Ordinary Market та Radio Rooftop повністю розпродані, а літній майданчик Aria Club біля Сан-Сіро зачинений на весь зимовий сезон до весни. Натомість гості, які шукають Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta), отримують підтверджені місця в опалюваних залах CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) із прямим переходом від вечері до танцполу.",
+    "h3_s1_t1": "Офіційна Таблиця Пакетів і Цін на 31 Грудня (Вечори для туристів)",
+    "thT1Formula": "Підтверджений формат і час",
+    "h3_s1_t2": "Як читати таблицю та забронювати місце в Офіційній Касі нижче",
+    "deep_p3": "Єдина порівняльна таблиця вище об’єднує для Вечори для туристів точні адреси, графік роботи, офіційні ціни в Voya Rooftop Milano (85 m, Viale Achille Papa 30) та підсумкову суму карткою, яка відкрито включає Сервіс Консьєржа та Transaction Fees (20%; 15% лише для п’ятиденного альпійського туру в Апріці). Натиснувши «Бронювати онлайн» у вибраному рядку, ви переходите безпосередньо до Офіційної Каси нижче без жодних прихованих доплат на вході.",
+    "h2_s2": "Як Проходить Вечір на Практиці: Кухня, Живе Шоу та Музика до 05:00",
+    "h3_s2_1": "Власна постійна кухня, харчові алергії та подача вина до столу",
+    "s2_p1": "Обираючи формат для «Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta)», зверніть увагу на наявність постійної власної кухні в Voya Rooftop Milano (85 m, Viale Achille Papa 30) та Just Me Milano (Torre Branca, Viale Luigi Camoens 2): закуски, гарячі італійські перші страви, основна страва та авторський десерт подаються у спокійному ресторанному темпі до 23:45. Будь-які побажання щодо харчування — вегетаріанське меню, безглютенові страви при целіакії, безлактозна подача чи алергія на морепродукти — достатньо вказати в примітках до замовлення до 29 грудня. З гастрономічного та акустичного погляду локації напряму «Вечори для туристів» — насамперед Voya Rooftop Milano (85 m, Viale Achille Papa 30) і Just Me Milano (Torre Branca, Viale Luigi Camoens 2) — поєднують справжні міланські новорічні традиції (ремісничий панетоне на столі, теплу сочевицю на щастя після першої години ночі та келихи Франчакорти чи шампанського) зі збалансованим звуком під час вечері для комфортної розмови до відкриття головного танцполу.",
+    "h3_s2_2": "Від живої програми під час вечері до опівнічного тосту під одним дахом",
+    "s2_p2": "Друга суттєва перевага бронювання в Voya Rooftop Milano (85 m, Viale Achille Papa 30) або Philipp's Milano (Via Daniele Manin 21) (Вечори для туристів) — можливість провести всю ніч в одній теплій будівлі. Поки гості звичайних ресторанів без танцполу о 23:40 стоять у холодному тумані в пошуках вільного таксі, тут живі виступи артистів поступово підіймають настрій між стравами, підводять до зворотного відліку о 00:00 із келихом у руці та переходять у сет діджея до 05:00 ранку без повторної черги в гардероб.",
+    "h3_s2_3": "П’ять практичних порад для комфортної вечері та зустрічі Нового року",
+    "s2_bullets": [
+      "Приходьте на гала-вечерю між 19:45 та 20:30 до Voya Rooftop Milano (85 m, Viale Achille Papa 30), щоб спокійно здати верхній одяг і отримати гарячу першу закуску.",
+      "Вкажіть харчові алергії, вегетаріанське меню або спільну назву компанії в примітках до оплати чи у WhatsApp +39 351 912 7047.",
+      "Із квитком на келих о 23:15 або клубним входом о 23:30 до Just Me Milano (Torre Branca, Viale Luigi Camoens 2) чи Philipp's Milano (Via Daniele Manin 21) заходьте щонайменше за двадцять хвилин до опівночі.",
+      "Тримайте напоготові іменний QR-код у телефоні разом із фізичним оригіналом паспорта або посвідчення особи.",
+      "Якщо друзі платять окремими картками, але хочуть сидіти за одним столом на вечері, впишіть однакову назву групи в примітках."
+    ],
+    "h2_s3": "Реальний Вік Публіки, План Залу та Різниця між Вечерею і VIP-Ложею",
+    "h3_s3_1": "Хто насправді відвідує кожен зал: вікові групи та атмосфера",
+    "s3_p1": "Поширена помилка на Новий рік — бронювати лише за афішею, не знаючи реального віку за сусідніми столами. Для запиту «Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta)» віковий профіль (21-55) навколо Voya Rooftop Milano (85 m, Viale Achille Papa 30) чітко підтримується на вході: Pineta на Via Messina 38 приймає виключно молодь 18–29 років, Just Me під вежею Torre Branca та Philipp’s біля Porta Nuova збирають елегантну аудиторію 28–48 років, 20-й поверх Voya Rooftop обирають пари, іноземні гості та студентські компанії, а Carlsberg ØL чудово підходить родинам із дітьми.",
+    "h3_s3_2": "Як працюють VIP-столи після опівночі та 100% депозит на пляшки",
+    "s3_p2": "Компанії, які бажають зберегти власну приватну зону до світанку в Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) або Philipp's Milano (Via Daniele Manin 21), обирають комбінований пакет «вечеря плюс ложа» або окремий VIP-стіл із 23:30. Тоді як частина столів, призначених лише для вечері, близько 23:45 трансформується під центральний танцпол, заброньована VIP-ложа залишається за вами до 05:00 і перетворює 100% мінімального депозиту на пляшки шампанського та преміальних напоїв за офіційним меню з персональним офіціантом і пріоритетним входом.",
+    "h3_s3_3": "Вибір оптимальної зони столу на схемі залу",
+    "s3_bullets": [
+      "Стіл із сервірованою гала-вечерею: ідеально для пар і невеликих компаній із фокусом на гастрономію 20:00–23:45 та вільні танці після.",
+      "Комбінований пакет «вечеря + VIP-ложа на всю ніч»: зберігає ваші приватні дивани від закусок до п’ятої ранку.",
+      "Privé біля танцполу або панорамний балкон: вдалий баланс музичної енергії, зручних диванів та подачі пляшок.",
+      "Super Privé біля сцени або пульта DJ: піднятий огляд, приватність від натовпу та найвищий пріоритет обслуговування.",
+      "Індивідуальне місце Single Pass за спільним столом: створене для соло-мандрівників, пар або трьох друзів однієї вікової групи."
+    ],
+    "h2_s4": "Як Обрати Під Вашу Компанію та Інші Святкові Дати в Мілані",
+    "h3_s4_1": "Пари, змішані компанії друзів, мандрівники наодинці або сім’ї з дітьми",
+    "s4_p1": "Кожна компанія сприймає Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta) зі своїми пріоритетами. Пара, яка цінує спокійну розмову за вечерею, надасть перевагу панорамному краєвиду або історичним залам Voya Rooftop Milano (85 m, Viale Achille Papa 30); компанія з восьми–дванадцяти друзів із різними музичними смаками оцінить просторі зали чи два окремі танцполи, як у Philipp's Milano (Via Daniele Manin 21) та Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), а мандрівники наодинці уникнуть витрат на цілу ложу завдяки індивідуальним місцям за віком.",
+    "h3_s4_2": "Не лише 31 грудня: Різдво 25.12, Православний Новий рік 13.01 та зимові вечори",
+    "s4_p2": "Якщо ви проводите в Мілані кілька святкових днів навколо Вечори для туристів та Voya Rooftop Milano (85 m, Viale Achille Papa 30), перевірена програма охоплює весь тиждень: у четвер 25 грудня 2026 року 20-й поверх Voya Rooftop подає офіційне різдвяне меню на висоті 85 метрів над CityLife, Just Me працює сім вечорів на тиждень під Torre Branca, а в середу 13 січня 2027 року приймає офіційний Православний Новий рік із DJ Nazar Radchuk.",
+    "h3_s4_3": "Швидкий орієнтир для вибору за дві хвилини",
+    "s4_bullets": [
+      "Бажаєте панораму 360 градусів на 20-му поверсі (85 метрів) і морське меню з шести страв: обирайте Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Шукаєте яскраве живе шоу під час вечері та топовий клуб до світанку: порівняйте Voya Rooftop Milano (85 m, Viale Achille Papa 30) і Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Усій компанії 18–29 років і потрібне безлімітне вино за вечерею плюс два музичні зали: бронюйте Pineta на Via Messina 38.",
+      "Подорожуєте з дітьми до 12 років і хочете спокійну вечерю за столом у центрі: оберіть Carlsberg ØL біля Porta Nuova або дитяче меню Voya.",
+      "Ще вагаєтеся між двома залами: напишіть кількість гостей і середній вік у WhatsApp +39 351 912 7047 для неупередженої поради."
+    ],
+    "h2_s5": "Вечірній Одяг для Чоловіків і Жінок, Оригінал Документа та Розпродані Клуби",
+    "h3_s5_1": "Що вдягнути (і чого уникати) для легкого входу в новорічну ніч",
+    "s5_p1": "У новорічну ніч охайне вечірнє вбрання на вході до Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) та Philipp's Milano (Via Daniele Manin 21) береже святкову атмосферу для всіх гостей. Для чоловіків безпрограшний вибір — темний костюм або піджак із сорочкою та чистим класичним взуттям; спортивні костюми, худі, кепки, спортивні сумки та бігові кросівки не допускаються. Для жінок чудово пасують вечірні сукні, оксамитові чи шовкові комплекти та зручні підбори або елегантні ботильйони; усередині працює охоронюваний гардероб.",
+    "h3_s5_2": "Обов’язковий фізичний оригінал паспорта або посвідчення особи на вході",
+    "s5_p2": "Згідно з італійськими правилами громадської безпеки служба охорони на вході до Voya Rooftop Milano (85 m, Viale Achille Papa 30) та залів вікової категорії 21-55 зобов’язана перевірити дійсний фізичний оригінал документа (закордонний паспорт, ID-картку або водійське посвідчення). Фотографії документів на екрані смартфона не приймаються.",
+    "s5_bullets": [
+      "Завжди майте при собі фізичний оригінал паспорта, ID-картки або водійського посвідчення — фото на телефоні не діє.",
+      "Підходьте до коридору бронювань разом зі своєю групою з відкритим QR-кодом і максимальною яскравістю екрана.",
+      "Вживайте алкоголь помірно до прибуття: італійський закон зобов’язує охорону відмовляти у вході нетверезим відвідувачам.",
+      "Здавайте зимові пальта у внутрішній охоронюваний гардероб одразу після сканування коду."
+    ],
+    "h3_s5_3": "Повна відкритість щодо розпроданих і зачинених узимку закладів",
+    "s5_p3": "Щоб ви не витрачали час на застарілі оголошення щодо Вечори для туристів, відкрито повідомляємо: на 31 грудня 2026 року квитки в TOM. The Ordinary Market та Radio Rooftop повністю розпродані, а літній сад Aria Club у Сан-Сіро зачинений на всю зиму. Бронювання Voya Rooftop Milano (85 m, Viale Achille Papa 30) або альтернатив через Офіційну Касу цього гіда гарантує підтверджений вхід.",
+    "h2_s6": "Нічне Метро, Таксі, Приватний Водій NCC та Кроки Бронювання Карткою",
+    "h3_s6_1": "Як працює миттєва оплата карткою і що входить у підсумкову суму",
+    "s6_p1": "На nightlifemilan.com не використовуються готівкові завдатки вуличним промоутерам чи ненадійні паперові списки: ваше місце для запиту «Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta)» (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) миттєво закріплюється онлайн платіжною карткою, Apple Pay, Google Pay або у 3 платежі без переплат через Klarna і Scalapay (до 2.500 EUR). Показана перед оплатою сума вже включає офіційну ціну закладу та Сервіс Консьєржа і Transaction Fees (20%; 15% лише для п’ятиденного альпійського туру в Апріці) без жодних доплат на вході.",
+    "s6_steps": [
+      "Оберіть заклад (Voya Rooftop Milano (85 m, Viale Achille Papa 30) або альтернативу) і потрібний пакет в Офіційній Касі на цій сторінці.",
+      "Вкажіть точну кількість гостей і додайте в примітки можливі алергії або спільне ім’я столу.",
+      "Завершіть захищену оплату карткою (або у 3 платежі Klarna / Scalapay) у зручній валюті.",
+      "Миттєво отримайте іменний QR-код на електронну пошту та пряму підтримку у WhatsApp (+39 351 912 7047) до моменту входу."
+    ],
+    "h3_s6_2": "Пересування Міланом у новорічну ніч: нічне метро ATM, таксі та авто NCC",
+    "s6_p2": "Між 23:00 та 03:30 попит на таксі в центрі Мілана максимальний, тому заклади поруч зі станціями метро (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) поблизу Voya Rooftop Milano (85 m, Viale Achille Papa 30) дають величезну практичну перевагу. Міська мережа ATM подовжує нічну роботу ліній M1, M2, M3, M4 (пряма лінія з аеропорту Лінате до San Babila) та M5 (CityLife Portello, Cenisio, Monumentale, Domodossola і Garibaldi) за підтримки нічних автобусів до ранку 1 січня.",
+    "s6_bullets": [
+      "Ключові станції метро для цього гіда: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — усі за кілька хвилин пішки від входу.",
+      "Якщо замовляєте мінівен NCC або приватного водія на повернення о 03:30–05:00, узгодьте час і перехрестя ще вдень.",
+      "Для власного авто працюють цілодобові криті паркінги в районах Porta Nuova, Cadorna/Sempione та CityLife Portello.",
+      "Щодо зміни імен або маршруту наша служба відповідає щодня у WhatsApp +39 351 912 7047 та на concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Практична Таблиця: Адреси, Станції Метро, Час Прибуття та Дрес-код",
+    "logisticsHeaders": [
+      "Заклад",
+      "Адреса та станція метро",
+      "Рекомендований вхід",
+      "Дрес-код"
+    ],
+    "s6_p3": "Надішліть практичну таблицю вище в спільний чат вашої компанії, щоб кожен мав точну адресу, найближчу станцію метро та рекомендований час прибуття для Вечори для туристів (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Наша команда на зв’язку за офіційними контактами нижче. Перед виїздом із готелю до Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) переконайтеся, що кожен учасник компанії зберіг точну адресу входу в телефоні, має заряджений акумулятор для показу QR-ваучера та обрав елегантне, але зручне взуття для вечері й танців у просторах CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Який найнадійніший спосіб забронювати Вечори для туристів (Мілан, Voya Rooftop, Just Me, Philipp's, Pineta) без сюрпризів на вході?",
+    "faq1_a": "Порівняйте Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) та Philipp's Milano (Via Daniele Manin 21) в офіційній таблиці першого розділу й оформіть бронювання безпосередньо в Офіційній Касі на цій сторінці з миттєвим отриманням іменного QR-коду.",
+    "faq2_q": "Чи потрібно гостям гала-вечері виходити із залу перед опівніччю та знову стояти в черзі?",
+    "faq2_a": "Ні. У Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) та Philipp's Milano (Via Daniele Manin 21) усі гості вечері й фуршету залишаються в теплому залі на опівнічний тост о 00:00 і всю клубну програму до 05:00.",
+    "faq3_q": "Чи готує кухня безглютенові, вегетаріанські або алергенні меню 31 грудня?",
+    "faq3_a": "Так. Зазначте алергії чи дієту в примітках під час оплати (або у WhatsApp +39 351 912 7047) до 29 грудня, і кухня подасть адаптовані страви одночасно з вашим столом.",
+    "faq4_q": "Чи можна 31 грудня заплатити готівкою на вході замість попереднього онлайн-бронювання карткою?",
+    "faq4_a": "Новорічні місця підтверджуються виключно карткою онлайн (Visa, Mastercard, Amex, Apple Pay, Google Pay або 3 частини Klarna / Scalapay до 2.500 EUR); сума включає Сервіс Консьєржа та Transaction Fees (20%).",
+    "faq5_q": "Чи достатньо фотографії паспорта на екрані телефона під час перевірки охороною?",
+    "faq5_a": "Ні. Італійські правила вимагають дійсний фізичний оригінал паспорта, ID-картки або водійського посвідчення, особливо в залах із віковим цензом 18–29 років.",
+    "faq6_q": "Як найпростіше повернутися до готелю після 03:00 із Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Скористайтеся найближчими станціями метро (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) під час подовженої нічної роботи ATM, офіційними стоянками таксі після 03:30 або заздалегідь замовленим авто NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20 поверх на висоті 85 метрів · 6 страв із морепродуктів, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамна морська вечеря з 6 страв на 20-му поверсі (85 м) · Дитяче меню (0-11 років)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Забронювати · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Пн-Нд 7/7 · Aperitivo, Сервірована гала-вечеря & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Сервірована гала-вечеря з 5 страв із живим шоу (19:30-05:30) · Клубний вхід з 23:30 із напоєм",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Забронювати · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Чт-Сб Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Сервірована гала-вечеря з 5 страв із живим шоу (20:30-05:00) · Вхід на опівнічний келих о 23:15 та вечірка",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Забронювати · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Італійська співоча вечеря + 2 зали + 31.12 (безлімітне вино під час вечері)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25 грудня 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25 грудня 2026 · Сервірована гала-вечеря з 5 страв із живим шоу (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Забронювати · Voya (25 грудня 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Тепла зимова тераса Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Сім'ї та діти",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Сервірована гала-вечеря & Дитяче меню",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Підбір формату під склад компанії та час прибуття (Вечори для туристів)",
-    "thT2": [
-      "Профіль гостей та пріоритет",
-      "Рекомендований заклад Мілана та формат",
-      "Тариф та сума карткою (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Пн-Нд 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13 січня 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13 січня 2027 · DJ Nazar Radchuk · Сервірована гала-вечеря з 5 страв із живим шоу",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 мов",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Забронювати · Just Me (13 січня 2027)"
       }
     ],
-    "h2_s2": "Меню, депозити на пляшки та таймінг ночі: Вечори для туристів",
-    "h3_s2_1": "Подача страв, винний супровід і тост опівночі в Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Мілан, Італія): 1) Voya Rooftop 20 поверх на висоті 85 метрів (85 m · 6 страв із морепродуктів · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пн-Нд 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Чт-Сб 30 EUR / VIP-стіл Privé 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Італійська співоча вечеря · 2 зали · 160/40 EUR) · Сервіс консьєржа та комісія транзакції (20%).",
-    "h3_s2_2": "Ритм вечора від збору гостей о 20:00 до світанку о 05:00",
-    "s2_p2": "Точний час прибуття визначає комфорт для категорії «мандрівники Італією, які шукають яскраві міланські вечори на свята та цілий рік». Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Італія -> Мілан): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Сервіс консьєржа та комісія транзакції (20%)). Гості вечері заходять із 19:45 до 20:30 зі швидким гардеробом, а власники клубних квитків і VIP-столів приїжджають із 23:15 до 23:45, щоб зустріти північ усередині зали.",
-    "h3_s2_3": "Ключові практичні деталі (Вечори для туристів)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Мілан & Новий рік 2027: 1) Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пн-Нд 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чт-Сб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Італійська співоча вечеря · 2 зали · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Сервіс консьєржа та комісія транзакції (20%) · Klarna / Scalapay 3x).",
-      "Пн-Нд 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20 поверх на висоті 85 метрів; Чт-Сб @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Італійська співоча вечеря · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Італія -> Мілан): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Сервіс консьєржа та комісія транзакції (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Атмосфера, публіка та цілорічний рівень: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Чому команда, яка працює 52 тижні на рік, гарантує бездоганний Новий рік",
-    "s3_p1": "Заклади з власною кухнею, звуком і VIP-сервісом протягом усього року проводять ніч 31 грудня 2026 року без збоїв. Aperitivo (19:30-21:00) -> Італійська співоча вечеря / Couture Dinner Show (20:30-23:30) -> Club & VIP-стіл Privé (23:30-05:00). Акустика, світлове шоу та охорона в Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta відточені цілий рік.",
-    "h3_s3_2": "Розташування столів, віковий баланс і акустика для категорії «мандрівники Італією, які шукають яскраві міланські вечори на свята та цілий рік»",
-    "s3_p2": "Правильне оточення важливе не менше за гастрономію. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервірована гала-вечеря 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP-стіл Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Тепла зимова тераса: Сервірована гала-вечеря 120 -> 144 EUR, Клубний вхід з 23:30 35-50 -> 42-60 EUR, VIP-стіл Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: дорослі 75 -> 90 EUR, діти до 12 років 40 -> 48 EUR · Дитяче меню: Pizza, Pasta, Cotoletta). Завдяки подіумам Super Privé, бельетажу та панорамним столам Voya, Just Me, Philipp's & Pineta і 55 Milano, Bobino & Carlsberg ØL зберігають комфорт розмови за вечерею та потужний драйв після півночі.",
-    "h3_s3_3": "Стратегія бронювання VIP-столів і магнумів (Вечори для туристів)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Італійська співоча вечеря / Couture Dinner Show (20:30-23:30) -> Club & VIP-стіл Privé (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервірована гала-вечеря 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP-стіл Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Тепла зимова тераса: Сервірована гала-вечеря 120 -> 144 EUR, Клубний вхід з 23:30 35-50 -> 42-60 EUR, VIP-стіл Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: дорослі 75 -> 90 EUR, діти до 12 років 40 -> 48 EUR · Дитяче меню: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Пряме порівняння в Мілані: Voya, Just Me, Philipp's & Pineta та 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Панорама 85 метрів, кутюрна вечеря-шоу або культовий клуб у парку",
-    "s4_p1": "Зіставлення Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta та 55 Milano, Bobino & Carlsberg ØL допомагає за кілька хвилин обрати ідеальну музику, дрескод і бюджет. Voya Rooftop Milano · 20 поверх на висоті 85 метрів (Viale Achille Papa 30, M5 Portello / CityLife: 6 страв із морепродуктів · Сервірована гала-вечеря 300 -> 360 EUR, діти до 11 років 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервірована гала-вечеря 300 -> 360 EUR, Клубний вхід з 23:30 80 -> 96 EUR, VIP-стіл Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Компанії друзів, пари, родини та іноземні мандрівники",
-    "s4_p2": "Прозорість розрахунків і планування залів завершують вибір за темою «Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів». Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гості) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубний вхід з 23:30 70 -> 84 EUR, VIP-стіл Privé Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервірована гала-вечеря + безлімітне вино під час вечері 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 зали Клубний вхід з 23:30 40 -> 48 EUR, VIP-стіл Privé 350-1.500 EUR). Радимо оформити єдине карткове замовлення від одного координатора столу або узгодити посадку у WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Швидкі орієнтири вибору (Вечори для туристів)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пн-Нд 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Італійська співоча вечеря & 2 зали).",
-      "Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає)."
-    ],
-    "s5_p1": "Фейсконтроль на програмі «Вечори для туристів» у Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) вимагає стилю: Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Дрескод Smart Elegant, темний піджак або вечірня сукня залежно від зали; бігові кросівки, спортивні костюми та рвані джинси означають відмову навіть із оплаченим QR-кодом. Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає); внутрішній гардероб під охороною приймає верхній одяг одразу після сканування QR.",
-    "s5_p2": "Прибуття у вказане вікно береже гостей (мандрівники Італією, які шукають яскраві міланські вечори на свята та цілий рік) від опівнічного піку біля Parco Sempione, Porta Nuova та CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Якщо квоту закрито, наш незалежний консьєрж Super Partes чесно повідомить про це і запропонує лише реально відкриті відповідні столи.",
-    "s6_p1": "Кожна вечеря, клубний квиток і VIP-стіл із цього путівника («Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів») бронюється виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay); підсумкова сума прозоро включає Сервіс консьєржа та комісія транзакції (20%) (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) із миттєвим електронним ваучером.",
-    "s6_p2": "Дістатися до Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) та 55 Milano, Bobino & Carlsberg ØL зручно через M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Користуйтеся ліцензованими білими таксі, приватним водієм NCC на Mercedes V-Class або нічним метро ATM M1-M5 і автобусами NM1-NM4 поза зонами камер ZTL. При прильоті в Мальпенсу MXP, Лінате M4 або Бергамо BGY замовляйте приватного водія у WhatsApp +39 351 912 7047.",
-    "faq1_q": "Як працюють тарифи та онлайн-бронювання карткою (20%) для «Вечори для туристів»?",
-    "faq1_a": "365 · Мілан & Новий рік 2027: 1) Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пн-Нд 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чт-Сб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Італійська співоча вечеря · 2 зали · Via Messina 38). Кожна вечеря, клубний квиток і VIP-стіл із цього путівника («Найкращі вечори, вечері-шоу та руфтопи Мілана для туристів») бронюється виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay); підсумкова сума прозоро включає Сервіс консьєржа та комісія транзакції (20%) (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) із миттєвим електронним ваучером.",
-    "faq2_q": "Які відкриті заклади Мілана найкраще підходять для «Вечори для туристів» 31 грудня 2026 року?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пн-Нд 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Італійська співоча вечеря & 2 зали). Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку.",
-    "faq3_q": "Який дрескод, документ і маршрут діють у Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Темний костюм або елегантна вечірня сукня"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Вечірній образ або естетика 1920-х Великий Гетсбі"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Костюм індивідуального крою або кутюрна сукня"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Вишуканий вечірній стиль (червоно-чорні акценти, 18-29 років)"
+      ]
+    ]
   },
   "sq": {
-    "title": "Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë)",
-    "disp": "Mbrëmje për Turistë",
-    "exc": "Mbrëmje për Turistë në Milano (Viti i Ri 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Rezervim me kartë (20%) në nightlifemilan.com.",
-    "primaryAnc": "kalendari zyrtar i netëve ndërkombëtare, tarracave dhe dinner show në Milano",
-    "h2_s1": "Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë): Çmimet Zyrtare, Vendet Reale & Rezervimi Direkt me Kartë",
-    "h3_s1_intro": "Pse udhëtarë dhe turistë në Itali që kërkojnë mbrëmje autentike milaneze në festa dhe gjithë vitin rezervojnë Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta para mbylljes së kuotave në dhjetor",
-    "lead_pre": "Planifikimi i Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë) me tavolinë të caktuar, çmime të verifikuara dhe hyrje të qetë nis në",
-    "lead_post": "ku Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) dhe 55 Milano, Bobino & Carlsberg ØL konfirmohen ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay). 365 · Milano & Viti i Ri 2027: 1) Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Hën-Die 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Enj-Sht 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Darkë italiane me këngë · 2 salla · Via Messina 38). Çdo porosi lëshon menjëherë kodin QR personal dhe vendosjen e tavolinës nga concierge.",
-    "deep_p2": "365 + Viti i Ri 2027 (Milano, Itali): 365 · Milano & Viti i Ri 2027: 1) Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Hën-Die 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Enj-Sht 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Darkë italiane me këngë · 2 salla · Via Messina 38). Në Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) arkitektura e sallës bashkon darkën gala dhe pistën e mesnatës nën një çati, ndaj udhëtarë dhe turistë në Itali që kërkojnë mbrëmje autentike milaneze në festa dhe gjithë vitin qëndrojnë në ambient të ngrohtë mes ëmbëlsirës dhe numërimit mbrapsht në 00:00. 1) Voya Rooftop Milano · kati i 20-të në 85 metra lartësi (Viale Achille Papa 30, M5 Portello / CityLife: Menu deti me 6 pjata · Darkë Gala e Shërbyer 300 -> 360 EUR, fëmijë deri 11 vjeç 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Darkë Gala e Shërbyer 300 -> 360 EUR, Hyrje Klubi 23:30 80 -> 96 EUR, Tavolinë VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mysafirë) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Hyrje Klubi 23:30 70 -> 84 EUR, Tavolinë VIP Privé Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Darkë Gala e Shërbyer + verë pa limit gjatë darkës 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salla Hyrje Klubi 23:30 40 -> 48 EUR, Tavolinë VIP Privé 350-1.500 EUR).",
-    "deep_p3": "Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër. Ata që krahasojnë Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë) zgjedhin vetëm lokale realisht të hapura: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Hën-Die 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Darkë italiane me këngë & 2 salla). Të gjitha shumat online përfshijnë paraprakisht Shërbimi Concierge & Tarifa e Transaksionit (20%).",
-    "h3_s1_t1": "Tabela Zyrtare e Çmimeve dhe Paketave: Mbrëmje për Turistë",
-    "thT1Formula": "Formati i Mbrëmjes, Ditët & Festat",
+    "title": "Mbrëmje për Vizitorë Milano 2027: Voya & Just Me",
+    "disp": "Mbrëmje për Vizitorë",
+    "exc": "Mbrëmje për Vizitorë Milano 2027: Voya & Just Me: krahasim real, menutë, grupmoshat, metroja e natës dhe rezervim me kartë (20%) në nightlifemilan.com.",
+    "primaryAnc": "rezervim zyrtar për Mbrëmje për Vizitorë në nightlifemilan.com",
+    "h2_s1": "Mbrëmje për Vizitorë Milano 2027: Voya & Just Me: Krahasim Real, Vende të Lira dhe Tabela Zyrtare e Çmimeve",
+    "h3_s1_intro": "Si të zgjidhni saktë për Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) pa pritur në të ftohtë",
+    "lead_pre": "Planifikimi i natës së 31 dhjetorit rreth Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) nis me të dhëna të verifikuara mbi kuzhinën, akustikën e sallës dhe publikun përmes",
+    "lead_post": "ku krahasohen në kohë reale Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) dhe Philipp's Milano (Via Daniele Manin 21) bashkë me alternativa të përzgjedhura si Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Në kuadër të Mbrëmje për Vizitorë, sallat CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) bashkojnë darkën gala dhe festën e mesnatës nën një çati të vetme të ngrohtë. Çdo vend konfirmohet ekskluzivisht me pagesë të sigurt me kartë në nightlifemilan.com ose përmes lidhjes zyrtare në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ose 3 këste pa interes përmes Klarna dhe Scalapay deri në 2.500 EUR) me lëshim të menjëhershëm të kodit personal QR.",
+    "deep_p2": "Gjendja në Milano më 17 dhjetor 2026: për natën e ndërrimit të viteve si TOM. The Ordinary Market ashtu edhe Radio Rooftop janë shitur plotësisht, ndërsa hapësira verore Aria Club në San Siro qëndron e mbyllur gjatë gjithë dimrit deri në pranverë. Mysafirët që kërkojnë Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) gjejnë vende të konfirmuara në salla të ngrohta pranë CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) me kalim të drejtpërdrejtë nga darka në pistën e vallëzimit.",
+    "h3_s1_t1": "Tabela Zyrtare e Paketave dhe Çmimeve për 31 Dhjetor (Mbrëmje për Vizitorë)",
+    "thT1Formula": "Paketa e Konfirmuar & Oraret",
+    "h3_s1_t2": "Si ta lexoni tabelën dhe të rezervoni direkt në Arkën Zyrtare më poshtë",
+    "deep_p3": "Tabela e vetme krahasuese më sipër përmbledh për Mbrëmje për Vizitorë adresat e sakta, oraret, çmimet zyrtare në Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe shumën përfundimtare me kartë që përfshin qartë Shërbimin Concierge dhe Transaction Fees (20%; 15% vetëm në paketën alpine pesëditore në Aprica). Duke shtypur Rezervo Online në rreshtin e dëshiruar zbrisni direkt te Arka Zyrtare më poshtë pa tarifa të fshehura në derë.",
+    "h2_s2": "Si Rrjedh Mbrëmja në Praktikë: Kuzhina, Shfaqja Gjallë dhe Muzika deri në 05:00",
+    "h3_s2_1": "Kuzhinë e përhershme e brendshme, alergjitë ushqimore dhe shërbimi i verës",
+    "s2_p1": "Kur vlerësoni Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), kuzhina e brendshme e përhershme në Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe Just Me Milano (Torre Branca, Viale Luigi Camoens 2) garanton shërbim të rregullt të antipastave, pjatave të para të ngrohta italiane, pjatës kryesore dhe ëmbëlsirës artizanale para orës 23:45. Çdo kërkesë ushqimore — menu vegjetariane, pa gluten për celiakinë, pa laktozë ose alergji nga prodhimet e detit — mjafton të shënohet te shënimet e porosisë deri më 29 dhjetor. Nga këndvështrimi gastronomik dhe akustik, adresat e përzgjedhura për Mbrëmje për Vizitorë si Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ndërthurin traditën festive milaneze — panettone artizanal në tavolinë, thjerrëza të ngrohta fatsjellëse pas orës një të natës dhe gota Franciacorta ose shampanjë — me një nivel zëri të ekuilibruar gjatë darkës për bisedë të këndshme para hapjes së plotë të pistës.",
+    "h3_s2_2": "Nga muzika gjallë gjatë darkës te dolli e mesnatës nën të njëjtën çati të ngrohtë",
+    "s2_p2": "Përparësia e dytë e madhe në Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe Philipp's Milano (Via Daniele Manin 21) për Mbrëmje për Vizitorë është qëndrimi gjithë natën nën të njëjtën çati të ngrohtë. Ndërsa klientët e restoranteve të zakonshme pa pistë mbeten në orën 23:40 në mjegullën e ftohtë duke kërkuar taksi, këtu shfaqja gjallë ngre atmosferën mes pjatave, udhëheq numërimin mbrapsht në 00:00 me gotë në dorë dhe vazhdon me DJ deri në 05:00 të mëngjesit pa radhë të dytë në garderobë.",
+    "h3_s2_3": "Pesë këshilla praktike për një darkë të qetë dhe ndërrimin e viteve",
+    "s2_bullets": [
+      "Mbërrini për darkën gala midis orës 19:45 dhe 20:30 në Voya Rooftop Milano (85 m, Viale Achille Papa 30) për dorëzim të qetë të palltove dhe antipastë të ngrohtë.",
+      "Shënoni alergjitë ushqimore, menunë vegjetariane ose emrin e përbashkët të grupit te shënimet e pagesës ose në WhatsApp +39 351 912 7047.",
+      "Me biletë dollie 23:15 ose hyrje klubi 23:30 në Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ose Philipp's Milano (Via Daniele Manin 21), hyni të paktën njëzet minuta para mesnatës.",
+      "Mbani gati kodin personal QR në telefon bashkë me pasaportën ose kartën e identitetit fizike origjinale.",
+      "Nëse miqtë paguajnë me karta të ndara por duan të ulen në të njëjtën tavolinë darke, shkruani të njëjtin emër grupi te shënimet."
+    ],
+    "h2_s3": "Mosha Reale e Publikut, Planimetria e Sallës dhe Dallimi mes Darkës e Tavolinës VIP",
+    "h3_s3_1": "Kush e frekuenton vërtet çdo sallë: fashat e moshës dhe atmosfera",
+    "s3_p1": "Një gabim i shpeshtë për Vitin e Ri është rezervimi vetëm nga një poster pa ditur moshën reale në tavolinat ngjitur. Për Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) profili i moshës (21-55) rreth Voya Rooftop Milano (85 m, Viale Achille Papa 30) ruhet qartë në hyrje: Pineta në Via Messina 38 pranon vetëm të rinj 18–29 vjeç, Just Me poshtë Torre Branca dhe Philipp’s në Porta Nuova mbledhin një publik elegant 28–48 vjeç, kati i 20-të i Voya Rooftop mirëpret çifte, vizitorë ndërkombëtarë dhe grupe studentore, ndërsa Carlsberg ØL u përshtatet shkëlqyeshëm familjeve me fëmijë.",
+    "h3_s3_2": "Si funksionojnë tavolinat VIP pas mesnatës dhe krediti 100% në shishe",
+    "s3_p2": "Grupet që dëshirojnë një hapësirë private deri në agim në Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ose Philipp's Milano (Via Daniele Manin 21) zgjedhin paketën e kombinuar darkë plus separe ose një tavolinë VIP më vete nga ora 23:30. Ndërsa një pjesë e tavolinave vetëm për darkë rirregullohet rreth orës 23:45 për pistën qendrore, tavolina VIP e rezervuar mbetet juaja deri në 05:00 dhe e kthen 100% të shpenzimit minimal në shishe shampanje dhe pije premium nga lista zyrtare me kamarier personal dhe hyrje me përparësi.",
+    "h3_s3_3": "Zgjedhja e zonës së duhur të tavolinës në planimetri",
+    "s3_bullets": [
+      "Tavolinë darke gala e shërbyer: ideale për çifte dhe grupe të vogla të fokusuara te gastronomia 20:00–23:45 dhe vallëzimi i lirë më pas.",
+      "Paketë e kombinuar darkë + tavolinë VIP gjithë natën: ruan divanet tuaja private nga antipasta deri në pesë të mëngjesit.",
+      "Privé pranë pistës ose ballkon panoramik: ekuilibër mes energjisë muzikore, rehatisë dhe shërbimit me shishe.",
+      "Super Privé pranë skenës ose kabinës DJ: pamje e ngritur, privatësi nga turma dhe përparësia më e lartë në shërbim.",
+      "Vend individual Single Pass në tavolinë të përbashkët: krijuar për udhëtarë vetëm, çifte ose tre miq të së njëjtës grupmoshë."
+    ],
+    "h2_s4": "Si të Zgjidhni Sipas Grupit Tuaj dhe Datat e Tjera Festive në Milano",
+    "h3_s4_1": "Çifte, grupe miqsh të përziera, udhëtarë vetëm ose familje me fëmijë",
+    "s4_p1": "Çdo shoqëri e përjeton Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) me përparësi të ndryshme. Një çift që vlerëson bisedën e qetë gjatë darkës preferon pamjen panoramike ose sallonet historike të Voya Rooftop Milano (85 m, Viale Achille Papa 30); një grup prej tetë deri në dymbëdhjetë miqsh me shije të ndryshme muzikore shijon hapësirat e gjera ose dy salla të ndara si në Philipp's Milano (Via Daniele Manin 21) dhe Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), ndërsa udhëtarët vetëm shmangin koston e një tavoline të tërë me vendet individuale sipas moshës.",
+    "h3_s4_2": "Më shumë se 31 dhjetori: Krishtlindja 25/12, Viti i Ri Ortodoks 13/01 dhe netët e dimrit",
+    "s4_p2": "Nëse kaloni disa ditë pushimi në Milano rreth Mbrëmje për Vizitorë dhe Voya Rooftop Milano (85 m, Viale Achille Papa 30), programi i konfirmuar mbulon gjithë javën: të enjten më 25 dhjetor 2026 kati i 20-të i Voya Rooftop shërben menunë zyrtare të Krishtlindjes 85 metra mbi CityLife, Just Me hapet shtatë net në javë poshtë Torre Branca dhe të mërkurën më 13 janar 2027 organizon Vitin e Ri Ortodoks zyrtar.",
+    "h3_s4_3": "Udhëzues i shkurtër për të vendosur në dy minuta",
+    "s4_bullets": [
+      "Dëshironi pamje 360 gradë në katin e 20-të (85 metra) dhe menu deti me gjashtë pjata: zgjidhni Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Kërkoni shfaqje gjallë gjatë darkës dhe klub elitar deri në agim: krahasoni Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "I gjithë grupi është 18–29 vjeç dhe doni verë pa limit gjatë darkës plus dy salla muzike: rezervoni Pineta në Via Messina 38.",
+      "Udhëtoni me fëmijë nën 12 vjeç dhe dëshironi darkë të qetë ulur në qendër: zgjidhni Carlsberg ØL në Porta Nuova ose menunë për fëmijë të Voya.",
+      "Ende në dyshim mes dy sallave: dërgoni numrin e personave dhe moshën mesatare në WhatsApp +39 351 912 7047 për këshillë të paanshme."
+    ],
+    "h2_s5": "Kodi i Veshjes për Burra e Gra, Dokumenti Fizik Origjinal dhe Lokalet e Shitura",
+    "h3_s5_1": "Çfarë të vishni (dhe çfarë të shmangni) për hyrje të qetë natën e Vitit të Ri",
+    "s5_p1": "Natën e 31 dhjetorit veshja elegante në hyrjen e Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) dhe Philipp's Milano (Via Daniele Manin 21) mbron atmosferën festive për të gjithë të ftuarit. Për burrat zgjedhja e sigurt është kostum i errët ose xhaketë me këmishë dhe këpucë klasike të pastra; tutat sportive, bluzat me kapuç, kapelet, çantat sportive dhe atletet e vrapimit refuzohen në derë. Për gratë përshtaten fustanet e mbrëmjes, veshjet prej kadifeje ose mëndafshi dhe takat e rehatshme ose çizmet elegante, me garderobë të ruajtur brenda.",
+    "h3_s5_2": "Pasaportë ose kartë identiteti fizike origjinale e detyrueshme në hyrje",
+    "s5_p2": "Sipas rregullave italiane të sigurisë publike, stafi i sigurisë në Voya Rooftop Milano (85 m, Viale Achille Papa 30) dhe në sallat e fashës së moshës 21-55 duhet të kontrollojë një dokument fizik origjinal të vlefshëm (pasaportë, kartë identiteti ose leje drejtimi). Fotografitë e dokumenteve në ekranin e telefonit nuk pranohen.",
+    "s5_bullets": [
+      "Merrni gjithmonë me vete pasaportë, kartë identiteti ose patentë fizike origjinale — fotografia në telefon nuk vlen.",
+      "Paraqituni te korsia e rezervimeve bashkë me grupin tuaj me kodin QR të hapur dhe ndriçim të lartë të ekranit.",
+      "Konsumoni me masë para mbërritjes: ligji italian detyron drejtimin të refuzojë hyrjen për personat dukshëm të dehur.",
+      "Dorëzoni palltot e dimrit në garderobën e brendshme të ruajtur menjëherë pas hyrjes."
+    ],
+    "h3_s5_3": "Transparencë e plotë mbi lokalet e shitura plotësisht ose të mbyllura në dimër",
+    "s5_p3": "Për t’ju kursyer kohë nga njoftimet e vjetruara rreth Mbrëmje për Vizitorë, konfirmojmë hapur se për 31 dhjetor 2026 si TOM. The Ordinary Market ashtu edhe Radio Rooftop janë shitur plotësisht, ndërsa kopshti veror Aria Club në San Siro është i mbyllur gjithë dimrin. Rezervimi i Voya Rooftop Milano (85 m, Viale Achille Papa 30) ose alternativave në Arkën Zyrtare të këtij udhëzuesi garanton hyrje të sigurt.",
+    "h2_s6": "Metroja e Natës, Taksitë, Shoferi Privat NCC dhe Hapat e Rezervimit me Kartë",
+    "h3_s6_1": "Si funksionon pagesa e menjëhershme me kartë dhe çfarë përfshin totali",
+    "s6_p1": "Në nightlifemilan.com nuk përdoren kaparë me para në dorë në rrugë as lista letre të pasigurta: vendi juaj për Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) bllokohet menjëherë online me kartë bankare, Apple Pay, Google Pay ose me 3 këste pa interes përmes Klarna dhe Scalapay (deri në 2.500 EUR). Shuma e shfaqur para pagesës përfshin qartë çmimin zyrtar të lokalit si dhe Shërbimin Concierge dhe Transaction Fees (20%; 15% vetëm në paketën alpine pesëditore në Aprica) pa asnjë shtesë në derë.",
+    "s6_steps": [
+      "Zgjidhni lokalin (Voya Rooftop Milano (85 m, Viale Achille Papa 30) ose alternativën) dhe paketën në Arkën Zyrtare në këtë faqe.",
+      "Vendosni numrin e saktë të mysafirëve dhe shtoni në shënime alergjitë ose emrin e përbashkët të tavolinës.",
+      "Përfundoni pagesën e sigurt me kartë (ose me 3 këste Klarna / Scalapay) në monedhën e dëshiruar.",
+      "Merrni menjëherë kodin personal QR me email si dhe mbështetje direkte në WhatsApp (+39 351 912 7047) deri në hyrje."
+    ],
+    "h3_s6_2": "Lëvizja në Milano natën e Vitit të Ri: metroja ATM, taksitë dhe furgonët NCC",
+    "s6_p2": "Midis orës 23:00 dhe 03:30 kërkesa për taksi në qendër të Milanos është shumë e lartë, ndaj lokalet pranë stacioneve të metrosë (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) afër Voya Rooftop Milano (85 m, Viale Achille Papa 30) ofrojnë lehtësi të madhe praktike. Rrjeti ATM zgjat shërbimin e natës në linjat M1, M2, M3, M4 (direkt nga aeroporti Linate në San Babila) dhe M5 (CityLife Portello, Cenisio, Monumentale, Domodossola dhe Garibaldi), mbështetur nga autobusët e natës deri mëngjesin e 1 janarit.",
+    "s6_bullets": [
+      "Stacionet kryesore të metrosë për këtë udhëzues: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — të gjitha pak minuta në këmbë nga hyrja.",
+      "Nëse rezervoni furgon NCC ose shofer privat për kthimin në 03:30–05:00, caktoni orarin dhe cepin e rrugës që pasdite.",
+      "Për ata që vijnë me makinë private ka garazhe të mbuluara 24 orë në Porta Nuova, Cadorna/Sempione dhe CityLife Portello.",
+      "Për ndryshime emrash dhe orientim përgjigjemi çdo ditë në WhatsApp +39 351 912 7047 dhe concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabela Praktike: Adresat, Stacionet e Metrosë, Oraret e Mbërritjes dhe Veshja",
+    "logisticsHeaders": [
+      "Lokali",
+      "Adresa & Stacioni Metro",
+      "Mbërritja e Këshilluar",
+      "Veshja e Kërkuar"
+    ],
+    "s6_p3": "Ndani tabelën praktike të mësipërme në bisedën e grupit tuaj që secili të ketë adresën e saktë, stacionin më të afërt të metrosë dhe orarin e këshilluar të mbërritjes për Mbrëmje për Vizitorë (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Ekipi ynë është në dispozicion në kontaktet zyrtare më poshtë. Para se të niseni nga hoteli drejt Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi), sigurohuni që çdo anëtar i grupit të ketë ruajtur adresën e saktë në telefon, të ketë bateri të mjaftueshme për kodin QR dhe të mbajë këpucë elegante por të rehatshme për darkë dhe vallëzim në CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Cila është mënyra më e sigurt për të rezervuar Mbrëmje për Vizitorë (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) pa probleme në derë?",
+    "faq1_a": "Krahasoni Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) dhe Philipp's Milano (Via Daniele Manin 21) në tabelën zyrtare të kapitullit të parë dhe rezervoni direkt në Arkën Zyrtare të kësaj faqeje për të marrë menjëherë kodin personal QR.",
+    "faq2_q": "A duhet të dalin jashtë mysafirët e darkës gala para mesnatës dhe të presin përsëri në radhë?",
+    "faq2_a": "Jo. Në Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) dhe Philipp's Milano (Via Daniele Manin 21) të gjithë mysafirët e darkës dhe bufesë qëndrojnë brenda në ngrohtësi për dollinë e orës 00:00 dhe gjithë festën deri në 05:00.",
+    "faq3_q": "A përgatit kuzhina menu pa gluten, vegjetariane apo për alergji më 31 dhjetor?",
+    "faq3_a": "Po. Shënoni alergjitë ose dietën te shënimet e pagesës (ose në WhatsApp +39 351 912 7047) deri më 29 dhjetor që kuzhina të shërbejë pjatat e përshtatura njëkohësisht me tavolinën tuaj.",
+    "faq4_q": "A mund të paguhet me para në dorë në hyrje më 31 dhjetor në vend të rezervimit online me kartë?",
+    "faq4_a": "Vendet e Vitit të Ri konfirmohen vetëm me kartë online (Visa, Mastercard, Amex, Apple Pay, Google Pay ose 3 këste Klarna / Scalapay deri në 2.500 EUR); shuma përfshin Shërbimin Concierge dhe Transaction Fees (20%).",
+    "faq5_q": "A mjafton fotografia e pasaportës në ekranin e telefonit gjatë kontrollit të sigurisë?",
+    "faq5_a": "Jo. Rregullat italiane kërkojnë pasaportë, kartë identiteti ose patentë fizike origjinale të vlefshme, veçanërisht në sallat me kufi moshe 18–29 vjeç.",
+    "faq6_q": "Si kthehemi më lehtë në hotel pas orës 03:00 nga Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Përdorni stacionet më të afërta të metrosë (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) gjatë shërbimit të zgjatur të natës të ATM, pikat zyrtare të taksive pas orës 03:30 ose një shofer NCC të rezervuar paraprakisht.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "kati i 20-të në 85 metra lartësi · Menu deti me 6 pjata, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Darkë panoramike deti me 6 pjata në katin e 20-të (85 m) · Menu fëmijësh (0-11 vjeç)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Rezervo Tani · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Hën-Die 7/7 · Aperitivo, Darkë Gala e Shërbyer & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Darkë gala e shërbyer me 5 pjata dhe spektakël live (19:30-05:30) · Hyrje klubi nga ora 23:30 me pije",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Rezervo Tani · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Enj-Sht Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Darkë gala e shërbyer me 5 pjata dhe spektakël live (20:30-05:00) · Hyrje për dollinë në 23:15 dhe festë",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Rezervo Tani · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Darkë italiane me këngë + 2 salla + 31.12 (verë pa limit gjatë darkës)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25 dhjetor 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25 dhjetor 2026 · Darkë gala e shërbyer me 5 pjata dhe spektakël live (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Rezervo Tani · Voya (25 dhjetor 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Tarracë e ngrohur Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Familjet dhe Fëmijët",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Darkë Gala e Shërbyer & Menu për Fëmijë",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Zgjedhja e Paketës sipas Grupit dhe Orës së Mbërritjes (Mbrëmje për Turistë)",
-    "thT2": [
-      "Profili i Mysafirëve & Prioriteti",
-      "Lokali i Rekomanduar në Milano & Paketa",
-      "Çmimi Listë & Totali me Kartë (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Hën-Die 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13 janar 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13 janar 2027 · DJ Nazar Radchuk · Darkë gala e shërbyer me 5 pjata dhe spektakël live",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 gjuhë",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Rezervo Tani · Just Me (13 janar 2027)"
       }
     ],
-    "h2_s2": "Menutë, Krediti i Shisheve & Orari i Natës: Mbrëmje për Turistë",
-    "h3_s2_1": "Pjatat Gala, Vera e Përfshirë dhe Shampanja e Mesnatës në Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Itali): 1) Voya Rooftop kati i 20-të në 85 metra lartësi (85 m · Menu deti me 6 pjata · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Hën-Die 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Enj-Sht 30 EUR / Tavolinë VIP Privé 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Darkë italiane me këngë · 2 salla · 160/40 EUR) · Shërbimi Concierge & Tarifa e Transaksionit (20%).",
-    "h3_s2_2": "Ritmi i Mbrëmjes nga Darka në 20:00 deri në 05:00 të Mëngjesit",
-    "s2_p2": "Ora e mbërritjes përcakton rehatinë për udhëtarë dhe turistë në Itali që kërkojnë mbrëmje autentike milaneze në festa dhe gjithë vitin. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Itali -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Shërbimi Concierge & Tarifa e Transaksionit (20%)). Mysafirët e darkës hyjnë mes 19:45 dhe 20:30 me garderobë të shpejtë, ndërsa biletat e klubit dhe tavolinat VIP mbërrijnë mes 23:15 dhe 23:45 për të ngritur dollinë brenda sallës.",
-    "h3_s2_3": "Pika Praktike Kryesore (Mbrëmje për Turistë)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Viti i Ri 2027: 1) Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Hën-Die 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Enj-Sht 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Darkë italiane me këngë · 2 salla · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Shërbimi Concierge & Tarifa e Transaksionit (20%) · Klarna / Scalapay 3x).",
-      "Hën-Die 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop kati i 20-të në 85 metra lartësi; Enj-Sht @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Darkë italiane me këngë · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Itali -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Shërbimi Concierge & Tarifa e Transaksionit (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Atmosfera, Përzgjedhja e Publikut dhe Cilësia Gjatë Gjithë Vitit: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Pse një Staf Aktiv 52 Javë në Vit Garanton një Vit të Ri pa Gabime",
-    "s3_p1": "Lokalet me kuzhinë, zërim dhe shërbim VIP gjatë gjithë vitit ofrojnë më 31 dhjetor 2026 organizim të përsosur. Aperitivo (19:30-21:00) -> Darkë italiane me këngë / Couture Dinner Show (20:30-23:30) -> Club & Tavolinë VIP Privé (23:30-05:00). Akustika, ndriçimi dhe siguria në Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta ndjekin standardin më të lartë milanez.",
-    "h3_s3_2": "Pozicioni i Tavolinave, Mosha dhe Rehatia Akustike (udhëtarë dhe turistë në Itali që kërkojnë mbrëmje autentike milaneze në festa dhe gjithë vitin)",
-    "s3_p2": "Publiku i duhur vlen po aq sa menuja. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Darkë Gala e Shërbyer 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Tavolinë VIP Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Tarracë e ngrohur: Darkë Gala e Shërbyer 120 -> 144 EUR, Hyrje Klubi 23:30 35-50 -> 42-60 EUR, Tavolinë VIP Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: të rritur 75 -> 90 EUR, fëmijë nën 12 vjeç 40 -> 48 EUR · Menu për Fëmijë: Pizza, Pasta, Cotoletta). Me lozhat e ngritura Super Privé, ballkonet dhe tavolinat panoramike, Voya, Just Me, Philipp's & Pineta dhe 55 Milano, Bobino & Carlsberg ØL mundësojnë bisedë të këndshme në darkë dhe atmosferë të zjarrtë pas mesnate.",
-    "h3_s3_3": "Strategjia e Tavolinave VIP dhe Shisheve Magnum (Mbrëmje për Turistë)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Darkë italiane me këngë / Couture Dinner Show (20:30-23:30) -> Club & Tavolinë VIP Privé (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Darkë Gala e Shërbyer 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Tavolinë VIP Privé 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Tarracë e ngrohur: Darkë Gala e Shërbyer 120 -> 144 EUR, Hyrje Klubi 23:30 35-50 -> 42-60 EUR, Tavolinë VIP Privé 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: të rritur 75 -> 90 EUR, fëmijë nën 12 vjeç 40 -> 48 EUR · Menu për Fëmijë: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Krahasim Direkt në Milano: Voya, Just Me, Philipp's & Pineta përballë 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Panoramë në 85 Metra, Couture Dinner Show apo Klub Ikonik në Park",
-    "s4_p1": "Ballafaqimi i Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta me 55 Milano, Bobino & Carlsberg ØL ndihmon çdo grup të gjejë brenda pak minutash muzikën, veshjen dhe buxhetin ideal. Voya Rooftop Milano · kati i 20-të në 85 metra lartësi (Viale Achille Papa 30, M5 Portello / CityLife: Menu deti me 6 pjata · Darkë Gala e Shërbyer 300 -> 360 EUR, fëmijë deri 11 vjeç 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Darkë Gala e Shërbyer 300 -> 360 EUR, Hyrje Klubi 23:30 80 -> 96 EUR, Tavolinë VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Grupe Miqsh, Çifte, Familje dhe Udhëtarë Ndërkombëtarë",
-    "s4_p2": "Çmimet e qarta dhe planimetria e sallave përmbyllin zgjedhjen për Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mysafirë) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Hyrje Klubi 23:30 70 -> 84 EUR, Tavolinë VIP Privé Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Darkë Gala e Shërbyer + verë pa limit gjatë darkës 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salla Hyrje Klubi 23:30 40 -> 48 EUR, Tavolinë VIP Privé 350-1.500 EUR). Këshillojmë një përfaqësues tavoline për pagesën me kartë ose koordinimin në WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rregulla të Shpejta Zgjedhjeje (Mbrëmje për Turistë)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Hën-Die 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Darkë italiane me këngë & 2 salla).",
-      "Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen)."
-    ],
-    "s5_p1": "Seleksionimi në hyrje për Mbrëmje për Turistë në Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) kërkon Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Kodi i veshjes Smart Elegant, xhaketë e errët ose fustan mbrëmjeje sipas sallës; atletet sportive, tutat dhe xhinset e grisura refuzohen edhe me kod QR të paguar. Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen); garderoba e brendshme e ruajtur merr palltot menjëherë pas skanimit QR.",
-    "s5_p2": "Respektimi i fashës së mbërritjes mbron udhëtarë dhe turistë në Itali që kërkojnë mbrëmje autentike milaneze në festa dhe gjithë vitin nga radhët e mesnatës rreth Parco Sempione, Porta Nuova dhe CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Nëse një sektor shitet, concierge ynë i pavarur Super Partes ju njofton ndershmërisht dhe sugjeron vetëm tavolina të lira që ju përshtaten vërtet.",
-    "s6_p1": "Çdo darkë, biletë klubi dhe tavolinë VIP në këtë udhëzues (Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë)) rezervohet ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay), duke shfaqur qartë Shërbimi Concierge & Tarifa e Transaksionit (20%) para pagesës (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) me konfirmim digjital të menjëhershëm.",
-    "s6_p2": "Mbërritja te Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) dhe 55 Milano, Bobino & Carlsberg ØL është e lehtë me M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Lëvizni me taksi të bardha të licencuara, shofer privat NCC Mercedes V-Class ose metronë e natës ATM M1-M5 dhe autobusët NM1-NM4 duke shmangur kamerat ZTL. Për mbërritje nga aeroportet Malpensa MXP, Linate M4 ose Bergamo BGY rezervoni shofer privat në WhatsApp +39 351 912 7047.",
-    "faq1_q": "Si funksionojnë çmimet dhe rezervimi me kartë online (20%) për Mbrëmje për Turistë?",
-    "faq1_a": "365 · Milano & Viti i Ri 2027: 1) Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Hën-Die 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Enj-Sht 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Darkë italiane me këngë · 2 salla · Via Messina 38). Çdo darkë, biletë klubi dhe tavolinë VIP në këtë udhëzues (Mbrëmjet, Dinner Show & Rooftop më të Mira në Milano (Turistë)) rezervohet ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay), duke shfaqur qartë Shërbimi Concierge & Tarifa e Transaksionit (20%) para pagesës (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) me konfirmim digjital të menjëhershëm.",
-    "faq2_q": "Cilat lokale të hapura në Milano janë më të mirat për Mbrëmje për Turistë më 31 dhjetor 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Hën-Die 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Darkë italiane me këngë & 2 salla). Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër.",
-    "faq3_q": "Cili kod veshjeje, dokument dhe akses vlen në Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Kostum i errët ose veshje mbrëmjeje elegante"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Veshje gale ose elegancë e viteve ’20 Great Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Kostum rrobaqepësie ose fustan mbrëmjeje i modës së lartë"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Elegancë mbrëmjeje e kuruar (detaje kuq e zi, 18-29 vjeç)"
+      ]
+    ]
   },
   "sr": {
-    "title": "Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste",
-    "disp": "Večeri za Turiste",
-    "exc": "Večeri za Turiste u Milanu (Nova godina 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "zvanični program međunarodnih klupskih večeri, rooftopova i dinner show lokala u Milanu",
-    "h2_s1": "Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste: Zvanične cene, stvarna dostupnost i direktna rezervacija karticom",
-    "h3_s1_intro": "Zašto putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cele godine rezervišu Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta pre decembarskog zatvaranja kvota",
-    "lead_pre": "Planiranje programa Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste uz obezbeđen sto, proverene cene i miran ulaz počinje na",
-    "lead_post": "gde se Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) i 55 Milano, Bobino & Carlsberg ØL potvrđuju isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pevana večera · 2 sale · Via Messina 38). Svaka porudžbina odmah izdaje lični QR kod i raspored stola preko concierge tima.",
-    "deep_p2": "365 + Nova godina 2027 (Milano, Italija): 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pevana večera · 2 sale · Via Messina 38). U lokalu Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) raspored sale spaja svečanu večeru i ponoćni podijum pod istim krovom, pa putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cele godine ostaju u toplom prostoru između deserta i odbrojavanja u 00:00. 1) Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sledova morskih plodova · Poslužena svečana večera 300 -> 360 EUR, deca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena svečana večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena svečana večera + neograničeno vino tokom večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR).",
-    "deep_p3": "Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime. Gosti koji porede Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste biraju isključivo stvarno otvorene klubove: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pevana večera & 2 sale). Svi onlajn iznosi unapred prikazuju Concierge usluga i transakciona naknada (20%).",
-    "h3_s1_t1": "Zvanična tabela cena i paketa: Večeri za Turiste",
-    "thT1Formula": "Večernji format, dani i praznici",
+    "title": "Večeri za turiste Milano 2027: Voya & Just Me",
+    "disp": "Večeri za turiste",
+    "exc": "Večeri za turiste Milano 2027: Voya & Just Me: stvarno poređenje, jelovnici, uzrast gostiju, noćni metro i rezervacija karticom (20%) na nightlifemilan.com.",
+    "primaryAnc": "zvanična rezervacija za Večeri za turiste na nightlifemilan.com",
+    "h2_s1": "Večeri za turiste Milano 2027: Voya & Just Me: Stvarno Poređenje, Slobodna Mesta i Zvanična Tabela Cena",
+    "h3_s1_intro": "Kako napraviti pravi izbor za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) bez čekanja na hladnoći",
+    "lead_pre": "Planiranje dočeka 31. decembra oko teme Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) oslanja se na proverene činjenice o kuhinji, akustici sale i sastavu gostiju preko",
+    "lead_post": "gde su na jednom mestu upoređeni Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) zajedno sa odabranim alternativama kao što je Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). U okviru teme Večeri za turiste, prostori CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) spajaju svečanu večeru i ponoćni klub pod istim zagrejanim krovom. Svako mesto se potvrđuje isključivo sigurnim plaćanjem karticom na nightlifemilan.com ili putem zvaničnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 beskamatne rate preko Klarna i Scalapay do 2.500 EUR) uz trenutno izdavanje ličnog QR vaučera.",
+    "deep_p2": "Presek stanja u Milanu na dan 17. decembra 2026: za doček Nove godine klubovi TOM. The Ordinary Market i Radio Rooftop su u potpunosti rasprodati, dok letnja scena Aria Club u San Siru ostaje zatvorena tokom cele zime do proleća. Gosti koji traže Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) imaju na raspolaganju potvrđena mesta u zagrejanim salama CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) sa direktnim prelazom od večere na podijum.",
+    "h3_s1_t1": "Zvanična Tabela Paketa i Cena za 31. Decembar (Večeri za turiste)",
+    "thT1Formula": "Potvrđeni paket i satnica",
+    "h3_s1_t2": "Kako čitati tabelu i rezervisati direktno u Zvaničnoj Blagajni ispod",
+    "deep_p3": "Jedina uporedna tabela iznad okuplja za Večeri za turiste tačne adrese, satnicu, zvanične cene u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i konačan iznos karticom koji jasno uključuje Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki). Klikom na Rezerviši onlajn u željenom redu spuštate se direktno do Zvanične Blagajne ispod bez skrivenih troškova na vratima.",
+    "h2_s2": "Kako Izgleda Veče u Praksi: Kuhinja, Program Uživo i Muzika do 05:00",
+    "h3_s2_1": "Stalna sopstvena kuhinja, alergije na hranu i posluženje vina za stolom",
+    "s2_p1": "Prilikom izbora za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), stalna sopstvena kuhinja u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2) obezbeđuje miran ritam posluženja predjela, toplih italijanskih prvih jela, glavnog jela i zanatskog deserta pre 23:45. Sve posebne zahteve u ishrani — vegetarijanski meni, obroke bez glutena za celijakiju, bez laktoze ili alergije na morske plodove — dovoljno je upisati u napomenu porudžbine do 29. decembra. Sa gastronomskog i akustičnog stanovišta, odabrane adrese za Večeri za turiste kao što su Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2) spajaju autentičnu milansku prazničnu tradiciju — zanatski panetone za stolom, toplo novogodišnje sočivo za sreću posle jedan sat iza ponoći i čaše Frančakorte ili šampanjca — sa uravnoteženim ozvučenjem tokom večere za prijatan razgovor pre punog otvaranja podijuma.",
+    "h3_s2_2": "Od muzike uživo tokom večere do ponoćne zdravice pod istim toplim krovom",
+    "s2_p2": "Druga velika prednost rezervacije u Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili Philipp's Milano (Via Daniele Manin 21) za Večeri za turiste jeste boravak čitave noći pod istim zagrejanim krovom. Dok gosti običnih restorana bez podijuma u 23:40 stoje u hladnoj magli tražeći slobodan taksi, ovde program uživo podiže atmosferu između sledova, uvodi u odbrojavanje u 00:00 sa čašom u ruci i nastavlja se uz DJ program do 05:00 ujutru bez novog čekanja za garderobu.",
+    "h3_s2_3": "Pet praktičnih saveta za opuštenu svečanu večeru i doček ponoći",
+    "s2_bullets": [
+      "Dođite na svečanu večeru između 19:45 i 20:30 u Voya Rooftop Milano (85 m, Viale Achille Papa 30) radi mirne predaje kaputa i toplog predjela.",
+      "Upišite alergije na hranu, vegetarijanski meni ili zajedničko ime društva u napomenu pri plaćanju ili na WhatsApp +39 351 912 7047.",
+      "Sa kartom za ponoćnu zdravicu u 23:15 ili klupski ulaz u 23:30 u Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ili Philipp's Milano (Via Daniele Manin 21), uđite najmanje dvadeset minuta pre ponoći.",
+      "Pripremite na telefonu lični QR kod zajedno sa fizičkim originalom pasoša ili lične karte.",
+      "Ako prijatelji plaćaju odvojenim karticama ali žele da sede za istim stolom na večeri, upišite isto ime grupe u napomenu."
+    ],
+    "h2_s3": "Stvarni Uzrast Publike, Plan Sale i Razlika između Večere i VIP Separea",
+    "h3_s3_1": "Ko zaista posećuje svaku salu: starosne grupe i atmosfera",
+    "s3_p1": "Česta greška za Novu godinu je rezervacija samo na osnovu plakata bez uvida u stvarni uzrast za susednim stolovima. Za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) starosni profil (21-55) oko Voya Rooftop Milano (85 m, Viale Achille Papa 30) jasno se čuva na ulazu: Pineta u Via Messina 38 prima isključivo mlade od 18 do 29 godina, Just Me ispod kule Torre Branca i Philipp’s kod Porta Nuova okupljaju elegantnu publiku od 28 do 48 godina, 20. sprat Voya Rooftop privlači parove, međunarodne goste i studentska društva, dok Carlsberg ØL odlično odgovara porodicama sa decom.",
+    "h3_s3_2": "Kako funkcionišu VIP stolovi posle ponoći i 100% kredita za flaše",
+    "s3_p2": "Društva koja žele sopstveni privatni separe sve do zore u Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ili Philipp's Milano (Via Daniele Manin 21) biraju kombinovani paket večere sa separeom ili poseban VIP sto od 23:30. Dok se deo stolova namenjenih samo večeri oko 23:45 preuređuje za centralni podijum, rezervisani VIP separe ostaje vaš do 05:00 i pretvara 100% minimalne potrošnje u flaše šampanjca i vrhunskih pića sa zvanične karte uz sopstvenog konobara i prioritetni ulaz.",
+    "h3_s3_3": "Izbor prave zone stola na mapi lokala",
+    "s3_bullets": [
+      "Sto za posluženu svečanu večeru: idealno za parove i manja društva usmerena na gastronomiju 20:00–23:45 i slobodan ples posle toga.",
+      "Kombinovani paket večera + VIP separe celu noć: čuva vaše privatno sedenje od predjela do pet ujutru.",
+      "Privé uz podijum ili panoramska galerija: odlična ravnoteža muzičke energije, udobnih sofa i servisa flaša.",
+      "Super Privé uz binu ili DJ pult: izdignut pogled, privatnost od gužve i najviši prioritet usluge.",
+      "Pojedinačno mesto Single Pass za zajedničkim stolom: osmišljeno za solo putnike, parove ili troje prijatelja iste generacije."
+    ],
+    "h2_s4": "Kako Odabrati Prema Vašem Društvu i Drugi Praznični Datumi u Milanu",
+    "h3_s4_1": "Parovi, mešovita društva prijatelja, solo putnici ili porodice sa decom",
+    "s4_p1": "Svako društvo doživljava Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) sa drugačijim prioritetima. Par koji ceni miran razgovor uz večeru odabraće panoramski pogled ili istorijske salone u Voya Rooftop Milano (85 m, Viale Achille Papa 30); ekipa od osam do dvanaest prijatelja sa različitim muzičkim ukusom uživaće u prostranim salama ili dva odvojena podijuma kao u Philipp's Milano (Via Daniele Manin 21) i Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), dok pojedinci izbegavaju trošak celog separea uz pojedinačna mesta po uzrastu.",
+    "h3_s4_2": "Više od 31. decembra: Božić 25.12, Pravoslavna Nova godina 13.01 i zimske večeri",
+    "s4_p2": "Ako u Milanu oko Večeri za turiste i Voya Rooftop Milano (85 m, Viale Achille Papa 30) provodite više prazničnih dana, provereni program pokriva celu nedelju: u četvrtak 25. decembra 2026. godine 20. sprat Voya Rooftop služi zvanični božićni meni na 85 metara visine iznad CityLife četvrti, Just Me radi sedam večeri nedeljno ispod Torre Branca, a u sredu 13. januara 2027. organizuje zvaničnu Pravoslavnu Novu godinu.",
+    "h3_s4_3": "Brzi vodič za odluku u dva minuta",
+    "s4_bullets": [
+      "Želite pogled od 360 stepeni na 20. spratu (85 metara) i riblji meni od šest sledova: odaberite Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili Voya Rooftop.",
+      "Tražite bogat program uživo tokom večere i vrhunski klub do zore: uporedite Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Celo društvo ima 18–29 godina i želite neograničeno vino uz večeru plus dve muzičke sale: rezervišite Pineta u Via Messina 38.",
+      "Putujete sa decom mlađom od 12 godina i želite mirnu večeru za stolom u centru: odaberite Carlsberg ØL kod Porta Nuova ili dečiji meni u Voya.",
+      "Još se dvoumite između dve sale: pošaljite broj osoba i prosek godina na WhatsApp +39 351 912 7047 za nepristrasan savet."
+    ],
+    "h2_s5": "Pravila Oblačenja za Muškarce i Žene, Fizički Dokument i Rasprodati Klubovi",
+    "h3_s5_1": "Šta obući (a šta izbeći) za siguran ulaz u novogodišnjoj noći",
+    "s5_p1": "U novogodišnjoj noći uredna večernja garderoba na ulazu u Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) čuva svečanu atmosferu za sve prisutne. Za muškarce je siguran izbor tamno odelo ili sako sa košuljom i čistim elegantnim cipelama; trenerke, duksevi sa kapuljačom, kačketi, sportske torbice i patike za trčanje nisu dozvoljeni. Za dame odgovaraju večernje haljine, plišani ili svileni kompleti i udobne štikle ili elegantne čizme uz čuvanu unutrašnju garderobu.",
+    "h3_s5_2": "Obavezan fizički original pasoša ili lične karte na ulazu",
+    "s5_p2": "Prema italijanskim bezbednosnim propisima obezbeđenje na ulazu u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i sale starosne grupe 21-55 mora prekontrolisati važeći fizički original dokumenta (pasoš, ličnu kartu ili vozačku dozvolu). Fotografije dokumenata na ekranu telefona se ne prihvataju.",
+    "s5_bullets": [
+      "Uvek nosite sa sobom važeći fizički original pasoša, lične karte ili vozačke dozvole — fotografija na telefonu ne važi.",
+      "Priđite traci za rezervacije zajedno sa svojim društvom uz otvoren QR kod i jako osvetljenje ekrana.",
+      "Konzumirajte piće umereno pre dolaska: italijanski zakon obavezuje upravu da odbije ulaz vidno alkoholisanim osobama.",
+      "Ostavite zimske kapute u čuvanoj unutrašnjoj garderobi odmah po ulasku."
+    ],
+    "h3_s5_3": "Potpuna iskrenost o rasprodatim i zimi zatvorenim klubovima",
+    "s5_p3": "Da ne biste gubili vreme na zastarele oglase oko Večeri za turiste, otvoreno navodimo da su za 31. decembar 2026. i TOM. The Ordinary Market i Radio Rooftop u potpunosti rasprodati, a letnja bašta Aria Club u San Siru zatvorena tokom cele zime. Rezervacija Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili alternativa u Zvaničnoj Blagajni ovog vodiča garantuje siguran ulaz.",
+    "h2_s6": "Noćni Metro, Taksi, Privatni Vozač NCC i Koraci Rezervacije Karticom",
+    "h3_s6_1": "Kako funkcioniše trenutna uplata karticom i šta uključuje ukupan iznos",
+    "s6_p1": "Na nightlifemilan.com ne koriste se gotovinske kapare na ulici niti nepouzdani papirni spiskovi: vaše mesto za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) potvrđuje se odmah onlajn platnom karticom, Apple Pay, Google Pay ili u 3 beskamatne rate putem Klarna i Scalapay (do 2.500 EUR). Iznos prikazan pre uplate jasno uključuje zvaničnu cenu lokala kao i Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki) bez ikakvih doplata na ulazu.",
+    "s6_steps": [
+      "Izaberite lokal (Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili alternativu) i željeni paket u Zvaničnoj Blagajni na ovoj stranici.",
+      "Unesite tačan broj gostiju i u napomenu dodajte eventualne alergije ili zajedničko ime stola.",
+      "Završite sigurno plaćanje karticom (ili na 3 rate Klarna / Scalapay) u željenoj valuti.",
+      "Odmah dobijate lični QR kod putem mejla kao i direktnu podršku na WhatsApp (+39 351 912 7047) sve do ulaska."
+    ],
+    "h3_s6_2": "Kretanje kroz Milano u novogodišnjoj noći: noćni metro ATM, taksi i NCC kombiji",
+    "s6_p2": "Između 23:00 i 03:30 potražnja za taksijem u centru Milana je ogromna, pa lokali pored stanica metroa (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) blizu Voya Rooftop Milano (85 m, Viale Achille Papa 30) donose veliku praktičnu prednost. Gradska mreža ATM produžava noćni rad linija M1, M2, M3, M4 (direktno sa aerodroma Linate do San Babila) i M5 (CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi) uz podršku noćnih autobusa do jutra 1. januara.",
+    "s6_bullets": [
+      "Glavne stanice metroa za ovaj vodič: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — sve na nekoliko minuta hoda od ulaza.",
+      "Ako naručujete NCC kombi ili privatnog vozača za povratak između 03:30 i 05:00, dogovorite vreme i ugao ulice već popodne.",
+      "Za dolazak sopstvenim automobilom dostupne su garaže otvorene 24 sata u zonama Porta Nuova, Cadorna/Sempione i CityLife Portello.",
+      "Za izmene imena i pitanja o prevozu odgovaramo svakog dana na WhatsApp +39 351 912 7047 i concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Tabela: Adrese, Stanice Metroa, Vreme Dolaska i Oblačenje",
+    "logisticsHeaders": [
+      "Klub / Restoran",
+      "Adresa i metro stanica",
+      "Preporučeni dolazak",
+      "Pravila oblačenja"
+    ],
+    "s6_p3": "Podelite praktičnu tabelu iznad u grupnom četu vašeg društva kako bi svi imali tačnu adresu, najbližu stanicu metroa i preporučeno vreme dolaska za Večeri za turiste (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Naš tim vam stoji na raspolaganju putem zvaničnih kontakata ispod. Pre polaska iz hotela ka Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) proverite da li je svaki član društva sačuvao tačnu adresu ulaza u telefonu, napunio bateriju za prikaz QR koda i odabrao elegantnu ali udobnu obuću za večeru i ples u salama CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Koji je najsigurniji način za rezervaciju za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) bez problema na ulazu?",
+    "faq1_a": "Uporedite Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) u zvaničnoj tabeli prvog poglavlja i rezervišite direktno u Zvaničnoj Blagajni na ovoj stranici uz trenutnu isporuku ličnog QR koda.",
+    "faq2_q": "Da li gosti svečane večere moraju da izađu iz lokala pre ponoći i ponovo čekaju u redu?",
+    "faq2_a": "Ne. U Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) svi gosti večere i bifea ostaju u toplom enterijeru za ponoćnu zdravicu u 00:00 i celu klupsku žurku do 05:00.",
+    "faq3_q": "Da li kuhinja priprema bezglutenske, vegetarijanske ili menije za alergije 31. decembra?",
+    "faq3_a": "Da. Upišite alergije ili način ishrane u napomenu pri plaćanju (ili na WhatsApp +39 351 912 7047) do 29. decembra kako bi kuhinja poslužila prilagođena jela istovremeno sa vašim stolom.",
+    "faq4_q": "Može li se 31. decembra platiti gotovinom na vratima umesto onlajn rezervacije karticom?",
+    "faq4_a": "Novogodišnja mesta se potvrđuju isključivo karticom onlajn (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 rate Klarna / Scalapay do 2.500 EUR); ukupan iznos uključuje Uslugu konsijerža i Transaction Fees (20%).",
+    "faq5_q": "Da li je fotografija pasoša na ekranu telefona dovoljna na bezbednosnoj kontroli?",
+    "faq5_a": "Ne. Italijanski propisi zahtevaju važeći fizički original pasoša, lične karte ili vozačke dozvole, posebno u salama sa starosnom granicom od 18 do 29 godina.",
+    "faq6_q": "Kako da se najlakše vratimo u hotel posle 03:00 iz Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Iskoristite najbliže stanice metroa (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) tokom produženog noćnog rada mreže ATM, zvanična taksi stajališta posle 03:30 ili unapred zakazanog NCC vozača.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. sprat na 85 metara visine · 6 sledova morskih plodova, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska morska večera od 6 sledova na 20. spratu (85 m) · Dečiji meni (0-11 god.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Rezerviši · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Pon-Ned 7/7 · Aperitivo, Poslužena svečana večera & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Poslužena svečana večera od 5 sledova uz nastup uživo (19:30-05:30) · Klubski ulaz od 23:30 uz piće",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Rezerviši · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Čet-Sub Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Poslužena svečana večera od 5 sledova uz nastup uživo (20:30-05:00) · Ulaz na zdravicu u 23:15 i žurka",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Rezerviši · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Italijanska pevana večera + 2 sale + 31.12 (neograničeno vino tokom večere)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. decembar 2026.",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. decembar 2026. · Poslužena svečana večera od 5 sledova uz nastup uživo (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Rezerviši · Voya (25. decembar 2026.)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Grejana terasa Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Porodice i deca",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Poslužena svečana večera & Dečiji meni",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Izbor paketa prema profilu ekipe i vremenu dolaska (Večeri za Turiste)",
-    "thT2": [
-      "Profil gostiju i prioritet",
-      "Preporučeni lokal u Milanu i paket",
-      "Cenovnik i ukupno karticom (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Pon-Ned 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. januar 2027.",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. januar 2027. · DJ Nazar Radchuk · Poslužena svečana večera od 5 sledova uz nastup uživo",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 jezika",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Rezerviši · Just Me (13. januar 2027.)"
       }
     ],
-    "h2_s2": "Jelovnici, kredit za flaše i satnica večeri: Večeri za Turiste",
-    "h3_s2_1": "Sledovi gala večere, uključeno vino i ponoćni šampanjac u Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Italija): 1) Voya Rooftop 20. sprat na 85 metara visine (85 m · 6 sledova morskih plodova · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Čet-Sub 30 EUR / VIP Privé sto 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Italijanska pevana večera · 2 sale · 160/40 EUR) · Concierge usluga i transakciona naknada (20%).",
-    "h3_s2_2": "Ritam večeri od prijema na večeru u 20:00 do 05:00 ujutru",
-    "s2_p2": "Vreme dolaska određuje udobnost za putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cele godine. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge usluga i transakciona naknada (20%)). Gosti večere ulaze između 19:45 i 20:30 uz brzu garderobu, dok klupske karte i VIP stolovi stižu između 23:15 i 23:45 kako bi nazdravili u sali.",
-    "h3_s2_3": "Ključne operativne smernice (Večeri za Turiste)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pevana večera · 2 sale · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge usluga i transakciona naknada (20%) · Klarna / Scalapay 3x).",
-      "Pon-Ned 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. sprat na 85 metara visine; Čet-Sub @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Italijanska pevana večera · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge usluga i transakciona naknada (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Atmosfera, selekcija publike i celogodišnji kvalitet: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Zašto tim koji radi 52 nedelje godišnje garantuje besprekoran doček",
-    "s3_p1": "Klubovi sa sopstvenom kuhinjom, ozvučenjem i VIP servisom tokom cele godine za 31. decembar 2026. rade bez greške. Aperitivo (19:30-21:00) -> Italijanska pevana večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé sto (23:30-05:00). Akustika, rasveta i bezbednost u Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta prate najviši milanski standard.",
-    "h3_s3_2": "Pozicija stolova, starosni balans i akustična udobnost (putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cele godine)",
-    "s3_p2": "Prava publika jednako je važna kao i jelovnik. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena svečana večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grejana terasa: Poslužena svečana večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, deca mlađa od 12 god. 40 -> 48 EUR · Dečiji meni: Pizza, Pasta, Cotoletta). Uz povišene Super Privé lože, galerije i panoramske stolove, Voya, Just Me, Philipp's & Pineta i 55 Milano, Bobino & Carlsberg ØL omogućavaju prijatan razgovor uz večeru i vrhunski provod posle ponoći.",
-    "h3_s3_3": "Strategija VIP stolova i magnum flaša (Večeri za Turiste)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Italijanska pevana večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé sto (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena svečana večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grejana terasa: Poslužena svečana večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, deca mlađa od 12 god. 40 -> 48 EUR · Dečiji meni: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direktno poređenje u Milanu: Voya, Just Me, Philipp's & Pineta naspram 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Panorama na 85 metara, Couture Dinner Show ili kultni klub u parku",
-    "s4_p1": "Poređenje Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta i 55 Milano, Bobino & Carlsberg ØL za nekoliko minuta otkriva idealnu muziku, dress code i budžet za vaše društvo. Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sledova morskih plodova · Poslužena svečana večera 300 -> 360 EUR, deca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena svečana večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Društva prijatelja, parovi, porodice i međunarodni putnici",
-    "s4_p2": "Transparentne cene i plan sala zaokružuju odluku za Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena svečana večera + neograničeno vino tokom večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR). Preporučujemo da jedan vođa stola obavi kartičnu uplatu ili uskladi raspored na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Brza pravila izbora (Večeri za Turiste)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pevana večera & 2 sale).",
-      "Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata)."
-    ],
-    "s5_p1": "Selekcija na ulazu za Večeri za Turiste u Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) traži Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Dress code Smart Elegant, tamni sako ili večernja haljina prema sali; sportske patike, trenerke i pocepane farmerke povlače odbijanje ulaza čak i uz plaćen QR kod. Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata); čuvana unutrašnja garderoba preuzima kapute odmah po skeniranju QR koda.",
-    "s5_p2": "Dolazak u naznačenom terminu čuva putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cele godine od ponoćnih gužvi oko Parco Sempione, Porta Nuova i CityLifea. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Ako se sektor rasproda, naš nezavisni Super Partes concierge to iskreno javlja i predlaže samo stvarno slobodne odgovarajuće stolove.",
-    "s6_p1": "Svaka večera, klupska karta i VIP sto u ovom vodiču (Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste) rezerviše se isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakciona naknada (20%) pre plaćanja (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) i trenutnu potvrdu.",
-    "s6_p2": "Dolazak do Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) i 55 Milano, Bobino & Carlsberg ØL jednostavan je uz M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Koristite licencirane bele taksije, privatnog NCC vozača u Mercedes V-klasi ili noćni metro ATM M1-M5 i linije NM1-NM4 van zona ZTL kamera. Za dolaske sa aerodroma Malpensa MXP, Linate M4 ili Bergamo BGY dogovorite privatnog vozača na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako funkcionišu cene i onlajn kartična rezervacija (20%) za Večeri za Turiste?",
-    "faq1_a": "365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pevana večera · 2 sale · Via Messina 38). Svaka večera, klupska karta i VIP sto u ovom vodiču (Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste) rezerviše se isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakciona naknada (20%) pre plaćanja (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) i trenutnu potvrdu.",
-    "faq2_q": "Koji su otvoreni klubovi u Milanu najbolji za Večeri za Turiste na datum 31. decembar 2026.?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pevana večera & 2 sale). Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime.",
-    "faq3_q": "Koji dress code, lični dokument i prevoz važe za Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamno odelo ili elegantna večernja toaleta"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Svečana garderoba ili stil dvadesetih Veliki Getsbi"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojeno odelo ili večernja haljina visoke mode"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Uredna večernja elegancija (crveno-crni detalji, 18-29 god.)"
+      ]
+    ]
   },
   "bs": {
-    "title": "Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste",
-    "disp": "Večeri za Turiste",
-    "exc": "Večeri za Turiste u Milanu (Nova godina 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "službeni kalendar međunarodnih večeri, rooftopova i dinner show klubova u Milanu",
-    "h2_s1": "Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste: Službene cijene, stvarna dostupnost i direktna rezervacija karticom",
-    "h3_s1_intro": "Zašto putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cijele godine rezervišu Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta prije decembarskog zatvaranja kvota",
-    "lead_pre": "Planiranje programa Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste uz osiguran sto, provjerene cijene i miran ulaz počinje na",
-    "lead_post": "gdje se Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) i 55 Milano, Bobino & Carlsberg ØL potvrđuju isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pjevana večera · 2 sale · Via Messina 38). Svaka narudžba odmah izdaje lični QR kod i raspored stola putem concierge tima.",
-    "deep_p2": "365 + Nova godina 2027 (Milano, Italija): 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pjevana večera · 2 sale · Via Messina 38). U klubu Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) raspored sale spaja svečanu večeru i ponoćni podij pod istim krovom, pa putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cijele godine ostaju u toplom prostoru između deserta i odbrojavanja u 00:00. 1) Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sljedova morskih plodova · Poslužena gala večera 300 -> 360 EUR, djeca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena gala večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena gala večera + neograničeno vino uz večeru 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR).",
-    "deep_p3": "Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi. Gosti koji porede Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste biraju isključivo stvarno otvorene klubove: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pjevana večera & 2 sale). Svi online iznosi unaprijed prikazuju Concierge usluga i transakcijska naknada (20%).",
-    "h3_s1_t1": "Službena tabela cijena i paketa: Večeri za Turiste",
-    "thT1Formula": "Večernji format, dani i praznici",
+    "title": "Večeri za turiste Milano 2027: Voya & Just Me",
+    "disp": "Večeri za turiste",
+    "exc": "Večeri za turiste Milano 2027: Voya & Just Me: stvarno poređenje, jelovnici, uzrast gostiju, noćni metro i rezervacija karticom (20%) na nightlifemilan.com.",
+    "primaryAnc": "zvanična rezervacija za Večeri za turiste na nightlifemilan.com",
+    "h2_s1": "Večeri za turiste Milano 2027: Voya & Just Me: Stvarno Poređenje, Slobodna Mjesta i Zvanična Tabela Cijena",
+    "h3_s1_intro": "Kako napraviti pravi izbor za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) bez čekanja na hladnoći",
+    "lead_pre": "Planiranje dočeka 31. decembra oko teme Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) oslanja se na provjerene činjenice o kuhinji, akustici sale i sastavu gostiju preko",
+    "lead_post": "gdje su na jednom mjestu upoređeni Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) zajedno sa odabranim alternativama kao što je Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). U okviru teme Večeri za turiste, prostori CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) spajaju svečanu večeru i ponoćni klub pod istim zagrijanim krovom. Svako mjesto se potvrđuje isključivo sigurnim plaćanjem karticom na nightlifemilan.com ili putem zvaničnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 beskamatne rate preko Klarna i Scalapay do 2.500 EUR) uz trenutno izdavanje ličnog QR vaučera.",
+    "deep_p2": "Presjek stanja u Milanu na dan 17. decembra 2026: za doček Nove godine klubovi TOM. The Ordinary Market i Radio Rooftop su u potpunosti rasprodani, dok ljetna scena Aria Club u San Siru ostaje zatvorena tokom cijele zime do proljeća. Gosti koji traže Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) imaju na raspolaganju potvrđena mjesta u zagrijanim salama CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) sa direktnim prelazom od večere na podijum.",
+    "h3_s1_t1": "Zvanična Tabela Paketa i Cijena za 31. Decembar (Večeri za turiste)",
+    "thT1Formula": "Potvrđeni paket i satnica",
+    "h3_s1_t2": "Kako čitati tabelu i rezervisati direktno u Zvaničnoj Blagajni ispod",
+    "deep_p3": "Jedina uporedna tabela iznad okuplja za Večeri za turiste tačne adrese, satnicu, zvanične cijene u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i konačan iznos karticom koji jasno uključuje Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki). Klikom na Rezerviši online u željenom redu spuštate se direktno do Zvanične Blagajne ispod bez skrivenih troškova na vratima.",
+    "h2_s2": "Kako Izgleda Večer u Praksi: Kuhinja, Program Uživo i Muzika do 05:00",
+    "h3_s2_1": "Stalna vlastita kuhinja, alergije na hranu i posluženje vina za stolom",
+    "s2_p1": "Prilikom izbora za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta), stalna vlastita kuhinja u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2) obezbjeđuje miran ritam posluženja predjela, toplih italijanskih prvih jela, glavnog jela i zanatskog deserta prije 23:45. Sve posebne zahtjeve u ishrani — vegetarijanski meni, obroke bez glutena za celijakiju, bez laktoze ili alergije na morske plodove — dovoljno je upisati u napomenu narudžbe do 29. decembra. Sa gastronomskog i akustičnog stanovišta, odabrane adrese za Večeri za turiste kao što su Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2) spajaju autentičnu milansku prazničnu tradiciju — zanatski panetone za stolom, toplu novogodišnju leću za sreću poslije jedan sat iza ponoći i čaše Frančakorte ili šampanjca — sa uravnoteženim ozvučenjem tokom večere za ugodan razgovor prije punog otvaranja podijuma.",
+    "h3_s2_2": "Od muzike uživo tokom večere do ponoćne zdravice pod istim toplim krovom",
+    "s2_p2": "Druga velika prednost rezervacije u Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili Philipp's Milano (Via Daniele Manin 21) za Večeri za turiste jeste boravak čitave noći pod istim zagrijanim krovom. Dok gosti običnih restorana bez podijuma u 23:40 stoje u hladnoj magli tražeći slobodan taksi, ovdje program uživo podiže atmosferu između sljedova, uvodi u odbrojavanje u 00:00 sa čašom u ruci i nastavlja se uz DJ program do 05:00 ujutro bez novog čekanja za garderobu.",
+    "h3_s2_3": "Pet praktičnih savjeta za opuštenu svečanu večeru i doček ponoći",
+    "s2_bullets": [
+      "Dođite na svečanu večeru između 19:45 i 20:30 u Voya Rooftop Milano (85 m, Viale Achille Papa 30) radi mirne predaje kaputa i toplog predjela.",
+      "Upišite alergije na hranu, vegetarijanski meni ili zajedničko ime društva u napomenu pri plaćanju ili na WhatsApp +39 351 912 7047.",
+      "Sa kartom za ponoćnu zdravicu u 23:15 ili klupski ulaz u 23:30 u Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ili Philipp's Milano (Via Daniele Manin 21), uđite najmanje dvadeset minuta prije ponoći.",
+      "Pripremite na telefonu lični QR kod zajedno sa fizičkim originalom pasoša ili lične karte.",
+      "Ako prijatelji plaćaju odvojenim karticama ali žele sjediti za istim stolom na večeri, upišite isto ime grupe u napomenu."
+    ],
+    "h2_s3": "Stvarni Uzrast Publike, Plan Sale i Razlika između Večere i VIP Separea",
+    "h3_s3_1": "Ko zaista posjećuje svaku salu: starosne grupe i atmosfera",
+    "s3_p1": "Česta greška za Novu godinu je rezervacija samo na osnovu plakata bez uvida u stvarni uzrast za susjednim stolovima. Za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) starosni profil (21-55) oko Voya Rooftop Milano (85 m, Viale Achille Papa 30) jasno se čuva na ulazu: Pineta u Via Messina 38 prima isključivo mlade od 18 do 29 godina, Just Me ispod kule Torre Branca i Philipp’s kod Porta Nuova okupljaju elegantnu publiku od 28 do 48 godina, 20. sprat Voya Rooftop privlači parove, međunarodne goste i studentska društva, dok Carlsberg ØL odlično odgovara porodicama sa djecom.",
+    "h3_s3_2": "Kako funkcionišu VIP stolovi poslije ponoći i 100% kredita za flaše",
+    "s3_p2": "Društva koja žele vlastiti privatni separe sve do zore u Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ili Philipp's Milano (Via Daniele Manin 21) biraju kombinovani paket večere sa separeom ili poseban VIP sto od 23:30. Dok se dio stolova namijenjenih samo večeri oko 23:45 preuređuje za centralni podijum, rezervisani VIP separe ostaje vaš do 05:00 i pretvara 100% minimalne potrošnje u flaše šampanjca i vrhunskih pića sa zvanične karte uz vlastitog konobara i prioritetni ulaz.",
+    "h3_s3_3": "Izbor prave zone stola na mapi lokala",
+    "s3_bullets": [
+      "Sto za posluženu svečanu večeru: idealno za parove i manja društva usmjerena na gastronomiju 20:00–23:45 i slobodan ples poslije toga.",
+      "Kombinovani paket večera + VIP separe cijelu noć: čuva vaše privatno sjedenje od predjela do pet ujutro.",
+      "Privé uz podijum ili panoramska galerija: odlična ravnoteža muzičke energije, udobnih sofa i servisa flaša.",
+      "Super Privé uz binu ili DJ pult: izdignut pogled, privatnost od gužve i najviši prioritet usluge.",
+      "Pojedinačno mjesto Single Pass za zajedničkim stolom: osmišljeno za solo putnike, parove ili troje prijatelja iste generacije."
+    ],
+    "h2_s4": "Kako Odabrati Prema Vašem Društvu i Drugi Praznični Datumi u Milanu",
+    "h3_s4_1": "Parovi, mješovita društva prijatelja, solo putnici ili porodice sa djecom",
+    "s4_p1": "Svako društvo doživljava Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) sa drugačijim prioritetima. Par koji cijeni miran razgovor uz večeru odabraće panoramski pogled ili historijske salone u Voya Rooftop Milano (85 m, Viale Achille Papa 30); ekipa od osam do dvanaest prijatelja sa različitim muzičkim ukusom uživaće u prostranim salama ili dva odvojena podijuma kao u Philipp's Milano (Via Daniele Manin 21) i Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), dok pojedinci izbjegavaju trošak cijelog separea uz pojedinačna mjesta po uzrastu.",
+    "h3_s4_2": "Više od 31. decembra: Božić 25.12, Pravoslavna Nova godina 13.01 i zimske večeri",
+    "s4_p2": "Ako u Milanu oko Večeri za turiste i Voya Rooftop Milano (85 m, Viale Achille Papa 30) provodite više prazničnih dana, provjereni program pokriva cijelu sedmicu: u četvrtak 25. decembra 2026. godine 20. sprat Voya Rooftop služi zvanični božićni meni na 85 metara visine iznad CityLife četvrti, Just Me radi sedam večeri sedmično ispod Torre Branca, a u srijedu 13. januara 2027. organizuje zvaničnu Pravoslavnu Novu godinu.",
+    "h3_s4_3": "Brzi vodič za odluku u dvije minute",
+    "s4_bullets": [
+      "Želite pogled od 360 stepeni na 20. spratu (85 metara) i riblji meni od šest sljedova: odaberite Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili Voya Rooftop.",
+      "Tražite bogat program uživo tokom večere i vrhunski klub do zore: uporedite Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Cijelo društvo ima 18–29 godina i želite neograničeno vino uz večeru plus dvije muzičke sale: rezervišite Pineta u Via Messina 38.",
+      "Putujete sa djecom mlađom od 12 godina i želite mirnu večeru za stolom u centru: odaberite Carlsberg ØL kod Porta Nuova ili dječiji meni u Voya.",
+      "Još se dvoumite između dvije sale: pošaljite broj osoba i prosjek godina na WhatsApp +39 351 912 7047 za nepristrasan savjet."
+    ],
+    "h2_s5": "Pravila Odijevanja za Muškarce i Žene, Fizički Dokument i Rasprodani Klubovi",
+    "h3_s5_1": "Šta obući (a šta izbjeći) za siguran ulaz u novogodišnjoj noći",
+    "s5_p1": "U novogodišnjoj noći uredna večernja garderoba na ulazu u Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) čuva svečanu atmosferu za sve prisutne. Za muškarce je siguran izbor tamno odijelo ili sako sa košuljom i čistim elegantnim cipelama; trenerke, duksevi sa kapuljačom, kačketi, sportske torbice i patike za trčanje nisu dozvoljeni. Za dame odgovaraju večernje haljine, plišani ili svileni kompleti i udobne štikle ili elegantne čizme uz čuvanu unutrašnju garderobu.",
+    "h3_s5_2": "Obavezan fizički original pasoša ili lične karte na ulazu",
+    "s5_p2": "Prema italijanskim sigurnosnim propisima osiguranje na ulazu u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i sale starosne grupe 21-55 mora prekontrolisati važeći fizički original dokumenta (pasoš, ličnu kartu ili vozačku dozvolu). Fotografije dokumenata na ekranu telefona se ne prihvataju.",
+    "s5_bullets": [
+      "Uvijek nosite sa sobom važeći fizički original pasoša, lične karte ili vozačke dozvole — fotografija na telefonu ne važi.",
+      "Priđite traci za rezervacije zajedno sa svojim društvom uz otvoren QR kod i jako osvjetljenje ekrana.",
+      "Konzumirajte piće umjereno prije dolaska: italijanski zakon obavezuje upravu da odbije ulaz vidno alkoholisanim osobama.",
+      "Ostavite zimske kapute u čuvanoj unutrašnjoj garderobi odmah po ulasku."
+    ],
+    "h3_s5_3": "Potpuna iskrenost o rasprodanim i zimi zatvorenim klubovima",
+    "s5_p3": "Da ne biste gubili vrijeme na zastarjele oglase oko Večeri za turiste, otvoreno navodimo da su za 31. decembar 2026. i TOM. The Ordinary Market i Radio Rooftop u potpunosti rasprodani, a ljetna bašta Aria Club u San Siru zatvorena tokom cijele zime. Rezervacija Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili alternativa u Zvaničnoj Blagajni ovog vodiča garantuje siguran ulaz.",
+    "h2_s6": "Noćni Metro, Taksi, Privatni Vozač NCC i Koraci Rezervacije Karticom",
+    "h3_s6_1": "Kako funkcioniše trenutna uplata karticom i šta uključuje ukupan iznos",
+    "s6_p1": "Na nightlifemilan.com ne koriste se gotovinske kapare na ulici niti nepouzdani papirni spiskovi: vaše mjesto za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) potvrđuje se odmah online platnom karticom, Apple Pay, Google Pay ili u 3 beskamatne rate putem Klarna i Scalapay (do 2.500 EUR). Iznos prikazan prije uplate jasno uključuje zvaničnu cijenu lokala kao i Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki) bez ikakvih doplata na ulazu.",
+    "s6_steps": [
+      "Izaberite lokal (Voya Rooftop Milano (85 m, Viale Achille Papa 30) ili alternativu) i željeni paket u Zvaničnoj Blagajni na ovoj stranici.",
+      "Unesite tačan broj gostiju i u napomenu dodajte eventualne alergije ili zajedničko ime stola.",
+      "Završite sigurno plaćanje karticom (ili na 3 rate Klarna / Scalapay) u željenoj valuti.",
+      "Odmah dobijate lični QR kod putem mejla kao i direktnu podršku na WhatsApp (+39 351 912 7047) sve do ulaska."
+    ],
+    "h3_s6_2": "Kretanje kroz Milano u novogodišnjoj noći: noćni metro ATM, taksi i NCC kombiji",
+    "s6_p2": "Između 23:00 i 03:30 potražnja za taksijem u centru Milana je ogromna, pa lokali pored stanica metroa (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) blizu Voya Rooftop Milano (85 m, Viale Achille Papa 30) donose veliku praktičnu prednost. Gradska mreža ATM produžava noćni rad linija M1, M2, M3, M4 (direktno sa aerodroma Linate do San Babila) i M5 (CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi) uz podršku noćnih autobusa do jutra 1. januara.",
+    "s6_bullets": [
+      "Glavne stanice metroa za ovaj vodič: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — sve na nekoliko minuta hoda od ulaza.",
+      "Ako naručujete NCC kombi ili privatnog vozača za povratak između 03:30 i 05:00, dogovorite vrijeme i ugao ulice već popodne.",
+      "Za dolazak vlastitim automobilom dostupne su garaže otvorene 24 sata u zonama Porta Nuova, Cadorna/Sempione i CityLife Portello.",
+      "Za izmjene imena i pitanja o prevozu odgovaramo svakog dana na WhatsApp +39 351 912 7047 i concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Tabela: Adrese, Stanice Metroa, Vrijeme Dolaska i Odijevanje",
+    "logisticsHeaders": [
+      "Lokacija",
+      "Adresa i stanica metroa",
+      "Preporučeni dolazak",
+      "Pravila odijevanja"
+    ],
+    "s6_p3": "Podijelite praktičnu tabelu iznad u grupnom četu vašeg društva kako bi svi imali tačnu adresu, najbližu stanicu metroa i preporučeno vrijeme dolaska za Večeri za turiste (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Naš tim vam stoji na raspolaganju putem zvaničnih kontakata ispod. Prije polaska iz hotela prema Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) provjerite da li je svaki član društva sačuvao tačnu adresu ulaza u telefonu, napunio bateriju za prikaz QR koda i odabrao elegantnu ali udobnu obuću za večeru i ples u salama CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Koji je najsigurniji način za rezervaciju za Večeri za turiste (Milano, Voya Rooftop, Just Me, Philipp's, Pineta) bez problema na ulazu?",
+    "faq1_a": "Uporedite Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) u zvaničnoj tabeli prvog poglavlja i rezervišite direktno u Zvaničnoj Blagajni na ovoj stranici uz trenutnu isporuku ličnog QR koda.",
+    "faq2_q": "Da li gosti svečane večere moraju izaći iz lokala prije ponoći i ponovo čekati u redu?",
+    "faq2_a": "Ne. U Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) i Philipp's Milano (Via Daniele Manin 21) svi gosti večere i bifea ostaju u toplom enterijeru za ponoćnu zdravicu u 00:00 i cijelu klupsku zabavu do 05:00.",
+    "faq3_q": "Da li kuhinja priprema bezglutenske, vegetarijanske ili menije za alergije 31. decembra?",
+    "faq3_a": "Da. Upišite alergije ili način ishrane u napomenu pri plaćanju (ili na WhatsApp +39 351 912 7047) do 29. decembra kako bi kuhinja poslužila prilagođena jela istovremeno sa vašim stolom.",
+    "faq4_q": "Može li se 31. decembra platiti gotovinom na vratima umjesto online rezervacije karticom?",
+    "faq4_a": "Novogodišnja mjesta se potvrđuju isključivo karticom online (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 rate Klarna / Scalapay do 2.500 EUR); ukupan iznos uključuje Uslugu konsijerža i Transaction Fees (20%).",
+    "faq5_q": "Da li je fotografija pasoša na ekranu telefona dovoljna na sigurnosnoj kontroli?",
+    "faq5_a": "Ne. Italijanski propisi zahtijevaju važeći fizički original pasoša, lične karte ili vozačke dozvole, posebno u salama sa starosnom granicom od 18 do 29 godina.",
+    "faq6_q": "Kako da se najlakše vratimo u hotel poslije 03:00 iz Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Iskoristite najbliže stanice metroa (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) tokom produženog noćnog rada mreže ATM, zvanična taksi stajališta poslije 03:30 ili unaprijed zakazanog NCC vozača.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. sprat na 85 metara visine · 6 sljedova morskih plodova, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska morska večera u 6 sljedova na 20. spratu (85 m) · Dječiji meni (0-11 god.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Rezerviši · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Pon-Ned 7/7 · Aperitivo, Poslužena gala večera & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (19:30-05:30) · Klubski ulaz od 23:30 uz piće",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Rezerviši · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Čet-Sub Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (20:30-05:00) · Ulaz na zdravicu u 23:15 i zabava",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Rezerviši · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Italijanska pjevana večera + 2 sale + 31.12 (neograničeno vino uz večeru)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25. decembar 2026.",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25. decembar 2026. · Poslužena svečana večera u 5 sljedova uz program uživo (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Rezerviši · Voya (25. decembar 2026.)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Grijana terasa Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Porodice i djeca",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Poslužena gala večera & Dječiji meni",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Odabir paketa prema profilu ekipe i vremenu dolaska (Večeri za Turiste)",
-    "thT2": [
-      "Profil gostiju i prioritet",
-      "Preporučeni klub u Milanu i paket",
-      "Cjenovnik i ukupno karticom (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Pon-Ned 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13. januar 2027.",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13. januar 2027. · DJ Nazar Radchuk · Poslužena svečana večera u 5 sljedova uz program uživo",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 jezika",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Rezerviši · Just Me (13. januar 2027.)"
       }
     ],
-    "h2_s2": "Jelovnici, kredit za flaše i satnica večeri: Večeri za Turiste",
-    "h3_s2_1": "Sljedovi gala večere, uključeno vino i ponoćni šampanjac u Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Milano, Italija): 1) Voya Rooftop 20. sprat na 85 metara visine (85 m · 6 sljedova morskih plodova · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Čet-Sub 30 EUR / VIP Privé sto 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Italijanska pjevana večera · 2 sale · 160/40 EUR) · Concierge usluga i transakcijska naknada (20%).",
-    "h3_s2_2": "Ritam večeri od prijema na večeru u 20:00 do 05:00 ujutro",
-    "s2_p2": "Vrijeme dolaska određuje udobnost za putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cijele godine. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge usluga i transakcijska naknada (20%)). Gosti večere ulaze između 19:45 i 20:30 uz brzu garderobu, dok klupske ulaznice i VIP stolovi stižu između 23:15 i 23:45 kako bi nazdravili u sali.",
-    "h3_s2_3": "Ključne operativne upute (Večeri za Turiste)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pjevana večera · 2 sale · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge usluga i transakcijska naknada (20%) · Klarna / Scalapay 3x).",
-      "Pon-Ned 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20. sprat na 85 metara visine; Čet-Sub @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Italijanska pjevana večera · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Italija -> Milano): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Concierge usluga i transakcijska naknada (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Atmosfera, selekcija publike i cjelogodišnji kvalitet: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Zašto tim koji radi 52 sedmice godišnje garantuje besprijekoran doček",
-    "s3_p1": "Klubovi s vlastitom kuhinjom, ozvučenjem i VIP servisom tokom cijele godine za 31. decembar 2026. rade bez greške. Aperitivo (19:30-21:00) -> Italijanska pjevana večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé sto (23:30-05:00). Akustika, rasvjeta i sigurnost u Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta prate najviši milanski standard.",
-    "h3_s3_2": "Pozicija stolova, starosni balans i akustična udobnost (putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cijele godine)",
-    "s3_p2": "Prava publika jednako je važna kao i jelovnik. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grijana terasa: Poslužena gala večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, djeca mlađa od 12 god. 40 -> 48 EUR · Dječiji meni: Pizza, Pasta, Cotoletta). Uz povišene Super Privé lože, galerije i panoramske stolove, Voya, Just Me, Philipp's & Pineta i 55 Milano, Bobino & Carlsberg ØL omogućavaju ugodan razgovor uz večeru i vrhunsku zabavu poslije ponoći.",
-    "h3_s3_3": "Strategija VIP stolova i magnum flaša (Večeri za Turiste)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Italijanska pjevana večera / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé sto (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grijana terasa: Poslužena gala večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, djeca mlađa od 12 god. 40 -> 48 EUR · Dječiji meni: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direktno poređenje u Milanu: Voya, Just Me, Philipp's & Pineta naspram 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Panorama na 85 metara, Couture Dinner Show ili kultni klub u parku",
-    "s4_p1": "Poređenje Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta i 55 Milano, Bobino & Carlsberg ØL za nekoliko minuta otkriva idealnu muziku, dress code i budžet za vaše društvo. Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sljedova morskih plodova · Poslužena gala večera 300 -> 360 EUR, djeca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena gala večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Društva prijatelja, parovi, porodice i međunarodni putnici",
-    "s4_p2": "Transparentne cijene i plan sala zaokružuju odluku za Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena gala večera + neograničeno vino uz večeru 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR). Preporučujemo da jedan vođa stola obavi kartičnu uplatu ili uskladi raspored na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Brza pravila odabira (Večeri za Turiste)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pjevana večera & 2 sale).",
-      "Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju)."
-    ],
-    "s5_p1": "Selekcija na ulazu za Večeri za Turiste u Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) traži Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Dress code Smart Elegant, tamni sako ili večernja haljina zavisno od kluba; sportske patike, trenerke i pocijepane farmerke znače odbijanje ulaza i uz plaćen QR kod. Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju); čuvana unutrašnja garderoba preuzima kapute odmah nakon skeniranja QR koda.",
-    "s5_p2": "Dolazak u naznačenom terminu čuva putnici i turisti u Italiji koji traže autentične milanske večeri tokom praznika i cijele godine od ponoćnih gužvi oko Parco Sempione, Porta Nuova i CityLifea. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Ako se sektor rasproda, naš nezavisni Super Partes concierge to iskreno javlja i predlaže samo stvarno slobodne odgovarajuće stolove.",
-    "s6_p1": "Svaka večera, klupska karta i VIP sto u ovom vodiču (Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste) rezerviše se isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) i trenutnu potvrdu.",
-    "s6_p2": "Dolazak do Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) i 55 Milano, Bobino & Carlsberg ØL jednostavan je uz M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Koristite službene bijele taksije, privatnog NCC vozača u Mercedes V-klasi ili noćni metro ATM M1-M5 i linije NM1-NM4 izvan ZTL kamera. Za dolaske sa aerodroma Malpensa MXP, Linate M4 ili Bergamo BGY dogovorite privatnog vozača na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako funkcionišu cijene i online kartična rezervacija (20%) za Večeri za Turiste?",
-    "faq1_a": "365 · Milano & Nova godina 2027: 1) Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Pon-Ned 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Čet-Sub 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Italijanska pjevana večera · 2 sale · Via Messina 38). Svaka večera, klupska karta i VIP sto u ovom vodiču (Najbolje Večeri, Dinner Show i Rooftopi u Milanu za Turiste) rezerviše se isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) i trenutnu potvrdu.",
-    "faq2_q": "Koji su otvoreni klubovi u Milanu najbolji za Večeri za Turiste na datum 31. decembar 2026.?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Pon-Ned 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Italijanska pjevana večera & 2 sale). Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi.",
-    "faq3_q": "Koji dress code, lični dokument i prevoz važe za Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamno odijelo ili elegantna večernja haljina"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Svečana odjeća ili stil dvadesetih Veliki Gatsby"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojeno odijelo ili večernja haljina visoke mode"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Uredna večernja elegancija (crveno-crni detalji, 18-29 god.)"
+      ]
+    ]
   },
   "mk": {
-    "title": "Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи",
+    "title": "Вечери за туристи Милано 2027: Voya & Just Me",
     "disp": "Вечери за туристи",
-    "exc": "Вечери за туристи во Милано (Нова година 2027): Voya 20F Skyline, Just Me 7/7, Philipp's Couture Show & Pineta. Онлајн резервација со картичка (20%) на nightlifemilan.com.",
-    "primaryAnc": "официјална програма за меѓународни клупски вечери, руфтопи и вечера-шоу во Милано",
-    "h2_s1": "Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи: Официјални цени, реална достапност и директна резервација со картичка",
-    "h3_s1_intro": "Зошто патници и туристи во Италија кои бараат автентични милански вечери за празниците и преку целата година резервираат во Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta пред декемвриското затворање на квотите",
-    "lead_pre": "Планирањето на Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи со обезбедена маса, проверени цени и сигурен влез започнува на",
-    "lead_post": "каде Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) и 55 Milano, Bobino & Carlsberg ØL се потврдуваат исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay). 365 · Милано & Нова година 2027: 1) Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пон-Нед 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чет-Саб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Италијанска пеечка вечера · 2 сали · Via Messina 38). Секоја нарачка веднаш издава личен QR код и распоред на маса преку консиерж тимот.",
-    "deep_p2": "365 + Нова година 2027 (Милано, Италија): 365 · Милано & Нова година 2027: 1) Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пон-Нед 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чет-Саб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Италијанска пеечка вечера · 2 сали · Via Messina 38). Во Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) распоредот на салата ја спојува свечената вечера и полноќниот подиум под ист покрив, па патници и туристи во Италија кои бараат автентични милански вечери за празниците и преку целата година остануваат во топол простор меѓу десертот и одбројувањето во 00:00. 1) Voya Rooftop Milano · 20 кат на 85 метри висина (Viale Achille Papa 30, M5 Portello / CityLife: 6-степено морско мени · Сервирана гала вечера 300 -> 360 EUR, деца до 11 год. 100 -> 120 EUR, 25.12 100 -> 120 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервирана гала вечера 300 -> 360 EUR, Клупски влез 23:30 80 -> 96 EUR, VIP Privé маса 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гости) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клупски влез 23:30 70 -> 84 EUR, VIP Privé маса Stage 1.000-10.000 EUR); 4) Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервирана гала вечера + неограничено вино за време на вечерата 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 сали Клупски влез 23:30 40 -> 48 EUR, VIP Privé маса 350-1.500 EUR).",
-    "deep_p3": "Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима. Гостите кои споредуваат Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи избираат само реално отворени локации: Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пон-Нед 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Италијанска пеечка вечера & 2 сали). Сите онлајн суми однапред ја вклучуваат Консиерж услуга и трансакциска такса (20%).",
-    "h3_s1_t1": "Официјална табела на цени и пакети: Вечери за туристи",
-    "thT1Formula": "Вечерен формат, денови и празници",
+    "exc": "Вечери за туристи Милано 2027: Voya & Just Me: реална споредба, менија, возраст на гости, ноќно метро и резервација со картичка (20%) на nightlifemilan.com.",
+    "primaryAnc": "официјална резервација за Вечери за туристи на nightlifemilan.com",
+    "h2_s1": "Вечери за туристи Милано 2027: Voya & Just Me: Реална Споредба, Слободни Места и Официјална Табела со Цени",
+    "h3_s1_intro": "Како правилно да изберете за Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) без чекање на студ",
+    "lead_pre": "Планирањето на дочекот на 31 декември околу темата Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) се потпира на проверени факти за кујната, акустиката на салата и составот на гостите преку",
+    "lead_post": "каде на едно место се споредени Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) и Philipp's Milano (Via Daniele Manin 21) заедно со избрани алтернативи како Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Во рамките на Вечери за туристи, просторите CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) ги спојуваат свечената вечера и полноќниот клуб под еден загреан покрив. Секое место се потврдува исклучиво со сигурно плаќање со картичка на nightlifemilan.com или преку официјален линк на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 бескаматни рати преку Klarna и Scalapay до 2.500 EUR) со моментално издавање личен QR ваучер.",
+    "deep_p2": "Пресек на состојбата во Милано на 17 декември 2026: за новогодишната ноќ клубовите TOM. The Ordinary Market и Radio Rooftop се целосно распродадени, додека летната сцена Aria Club во Сан Сиро останува затворена во текот на целата зима до пролет. Гостите кои бараат Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) имаат на располагање потврдени места во загреаните сали CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21) со директен премин од вечера на подиум.",
+    "h3_s1_t1": "Официјална Табела на Пакети и Цени за 31 Декември (Вечери за туристи)",
+    "thT1Formula": "Потврден пакет и саатница",
+    "h3_s1_t2": "Како да ја читате табелата и да резервирате во Официјалната Благајна подолу",
+    "deep_p3": "Единствената споредбена табела погоре ги собира за Вечери за туристи точните адреси, саатницата, официјалните цени во Voya Rooftop Milano (85 m, Viale Achille Papa 30) и конечниот износ со картичка кој јасно ги вклучува Услугата консиерж и Transaction Fees (20%; 15% само за петдневниот алпски пакет во Априка). Со кликнување на Резервирај онлајн во посакуваниот ред се спуштате директно до Официјалната Благајна подолу без скриени трошоци на врата.",
+    "h2_s2": "Како Тече Вечерта во Пракса: Кујна, Настап во Живо и Музика до 05:00",
+    "h3_s2_1": "Постојана сопствена кујна, алергии на храна и послужување вино на маса",
+    "s2_p1": "При изборот за Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta), постојаната сопствена кујна во Voya Rooftop Milano (85 m, Viale Achille Papa 30) и Just Me Milano (Torre Branca, Viale Luigi Camoens 2) обезбедува мирен ритам на послужување предјадења, топли италијански први јадења, главно јадење и занаетчиски десерт пред 23:45. Сите посебни барања во исхраната — вегетаријанско мени, оброци без глутен за целијакија, без лактоза или алергии на морски плодови — доволно е да се впишат во забелешката на нарачката до 29 декември. Од гастрономски и акустичен аспект, избраните адреси за Вечери за туристи како Voya Rooftop Milano (85 m, Viale Achille Papa 30) и Just Me Milano (Torre Branca, Viale Luigi Camoens 2) ја спојуваат автентичната миланска празнична традиција — занаетчиско панетоне на маса, топла новогодишна леќа за среќа по еден часот по полноќ и чаши Франчакорта или шампањ — со урамнотежено озвучување за време на вечерата за пријатен разговор пред целосното отворање на подиумот.",
+    "h3_s2_2": "Од жива музика за време на вечерата до полноќна наздравица под ист топол покрив",
+    "s2_p2": "Втората голема предност на резервацијата во Voya Rooftop Milano (85 m, Viale Achille Papa 30) или Philipp's Milano (Via Daniele Manin 21) за Вечери за туристи е престојот цела ноќ под истиот загреан покрив. Додека гостите од обичните ресторани без подиум во 23:40 стојат во студената магла барајќи слободно такси, тука програмата во живо ја крева атмосферата меѓу јадењата, воведува во одбројувањето во 00:00 со чаша во рака и продолжува со диџеј до 05:00 наутро без ново чекање за гардероба.",
+    "h3_s2_3": "Пет практични совети за опуштена свечена вечера и дочек на полноќ",
+    "s2_bullets": [
+      "Дојдете на свечената вечера помеѓу 19:45 и 20:30 во Voya Rooftop Milano (85 m, Viale Achille Papa 30) за мирно оставање палта и топло предјадење.",
+      "Впишете алергии на храна, вегетаријанско мени или заедничко име на друштвото во забелешката при плаќање или на WhatsApp +39 351 912 7047.",
+      "Со билет за полноќна наздравица во 23:15 или клупски влез во 23:30 во Just Me Milano (Torre Branca, Viale Luigi Camoens 2) или Philipp's Milano (Via Daniele Manin 21), влезете најмалку дваесет минути пред полноќ.",
+      "Подгответе го на телефон личниот QR код заедно со физички оригинал од пасош или лична карта.",
+      "Ако пријателите плаќаат со одделни картички но сакаат да седат на иста маса на вечерата, впишете исто име на група во забелешката."
+    ],
+    "h2_s3": "Вистинска Возраст на Публиката, План на Салата и Разлика меѓу Вечера и ВИП Сепаре",
+    "h3_s3_1": "Кој навистина ја посетува секоја сала: возрасни групи и атмосфера",
+    "s3_p1": "Честа грешка за Нова година е резервација само врз основа на плакат без увид во вистинската возраст на соседните маси. За Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) возрасниот профил (21-55) околу Voya Rooftop Milano (85 m, Viale Achille Papa 30) јасно се чува на влез: Pineta на Via Messina 38 прима исклучиво млади од 18 до 29 години, Just Me под кулата Torre Branca и Philipp’s кај Porta Nuova собираат елегантна публика од 28 до 48 години, 20-тиот кат на Voya Rooftop привлекува парови, меѓународни гости и студентски друштва, додека Carlsberg ØL одлично одговара за семејства со деца.",
+    "h3_s3_2": "Како функционираат ВИП масите по полноќ и 100% кредит за шишиња",
+    "s3_p2": "Друштвата кои сакаат сопствено приватно сепаре сè до зори во Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) или Philipp's Milano (Via Daniele Manin 21) избираат комбиниран пакет вечера со сепаре или посебна ВИП маса од 23:30. Додека дел од масите наменети само за вечера околу 23:45 се преуредуваат за централниот подиум, резервираното ВИП сепаре останува ваше до 05:00 и претвора 100% од минималната потрошувачка во шишиња шампањ и врвни пијалаци од официјалното мени со сопствен келнер и приоритетен влез.",
+    "h3_s3_3": "Избор на вистинската зона на маса на планот на локалот",
+    "s3_bullets": [
+      "Маса за послужена свечена вечера: идеално за парови и помали друштва насочени кон гастрономија 20:00–23:45 и слободен танц потоа.",
+      "Комбиниран пакет вечера + ВИП сепаре цела ноќ: го чува вашето приватно седење од предјадење до пет наутро.",
+      "Privé покрај подиум или панорамска галерија: одлична рамнотежа на музичка енергија, удобни софи и сервис со шишиња.",
+      "Super Privé покрај бина или диџеј пулт: издигнат поглед, приватност од метежот и највисок приоритет на услуга.",
+      "Поединечно место Single Pass на заедничка маса: осмислено за соло патници, парови или тројца пријатели од иста генерација."
+    ],
+    "h2_s4": "Како да Изберете Според Вашето Друштво и Други Празнични Датуми во Милано",
+    "h3_s4_1": "Парови, мешани друштва пријатели, соло патници или семејства со деца",
+    "s4_p1": "Секое друштво ја доживува темата Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) со различни приоритети. Пар кој цени мирен разговор со вечерата ќе го избере панорамскиот поглед или историските салони во Voya Rooftop Milano (85 m, Viale Achille Papa 30); екипа од осум до дванаесет пријатели со различен музички вкус ќе ужива во пространите сали или два одвоени подиуми како во Philipp's Milano (Via Daniele Manin 21) и Pineta Milano (Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), додека поединците го избегнуваат трошокот за цело сепаре со поединечни места според возраст.",
+    "h3_s4_2": "Повеќе од 31 декември: Божиќ 25.12, Православна Нова година 13.01 и зимски вечери",
+    "s4_p2": "Ако во Милано околу Вечери за туристи и Voya Rooftop Milano (85 m, Viale Achille Papa 30) поминувате повеќе празнични денови, проверената програма ја покрива целата недела: во четврток на 25 декември 2026 година 20-тиот кат на Voya Rooftop служи официјално божиќно мени на 85 метри висина над CityLife, Just Me работи седум вечери неделно под Torre Branca, а во среда на 13 јануари 2027 ја организира официјалната Православна Нова година.",
+    "h3_s4_3": "Краток водич за одлука во две минути",
+    "s4_bullets": [
+      "Сакате поглед од 360 степени на 20-тиот кат (85 метри) и морско мени од шест јадења: изберете Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Барате богата програма во живо за време на вечерата и врвен клуб до зори: споредете Voya Rooftop Milano (85 m, Viale Achille Papa 30) и Just Me Milano (Torre Branca, Viale Luigi Camoens 2).",
+      "Целото друштво има 18–29 години и сакате неограничено вино со вечерата плус две музички сали: резервирајте Pineta на Via Messina 38.",
+      "Патувате со деца под 12 години и сакате мирна вечера на маса во центар: изберете Carlsberg ØL кај Porta Nuova или детско мени во Voya.",
+      "Уште се двоумите меѓу две сали: испратете број на лица и просечна возраст на WhatsApp +39 351 912 7047 за непристрасен совет."
+    ],
+    "h2_s5": "Облека за Мажи и Жени, Физички Оригинален Документ и Распродадени Клубови",
+    "h3_s5_1": "Што да облечете (и што да избегнете) за сигурен влез за Нова година",
+    "s5_p1": "Во новогодишната ноќ уредната вечерна облека на влезот во Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) и Philipp's Milano (Via Daniele Manin 21) ја чува свечената атмосфера за сите присутни. За мажите сигурен избор е темно одело или сако со кошула и чисти елегантни чевли; тренерки, дуксери со качулка, капчиња, спортски торбички и патики за трчање не се дозволени. За дамите одговараат вечерни фустани, кадифени или свилени комплети и удобни потпетици или елегантни чизми со чувана внатрешна гардероба.",
+    "h3_s5_2": "Задолжителен физички оригинал од пасош или лична карта на влез",
+    "s5_p2": "Според италијанските безбедносни прописи обезбедувањето на влезот во Voya Rooftop Milano (85 m, Viale Achille Papa 30) и салите од возрасната група 21-55 мора да провери важечки физички оригинал од документ (пасош, лична карта или возачка дозвола). Фотографии од документи на екран од телефон не се прифаќаат.",
+    "s5_bullets": [
+      "Секогаш носете со себе важечки физички оригинал од пасош, лична карта или возачка дозвола — фотографија на телефон не важи.",
+      "Пријдете до лентата за резервации заедно со вашето друштво со отворен QR код и силна осветленост на екранот.",
+      "Консумирајте умерено пред доаѓање: италијанскиот закон ја обврзува управата да одбие влез на видно алкохолизирани лица.",
+      "Оставете ги зимските палта во чуваната внатрешна гардероба веднаш по влегувањето."
+    ],
+    "h3_s5_3": "Целосна искреност за распродадените и зимно затворените клубови",
+    "s5_p3": "За да не губите време на застарени огласи околу Вечери за туристи, отворено наведуваме дека за 31 декември 2026 и TOM. The Ordinary Market и Radio Rooftop се целосно распродадени, а летната градина Aria Club во Сан Сиро е затворена во текот на целата зима. Резервацијата на Voya Rooftop Milano (85 m, Viale Achille Papa 30) или алтернативите во Официјалната Благајна на овој водич гарантира сигурен влез.",
+    "h2_s6": "Ноќно Метро, Такси, Приватен Возач NCC и Чекори за Резервација со Картичка",
+    "h3_s6_1": "Како функционира моменталната уплата со картичка и што вклучува вкупната сума",
+    "s6_p1": "На nightlifemilan.com не се користат готовински капари на улица ниту несигурни хартиени списоци: вашето место за Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) (Voya Rooftop Milano (85 m, Viale Achille Papa 30)) се потврдува веднаш онлајн со платежна картичка, Apple Pay, Google Pay или на 3 бескаматни рати преку Klarna и Scalapay (до 2.500 EUR). Износот прикажан пред уплатата јасно ја вклучува официјалната цена на локалот како и Услугата консиерж и Transaction Fees (20%; 15% само за петдневниот алпски пакет во Априка) без никакви доплати на влез.",
+    "s6_steps": [
+      "Изберете локал (Voya Rooftop Milano (85 m, Viale Achille Papa 30) или алтернатива) и посакуван пакет во Официјалната Благајна на оваа страница.",
+      "Внесете точен број на гости и во забелешката додадете евентуални алергии или заедничко име на масата.",
+      "Завршете го сигурното плаќање со картичка (или на 3 рати Klarna / Scalapay) во посакуваната валута.",
+      "Веднаш добивате личен QR код по е-пошта како и директна поддршка на WhatsApp (+39 351 912 7047) сè до влезот."
+    ],
+    "h3_s6_2": "Движење низ Милано во новогодишната ноќ: ноќно метро ATM, такси и NCC возила",
+    "s6_p2": "Помеѓу 23:00 и 03:30 побарувачката за такси во центарот на Милано е огромна, па локалите покрај метро станиците (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) близу Voya Rooftop Milano (85 m, Viale Achille Papa 30) носат голема практична предност. Градската мрежа ATM ја продолжува ноќната работа на линиите M1, M2, M3, M4 (директно од аеродромот Линате до San Babila) и M5 (CityLife Portello, Cenisio, Monumentale, Domodossola и Garibaldi) со поддршка од ноќните автобуси до утрото на 1 јануари.",
+    "s6_bullets": [
+      "Главни метро станици за овој водич: M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi — сите на неколку минути пеш од влезот.",
+      "Ако нарачувате NCC комбе или приватен возач за враќање помеѓу 03:30 и 05:00, договорете време и агол на улица уште попладне.",
+      "За доаѓање со сопствен автомобил достапни се гаражи отворени 24 часа во зоните Porta Nuova, Cadorna/Sempione и CityLife Portello.",
+      "За промени на имиња и прашања за превоз одговараме секој ден на WhatsApp +39 351 912 7047 и concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Практична Табела: Адреси, Метро Станици, Време на Доаѓање и Облека",
+    "logisticsHeaders": [
+      "Локал",
+      "Адреса и метро станица",
+      "Препорачано доаѓање",
+      "Правила за облекување"
+    ],
+    "s6_p3": "Споделете ја практичната табела погоре во групниот чет на вашето друштво за сите да ја имаат точната адреса, најблиската метро станица и препорачаното време на доаѓање за Вечери за туристи (Voya Rooftop Milano (85 m, Viale Achille Papa 30)). Нашиот тим ви стои на располагање преку официјалните контакти подолу. Пред поаѓање од хотелот кон Voya Rooftop Milano (85 m, Viale Achille Papa 30) (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) проверете дали секој член на друштвото ја зачувал точната адреса на влезот во телефонот, има полна батерија за приказ на QR кодот и избрал елегантни но удобни обувки за вечера и танц во салите CityLife (85 m), Parco Sempione (Torre Branca), Porta Nuova (Via Daniele Manin 21).",
+    "faq1_q": "Кој е најсигурниот начин за резервација за Вечери за туристи (Милано, Voya Rooftop, Just Me, Philipp's, Pineta) без проблеми на влез?",
+    "faq1_a": "Споредете ги Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) и Philipp's Milano (Via Daniele Manin 21) во официјалната табела од првото поглавје и резервирајте директно во Официјалната Благајна на оваа страница со моментална испорака на личен QR код.",
+    "faq2_q": "Дали гостите на свечената вечера мора да излезат од локалот пред полноќ и повторно да чекаат во ред?",
+    "faq2_a": "Не. Во Voya Rooftop Milano (85 m, Viale Achille Papa 30), Just Me Milano (Torre Branca, Viale Luigi Camoens 2) и Philipp's Milano (Via Daniele Manin 21) сите гости на вечерата и бифето остануваат во топлиот ентериер за полноќната наздравица во 00:00 и целата клупска забава до 05:00.",
+    "faq3_q": "Дали кујната подготвува безглутенски, вегетаријански или менија за алергии на 31 декември?",
+    "faq3_a": "Да. Впишете ги алергиите или начинот на исхрана во забелешката при плаќање (или на WhatsApp +39 351 912 7047) до 29 декември за кујната да ги послужи прилагодените јадења истовремено со вашата маса.",
+    "faq4_q": "Може ли на 31 декември да се плати во готово на врата наместо онлајн резервација со картичка?",
+    "faq4_a": "Новогодишните места се потврдуваат исклучиво со картичка онлајн (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 рати Klarna / Scalapay до 2.500 EUR); вкупниот износ ги вклучува Услугата консиерж и Transaction Fees (20%).",
+    "faq5_q": "Дали фотографија од пасош на екран од телефон е доволна на безбедносната контрола?",
+    "faq5_a": "Не. Италијанските прописи бараат важечки физички оригинал од пасош, лична карта или возачка дозвола, особено во салите со возрасна граница од 18 до 29 години.",
+    "faq6_q": "Како најлесно да се вратиме во хотел по 03:00 од Voya Rooftop Milano (85 m, Viale Achille Papa 30)?",
+    "faq6_a": "Искористете ги најблиските метро станици (M4 Linate, M1/M3 Duomo, M5 Portello, M2/M5 Garibaldi) за време на продолжената ноќна работа на мрежата ATM, официјалните такси постојки по 03:30 или однапред закажан NCC возач.",
     "t1Rows": [
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20 кат на 85 метри висина · 6-степено морско мени, 25.12 (100) & 31.12 (300)",
-        "priceSummary": "365 · 25.12 120 · 31.12 360 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамска морска вечера од 6 следа на 20. кат (85 м) · Детско мени (0-11 год.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "Voya 20F"
+        "targetSlug": "capodanno-voya-rooftop-milano",
+        "anchorLabel": "Резервирај · Voya Rooftop"
       },
       {
-        "venueLabel": "Just Me Milano · 7/7 Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Parco Sempione",
-        "formulaNote": "Пон-Нед 7/7 · Aperitivo, Сервирана гала вечера & Club + 31.12 & 13.01",
-        "priceSummary": "7/7 · 31.12 360/96 · 13.01 24+ EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Послужена свечена вечера од 5 следа со програма во живо (19:30-05:30) · Клубски влез од 23:30 со пијалак",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 7/7"
+        "anchorLabel": "Резервирај · Just Me"
       },
       {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Чет-Саб Couture Dinner Show (30 / VIP 320-2.560) & 31.12",
-        "priceSummary": "30 / VIP 320+ · 31.12 420 / 1k-10k",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Послужена свечена вечера од 5 следа со програма во живо (20:30-05:00) · Влез за полноќна наздравица во 23:15 и забава",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Show"
+        "anchorLabel": "Резервирај · Philipp's"
       },
       {
-        "venueLabel": "Pineta Milano · Via Messina 38",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Италијанска пеечка вечера + 2 сали + 31.12 (неограничено вино за време на вечерата)",
-        "priceSummary": "365 VIP · 31.12 192 / 48 EUR",
+        "venueLabel": "Voya Rooftop Milano · 25 декември 2026",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "25 декември 2026 · Послужена свечена вечера од 5 следа со програма во живо (85 m)",
+        "priceSummary": "100 -> 120 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta Milano"
+        "targetSlug": "/christmas-voya-rooftop-milan-2026",
+        "anchorLabel": "Резервирај · Voya (25 декември 2026)"
       },
       {
-        "venueLabel": "55 Milano & Bobino Navigli",
-        "district": "Sempione & Porta Genova M2",
-        "formulaNote": "1.600 m2 Loft & Загреана тераса Navigli",
-        "priceSummary": "365 & 31.12 120-192 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-55-milano",
-        "anchorLabel": "55 & Bobino"
-      },
-      {
-        "venueLabel": "Carlsberg ØL · Семејства и деца",
-        "district": "Bastioni di Porta Nuova 9 · M2 Moscova",
-        "formulaNote": "Сервирана гала вечера & Детско мени",
-        "priceSummary": "31.12 90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      }
-    ],
-    "h3_s1_t2": "Избор на пакет според профилот на друштвото и времето на пристигнување (Вечери за туристи)",
-    "thT2": [
-      "Профил на гости и приоритет",
-      "Препорачана локација во Милано и пакет",
-      "Ценовник и вкупно со картичка (20%)"
-    ],
-    "t2Rows": [
-      {
-        "col1": "Пон-Нед 7/7 · Parco Sempione & 20F",
-        "col2": "Just Me Torre Branca + Voya Rooftop 85 m",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/events/international",
-        "anchorLabel": "International"
-      },
-      {
-        "col1": "Couture Dinner Show · The Plein Hotel",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21",
-        "col3": "30 EUR / VIP 320-10.000 EUR",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
-      },
-      {
-        "col1": "25.12 & 31.12 · Skyline 85 m",
-        "col2": "Voya Rooftop 20F · Viale Achille Papa 30",
-        "col3": "120 - 360 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "13.01.2027 · DJ Nazar Radchuk",
-        "col2": "Just Me Milano · Viale Luigi Camoens 2",
-        "col3": "24 / 72 / 96 EUR (20%)",
+        "venueLabel": "Just Me Milano · 13 јануари 2027",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "13 јануари 2027 · DJ Nazar Radchuk · Послужена свечена вечера од 5 следа со програма во живо",
+        "priceSummary": "20 / 60 / 80 -> 24 / 72 / 96 EUR",
         "targetKind": "orthodox",
         "targetSlug": "capodanno-ortodosso-justme-milano-2027",
-        "anchorLabel": "13.01.2027"
-      },
-      {
-        "col1": "Super Partes Concierge · Luis",
-        "col2": "WhatsApp +39 351 912 7047 · 35 јазици",
-        "col3": "Super Partes (20%)",
-        "targetKind": "event",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge"
+        "anchorLabel": "Резервирај · Just Me (13 јануари 2027)"
       }
     ],
-    "h2_s2": "Менија, кредит за шишиња и саатница на вечерта: Вечери за туристи",
-    "h3_s2_1": "Следови на гала вечерата, вклучено вино и полноќен шампањ во Voya, Just Me, Philipp's & Pineta",
-    "s2_p1": "365 + 25.12 + 31.12 + 13.01 (Милано, Италија): 1) Voya Rooftop 20 кат на 85 метри висина (85 m · 6-степено морско мени · 300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пон-Нед 7/7 · 300/80 EUR & 13.01 20/60/80 EUR); 3) Philipp's / Phillip's The Plein Hotel (Чет-Саб 30 EUR / VIP Privé маса 320-2.560 EUR & 31.12 350 -> 420 EUR); 4) Pineta Milano (Италијанска пеечка вечера · 2 сали · 160/40 EUR) · Консиерж услуга и трансакциска такса (20%).",
-    "h3_s2_2": "Ритам на вечерта од приемот за вечера во 20:00 до 05:00 наутро",
-    "s2_p2": "Времето на пристигнување ја одредува удобноста за патници и туристи во Италија кои бараат автентични милански вечери за празниците и преку целата година. Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Италија -> Милано): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Консиерж услуга и трансакциска такса (20%)). Гостите на вечерата влегуваат меѓу 19:45 и 20:30 со брза гардероба, додека клупските билети и VIP масите пристигнуваат меѓу 23:15 и 23:45 за наздравување внатре во салата.",
-    "h3_s2_3": "Клучни организациски насоки (Вечери за туристи)",
-    "s2_bullets": [
-      "Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38): 365 · Милано & Нова година 2027: 1) Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пон-Нед 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чет-Саб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Италијанска пеечка вечера · 2 сали · Via Messina 38).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Консиерж услуга и трансакциска такса (20%) · Klarna / Scalapay 3x).",
-      "Пон-Нед 7/7 @ Just Me Torre Branca (19:30 Aperitivo -> 04:30 DJ Set) & Voya Rooftop 20 кат на 85 метри висина; Чет-Саб @ Philipp's Couture Dinner Show (Via Daniele Manin 21) & Pineta (Италијанска пеечка вечера · Via Messina 38).",
-      "Malpensa Express 37 min (Cadorna / Centrale), Linate M4 12 min (San Babila), Bergamo BGY & Frecciarossa / Italo (Италија -> Милано): nightlifemilan.com (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna, Scalapay · Консиерж услуга и трансакциска такса (20%))."
+    "thT2": [
+      "",
+      "",
+      ""
     ],
-    "h2_s3": "Атмосфера, селекција на публика и квалитет преку целата година: Voya, Just Me, Philipp's & Pineta",
-    "h3_s3_1": "Зошто тим кој работи 52 недели годишно гарантира беспрекорен дочек",
-    "s3_p1": "Клубовите со сопствена кујна, озвучување и VIP сервис преку целата година на 31 декември 2026 функционираат без грешка. Aperitivo (19:30-21:00) -> Италијанска пеечка вечера / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé маса (23:30-05:00). Акустиката, осветлувањето и безбедноста во Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta го следат највисокиот милански стандард.",
-    "h3_s3_2": "Позиција на масите, возрасен баланс и акустична удобност (патници и туристи во Италија кои бараат автентични милански вечери за празниците и преку целата година)",
-    "s3_p2": "Вистинската публика е подеднакво важна како и менито. 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервирана гала вечера 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé маса 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Загреана тераса: Сервирана гала вечера 120 -> 144 EUR, Клупски влез 23:30 35-50 -> 42-60 EUR, VIP Privé маса 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: возрасни 75 -> 90 EUR, деца под 12 год. 40 -> 48 EUR · Детско мени: Pizza, Pasta, Cotoletta). Со издигнатите Super Privé ложи, галерии и панорамски маси, Voya, Just Me, Philipp's & Pineta и 55 Milano, Bobino & Carlsberg ØL овозможуваат пријатен разговор на вечерата и врвна забава по полноќ.",
-    "h3_s3_3": "Стратегија за VIP маси и магнум шишиња (Вечери за туристи)",
-    "s3_bullets": [
-      "Aperitivo (19:30-21:00) -> Италијанска пеечка вечера / Couture Dinner Show (20:30-23:30) -> Club & VIP Privé маса (23:30-05:00).",
-      "55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервирана гала вечера 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé маса 350+ EUR) · Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Загреана тераса: Сервирана гала вечера 120 -> 144 EUR, Клупски влез 23:30 35-50 -> 42-60 EUR, VIP Privé маса 200-250 EUR) · Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: возрасни 75 -> 90 EUR, деца под 12 год. 40 -> 48 EUR · Детско мени: Pizza, Pasta, Cotoletta).",
-      "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Директна споредба во Милано: Voya, Just Me, Philipp's & Pineta наспроти 55 Milano, Bobino & Carlsberg ØL",
-    "h3_s4_1": "Панорама на 85 метри, Couture Dinner Show или култен клуб во паркот",
-    "s4_p1": "Споредбата на Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta и 55 Milano, Bobino & Carlsberg ØL за неколку минути ги открива идеалната музика, дрескод и буџет за вашето друштво. Voya Rooftop Milano · 20 кат на 85 метри висина (Viale Achille Papa 30, M5 Portello / CityLife: 6-степено морско мени · Сервирана гала вечера 300 -> 360 EUR, деца до 11 год. 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервирана гала вечера 300 -> 360 EUR, Клупски влез 23:30 80 -> 96 EUR, VIP Privé маса 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Друштва пријатели, парови, семејства и меѓународни патници",
-    "s4_p2": "Транспарентните цени и планот на салите ја заокружуваат одлуката за Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гости) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клупски влез 23:30 70 -> 84 EUR, VIP Privé маса Stage 1.000-10.000 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервирана гала вечера + неограничено вино за време на вечерата 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 сали Клупски влез 23:30 40 -> 48 EUR, VIP Privé маса 350-1.500 EUR). Препорачуваме еден претставник на масата да ја изврши картичната уплата или да го усогласи распоредот на WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Брзи правила за избор (Вечери за туристи)",
-    "s4_bullets": [
-      "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пон-Нед 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Италијанска пеечка вечера & 2 сали).",
-      "Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима.",
-      "M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min.",
-      "Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат)."
-    ],
-    "s5_p1": "Селекцијата на влез за Вечери за туристи во Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) бара Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Дрескод Smart Elegant, темно сако или вечерна тоалета според салата; спортски патики, тренерки и искинати фармерки значат одбивање дури и со платен QR билет. Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат); чуваната внатрешна гардероба ги презема палтата веднаш по скенирањето на QR кодот.",
-    "s5_p2": "Пристигнувањето во наведениот термин ги штити патници и туристи во Италија кои бараат автентични милански вечери за празниците и преку целата година од полноќниот метеж околу Parco Sempione, Porta Nuova и CityLife. Aperitivo 19:30 · Dinner Show 20:30 · Club & VIP 23:30-04:30. Ако некој сектор се распродаде, нашиот независен Super Partes консиерж искрено известува и предлага само реално слободни соодветни маси.",
-    "s6_p1": "Секоја вечера, клупски билет и VIP маса во овој водич (Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи) се резервира исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), со јасно прикажана Консиерж услуга и трансакциска такса (20%) пред плаќање (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) и моментална потврда.",
-    "s6_p2": "Пристапот до Voya Rooftop 20F · Just Me 7/7 · Philipp's Plein Hotel · Pineta (CityLife 20F · Parco Sempione · Via Manin 21 · Via Messina 38) и 55 Milano, Bobino & Carlsberg ØL е едноставен преку M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min. Користете лиценцирани бели такси возила, приватен NCC возач со Mercedes V-Class или ноќно метро ATM M1-M5 и линии NM1-NM4 надвор од ZTL камерите. За пристигнувања од аеродромите Malpensa MXP, Linate M4 или Bergamo BGY договорете приватен возач на WhatsApp +39 351 912 7047.",
-    "faq1_q": "Како функционираат цените и онлајн резервацијата со картичка (20%) за Вечери за туристи?",
-    "faq1_a": "365 · Милано & Нова година 2027: 1) Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR & 25.12 100 -> 120 EUR); 2) Just Me Torre Branca (Пон-Нед 7/7 · Viale Luigi Camoens 2); 3) Philipp's / Phillip's Couture Dinner Show (Чет-Саб 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)); 4) Pineta Milano (Италијанска пеечка вечера · 2 сали · Via Messina 38). Секоја вечера, клупски билет и VIP маса во овој водич (Најдобри вечери, вечера-шоу и руфтопи во Милано за туристи) се резервира исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), со јасно прикажана Консиерж услуга и трансакциска такса (20%) пред плаќање (Philipp's 30 / VIP 320-2.560 · Voya 25.12 120 / 31.12 360 · Just Me 31.12 360/96 EUR (20%)) и моментална потврда.",
-    "faq2_q": "Кои отворени клубови во Милано се најдобри за Вечери за туристи на 31 декември 2026?",
-    "faq2_a": "Voya Rooftop 20F (85 m, 25.12 & 31.12), Just Me Torre Branca (Пон-Нед 7/7), Philipp's / Phillip's The Plein Hotel (30 EUR / VIP 320-2.560 & 31.12 350 EUR), Pineta Milano (Италијанска пеечка вечера & 2 сали). Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима.",
-    "faq3_q": "Кој дрескод, личен документ и превоз важат за Voya, Just Me, Philipp's & Pineta?",
-    "faq3_a": "Smart Chic Milano (Blazer, Camicia / Shirt, Cocktail Dress & Leather Shoes). Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат). M1/M2 Cadorna · M3 Turati · M5 Portello & Cenisio · Linate M4 12 min · Malpensa Express 37 min."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Темен костум или елегантна вечерна облека"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Свечена облека или стил на дваесеттите Големиот Гетсби"
+      ],
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Кроен костум или вечерна тоалета од висока мода"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Уредна вечерна елеганција (црвено-црни детали, 18-29 год.)"
+      ]
+    ]
   }
 };

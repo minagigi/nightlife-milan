@@ -93,13 +93,37 @@ export interface OpusWaveGuideLexicon {
   s5_p2: string;
   s6_p1: string;
   s6_p2: string;
-  /** 3 Bespoke Vertical FAQs (combined with 3 localized card-checkout/concierge FAQs = 6 total FAQs) */
+  /** Optional clean-structure overrides (1 single price table, bespoke Sec 5/6 & 6 bespoke FAQs, zero generic matrix) */
+  omitTable2?: boolean;
+  omitGenericPartnerMatrix?: boolean;
+  h2_s5?: string;
+  h3_s5_1?: string;
+  h3_s5_2?: string;
+  h3_s5_3?: string;
+  s5_p3?: string;
+  s5_bullets?: string[];
+  h2_s6?: string;
+  h3_s6_1?: string;
+  h3_s6_2?: string;
+  h3_s6_3?: string;
+  s6_p3?: string;
+  s6_steps?: string[];
+  s6_bullets?: string[];
+  logisticsHeaders?: [string, string, string, string];
+  logisticsRows?: Array<[string, string, string, string]>;
+  /** Bespoke Vertical FAQs (faq1..3 required; faq4..6 optional override so 0 generic clubbing FAQs leak) */
   faq1_q: string;
   faq1_a: string;
   faq2_q: string;
   faq2_a: string;
   faq3_q: string;
   faq3_a: string;
+  faq4_q?: string;
+  faq4_a?: string;
+  faq5_q?: string;
+  faq5_a?: string;
+  faq6_q?: string;
+  faq6_a?: string;
 }
 
 export type OpusWaveGuideLexiconMap = Record<LocaleCode, OpusWaveGuideLexicon>;

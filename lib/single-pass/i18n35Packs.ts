@@ -113,10 +113,10 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
   const feeHead = CONCIERGE_HEAD_BY_LOC[loc] || 'Concierge Service & Transaction Fees';
   const shortVenues: Partial<Record<SinglePassVenueId, string>> = {
     gate: 'PERREO XL Gate (18–26)',
-    pineta: 'Pineta Under 30 (18–29)',
-    repvblic: 'REPVBLIC (22–40)',
-    justme: 'Just Me Luxury (30–49)',
-    bischeri: 'Bischeri (50+)',
+    pineta: 'Pineta Milano (18–29)',
+    repvblic: 'REPVBLIC Milano (22–40)',
+    justme: 'Just Me Milano (30–49)',
+    bischeri: 'Bischeri Milano (50+)',
     bobino: 'Bobino Navigli (25–45)',
     voya: 'Voya Rooftop (25–50)',
     'justme-garda': 'JustMe Garda (21+)',
@@ -332,7 +332,7 @@ const SEEDS_33: Record<string, LocaleSpSeed> = {
     paid: 'BEZAHLT · VOUCHER BESTÄTIGT', pend: 'ZAHLUNG AUSSTEHEND', guest: 'Gast', guests: 'Gäste',
     feeDetail: 'Concierge-Beratung & elektronische Zahlung',
     catLabels: {
-      'all-night-combo': 'All-Night Dinner + Tisch', 'vip-table-share': 'Geteilter VIP-Tisch',
+      'all-night-combo': 'Galadinner + Tisch für die ganze Nacht', 'vip-table-share': 'Geteilter VIP-Tisch',
       'vip-table-full': 'Kompletter Privé-VIP-Tisch', 'gala-dinner': 'Serviertes Galadinner',
       'royal-buffet': 'Royal Buffet Social', 'club-entry': 'Offizieller Club-Eintritt', 'holiday-special': 'Feiertags-Spezialmenü',
     },
@@ -346,7 +346,7 @@ const SEEDS_33: Record<string, LocaleSpSeed> = {
     emptyCartLbl: 'Ihr Warenkorb ist leer', processingLbl: 'Zahlung wird bestätigt...', detailsStepLbl: 'Kundendaten',
     payStepLbl: 'Sichere Zahlung', voucherLbl: 'Voucher & PIN öffnen', updateProfLbl: 'Profil aktualisieren', totalChargedLbl: 'Gesamtbetrag',
     tierQualifiers: {
-      floor: 'Dancefloor', balcony: 'Empore', stage: 'Bühnen-Privé', firstFloor: '1. Etage', fifthFloor: '5. Etage',
+      floor: 'Tanzfläche', balcony: 'Empore', stage: 'Bühnen-Privé', firstFloor: '1. Etage', fifthFloor: '5. Etage',
       terrace: 'Terrasse', earlyBird: 'Vorverkauf', regular: 'Regulär', galaPrefix: 'Gala',
       couple: 'Für 2', adult: 'Erwachsener', child: 'Kind',
     },
@@ -760,7 +760,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Vârstă', targetAgeWord: 'Categorie de vârstă', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Nume complet', passLbl: 'Parolă', termsLbl: 'Termeni', privLbl: 'Confidențialitate', refLbl: 'Rambursare',
     countryLbl: 'Țara', langsLbl: 'Limbi vorbite', dietaryLbl: 'Preferințe meniu', voucherLbl: 'Voucher și PIN', totalChargedLbl: 'Total de plată',
-    qual: { floor: 'Ring', balcony: 'Balcon', stage: 'VIP Scenă', earlyBird: 'Early Bird', adult: 'Adult', child: 'Copil' },
+    qual: { floor: 'Ring', balcony: 'Balcon', stage: 'VIP Scenă', earlyBird: '1. Stufe', adult: 'Adult', child: 'Copil' },
   }],
   ['sk', {
     nye: 'Silvester Miláno 2027', cart: 'Košík', acc: 'Môj účet', add: 'Pridať do košíka', buy: 'Kúpiť teraz',
@@ -913,59 +913,102 @@ export const SP_PACKS_33: Record<string, SinglePassCopyPack> = Object.fromEntrie
   Object.entries(SEEDS_33).map(([k, seed]) => [k, makePackFromSeed(k, seed)]),
 );
 
-function detectSkuQualifier(sku: SinglePassSku, loc: string): string {
+const EXTRA_SKU_TAGS_35: Record<string, {
+  seafood: string;
+  meat: string;
+  outdoor: string;
+  stool: string;
+  hotelBuffet: string;
+  pizza: string;
+  zone: string;
+  wave1: string;
+  wave2: string;
+  wave3: string;
+  waveFinal: string;
+}> = {
+  it: { seafood: 'Mare', meat: 'Terra', outdoor: 'Dehor Coperto', stool: 'Sgabello', hotelBuffet: 'Hotel + Buffet', pizza: 'Cena + Spettacolo', zone: 'Zona', wave1: '1ª Fascia', wave2: '2ª Fascia', wave3: '3ª Fascia', waveFinal: 'Ultimi Posti' },
+  en: { seafood: 'Seafood', meat: 'Meat', outdoor: 'Covered Patio', stool: 'Stool', hotelBuffet: 'Hotel + Buffet', pizza: 'Pizza Show', zone: 'Zone', wave1: '1st Release', wave2: '2nd Release', wave3: '3rd Release', waveFinal: 'Final Wave' },
+  es: { seafood: 'Marisco', meat: 'Carne', outdoor: 'Terraza Cubierta', stool: 'Taburete', hotelBuffet: 'Hotel + Buffet', pizza: 'Cena Espectáculo', zone: 'Zona', wave1: '1.º Tramo', wave2: '2.º Tramo', wave3: '3.º Tramo', waveFinal: 'Último Tramo' },
+  fr: { seafood: 'Mer', meat: 'Terre', outdoor: 'Véranda Couverte', stool: 'Tabouret', hotelBuffet: 'Hôtel + Buffet', pizza: 'Dîner Spectacle', zone: 'Zone', wave1: '1er Tarif', wave2: '2e Tarif', wave3: '3e Tarif', waveFinal: 'Dernier Tarif' },
+  de: { seafood: 'Fischmenü', meat: 'Fleischmenü', outdoor: 'Wintergarten', stool: 'Barhocker', hotelBuffet: 'Hotel + Buffet', pizza: 'Dinner-Show', zone: 'Zone', wave1: '1. Stufe', wave2: '2. Stufe', wave3: '3. Stufe', waveFinal: 'Letzte Stufe' },
+  pt: { seafood: 'Mar', meat: 'Carne', outdoor: 'Varanda Coberta', stool: 'Banqueta', hotelBuffet: 'Hotel + Buffet', pizza: 'Jantar Show', zone: 'Zona', wave1: '1.º Lote', wave2: '2.º Lote', wave3: '3.º Lote', waveFinal: 'Último Lote' },
+  nl: { seafood: 'Vis', meat: 'Vlees', outdoor: 'Overdekt Terras', stool: 'Barkruk', hotelBuffet: 'Hotel + Buffet', pizza: 'Dinershow', zone: 'Zone', wave1: '1e Fase', wave2: '2e Fase', wave3: '3e Fase', waveFinal: 'Laatste Fase' },
+  ru: { seafood: 'Морепродукты', meat: 'Мясное меню', outdoor: 'Крытая веранда', stool: 'Барный стул', hotelBuffet: 'Отель + фуршет', pizza: 'Ужин-шоу', zone: 'Зона', wave1: '1-я волна', wave2: '2-я волна', wave3: '3-я волна', waveFinal: 'Финал' },
+  tr: { seafood: 'Deniz Ürünleri', meat: 'Et Menüsü', outdoor: 'Kapalı Teras', stool: 'Bar Taburesi', hotelBuffet: 'Otel + Büfe', pizza: 'Akşam Yemeği Şovu', zone: 'Bölge', wave1: '1. Dönem', wave2: '2. Dönem', wave3: '3. Dönem', waveFinal: 'Son Dönem' },
+  zh: { seafood: '海鲜菜单', meat: '肉类菜单', outdoor: '室内露台', stool: '高脚座', hotelBuffet: '酒店+自助晚宴', pizza: '晚宴秀', zone: '区域', wave1: '第一档', wave2: '第二档', wave3: '第三档', waveFinal: '最终档' },
+  ar: { seafood: 'قائمة بحرية', meat: 'قائمة لحوم', outdoor: 'شرفة مغطاة', stool: 'مقعد مرتفع', hotelBuffet: 'فندق + بوفيه', pizza: 'عشاء استعراضي', zone: 'منطقة', wave1: 'الدفعة 1', wave2: 'الدفعة 2', wave3: 'الدفعة 3', waveFinal: 'الدفعة الأخيرة' },
+  bg: { seafood: 'Морско меню', meat: 'Месно меню', outdoor: 'Покрита тераса', stool: 'Висок стол', hotelBuffet: 'Хотел + бюфет', pizza: 'Вечеря и шоу', zone: 'Зона', wave1: '1-ва вълна', wave2: '2-ра вълна', wave3: '3-та вълна', waveFinal: 'Последна вълна' },
+  hr: { seafood: 'Riblji meni', meat: 'Mesni meni', outdoor: 'Natkrivena terasa', stool: 'Barski stolac', hotelBuffet: 'Hotel + bife', pizza: 'Večera i program', zone: 'Zona', wave1: '1. krug', wave2: '2. krug', wave3: '3. krug', waveFinal: 'Završni krug' },
+  cs: { seafood: 'Mořské menu', meat: 'Masové menu', outdoor: 'Krytá terasa', stool: 'Barová stolička', hotelBuffet: 'Hotel + raut', pizza: 'Večeře s programem', zone: 'Zóna', wave1: '1. vlna', wave2: '2. vlna', wave3: '3. vlna', waveFinal: 'Finální vlna' },
+  da: { seafood: 'Fiskemenu', meat: 'Kødmenu', outdoor: 'Overdækket terrasse', stool: 'Barstol', hotelBuffet: 'Hotel + buffet', pizza: 'Middagsshow', zone: 'Zone', wave1: '1. trin', wave2: '2. trin', wave3: '3. trin', waveFinal: 'Sidste trin' },
+  et: { seafood: 'Mereannid', meat: 'Lihamenüü', outdoor: 'Kaetud terrass', stool: 'Baaripukk', hotelBuffet: 'Hotell + rootsi laud', pizza: 'Õhtusöök ja etendus', zone: 'Tsoon', wave1: '1. voor', wave2: '2. voor', wave3: '3. voor', waveFinal: 'Viimane voor' },
+  fi: { seafood: 'Kalamenu', meat: 'Lihamenu', outdoor: 'Katettu terassi', stool: 'Baarijakkara', hotelBuffet: 'Hotelli + noutopöytä', pizza: 'Illallinen ja esitys', zone: 'Alue', wave1: '1. erä', wave2: '2. erä', wave3: '3. erä', waveFinal: 'Viimeinen erä' },
+  el: { seafood: 'Θαλασσινά', meat: 'Κρεατικά', outdoor: 'Σκεπαστή βεράντα', stool: 'Σκαμπό', hotelBuffet: 'Ξενοδοχείο + μπουφές', pizza: 'Δείπνο με θέαμα', zone: 'Ζώνη', wave1: '1η φάση', wave2: '2η φάση', wave3: '3η φάση', waveFinal: 'Τελική φάση' },
+  hu: { seafood: 'Tengeri menü', meat: 'Húsmenü', outdoor: 'Fedett terasz', stool: 'Bárszék', hotelBuffet: 'Hotel + svédasztal', pizza: 'Vacsoraműsor', zone: 'Zóna', wave1: '1. kör', wave2: '2. kör', wave3: '3. kör', waveFinal: 'Utolsó kör' },
+  ga: { seafood: 'Bia mara', meat: 'Feoil', outdoor: 'Ardán clúdaithe', stool: 'Stól', hotelBuffet: 'Óstán + buifé', pizza: 'Dinnéar agus seó', zone: 'Crios', wave1: '1ú babhta', wave2: '2ú babhta', wave3: '3ú babhta', waveFinal: 'Babhta deireanach' },
+  lv: { seafood: 'Jūras veltes', meat: 'Gaļas ēdienkarte', outdoor: 'Segta terase', stool: 'Bāra krēsls', hotelBuffet: 'Viesnīca + bufete', pizza: 'Vakariņu programma', zone: 'Zona', wave1: '1. kārta', wave2: '2. kārta', wave3: '3. kārta', waveFinal: 'Noslēguma kārta' },
+  lt: { seafood: 'Jūros gėrybės', meat: 'Mėsos meniu', outdoor: 'Dengta terasa', stool: 'Baro kėdė', hotelBuffet: 'Viešbutis + furšetas', pizza: 'Vakarienės programa', zone: 'Zona', wave1: '1 etapas', wave2: '2 etapas', wave3: '3 etapas', waveFinal: 'Paskutinis etapas' },
+  mt: { seafood: 'Ħut u frott tal-baħar', meat: 'Laħam', outdoor: 'Terrazzin mgħotti', stool: 'Banketta', hotelBuffet: 'Lukanda + buffet', pizza: 'Ikla u spettaklu', zone: 'Żona', wave1: '1 fażi', wave2: '2 fażi', wave3: '3 fażi', waveFinal: 'L-aħħar fażi' },
+  pl: { seafood: 'Owoce morza', meat: 'Menu mięsne', outdoor: 'Zadaszony taras', stool: 'Hoker', hotelBuffet: 'Hotel + bufet', pizza: 'Kolacja z programem', zone: 'Strefa', wave1: 'I pula', wave2: 'II pula', wave3: 'III pula', waveFinal: 'Ostatnia pula' },
+  ro: { seafood: 'Fructe de mare', meat: 'Meniu carne', outdoor: 'Terasă acoperită', stool: 'Scaun înalt', hotelBuffet: 'Hotel + bufet', pizza: 'Cină și spectacol', zone: 'Zonă', wave1: 'Tranșa 1', wave2: 'Tranșa 2', wave3: 'Tranșa 3', waveFinal: 'Ultima tranșă' },
+  sk: { seafood: 'Morské menu', meat: 'Mäsové menu', outdoor: 'Krytá terasa', stool: 'Barová stolička', hotelBuffet: 'Hotel + bufet', pizza: 'Večera s programom', zone: 'Zóna', wave1: '1. vlna', wave2: '2. vlna', wave3: '3. vlna', waveFinal: 'Posledná vlna' },
+  sl: { seafood: 'Morski meni', meat: 'Mesni meni', outdoor: 'Pokrita terasa', stool: 'Barski stol', hotelBuffet: 'Hotel + bife', pizza: 'Večerja s programom', zone: 'Cona', wave1: '1. sklop', wave2: '2. sklop', wave3: '3. sklop', waveFinal: 'Zadnji sklop' },
+  sv: { seafood: 'Skaldjur & fisk', meat: 'Köttmeny', outdoor: 'Inglasad terrass', stool: 'Barstol', hotelBuffet: 'Hotell + buffé', pizza: 'Middagsföreställning', zone: 'Zon', wave1: 'Steg 1', wave2: 'Steg 2', wave3: 'Steg 3', waveFinal: 'Sista steget' },
+  no: { seafood: 'Sjømat', meat: 'Kjøttmeny', outdoor: 'Overbygd terrasse', stool: 'Barkrakk', hotelBuffet: 'Hotell + buffé', pizza: 'Middagsshow', zone: 'Sone', wave1: 'Trinn 1', wave2: 'Trinn 2', wave3: 'Trinn 3', waveFinal: 'Siste trinn' },
+  is: { seafood: 'Sjávarréttir', meat: 'Kjötseðill', outdoor: 'Yfirbyggð verönd', stool: 'Barstóll', hotelBuffet: 'Hótel + hlaðborð', pizza: 'Kvöldverðarsýning', zone: 'Svæði', wave1: '1. þrep', wave2: '2. þrep', wave3: '3. þrep', waveFinal: 'Lokaþrep' },
+  uk: { seafood: 'Морепродукти', meat: 'М’ясне меню', outdoor: 'Крита тераса', stool: 'Барний стілець', hotelBuffet: 'Готель + фуршет', pizza: 'Вечеря-шоу', zone: 'Зона', wave1: '1-ша хвиля', wave2: '2-га хвиля', wave3: '3-тя хвиля', waveFinal: 'Фінальна хвиля' },
+  sq: { seafood: 'Menu deti', meat: 'Menu mishi', outdoor: 'Verandë e mbuluar', stool: 'Stol bari', hotelBuffet: 'Hotel + bufe', pizza: 'Darkë me spektakël', zone: 'Zona', wave1: 'Faza 1', wave2: 'Faza 2', wave3: 'Faza 3', waveFinal: 'Faza e fundit' },
+  sr: { seafood: 'Morski meni', meat: 'Mesni meni', outdoor: 'Natkrivena terasa', stool: 'Barska stolica', hotelBuffet: 'Hotel + bife', pizza: 'Večera i program', zone: 'Zona', wave1: '1. krug', wave2: '2. krug', wave3: '3. krug', waveFinal: 'Završni krug' },
+  bs: { seafood: 'Morski meni', meat: 'Mesni meni', outdoor: 'Natkrivena terasa', stool: 'Barska stolica', hotelBuffet: 'Hotel + bife', pizza: 'Večera i program', zone: 'Zona', wave1: '1. krug', wave2: '2. krug', wave3: '3. krug', waveFinal: 'Završni krug' },
+  mk: { seafood: 'Морско мени', meat: 'Месно мени', outdoor: 'Покриена тераса', stool: 'Барско столче', hotelBuffet: 'Хотел + шведска маса', pizza: 'Вечера со програма', zone: 'Зона', wave1: '1. фаза', wave2: '2. фаза', wave3: '3. фаза', waveFinal: 'Последна фаза' },
+};
+
+export function detectSkuQualifier(sku: Pick<SinglePassSku, 'id' | 'titleEn' | 'dietaryPreset'>, loc: string): string {
   const seed = SEEDS_33[loc];
   const q = seed?.tierQualifiers;
+  const ex = EXTRA_SKU_TAGS_35[loc] || EXTRA_SKU_TAGS_35.it;
   const hay = `${sku.id} ${sku.titleEn}`.toLowerCase();
   const tags: string[] = [];
   if (hay.includes('bronze')) tags.push('Bronze');
   else if (hay.includes('silver')) tags.push('Silver');
   else if (hay.includes('gold')) tags.push('Gold');
   else if (hay.includes('platinum')) tags.push('Platinum');
-  else if (hay.includes('white')) tags.push('White VIP');
+  else if (hay.includes('white')) tags.push('VIP');
   else if (hay.includes('dom perignon') || hay.includes('domperignon') || hay.includes('pérignon')) tags.push('Dom Pérignon');
   else if (hay.includes('champagne')) tags.push('Champagne');
   else if (hay.includes('ploom')) tags.push('Ploom');
   else if (hay.includes('armand')) tags.push('Armand');
-  else if (hay.includes('stool')) tags.push('Stool');
+  else if (hay.includes('stool')) tags.push(ex.stool);
   if (hay.includes('pista') || hay.includes('dancefloor') || hay.includes('main floor')) tags.push(q?.floor || 'Pista');
   else if (hay.includes('balcon') || hay.includes('balcony')) tags.push(q?.balcony || 'Balconata');
-  else if (hay.includes('palco') || hay.includes('stage') || hay.includes('console') || hay.includes('consolle') || hay.includes('superprive') || hay.includes('super-prive') || hay.includes('super vip')) tags.push(q?.stage || 'VIP Stage');
-  else if (hay.includes('side floor') || hay.includes('side-300') || hay.includes('dehor')) tags.push('Dehor / Outdoor');
+  else if (hay.includes('palco') || hay.includes('stage') || hay.includes('console') || hay.includes('consolle') || hay.includes('superprive') || hay.includes('super-prive') || hay.includes('super vip')) tags.push(q?.stage || 'Privé');
+  else if (hay.includes('side floor') || hay.includes('side-300') || hay.includes('dehor')) tags.push(ex.outdoor);
   else if (hay.includes('prive') || hay.includes('privé')) tags.push('Privé VIP');
-  if (hay.includes('f1') || hay.includes('1st floor') || hay.includes('1°')) tags.push(q?.firstFloor || '1° Piano');
-  else if (hay.includes('f5') || hay.includes('5th floor') || hay.includes('5°') || hay.includes('panoramic terrace')) tags.push(q?.fifthFloor || '5° Piano');
-  else if (hay.includes('terrace')) tags.push(q?.terrace || 'Terrace');
-  if (hay.includes('early')) tags.push(q?.earlyBird || 'Early Bird');
-  else if (hay.includes('1st-post00') || hay.includes('1st release')) tags.push('1st Release');
-  else if (hay.includes('2nd-pre00')) tags.push('2nd Release <00:00');
-  else if (hay.includes('2nd-post00') || hay.includes('2nd-40') || hay.includes('second-release')) tags.push('2nd Release');
-  else if (hay.includes('3rd-pre00')) tags.push('3rd Release <00:00');
-  else if (hay.includes('3rd-post00') || hay.includes('3rd-50')) tags.push('3rd Release');
-  else if (hay.includes('final-wave') || hay.includes('final-20')) tags.push('Final Wave');
-  if (hay.includes('zona6') || hay.includes('zone 6')) tags.push('Zone 6');
-  else if (hay.includes('zona5') || hay.includes('zone 5')) tags.push('Zone 5');
-  else if (hay.includes('zona4') || hay.includes('zone 4')) tags.push('Zone 4');
-  else if (hay.includes('zona3') || hay.includes('zone 3')) tags.push('Zone 3');
-  else if (hay.includes('zona2') || hay.includes('zone 2')) tags.push('Zone 2');
+  if (hay.includes('f1') || hay.includes('1st floor') || hay.includes('1°')) tags.push(q?.firstFloor || '1°');
+  else if (hay.includes('f5') || hay.includes('5th floor') || hay.includes('5°') || hay.includes('panoramic terrace')) tags.push(q?.fifthFloor || '5°');
+  else if (hay.includes('terrace')) tags.push(q?.terrace || ex.outdoor);
+  if (hay.includes('early')) tags.push(q?.earlyBird || ex.wave1);
+  else if (hay.includes('1st-post00') || hay.includes('1st release')) tags.push(ex.wave1);
+  else if (hay.includes('2nd-pre00')) tags.push(`${ex.wave2} <00:00`);
+  else if (hay.includes('2nd-post00') || hay.includes('2nd-40') || hay.includes('second-release')) tags.push(ex.wave2);
+  else if (hay.includes('3rd-pre00')) tags.push(`${ex.wave3} <00:00`);
+  else if (hay.includes('3rd-post00') || hay.includes('3rd-50')) tags.push(ex.wave3);
+  else if (hay.includes('final-wave') || hay.includes('final-20')) tags.push(ex.waveFinal);
+  if (hay.includes('zona6') || hay.includes('zone 6')) tags.push(`${ex.zone} 6`);
+  else if (hay.includes('zona5') || hay.includes('zone 5')) tags.push(`${ex.zone} 5`);
+  else if (hay.includes('zona4') || hay.includes('zone 4')) tags.push(`${ex.zone} 4`);
+  else if (hay.includes('zona3') || hay.includes('zone 3')) tags.push(`${ex.zone} 3`);
+  else if (hay.includes('zona2') || hay.includes('zone 2')) tags.push(`${ex.zone} 2`);
   if (hay.includes('poltronissima')) tags.push('Poltronissima');
   else if (hay.includes('prestige')) tags.push('Prestige');
   else if (hay.includes('poltrona')) tags.push('Poltrona');
-  if (sku.dietaryPreset === 'mare' || hay.includes('pesce') || hay.includes('seafood')) tags.push('Seafood');
-  else if (sku.dietaryPreset === 'terra' || hay.includes('carne') || hay.includes('meat')) tags.push('Meat');
-  else if (hay.includes('pizza')) tags.push('Pizza Show');
-  else if (hay.includes('hotel')) tags.push('Hotel + Buffet');
+  if (sku.dietaryPreset === 'mare' || hay.includes('pesce') || hay.includes('seafood')) tags.push(ex.seafood);
+  else if (sku.dietaryPreset === 'terra' || hay.includes('carne') || hay.includes('meat')) tags.push(ex.meat);
+  else if (hay.includes('pizza')) tags.push(ex.pizza);
+  else if (hay.includes('hotel')) tags.push(ex.hotelBuffet);
   if (hay.includes('combo') || (hay.includes('gala') && (hay.includes('bronze') || hay.includes('silver')))) tags.push(q?.galaPrefix || 'Gala');
-  if (hay.includes('child') || hay.includes('kid') || hay.includes('u12') || hay.includes('u11') || hay.includes('bambin') || hay.includes('bimbi')) tags.push(q?.child || 'Junior');
-  else if (hay.includes('adult')) tags.push(q?.adult || 'Adult');
-  if (tags.length === 0) {
-    const cleanSuffix = sku.titleEn.includes('·')
-      ? sku.titleEn.split('·').slice(1).join('·').trim()
-      : sku.titleEn;
-    if (cleanSuffix) {
-      tags.push(cleanSuffix.replace(/\s*\(.*?\)/g, '').trim().slice(0, 34));
-    }
-  }
+  if (hay.includes('child') || hay.includes('kid') || hay.includes('u12') || hay.includes('u11') || hay.includes('bambin') || hay.includes('bimbi')) tags.push(q?.child || '0–11');
+  else if (hay.includes('adult')) tags.push(q?.adult || '18+');
   return tags.join(' · ');
 }
 
@@ -1052,5 +1095,6 @@ export function localizeVenueAgeBand(venue: SinglePassVenueSpec, locale: string)
   const min = venue.recommendedMinAge;
   const max = venue.strictMaxAge ?? venue.recommendedMaxAge;
   const range = venue.strictMaxAge ? `${min}–${max}` : `${min}+`;
-  return `${venue.name} · ${range}`;
+  const ageWord = SEEDS_33[locale]?.ageWord || '18+';
+  return `${ageWord} ${range}`;
 }

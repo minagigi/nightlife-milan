@@ -2,2007 +2,2223 @@ import type { OpusLocaleB, OpusWaveGuideLexicon } from './opus3WavesTypes2026121
 
 export const GSC_GUIDE_G200_ULTRAVIO_LEX_B: Record<OpusLocaleB, OpusWaveGuideLexicon> = {
   "ro": {
-    "title": "Revelion Ultra-VIP și High-End Milano 2027: Privé 10.000 EUR",
-    "disp": "Ultra-VIP Milano 2027",
-    "exc": "Ultra-VIP Milano 2027 în Milano (Revelion 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Rezervare cu cardul (20%) pe nightlifemilan.com.",
-    "primaryAnc": "alocarea oficială Super Privé Revelion 2027: Philipp's 10.000 EUR, Just Me 5.000 EUR și Voya 20F",
-    "h2_s1": "Revelion Ultra-VIP și High-End Milano 2027: Prețuri Oficiale, Locuri Reale și Rezervare Directă cu Cardul",
-    "h3_s1_intro": "De ce oaspeți ultra-VIP, antreprenori și grupuri high-end cu loje Super Privé de la 1.000 la 10.000 EUR, Magnum și șofer NCC rezervă Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F înainte de epuizarea locurilor din decembrie",
-    "lead_pre": "Planificarea serii pentru Revelion Ultra-VIP și High-End Milano 2027 cu masă alocată, tarife verificate și acces sigur începe pe",
-    "lead_post": "unde Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) și Pineta Console, MIB Affari & Super G Cortina se confirmă exclusiv cu cardul online pe nightlifemilan.com sau prin linkul oficial de plată trimis pe WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna și Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Fiecare comandă emite instantaneu codul QR nominal și poziționarea mesei prin concierge.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Revelion 2027): Philipp's / Phillip's The Plein Hotel Masă VIP Privé Stage (1.000-10.000 EUR preț de listă -> 1.200-12.000 EUR plată online cu cardul (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop etajul 20 la 85 de metri (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). La Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)), arhitectura sălii unește cina festivă cu ringul de dans de la miezul nopții, astfel încât oaspeți ultra-VIP, antreprenori și grupuri high-end cu loje Super Privé de la 1.000 la 10.000 EUR, Magnum și șofer NCC rămân la căldură între desert și numărătoarea inversă de la 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Acces Club 23:30 70 -> 84 EUR, Masă VIP Privé Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Cină Festivă Servită 300 -> 360 EUR, Acces Club 23:30 80 -> 96 EUR, Masă VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · etajul 20 la 85 de metri (Viale Achille Papa 30, M5 Portello / CityLife: Fructe de mare 6 feluri · Cină Festivă Servită 300 -> 360 EUR, copii până la 11 ani 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Serviciu Concierge și Taxe de Tranzacție (20%)).",
-    "deep_p3": "Situația oficială la 17 decembrie 2026: TOM. The Ordinary Market și Radio Rooftop etajul 10 sunt EPUIZATE (SOLD OUT) pentru 31.12.2026, iar Aria Club San Siro este închis iarna. Cei care compară Revelion Ultra-VIP și High-End Milano 2027 aleg exclusiv locații deschise și verificate: Philipp's / Phillip's Stage (1.000-10.000 EUR preț de listă, Gran Gala (2 Oaspeți) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Totalul online include transparent Serviciu Concierge și Taxe de Tranzacție (20%).",
-    "h3_s1_t1": "Tabel Oficial de Prețuri și Formule: Ultra-VIP Milano 2027",
-    "thT1Formula": "Formulă Confirmată 31/12 și Orar",
+    "title": "VIP Exclusiv Revelion 2027 Milano: Super Privé 10.000 €",
+    "disp": "VIP Exclusiv 2027",
+    "exc": "VIP Exclusiv Revelion 2027 Milano: Super Privé 10.000 €: comparație reală, meniuri, vârste, metrou de noapte și plată cu cardul (20%) pe nightlifemilan.com.",
+    "primaryAnc": "rezervare oficială VIP Exclusiv 2027 pe nightlifemilan.com",
+    "h2_s1": "VIP Exclusiv Revelion 2027 Milano: Super Privé 10.000 €: Comparație Reală, Locuri Disponibile și Tabel Oficial de Prețuri",
+    "h3_s1_intro": "Cum alegi corect pentru VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) fără cozi în frig sau surprize la intrare",
+    "lead_pre": "Organizarea serii de 31 decembrie în jurul temei VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) pornește de la informații verificate despre bucătărie, acustică și publicul din sală prin",
+    "lead_post": "unde sunt reunite în timp real Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) și Voya Rooftop Milano (85 m, Viale Achille Papa 30), alături de variante verificate precum Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). În cadrul VIP Exclusiv 2027, arhitectura din Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina separă armonios serviciul gastronomic de ringul de dans fără a ieși în frig. Toate locurile se confirmă exclusiv online cu cardul pe nightlifemilan.com sau prin link oficial WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ori 3 rate fără dobândă prin Klarna și Scalapay până la 2.500 EUR), cu emiterea imediată a codului QR nominal.",
+    "deep_p2": "Situația actualizată la 17 decembrie 2026 în Milano: pentru noaptea de Revelion, TOM. The Ordinary Market și Radio Rooftop sunt deja complet epuizate, iar grădina de vară Aria Club din zona San Siro este închisă pe toată durata iernii până în primăvară. Oaspeții interesați de VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) găsesc însă locuri verificate în săli încălzite în Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina, cu trecere directă de la cină la petrecerea de la miezul nopții.",
+    "h3_s1_t1": "Tabelul Oficial al Pachetelor și Tarifelor pentru 31 Decembrie (VIP Exclusiv 2027)",
+    "thT1Formula": "Formulă confirmată și program",
+    "h3_s1_t2": "Cum citești tabelul și rezervi direct în Casa Oficială de mai jos",
+    "deep_p3": "Singurul tabel comparativ de mai sus reunește adresele, orarele, prețurile oficiale ale fiecărei locații și totalul final cu cardul, care include transparent Serviciul de Concierge și Transaction Fees (20%; 15% doar la pachetul alpin de cinci zile din Aprica). Apăsând pe Rezervă acum în rândul dorit cobori direct la Casa Oficială de mai jos deja setată pe locația aleasă, fără formulare suplimentare și fără taxe ascunse la ușă (VIP Exclusiv 2027 · Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Cum Decurge Seara: Gastronomie, Spectacol Live și Muzică până la 05:00",
+    "h3_s2_1": "Bucătărie proprie, diete speciale și servirea vinului la masă",
+    "s2_p1": "Atunci când compari opțiunile pentru VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), o bucătărie proprie permanentă face diferența față de sălile închiriate ocazional. În adrese consacrate precum Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) și Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), aperitivele, felurile întâi calde italienești, felul principal și desertul artizanal sunt servite la masă într-un ritm echilibrat înainte de ora 23:45. Orice cerință alimentară — meniu vegetarian, fără gluten pentru celiaci, fără lactoză sau alergii la fructe de mare — se notează în comentariul comenzii până pe 29 decembrie pentru ca șeful de sală să pregătească meniul dedicat. La mesele Super Privé între 1.000 și 10.000 EUR, serviciul include frapiere termice dedicate pentru sticle Magnum și Jeroboam, pahare din cristal, mixere botanice, platouri cu fructe proaspete și coordonare prealabilă cu somelierul șef. Din perspectivă gastronomică și acustică, adresele selectate pentru VIP Exclusiv 2027, precum Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) și Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), îmbină tradiția festivă milaneză — panettone artizanal servit la masă, linte caldă aducătoare de noroc după ora unu noaptea și cupe de Franciacorta sau șampanie — cu un nivel sonor echilibrat în timpul cinei, astfel încât conversația la masă să rămână plăcută înainte de deschiderea ringului.",
+    "h3_s2_2": "De la momentele artistice din timpul cinei la toastul de la miezul nopții la căldură",
+    "s2_p2": "Al doilea mare avantaj al rezervării la Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) sau Voya Rooftop Milano (85 m, Viale Achille Papa 30) este faptul că petreci toată noaptea sub același acoperiș încălzit. Cei care rezervă un restaurant obișnuit fără ring de dans ajung la ora 23:40 pe trotuarele reci căutând un taxi imposibil de găsit; aici momentele artistice live cresc atmosfera între felurile de mâncare, culminează cu numărătoarea inversă de la ora 00:00 cu paharul în mână și continuă cu setul DJ până la ora 05:00 dimineața fără o nouă coadă la garderobă.",
+    "h3_s2_3": "Cinci sfaturi practice pentru o cină și o trecere dintre ani fără grabă",
+    "s2_bullets": [
+      "Sosește pentru cina festivă între 19:45 și 20:30 la Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) pentru acces rapid la garderobă și servirea caldă a primului fel.",
+      "Notează alergiile alimentare, opțiunea vegetariană sau numele comun al grupului direct la plata cu cardul ori pe WhatsApp +39 351 912 7047.",
+      "Dacă ai intrare pentru toast la 23:15 sau petrecere de la 23:30 la Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ori Voya Rooftop Milano (85 m, Viale Achille Papa 30), vino cu cel puțin douăzeci de minute înainte de miezul nopții.",
+      "Pregătește pe telefon codul QR nominal primit pe e-mail împreună cu pașaportul sau cartea de identitate fizică originală.",
+      "Dacă prietenii plătesc cu carduri diferite dar vor să stea la aceeași masă la cină, treceți același nume de grup în observații."
+    ],
+    "h2_s3": "Vârsta Reală a Publicului, Planul Sălii și Diferența dintre Cină și Separeu VIP",
+    "h3_s3_1": "Cine frecventează fiecare sală: categorii de vârstă și atmosferă",
+    "s3_p1": "O greșeală frecventă de Revelion este alegerea doar după afiș fără a cunoaște vârsta reală a meselor vecine. Pentru VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), profilul de vârstă (30-55) este atent respectat la intrare: Pineta de pe Via Messina 38 primește exclusiv tineri între 18 și 29 de ani, Just Me sub Torre Branca și Philipp’s în Porta Nuova adună un public elegant de 28–48 de ani, etajul 20 de la Voya Rooftop atrage cupluri, oaspeți internaționali și grupuri universitare îngrijite, iar Carlsberg ØL primește excelent familiile cu copii.",
+    "h3_s3_2": "Cum funcționează mesele VIP după miezul nopții și creditul de 100% în sticle",
+    "s3_p2": "Grupurile care doresc să păstreze un spațiu privat până în zori la Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) sau Voya Rooftop Milano (85 m, Viale Achille Papa 30) aleg pachetul combinat cină plus separeu sau o masă VIP începând cu ora 23:30. În timp ce unele mese destinate doar cinei sunt reconfigurate în jurul orei 23:45 pentru a deschide ringul central, masa VIP rezervată rămâne a voastră până la 05:00 și transformă 100% din consumația minimă în sticle de șampanie și băuturi fine din meniul oficial, cu ospătar dedicat și intrare prioritară. Pentru oaspeții lojelor de scenă de 3.000, 5.000 și 10.000 EUR asigurăm primire VIP dedicată de la trotuar, podium înălțat separat fizic de ringul general, personal de securitate dedicat în apropiere și selecție personalizată de etichete rară confirmată până pe 29 decembrie.",
+    "h3_s3_3": "Alegerea zonei potrivite pe harta sălii",
+    "s3_bullets": [
+      "Masă la cina festivă servită: ideală pentru cupluri și grupuri mici axate pe gastronomie între 20:00 și 23:45 și dans liber după miezul nopții.",
+      "Pachet combinat cină + separeu VIP toată noaptea: păstrează masa privată de la primul aperitiv până la ora cinci dimineața.",
+      "Separeu lângă ring sau balcon panoramic: echilibru optim între energia muzicii, canapele proprii și serviciu de sticle.",
+      "Super Privé lângă scenă sau pupitrul DJ: vizibilitate înaltă, separare față de fluxul general și prioritate maximă la servire.",
+      "Loc individual Single Pass la masă partajată: gândit pentru cei care vin singuri, în doi sau trei prieteni alături de persoane de aceeași vârstă."
+    ],
+    "h2_s4": "Cum Alegi în Funcție de Grupul Tău și Alte Seri Festive în Milano",
+    "h3_s4_1": "Cupluri, grupuri mixte de prieteni, călători individuali sau familii cu copii",
+    "s4_p1": "Fiecare grup trăiește VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) cu priorități diferite. Un cuplu care prețuiește conversația liniștită la masă va alege panorama de la înălțime sau saloanele istorice din Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); un grup de opt până la doisprezece prieteni cu preferințe muzicale variate se va simți mult mai bine în spații ample sau cu două săli separate precum Voya Rooftop Milano (85 m, Viale Achille Papa 30) ori Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Călătorii singuri și cuplurile evită costul unui separeu întreg alegând locuri individuale pe categorii de vârstă.",
+    "h3_s4_2": "Dincolo de 31 decembrie: Crăciunul pe 25 decembrie, 13 ianuarie și serile de iarnă",
+    "s4_p2": "Dacă petreci mai multe zile în Milano în perioada sărbătorilor, poți completa noaptea dintre ani cu alte evenimente confirmate: joi, 25 decembrie 2026, etajul 20 de la Voya Rooftop servește meniul oficial de Crăciun la 85 de metri deasupra CityLife, Just Me este deschis șapte seri pe săptămână sub Torre Branca de la aperitiv până târziu, iar miercuri, 13 ianuarie 2027, găzduiește Revelionul Ortodox oficial (VIP Exclusiv 2027 · Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Ghid rapid de decizie în două minute",
+    "s4_bullets": [
+      "Dorești panoramă de 360 de grade la etajul 20 (85 metri) și meniu pescaresc cu șase feluri: alege Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Cauți spectacol artistic live în timpul cinei urmat de club emblematic până în zori: compară Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) și Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Tot grupul are între 18 și 29 de ani și doriți vin nelimitat la cină plus două săli muzicale: rezervați la Pineta pe Via Messina 38.",
+      "Călătorești cu copii sub 12 ani și vrei cină liniștită la masă în centru: alege Carlsberg ØL în Porta Nuova sau meniul pentru copii de la Voya.",
+      "Ești indecis între două săli: scrie pe WhatsApp +39 351 912 7047 numărul de persoane și vârsta medie pentru un sfat imparțial."
+    ],
+    "h2_s5": "Ținuta pentru Femei și Bărbați, Actul Fizic Original și Locațiile Epuizate",
+    "h3_s5_1": "Ce să porți (și ce să eviți) pentru un acces elegant în noaptea de Revelion",
+    "s5_p1": "În seara de 31 decembrie, ținuta îngrijită la intrarea în Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) și Voya Rooftop Milano (85 m, Viale Achille Papa 30) protejează atmosfera festivă pentru toți invitații. Pentru bărbați, standardul sigur este costumul închis sau sacoul croit cu cămașă și pantofi eleganți curați; treningurile, hanoracele cu glugă, șepcile, borsetele sport și pantofii de alergare sunt refuzate. Pentru femei se potrivesc perfect rochiile de seară, costumele din catifea sau mătase și tocurile comode ori botinele elegante, cu garderobă interioară păzită.",
+    "h3_s5_2": "Obligativitatea prezentării actului de identitate fizic original la securitate",
+    "s5_p2": "Conform normelor italiene de siguranță în locațiile publice, personalul de la intrare verifică obligatoriu un act de identitate fizic original valabil (pașaport, carte de identitate sau permis de conducere). Fotografiile documentelor pe ecranul telefonului nu sunt acceptate la control, mai ales în cluburile cu limită strictă de vârstă precum 18–29 de ani (VIP Exclusiv 2027 · Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Ai mereu la tine cartea de identitate, pașaportul sau permisul fizic original — niciodată doar o fotografie pe telefon.",
+      "Vino împreună cu grupul tău la culoarul de rezervări având codul QR deschis cu luminozitatea ecranului la maximum.",
+      "Consumă responsabil înainte de sosire: legea italiană obligă conducerea să refuze accesul persoanelor vădit în stare de ebrietate.",
+      "Folosește garderoba interioară păzită imediat după intrare pentru confort deplin la cină și dans."
+    ],
+    "h3_s5_3": "Transparență totală privind cluburile deja epuizate sau închise iarna",
+    "s5_p3": "Pentru a nu pierde timp cu anunțuri vechi sau revânzări nesigure, precizăm deschis că pentru 31 decembrie 2026 atât TOM. The Ordinary Market, cât și Radio Rooftop au locurile complet epuizate, iar clubul estival Aria Club din San Siro rămâne închis toată iarna. Rezervarea din locurile active afișate în Casa Oficială a acestui ghid garantează accesul confirmat (VIP Exclusiv 2027 · Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Metrou de Noapte, Taxiuri, Șofer Privat NCC și Pașii Rezervării cu Cardul",
+    "h3_s6_1": "Cum funcționează plata instantanee cu cardul și ce include suma afișată",
+    "s6_p1": "Pe nightlifemilan.com nu există avansuri în numerar pe stradă și nici liste pe hârtie fără garanție: locul tău pentru VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) se blochează instantaneu online cu cardul bancar, Apple Pay, Google Pay sau în 3 rate fără dobândă prin Klarna și Scalapay (până la 2.500 EUR). Suma totală afișată înainte de plată include transparent prețul oficial al localului plus Serviciul de Concierge și Transaction Fees (20%; 15% exclusiv la pachetul alpin de cinci zile din Aprica), fără costuri suplimentare la sosire.",
+    "s6_steps": [
+      "Selectează locația (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) sau o alternativă comparată) și pachetul dorit în Casa Oficială de pe această pagină.",
+      "Introdu numărul exact de persoane și menționează în note eventualele alergii sau numele comun al mesei.",
+      "Finalizează plata securizată cu cardul (sau în 3 rate Klarna / Scalapay) în moneda preferată.",
+      "Primești imediat pe e-mail confirmarea cu cod QR nominal și asistență WhatsApp (+39 351 912 7047) până la intrarea în sală."
+    ],
+    "h3_s6_2": "Transportul în Milano de Revelion: metroul de noapte ATM, taxiuri și mașini NCC",
+    "s6_p2": "Între orele 23:00 și 03:30 cererea de taxiuri în centrul orașului Milano este foarte ridicată, motiv pentru care alegerea unor adrese lângă stațiile de metrou (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) oferă un avantaj practic major. Rețeaua municipală ATM prelungește programul de noapte pe liniile M1, M2, M3, M4 (legătură directă de la aeroportul Linate la San Babila) și M5 (pentru CityLife Portello, Cenisio, Monumentale, Domodossola și Garibaldi), completate de autobuze de noapte până în dimineața zilei de 1 ianuarie. Pentru lojele principale de scenă și pupitru DJ înregistrăm numărul mașinii cu șofer NCC direct la responsabilul intrării VIP din Via Daniele Manin 21, Viale Luigi Camoens 2 și Viale Achille Papa 30 pentru acces fără nicio așteptare (VIP Exclusiv 2027 · Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Stațiile principale de metrou pentru acest ghid: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — toate la câteva minute de mers pe jos.",
+      "Dacă rezervi șofer privat sau van NCC pentru întoarcerea între 03:30 și 05:00, stabilește ora și colțul exact încă de după-amiază.",
+      "Cei care vin cu mașina personală au parcări subterane deschise 24/24 în Porta Nuova, Cadorna/Sempione și CityLife Portello.",
+      "Pentru actualizări de nume sau detalii logistice răspundem zilnic pe WhatsApp +39 351 912 7047 și la concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabel Practic: Adrese, Stații de Metrou, Intervale de Sosire și Ținută",
+    "logisticsHeaders": [
+      "Locație",
+      "Adresă și stație metrou",
+      "Intrare recomandată",
+      "Ținută cerută"
+    ],
+    "s6_p3": "Trimite tabelul logistic de mai sus pe grupul prietenilor tăi pentru ca fiecare să aibă adresa exactă, cea mai apropiată stație de metrou și ora recomandată de sosire pentru VIP Exclusiv 2027. Echipa noastră vă stă la dispoziție prin contactele oficiale de mai jos. Înainte de a pleca de la hotel spre Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), verifică dacă toți membrii grupului au salvat numărul exact al străzii pe telefon, au bateria încărcată pentru scanarea codului QR și poartă încălțăminte elegantă dar comodă pentru cină și dans în Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Care este cea mai sigură metodă de a rezerva VIP Exclusiv Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) fără probleme la intrare?",
+    "faq1_a": "Compară Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) și Voya Rooftop Milano (85 m, Viale Achille Papa 30) în tabelul oficial din primul capitol și rezervă direct în Casa Oficială de pe această pagină pentru a primi pe loc codul QR nominal.",
+    "faq2_q": "Oaspeții de la cina festivă trebuie să iasă din local și să stea din nou la coadă înainte de miezul nopții?",
+    "faq2_a": "Nu. Atât la Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), cât și la Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) și Voya Rooftop Milano (85 m, Viale Achille Papa 30), invitații de la cină și de la bufetul regal rămân în interiorul sălii încălzite pentru toastul de la ora 00:00 și toată petrecerea până la 05:00.",
+    "faq3_q": "Bucătăria poate pregăti meniu fără gluten, vegetarian sau adaptat alergiilor pe 31 decembrie?",
+    "faq3_a": "Da. Menționează alergiile sau regimul alimentar în observații la plată (sau pe WhatsApp +39 351 912 7047) până pe 29 decembrie, iar bucătăria va servi preparate dedicate simultan cu masa ta.",
+    "faq4_q": "Putem plăti în numerar direct la intrare pe 31 decembrie în loc de rezervare online cu cardul?",
+    "faq4_a": "Locurile de Revelion se confirmă exclusiv online cu cardul (Visa, Mastercard, Amex, Apple Pay, Google Pay sau 3 rate Klarna / Scalapay până la 2.500 EUR), totalul incluzând Serviciul de Concierge și Transaction Fees (20%).",
+    "faq5_q": "Este acceptată o fotografie a pașaportului sau buletinului pe telefon la controlul de securitate?",
+    "faq5_a": "Nu. Legislația italiană impune prezentarea unui document fizic original valabil (pașaport, carte de identitate sau permis), mai ales în cluburile cu selecție de vârstă 18–29 de ani.",
+    "faq6_q": "Cum ne întoarcem cel mai ușor la hotel după ora 03:00 de la Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Folosește stațiile de metrou apropiate (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) în timpul programului nocturn prelungit ATM, ia un taxi din stațiile oficiale după ora 03:30 sau rezervă din timp un transfer privat NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Cină festivă servită cu 5 feluri și spectacol live (20:30-05:00) · Acces toast 23:15 și petrecere",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Rezervă acum · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Oaspeți) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 Oaspeți) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Cină festivă servită cu 5 feluri și spectacol live (19:30-05:30) · Acces petrecere de la 23:30 cu băutură",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Rezervă acum · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "etajul 20 la 85 de metri · Fructe de mare 6 feluri + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Cină panoramică fructe de mare 6 feluri la etajul 20 (85 m) · Meniu copii (0-11 ani)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Rezervă acum · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console Masă VIP Privé (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Cină servită cu vin nelimitat la masă și spectacol · Bufet regal cu băutură și cupă la miezul nopții",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Rezervă acum · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (Masă VIP Privé)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Cină festivă servită cu 5 feluri și spectacol live · Masă Super Privé lângă scenă și pupitru DJ (100% credit șampanie)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Rezervă acum · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Alegerea Formulei după Profilul Grupului și Ora Sosirii (Ultra-VIP Milano 2027)",
     "thT2": [
-      "Profil Oaspeți și Prioritate",
-      "Locație Recomandată în Milano și Formulă",
-      "Preț Listă și Total Card (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 Oaspeți)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Meniuri, Credit de Sticle și Programul Nopții: Ultra-VIP Milano 2027",
-    "h3_s2_1": "Preparate de Gală, Vinuri Incluse și Șampania de la Miezul Nopții la Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Verificarea exactă a serviciilor incluse pe 31 decembrie 2026 separă cluburile emblematice din Milano de sălile improvizate. Philipp's / Phillip's The Plein Hotel Masă VIP Privé Stage (1.000-10.000 EUR preț de listă -> 1.200-12.000 EUR plată online cu cardul (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop etajul 20 la 85 de metri (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Serviciu Concierge și Taxe de Tranzacție (20%)). La Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F se aplică tarifele: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Plata online afișează Serviciu Concierge și Taxe de Tranzacție (20%) înainte de confirmare și permite 3 rate prin Klarna sau Scalapay.",
-    "h3_s2_2": "Ritmul Serii de la Primirea pentru Cină la 20:00 până la 05:00 Dimineața",
-    "s2_p2": "Ora sosirii definește confortul pentru oaspeți ultra-VIP, antreprenori și grupuri high-end cu loje Super Privé de la 1.000 la 10.000 EUR, Magnum și șofer NCC. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Oaspeții cinei sosesc între 19:45 și 20:30 cu garderobă rapidă, iar biletele de club și mesele VIP intră între 23:15 și 23:45 pentru a ciocni paharul în interior.",
-    "h3_s2_3": "Repere Organizatorice Esențiale (Ultra-VIP Milano 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Serviciu Concierge și Taxe de Tranzacție (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel Masă VIP Privé Stage (1.000-10.000 EUR preț de listă -> 1.200-12.000 EUR plată online cu cardul (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop etajul 20 la 85 de metri (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Serviciu Concierge și Taxe de Tranzacție (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Serviciu Concierge și Taxe de Tranzacție (20%)."
-    ],
-    "h2_s3": "Atmosferă, Selecția Publicului și Calitate tot Anul: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "De ce o Echipă Rodată 52 de Săptămâni pe An Garantează un Revelion Fără Cusur",
-    "s3_p1": "Localurile care operează bucătărie proprie, sunet și serviciu VIP tot anul oferă pe 31 decembrie 2026 o execuție impecabilă. 20:30 Voya Rooftop etajul 20 la 85 de metri (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Oaspeți) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Acustica, luminile, somelierii și securitatea la Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F respectă standardul milanez de vârf.",
-    "h3_s3_2": "Amplasarea Meselor, Echilibrul de Vârstă și Confortul Sonor (oaspeți ultra-VIP, antreprenori și grupuri high-end cu loje Super Privé de la 1.000 la 10.000 EUR, Magnum și șofer NCC)",
-    "s3_p2": "Calitatea publicului contează la fel de mult ca meniul. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR preț de listă (20%)). Prin lojele înălțate Super Privé, mezanin și mesele panoramice, Philipp's 10k, Just Me 5k & Voya 20F și Pineta Console, MIB Affari & Super G Cortina asigură conversație plăcută la cină și energie intensă după miezul nopții.",
-    "h3_s3_3": "Strategia Meselor VIP și a Sticlelor Magnum (Ultra-VIP Milano 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop etajul 20 la 85 de metri (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Oaspeți) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR preț de listă (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Comparație Directă în Milano: Philipp's 10k, Just Me 5k & Voya 20F vs Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panoramă la 85 de Metri, Couture Dinner Show sau Club Iconic în Parc",
-    "s4_p1": "Punând față în față Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F și Pineta Console, MIB Affari & Super G Cortina, fiecare grup identifică în câteva minute muzica, ținuta și bugetul potrivit. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Acces Club 23:30 70 -> 84 EUR, Masă VIP Privé Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Cină Festivă Servită 300 -> 360 EUR, Acces Club 23:30 80 -> 96 EUR, Masă VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Grupuri de Prieteni, Cupluri, Familii și Călători Internaționali",
-    "s4_p2": "Transparența costurilor și geometria sălilor completează decizia pentru Revelion Ultra-VIP și High-End Milano 2027. Voya Rooftop Milano · etajul 20 la 85 de metri (Viale Achille Papa 30, M5 Portello / CityLife: Fructe de mare 6 feluri · Cină Festivă Servită 300 -> 360 EUR, copii până la 11 ani 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Cină Festivă Servită + vin nelimitat în timpul cinei 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Săli Acces Club 23:30 40 -> 48 EUR, Masă VIP Privé 350-1.500 EUR) (Console 800-1.500 EUR). Desemnați un singur coordonator de masă pentru plata cu cardul sau confirmarea pe WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Reguli Rapide de Selecție (Ultra-VIP Milano 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR preț de listă, Gran Gala (2 Oaspeți) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Situația oficială la 17 decembrie 2026: TOM. The Ordinary Market și Radio Rooftop etajul 10 sunt EPUIZATE (SOLD OUT) pentru 31.12.2026, iar Aria Club San Siro este închis iarna.",
-      "Metrou M1-M5 + Parcări în afara ZTL + Șoferi privați NCC Mercedes Clasa V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Pașaportul sau cartea de identitate fizică în original este obligatorie la intrare (fotografiile pe telefon nu sunt acceptate).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR preț de listă (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Selecția la intrare pentru Ultra-VIP Milano 2027 la Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) impune Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.  Ținută Smart Elegant, sacou închis sau rochie de seară în funcție de club; încălțămintea sport, treningurile și blugii rupți duc la refuzul accesului chiar și cu QR plătit. Pașaportul sau cartea de identitate fizică în original este obligatorie la intrare (fotografiile pe telefon nu sunt acceptate); garderoba interioară păzită preia paltoanele imediat după scanarea codului QR.",
-    "s5_p2": "Respectarea intervalului de sosire ferește oaspeți ultra-VIP, antreprenori și grupuri high-end cu loje Super Privé de la 1.000 la 10.000 EUR, Magnum și șofer NCC de aglomerația de la miezul nopții din Parco Sempione, Porta Nuova și CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Dacă o categorie se epuizează, biroul nostru Super Partes vă informează onest și propune doar mese deschise cu adevărat potrivite.",
-    "s6_p1": "Fiecare cină, acces de club și masă VIP din acest ghid (Revelion Ultra-VIP și High-End Milano 2027) se rezervă exclusiv cu cardul online pe nightlifemilan.com sau prin linkul oficial de plată trimis pe WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna și Scalapay), afișând Serviciu Concierge și Taxe de Tranzacție (20%) înainte de plată (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) cu confirmare digitală imediată.",
-    "s6_p2": "Accesul către Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) și Pineta Console, MIB Affari & Super G Cortina este direct prin Metrou M1-M5 + Parcări în afara ZTL + Șoferi privați NCC Mercedes Clasa V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Folosiți taxiuri albe autorizate, șofer privat NCC Mercedes Clasa V sau metroul de noapte ATM M1-M5 și liniile NM1-NM4, evitând camerele ZTL. Pentru sosiri pe aeroporturile Malpensa MXP, Linate M4 sau Bergamo BGY, programați șofer privat pe WhatsApp +39 351 912 7047.",
-    "faq1_q": "Cum funcționează tarifele și rezervarea online cu cardul (20%) pentru Ultra-VIP Milano 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Oaspeți) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Fiecare cină, acces de club și masă VIP din acest ghid (Revelion Ultra-VIP și High-End Milano 2027) se rezervă exclusiv cu cardul online pe nightlifemilan.com sau prin linkul oficial de plată trimis pe WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna și Scalapay), afișând Serviciu Concierge și Taxe de Tranzacție (20%) înainte de plată (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) cu confirmare digitală imediată.",
-    "faq2_q": "Ce localuri deschise din Milano sunt cele mai potrivite pentru Ultra-VIP Milano 2027 pe 31 decembrie 2026?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR preț de listă, Gran Gala (2 Oaspeți) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Situația oficială la 17 decembrie 2026: TOM. The Ordinary Market și Radio Rooftop etajul 10 sunt EPUIZATE (SOLD OUT) pentru 31.12.2026, iar Aria Club San Siro este închis iarna.",
-    "faq3_q": "Ce ținută, act de identitate și acces cu metroul sau șoferul se aplică la Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Pașaportul sau cartea de identitate fizică în original este obligatorie la intrare (fotografiile pe telefon nu sunt acceptate). Metrou M1-M5 + Parcări în afara ZTL + Șoferi privați NCC Mercedes Clasa V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Costum croit impecabil sau rochie de seară couture"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Ținută de gală sau eleganță anii ’20 Marele Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Costum închis sau ținută de seară elegantă"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Eleganță de seară (accente roșu și negru, 18-29 ani)"
+      ]
+    ]
   },
   "bg": {
-    "title": "Ultra-VIP и Луксозна Нова година Милано 2027: Privé до 10.000",
-    "disp": "Ultra-VIP Милано 2027",
-    "exc": "Ultra-VIP Милано 2027 в Милано (Нова година 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Онлайн резервация с карта (20%) на nightlifemilan.com.",
-    "primaryAnc": "официална Super Privé резервация: Philipp's до 10.000 EUR, Just Me 5.000 EUR и Voya 20 етаж",
-    "h2_s1": "Ultra-VIP и Луксозна Нова година Милано 2027: Официални цени, реални места и директна резервация с карта",
-    "h3_s1_intro": "Защо ultra-VIP домакини, предприемачи и частни групи със Super Privé маси от 1.000 до 10.000 EUR, магнуми и NCC шофьор резервират Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F преди изчерпването на местата през декември",
-    "lead_pre": "Планирането на Ultra-VIP и Луксозна Нова година Милано 2027 с гарантирана маса, проверени цени и спокойно влизане започва от",
-    "lead_post": "където Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) и Pineta Console, MIB Affari & Super G Cortina се потвърждават изключително с банкова карта онлайн на nightlifemilan.com или чрез официален линк за карта в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 гости) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Всяка поръчка веднага генерира поименен QR код и разпределение на масата от консиерж екипа.",
-    "deep_p2": "Ultra-VIP & High-End Милано (Нова година 2027): Philipp's / Phillip's The Plein Hotel VIP Privé маса Stage (1.000-10.000 EUR официална цена -> 1.200-12.000 EUR онлайн плащане с карта (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 етаж на 85 метра височина (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). В Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) залата съчетава празничната вечеря с полунощния дансинг под един покрив, така че ultra-VIP домакини, предприемачи и частни групи със Super Privé маси от 1.000 до 10.000 EUR, магнуми и NCC шофьор празнуват на топло без преходи в зимната мъгла преди 00:00 ч. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гости) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубен вход 23:30 70 -> 84 EUR, VIP Privé маса Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервирана гала вечеря 300 -> 360 EUR, Клубен вход 23:30 80 -> 96 EUR, VIP Privé маса 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20 етаж на 85 метра височина (Viale Achille Papa 30, M5 Portello / CityLife: 6-степенно морско меню · Сервирана гала вечеря 300 -> 360 EUR, деца до 11 г. 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Консиерж услуга и такса трансакция (20%)).",
-    "deep_p3": "Официален статус към 17 декември 2026 г.: TOM. The Ordinary Market и Radio Rooftop 10 етаж са ИЗЧЕРПАНИ (SOLD OUT) за 31.12.2026 г., а Aria Club San Siro е затворен през зимата. При избор на Ultra-VIP и Луксозна Нова година Милано 2027 гостите сравняват само реално отворени локации: Philipp's / Phillip's Stage (1.000-10.000 EUR официална цена, Gran Gala (2 гости) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Всички онлайн суми включват предварително Консиерж услуга и такса трансакция (20%).",
-    "h3_s1_t1": "Официална таблица с цени и пакети: Ultra-VIP Милано 2027",
-    "thT1Formula": "Потвърден пакет за 31/12 и часове",
+    "title": "VIP Лукс Нова година 2027 Милано: Super Privé 10.000 €",
+    "disp": "VIP Лукс 2027",
+    "exc": "VIP Лукс Нова година 2027 Милано: Super Privé 10.000 €: реално сравнение, менюта, възраст, нощно метро и резервация с карта (20%) в nightlifemilan.com.",
+    "primaryAnc": "официална резервация за VIP Лукс 2027 в nightlifemilan.com",
+    "h2_s1": "VIP Лукс Нова година 2027 Милано: Super Privé 10.000 €: Реално Сравнение, Свободни Места и Официална Таблица с Цени",
+    "h3_s1_intro": "Как да изберете правилното място за VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) без чакане на студа",
+    "lead_pre": "Планирането на 31 декември около темата VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) започва с проверени данни за кухнята, акустиката и реалната публика чрез",
+    "lead_post": "където в реално време са събрани Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) и Voya Rooftop Milano (85 m, Viale Achille Papa 30) заедно с подбрани алтернативи като Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). В рамките на VIP Лукс 2027 залите в Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina съчетават празничната вечеря и полунощното парти под един отоплен покрив. Всяко място се потвърждава единствено със сигурно плащане с карта на nightlifemilan.com или чрез официален линк в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay и 3 безлихвени вноски чрез Klarna или Scalapay до 2.500 EUR) с мигновен поименен QR ваучер.",
+    "deep_p2": "Актуална обстановка в Милано към 17 декември 2026 г.: за новогодишната нощ местата в TOM. The Ordinary Market и Radio Rooftop са напълно изчерпани, а лятната сцена Aria Club в Сан Сиро е затворена през целия зимен сезон до пролетта. За гостите, търсещи VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), има потвърдени места на закрито в Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina с плавен преход от вечерята към дансинга.",
+    "h3_s1_t1": "Официална Таблица с Пакети и Цени за 31 Декември (VIP Лукс 2027)",
+    "thT1Formula": "Потвърден пакет и часове",
+    "h3_s1_t2": "Как да разчетете таблицата и да резервирате в Официалната Каса отдолу",
+    "deep_p3": "Единствената сравнителна таблица по-горе обобщава за VIP Лукс 2027 адресите, часовете, официалните цени на заведенията при Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и крайната сума с карта, която прозрачно включва Консиерж услуга и Transaction Fees (20%; 15% само за петдневния алпийски пакет в Априка). С натискане на Резервирай в избрания ред слизате директно до Официалната Каса отдолу без скрити такси на входа.",
+    "h2_s2": "Как Протича Вечерта: Кухня, Програма на Живо и Ритъм до 05:00",
+    "h3_s2_1": "Собствена кухня, хранителни алергии и сервиране на вино на масата",
+    "s2_p1": "Когато оценявате VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), наличието на постоянна собствена кухня в Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) осигурява топло сервиране на предястия, италиански първи ястия, основно блюдо и десерт преди 23:45 ч. Всякакви хранителни изисквания — вегетарианско меню, безглутенови ястия при цьолиакия, без лактоза или алергии към морски дарове — се отбелязват в бележката към поръчката до 29 декември, за да бъдат приготвени навреме. При масите Super Privé от 1.000 до 10.000 EUR обслужването включва специални термо охладители за Magnum и Jeroboam бутилки, кристални чаши, ботанически тоници, пресни плодове и предварителна координация с главния сомелиер. От кулинарна и акустична гледна точка избраните за VIP Лукс 2027 локации като Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) съчетават миланската празнична традиция — занаятчийско панетоне на масата, топла новогодишна леща за късмет след един часа през нощта и чаши Франчакорта или шампанско — с премерено озвучаване по време на вечерята за спокоен разговор преди пълната мощност на клуба.",
+    "h3_s2_2": "От живата програма по време на вечерята до среднощния тост на топло",
+    "s2_p2": "Второто голямо предимство на Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Voya Rooftop Milano (85 m, Viale Achille Papa 30) за VIP Лукс 2027 е оставането под един отоплен покрив през цялата нощ. Докато гостите на обикновен ресторант без дансинг излизат в 23:40 ч. на студената улица в търсене на такси, тук живата програма покачва настроението между блюдата, води до обратното броене в 00:00 ч. с чаша в ръка и прелива в DJ сет до 05:00 ч. сутринта без втора опашка за гардероб.",
+    "h3_s2_3": "Пет практични съвета за спокойна вечеря и посрещане на полунощ",
+    "s2_bullets": [
+      "Пристигнете за гала вечерята между 19:45 и 20:30 ч. в Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), за да оставите палтата спокойно и да получите топло първо блюдо.",
+      "Отбележете хранителни алергии, вегетарианско меню или общо име на групата при плащането с карта или в WhatsApp +39 351 912 7047.",
+      "С билет за среднощен тост в 23:15 ч. или парти вход от 23:30 ч. в Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) или Voya Rooftop Milano (85 m, Viale Achille Papa 30) влезте поне двадесет минути преди полунощ.",
+      "Пригответе поименния QR код на телефона си заедно с физически оригинал на паспорт или лична карта.",
+      "Ако приятели плащат с отделни карти, но искат да седят на една маса на вечерята, запишете едно и също име на групата в бележките."
+    ],
+    "h2_s3": "Реална Възраст в Залата, Разпределение и Разлика между Вечеря и VIP Сепаре",
+    "h3_s3_1": "Кой посещава всяка зала: възрастови групи и атмосфера",
+    "s3_p1": "Честа грешка на Нова година е резервацията само по плакат без поглед към възрастта на съседните маси. При VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) възрастовият профил (30-55) около Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) се спазва стриктно: Pineta на Via Messina 38 приема само гости на 18–29 г., Just Me под Torre Branca и Philipp’s в Porta Nuova събират елегантна публика на 28–48 г., 20-ият етаж на Voya Rooftop привлича двойки, чуждестранни гости и студентски групи, а Carlsberg ØL е отличен за семейства с деца.",
+    "h3_s3_2": "Как работят VIP масите след полунощ и 100% кредит за бутилки",
+    "s3_p2": "Компаниите, желаещи собствено сепаре до сутринта в Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) или Voya Rooftop Milano (85 m, Viale Achille Papa 30), избират комбиниран пакет вечеря плюс ложа или отделна VIP маса след 23:30 ч. Докато част от масите само за вечеря се пренареждат около 23:45 ч. за централния дансинг, резервираната VIP маса остава ваша до 05:00 ч. и превръща 100% от минималната сума в бутилки шампанско и премиум напитки по официално меню със собствен сервитьор и бърз вход. За гостите на сценичните ложи от 3.000, 5.000 и 10.000 EUR осигуряваме лично VIP посрещане от тротоара, повдигнат подиум с физическо отделяне от общия дансинг, персонален охранител в близост и индивидуален подбор на редки реколти до 29 декември.",
+    "h3_s3_3": "Избор на най-подходящата зона в плана на залата",
+    "s3_bullets": [
+      "Маса за сервирана гала вечеря: чудесна за двойки и малки групи с фокус върху кухнята от 20:00 до 23:45 ч. и свободни танци след това.",
+      "Комбиниран пакет вечеря + VIP сепаре за цялата нощ: запазва личната ви зона от първото предястие до пет сутринта.",
+      "Сепаре до дансинга или панорамен балкон: отличен баланс между музикална енергия, удобни дивани и сервиз с бутилки.",
+      "Super Privé до сцената или пулта на DJ: висока видимост, отделяне от общия поток и най-висок приоритет на обслужване.",
+      "Индивидуално място Single Pass на споделена маса: за самостоятелни гости, двойки или трима приятели сред връстници от същата възрастова група."
+    ],
+    "h2_s4": "Как да Изберете Според Групата и Други Празнични Дати в Милано",
+    "h3_s4_1": "Двойки, смесени приятелски компании, самостоятелни гости или семейства",
+    "s4_p1": "Всяка компания преживява VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) с различни приоритети. Двойките, ценящи спокойния разговор на вечеря, предпочитат панорамата или историческите салони на Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); приятелски групи от осем до дванадесет души с различни музикални вкусове се чувстват отлично в просторни зали или два отделни дансинга като Voya Rooftop Milano (85 m, Viale Achille Papa 30) и Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), а самостоятелните гости използват индивидуални места по възраст.",
+    "h3_s4_2": "Отвъд 31 декември: Коледа на 25 декември, 13 януари и зимни вечери",
+    "s4_p2": "Ако прекарвате няколко празнични дни в Милано покрай VIP Лукс 2027 и Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), програмата обхваща цялата седмица: на 25 декември 2026 г. 20-ият етаж на Voya Rooftop сервира официалното коледно меню на 85 метра над CityLife, Just Me работи седем вечери седмично под Torre Branca, а на 13 януари 2027 г. там се провежда официалната Православна Нова година.",
+    "h3_s4_3": "Бърз ориентир за решение за две минути",
+    "s4_bullets": [
+      "Искате 360-градусова панорама на 20-и етаж (85 метра) и 6-степенна морска вечеря: изберете Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Търсите артистично шоу на живо по време на вечерята и водещ клуб до зори: сравнете Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Цялата група е на възраст 18–29 г. и искате неограничено вино на вечерята плюс две музикални зали: резервирайте Pineta на Via Messina 38.",
+      "Пътувате с деца под 12 г. и търсите спокойна вечеря на маса в центъра: изберете Carlsberg ØL в Porta Nuova или детското меню на Voya.",
+      "Колебаете се между две зали: пишете в WhatsApp +39 351 912 7047 с брой гости и средна възраст за безпристрастен съвет."
+    ],
+    "h2_s5": "Дрескод за Мъже и Жени, Оригинален Документ и Изчерпани Клубове",
+    "h3_s5_1": "Какво да облечете (и какво да избягвате) за спокоен вход",
+    "s5_p1": "В нощта на 31 декември елегантният външен вид на входа на Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) и Voya Rooftop Milano (85 m, Viale Achille Papa 30) пази празничната атмосфера за всички в залата. За мъжете сигурният избор е тъмен костюм или сако с риза и чисти официални обувки; спортни екипи, суитшърти с качулка, шапки с козирка, спортни чантички и маратонки за бягане не се допускат. За дамите са подходящи вечерни рокли, кадифени или копринени костюми и удобни токчета или елегантни боти, с охраняем вътрешен гардероб.",
+    "h3_s5_2": "Задължителен физически оригинал на лична карта или паспорт",
+    "s5_p2": "Съгласно италианските правила за обществена сигурност при вход в Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) и залите за възраст 30-55 охраната проверява валиден физически оригинален документ (паспорт, лична карта или шофьорска книжка). Снимки на документа на телефона не се приемат на контролно-пропускателния пункт.",
+    "s5_bullets": [
+      "Носете винаги физически оригинал на лична карта, паспорт или шофьорска книжка — снимка на телефона не се приема.",
+      "Приближете се към линията за резервации заедно с групата си с отворен QR код и максимална яркост на екрана.",
+      "Консумирайте умерено преди пристигане: по италианския закон охраната е длъжна да откаже достъп на видимо нетрезви лица.",
+      "Оставете зимните палта във вътрешния охраняем гардероб веднага след входа за пълен комфорт."
+    ],
+    "h3_s5_3": "Открита информация за вече изчерпаните или затворени през зимата клубове",
+    "s5_p3": "За да не губите време с остарели обяви около VIP Лукс 2027, уточняваме открито, че за 31 декември 2026 г. TOM. The Ordinary Market и Radio Rooftop са напълно разпродадени, а лятната градина Aria Club в Сан Сиро е затворена през цялата зима. Резервацията на Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) или алтернативите през Официалната Каса на този пътеводител гарантира сигурен достъп.",
+    "h2_s6": "Нощно Метро, Таксита, Частен Шофьор NCC и Стъпки за Резервация с Карта",
+    "h3_s6_1": "Как работи незабавното плащане с карта и какво включва крайната сума",
+    "s6_p1": "В nightlifemilan.com не се използват предплащания в брой на улицата нито несигурни хартиени списъци: вашето място за VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) се потвърждава веднага онлайн с банкова карта, Apple Pay, Google Pay или на 3 безлихвени вноски чрез Klarna и Scalapay (до 2.500 EUR). Показаната преди плащане крайна сума включва официалната цена на заведението плюс Консиерж услуга и Transaction Fees (20%; 15% само за петдневния алпийски пакет в Априка), без доплащания на входа.",
+    "s6_steps": [
+      "Изберете локацията (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) или сравнена алтернатива) и желания пакет в Официалната Каса на тази страница.",
+      "Посочете точния брой гости и добавете в бележка евентуални алергии или общото име на масата.",
+      "Завършете защитеното плащане с карта (или на 3 вноски Klarna / Scalapay) в предпочитаната валута.",
+      "Получете веднага по имейл своя поименен QR ваучер с директно съдействие в WhatsApp (+39 351 912 7047) до входа."
+    ],
+    "h3_s6_2": "Придвижване в Милано в новогодишната нощ: метро ATM, таксита и NCC ванове",
+    "s6_p2": "Между 23:00 и 03:30 ч. търсенето на таксита в центъра на Милано е огромно, затова локациите до метростанции (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) около Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) са голямо практическо удобство. Градската мрежа ATM удължава нощното движение по линии M1, M2, M3, M4 (директно от летище Линате до Сан Бабила) и M5 (за CityLife Portello, Cenisio, Monumentale, Domodossola и Garibaldi), подкрепени от нощни автобуси до сутринта на 1 януари. За водещите маси до сцената и DJ пулта регистрираме номера на автомобила с шофьор NCC директно при VIP входа на Via Daniele Manin 21, Viale Luigi Camoens 2 и Viale Achille Papa 30 за нулево изчакване.",
+    "s6_bullets": [
+      "Основни метростанции за този пътеводител: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — на няколко минути пеша от входовете.",
+      "При резервация на частен шофьор или NCC ван между 03:30 и 05:00 ч. уточнете часа и точния ъгъл още следобед.",
+      "Пътуващите с личен автомобил разполагат с денонощни подземни паркинги в Porta Nuova, Cadorna/Sempione и CityLife Portello.",
+      "За промени в имена или въпроси по маршрута отговаряме всеки ден в WhatsApp +39 351 912 7047 и на concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Практична Таблица: Адреси, Метростанции, Часове за Вход и Облекло",
+    "logisticsHeaders": [
+      "Локация",
+      "Адрес и метростанция",
+      "Препоръчителен вход",
+      "Изискван дрескод"
+    ],
+    "s6_p3": "Споделете горната таблица в груповия чат на компанията си, за да има всеки точния адрес, най-близката метростанция и препоръчителния час за пристигане за VIP Лукс 2027 при Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21). Екипът ни остава на разположение на официалните контакти по-долу. Преди да тръгнете от хотела към Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), проверете дали всеки от компанията е записал точния адрес на телефона си, разполага със заредена батерия за QR кода и носи елегантни, но удобни обувки за вечеря и танци в Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Кой е най-сигурният начин да резервирам VIP Лукс Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) без проблеми на входа?",
+    "faq1_a": "Сравнете Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) и Voya Rooftop Milano (85 m, Viale Achille Papa 30) в официалната таблица от първа глава и резервирайте директно в Официалната Каса на тази страница, за да получите веднага поименен QR ваучер.",
+    "faq2_q": "Трябва ли гостите на гала вечерята да излизат от заведението преди полунощ?",
+    "faq2_a": "Не. И в Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), и в Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), и в Voya Rooftop Milano (85 m, Viale Achille Papa 30) гостите на сервираната вечеря и кралския бюфет остават в отоплената зала за среднощния тост в 00:00 ч. и цялото парти до 05:00 ч.",
+    "faq3_q": "Приготвя ли кухнята безглутеново, вегетарианско или съобразено с алергии меню на 31 декември?",
+    "faq3_a": "Да. Отбележете алергиите или диетата в полето за бележки при плащане (или в WhatsApp +39 351 912 7047) до 29 декември и кухнята ще сервира адаптирани блюда едновременно с вашата маса.",
+    "faq4_q": "Може ли на 31 декември да се плати в брой на входа вместо онлайн резервация с карта?",
+    "faq4_a": "Местата за Нова година се потвърждават единствено онлайн с карта (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 вноски Klarna / Scalapay до 2.500 EUR), като сумата включва Консиерж услуга и Transaction Fees (20%).",
+    "faq5_q": "Приема ли охраната снимка на паспорт или лична карта на телефона?",
+    "faq5_a": "Не. Италианските разпоредби изискват валиден физически оригинален документ (паспорт, лична карта или шофьорска книжка), особено в зали с възрастов праг 18–29 г.",
+    "faq6_q": "Как най-лесно се прибираме до хотела след 03:00 ч. от Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Използвайте близките метростанции (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) по време на удълженото нощно движение на ATM, вземете такси от официална стоянка след 03:30 ч. или заявете предварително лицензиран трансфер NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Сервирана гала вечеря с 5 степени и програма на живо (20:30-05:00) · Вход за наздравица в 23:15 и парти",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Резервирай · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 гости) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 гости) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Сервирана гала вечеря с 5 степени и програма на живо (19:30-05:30) · Клубен вход след 23:30 с напитка",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Резервирай · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20 етаж на 85 метра височина · 6-степенно морско меню + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамна морска вечеря с 6 степени на 20-и етаж (85 м) · Детско меню (0-11 г.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Резервирай · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé маса (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Сервирана вечеря с неограничено вино по време на вечерята и шоу · Кралски бюфет с напитка и среднощен тост",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Резервирай · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé маса)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Сервирана гала вечеря с 5 степени и програма на живо · Маса Super Privé до сцената и пулта (100% кредит за шампанско)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Резервирай · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Избор на пакет според групата и часа на пристигане (Ultra-VIP Милано 2027)",
     "thT2": [
-      "Профил на гостите и приоритет",
-      "Препоръчано място в Милано и пакет",
-      "Базова цена и общо с карта (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 гости)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Менюта, кредит за бутилки и часови график: Ultra-VIP Милано 2027",
-    "h3_s2_1": "Гала степени, включено вино и полунощно шампанско в Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Точната проверка какво включва кувертът на 31 декември 2026 г. отличава водещите клубове в Милано от случайните зали. Philipp's / Phillip's The Plein Hotel VIP Privé маса Stage (1.000-10.000 EUR официална цена -> 1.200-12.000 EUR онлайн плащане с карта (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 етаж на 85 метра височина (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Консиерж услуга и такса трансакция (20%)). В Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F важат: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 гости) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Онлайн плащането показва Консиерж услуга и такса трансакция (20%) преди потвърждение и поддържа 3 вноски с Klarna или Scalapay.",
-    "h3_s2_2": "Ритъм на вечерта от 20:00 ч. до 05:00 ч. сутринта",
-    "s2_p2": "Часът на пристигане определя комфорта за ultra-VIP домакини, предприемачи и частни групи със Super Privé маси от 1.000 до 10.000 EUR, магнуми и NCC шофьор. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Гостите за вечеря влизат между 19:45 и 20:30 ч. с бърз гардероб, а клубните билети и VIP масите пристигат между 23:15 и 23:45 ч. за наздравица вътре в залата.",
-    "h3_s2_3": "Основни организационни насоки (Ultra-VIP Милано 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 гости) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Консиерж услуга и такса трансакция (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé маса Stage (1.000-10.000 EUR официална цена -> 1.200-12.000 EUR онлайн плащане с карта (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 етаж на 85 метра височина (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Консиерж услуга и такса трансакция (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Консиерж услуга и такса трансакция (20%)."
-    ],
-    "h2_s3": "Атмосфера, подбор на публиката и целогодишно ниво: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Защо екип, работещ 52 седмици в годината, гарантира безупречна Нова година",
-    "s3_p1": "Заведенията със собствена кухня, звук и VIP сервиз през цялата година осигуряват на 31 декември 2026 г. перфектна организация. 20:30 Voya Rooftop 20 етаж на 85 метра височина (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 гости) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Акустиката, осветлението и охраната в Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F следват най-високия милански стандарт.",
-    "h3_s3_2": "Разположение на масите, възрастов баланс и акустика (ultra-VIP домакини, предприемачи и частни групи със Super Privé маси от 1.000 до 10.000 EUR, магнуми и NCC шофьор)",
-    "s3_p2": "Подходящата публика е толкова важна, колкото и менюто. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR официална цена (20%)). Чрез високите ложи Super Privé, мецанина и панорамните маси Philipp's 10k, Just Me 5k & Voya 20F и Pineta Console, MIB Affari & Super G Cortina осигуряват приятен разговор на вечеря и силен клубен заряд след полунощ.",
-    "h3_s3_3": "Стратегия за VIP маси и магнум бутилки (Ultra-VIP Милано 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20 етаж на 85 метра височина (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 гости) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR официална цена (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Директно сравнение в Милано: Philipp's 10k, Just Me 5k & Voya 20F срещу Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Панорама на 85 метра, Couture Dinner Show или емблематичен клуб в парка",
-    "s4_p1": "Съпоставянето на Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F и Pineta Console, MIB Affari & Super G Cortina помага за минути да изберете точната музика, дрескод и бюджет. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гости) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубен вход 23:30 70 -> 84 EUR, VIP Privé маса Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервирана гала вечеря 300 -> 360 EUR, Клубен вход 23:30 80 -> 96 EUR, VIP Privé маса 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Приятелски компании, двойки, семейства и чуждестранни гости",
-    "s4_p2": "Прозрачните цени и планът на залите допълват избора за Ultra-VIP и Луксозна Нова година Милано 2027. Voya Rooftop Milano · 20 етаж на 85 метра височина (Viale Achille Papa 30, M5 Portello / CityLife: 6-степенно морско меню · Сервирана гала вечеря 300 -> 360 EUR, деца до 11 г. 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервирана гала вечеря + неограничено вино по време на вечерята 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 зали Клубен вход 23:30 40 -> 48 EUR, VIP Privé маса 350-1.500 EUR) (Console 800-1.500 EUR). Препоръчваме един отговорник на групата да завърши картовото плащане или да съгласува масата в WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Бързи правила за избор (Ultra-VIP Милано 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR официална цена, Gran Gala (2 гости) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Официален статус към 17 декември 2026 г.: TOM. The Ordinary Market и Radio Rooftop 10 етаж са ИЗЧЕРПАНИ (SOLD OUT) за 31.12.2026 г., а Aria Club San Siro е затворен през зимата.",
-      "Метро M1-M5 + Паркинги извън ZTL + Лични NCC шофьори Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Оригинален физически паспорт или лична карта е задължителен на входа (снимки на телефон не се приемат).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR официална цена (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Контролът на входа за Ultra-VIP Милано 2027 в Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) изисква Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Дрескод Smart Elegant, тъмно сако или вечерна рокля според залата; спортни маратонки, анцузи и скъсани дънки водят до отказ дори при платен QR код. Оригинален физически паспорт или лична карта е задължителен на входа (снимки на телефон не се приемат); охраняемият вътрешен гардероб приема палтата веднага след QR сканиране.",
-    "s5_p2": "Спазването на часовия прозорец спестява на ultra-VIP домакини, предприемачи и частни групи със Super Privé маси от 1.000 до 10.000 EUR, магнуми и NCC шофьор полунощните опашки около Parco Sempione, Porta Nuova и CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Ако дадена зона се изчерпи, нашият независим консиерж Super Partes съобщава честно и предлага само реално свободни подходящи маси.",
-    "s6_p1": "Всяка вечеря, клубен билет и VIP маса в този пътеводител (Ultra-VIP и Луксозна Нова година Милано 2027) се резервира изключително с банкова карта онлайн на nightlifemilan.com или чрез официален линк за карта в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), с ясно показана Консиерж услуга и такса трансакция (20%) преди плащане (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) и моментално потвърждение.",
-    "s6_p2": "Достъпът до Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) и Pineta Console, MIB Affari & Super G Cortina е лесен чрез Метро M1-M5 + Паркинги извън ZTL + Лични NCC шофьори Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Пътувайте с лицензирани бели таксита, личен шофьор NCC с Mercedes V-Class или нощното метро ATM M1-M5 и автобуси NM1-NM4 извън камерите на ZTL. При кацане на Малпенса MXP, Линате M4 или Бергамо BGY заявете личен шофьор в WhatsApp +39 351 912 7047.",
-    "faq1_q": "Как работят цените и онлайн резервацията с карта (20%) за Ultra-VIP Милано 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 гости) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Всяка вечеря, клубен билет и VIP маса в този пътеводител (Ultra-VIP и Луксозна Нова година Милано 2027) се резервира изключително с банкова карта онлайн на nightlifemilan.com или чрез официален линк за карта в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), с ясно показана Консиерж услуга и такса трансакция (20%) преди плащане (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) и моментално потвърждение.",
-    "faq2_q": "Кои отворени заведения в Милано са най-подходящи за Ultra-VIP Милано 2027 на 31 декември 2026 г.?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR официална цена, Gran Gala (2 гости) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Официален статус към 17 декември 2026 г.: TOM. The Ordinary Market и Radio Rooftop 10 етаж са ИЗЧЕРПАНИ (SOLD OUT) за 31.12.2026 г., а Aria Club San Siro е затворен през зимата.",
-    "faq3_q": "Какъв дрескод, документ и транспорт важат за Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Оригинален физически паспорт или лична карта е задължителен на входа (снимки на телефон не се приемат). Метро M1-M5 + Паркинги извън ZTL + Лични NCC шофьори Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Костюм по мярка или официална вечерна рокля"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Вечерна елегантност или стил 20-те Великият Гетсби"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Тъмен костюм или елегантно вечерно облекло"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Изискана вечерна визия (червено и черно, 18-29 г.)"
+      ]
+    ]
   },
   "hr": {
-    "title": "Ultra-VIP i High-End Doček Milano 2027: Super Privé do 10.000",
-    "disp": "Ultra-VIP Doček 2027",
-    "exc": "Ultra-VIP Doček 2027 u Milanu (Nova godina 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "službena Super Privé alokacija za doček 2027.: Philipp's 10.000 EUR, Just Me 5.000 EUR i Voya",
-    "h2_s1": "Ultra-VIP i High-End Doček Milano 2027: Službene cijene, stvarna dostupnost i izravna kartična rezervacija",
-    "h3_s1_intro": "Zašto ultra-VIP gosti, poduzetnici i privatne grupe sa Super Privé ložama od 1.000 do 10.000 EUR, magnumima i NCC vozačem rezerviraju Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F prije prosinačkog zatvaranja kvota",
-    "lead_pre": "Planiranje programa Ultra-VIP i High-End Doček Milano 2027 uz zajamčen stol, provjerene cijene i miran ulaz počinje na",
-    "lead_post": "gdje se Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) i Pineta Console, MIB Affari & Super G Cortina potvrđuju isključivo karticom online na nightlifemilan.com ili putem službene kartične poveznice na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gosta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Svaka narudžba odmah izdaje osobni QR kod i raspored stola putem concierge tima.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Nova godina 2027): Philipp's / Phillip's The Plein Hotel VIP Privé stol Stage (1.000-10.000 EUR cijena s cjenika -> 1.200-12.000 EUR online kartično plaćanje (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kat na 85 metara (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). U Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) raspored dvorane spaja svečanu večeru i ponoćni plesni podij pod istim krovom, pa ultra-VIP gosti, poduzetnici i privatne grupe sa Super Privé ložama od 1.000 do 10.000 EUR, magnumima i NCC vozačem ostaju u toplom prostoru između deserta i odbrojavanja u 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé stol Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena gala večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé stol 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. kat na 85 metara (Viale Achille Papa 30, M5 Portello / CityLife: 6 sljedova morskih plodova · Poslužena gala večera 300 -> 360 EUR, djeca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge usluga i transakcijska naknada (20%)).",
-    "deep_p3": "Službeni status 17. prosinca 2026.: TOM. The Ordinary Market i Radio Rooftop 10. kat su RASPRODANI (SOLD OUT) za 31.12.2026., dok je Aria Club San Siro zatvoren zimi. Gosti koji uspoređuju Ultra-VIP i High-End Doček Milano 2027 biraju isključivo stvarno otvorene klubove: Philipp's / Phillip's Stage (1.000-10.000 EUR cijena s cjenika, Gran Gala (2 gosta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Svi online iznosi unaprijed prikazuju Concierge usluga i transakcijska naknada (20%).",
-    "h3_s1_t1": "Službena tablica cijena i paketa: Ultra-VIP Doček 2027",
-    "thT1Formula": "Potvrđena ponuda 31.12. i satnica",
+    "title": "VIP Luksuz Doček Nove godine 2027 Milano: Super Privé 10.000 €",
+    "disp": "VIP Luksuz 2027",
+    "exc": "VIP Luksuz Doček Nove godine 2027 Milano: Super Privé 10.000 €: stvarna usporedba, jelovnici, dob gostiju, noćni metro i kartična rezervacija (20 %) na nightlifemilan.com.",
+    "primaryAnc": "službena rezervacija za VIP Luksuz 2027 na nightlifemilan.com",
+    "h2_s1": "VIP Luksuz Doček Nove godine 2027 Milano: Super Privé 10.000 €: Stvarna Usporedba, Slobodna Mjesta i Službena Tablica Cijena",
+    "h3_s1_intro": "Kako pametno odabrati za VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez čekanja na hladnoći",
+    "lead_pre": "Planiranje večeri 31. prosinca uz naglasak na VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) kreće od provjerenih informacija o kuhinji, akustici i stvarnoj publici kroz",
+    "lead_post": "gdje su na jednom mjestu okupljeni Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i Voya Rooftop Milano (85 m, Viale Achille Papa 30) te provjerene alternative poput Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). U sklopu teme VIP Luksuz 2027, prostori Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina spajaju svečanu večeru i ponoćni klub pod istim grijanim krovom. Svako se mjesto potvrđuje isključivo sigurnim plaćanjem karticom na nightlifemilan.com ili putem službene WhatsApp poveznice +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 beskamatne rate putem Klarna i Scalapay do 2.500 EUR), uz trenutačnu dostavu osobnog QR koda.",
+    "deep_p2": "Stanje u Milanu na dan 17. prosinca 2026.: za novogodišnju noć prostori TOM. The Ordinary Market i Radio Rooftop potpuno su rasprodani, dok je ljetna pozornica Aria Club na San Siru zatvorena tijekom cijele zime do proljeća. Gosti koji traže VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) imaju potvrđena mjesta u grijanim dvoranama Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina, uz izravan prijelaz od večere na plesni podij.",
+    "h3_s1_t1": "Službena Tablica Paketa i Cijena za 31. Prosinca (VIP Luksuz 2027)",
+    "thT1Formula": "Potvrđeni paket i satnica",
+    "h3_s1_t2": "Kako čitati tablicu i rezervirati u Službenoj Blagajni ispod",
+    "deep_p3": "Jedina usporedna tablica iznad objedinjuje za VIP Luksuz 2027 točne adrese, satnicu, službene cijene lokala uz Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i konačni kartični iznos koji transparentno uključuje Concierge uslugu i Transaction Fees (20 %; 15 % samo za petodnevni alpski paket u Aprici). Klikom na Rezerviraj u željenom retku spuštate se izravno do Službene Blagajne ispod bez skrivenih nadoplata na ulazu.",
+    "h2_s2": "Kako Izgleda Večer u Praksi: Kuhinja, Program Uživo i Glazba do 05:00",
+    "h3_s2_1": "Vlastita kuhinja, prehrambene alergije i posluživanje vina za stolom",
+    "s2_p1": "Kod odabira za VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) stalna vlastita kuhinja u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) jamči uredan slijed predjela, toplih talijanskih prvih jela, glavnog jela i deserta prije 23:45. Posebne prehrambene potrebe — vegetarijanski jelovnik, bezglutenska prehrana za celijakiju, jelovnik bez laktoze ili alergije na plodove mora — dovoljno je upisati u napomenu narudžbe do 29. prosinca kako bi voditelj sale unaprijed pripremio vaše mjesto. Kod stolova Super Privé od 1.000 do 10.000 EUR usluga uključuje termo posude za Magnum i Jeroboam boce, kristalne čaše, botaničke tonike, svježe voće i prethodni dogovor s glavnim sommelierom. S gastronomskog i akustičnog gledišta, odabrane adrese za VIP Luksuz 2027 poput Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) spajaju milansku blagdansku tradiciju — zanatski panettone za stolom, toplu novogodišnju leću za sreću nakon jedan sat poslije ponoći te čaše Franciacorte ili šampanjca — s uravnoteženim ozvučenjem tijekom večere koje omogućuje ugodan razgovor prije otvaranja glavnog podija.",
+    "h3_s2_2": "Od nastupa uživo tijekom večere do ponoćne zdravice pod grijanim krovom",
+    "s2_p2": "Druga ključna prednost rezervacije u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ili Voya Rooftop Milano (85 m, Viale Achille Papa 30) za VIP Luksuz 2027 jest boravak cijelu noć pod istim grijanim krovom. Dok gosti klasičnih restorana bez podija u 23:40 izlaze na hladne ulice tražeći slobodan taksi, ovdje glazbeni program raste između sljedova, vodi u odbrojavanje u 00:00 s čašom u ruci i nastavlja se uz DJ program sve do 05:00 ujutro bez ponovnog čekanja u garderobi.",
+    "h3_s2_3": "Pet praktičnih savjeta za opuštenu večeru i doček ponoći",
+    "s2_bullets": [
+      "Dođite na svečanu večeru između 19:45 i 20:30 u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) radi brze predaje kaputa i toplog posluživanja prvog slijeda.",
+      "Upišite alergije na hranu, vegetarijanski jelovnik ili zajedničko ime društva pri kartičnom plaćanju ili na WhatsApp +39 351 912 7047.",
+      "Imate li ulaznicu za zdravicu u 23:15 ili klupski ulaz od 23:30 u Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ili Voya Rooftop Milano (85 m, Viale Achille Papa 30), uđite barem dvadeset minuta prije ponoći.",
+      "Pripremite osobni QR kod na mobitelu zajedno s fizičkim originalom putovnice ili osobne iskaznice.",
+      "Plaćaju li prijatelji odvojenim karticama, a žele sjediti za istim stolom na večeri, upišite isto ime grupe u napomenu."
+    ],
+    "h2_s3": "Stvarna Dob Publike, Tlocrt Dvorane i Razlika između Večere i VIP Separea",
+    "h3_s3_1": "Tko zaista posjećuje svaku dvoranu: dobne skupine i atmosfera",
+    "s3_p1": "Česta pogreška za Doček jest rezervacija samo prema plakatu bez provjere stvarne dobi susjednih stolova. Unutar VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) dobni profil (30-55) oko Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) dosljedno se poštuje na ulazu: Pineta u ulici Via Messina 38 prima isključivo mlade od 18 do 29 godina, Just Me ispod tornja Torre Branca i Philipp’s u četvrti Porta Nuova okupljaju elegantnu publiku od 28 do 48 godina, 20. kat Voya Rooftopa privlači parove, međunarodne goste i studentske grupe, dok Carlsberg ØL izvrsno ugošćuje obitelji s djecom.",
+    "h3_s3_2": "Kako funkcioniraju VIP stolovi nakon ponoći i 100 % iznosa za boce",
+    "s3_p2": "Društva koja žele zadržati privatni prostor do zore u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ili Voya Rooftop Milano (85 m, Viale Achille Papa 30) biraju kombinirani paket večere i separea ili zaseban VIP stol od 23:30. Dok se dio stolova samo za večeru oko 23:45 prilagođava za središnji plesni podij, rezervirani VIP separe ostaje vaš do 05:00 i pretvara 100 % minimalnog iznosa u boce šampanjca i vrhunskih pića sa službenog cjenika uz vlastitog konobara i brzi ulaz. Za goste pozorničkih loža od 3.000, 5.000 i 10.000 EUR organiziramo osobni VIP doček od pločnika, povišeni podij fizički odvojen od podija, posvećenog zaštitara u blizini te posebnu selekciju arhivskih etiketa potvrđenu do 29. prosinca.",
+    "h3_s3_3": "Odabir prave zone stola na tlocrtu",
+    "s3_bullets": [
+      "Stol za posluženu svečanu večeru: izvrstan za parove i manja društva usmjerena na gastronomiju od 20:00 do 23:45 i slobodan ples poslije.",
+      "Kombinirani paket večera + VIP separe cijelu noć: čuva vaš privatni stol od prvog predjela do pet ujutro.",
+      "Separe uz podij ili panoramska galerija: optimalan spoj blizine glazbe, vlastitih sjedećih mjesta i posluživanja boca.",
+      "Super Privé uz pozornicu ili DJ pult: povišen pogled, odvojenost od gužve i najviši prioritet posluge.",
+      "Pojedinačno mjesto Single Pass za dijeljenim stolom: osmišljeno za solo putnike, parove ili trojke koji žele društvo iste dobne skupine."
+    ],
+    "h2_s4": "Kako Odabrati Prema Vašoj Ekipi i Ostali Blagdanski Datumi u Milanu",
+    "h3_s4_1": "Parovi, mješovita društva prijatelja, solo putnici ili obitelji s djecom",
+    "s4_p1": "Svako društvo doživljava VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) s drukčijim prioritetima. Parovi koji cijene ugodan razgovor uz večeru biraju panoramski pogled ili povijesne salone Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); ekipe od osam do dvanaest prijatelja različitih glazbenih ukusa uživaju u prostranim dvoranama ili dva odvojena podija kao u Voya Rooftop Milano (85 m, Viale Achille Papa 30) i Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), dok solo putnici i parovi koriste pojedinačna mjesta prema dobi bez zakupa cijelog separea.",
+    "h3_s4_2": "Više od 31. prosinca: Božić 25. prosinca, 13. siječnja i zimske večeri",
+    "s4_p2": "Boravite li u Milanu više blagdanskih dana uz VIP Luksuz 2027 i Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), provjereni program pokriva cijeli tjedan: u četvrtak 25. prosinca 2026. Voya Rooftop na 20. katu poslužuje službeni božićni jelovnik 85 metara iznad četvrti CityLife, Just Me radi sedam večeri tjedno ispod Torre Branca, a u srijedu 13. siječnja 2027. ondje se održava službena Pravoslavna Nova godina.",
+    "h3_s4_3": "Brzi vodič za odluku u dvije minute",
+    "s4_bullets": [
+      "Želite pogled od 360 stupnjeva na 20. katu (85 metara) i riblju večeru u šest sljedova: odaberite Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ili Voya Rooftop.",
+      "Tražite scenski program uživo uz večeru i vrhunski klub do jutra: usporedite Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Cijela ekipa ima između 18 i 29 godina i želite neograničeno vino uz večeru te dvije dvorane: rezervirajte Pinetu u Via Messina 38.",
+      "Putujete s djecom mlađom od 12 godina i želite mirnu večeru za stolom u centru: birajte Carlsberg ØL kod Porta Nuova ili dječji jelovnik u Voyi.",
+      "Dvoumite se između dva prostora: pošaljite broj osoba i prosječnu dob na WhatsApp +39 351 912 7047 za nepristran savjet."
+    ],
+    "h2_s5": "Pravila Odijevanja za Muškarce i Žene, Fizički Dokument i Rasprodani Klubovi",
+    "h3_s5_1": "Što odjenuti (a što izbjeći) za elegantan ulazak na Staru godinu",
+    "s5_p1": "U noći 31. prosinca uredno večernje odijevanje na ulazu u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i Voya Rooftop Milano (85 m, Viale Achille Papa 30) čuva svečani ugođaj za sve uzvanike. Za muškarce je siguran standard tamno odijelo ili krojeni sako s košuljom i čistim elegantnim cipelama; trenirke, majice s kapuljačom, šilterice, sportske torbice i tenisice za trčanje nisu dopuštene. Za žene su idealne večernje haljine, baršunasta ili svilena odijela te udobne potpetice ili elegantne gležnjače uz čuvanu unutarnju garderobu.",
+    "h3_s5_2": "Obvezan fizički original osobne iskaznice ili putovnice",
+    "s5_p2": "Prema talijanskim sigurnosnim propisima na ulazu u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i prostore dobnog raspona 30-55 zaštitari moraju provjeriti važeći fizički original dokumenta (putovnicu, osobnu iskaznicu ili vozačku dozvolu). Fotografije dokumenta na zaslonu mobitela ne vrijede pri kontroli ulaza.",
+    "s5_bullets": [
+      "Uvijek nosite fizički original osobne iskaznice, putovnice ili vozačke dozvole — fotografija na mobitelu ne vrijedi.",
+      "Priđite traci za rezervacije zajedno sa svojim društvom uz otvoren QR kod i pojačanu svjetlinu zaslona.",
+      "Pijte umjereno prije dolaska: prema talijanskom zakonu uprava mora odbiti ulaz vidno alkoholiziranim osobama čak i uz kartu.",
+      "Odmah po ulasku ostavite zimske kapute u čuvanoj unutarnjoj garderobi za punu udobnost."
+    ],
+    "h3_s5_3": "Potpuna transparentnost o rasprodanim i zimi zatvorenim klubovima",
+    "s5_p3": "Kako ne biste gubili vrijeme na zastarjele oglase oko teme VIP Luksuz 2027, otvoreno navodimo da su za 31. prosinca 2026. TOM. The Ordinary Market i Radio Rooftop u potpunosti rasprodani, dok je ljetni vrt Aria Club na San Siru zatvoren cijelu zimu. Rezervacija Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ili usporednih lokala kroz Službenu Blagajnu ovog vodiča jamči siguran ulazak.",
+    "h2_s6": "Noćni Metro, Taksiji, Privatni Vozač NCC i Koraci Kartične Rezervacije",
+    "h3_s6_1": "Kako funkcionira trenutačna kartična uplata i što uključuje ukupni iznos",
+    "s6_p1": "Na nightlifemilan.com ne postoje gotovinske akontacije na ulici niti nesigurni papirnati popisi: vaše mjesto za VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) potvrđuje se odmah online platnom karticom, Apple Payom, Google Payom ili u 3 beskamatne rate putem Klarne i Scalapaya (do 2.500 EUR). Prikazani ukupni iznos prije plaćanja transparentno uključuje službenu cijenu lokala te Concierge uslugu i Transaction Fees (20 %; 15 % isključivo za petodnevni alpski paket u Aprici) bez ikakvih nadoplata na ulazu.",
+    "s6_steps": [
+      "Odaberite lokal (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ili uspoređenu opciju) i željeni paket u Službenoj Blagajni na ovoj stranici.",
+      "Unesite točan broj gostiju te u napomenu dodajte eventualne alergije ili zajedničko ime stola.",
+      "Dovršite sigurno kartično plaćanje (ili u 3 rate Klarna / Scalapay) u željenoj valuti.",
+      "Odmah primite e-poštom osobni QR kod uz izravnu WhatsApp podršku (+39 351 912 7047) sve do ulaska u dvoranu."
+    ],
+    "h3_s6_2": "Kretanje Milanom u novogodišnjoj noći: noćni metro ATM, taksi i NCC kombi",
+    "s6_p2": "Između 23:00 i 03:30 potražnja za taksijima u središtu Milana iznimno je velika, stoga adrese uz stanice metroa (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) oko Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) donose ogromnu praktičnu prednost. Gradska mreža ATM produljuje noćni promet na linijama M1, M2, M3, M4 (izravno od zračne luke Linate do postaje San Babila) i M5 (za CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi), uz noćne autobuse do jutra 1. siječnja. Za vodeće lože uz pozornicu i DJ pult unaprijed prijavljujemo registraciju NCC vozila voditelju VIP ulaza u Via Daniele Manin 21, Viale Luigi Camoens 2 i Viale Achille Papa 30 radi ulaska bez čekanja.",
+    "s6_bullets": [
+      "Glavne stanice metroa za ovaj vodič: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — sve na nekoliko minuta hoda od ulaza.",
+      "Koristite li privatnog vozača ili NCC kombi za povratak između 03:30 i 05:00, dogovorite točno vrijeme i ugao već poslijepodne.",
+      "Vozačima osobnih automobila dostupne su podzemne garaže otvorene 0-24 kod Porta Nuova, Cadorna/Sempione i CityLife Portello.",
+      "Za izmjene imena ili pitanja o dolasku odgovaramo svakodnevno na WhatsApp +39 351 912 7047 i concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Tablica: Adrese, Stanice Metroa, Vrijeme Dolaska i Odijevanje",
+    "logisticsHeaders": [
+      "Klub / Restoran",
+      "Adresa i stanica metroa",
+      "Preporučeni dolazak",
+      "Pravila odijevanja"
+    ],
+    "s6_p3": "Podijelite gornju tablicu u grupi sa svojim društvom kako bi svatko imao točnu ulicu, najbližu stanicu metroa i preporučeno vrijeme dolaska za VIP Luksuz 2027 uz Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21). Naš tim stoji na raspolaganju na službenim kontaktima niže. Prije polaska iz hotela prema Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) provjerite imaju li svi članovi društva spremljen točan kućni broj na mobitelu, dovoljno baterije za QR kod te elegantnu, ali udobnu obuću prikladnu za večeru i ples u prostorima Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Koji je najsigurniji način rezervacije za VIP Luksuz Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez poteškoća na ulazu?",
+    "faq1_a": "Usporedite Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i Voya Rooftop Milano (85 m, Viale Achille Papa 30) u službenoj tablici prvog poglavlja i dovršite rezervaciju izravno u Službenoj Blagajni na ovoj stranici za trenutačni osobni QR kod.",
+    "faq2_q": "Moraju li gosti svečane večere napustiti lokal prije ponoći i ponovno čekati u redu?",
+    "faq2_a": "Ne. U prostorima Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i Voya Rooftop Milano (85 m, Viale Achille Papa 30) gosti poslužene večere i kraljevskog bifea ostaju u grijanoj dvorani za zdravicu u 00:00 i cijeli klupski program do 05:00.",
+    "faq3_q": "Priprema li kuhinja bezglutenska, vegetarijanska ili prilagođena jela za alergičare 31. prosinca?",
+    "faq3_a": "Da. Upišite alergije ili prehranu u napomenu pri plaćanju (ili javite na WhatsApp +39 351 912 7047) do 29. prosinca i kuhinja će poslužiti prilagođene sljedove istodobno s vašim stolom.",
+    "faq4_q": "Može li se 31. prosinca platiti gotovinom na ulazu umjesto online rezervacije karticom?",
+    "faq4_a": "Novogodišnja mjesta potvrđuju se isključivo online karticom (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 rate Klarna / Scalapay do 2.500 EUR), a prikazani iznos već uključuje Concierge uslugu i Transaction Fees (20 %).",
+    "faq5_q": "Prihvaća li zaštitar fotografiju putovnice ili osobne iskaznice na mobitelu?",
+    "faq5_a": "Ne. Talijanski propisi zahtijevaju važeći fizički original dokumenta (osobnu iskaznicu, putovnicu ili vozačku dozvolu), osobito u klubovima s dobnim pragom 18–29 godina.",
+    "faq6_q": "Kako se najlakše vratiti u hotel nakon 03:00 ujutro iz Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Iskoristite obližnje stanice metroa (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) tijekom produljenog noćnog voznog reda ATM-a, uzmite taksi sa službenog stajališta nakon 03:30 ili unaprijed naručite NCC prijevoz.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (20:30-05:00) · Ulaz na zdravicu u 23:15 i zabava",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Rezerviraj · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 gosta) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 gosta) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (19:30-05:30) · Klubski ulaz od 23:30 uz piće",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Rezerviraj · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. kat na 85 metara · 6 sljedova morskih plodova + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska riblja večera u 6 sljedova na 20. katu (85 m) · Dječji jelovnik (0-11 god.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Rezerviraj · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé stol (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Poslužena večera uz neograničeno vino tijekom večere i kabare · Kraljevski švedski stol s pićem i ponoćnom zdravicom",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Rezerviraj · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé stol)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo · Super Privé stol uz pozornicu i DJ pult (100 % za šampanjac)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Rezerviraj · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Odabir paketa prema profilu ekipe i vremenu dolaska (Ultra-VIP Doček 2027)",
     "thT2": [
-      "Profil gostiju i prioritet",
-      "Preporučeni klub u Milanu i paket",
-      "Cjenik i ukupno karticom (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 gosta)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Jelovnici, kredit za boce i satnica večeri: Ultra-VIP Doček 2027",
-    "h3_s2_1": "Sljedovi gala večere, uključeno vino i ponoćni šampanjac u Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Provjera svega što ulaznica pokriva na 31. prosinca 2026. odvaja vodeće milanske klubove od improviziranih dvorana. Philipp's / Phillip's The Plein Hotel VIP Privé stol Stage (1.000-10.000 EUR cijena s cjenika -> 1.200-12.000 EUR online kartično plaćanje (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kat na 85 metara (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge usluga i transakcijska naknada (20%)). U Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F vrijede uvjeti: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gosta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Online naplata prikazuje Concierge usluga i transakcijska naknada (20%) prije potvrde uz 3 rate putem Klarne ili Scalapaya.",
-    "h3_s2_2": "Ritam večeri od prijema na večeru u 20:00 do 05:00 ujutro",
-    "s2_p2": "Vrijeme dolaska određuje udobnost za ultra-VIP gosti, poduzetnici i privatne grupe sa Super Privé ložama od 1.000 do 10.000 EUR, magnumima i NCC vozačem. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Gosti večere ulaze između 19:45 i 20:30 uz brzu garderobu, dok klupske ulaznice i VIP stolovi stižu između 23:15 i 23:45 kako bi nazdravili u dvorani.",
-    "h3_s2_3": "Ključne operativne upute (Ultra-VIP Doček 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gosta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge usluga i transakcijska naknada (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé stol Stage (1.000-10.000 EUR cijena s cjenika -> 1.200-12.000 EUR online kartično plaćanje (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kat na 85 metara (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge usluga i transakcijska naknada (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Concierge usluga i transakcijska naknada (20%)."
-    ],
-    "h2_s3": "Atmosfera, selekcija publike i cjelogodišnja kvaliteta: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Zašto tim koji radi 52 tjedna godišnje jamči besprijekoran doček",
-    "s3_p1": "Klubovi s vlastitom kuhinjom, razglasom i VIP servisom tijekom cijele godine na 31. prosinca 2026. rade bez zastoja. 20:30 Voya Rooftop 20. kat na 85 metara (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 gosta) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustika, rasvjeta i sigurnost u Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F prate najviši milanski standard.",
-    "h3_s3_2": "Pozicija stolova, dobna ravnoteža i akustična udobnost (ultra-VIP gosti, poduzetnici i privatne grupe sa Super Privé ložama od 1.000 do 10.000 EUR, magnumima i NCC vozačem)",
-    "s3_p2": "Prava publika jednako je važna kao i jelovnik. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cijena s cjenika (20%)). Uz povišene Super Privé lože, galerije i panoramske stolove, Philipp's 10k, Just Me 5k & Voya 20F i Pineta Console, MIB Affari & Super G Cortina omogućuju ugodan razgovor uz večeru i vrhunsku zabavu nakon ponoći.",
-    "h3_s3_3": "Strategija VIP stolova i magnum boca (Ultra-VIP Doček 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. kat na 85 metara (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 gosta) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cijena s cjenika (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Izravna usporedba u Milanu: Philipp's 10k, Just Me 5k & Voya 20F naspram Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panorama na 85 metara, Couture Dinner Show ili kultni klub u parku",
-    "s4_p1": "Usporedba Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F i Pineta Console, MIB Affari & Super G Cortina u nekoliko minuta otkriva idealnu glazbu, dress code i budžet za vaše društvo. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé stol Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena gala večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé stol 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Društva prijatelja, parovi, obitelji i međunarodni putnici",
-    "s4_p2": "Transparentne cijene i tlocrt dvorana zaokružuju odluku za Ultra-VIP i High-End Doček Milano 2027. Voya Rooftop Milano · 20. kat na 85 metara (Viale Achille Papa 30, M5 Portello / CityLife: 6 sljedova morskih plodova · Poslužena gala večera 300 -> 360 EUR, djeca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena gala večera + neograničeno vino uz večeru 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 dvorane Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé stol 350-1.500 EUR) (Console 800-1.500 EUR). Preporučujemo da jedan voditelj stola obavi kartičnu uplatu ili uskladi raspored na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Brza pravila odabira (Ultra-VIP Doček 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR cijena s cjenika, Gran Gala (2 gosta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Službeni status 17. prosinca 2026.: TOM. The Ordinary Market i Radio Rooftop 10. kat su RASPRODANI (SOLD OUT) za 31.12.2026., dok je Aria Club San Siro zatvoren zimi.",
-      "Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Originalna fizička putovnica ili osobna iskaznica obvezna je na ulazu (fotografije na mobitelu se ne prihvaćaju).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cijena s cjenika (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Selekcija na ulazu za Ultra-VIP Doček 2027 u Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) traži Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Dress code Smart Elegant, tamni sako ili večernja haljina ovisno o klubu; sportske tenisice, trenirke i poderane traperice znače odbijanje ulaza unatoč plaćenom QR kodu. Originalna fizička putovnica ili osobna iskaznica obvezna je na ulazu (fotografije na mobitelu se ne prihvaćaju); čuvana unutarnja garderoba preuzima kapute odmah nakon skeniranja QR koda.",
-    "s5_p2": "Dolazak unutar naznačenog termina čuva ultra-VIP gosti, poduzetnici i privatne grupe sa Super Privé ložama od 1.000 do 10.000 EUR, magnumima i NCC vozačem od ponoćnih gužvi oko Parco Sempione, Porta Nuova i CityLifea. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Ako se sektor rasproda, naš neovisni Super Partes concierge to iskreno javlja i predlaže samo stvarno slobodne odgovarajuće stolove.",
-    "s6_p1": "Svaka večera, klupska karta i VIP stol u ovom vodiču (Ultra-VIP i High-End Doček Milano 2027) rezervira se isključivo karticom online na nightlifemilan.com ili putem službene kartične poveznice na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) i trenutačnu potvrdu.",
-    "s6_p2": "Dolazak do Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) i Pineta Console, MIB Affari & Super G Cortina jednostavan je uz Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Koristite službene bijele taksije, privatnog NCC vozača u Mercedes V-klasi ili noćni metro ATM M1-M5 i linije NM1-NM4 izvan ZTL kamera. Za dolaske sa zračnih luka Malpensa MXP, Linate M4 ili Bergamo BGY dogovorite privatnog vozača na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako funkcioniraju cijene i online kartična rezervacija (20%) za Ultra-VIP Doček 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gosta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Svaka večera, klupska karta i VIP stol u ovom vodiču (Ultra-VIP i High-End Doček Milano 2027) rezervira se isključivo karticom online na nightlifemilan.com ili putem službene kartične poveznice na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) i trenutačnu potvrdu.",
-    "faq2_q": "Koji su otvoreni klubovi u Milanu najbolji za Ultra-VIP Doček 2027 na datum 31. prosinca 2026.?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR cijena s cjenika, Gran Gala (2 gosta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Službeni status 17. prosinca 2026.: TOM. The Ordinary Market i Radio Rooftop 10. kat su RASPRODANI (SOLD OUT) za 31.12.2026., dok je Aria Club San Siro zatvoren zimi.",
-    "faq3_q": "Koji dress code, osobni dokument i prijevoz vrijede za Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Originalna fizička putovnica ili osobna iskaznica obvezna je na ulazu (fotografije na mobitelu se ne prihvaćaju). Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojeno odijelo ili visoka večernja moda"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Svečana odjeća ili stil dvadesetih Veliki Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamno odijelo ili elegantna večernja haljina"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Uredna večernja elegancija (crveno-crni detalji, 18-29 god.)"
+      ]
+    ]
   },
   "cs": {
-    "title": "Ultra-VIP a High-End Silvestr Milán 2027: Super Privé 10k EUR",
-    "disp": "Ultra-VIP Silvestr",
-    "exc": "Ultra-VIP Silvestr v Miláně (Silvestr 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Rezervace kartou (20%) na nightlifemilan.com.",
-    "primaryAnc": "oficiální rezervace Super Privé stolů: Philipp's 10.000 EUR, Just Me 5.000 EUR a Voya 20. patro",
-    "h2_s1": "Ultra-VIP a High-End Silvestr Milán 2027: Oficiální ceny, reálná kapacita a přímá rezervace kartou",
-    "h3_s1_intro": "Proč si ultra-VIP hosté, podnikatelé a soukromé skupiny se Super Privé lóžemi od 1.000 do 10.000 EUR, lahvemi Magnum a řidičem NCC zajišťují Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F před prosincovým vyprodáním kapacit",
-    "lead_pre": "Plánování večera Ultra-VIP a High-End Silvestr Milán 2027 s přiděleným stolem, ověřeným ceníkem a hladkým vstupem začíná na",
-    "lead_post": "kde se Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) i Pineta Console, MIB Affari & Super G Cortina potvrzují výhradně online platební kartou na nightlifemilan.com nebo přes oficiální karetní odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 hosté) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Každá objednávka ihned vygeneruje jmenný QR kód a přiřazení stolu přes concierge.",
-    "deep_p2": "Ultra-VIP & High-End Milán (Silvestr 2027): Philipp's / Phillip's The Plein Hotel VIP Privé stůl Stage (1.000-10.000 EUR ceníková cena -> 1.200-12.000 EUR online platba kartou (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. patro ve výšce 85 metrů (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). V podniku Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) propojuje dispozice sálu slavnostní večeři s půlnočním tanečním parketem pod jednou střechou, takže ultra-VIP hosté, podnikatelé a soukromé skupiny se Super Privé lóžemi od 1.000 do 10.000 EUR, lahvemi Magnum a řidičem NCC zůstávají v teple mezi dezertem a odpočtem v 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 hosté) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubový vstup 23:30 70 -> 84 EUR, VIP Privé stůl Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servírovaná gala večeře 300 -> 360 EUR, Klubový vstup 23:30 80 -> 96 EUR, VIP Privé stůl 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. patro ve výšce 85 metrů (Viale Achille Papa 30, M5 Portello / CityLife: 6chodové mořské menu · Servírovaná gala večeře 300 -> 360 EUR, děti do 11 let 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Služba Concierge a transakční poplatky (20%)).",
-    "deep_p3": "Oficiální stav k 17. prosinci 2026: TOM. The Ordinary Market a Radio Rooftop v 10. patře jsou na 31. 12. 2026 VYPRODÁNY (SOLD OUT) a Aria Club San Siro je v zimě uzavřen. Zájemci o Ultra-VIP a High-End Silvestr Milán 2027 porovnávají pouze skutečně otevřené podniky: Philipp's / Phillip's Stage (1.000-10.000 EUR ceníková cena, Gran Gala (2 hosté) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Všechny online částky předem zahrnují Služba Concierge a transakční poplatky (20%).",
-    "h3_s1_t1": "Oficiální přehled cen a balíčků: Ultra-VIP Silvestr",
-    "thT1Formula": "Potvrzený program 31. 12. a časy",
+    "title": "Luxusní VIP Silvestr 2027 Milán: Super Privé 10.000 €",
+    "disp": "Luxusní VIP 2027",
+    "exc": "Luxusní VIP Silvestr 2027 Milán: Super Privé 10.000 €: reálné srovnání, menu, věk hostů, noční metro a rezervace kartou (20 %) na nightlifemilan.com.",
+    "primaryAnc": "oficiální rezervace Luxusní VIP 2027 na nightlifemilan.com",
+    "h2_s1": "Luxusní VIP Silvestr 2027 Milán: Super Privé 10.000 €: Reálné Srovnání, Volná Místa a Oficiální Ceník",
+    "h3_s1_intro": "Jak správně vybrat pro Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez čekání v zimě a nepříjemných překvapení",
+    "lead_pre": "Plánování noci 31. prosince se zaměřením na Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) stojí na ověřených informacích o kuchyni, akustice sálu a složení hostů přes",
+    "lead_post": "kde jsou na jednom místě srovnány Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) a Voya Rooftop Milano (85 m, Viale Achille Papa 30) spolu s vybranými alternativami jako Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). V rámci Luxusní VIP 2027 spojují prostory Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina slavnostní večeři a půlnoční klub pod jednou vytápěnou střechou. Všechna místa se potvrzují výhradně bezpečnou platbou kartou na nightlifemilan.com nebo přes oficiální odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay či 3 bezúročné splátky přes Klarna a Scalapay do 2.500 EUR) s okamžitým vystavením osobního QR kódu.",
+    "deep_p2": "Aktuální stav v Miláně k 17. prosinci 2026: na silvestrovský večer jsou podniky TOM. The Ordinary Market a Radio Rooftop zcela vyprodané, zatímco letní areál Aria Club v San Siru zůstává po celou zimu až do jara uzavřený. Zájemci o Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) mají naopak k dispozici ověřená místa ve vytápěných sálech Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina s plynulým přechodem od večeře na parket.",
+    "h3_s1_t1": "Oficiální Přehled Balíčků a Cen na 31. Prosince (Luxusní VIP 2027)",
+    "thT1Formula": "Potvrzený balíček a časy",
+    "h3_s1_t2": "Jak číst tabulku a rezervovat přímo v Oficiální Pokladně níže",
+    "deep_p3": "Jediná srovnávací tabulka výše shrnuje pro Luxusní VIP 2027 přesné adresy, časy, oficiální ceny podniků u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) i konečnou částku kartou, která transparentně zahrnuje Concierge službu a Transaction Fees (20 %; 15 % pouze u pětidenního alpského pobytu v Aprice). Kliknutím na Rezervovat ve vybraném řádku přejdete přímo k Oficiální Pokladně níže bez skrytých poplatků u vstupu.",
+    "h2_s2": "Jak Probíhá Večer v Praxi: Kuchyně, Živý Program a Hudba do 05:00",
+    "h3_s2_1": "Vlastní kuchyně, potravinové alergie a podávání vína u stolu",
+    "s2_p1": "Při výběru pro Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) rozhoduje stálá vlastní kuchyně v Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) a Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), kde se předkrmy, teplé italské první chody, hlavní chod i řemeslný dezert podávají v klidném restauračním tempu před 23:45. Jakékoli stravovací požadavky — vegetariánské menu, bezlepková dieta při celiakii, bezlaktózová úprava či alergie na mořské plody — stačí uvést do poznámky objednávky do 29. prosince, aby vedoucí sálu připravil vaše prostírání předem. U stolů Super Privé od 1.000 do 10.000 EUR zahrnuje servis termo chladiče pro lahve Magnum a Jeroboam, křišťálové sklo, botanické toniky, čerstvé ovoce a předchozí domluvu s hlavním sommelierem. Z gastronomického i akustického hlediska spojují podniky vybrané pro Luxusní VIP 2027, jako jsou Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) a Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), pravou milánskou sváteční tradici — řemeslné panettone na stole, teplou novoroční čočku pro štěstí po jedné hodině ranní a sklenky Franciacorty či šampaňského — s vyváženým ozvučením během večeře, které dovoluje klidnou konverzaci před plným otevřením parketu.",
+    "h3_s2_2": "Od živého vystoupení během večeře k půlnočnímu přípitku pod jednou střechou",
+    "s2_p2": "Druhou zásadní výhodou rezervace v Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nebo Voya Rooftop Milano (85 m, Viale Achille Papa 30) pro Luxusní VIP 2027 je setrvání po celou noc v jednom vytápěném objektu. Kdo zvolí běžnou restauraci bez tanečního parketu, stojí ve 23:40 v mlze na ulici a marně shání volné taxi; zde živá vystoupení postupně gradují mezi chody, vyvrcholí společným odpočtem v 00:00 se sklenkou v ruce a navážou na DJ program až do 05:00 ráno bez další fronty u šatny.",
+    "h3_s2_3": "Pět praktických tipů pro klidnou večeři a přechod do nového roku",
+    "s2_bullets": [
+      "Dorazte na slavnostní večeři mezi 19:45 a 20:30 do Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), abyste v klidu odložili kabáty a dostali teplý předkrm společně s celým sálem.",
+      "Uveďte potravinové alergie, vegetariánské menu nebo společné jméno skupiny přímo při platbě kartou nebo na WhatsApp +39 351 912 7047.",
+      "Máte-li vstup na přípitek ve 23:15 nebo klubový vstup od 23:30 do Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) či Voya Rooftop Milano (85 m, Viale Achille Papa 30), přijďte alespoň dvacet minut před půlnocí.",
+      "Připravte si v telefonu osobní QR kód z e-mailu spolu s fyzickým originálem pasu nebo občanského průkazu.",
+      "Platí-li přátelé oddělenými kartami, ale chtějí u večeře sedět u jednoho stolu, napište do poznámky stejné jméno skupiny."
+    ],
+    "h2_s3": "Skutečný Věk Hostů, Plán Sálu a Rozdíl mezi Večeří a VIP Lóží",
+    "h3_s3_1": "Kdo skutečně navštěvuje jednotlivé sály: věkové skupiny a atmosféra",
+    "s3_p1": "Častou chybou na Silvestra je výběr pouze podle plakátu bez znalosti skutečného věku u sousedních stolů. V rámci Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) je věkový profil (30-55) kolem Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) u vstupu pečlivě hlídán: Pineta na Via Messina 38 vpouští výhradně hosty ve věku 18–29 let, Just Me pod věží Torre Branca a Philipp’s u Porta Nuova přitahují elegantní společnost 28–48 let, 20. patro Voya Rooftop vyhledávají páry, zahraniční hosté a vysokoškolské skupiny, zatímco Carlsberg ØL skvěle vyhovuje rodinám s dětmi.",
+    "h3_s3_2": "Jak fungují VIP stoly po půlnoci a 100 % kredit na lahve",
+    "s3_p2": "Skupiny, které chtějí mít vlastní soukromé zázemí až do rána v Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) nebo Voya Rooftop Milano (85 m, Viale Achille Papa 30), volí kombinovaný balíček večeře plus lóže nebo samostatný VIP stůl od 23:30. Zatímco část stolů určených jen pro večeři se kolem 23:45 upravuje pro hlavní parket, rezervovaná VIP lóže zůstává vaše až do 05:00 a proměňuje 100 % minimální útraty v lahve šampaňského a prémiových destilátů z oficiálního lístku s vlastním číšníkem a přednostním vstupem. Pro hosty pódiových lóží za 3.000, 5.000 a 10.000 EUR zajišťujeme osobní VIP uvítání od chodníku, vyvýšené pódium oddělené od hlavního parketu, vyhrazeného pracovníka ostrahy poblíž lóže a výběr archivních ročníků potvrzený do 29. prosince.",
+    "h3_s3_3": "Výběr správné zóny stolu na plánku podniku",
+    "s3_bullets": [
+      "Stůl na servírovanou galavečeři: ideální pro páry a menší skupiny zaměřené na gastronomii od 20:00 do 23:45 a volný tanec poté.",
+      "Kombinovaný balíček večeře + VIP lóže na celou noc: uchová vaše soukromé sezení od prvního chodu až do pěti ráno.",
+      "Lóže u parketu nebo panoramatický balkon: vyvážená blízkost hudby, vlastní sedačky a lahvový servis.",
+      "Super Privé u pódia nebo DJ pultu: vyvýšený výhled, klid od hlavního proudu a nejvyšší priorita obsluhy.",
+      "Individuální místo Single Pass u sdíleného stolu: určeno pro jednotlivce, dvojice či trojice, kteří se chtějí připojit k vrstevníkům stejné věkové skupiny."
+    ],
+    "h2_s4": "Jak Vybrat Podle Vaší Skupiny a Další Sváteční Termíny v Miláně",
+    "h3_s4_1": "Páry, smíšené party přátel, jednotlivci nebo rodiny s dětmi",
+    "s4_p1": "Každá společnost prožívá Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) s jinými prioritami. Pár oceňující klidný rozhovor u jídla dá přednost panoramatickému výhledu nebo historickým salonům Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); parta osmi až dvanácti přátel s různým hudebním vkusem uvítá prostorné sály či dva oddělené parkety jako v Voya Rooftop Milano (85 m, Viale Achille Papa 30) a Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), zatímco jednotlivci a dvojice využijí individuální místa podle věku bez nutnosti platit celou lóži.",
+    "h3_s4_2": "Více než jen 31. prosinec: Vánoce 25. prosince, 13. leden a zimní večery",
+    "s4_p2": "Trávíte-li v Miláně kolem Luxusní VIP 2027 a Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) více svátečních dní, ověřený program pokrývá celý týden: ve čtvrtek 25. prosince 2026 podává 20. patro Voya Rooftop oficiální vánoční menu ve výšce 85 metrů nad CityLife, Just Me otevírá sedm večerů v týdnu pod Torre Branca a ve středu 13. ledna 2027 hostí oficiální Pravoslavný Nový rok.",
+    "h3_s4_3": "Rychlý přehled pro rozhodnutí za dvě minuty",
+    "s4_bullets": [
+      "Chcete 360stupňový výhled ve 20. patře (85 metrů) a šestichodové mořské menu: zvolte Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Hledáte živý umělecký program během večeře a špičkový klub až do rána: porovnejte Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) a Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Celá vaše parta má 18–29 let a chcete neomezené víno k večeři plus dva hudební sály: rezervujte Pinetu na Via Messina 38.",
+      "Cestujete s dětmi do 12 let a hledáte klidnou večeři u stolu v centru: vyberte Carlsberg ØL u Porta Nuova nebo dětské menu ve Voya.",
+      "Váháte mezi dvěma sály: napište počet osob a průměrný věk na WhatsApp +39 351 912 7047 pro nestranné doporučení."
+    ],
+    "h2_s5": "Společenský Oděv pro Muže a Ženy, Fyzický Doklad a Vyprodané Kluby",
+    "h3_s5_1": "Co si obléknout (a čemu se vyhnout) pro hladký vstup na Silvestra",
+    "s5_p1": "O silvestrovském večeru chrání upravený společenský oděv u vstupu do Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) a Voya Rooftop Milano (85 m, Viale Achille Papa 30) slavnostní atmosféru pro všechny přítomné. Pro muže je jistotou tmavý oblek nebo padnoucí sako s košilí a čistou společenskou obuví; teplákové soupravy, mikiny s kapucí, kšiltovky, sportovní ledvinky a běžecké tenisky nejsou vpuštěny. Pro ženy se skvěle hodí večerní šaty, sametové či hedvábné kostýmy a pohodlné podpatky nebo elegantní kotníkové boty s hlídanou vnitřní šatnou.",
+    "h3_s5_2": "Povinný fyzický originál pasu nebo občanského průkazu u kontroly",
+    "s5_p2": "Podle italských bezpečnostních předpisů musí ostraha u vstupu do Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) a sálů s věkovým rozpětím 30-55 zkontrolovat platný fyzický originál dokladu (cestovní pas, občanský průkaz nebo řidičský průkaz). Fotografie dokladu v telefonu u bezpečnostní kontroly nestačí.",
+    "s5_bullets": [
+      "Noste vždy fyzický originál občanského průkazu, pasu nebo řidičského průkazu — fotka v mobilu nestačí.",
+      "Přistupte k rezervačnímu koridoru společně se svou skupinou s otevřeným QR kódem a zvýšeným jasem displeje.",
+      "Pijte před příchodem s mírou: italské předpisy ukládají vedení podniku odmítnout vstup zjevně podnapilým osobám i s platným QR kódem.",
+      "Ihned po vstupu uložte zimní kabáty v hlídané vnitřní šatně pro plné pohodlí u stolu i na parketu."
+    ],
+    "h3_s5_3": "Otevřená informace o vyprodaných a v zimě uzavřených podnicích",
+    "s5_p3": "Abyste neztráceli čas neaktuálními nabídkami kolem Luxusní VIP 2027, uvádíme otevřeně, že na 31. prosince 2026 jsou TOM. The Ordinary Market i Radio Rooftop zcela vyprodané a letní zahrada Aria Club v San Siru je po celou zimu zavřená. Rezervace Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nebo srovnávaných podniků v Oficiální Pokladně tohoto průvodce zaručuje jistý vstup.",
+    "h2_s6": "Noční Metro, Taxi, Soukromý Řidič NCC a Kroky Rezervace Kartou",
+    "h3_s6_1": "Jak funguje okamžitá platba kartou a co zahrnuje konečná částka",
+    "s6_p1": "Na nightlifemilan.com nepoužíváme hotovostní zálohy na ulici ani nejisté papírové seznamy: vaše místo pro Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) se okamžitě potvrdí online platební kartou, Apple Pay, Google Pay nebo ve 3 bezúročných splátkách přes Klarna a Scalapay (do 2.500 EUR). Zobrazená konečná částka před platbou zahrnuje oficiální cenu podniku i Concierge službu a Transaction Fees (20 %; 15 % pouze u pětidenního alpského pobytu v Aprice) bez jakýchkoli doplatků u dveří.",
+    "s6_steps": [
+      "Vyberte podnik (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nebo porovnávanou alternativu) a požadovaný balíček v Oficiální Pokladně na této stránce.",
+      "Zadejte přesný počet hostů a do poznámky doplňte případné diety nebo společné jméno vašeho stolu.",
+      "Dokončete zabezpečenou platbu kartou (nebo na 3 splátky Klarna / Scalapay) ve zvolené měně.",
+      "Ihned obdržíte e-mailem osobní QR potvrzení s přímou podporou na WhatsApp (+39 351 912 7047) až do usazení."
+    ],
+    "h3_s6_2": "Doprava po Miláně o silvestrovské noci: noční metro ATM, taxi a vozy NCC",
+    "s6_p2": "Mezi 23:00 a 03:30 je poptávka po taxi v centru Milána mimořádně vysoká, proto poloha u stanic metra (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) poblíž Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) přináší obrovskou praktickou výhodu. Městský dopravce ATM prodlužuje o silvestrovské noci provoz na linkách M1, M2, M3, M4 (přímé spojení z letiště Linate na San Babila) a M5 (pro CityLife Portello, Cenisio, Monumentale, Domodossola a Garibaldi), doplněných nočními autobusy do rána 1. ledna. U nejvyšších lóží u pódia a DJ pultu registrujeme SPZ vašeho vozu NCC přímo u vedoucího VIP vstupu na Via Daniele Manin 21, Viale Luigi Camoens 2 a Viale Achille Papa 30 pro příjezd bez čekání.",
+    "s6_bullets": [
+      "Hlavní stanice metra pro tento průvodce: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — všechny pár minut chůze od vchodu.",
+      "Objednáváte-li soukromého řidiče nebo vůz NCC na návrat mezi 03:30 a 05:00, domluvte čas a přesný roh ulice již odpoledne.",
+      "Pro příjezd vlastním vozem slouží nonstop podzemní garáže u Porta Nuova, Cadorna/Sempione a CityLife Portello.",
+      "Pro úpravy jmen či dotazy k dopravě odpovídáme denně na WhatsApp +39 351 912 7047 a concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Přehledná Tabulka: Adresy, Stanice Metra, Časy Příchodu a Oděv",
+    "logisticsHeaders": [
+      "Podnik",
+      "Adresa a stanice metra",
+      "Doporučený příchod",
+      "Předepsaný oděv"
+    ],
+    "s6_p3": "Nasdílejte přehlednou tabulku výše do skupinového chatu svých přátel, aby měl každý přesnou adresu, nejbližší stanici metra i doporučený čas příchodu pro Luxusní VIP 2027 u Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21). Náš tým je vám k dispozici na oficiálních kontaktech níže. Před odchodem z hotelu do Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) zkontrolujte, zda má každý člen skupiny v telefonu uloženou přesnou adresu vchodu, dostatek baterie pro QR kód a elegantní, ale pohodlnou obuv vhodnou pro večeři i tanec v Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Jaký je nejspolehlivější způsob rezervace pro Luxusní VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez komplikací u vstupu?",
+    "faq1_a": "Porovnejte Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) a Voya Rooftop Milano (85 m, Viale Achille Papa 30) v oficiální tabulce první kapitoly a dokončete rezervaci přímo v Oficiální Pokladně na této stránce — osobní QR kód obdržíte okamžitě.",
+    "faq2_q": "Musí hosté slavnostní večeře před půlnocí opustit podnik a znovu čekat ve frontě?",
+    "faq2_a": "Ne. V Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i Voya Rooftop Milano (85 m, Viale Achille Papa 30) zůstávají hosté servírované večeře i královského rautu uvnitř vytápěného sálu na půlnoční přípitek v 00:00 i celou klubovou noc do 05:00.",
+    "faq3_q": "Připraví kuchyně 31. prosince bezlepkové, vegetariánské nebo alergologicky upravené menu?",
+    "faq3_a": "Ano. Uveďte alergie či dietu do poznámky při platbě (nebo na WhatsApp +39 351 912 7047) do 29. prosince a kuchyně naservíruje upravené chody současně s vaším stolem.",
+    "faq4_q": "Lze 31. prosince zaplatit v hotovosti přímo u vstupu místo online rezervace kartou?",
+    "faq4_a": "Silvestrovská místa se potvrzují výhradně online kartou (Visa, Mastercard, Amex, Apple Pay, Google Pay nebo 3 splátky Klarna / Scalapay do 2.500 EUR); konečná částka již zahrnuje Concierge službu a Transaction Fees (20 %).",
+    "faq5_q": "Stačí ostraze u vstupu fotografie pasu nebo občanského průkazu v mobilu?",
+    "faq5_a": "Ne. Italské předpisy vyžadují předložení platného fyzického originálu dokladu (pasu, občanského nebo řidičského průkazu), zejména v podnicích s věkovým limitem 18–29 let.",
+    "faq6_q": "Jak se po 03:00 ráno nejsnáze vrátíme do hotelu z Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Využijte blízké stanice metra (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) během prodlouženého nočního provozu ATM, vezměte si taxi z oficiálního stanoviště po 03:30 nebo si předem objednejte licencovaný vůz NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Servírovaná 5chodová galavečeře s živým vystoupením (20:30-05:00) · Vstup na přípitek ve 23:15 a párty",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Rezervovat · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 hosté) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 hosté) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Servírovaná 5chodová galavečeře s živým vystoupením (19:30-05:30) · Klubový vstup od 23:30 s nápojem",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Rezervovat · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. patro ve výšce 85 metrů · 6chodové mořské menu + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramatická 6chodová mořská večeře ve 20. patře (85 m) · Dětské menu (0-11 let)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Rezervovat · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé stůl (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Servírovaná večeře s neomezeným vínem k jídlu a kabaretem · Královský raut s nápojem a půlnočním přípitkem",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Rezervovat · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé stůl)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Servírovaná 5chodová galavečeře s živým vystoupením · Stůl Super Privé u pódia a DJ pultu (100 % kredit na šampaňské)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Rezervovat · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Výběr balíčku podle profilu skupiny a času příchodu (Ultra-VIP Silvestr)",
     "thT2": [
-      "Profil hostů a priorita",
-      "Doporučený podnik v Miláně a balíček",
-      "Ceník a celkem kartou (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 hosté)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Menu, lahvový kredit a harmonogram noci: Ultra-VIP Silvestr",
-    "h3_s2_1": "Chody gala večeře, víno v ceně a půlnoční přípitek v Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Důkladná kontrola toho, co vstupenka na 31. prosince 2026 zahrnuje, odlišuje vlajkové milánské kluby od provizorních sálů. Philipp's / Phillip's The Plein Hotel VIP Privé stůl Stage (1.000-10.000 EUR ceníková cena -> 1.200-12.000 EUR online platba kartou (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. patro ve výšce 85 metrů (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Služba Concierge a transakční poplatky (20%)). V Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F platí: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 hosté) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Online pokladna zobrazuje Služba Concierge a transakční poplatky (20%) před potvrzením a nabízí 3 splátky přes Klarnu či Scalapay.",
-    "h3_s2_2": "Rytmus večera od příchodu na večeři ve 20:00 až do 05:00 ráno",
-    "s2_p2": "Čas příchodu určuje pohodlí pro ultra-VIP hosté, podnikatelé a soukromé skupiny se Super Privé lóžemi od 1.000 do 10.000 EUR, lahvemi Magnum a řidičem NCC. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Hosté večeře přicházejí mezi 19:45 a 20:30 s rychlou šatnou, zatímco klubové vstupy a VIP stoly dorážejí mezi 23:15 a 23:45 k přípitku uvnitř sálu.",
-    "h3_s2_3": "Důležité organizační body (Ultra-VIP Silvestr)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 hosté) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Služba Concierge a transakční poplatky (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé stůl Stage (1.000-10.000 EUR ceníková cena -> 1.200-12.000 EUR online platba kartou (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. patro ve výšce 85 metrů (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Služba Concierge a transakční poplatky (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Služba Concierge a transakční poplatky (20%)."
-    ],
-    "h2_s3": "Atmosféra, skladba hostů a celoroční úroveň: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Proč tým fungující 52 týdnů v roce zaručuje bezchybný Silvestr",
-    "s3_p1": "Podniky s vlastní kuchyní, zvukem a VIP servisem po celý rok zvládají 31. prosince 2026 bez kompromisů. 20:30 Voya Rooftop 20. patro ve výšce 85 metrů (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 hosté) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustika, světla a bezpečnost v Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F drží špičkový milánský standard.",
-    "h3_s3_2": "Rozmístění stolů, věkové složení a akustický komfort (ultra-VIP hosté, podnikatelé a soukromé skupiny se Super Privé lóžemi od 1.000 do 10.000 EUR, lahvemi Magnum a řidičem NCC)",
-    "s3_p2": "Správná společnost je stejně důležitá jako menu. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR ceníková cena (20%)). Díky vyvýšeným lóžím Super Privé, galerii a panoramatickým stolům nabízejí Philipp's 10k, Just Me 5k & Voya 20F a Pineta Console, MIB Affari & Super G Cortina klidnou konverzaci u jídla a silnou klubovou energii po půlnoci.",
-    "h3_s3_3": "Strategie VIP stolů a lahví Magnum (Ultra-VIP Silvestr)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. patro ve výšce 85 metrů (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 hosté) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR ceníková cena (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Přímé srovnání v Miláně: Philipp's 10k, Just Me 5k & Voya 20F vs. Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panorama v 85 metrech, Couture Dinner Show nebo ikonický klub v parku",
-    "s4_p1": "Porovnání Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F a Pineta Console, MIB Affari & Super G Cortina během chvilky ukáže ideální hudbu, dress code i rozpočet pro vaši partu. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 hosté) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubový vstup 23:30 70 -> 84 EUR, VIP Privé stůl Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servírovaná gala večeře 300 -> 360 EUR, Klubový vstup 23:30 80 -> 96 EUR, VIP Privé stůl 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Skupiny přátel, páry, rodiny a zahraniční cestovatelé",
-    "s4_p2": "Jasné ceny a plán sálů uzavírají výběr pro Ultra-VIP a High-End Silvestr Milán 2027. Voya Rooftop Milano · 20. patro ve výšce 85 metrů (Viale Achille Papa 30, M5 Portello / CityLife: 6chodové mořské menu · Servírovaná gala večeře 300 -> 360 EUR, děti do 11 let 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servírovaná gala večeře + neomezené víno během večeře 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sály Klubový vstup 23:30 40 -> 48 EUR, VIP Privé stůl 350-1.500 EUR) (Console 800-1.500 EUR). Doporučujeme, aby jeden zástupce stolu provedl společnou platbu kartou nebo doladil zasedací pořádek na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rychlá pravidla výběru (Ultra-VIP Silvestr)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR ceníková cena, Gran Gala (2 hosté) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Oficiální stav k 17. prosinci 2026: TOM. The Ordinary Market a Radio Rooftop v 10. patře jsou na 31. 12. 2026 VYPRODÁNY (SOLD OUT) a Aria Club San Siro je v zimě uzavřen.",
-      "Metro M1-M5 + Garáže mimo ZTL + Soukromí řidiči NCC Mercedes třídy V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Originální fyzický pas nebo občanský průkaz je u vstupu povinný (fotky v telefonu ochranka neuznává).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR ceníková cena (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Kontrola u vstupu na Ultra-VIP Silvestr v Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) vyžaduje Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Dress code Smart Elegant, tmavé sako nebo večerní šaty podle podniku; sportovní tenisky, tepláky a roztrhané džíny znamenají odmítnutí i se zaplaceným QR kódem. Originální fyzický pas nebo občanský průkaz je u vstupu povinný (fotky v telefonu ochranka neuznává); hlídaná vnitřní šatna přebírá kabáty ihned po načtení QR kódu.",
-    "s5_p2": "Dodržení časového okna chrání ultra-VIP hosté, podnikatelé a soukromé skupiny se Super Privé lóžemi od 1.000 do 10.000 EUR, lahvemi Magnum a řidičem NCC před půlnočním náporem u Parco Sempione, Porta Nuova a CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Pokud se sektor vyprodá, náš nezávislý concierge Super Partes to férově oznámí a doporučí jen skutečně volné vhodné stoly.",
-    "s6_p1": "Každá večeře, klubový vstup i VIP stůl v tomto průvodci (Ultra-VIP a High-End Silvestr Milán 2027) se rezervuje výhradně online platební kartou na nightlifemilan.com nebo přes oficiální karetní odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s přehledně uvedenými Služba Concierge a transakční poplatky (20%) před platbou (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) a okamžitým potvrzením.",
-    "s6_p2": "Cesta do Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) a Pineta Console, MIB Affari & Super G Cortina je snadná přes Metro M1-M5 + Garáže mimo ZTL + Soukromí řidiči NCC Mercedes třídy V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Využijte licencované bílé taxi, soukromého řidiče NCC Mercedes třídy V nebo noční metro ATM M1-M5 a autobusy NM1-NM4 mimo kamerové zóny ZTL. Při příletu na Malpensu MXP, Linate M4 nebo Bergamo BGY objednejte soukromého řidiče přes WhatsApp +39 351 912 7047.",
-    "faq1_q": "Jak fungují ceny a online rezervace kartou (20%) pro Ultra-VIP Silvestr?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 hosté) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Každá večeře, klubový vstup i VIP stůl v tomto průvodci (Ultra-VIP a High-End Silvestr Milán 2027) se rezervuje výhradně online platební kartou na nightlifemilan.com nebo přes oficiální karetní odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s přehledně uvedenými Služba Concierge a transakční poplatky (20%) před platbou (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) a okamžitým potvrzením.",
-    "faq2_q": "Které otevřené podniky v Miláně jsou nejlepší pro Ultra-VIP Silvestr dne 31. prosince 2026?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR ceníková cena, Gran Gala (2 hosté) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Oficiální stav k 17. prosinci 2026: TOM. The Ordinary Market a Radio Rooftop v 10. patře jsou na 31. 12. 2026 VYPRODÁNY (SOLD OUT) a Aria Club San Siro je v zimě uzavřen.",
-    "faq3_q": "Jaký dress code, doklad totožnosti a doprava platí v Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Originální fyzický pas nebo občanský průkaz je u vstupu povinný (fotky v telefonu ochranka neuznává). Metro M1-M5 + Garáže mimo ZTL + Soukromí řidiči NCC Mercedes třídy V · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Padnoucí oblek nebo večerní róba"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Společenský oděv nebo styl 20. let Velký Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tmavý oblek nebo elegantní večerní šaty"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Upravená večerní elegance (červeno-černé prvky, 18-29 let)"
+      ]
+    ]
   },
   "da": {
-    "title": "Ultra-VIP & High-End Nytår Milano 2027: Super Privé til 10k",
-    "disp": "Ultra-VIP Nytår 2027",
-    "exc": "Ultra-VIP Nytår 2027 i Milano (Nytår 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Kortbooking online (20%) på nightlifemilan.com.",
-    "primaryAnc": "officiel Super Privé bordallokering: Philipp's op til 10.000 EUR, Just Me 5.000 EUR & Voya 20F",
-    "h2_s1": "Ultra-VIP & High-End Nytår Milano 2027: Officielle Priser, Reel Kapacitet & Direkte Kortbooking",
-    "h3_s1_intro": "Hvorfor ultra-VIP værter, iværksættere og private følger med Super Privé-borde fra 1.000 til 10.000 EUR, magnumflasker og NCC-chauffør sikrer sig Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F før december-udsolgt",
-    "lead_pre": "Planlægning af Ultra-VIP & High-End Nytår Milano 2027 med fast bord, verificerede priser og tryg adgang starter på",
-    "lead_post": "hvor Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) og Pineta Console, MIB Affari & Super G Cortina bekræftes udelukkende med betalingskort online på nightlifemilan.com eller via officielt kortlink på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gæster) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Hver bestilling udløser straks personlig QR-kode og bordplacering via concierge.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Nytår 2027): Philipp's / Phillip's The Plein Hotel VIP Privé-bord Stage (1.000-10.000 EUR listepris -> 1.200-12.000 EUR online kortbetaling (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. etage i 85 meters højde (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Hos Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) forener indretningen gallamiddag og midnatsdansegulv under ét tag, så ultra-VIP værter, iværksættere og private følger med Super Privé-borde fra 1.000 til 10.000 EUR, magnumflasker og NCC-chauffør bliver indenfor i varmen mellem desserten og nedtællingen kl. 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gæster) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubentré kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serveret Gallamiddag 300 -> 360 EUR, Klubentré kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. etage i 85 meters højde (Viale Achille Papa 30, M5 Portello / CityLife: 6-retters skaldyrsmenu · Serveret Gallamiddag 300 -> 360 EUR, børn op til 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-service & transaktionsgebyr (20%)).",
-    "deep_p3": "Officiel status pr. 17. december 2026: TOM. The Ordinary Market og Radio Rooftop 10. etage er UDSOLGT (SOLD OUT) til 31/12/2026, mens Aria Club San Siro holder vinterlukket. Gæster der sammenligner Ultra-VIP & High-End Nytår Milano 2027 fokuserer kun på reelt åbne adresser: Philipp's / Phillip's Stage (1.000-10.000 EUR listepris, Gran Gala (2 gæster) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Alle onlinebeløb inkluderer Concierge-service & transaktionsgebyr (20%) på forhånd.",
-    "h3_s1_t1": "Officiel Pris- og Pakkeoversigt: Ultra-VIP Nytår 2027",
-    "thT1Formula": "Bekræftet 31/12 Pakke & Tider",
+    "title": "Eksklusiv VIP Nytårsaften 2027 Milano: Super Privé 10.000 €",
+    "disp": "Eksklusiv VIP 2027",
+    "exc": "Eksklusiv VIP Nytårsaften 2027 Milano: Super Privé 10.000 €: reel sammenligning, menuer, aldersgrupper, natmetro & direkte kortbetaling (20 %) på nightlifemilan.com.",
+    "primaryAnc": "officiel booking af Eksklusiv VIP 2027 på nightlifemilan.com",
+    "h2_s1": "Eksklusiv VIP Nytårsaften 2027 Milano: Super Privé 10.000 €: Reel Sammenligning, Ledige Pladser & Officiel Pristabel",
+    "h3_s1_intro": "Sådan vælger du rigtigt til Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) uden kø i vinterkulden",
+    "lead_pre": "Planlægning af 31. december med fokus på Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bygger på gennemprøvede fakta om køkken, akustik og det reelle publikum via",
+    "lead_post": "hvor Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) og Voya Rooftop Milano (85 m, Viale Achille Papa 30) samles side om side med udvalgte alternativer som Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Inden for Eksklusiv VIP 2027 forener rammerne i Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina gallamiddag og midnatsfest under ét opvarmet tag. Alle pladser bekræftes udelukkende ved sikker kortbetaling på nightlifemilan.com eller via officielt WhatsApp-betalingslink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 rentefrie rater via Klarna og Scalapay op til 2.500 EUR) med strakslevering af personlig QR-kupon.",
+    "deep_p2": "Opdateret status i Milano pr. 17. december 2026: Til nytårsaften er både TOM. The Ordinary Market og Radio Rooftop helt udsolgt, mens sommerarenaen Aria Club ved San Siro holder vinterlukket frem til foråret. Gæster, der søger Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), finder derimod bekræftede indendørs pladser i Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina med direkte overgang fra middag til dansegulv.",
+    "h3_s1_t1": "Officiel Pakke- & Pristabel for 31. December (Eksklusiv VIP 2027)",
+    "thT1Formula": "Bekræftet pakke & tider",
+    "h3_s1_t2": "Sådan læser du tabellen og booker i Den Officielle Kasse herunder",
+    "deep_p3": "Den eneste sammenligningstabel ovenfor samler for Eksklusiv VIP 2027 adresser, tider, officielle listepriser ved Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) og den samlede kortpris inklusive Concierge-service & Transaction Fees (20 %; 15 % kun på femdages alpepakken i Aprica). Et klik på Book direkte i den ønskede række ruller direkte ned til Den Officielle Kasse herunder uden skjulte gebyrer ved døren.",
+    "h2_s2": "Aftenens Forløb i Praksis: Køkken, Liveoptræden & Musik til kl. 05:00",
+    "h3_s2_1": "Eget køkken, fødevareallergier og vinservering ved bordet",
+    "s2_p1": "Når du vurderer Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), gør et fast eget køkken hos Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) og Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) hele forskellen frem for midlertidigt lejede lokaler. Forretter, varme italienske mellemretter, hovedret og håndlavet dessert serveres i roligt restauranttempo inden kl. 23:45. Særlige kosthensyn — vegetarisk, glutenfri ved cøliaki, laktosefri eller skaldyrsallergi — skrives blot i bemærkningsfeltet senest 29. december, så overtjeneren forbereder kuverten på forhånd. Ved Super Privé-borde fra 1.000 til 10.000 EUR omfatter servicen termokølere til Magnum- og Jeroboam-flasker, krystalglas, botaniske mixere, frisk frugt og forhåndskoordinering med chefsommelieren. På det gastronomiske og akustiske plan forener stederne udvalgt til Eksklusiv VIP 2027 som Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) og Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ægte milanesisk nytårstradition — håndlavet panettone ved bordet, varme lykkelinser efter kl. 01:00 samt Franciacorta eller champagne — med en afstemt lydstyrke under middagen, så samtalen glider ubesværet, inden dansegulvet åbner for fuld styrke.",
+    "h3_s2_2": "Fra liveunderholdning under middagen til midnatsskål under samme varme tag",
+    "s2_p2": "Den anden store fordel ved Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) eller Voya Rooftop Milano (85 m, Viale Achille Papa 30) til Eksklusiv VIP 2027 er, at I bliver under samme opvarmede tag hele natten. Hvor gæster på en almindelig restaurant uden dansegulv står på kolde fortove kl. 23:40 uden ledige taxaer, bygger liveoptræden her stemningen op mellem retterne, leder direkte ind i nedtællingen kl. 00:00 med glas i hånden og fortsætter med DJ-sæt frem til kl. 05:00 uden ny garderobekø.",
+    "h3_s2_3": "Fem praktiske råd til en rolig middag og overgang til midnat",
+    "s2_bullets": [
+      "Ankom til gallamiddagen mellem kl. 19:45 og 20:30 hos Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), så garderoben klares hurtigt og forretten serveres varm.",
+      "Skriv fødevareallergier, vegetarmenu eller fælles gruppenavn direkte i bemærkningsfeltet ved kortbetaling eller på WhatsApp +39 351 912 7047.",
+      "Har I adgang til midnatsskål kl. 23:15 eller klubbillet fra kl. 23:30 hos Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) eller Voya Rooftop Milano (85 m, Viale Achille Papa 30), så kom mindst tyve minutter før midnat.",
+      "Hav jeres personlige QR-kode klar på telefonen sammen med fysisk originalt pas eller kørekort.",
+      "Betaler venner med hver sit kort, men ønsker at sidde ved samme middagsbord, skriver I blot samme gruppenavn i noten."
+    ],
+    "h2_s3": "Publikums Faktiske Alder, Salplan & Forskel på Middag og VIP-Loge",
+    "h3_s3_1": "Hvem kommer faktisk i hver sal: aldersgrupper og stemning",
+    "s3_p1": "En klassisk fejl nytårsaften er at booke ud fra en plakat uden at kende alderen ved nabobordene. Inden for Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) håndhæves aldersprofilen (30-55) omkring Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) konsekvent i døren: Pineta på Via Messina 38 lukker kun 18–29-årige ind til en ung og energisk stemning, Just Me under Torre Branca og Philipp’s ved Porta Nuova samler et velklædt publikum på 28–48 år, 20. etage på Voya Rooftop tiltrækker par, internationale rejsende og universitetsgrupper, mens Carlsberg ØL passer perfekt til børnefamilier.",
+    "h3_s3_2": "Sådan fungerer VIP-borde efter midnat og 100 % flaskekredit",
+    "s3_p2": "Grupper, der ønsker fast privat base til daggry hos Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) eller Voya Rooftop Milano (85 m, Viale Achille Papa 30), vælger en kombipakke med middag plus loge eller et eget VIP-bord fra kl. 23:30. Mens visse rene middagsborde omkring kl. 23:45 omlægges for at åbne hoveddansegulvet, forbliver et reserveret VIP-bord jeres frem til kl. 05:00 og omsætter 100 % af minimumsbeløbet til champagne og spiritus fra det officielle kort med egen tjener og fortrinsadgang. Til gæster i sceneloger på 3.000, 5.000 og 10.000 EUR sørger vi for personlig VIP-modtagelse ved kantstenen, hævet podie adskilt fra hovedgulvet, dedikeret sikkerhedsvagt tæt på logen og udvalgte årgange bekræftet senest 29. december.",
+    "h3_s3_3": "Valg af den rette bordzone på salplanen",
+    "s3_bullets": [
+      "Serveret gallamiddagsbord: ideelt for par og mindre grupper med fokus på gastronomi kl. 20:00–23:45 og fri dans bagefter.",
+      "Kombipakke middag + VIP-loge hele natten: bevarer jeres private siddepladser fra forret til kl. fem om morgenen.",
+      "Loge ved dansegulvet eller panoramabalkon: god balance mellem musik, egne sofaer og flaskeservice.",
+      "Super Privé ved scene eller DJ-pult: hævet udsyn, afstand fra trængsel og højeste serviceprioritet.",
+      "Individuel Single Pass-plads ved delt bord: skabt til solorejsende, par eller trioer, der vil sidde med jævnaldrende i samme aldersgruppe."
+    ],
+    "h2_s4": "Sådan Vælger I efter Jeres Gruppe & Andre Helligdage i Milano",
+    "h3_s4_1": "Par, blandede vennegrupper, solorejsende eller familier med børn",
+    "s4_p1": "Forskellige selskaber oplever Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) med forskellige ønsker. Et par, der sætter pris på rolig samtale under maden, vælger udsigten eller de historiske sale hos Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); en vennegruppe på otte til tolv personer med blandet musiksmag trives bedre i rummelige lokaler eller to adskilte sale som Voya Rooftop Milano (85 m, Viale Achille Papa 30) og Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), mens solorejsende og duoer undgår prisen for en hel tipersoners loge via individuelle pladser efter alder.",
+    "h3_s4_2": "Mere end 31. december: Jul den 25. december, 13. januar og vinteraftener",
+    "s4_p2": "Tilbringer I flere helligdage i Milano omkring Eksklusiv VIP 2027 og Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), dækker det bekræftede program hele ugen: torsdag den 25. december 2026 serverer 20. etage på Voya Rooftop officiel julemenu i 85 meters højde over CityLife, Just Me holder åbent syv aftener om ugen under Torre Branca, og onsdag den 13. januar 2027 fejres det officielle Ortodokse Nytår.",
+    "h3_s4_3": "Hurtig tjekliste til beslutning på to minutter",
+    "s4_bullets": [
+      "Ønsker I 360-graders udsigt på 20. etage (85 meter) og seksretters fiskemenu: vælg Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Søger I liveoptræden under middagen efterfulgt af topklub til daggry: sammenlign Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) og Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Hele gruppen er mellem 18 og 29 år og ønsker fri vin til middagen plus to musiksale: book Pineta på Via Messina 38.",
+      "Rejser I med børn under 12 år og ønsker rolig siddende middag i centrum: vælg Carlsberg ØL ved Porta Nuova eller børnemenuen på Voya.",
+      "I tvivl mellem to sale: send antal gæster og gennemsnitsalder på WhatsApp +39 351 912 7047 for uvildig rådgivning."
+    ],
+    "h2_s5": "Påklædning for Mænd og Kvinder, Fysisk ID & Udsolgte Klubber",
+    "h3_s5_1": "Hvad du bør tage på (og undgå) for en glat entré nytårsaften",
+    "s5_p1": "Nytårsaften beskytter velklædt aftenstil ved indgangen til Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) og Voya Rooftop Milano (85 m, Viale Achille Papa 30) rammen for alle gæster i salen. For mænd er mørkt jakkesæt eller blazer med skjorte og pæne sko den sikre linje; træningstøj, hættetrøjer, kasketter, sportstasker og løbesko afvises. For kvinder fungerer aftenkjoler, fløjls- eller silkesæt samt behagelige hæle eller elegante støvletter glimrende med bemandet indendørs garderobe.",
+    "h3_s5_2": "Krav om fysisk originalt pas eller ID-kort ved sikkerhedstjekket",
+    "s5_p2": "Efter italienske sikkerhedsregler skal vagterne ved indgangen til Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) og sale med aldersgrænsen 30-55 kontrollere et gyldigt fysisk originaldokument (pas, nationalt ID-kort eller kørekort). Billeder af dokumentet på telefonen godkendes ikke i døren.",
+    "s5_bullets": [
+      "Medbring altid fysisk originalt pas, ID-kort eller kørekort — et foto på telefonen afvises.",
+      "Gå samlet til reservationskøen med QR-koden åben på høj skærmlys.",
+      "Drik moderat inden ankomst: italiensk lov pålægger ledelsen at afvise synligt berusede personer trods gyldig billet.",
+      "Aflever vinterfrakker i den bemandede indendørs garderobe straks efter ankomst."
+    ],
+    "h3_s5_3": "Åbenhed om allerede udsolgte og vinterlukkede steder i Milano",
+    "s5_p3": "For at spare jer tid på forældede opslag omkring Eksklusiv VIP 2027 oplyser vi åbent, at både TOM. The Ordinary Market og Radio Rooftop er udsolgt den 31. december 2026, mens sommerhaven Aria Club ved San Siro holder vinterlukket. Booking af Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) eller sammenlignede steder i Den Officielle Kasse i denne guide sikrer bekræftet adgang.",
+    "h2_s6": "Natmetro, Taxaer, Privatchauffør NCC & Trinvis Kortbooking",
+    "h3_s6_1": "Sådan fungerer øjeblikkelig kortbetaling og hvad totalbeløbet dækker",
+    "s6_p1": "På nightlifemilan.com bruges hverken kontante depositummer på gaden eller usikre papirlister: jeres plads til Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) låses øjeblikkeligt online med betalingskort, Apple Pay, Google Pay eller i 3 rentefrie rater via Klarna og Scalapay (op til 2.500 EUR). Det viste totalbeløb før betaling inkluderer åbent stedets officielle pris samt Concierge-service og Transaction Fees (20 %; 15 % kun på femdagespakken i Aprica) uden ekstragebyrer i døren.",
+    "s6_steps": [
+      "Vælg stedet (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) eller et sammenlignet alternativ) og ønsket pakke i Den Officielle Kasse på denne side.",
+      "Angiv præcist antal gæster og tilføj eventuelle allergier eller fælles bordnavn i kommentarfeltet.",
+      "Gennemfør sikker kortbetaling (eller 3 rater via Klarna / Scalapay) i din foretrukne valuta.",
+      "Modtag straks din personlige QR-bekræftelse pr. e-mail med direkte WhatsApp-hjælp (+39 351 912 7047) helt frem til døren."
+    ],
+    "h3_s6_2": "Transport i Milano nytårsnat: ATM-natmetro, taxaholdepladser & NCC-vogne",
+    "s6_p2": "Mellem kl. 23:00 og 03:30 er efterspørgslen på taxaer i Milanos centrum meget høj, så adresser tæt på metrostationer (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) ved Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) giver en stor praktisk fordel. Byens ATM-netværk forlænger natdriften på linjerne M1, M2, M3, M4 (direkte fra Linate Lufthavn til San Babila) og M5 (til CityLife Portello, Cenisio, Monumentale, Domodossola og Garibaldi), suppleret af natbusser til morgenen 1. januar. For de øverste loger ved scene og DJ-pult registrerer vi nummerpladen på jeres NCC-vogn direkte hos VIP-dørchefen på Via Daniele Manin 21, Viale Luigi Camoens 2 og Viale Achille Papa 30 uden ventetid.",
+    "s6_bullets": [
+      "Vigtigste metrostationer til denne guide: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — få minutters gang fra indgangen.",
+      "Bruger I privatchauffør eller NCC-vogn til hjemturen kl. 03:30–05:00, så aftal tidspunkt og gadehjørne allerede om eftermiddagen.",
+      "Kommer I i egen bil, findes døgnåbne P-kældre ved Porta Nuova, Cadorna/Sempione og CityLife Portello.",
+      "Ved navneændringer eller spørgsmål svarer vi dagligt på WhatsApp +39 351 912 7047 og concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktisk Oversigt: Adresser, Metrostationer, Ankomsttider & Påklædning",
+    "logisticsHeaders": [
+      "Sted",
+      "Adresse & metrostation",
+      "Anbefalet ankomst",
+      "Påklædning"
+    ],
+    "s6_p3": "Del oversigtstabellen ovenfor i jeres gruppechat, så alle har præcis gadeadresse, nærmeste metrostation og anbefalet mødetid for Eksklusiv VIP 2027 ved Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21). Vores team træffes på de officielle kontakter herunder. Inden I forlader hotellet mod Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), bør I sikre jer, at alle i selskabet har gemt den præcise adresse på telefonen, har strøm nok til QR-scanning og bærer elegante men behagelige sko til både middag og dans i Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Hvad er den sikreste måde at booke Eksklusiv VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) på uden problemer i døren?",
+    "faq1_a": "Sammenlign Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) og Voya Rooftop Milano (85 m, Viale Achille Papa 30) i den officielle tabel i kapitel 1 og gennemfør bookingen direkte i Den Officielle Kasse på denne side for straks at modtage jeres personlige QR-kode.",
+    "faq2_q": "Skal gæster til gallamiddagen forlade stedet før midnat og stille sig i kø igen?",
+    "faq2_a": "Nej. Hos både Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) og Voya Rooftop Milano (85 m, Viale Achille Papa 30) bliver alle middags- og buffetgæster indenfor i varmen til midnatsskålen kl. 00:00 og hele festen frem til kl. 05:00.",
+    "faq3_q": "Kan køkkenet lave glutenfri, vegetarisk eller allergitilpasset menu den 31. december?",
+    "faq3_a": "Ja. Notér allergier eller kostønsker i bemærkningsfeltet ved betaling (eller på WhatsApp +39 351 912 7047) senest 29. december, så serverer køkkenet tilpassede retter samtidig med jeres bord.",
+    "faq4_q": "Kan man betale kontant i døren den 31. december i stedet for at booke online med kort?",
+    "faq4_a": "Nytårspladser bekræftes udelukkende online med kort (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 rater via Klarna / Scalapay op til 2.500 EUR); totalen inkluderer Concierge-service & Transaction Fees (20 %).",
+    "faq5_q": "Accepterer sikkerhedsvagterne et billede af mit pas på telefonen ved indgangen?",
+    "faq5_a": "Nej. Italienske regler kræver fremvisning af gyldigt fysisk originaldokument (pas, ID-kort eller kørekort), især hvor aldersgrænsen 18–29 år gælder.",
+    "faq6_q": "Hvordan kommer vi nemmest tilbage til hotellet efter kl. 03:00 fra Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Brug de nærliggende metrostationer (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) under ATM’s forlængede natdrift, tag en taxa fra officiel holdeplads efter kl. 03:30 eller forudbestil en NCC-chauffør.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Serveret 5-retters gallamiddag med liveoptræden (20:30-05:00) · Adgang til midnatsskål kl. 23:15 & fest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Book direkte · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 gæster) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 gæster) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Serveret 5-retters gallamiddag med liveoptræden (19:30-05:30) · Klubadgang fra kl. 23:30 inkl. drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Book direkte · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. etage i 85 meters højde · 6-retters skaldyrsmenu + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisk 6-retters fiskemiddag på 20. etage (85 m) · Børnemenu (0-11 år)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Book direkte · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé-bord (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Serveret middag med fri vin under middagen og kabaretshow · Stående royal buffet med drink og midnatsskål",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Book direkte · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé-bord)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Serveret 5-retters gallamiddag med liveoptræden · Super Privé-bord ved scene og DJ-pult (100 % champagnekredit)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Book direkte · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Vælg Rigtig Pakke efter Gruppeprofil og Ankomsttid (Ultra-VIP Nytår 2027)",
     "thT2": [
-      "Gæsteprofil & Prioritet",
-      "Anbefalet Sted i Milano & Pakke",
-      "Listepris & Korttotal (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 gæster)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Menuer, Flaskekredit og Aftenens Tidsplan: Ultra-VIP Nytår 2027",
-    "h3_s2_1": "Gallaretter, Inkluderet Vin og Midnatschampagne hos Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "At kende præcis hvad billetten dækker 31. december 2026 adskiller Milanos topklubber fra midlertidige sale. Philipp's / Phillip's The Plein Hotel VIP Privé-bord Stage (1.000-10.000 EUR listepris -> 1.200-12.000 EUR online kortbetaling (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. etage i 85 meters højde (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-service & transaktionsgebyr (20%)). Hos Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F gælder: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gæster) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Onlinebetalingen viser Concierge-service & transaktionsgebyr (20%) før godkendelse med mulighed for 3 rater via Klarna eller Scalapay.",
-    "h3_s2_2": "Aftenens Rytme fra Middagsankomst kl. 20:00 til kl. 05:00",
-    "s2_p2": "Ankomsttidspunktet afgør komforten for ultra-VIP værter, iværksættere og private følger med Super Privé-borde fra 1.000 til 10.000 EUR, magnumflasker og NCC-chauffør. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Middagsgæster tjekker ind kl. 19:45-20:30 med hurtig garderobe, mens klub- og VIP-gæster ankommer kl. 23:15-23:45 for at skåle indenfor.",
-    "h3_s2_3": "Praktiske Fokuspunkter (Ultra-VIP Nytår 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gæster) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-service & transaktionsgebyr (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé-bord Stage (1.000-10.000 EUR listepris -> 1.200-12.000 EUR online kortbetaling (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. etage i 85 meters højde (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-service & transaktionsgebyr (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Concierge-service & transaktionsgebyr (20%)."
-    ],
-    "h2_s3": "Stemning, Gæsteprofil og Helårskvalitet: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Hvorfor et Team i Drift 52 Uger om Året Sikrer en Fejlfri Nytårsaften",
-    "s3_p1": "Steder med eget køkken, lyd og VIP-service hele året leverer 31. december 2026 på et helt andet niveau. 20:30 Voya Rooftop 20. etage i 85 meters højde (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 gæster) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustik, lysdesign og sikkerhed hos Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F følger Milanos højeste standard.",
-    "h3_s3_2": "Bordplacering, Aldersbalance og Lydkomfort for ultra-VIP værter, iværksættere og private følger med Super Privé-borde fra 1.000 til 10.000 EUR, magnumflasker og NCC-chauffør",
-    "s3_p2": "Det rette publikum tæller lige så meget som menuen. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listepris (20%)). Med hævede Super Privé-loger, mezzanin og panoramaborde sikrer Philipp's 10k, Just Me 5k & Voya 20F og Pineta Console, MIB Affari & Super G Cortina god samtale under middagen og fuld klubenergi efter midnat.",
-    "h3_s3_3": "VIP-Bord- og Magnumstrategi (Ultra-VIP Nytår 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. etage i 85 meters højde (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 gæster) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listepris (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Direkte Sammenligning i Milano: Philipp's 10k, Just Me 5k & Voya 20F vs. Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Skyline i 85 Meters Højde, Couture Dinner Show eller Ikonisk Parkklub",
-    "s4_p1": "Ved at stille Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F over for Pineta Console, MIB Affari & Super G Cortina ser enhver gruppe hurtigt, hvilket sted der matcher musik, dresscode og budget. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gæster) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubentré kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serveret Gallamiddag 300 -> 360 EUR, Klubentré kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Vennegrupper, Par, Familier og Internationale Rejsende",
-    "s4_p2": "Pristransparens og bordplan fuldender valget af Ultra-VIP & High-End Nytår Milano 2027. Voya Rooftop Milano · 20. etage i 85 meters højde (Viale Achille Papa 30, M5 Portello / CityLife: 6-retters skaldyrsmenu · Serveret Gallamiddag 300 -> 360 EUR, børn op til 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serveret Gallamiddag + fri vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klubentré kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR) (Console 800-1.500 EUR). Lad én bordkaptajn samle kortbetalingen eller koordinere på WhatsApp +39 351 912 7047, så hele selskabet sidder samlet.",
-    "h3_s4_3": "Hurtige Valgregler (Ultra-VIP Nytår 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR listepris, Gran Gala (2 gæster) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Officiel status pr. 17. december 2026: TOM. The Ordinary Market og Radio Rooftop 10. etage er UDSOLGT (SOLD OUT) til 31/12/2026, mens Aria Club San Siro holder vinterlukket.",
-      "Metro M1-M5 + P-huse uden for ZTL + Private NCC-chauffører i Mercedes V-Klasse · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Fysisk originalt pas eller ID-kort er obligatorisk i døren (billeder på telefonen accepteres ikke).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listepris (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Dørpolitikken til Ultra-VIP Nytår 2027 hos Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) kræver Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Dresscode Smart Elegant, mørk blazer eller festkjole efter stedet; løbesko, træningstøj og hullede jeans afvises selv med betalt QR-billet. Fysisk originalt pas eller ID-kort er obligatorisk i døren (billeder på telefonen accepteres ikke); bemandet indendørs garderobe modtager overtøj straks efter QR-scanning.",
-    "s5_p2": "Overholdelse af ankomstvinduet skåner ultra-VIP værter, iværksættere og private følger med Super Privé-borde fra 1.000 til 10.000 EUR, magnumflasker og NCC-chauffør for trængsel ved midnat omkring Parco Sempione, Porta Nuova og CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Er en kategori udsolgt, oplyser vores uvildige Super Partes concierge det ærligt og foreslår kun reelt åbne, passende borde.",
-    "s6_p1": "Enhver middag, klubbillet og VIP-reservation i denne guide (Ultra-VIP & High-End Nytår Milano 2027) bookes udelukkende med betalingskort online på nightlifemilan.com eller via officielt kortlink på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-service & transaktionsgebyr (20%) vist tydeligt før betaling (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) og øjeblikkelig digital kvittering.",
-    "s6_p2": "Transport til Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) og Pineta Console, MIB Affari & Super G Cortina er nem via Metro M1-M5 + P-huse uden for ZTL + Private NCC-chauffører i Mercedes V-Klasse · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Kør med autoriserede hvide taxaer, privat NCC-chauffør i Mercedes V-Klasse eller ATM natmetro M1-M5 og natbusser NM1-NM4 uden om ZTL-kameraer. Ved ankomst til Malpensa MXP, Linate M4 eller Bergamo BGY kan privatchauffør aftales på WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hvordan fungerer priser og online kortbooking (20%) for Ultra-VIP Nytår 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 gæster) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Enhver middag, klubbillet og VIP-reservation i denne guide (Ultra-VIP & High-End Nytår Milano 2027) bookes udelukkende med betalingskort online på nightlifemilan.com eller via officielt kortlink på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-service & transaktionsgebyr (20%) vist tydeligt før betaling (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) og øjeblikkelig digital kvittering.",
-    "faq2_q": "Hvilke åbne steder i Milano passer bedst til Ultra-VIP Nytår 2027 den 31. december 2026?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR listepris, Gran Gala (2 gæster) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Officiel status pr. 17. december 2026: TOM. The Ordinary Market og Radio Rooftop 10. etage er UDSOLGT (SOLD OUT) til 31/12/2026, mens Aria Club San Siro holder vinterlukket.",
-    "faq3_q": "Hvilken dresscode, ID-regel og transport gælder hos Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Fysisk originalt pas eller ID-kort er obligatorisk i døren (billeder på telefonen accepteres ikke). Metro M1-M5 + P-huse uden for ZTL + Private NCC-chauffører i Mercedes V-Klasse · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skræddersyet jakkesæt eller aftenkjole"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Festtøj eller 1920’er-elegance Den Store Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Mørkt jakkesæt eller elegant aftentøj"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Velklædt aftenstil (røde og sorte detaljer, 18-29 år)"
+      ]
+    ]
   },
   "et": {
-    "title": "Ultra-VIP ja Luksuslik Aastavahetus Milano 2027: kuni 10.000",
-    "disp": "Ultra-VIP Milano 2027",
-    "exc": "Ultra-VIP Milano 2027 Milanos (Aastavahetus 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Kaardibroneering (20%) lehel nightlifemilan.com.",
-    "primaryAnc": "ametlik Super Privé laudade broneering: Philipp's 10.000 EUR, Just Me 5.000 EUR ja Voya 20F",
-    "h2_s1": "Ultra-VIP ja Luksuslik Aastavahetus Milano 2027: Ametlikud hinnad, tegelik saadavus ja otsebroneering kaardiga",
-    "h3_s1_intro": "Miks ultra-VIP võõrustajad, ettevõtjad ja privaatseltskonnad Super Privé loožidega 1.000 kuni 10.000 EUR, magnumite ja NCC autojuhiga broneerivad koha Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F enne detsembri lõpu väljamüüki",
-    "lead_pre": "Kindla lauakoha, kontrollitud hindade ja sujuva sissepääsuga Ultra-VIP ja Luksuslik Aastavahetus Milano 2027 planeerimine algab lehelt",
-    "lead_post": "kus Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ja Pineta Console, MIB Affari & Super G Cortina kinnitatakse ainult pangakaardiga veebis lehel nightlifemilan.com või WhatsAppi +39 351 912 7047 ametliku kaardilingi kaudu (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 külalist) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Iga tellimus loob kohe nimelise QR-koodi ja concierge'i lauapaigutuse.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Aastavahetus 2027): Philipp's / Phillip's The Plein Hotel VIP Privé laud Stage (1.000-10.000 EUR hinnakirjahind -> 1.200-12.000 EUR veebipõhine kaardimakse (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. korrus 85 meetri kõrgusel (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Kohas Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ühendab ruumilahendus piduliku õhtusöögi ja südaöise tantsupõranda ühe katuse all, nii et ultra-VIP võõrustajad, ettevõtjad ja privaatseltskonnad Super Privé loožidega 1.000 kuni 10.000 EUR, magnumite ja NCC autojuhiga püsivad magustoidu ja kella 00:00 loenduse vahel soojas siseruumis. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 külalist) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubipääse 23:30 70 -> 84 EUR, VIP Privé laud Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Lauas serveeritud galaõhtusöök 300 -> 360 EUR, Klubipääse 23:30 80 -> 96 EUR, VIP Privé laud 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. korrus 85 meetri kõrgusel (Viale Achille Papa 30, M5 Portello / CityLife: 6-käiguline mereannimenüü · Lauas serveeritud galaõhtusöök 300 -> 360 EUR, lapsed kuni 11 a 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-teenus ja tehingutasu (20%)).",
-    "deep_p3": "Ametlik seis 17. detsembril 2026: TOM. The Ordinary Market ja 10. korruse Radio Rooftop on 31.12.2026 VÄLJA MÜÜDUD (SOLD OUT) ning Aria Club San Siro on talvel suletud. Ultra-VIP ja Luksuslik Aastavahetus Milano 2027 võrdlejad keskenduvad vaid päriselt avatud kohtadele: Philipp's / Phillip's Stage (1.000-10.000 EUR hinnakirjahind, Gran Gala (2 külalist) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Kõik veebihinnad sisaldavad läbipaistvalt Concierge-teenus ja tehingutasu (20%).",
-    "h3_s1_t1": "Ametlik hinna- ja paketitabel: Ultra-VIP Milano 2027",
-    "thT1Formula": "Kinnitatud 31.12 pakett ja ajad",
+    "title": "Eksklusiivne VIP Aastavahetus 2027 Milano: Super Privé 10.000 €",
+    "disp": "Eksklusiivne VIP 2027",
+    "exc": "Eksklusiivne VIP Aastavahetus 2027 Milano: Super Privé 10.000 €: aus võrdlus, menüüd, vanuserühmad, öömetroo ja otsene kaardimakse (20%) lehel nightlifemilan.com.",
+    "primaryAnc": "ametlik Eksklusiivne VIP 2027 broneering lehel nightlifemilan.com",
+    "h2_s1": "Eksklusiivne VIP Aastavahetus 2027 Milano: Super Privé 10.000 €: Aus Võrdlus, Vabad Kohad ja Ametlik Hinnatabel",
+    "h3_s1_intro": "Kuidas teha kindel valik teemal Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ilma külmas järjekorras seismata",
+    "lead_pre": "31. detsembri õhtu planeerimine fookusega Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) algab kontrollitud faktidest köögi, akustika ja tegeliku publiku kohta läbi",
+    "lead_post": "kus on reaalajas koos Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) ning hoolikalt valitud alternatiivid nagu Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Teema Eksklusiivne VIP 2027 raames ühendavad Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina saalid piduliku õhtusöögi ja südaöise peo ühe köetud katuse all. Kõik kohad kinnitatakse üksnes turvalise kaardimaksega lehel nightlifemilan.com või ametliku WhatsAppi makselingiga +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay või 3 intressivaba osamakset Klarna ja Scalapay kaudu kuni 2.500 EUR) koos kohese nimelise QR-koodiga.",
+    "deep_p2": "Milano seisuga 17. detsember 2026: vana-aastaõhtuks on nii TOM. The Ordinary Market kui ka Radio Rooftop täielikult välja müüdud, samas kui suvine vabaõhuklubi Aria Club San Siros on kogu talvehooaja kevadeni suletud. Külastajatele, kelle huviks on Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), on aga avatud kinnitatud sisekohad asukohtades Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina, kus õhtusöök läheb sujuvalt üle tantsupeoks.",
+    "h3_s1_t1": "Ametlik 31. Detsembri Pakettide ja Hindade Tabel (Eksklusiivne VIP 2027)",
+    "thT1Formula": "Kinnitatud pakett ja ajad",
+    "h3_s1_t2": "Kuidas tabelit lugeda ja broneerida allolevas Ametlikus Kassas",
+    "deep_p3": "Ülemine ainus võrdlustabel koondab teema Eksklusiivne VIP 2027 jaoks täpsed aadressid, kellaajad, Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ametlikud hinnad ja kaardimakse lõppsumma, mis sisaldab läbipaistvalt Concierge-teenust ja Transaction Fees (20%; 15% vaid viiepäevasel Aprica mägipaketil). Vajutades soovitud real Broneeri kohe liigute otse allolevasse Ametlikku Kassasse ilma varjatud lisatasudeta uksel.",
+    "h2_s2": "Kuidas Õhtu Tegelikult Kulgeb: Köök, Lavaprogramm ja Muusika kella 05:00-ni",
+    "h3_s2_1": "Kohapealne püsiköök, toiduallergiad ja veinivalik lauas",
+    "s2_p1": "Valides Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), annab kohapealne püsiköök asukohtades Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) kindla eelise ajutiste rendisaalide ees: eelroad, soojad Itaalia esimesed käigud, pearoog ja käsitöömagustoit serveeritakse rahulikus restoranirütmis enne kella 23:45. Erisoovid — taimetoit, gluteenivaba tsöliaakia menüü, laktoosivaba toit või mereanniallergia — märkige tellimuse kommentaari hiljemalt 29. detsembriks, et saaliülem valmistaks teie koha ette. Super Privé laudades vahemikus 1.000 kuni 10.000 EUR sisaldab teenindus termoküülerid Magnum- ja Jeroboam-pudelitele, kristallklaase, käsitöötoonikuid, värskeid puuvilju ja eelnevat kooskõlastust peasommeljeega. Gastronoomilisest ja akustilisest küljest ühendavad teema Eksklusiivne VIP 2027 jaoks valitud kohad nagu Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ehtsa Milano pühadetraditsiooni — käsitööna valminud panettone lauas, õnnetoovad soojad läätsed pärast kella ühte öösel ning Franciacorta või šampanja — tasakaalustatud helitugevusega õhtusöögi ajal, mis võimaldab rahulikult vestelda enne tantsupõranda avamist.",
+    "h3_s2_2": "Elavast esinemisest õhtusöögi ajal südaöise vahuveinini sama katuse all",
+    "s2_p2": "Teine suur eelis Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) või Voya Rooftop Milano (85 m, Viale Achille Papa 30) juures teemal Eksklusiivne VIP 2027 on kogu öö veetmine ühes soojas hoones. Kui tavalise restorani külalised seisavad kell 23:40 udusel tänaval vaba taksot otsides, siis siin kasvatab elav programm meeleolu käikude vahel, viib ühise südaöise loenduseni kell 00:00 klaas käes ja jätkub DJ-setiga kella 05:00-ni ilma uue garderoobijärjekorrata.",
+    "h3_s2_3": "Viis praktilist nõuannet sujuvaks õhtusöögiks ja aastavahetuseks",
+    "s2_bullets": [
+      "Saabuge pidulikule õhtusöögile ajavahemikus 19:45–20:30 kohta Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), et mantlid rahulikult ära anda ja esimene käik soojalt saada.",
+      "Lisage toiduallergiad, taimetoidumenüü või seltskonna ühine nimi otse makse märkustesse või kirjutage WhatsAppi +39 351 912 7047.",
+      "Kui teil on kella 23:15 tervitusjoogi või 23:30 klubipääse kohta Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) või Voya Rooftop Milano (85 m, Viale Achille Papa 30), tulge kohale vähemalt kakskümmend minutit enne südaööd.",
+      "Hoidke e-postiga saadud nimeline QR-kood telefonis valmis koos füüsilise originaalpassi või ID-kaardiga.",
+      "Kui sõbrad maksavad eraldi kaartidega, kuid soovivad õhtusöögil ühes lauas istuda, märkige kommentaari sama seltskonnanimi."
+    ],
+    "h2_s3": "Külastajate Tegelik Vanus, Saaliplaan ning Õhtusöögi ja VIP-Laua Erinevus",
+    "h3_s3_1": "Kes igas saalis tegelikult käivad: vanuserühmad ja õhkkond",
+    "s3_p1": "Levinud viga aastavahetusel on broneerida vaid plakati põhjal, teadmata naaberlaudade tegelikku vanust. Valdkonnas Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) hoitakse vanuseprofiili (30-55) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ümber uksel kindlalt paigas: Pineta aadressil Via Messina 38 lubab sisse ainult 18–29-aastaseid külalisi, Just Me Torre Branca all ja Philipp’s Porta Nuovas koondavad šikki 28–48-aastast publikut, Voya Rooftopi 20. korrus sobib paaridele, väliskülalistele ja ülikooliseltskondadele ning Carlsberg ØL võtab soojalt vastu lastega pered.",
+    "h3_s3_2": "Kuidas toimivad VIP-lauad pärast südaööd ja 100% pudelikrediit",
+    "s3_p2": "Seltskonnad, kes soovivad hoida oma privaatset diivaniala koiduni asukohtades Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) või Voya Rooftop Milano (85 m, Viale Achille Papa 30), valivad õhtusöögi ja privaatlaua ühispaketi või eraldi VIP-laua alates kella 23:30-st. Kui osa ainult õhtusöögilaudadest paigutatakse kella 23:45 paiku keskpõranda avamiseks ümber, jääb reserveeritud VIP-laud teile kella 05:00-ni ja muudab 100% miinimumsummast ametliku joogikaardi šampanjaks ja kangeteks jookideks koos oma kelneri ja eelisjärjekorras sissepääsuga. Lavaloožide külalistele hinnaklassis 3.000, 5.000 ja 10.000 EUR korraldame personaalse VIP-vastuvõtu tänavalt, tõstetud eraldatud platvormi, pühendatud turvatöötaja looži läheduses ja haruldaste aastakäikude valiku hiljemalt 29. detsembriks.",
+    "h3_s3_3": "Õige lauatsooni valimine saaliplaanil",
+    "s3_bullets": [
+      "Lauateenindusega piduliku õhtusöögi laud: ideaalne paaridele ja väiksematele gruppidele, kes hindavad head toitu kell 20:00–23:45 ja vaba tantsu pärast südaööd.",
+      "Ühispakett õhtusöök + VIP-laud kogu ööks: säilitab teie privaatse istumisala eelroast kuni kella viieni hommikul.",
+      "Tantsupõranda privaatlaud või panoraamrõdu: tasakaal muusikaenergia, mugavate diivanite ja pudeliteeninduse vahel.",
+      "Lava või DJ-puldi Super Privé: kõrgem vaade, eraldatus üldisest rahvavoolust ja kõrgeim teenindusprioriteet.",
+      "Single Passi üksikkoht jagatud lauas: mõeldud üksikreisijatele, paaridele või kolmikutele sama vanuserühma seltskonnaga liitumiseks."
+    ],
+    "h2_s4": "Kuidas Valida Oma Seltskonna Järgi ja Teised Pühadekuupäevad Milanos",
+    "h3_s4_1": "Paarid, segaseltskondadega sõpruskonnad, üksikreisijad või lastega pered",
+    "s4_p1": "Iga seltskond kogeb Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) erinevate ootustega. Rahulikku lauavestlust hindav paar eelistab linnavaadet või ajaloolisi saale kohas Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); kaheksa- kuni kaheteistkümneliikmeline erineva muusikamaitsega sõpruskond tunneb end paremini avaras saalis või kahe eraldi tantsupõrandaga kohas nagu Voya Rooftop Milano (85 m, Viale Achille Papa 30) ja Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), samas kui üksikreisijad ja paarid saavad valida üksikkoha vanuserühma järgi.",
+    "h3_s4_2": "Enam kui 31. detsember: jõulud 25. detsembril, 13. jaanuar ja talveõhtud",
+    "s4_p2": "Kui viibite Milanos teema Eksklusiivne VIP 2027 ja Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ajal mitu pühadeõhtut, katab kinnitatud kava kogu nädala: neljapäeval, 25. detsembril 2026 pakub Voya Rooftopi 20. korrus 85 meetri kõrgusel CityLife’i kohal ametlikku jõulumenüüd, Just Me on Torre Branca all avatud seitse õhtut nädalas ning kolmapäeval, 13. jaanuaril 2027 tähistatakse seal ametlikku Õigeusu Uusaastat.",
+    "h3_s4_3": "Kiire otsustamisspikker kahe minutiga",
+    "s4_bullets": [
+      "Soovite 360-kraadist vaadet 20. korrusel (85 meetrit) ja kuuekäigulist mereanniõhtusööki: valige Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Otsite elavat lavaprogrammi õhtusöögi ajal ja tippklubi koiduni: võrrelge kohti Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Kogu seltskond on 18–29-aastane ning soovite piiramatut lauaveini ja kahte muusikasaali: broneerige Pineta aadressil Via Messina 38.",
+      "Reisite alla 12-aastaste lastega ja otsite rahulikku istumisega õhtusööki kesklinnas: valige Carlsberg ØL Porta Nuovas või Voya lastemenüü.",
+      "Kahtlete veel kahe saali vahel: saatke inimeste arv ja keskmine vanus WhatsAppi +39 351 912 7047 erapooletuks nõuandeks."
+    ],
+    "h2_s5": "Meeste ja Naiste Riietus, Füüsiline Dokument ning Väljamüüdud Klubid",
+    "h3_s5_1": "Mida selga panna (ja mida vältida) sujuvaks sissepääsuks aastavahetusel",
+    "s5_p1": "31. detsembri õhtul hoiab hoolitsetud peoriie Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) uksel meeleolu kõigi saalis viibijate jaoks kõrgel. Meestele on kindel valik tume ülikond või pintsak triiksärgi ja puhaste kingadega; dressid, kapuutsiga pusad, nokamütsid, spordikotid ja jooksutossud saadetakse tagasi. Naistele sobivad suurepäraselt õhtukleidid, samet- või siidkostüümid ning mugavad kontsad või elegantsed poolsaapad, lisaks töötab valvega sisegarderoob.",
+    "h3_s5_2": "Kohustuslik füüsiline originaaldokument turvakontrollis",
+    "s5_p2": "Itaalia avaliku korra eeskirjade kohaselt peab turvatöötaja Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja vanusevahemiku 30-55 sissepääsul kontrollima kehtivat füüsilist originaaldokumenti (pass, ID-kaart või juhiluba). Telefoniekraanil olev dokumendifoto ei kehti.",
+    "s5_bullets": [
+      "Võtke alati kaasa füüsiline originaalpass, ID-kaart või juhiluba — foto telefonis ei kehti.",
+      "Tulge broneeringute ritta koos oma laudkonnaga, QR-kood avatud ja ekraani heledus maksimumil.",
+      "Tarbige alkoholi enne saabumist mõõdukalt: Itaalia seadus kohustab klubi keelduma silmnähtavalt joobes isikute sisselaskmisest.",
+      "Andke talvemantlid kohe pärast sisenemist valvega sisegarderoobi."
+    ],
+    "h3_s5_3": "Aus ülevaade juba väljamüüdud ja talvel suletud klubidest",
+    "s5_p3": "Et säästa teie aega aegunud kuulutuste otsimisest teemal Eksklusiivne VIP 2027, märgime ausalt, et 31. detsembriks 2026 on nii TOM. The Ordinary Market kui ka Radio Rooftop välja müüdud ning suveaed Aria Club San Siros on kogu talve suletud. Broneerimine Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) või võrreldud kohtade vahel selle juhendi Ametlikus Kassas tagab kindla sissepääsu.",
+    "h2_s6": "Öömetroo, Taksod, Privaatjuht NCC ja Kaardibroneeringu Sammud",
+    "h3_s6_1": "Kuidas toimib kohene kaardimakse ja mida kogusumma sisaldab",
+    "s6_p1": "Lehel nightlifemilan.com ei kasutata sularaha ettemakseid tänaval ega ebakindlaid pabernimekirju: teie koht valikule Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) kinnitatakse kohe veebis pangakaardi, Apple Pay, Google Pay või 3 intressivaba osamaksega Klarna ja Scalapay kaudu (kuni 2.500 EUR). Enne makset kuvatav lõppsumma sisaldab läbipaistvalt koha ametlikku hinda ning Concierge-teenust ja Transaction Fees (20%; 15% ainult Aprica viiepäevasel alpipaketil) ilma lisatasudeta uksel.",
+    "s6_steps": [
+      "Valige selle lehe Ametlikus Kassas asukoht (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) või võrreldud alternatiiv) ja soovitud pakett.",
+      "Sisestage täpne külaliste arv ja lisage märkustesse võimalikud allergiad või laua ühine nimi.",
+      "Viige lõpule turvaline kaardimakse (või 3 osamakset Klarna / Scalapay kaudu) oma eelistatud valuutas.",
+      "Saate kohe e-postiga nimelise QR-kinnituse koos otsese WhatsAppi toega (+39 351 912 7047) kuni sisenemiseni."
+    ],
+    "h3_s6_2": "Liikumine Milanos aastavahetuse ööl: ATM-öömetroo, taksod ja NCC-väikebussid",
+    "s6_p2": "Kella 23:00 ja 03:30 vahel on nõudlus taksode järele Milano kesklinnas väga suur, mistõttu metroopeatuste (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) lähedus Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) juures annab suure praktilise eelise. Linnatranspordivõrk ATM pikendab aastavahetuse ööl liinide M1, M2, M3, M4 (otse Linate lennujaamast San Babilasse) ja M5 (CityLife Portello, Cenisio, Monumentale, Domodossola ja Garibaldi) tööaega koos ööbussidega kuni 1. jaanuari hommikuni. Kõrgeimate lava- ja DJ-puldi laudade puhul registreerime teie NCC-sõiduki numbri otse VIP-sissepääsu juhataja juures aadressidel Via Daniele Manin 21, Viale Luigi Camoens 2 ja Viale Achille Papa 30 nullootamisega saabumiseks.",
+    "s6_bullets": [
+      "Peamised metroopeatused selle juhendi jaoks: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — kõik mõneminutilise jalutuskäigu kaugusel uksest.",
+      "Kui tellite tagasisõiduks kella 03:30–05:00 vahel privaatjuhi või NCC-bussi, leppige kellaaeg ja tänavanurk kokku juba pärastlõunal.",
+      "Isikliku autoga tulijatele on ööpäev läbi avatud maa-alused parklad Porta Nuovas, Cadorna/Sempiones ja CityLife Portellos.",
+      "Nimemuudatuste või marsruudiküsimuste korral vastame iga päev WhatsAppis +39 351 912 7047 ja aadressil concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktiline Ülevaade: Aadressid, Metroopeatused, Saabumisajad ja Riietus",
+    "logisticsHeaders": [
+      "Asukoht",
+      "Aadress ja metroopeatus",
+      "Soovitatav saabumine",
+      "Riietus"
+    ],
+    "s6_p3": "Jagage ülemist logistikatabelit oma seltskonna vestluses, et kõigil oleks täpne tänavaaadress, lähim metrooväljapääs ja soovitatav saabumisaeg teemal Eksklusiivne VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) kohe käepärast. Meie tiim vastab allolevatel ametlikel kontaktidel. Enne hotellist lahkumist sihtkohta Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) veenduge, et kõigil seltskonna liikmetel on täpne aadress telefonis salvestatud, aku QR-koodi näitamiseks laetud ning jalas pidulikud, kuid mugavad jalatsid nii õhtusöögiks kui tantsuks Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina saalides.",
+    "faq1_q": "Mis on kõige kindlam viis broneerida Eksklusiivne VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ilma tõrgeteta uksel?",
+    "faq1_a": "Võrrelge kohti Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) esimese peatüki ametlikus tabelis ning vormistage broneering otse selle lehe Ametlikus Kassas, et saada kohe nimeline QR-kood.",
+    "faq2_q": "Kas piduliku õhtusöögi külalised peavad enne südaööd klubist lahkuma ja uuesti järjekorda võtma?",
+    "faq2_a": "Ei. Nii kohas Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) kui ka kohtades Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) jäävad kõik õhtusöögi- ja rootsi laua külalised köetud saali südaöiseks tervituseks kell 00:00 ja kogu peoks kella 05:00-ni.",
+    "faq3_q": "Kas köök valmistab 31. detsembril gluteenivaba, taimetoidu- või allergiamenüüd?",
+    "faq3_a": "Jah. Märkige allergiad või toitumissoovid makse kommentaari (või WhatsAppi +39 351 912 7047) hiljemalt 29. detsembriks ning köök serveerib kohandatud käigud koos teie lauaga.",
+    "faq4_q": "Kas 31. detsembril saab maksta sularahas uksel veebipõhise kaardibroneeringu asemel?",
+    "faq4_a": "Aastavahetuse kohad kinnitatakse üksnes online-kaardimaksega (Visa, Mastercard, Amex, Apple Pay, Google Pay või 3 osamakset Klarna / Scalapay kuni 2.500 EUR); kogusumma sisaldab Concierge-teenust ja Transaction Fees (20%).",
+    "faq5_q": "Kas turvakontroll aktsepteerib uksel telefonis olevat fotot passist või ID-kaardist?",
+    "faq5_a": "Ei. Itaalia eeskirjad nõuavad kehtiva füüsilise originaaldokumendi (pass, ID-kaart või juhiluba) esitamist, eriti 18–29-aastaste vanusepiiranguga saalides.",
+    "faq6_q": "Kuidas on pärast kella 03:00 kõige lihtsam kohast Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) hotelli naasta?",
+    "faq6_a": "Kasutage lähedalasuvaid metroopeatusi (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) ATM-i pikendatud öötundidel, võtke takso ametlikust peatusest pärast kella 03:30 või tellige ette litsentseeritud NCC-juht.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Lauateenindusega 5-käiguline pidulik õhtusöök koos lavashow’ga (20:30-05:00) · Südaöise tervituse pääse kell 23:15 ja pidu",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Broneeri kohe · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 külalist) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 külalist) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Lauateenindusega 5-käiguline pidulik õhtusöök koos lavashow’ga (19:30-05:30) · Klubipääse alates 23:30 koos joogiga",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Broneeri kohe · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. korrus 85 meetri kõrgusel · 6-käiguline mereannimenüü + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoraamne 6-käiguline mereanniõhtusöök 20. korrusel (85 m) · Lastemenüü (0-11 a)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Broneeri kohe · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé laud (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Õhtusöök piiramatu veiniga söögi ajal ja kabaree-etendus · Kuninglik rootsi laud joogi ja südaöise vahuveiniga",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Broneeri kohe · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé laud)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Lauateenindusega 5-käiguline pidulik õhtusöök koos lavashow’ga · Super Privé laud lava ja DJ-puldi kõrval (100% šampanjakrediit)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Broneeri kohe · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Sobiva paketi valik seltskonna ja saabumisaja järgi (Ultra-VIP Milano 2027)",
     "thT2": [
-      "Külaliste profiil ja eelistus",
-      "Soovitatud Milano koht ja pakett",
-      "Hinnakiri ja kaardisumma (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 külalist)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Menüüd, pudelikrediit ja õhtu ajakava: Ultra-VIP Milano 2027",
-    "h3_s2_1": "Galaõhtusöögi käigud, veinivalik ja südaöine šampanja kohas Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Täpne ülevaade sellest, mida pilet 31. detsember 2026 sisaldab, eristab Milano tippklubisid ajutistest saalidest. Philipp's / Phillip's The Plein Hotel VIP Privé laud Stage (1.000-10.000 EUR hinnakirjahind -> 1.200-12.000 EUR veebipõhine kaardimakse (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. korrus 85 meetri kõrgusel (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-teenus ja tehingutasu (20%)). Kohas Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F kehtivad: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 külalist) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Veebimakse näitab Concierge-teenus ja tehingutasu (20%) enne kinnitamist ning toetab Klarna ja Scalapay 3 osamakset.",
-    "h3_s2_2": "Õhtu rütm kella 20:00 vastuvõtust kuni 05:00 hommikul",
-    "s2_p2": "Saabumisaeg määrab kogu õhtu mugavuse sihtrühmale ultra-VIP võõrustajad, ettevõtjad ja privaatseltskonnad Super Privé loožidega 1.000 kuni 10.000 EUR, magnumite ja NCC autojuhiga. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Õhtusöögikülalised saabuvad 19:45-20:30 kiire garderoobiga, klubipiletite ja VIP-laudade külalised aga 23:15-23:45, et tõsta südaöine pokaal saalis sees.",
-    "h3_s2_3": "Olulised korralduslikud punktid (Ultra-VIP Milano 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 külalist) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-teenus ja tehingutasu (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé laud Stage (1.000-10.000 EUR hinnakirjahind -> 1.200-12.000 EUR veebipõhine kaardimakse (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. korrus 85 meetri kõrgusel (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-teenus ja tehingutasu (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Concierge-teenus ja tehingutasu (20%)."
-    ],
-    "h2_s3": "Õhkkond, publiku valik ja aastaringne tase: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Miks 52 nädalat aastas töötav meeskond tagab laitmatu aastavahetuse",
-    "s3_p1": "Aastaringselt oma köögi, heli ja VIP-teenindusega majad pakuvad 31. detsember 2026 kindlat tippkvaliteeti. 20:30 Voya Rooftop 20. korrus 85 meetri kõrgusel (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 külalist) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustika, valgusshow ja turvalisus kohas Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F vastavad Milano kõrgeimale standardile.",
-    "h3_s3_2": "Laudade paigutus, vanuseline tasakaal ja helimugavus (ultra-VIP võõrustajad, ettevõtjad ja privaatseltskonnad Super Privé loožidega 1.000 kuni 10.000 EUR, magnumite ja NCC autojuhiga)",
-    "s3_p2": "Õige seltskond on sama tähtis kui menüü. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR hinnakirjahind (20%)). Kõrgendatud Super Privé loožid, rõdud ja panoraamlauad tagavad kohtades Philipp's 10k, Just Me 5k & Voya 20F ja Pineta Console, MIB Affari & Super G Cortina mõnusa vestluse õhtusöögil ning võimsa peo pärast südaööd.",
-    "h3_s3_3": "VIP-laudade ja magnum-pudelite strateegia (Ultra-VIP Milano 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. korrus 85 meetri kõrgusel (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 külalist) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR hinnakirjahind (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Otsene võrdlus Milanos: Philipp's 10k, Just Me 5k & Voya 20F vs. Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panoraam 85 meetri kõrgusel, Couture Dinner Show või ikooniline pargiklubi",
-    "s4_p1": "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ja Pineta Console, MIB Affari & Super G Cortina kõrvutamine aitab mõne minutiga valida seltskonnale sobivaima muusika, riietuse ja eelarve. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 külalist) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubipääse 23:30 70 -> 84 EUR, VIP Privé laud Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Lauas serveeritud galaõhtusöök 300 -> 360 EUR, Klubipääse 23:30 80 -> 96 EUR, VIP Privé laud 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Sõpruskonnad, paarid, pered ja väliskülalised",
-    "s4_p2": "Selged hinnad ja saaliplaan viivad otsuse teemal Ultra-VIP ja Luksuslik Aastavahetus Milano 2027 lõpuni. Voya Rooftop Milano · 20. korrus 85 meetri kõrgusel (Viale Achille Papa 30, M5 Portello / CityLife: 6-käiguline mereannimenüü · Lauas serveeritud galaõhtusöök 300 -> 360 EUR, lapsed kuni 11 a 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Lauas serveeritud galaõhtusöök + piiramatu vein õhtusöögi ajal 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 saali Klubipääse 23:30 40 -> 48 EUR, VIP Privé laud 350-1.500 EUR) (Console 800-1.500 EUR). Soovitame ühel lauavanemal teha ühine kaardimakse või kooskõlastada paigutus WhatsAppis +39 351 912 7047.",
-    "h3_s4_3": "Kiired valikureeglid (Ultra-VIP Milano 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR hinnakirjahind, Gran Gala (2 külalist) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Ametlik seis 17. detsembril 2026: TOM. The Ordinary Market ja 10. korruse Radio Rooftop on 31.12.2026 VÄLJA MÜÜDUD (SOLD OUT) ning Aria Club San Siro on talvel suletud.",
-      "Metroo M1-M5 + Parklad väljaspool ZTL-i + Privaatsed NCC Mercedes V-klassi juhid · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Füüsiline originaalpass või ID-kaart on uksel kohustuslik (telefoniekraanil olevaid fotosid ei aktsepteerita).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR hinnakirjahind (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Sissepääsureeglid üritusele Ultra-VIP Milano 2027 kohas Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) nõuavad stiili Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Riietus Smart Elegant, tume pintsak või õhtukleit vastavalt majale; spordijalatsid, dressid ja lõhkised teksad toovad keeldumise ka makstud QR-piletiga. Füüsiline originaalpass või ID-kaart on uksel kohustuslik (telefoniekraanil olevaid fotosid ei aktsepteerita); valvega sisegarderoob võtab üleriided vastu kohe pärast QR-koodi skannimist.",
-    "s5_p2": "Kinnituses toodud saabumisaja järgimine säästab külalisi (ultra-VIP võõrustajad, ettevõtjad ja privaatseltskonnad Super Privé loožidega 1.000 kuni 10.000 EUR, magnumite ja NCC autojuhiga) südaöisest tunglemisest Parco Sempione, Porta Nuova ja CityLife'i ümbruses. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Kui mõni kategooria on läbi müüdud, ütleb meie sõltumatu Super Partes concierge seda ausalt ja pakub vaid päriselt vabu sobivaid laudu.",
-    "s6_p1": "Iga õhtusöök, klubipilet ja VIP-laud selles juhendis (Ultra-VIP ja Luksuslik Aastavahetus Milano 2027) broneeritakse ainult pangakaardiga veebis lehel nightlifemilan.com või WhatsAppi +39 351 912 7047 ametliku kaardilingi kaudu (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay), kuvades Concierge-teenus ja tehingutasu (20%) selgelt enne makset (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) koos kohese digitaalse kinnitusega.",
-    "s6_p2": "Ligipääs kohtadele Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ja Pineta Console, MIB Affari & Super G Cortina on mugav marsruudil Metroo M1-M5 + Parklad väljaspool ZTL-i + Privaatsed NCC Mercedes V-klassi juhid · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Kasutage ametlikke valgeid taksosid, privaatset NCC Mercedes V-klassi autojuhti või ATM öömetrood M1-M5 ja ööbusse NM1-NM4 väljaspool ZTL-kaameraid. Malpensa MXP, Linate M4 või Bergamo BGY lennujaamast saabudes tellige privaatjuht WhatsAppis +39 351 912 7047.",
-    "faq1_q": "Kuidas toimivad hinnad ja veebipõhine kaardibroneering (20%) valikule Ultra-VIP Milano 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 külalist) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Iga õhtusöök, klubipilet ja VIP-laud selles juhendis (Ultra-VIP ja Luksuslik Aastavahetus Milano 2027) broneeritakse ainult pangakaardiga veebis lehel nightlifemilan.com või WhatsAppi +39 351 912 7047 ametliku kaardilingi kaudu (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay), kuvades Concierge-teenus ja tehingutasu (20%) selgelt enne makset (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) koos kohese digitaalse kinnitusega.",
-    "faq2_q": "Millised avatud Milano kohad sobivad 31. detsember 2026 kõige paremini teemale Ultra-VIP Milano 2027?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR hinnakirjahind, Gran Gala (2 külalist) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Ametlik seis 17. detsembril 2026: TOM. The Ordinary Market ja 10. korruse Radio Rooftop on 31.12.2026 VÄLJA MÜÜDUD (SOLD OUT) ning Aria Club San Siro on talvel suletud.",
-    "faq3_q": "Milline riietus, dokument ja transport kehtivad kohas Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Füüsiline originaalpass või ID-kaart on uksel kohustuslik (telefoniekraanil olevaid fotosid ei aktsepteerita). Metroo M1-M5 + Parklad väljaspool ZTL-i + Privaatsed NCC Mercedes V-klassi juhid · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Rätsepaülikond või kõrgmoe õhtukleit"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Pidulik õhturiietus või 1920ndate Suur Gatsby stiil"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tume ülikond või elegantne õhturiietus"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Hoolitsetud õhtune elegants (punane-must, 18-29 a)"
+      ]
+    ]
   },
   "fi": {
-    "title": "Ultra-VIP & High-End Uusivuosi Milano 2027: Privé 10.000 EUR",
-    "disp": "Ultra-VIP Uusivuosi",
-    "exc": "Ultra-VIP Uusivuosi Milanossa (Uusivuosi 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Korttivaraus verkossa (20%) nightlifemilan.com.",
-    "primaryAnc": "virallinen Super Privé -pöytävaraus: Philipp's 10.000 EUR, Just Me 5.000 EUR ja Voya 20. krs",
-    "h2_s1": "Ultra-VIP & High-End Uusivuosi Milano 2027: Viralliset hinnat, todellinen saatavuus ja suora korttivaraus",
-    "h3_s1_intro": "Miksi ultra-VIP-seurueet ja yrittäjät, jotka vaativat 1.000-10.000 EUR Super Privé -pöydän, magnum-samppanjat ja NCC-kuljettajan varaavat kohteen Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ennen joulukuun lopun täyttymistä",
-    "lead_pre": "Kun suunnittelet iltaa (Ultra-VIP & High-End Uusivuosi Milano 2027) nimetyllä pöydällä, tarkistetuilla hinnoilla ja sujuvalla sisäänpääsyllä, aloita sivulta",
-    "lead_post": "jossa Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ja Pineta Console, MIB Affari & Super G Cortina vahvistetaan ainoastaan korttimaksulla verkossa osoitteessa nightlifemilan.com tai WhatsAppin +39 351 912 7047 virallisen maksulinkin kautta (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vierasta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Jokainen tilaus luo heti henkilökohtaisen QR-koodin ja concierge-pöytäohjauksen.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Uusivuosi 2027): Philipp's / Phillip's The Plein Hotel VIP Privé -pöytä Stage (1.000-10.000 EUR listahinta -> 1.200-12.000 EUR verkkokorttimaksu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kerros 85 metrin korkeudessa (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Kohteessa Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) salin arkkitehtuuri yhdistää juhlaillallisen ja keskiyön tanssilattian saman katon alle, joten ultra-VIP-seurueet ja yrittäjät, jotka vaativat 1.000-10.000 EUR Super Privé -pöydän, magnum-samppanjat ja NCC-kuljettajan pysyvät lämpimässä sisätilassa jälkiruoan ja klo 00:00 laskennan välillä. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 vierasta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubisisäänpääsy klo 23:30 70 -> 84 EUR, VIP Privé -pöytä Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Pöytiin tarjoiltu gaalaillallinen 300 -> 360 EUR, Klubisisäänpääsy klo 23:30 80 -> 96 EUR, VIP Privé -pöytä 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. kerros 85 metrin korkeudessa (Viale Achille Papa 30, M5 Portello / CityLife: 6 ruokalajin merimenu · Pöytiin tarjoiltu gaalaillallinen 300 -> 360 EUR, lapset 0-11 v 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-palvelu ja maksutapalisä (20%)).",
-    "deep_p3": "Virallinen tilanne 17.12.2026: TOM. The Ordinary Market ja 10. kerroksen Radio Rooftop ovat LOPPUUNMYYTY (SOLD OUT) 31.12.2026, ja Aria Club San Siro on talvikaudella suljettu. Kun vertailet vaihtoehtoja (Ultra-VIP & High-End Uusivuosi Milano 2027), keskity vain aidosti avoimiin kohteisiin: Philipp's / Phillip's Stage (1.000-10.000 EUR listahinta, Gran Gala (2 vierasta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Verkkomaksun loppusumma sisältää aina läpinäkyvästi erän Concierge-palvelu ja maksutapalisä (20%).",
-    "h3_s1_t1": "Virallinen hinta- ja pakettitaulukko: Ultra-VIP Uusivuosi",
-    "thT1Formula": "Vahvistettu 31.12. paketti ja ajat",
+    "title": "Ylellinen VIP Uusivuosi 2027 Milano: Super Privé 10.000 €",
+    "disp": "Ylellinen VIP 2027",
+    "exc": "Ylellinen VIP Uusivuosi 2027 Milano: Super Privé 10.000 €: aito vertailu, illallismenut, ikäryhmät, yömetro ja suora korttivaraus (20 %) sivustolla nightlifemilan.com.",
+    "primaryAnc": "virallinen Ylellinen VIP 2027 -varaus sivustolla nightlifemilan.com",
+    "h2_s1": "Ylellinen VIP Uusivuosi 2027 Milano: Super Privé 10.000 €: Aito Vertailu, Paikkatilanne ja Virallinen Hintataulukko",
+    "h3_s1_intro": "Miten valitset oikean kohteen teemassa Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ilman jonotusta pakkasessa",
+    "lead_pre": "Joulukuun 31. päivän suunnittelu aiheessa Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) alkaa tarkistetuista tiedoista keittiöstä, akustiikasta ja todellisesta asiakaskunnasta",
+    "lead_post": "joka kokoaa reaaliaikaisesti yhteen kohteet Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) sekä valikoidut vaihtoehdot kuten Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Kokonaisuudessa Ylellinen VIP 2027 tilat Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina yhdistävät juhlaillallisen ja keskiyön juhlat saman lämpimän katon alle. Kaikki paikat vahvistetaan yksinomaan turvallisella korttimaksulla sivustolla nightlifemilan.com tai virallisella WhatsApp-maksulinkillä +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay sekä 3 korotonta erää Klarnalla tai Scalapaylla 2.500 EUR asti) ja välitön nimikoitu QR-tosite toimitetaan sähköpostitse.",
+    "deep_p2": "Milanon tilannepäivitys 17. joulukuuta 2026: uudenvuodenaatoksi sekä TOM. The Ordinary Market että Radio Rooftop ovat täysin loppuunmyytyjä, ja kesäklubi Aria Club San Sirossa on suljettu koko talvikauden ajan kevääseen saakka. Aihetta Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) etsiville on sen sijaan tarjolla vahvistettuja lämpimiä sisäpaikkoja kohteissa Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina, joissa illallinen vaihtuu saumattomasti tanssilattiaksi.",
+    "h3_s1_t1": "Virallinen 31. Joulukuuta Paketti- ja Hintataulukko (Ylellinen VIP 2027)",
+    "thT1Formula": "Vahvistettu paketti ja aikataulu",
+    "h3_s1_t2": "Näin luet taulukkoa ja varaat suoraan alapuolella olevasta Virallisesta Kassasta",
+    "deep_p3": "Yllä oleva ainoa vertailutaulukko kokoaa teemalle Ylellinen VIP 2027 katuosoitteet, aikataulut, Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) viralliset listahinnat sekä korttimaksun loppusumman, joka sisältää avoimesti Concierge-palvelun ja Transaction Fees (20 %; 15 % vain Aprican viiden päivän alppipaketissa). Napsauttamalla Varaa verkossa haluamallasi rivillä siirryt suoraan alapuolella olevaan Viralliseen Kassaan ilman piilokuluja ovella.",
+    "h2_s2": "Illan Kulku Käytännössä: Keittiö, Esiintyjät ja Musiikki klo 05:00 Asti",
+    "h3_s2_1": "Oma vakituinen keittiö, ruoka-aineallergiat ja viinitarjoilu pöytään",
+    "s2_p1": "Kun vertailet vaihtoehtoja aiheessa Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), talon oma vakituinen keittiö kohteissa Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) takaa alkuruokien, lämpimien italialaisten väliruokien, pääruoan ja jälkiruoan rauhallisen tarjoilun ennen klo 23:45. Erityisruokavaliot — kasvisruoka, keliakiaan sopiva gluteeniton menu, laktoositon vaihtoehto tai äyriäisallergia — riittää kirjata tilauksen lisätietoihin 29. joulukuuta mennessä. Super Privé -pöydissä (1.000–10.000 EUR) palveluun kuuluvat lämpöeristetyt jäähdyttimet Magnum- ja Jeroboam-pulloille, kristallilasit, artesaanimikserit, tuoreet hedelmät ja ennakkosuunnittelu pääsommelierin kanssa. Ruokakulttuurin ja akustiikan näkökulmasta kokonaisuuteen Ylellinen VIP 2027 valitut kohteet kuten Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) yhdistävät aidon milanolaisen juhlaperinteen — pöytään tarjoillun artesaanipanettonen, onnea tuovat lämpimät linssit kello yhden jälkeen yöllä sekä Franciacortan tai samppanjan — hillittyyn äänentasoon illallisen aikana ennen tanssilattian täyttä avautumista.",
+    "h3_s2_2": "Illallisen elävästä ohjelmasta keskiyön maljaan saman lämpimän katon alla",
+    "s2_p2": "Toinen merkittävä etu kohteissa Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) (Ylellinen VIP 2027) on koko yön viettäminen samassa lämmitetyssä rakennuksessa. Tavallisen ravintolan asiakkaat etsivät klo 23:40 sumuisella kadulla vapaata taksia, kun taas täällä elävä musiikki nostaa tunnelmaa ruokalajien välillä, johdattaa keskiyön lähtölaskentaan klo 00:00 lasi kädessä ja jatkuu DJ-ohjelmana klo 05:00 saakka ilman uutta narikkajonoa.",
+    "h3_s2_3": "Viisi käytännön vinkkiä sujuvaan juhlaillalliseen ja vuodenvaihteeseen",
+    "s2_bullets": [
+      "Saavu juhlaillalliselle klo 19:45–20:30 kohteeseen Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), jotta vaatesäilytys sujuu rauhassa ja alkuruoka tarjoillaan lämpimänä.",
+      "Kirjaa ruoka-aineallergiat, kasvisruokavalio tai seurueen yhteinen nimi suoraan korttimaksun lisätietoihin tai WhatsAppiin +39 351 912 7047.",
+      "Jos sinulla on klo 23:15 keskiyön malja tai klo 23:30 klubilippu kohteeseen Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) tai Voya Rooftop Milano (85 m, Viale Achille Papa 30), saavu vähintään kaksikymmentä minuuttia ennen keskiyötä.",
+      "Pidä sähköpostitse saatu nimikoitu QR-koodi valmiina puhelimessa yhdessä fyysisen alkuperäisen passin tai henkilökortin kanssa.",
+      "Jos ystävät maksavat omilla korteillaan mutta haluavat istua samassa illallispöydässä, kirjoittakaa sama ryhmänimi lisätietoihin."
+    ],
+    "h2_s3": "Yleisön Todellinen Ikä, Salikartta sekä Illallisen ja VIP-Aition Ero",
+    "h3_s3_1": "Ketkä kussakin salissa oikeasti juhlivat: ikärajat ja tunnelma",
+    "s3_p1": "Yleinen virhe uutenavuotena on varata pelkän julisteen perusteella tietämättä naapuripöytien todellista ikää. Aiheessa Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ikärakenne (30-55) kohteen Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ympärillä pidetään ovella selkeänä: Via Messina 38:n Pineta ottaa sisään vain 18–29-vuotiaita, Torre Brancan juurella oleva Just Me ja Porta Nuovan Philipp’s kokoavat tyylikkään 28–48-vuotiaan yleisön, Voya Rooftopin 20. kerros palvelee pariskuntia, kansainvälisiä vieraita ja opiskelijaseurueita, ja Carlsberg ØL sopii erinomaisesti lapsiperheille.",
+    "h3_s3_2": "Miten keskiyön jälkeiset VIP-pöydät ja 100 % juomahyvitys toimivat",
+    "s3_p2": "Seurueet, jotka haluavat oman yksityisen pöytäalueen aamuun asti kohteissa Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) tai Voya Rooftop Milano (85 m, Viale Achille Papa 30), valitsevat illallisen ja aition yhdistelmän tai oman VIP-pöydän klo 23:30 alkaen. Kun osa pelkistä illallispöydistä järjestellään klo 23:45 maissa tanssilattian avaamiseksi, varattu VIP-aitio pysyy käytössänne klo 05:00 saakka ja muuttaa 100 % minimisummasta virallisen listan samppanjoiksi ja väkeviksi juomiksi oman tarjoilijan ja jononohituksen kera. Lava-aitioiden (3.000, 5.000 ja 10.000 EUR) vieraille järjestämme henkilökohtaisen VIP-vastaanoton kadulta, korotetun rajatun aition, oman turvahenkilön lähistölle ja harvinaisten vuosikertojen varauksen 29. joulukuuta mennessä.",
+    "h3_s3_3": "Sopivan pöytäalueen valinta pohjakartalta",
+    "s3_bullets": [
+      "Pöytiin tarjoiltu juhlaillallispöytä: erinomainen pariskunnille ja pienryhmille, jotka panostavat ruokaan klo 20:00–23:45 ja tanssivat vapaasti sen jälkeen.",
+      "Illallinen + VIP-aitio koko yöksi -yhdistelmä: säilyttää oman istumapaikkanne alkuruoasta aamuviiteen saakka.",
+      "Tanssilattian aitio tai panoraamaparvi: tasapainoinen yhdistelmä musiikin energiaa, omia sohvia ja pullotarjoilua.",
+      "Lavan tai DJ-pöydän Super Privé: korotettu näkyvyys, oma rauha ja korkein palveluprioriteetti.",
+      "Single Pass -yksittäispaikka jaetussa pöydässä: suunniteltu yksin matkustaville, pareille tai kolmikoille saman ikäryhmän seurassa."
+    ],
+    "h2_s4": "Näin Valitset Seurueellesi Oikean Paikan ja Muut Juhlapäivät Milanossa",
+    "h3_s4_1": "Pariskunnat, ystäväporukat, yksin matkustavat tai lapsiperheet",
+    "s4_p1": "Jokainen seurue kokee aiheen Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) omista lähtökohdistaan. Rauhallista pöytäkeskustelua arvostava pariskunta viihtyy maisemaikkunoiden tai historiallisten salien äärellä kohteessa Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); kahdeksasta kahteentoista hengen ystäväporukka eri musiikkimauilla nauttii väljistä tiloista tai kahdesta eri salista kuten Voya Rooftop Milano (85 m, Viale Achille Papa 30) ja Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), kun taas yksin tai kaksin matkustavat välttävät koko aition hinnan ikäryhmän mukaisilla yksittäispaikoilla.",
+    "h3_s4_2": "Enemmän kuin 31. joulukuuta: joulu 25.12., ortodoksinen uusivuosi 13.1. ja talvi-illat",
+    "s4_p2": "Jos vietät Milanossa useamman juhlapäivän Ylellinen VIP 2027 ja Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) yhteydessä, vahvistettu ohjelma kattaa koko viikon: torstaina 25. joulukuuta 2026 Voya Rooftopin 20. kerros tarjoilee virallisen joulumenun 85 metrin korkeudessa CityLifen yllä, Just Me palvelee seitsemänä iltana viikossa Torre Brancan alla ja keskiviikkona 13. tammikuuta 2027 siellä juhlitaan virallista Ortodoksista Uuttavuotta.",
+    "h3_s4_3": "Kahden minuutin pikavalintaopas seurueellesi",
+    "s4_bullets": [
+      "Haluat 360 asteen näkymän 20. kerroksessa (85 metriä) ja kuuden ruokalajin kalamenun: valitse Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Etsit näyttävää live-ohjelmaa illallisen aikana ja huippuklubia aamuun asti: vertaa kohteita Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Koko seurue on 18–29-vuotiaita ja haluatte rajattoman ruokaviinin sekä kaksi musiikkisalia: varaa Pineta osoitteessa Via Messina 38.",
+      "Matkustat alle 12-vuotiaiden lasten kanssa ja toivot rauhallista illallispöytää keskustassa: valitse Carlsberg ØL Porta Nuovassa tai Voyan lastenmenu.",
+      "Mietit vielä kahden salin välillä: lähetä henkilömäärä ja keski-ikä WhatsAppiin +39 351 912 7047 puolueetonta suositusta varten."
+    ],
+    "h2_s5": "Miesten ja Naisten Pukeutuminen, Alkuperäinen Henkilöllisyystodistus ja Loppuunmyydyt Klubit",
+    "h3_s5_1": "Mitä pukea päälle (ja mitä välttää) sujuvaa sisäänpääsyä varten",
+    "s5_p1": "Uudenvuodenaattona huoliteltu juhlapukeutuminen kohteiden Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) ovella suojaa juhlatunnelmaa kaikille vieraille. Miehille varma valinta on tumma puku tai pikkutakki kauluspaidan ja siistien juhlavien kenkien kanssa; verryttelyasut, hupparit, lippalakit, urheilulaukut ja juoksulenkkarit käännytetään ovelta. Naisille sopivat iltapuvut, sametti- tai silkkiasut sekä mukavat korot tai juhlavat nilkkurit, ja sisällä toimii valvottu vaatesäilytys.",
+    "h3_s5_2": "Fyysinen alkuperäinen passi tai henkilökortti turvatarkastuksessa",
+    "s5_p2": "Italian viranomaismääräysten mukaisesti järjestyksenvalvojien on tarkistettava kohteen Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ja ikäryhmän 30-55 sisäänkäynnillä voimassa oleva fyysinen alkuperäinen henkilöllisyystodistus (passi, henkilökortti tai ajokortti). Puhelimen näytöltä näytetty valokuva asiakirjasta ei kelpaa.",
+    "s5_bullets": [
+      "Pidä aina mukana fyysinen alkuperäinen passi, henkilökortti tai ajokortti — valokuva puhelimessa ei kelpaa.",
+      "Saavu varauskaistalle yhdessä seurueesi kanssa QR-koodi avattuna ja näytön kirkkaus täysillä.",
+      "Nauti alkoholia kohtuudella ennen saapumista: Italian laki velvoittaa ovipalvelun epäämään sisäänpääsyn selvästi päihtyneiltä.",
+      "Jätä talvitakit heti sisääntulon jälkeen valvottuun sisävaatesäilytykseen."
+    ],
+    "h3_s5_3": "Avoin tieto jo loppuunmyydyistä ja talvella suljetuista klubeista",
+    "s5_p3": "Jotta et tuhlaa aikaa vanhentuneisiin ilmoituksiin aiheen Ylellinen VIP 2027 ympärillä, kerromme avoimesti, että 31. joulukuuta 2026 sekä TOM. The Ordinary Market että Radio Rooftop ovat loppuunmyytyjä ja kesäpuutarha Aria Club San Sirossa on suljettu koko talven. Varaamalla kohteen Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) tai vertaillun vaihtoehdon tämän oppaan Virallisesta Kassasta varmistat taatun sisäänpääsyn.",
+    "h2_s6": "Yömetro, Taksit, Yksityiskuljettaja NCC ja Korttivarauksen Vaiheet",
+    "h3_s6_1": "Miten välitön korttimaksu toimii ja mitä loppusumma sisältää",
+    "s6_p1": "Sivustolla nightlifemilan.com ei käytetä käteismaksuja kadulla eikä epävarmoja paperilistoja: paikkasi aiheeseen Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) vahvistuu heti verkossa maksukortilla, Apple Paylla, Google Paylla tai 3 korottomassa erässä Klarnan ja Scalapayn kautta (2.500 EUR asti). Ennen maksua näkyvä loppusumma sisältää avoimesti virallisen listahinnan sekä Concierge-palvelun ja Transaction Fees (20 %; 15 % vain Aprican viiden päivän alppipaketissa) ilman lisämaksuja ovella.",
+    "s6_steps": [
+      "Valitse tämän sivun Virallisesta Kassasta kohde (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) tai vertailtu vaihtoehto) ja haluamasi paketti.",
+      "Syötä tarkka henkilömäärä ja lisää lisätietoihin mahdolliset allergiat tai pöytäseurueen yhteinen nimi.",
+      "Viimeistele suojattu korttimaksu (tai 3 erää Klarnalla / Scalapaylla) haluamassasi valuutassa.",
+      "Saat heti sähköpostiisi nimikoidun QR-vahvistuksen sekä suoran WhatsApp-tuen (+39 351 912 7047) sisäänpääsyyn saakka."
+    ],
+    "h3_s6_2": "Liikkuminen Milanossa uudenvuodenyönä: ATM-yömetro, taksit ja NCC-autot",
+    "s6_p2": "Kello 23:00–03:30 taksien kysyntä Milanon keskustassa on huipussaan, joten metroasemien (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) lähellä sijaitsevat kohteet Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ympärillä tuovat suuren käytännön edun. Kaupungin ATM-liikenne pidentää uudenvuodenyönä metrolinjojen M1, M2, M3, M4 (suoraan Linaten lentoasemalta San Babilaan) ja M5 (CityLife Portello, Cenisio, Monumentale, Domodossola ja Garibaldi) kulkua yöbussien tukemana tammikuun 1. päivän aamuun. Huipputason lava- ja DJ-pöydissä rekisteröimme NCC-autonne rekisterinumeron suoraan VIP-ovipäällikölle osoitteissa Via Daniele Manin 21, Viale Luigi Camoens 2 ja Viale Achille Papa 30 jonottomaan saapumiseen.",
+    "s6_bullets": [
+      "Tärkeimmät metroasemat tälle oppaalle: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — kaikki muutaman minuutin kävelymatkan päässä ovelta.",
+      "Jos tilaat yksityiskuljettajan tai NCC-tila-auton paluumatkalle klo 03:30–05:00, sovi noutoaika ja kadunkulma jo iltapäivällä.",
+      "Omalla autolla saapuville on ympäri vuorokauden avoimet parkkihallit Porta Nuovassa, Cadorna/Sempionessa ja CityLife Portellossa.",
+      "Nimimuutoksissa ja reittikysymyksissä palvelemme päivittäin WhatsAppissa +39 351 912 7047 ja osoitteessa concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Käytännön Taulukko: Osoitteet, Metroasemat, Saapumisajat ja Pukeutuminen",
+    "logisticsHeaders": [
+      "Kohde",
+      "Osoite ja metroasema",
+      "Suositeltu saapuminen",
+      "Pukeutuminen"
+    ],
+    "s6_p3": "Jaa yllä oleva käytännön taulukko seurueesi viestiryhmään, jotta jokaisella on tarkka katuosoite, lähin metroasema ja suositeltu saapumisaika kokonaisuuteen Ylellinen VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)). Tiimimme palvelee alla olevissa virallisissa yhteystiedoissa. Ennen kuin lähdette hotellilta kohti kohdetta Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), varmistakaa, että jokaisella seurueen jäsenellä on tarkka katuosoite tallennettuna puhelimeen, riittävästi akkua QR-koodin näyttämiseen ja juhlavat mutta mukavat kengät sekä illallista että tanssia varten tiloissa Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Mikä on luotettavin tapa varata Ylellinen VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ilman ongelmia ovella?",
+    "faq1_a": "Vertaa kohteita Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) ensimmäisen luvun virallisessa taulukossa ja tee varaus suoraan tämän sivun Virallisessa Kassassa, jolloin saat heti nimikoidun QR-koodin.",
+    "faq2_q": "Täytyykö juhlaillallisen vieraiden poistua tiloista ennen keskiyötä ja jonottaa uudelleen?",
+    "faq2_a": "Ei. Kohteissa Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ja Voya Rooftop Milano (85 m, Viale Achille Papa 30) kaikki illallis- ja noutopöytävieraat pysyvät lämpimissä sisätiloissa keskiyön maljaan klo 00:00 ja koko klubi-iltaan klo 05:00 saakka.",
+    "faq3_q": "Valmistaako keittiö gluteenittomia, kasvis- tai allergiamenuja 31. joulukuuta?",
+    "faq3_a": "Kyllä. Ilmoita allergiat tai erityisruokavalio maksun lisätiedoissa (tai WhatsAppissa +39 351 912 7047) 29. joulukuuta mennessä, niin keittiö tarjoilee sovitetut annokset yhtä aikaa pöytäsi kanssa.",
+    "faq4_q": "Voiko 31. joulukuuta maksaa käteisellä ovella verkossa tehtävän korttivarauksen sijaan?",
+    "faq4_a": "Uudenvuoden paikat vahvistetaan yksinomaan verkossa kortilla (Visa, Mastercard, Amex, Apple Pay, Google Pay tai 3 erää Klarna / Scalapay 2.500 EUR asti); loppusumma sisältää Concierge-palvelun ja Transaction Fees (20 %).",
+    "faq5_q": "Riittääkö puhelimen näytöllä oleva kuva passista turvatarkastuksessa?",
+    "faq5_a": "Ei. Italian määräykset edellyttävät voimassa olevaa fyysistä alkuperäistä passia, henkilökorttia tai ajokorttia, erityisesti 18–29 ikärajaa noudattavissa saleissa.",
+    "faq6_q": "Miten pääsemme helpoiten takaisin hotellille klo 03:00 jälkeen kohteesta Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Hyödynnä lähimpiä metroasemia (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) ATM:n pidennetyn yöliikenteen aikana, ota taksi viralliselta tolpalta klo 03:30 jälkeen tai varaa etukäteen luvallinen NCC-kuljettaja.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Pöytiin tarjoiltu 5 ruokalajin juhlaillallinen ja live-esitys (20:30-05:00) · Keskiyön malja klo 23:15 ja juhlat",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Varaa verkossa · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 vierasta) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 vierasta) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Pöytiin tarjoiltu 5 ruokalajin juhlaillallinen ja live-esitys (19:30-05:30) · Klubisisäänpääsy klo 23:30 alkaen juomalla",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Varaa verkossa · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. kerros 85 metrin korkeudessa · 6 ruokalajin merimenu + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 ruokalajin panoraamakalaillallinen 20. kerroksessa (85 m) · Lasten menu (0-11 v)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Varaa verkossa · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé -pöytä (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Tarjoiltu illallinen rajattomalla ruokaviinillä ja kabaree-esityksellä · Kuninkaallinen seisova pöytä juomalla ja keskiyön maljalla",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Varaa verkossa · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé -pöytä)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Pöytiin tarjoiltu 5 ruokalajin juhlaillallinen ja live-esitys · Super Privé -pöytä lavan ja DJ-pöydän vieressä (100 % samppanjahyvitys)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Varaa verkossa · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Oikean paketin valinta seurueen ja saapumisajan mukaan (Ultra-VIP Uusivuosi)",
     "thT2": [
-      "Seurueen profiili ja toive",
-      "Suositeltu Milanon kohde ja paketti",
-      "Listahinta ja korttisumma (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 vierasta)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Menut, pullohyvitys ja illan aikataulu: Ultra-VIP Uusivuosi",
-    "h3_s2_1": "Gaalaruokalajit, viinit ja keskiyön samppanja kohteessa Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Tarkka tieto siitä, mitä lippu sisältää 31. joulukuuta 2026, erottaa Milanon kärkiklubit tilapäisistä saleista. Philipp's / Phillip's The Plein Hotel VIP Privé -pöytä Stage (1.000-10.000 EUR listahinta -> 1.200-12.000 EUR verkkokorttimaksu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kerros 85 metrin korkeudessa (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-palvelu ja maksutapalisä (20%)). Kohteessa Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ovat voimassa: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vierasta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Verkkomaksu näyttää erän Concierge-palvelu ja maksutapalisä (20%) ennen vahvistusta ja tukee Klarnan sekä Scalapayn 3 maksuerää.",
-    "h3_s2_2": "Illan kulku klo 20:00 illallisvastaanotosta klo 05:00 aamuun",
-    "s2_p2": "Saapumisaika ratkaisee mukavuuden ryhmälle ultra-VIP-seurueet ja yrittäjät, jotka vaativat 1.000-10.000 EUR Super Privé -pöydän, magnum-samppanjat ja NCC-kuljettajan. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Illallisvieraat saapuvat klo 19:45-20:30 nopean narikan kautta, kun taas klubiliput ja VIP-pöydät tulevat klo 23:15-23:45 nostamaan maljan sisätiloissa.",
-    "h3_s2_3": "Tärkeimmät käytännön ohjeet (Ultra-VIP Uusivuosi)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vierasta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-palvelu ja maksutapalisä (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé -pöytä Stage (1.000-10.000 EUR listahinta -> 1.200-12.000 EUR verkkokorttimaksu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. kerros 85 metrin korkeudessa (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-palvelu ja maksutapalisä (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Concierge-palvelu ja maksutapalisä (20%)."
-    ],
-    "h2_s3": "Tunnelma, asiakaskunta ja ympärivuotinen laatu: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Miksi 52 viikkoa vuodessa toimiva tiimi takaa onnistuneen uudenvuoden",
-    "s3_p1": "Ympäri vuoden omaa keittiötä, äänentoistoa ja VIP-tarjoilua pyörittävät talot hoitavat illan 31. joulukuuta 2026 varmalla ammattitaidolla. 20:30 Voya Rooftop 20. kerros 85 metrin korkeudessa (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 vierasta) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustiikka, valot ja turvallisuus kohteessa Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F edustavat Milanon huippua.",
-    "h3_s3_2": "Pöytäsijoittelu, ikärakenne ja äänimukavuus (ultra-VIP-seurueet ja yrittäjät, jotka vaativat 1.000-10.000 EUR Super Privé -pöydän, magnum-samppanjat ja NCC-kuljettajan)",
-    "s3_p2": "Oikea yleisö on yhtä tärkeä kuin menu. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listahinta (20%)). Korotetut Super Privé -aitiot, parvet ja näköalapöydät takaavat kohteissa Philipp's 10k, Just Me 5k & Voya 20F ja Pineta Console, MIB Affari & Super G Cortina miellyttävän keskustelun illallisella ja täyden klubienergian keskiyön jälkeen.",
-    "h3_s3_3": "VIP-pöytien ja magnum-pullojen strategia (Ultra-VIP Uusivuosi)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. kerros 85 metrin korkeudessa (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 vierasta) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listahinta (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Suora vertailu Milanossa: Philipp's 10k, Just Me 5k & Voya 20F vs. Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Maisema 85 metrissä, Couture Dinner Show vai ikoninen puistoklubi",
-    "s4_p1": "Kun Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ja Pineta Console, MIB Affari & Super G Cortina asetetaan rinnakkain, seurue löytää nopeasti sopivimman musiikin, pukukoodin ja budjetin. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 vierasta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubisisäänpääsy klo 23:30 70 -> 84 EUR, VIP Privé -pöytä Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Pöytiin tarjoiltu gaalaillallinen 300 -> 360 EUR, Klubisisäänpääsy klo 23:30 80 -> 96 EUR, VIP Privé -pöytä 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Ystäväporukat, pariskunnat, perheet ja kansainväliset matkailijat",
-    "s4_p2": "Selkeät hinnat ja salikartta viimeistelevät päätöksen (Ultra-VIP & High-End Uusivuosi Milano 2027). Voya Rooftop Milano · 20. kerros 85 metrin korkeudessa (Viale Achille Papa 30, M5 Portello / CityLife: 6 ruokalajin merimenu · Pöytiin tarjoiltu gaalaillallinen 300 -> 360 EUR, lapset 0-11 v 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Pöytiin tarjoiltu gaalaillallinen + rajaton viini illallisen aikana 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salia Klubisisäänpääsy klo 23:30 40 -> 48 EUR, VIP Privé -pöytä 350-1.500 EUR) (Console 800-1.500 EUR). Suosittelemme yhtä pöytäkapteenia maksamaan korttitilauksen kerralla tai sopimaan sijoittelusta WhatsAppissa +39 351 912 7047.",
-    "h3_s4_3": "Nopeat valintasäännöt (Ultra-VIP Uusivuosi)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR listahinta, Gran Gala (2 vierasta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Virallinen tilanne 17.12.2026: TOM. The Ordinary Market ja 10. kerroksen Radio Rooftop ovat LOPPUUNMYYTY (SOLD OUT) 31.12.2026, ja Aria Club San Siro on talvikaudella suljettu.",
-      "Metro M1-M5 + ZTL-alueen ulkopuoliset parkkihallit + Yksityiset NCC Mercedes V -kuljettajat · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Alkuperäinen fyysinen passi tai henkilökortti vaaditaan ovella (puhelimen kuvia ei hyväksytä).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listahinta (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Ovivalinta kohteessa Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) illalle Ultra-VIP Uusivuosi edellyttää tyyliä Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Pukukoodi Smart Elegant, tumma pikkutakki tai iltapuku kohteen mukaan; lenkkarit, verryttelyasut ja revityt farkut estävät sisäänpääsyn myös maksetulla QR-lipulla. Alkuperäinen fyysinen passi tai henkilökortti vaaditaan ovella (puhelimen kuvia ei hyväksytä); valvottu sisänarikka ottaa talvitakit vastaan heti QR-luennan jälkeen.",
-    "s5_p2": "Vahvistuksen saapumisikkunan noudattaminen säästää ryhmän (ultra-VIP-seurueet ja yrittäjät, jotka vaativat 1.000-10.000 EUR Super Privé -pöydän, magnum-samppanjat ja NCC-kuljettajan) keskiyön ruuhkilta Parco Sempionen, Porta Nuovan ja CityLifen alueella. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Jos kiintiö täyttyy, puolueeton Super Partes -conciergemme kertoo sen rehellisesti ja ehdottaa vain aidosti vapaita sopivia pöytiä.",
-    "s6_p1": "Jokainen tämän oppaan (Ultra-VIP & High-End Uusivuosi Milano 2027) illallinen, klubilippu ja VIP-pöytä varataan ainoastaan korttimaksulla verkossa osoitteessa nightlifemilan.com tai WhatsAppin +39 351 912 7047 virallisen maksulinkin kautta (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay), jolloin Concierge-palvelu ja maksutapalisä (20%) näkyy selkeästi ennen veloitusta (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) välittömällä digitaalisella kuitilla.",
-    "s6_p2": "Saapuminen kohteisiin Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ja Pineta Console, MIB Affari & Super G Cortina on sujuvaa reitillä Metro M1-M5 + ZTL-alueen ulkopuoliset parkkihallit + Yksityiset NCC Mercedes V -kuljettajat · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Käytä virallisia valkoisia takseja, yksityistä NCC Mercedes V-sarjan kuljettajaa tai ATM-yömetroa M1-M5 sekä yöbusseja NM1-NM4 ZTL-kameroiden ulkopuolella. Malpensa MXP-, Linate M4- ja Bergamo BGY -lentokentiltä saapuville yksityiskuljettaja järjestyy WhatsAppissa +39 351 912 7047.",
-    "faq1_q": "Miten hinnat ja verkkokorttivaraus (20%) toimivat vaihtoehdolle Ultra-VIP Uusivuosi?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vierasta) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Jokainen tämän oppaan (Ultra-VIP & High-End Uusivuosi Milano 2027) illallinen, klubilippu ja VIP-pöytä varataan ainoastaan korttimaksulla verkossa osoitteessa nightlifemilan.com tai WhatsAppin +39 351 912 7047 virallisen maksulinkin kautta (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ja Scalapay), jolloin Concierge-palvelu ja maksutapalisä (20%) näkyy selkeästi ennen veloitusta (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) välittömällä digitaalisella kuitilla.",
-    "faq2_q": "Mitkä avoimet Milanon kohteet sopivat parhaiten teemaan Ultra-VIP Uusivuosi 31. joulukuuta 2026?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR listahinta, Gran Gala (2 vierasta) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Virallinen tilanne 17.12.2026: TOM. The Ordinary Market ja 10. kerroksen Radio Rooftop ovat LOPPUUNMYYTY (SOLD OUT) 31.12.2026, ja Aria Club San Siro on talvikaudella suljettu.",
-    "faq3_q": "Mikä pukukoodi, henkilöllisyystodistus ja kulkuyhteys pätee kohteessa Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Alkuperäinen fyysinen passi tai henkilökortti vaaditaan ovella (puhelimen kuvia ei hyväksytä). Metro M1-M5 + ZTL-alueen ulkopuoliset parkkihallit + Yksityiset NCC Mercedes V -kuljettajat · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Räätälöity puku tai näyttävä iltapuku"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Juhlapukeutuminen tai 1920-luvun Kultahattu-tyyli"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tumma puku tai juhla-asu"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Huoliteltu iltapukeutuminen (puna-mustat sävyt, 18-29 v)"
+      ]
+    ]
   },
   "el": {
-    "title": "Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027: Privé 10.000 EUR",
-    "disp": "Ultra-VIP Μιλάνο 2027",
-    "exc": "Ultra-VIP Μιλάνο 2027 στο Μιλάνο (Πρωτοχρονιά 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Κράτηση με κάρτα (20%) στο nightlifemilan.com.",
-    "primaryAnc": "επίσημη διάθεση Super Privé τραπεζιών: Philipp's 10.000 EUR, Just Me 5.000 EUR & Voya 20F",
-    "h2_s1": "Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027: Επίσημες Τιμές, Πραγματική Διαθεσιμότητα & Online Κράτηση με Κάρτα",
-    "h3_s1_intro": "Γιατί ultra-VIP οικοδεσπότες, επιχειρηματίες και high-end παρέες με Super Privé από 1.000 έως 10.000 EUR, φιάλες Magnum και οδηγό NCC κλείνουν το Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F πριν εξαντληθούν οι θέσεις τον Δεκέμβριο",
-    "lead_pre": "Η οργάνωση για Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027 με κατοχυρωμένο τραπέζι, ελεγμένες τιμές και άνετη είσοδο ξεκινά από την",
-    "lead_post": "όπου το Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) και το Pineta Console, MIB Affari & Super G Cortina επιβεβαιώνονται αποκλειστικά με κάρτα online στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής στο WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna και Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Άτομα) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Κάθε παραγγελία εκδίδει άμεσα ονομαστικό κωδικό QR και τοποθέτηση τραπεζιού από το concierge.",
-    "deep_p2": "Ultra-VIP & High-End Μιλάνο (Πρωτοχρονιά 2027): Philipp's / Phillip's The Plein Hotel Τραπέζι VIP Privé Stage (1.000-10.000 EUR τιμή καταλόγου -> 1.200-12.000 EUR online πληρωμή με κάρτα (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20ός όροφος στα 85 μέτρα (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Στο Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) η αρχιτεκτονική της σάλας ενώνει το εορταστικό δείπνο με το dancefloor των μεσάνυχτων κάτω από την ίδια στέγη, ώστε ultra-VIP οικοδεσπότες, επιχειρηματίες και high-end παρέες με Super Privé από 1.000 έως 10.000 EUR, φιάλες Magnum και οδηγό NCC να παραμένουν στη ζεστασιά χωρίς μετακινήσεις στο κρύο πριν τις 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Άτομα) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Είσοδος Κλαμπ 23:30 70 -> 84 EUR, Τραπέζι VIP Privé Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Σερβιριστό Εορταστικό Δείπνο 300 -> 360 EUR, Είσοδος Κλαμπ 23:30 80 -> 96 EUR, Τραπέζι VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20ός όροφος στα 85 μέτρα (Viale Achille Papa 30, M5 Portello / CityLife: Θαλασσινό μενού 6 πιάτων · Σερβιριστό Εορταστικό Δείπνο 300 -> 360 EUR, παιδιά έως 11 ετών 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Υπηρεσία Concierge & Τέλη Συναλλαγής (20%)).",
-    "deep_p3": "Επίσημη ενημέρωση 17 Δεκεμβρίου 2026: τα TOM. The Ordinary Market και Radio Rooftop 10ος όροφος είναι ΕΞΑΝΤΛΗΜΕΝΑ (SOLD OUT) για τις 31/12/2026, ενώ το Aria Club San Siro είναι κλειστό τον χειμώνα. Όσοι συγκρίνουν επιλογές για Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027 εστιάζουν αποκλειστικά σε ανοιχτούς χώρους: Philipp's / Phillip's Stage (1.000-10.000 EUR τιμή καταλόγου, Gran Gala (2 Άτομα) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Κάθε online σύνολο περιλαμβάνει εκ των προτέρων την Υπηρεσία Concierge & Τέλη Συναλλαγής (20%).",
-    "h3_s1_t1": "Επίσημος Πίνακας Τιμών και Πακέτων: Ultra-VIP Μιλάνο 2027",
-    "thT1Formula": "Επιβεβαιωμένο Πακέτο 31/12 & Ωράριο",
+    "title": "Πολυτελές VIP Πρωτοχρονιά 2027 Μιλάνο: Super Privé 10.000 €",
+    "disp": "Πολυτελές VIP 2027",
+    "exc": "Πολυτελές VIP Πρωτοχρονιά 2027 Μιλάνο: Super Privé 10.000 €: πραγματική σύγκριση, μενού, ηλικίες, νυχτερινό μετρό & άμεση κράτηση με κάρτα (20%) στο nightlifemilan.com.",
+    "primaryAnc": "επίσημη κράτηση Πολυτελές VIP 2027 στο nightlifemilan.com",
+    "h2_s1": "Πολυτελές VIP Πρωτοχρονιά 2027 Μιλάνο: Super Privé 10.000 €: Πραγματική Σύγκριση, Διαθεσιμότητα & Επίσημος Πίνακας Τιμών",
+    "h3_s1_intro": "Πώς να επιλέξετε σωστά για Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) χωρίς αναμονή στο κρύο",
+    "lead_pre": "Ο σχεδιασμός της 31ης Δεκεμβρίου γύρω από το θέμα Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) βασίζεται σε επαληθευμένα στοιχεία για την κουζίνα, την ακουστική και το κοινό μέσω της",
+    "lead_post": "όπου συγκεντρώνονται σε πραγματικό χρόνο τα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) και Voya Rooftop Milano (85 m, Viale Achille Papa 30) μαζί με επιλεγμένες προτάσεις όπως Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Στο πλαίσιο του Πολυτελές VIP 2027, οι χώροι Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina ενώνουν το γιορτινό δείπνο και το πάρτι μεσανύχτων κάτω από την ίδια θερμαινόμενη στέγη. Κάθε θέση επιβεβαιώνεται αποκλειστικά με ασφαλή πληρωμή κάρτας στο nightlifemilan.com ή μέσω επίσημου συνδέσμου WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ή 3 άτοκες δόσεις μέσω Klarna και Scalapay έως 2.500 EUR) με άμεση αποστολή ονομαστικού κωδικού QR.",
+    "deep_p2": "Κατάσταση διαθεσιμότητας στο Μιλάνο στις 17 Δεκεμβρίου 2026: για την παραμονή Πρωτοχρονιάς τα TOM. The Ordinary Market και Radio Rooftop έχουν εξαντληθεί πλήρως, ενώ ο καλοκαιρινός χώρος Aria Club στο San Siro παραμένει κλειστός όλο τον χειμώνα έως την άνοιξη. Όσοι αναζητούν Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) βρίσκουν επιβεβαιωμένες θέσεις σε θερμαινόμενες αίθουσες στα Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina με απευθείας μετάβαση από το δείπνο στην πίστα.",
+    "h3_s1_t1": "Επίσημος Πίνακας Πακέτων & Τιμών για τις 31 Δεκεμβρίου (Πολυτελές VIP 2027)",
+    "thT1Formula": "Επιβεβαιωμένο πακέτο & ωράριο",
+    "h3_s1_t2": "Πώς να διαβάσετε τον πίνακα και να κάνετε κράτηση στο Επίσημο Ταμείο παρακάτω",
+    "deep_p3": "Ο μοναδικός συγκριτικός πίνακας παραπάνω συγκεντρώνει για το Πολυτελές VIP 2027 διευθύνσεις, ωράρια, επίσημες τιμές καταλόγου στο Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και το τελικό ποσό κάρτας που περιλαμβάνει με διαφάνεια την Υπηρεσία Concierge & Transaction Fees (20%· 15% μόνο στο πενθήμερο αλπικό πακέτο στην Aprica). Πατώντας Κράτηση online στη γραμμή που επιθυμείτε μεταφέρεστε απευθείας στο Επίσημο Ταμείο παρακάτω χωρίς κρυφές χρεώσεις στην είσοδο.",
+    "h2_s2": "Πώς Εξελίσσεται η Βραδιά: Κουζίνα, Ζωντανό Θέαμα & Μουσική έως τις 05:00",
+    "h3_s2_1": "Μόνιμη εσωτερική κουζίνα, διατροφικές αλλεργίες και σερβίρισμα κρασιού",
+    "s2_p1": "Κατά την επιλογή για Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), η ύπαρξη μόνιμης εσωτερικής κουζίνας στα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) εξασφαλίζει άψογο ρυθμό σε ορεκτικά, ζεστά ιταλικά πρώτα πιάτα, κυρίως πιάτο και επιδόρπιο πριν από τις 23:45. Τυχόν διατροφικές ανάγκες — χορτοφαγικό μενού, πιάτα χωρίς γλουτένη για κοιλιοκάκη, χωρίς λακτόζη ή αλλεργίες σε θαλασσινά — αρκεί να σημειωθούν στις παρατηρήσεις έως τις 29 Δεκεμβρίου. Στα τραπέζια Super Privé 1.000 έως 10.000 EUR το σέρβις περιλαμβάνει ισοθερμικές σαμπανιέρες για φιάλες Magnum και Jeroboam, κρυστάλλινα ποτήρια, premium αναψυκτικά, φρέσκα φρούτα και προετοιμασία με τον επικεφαλής σομελιέ. Από γαστρονομική και ακουστική σκοπιά, οι επιλεγμένοι χώροι για το Πολυτελές VIP 2027 όπως τα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) συνδυάζουν την αυθεντική μιλανέζικη εορταστική παράδοση — χειροποίητο πανετόνε στο τραπέζι, ζεστές φακές καλοτυχίας μετά τη μία τη νύχτα και ποτήρια Franciacorta ή σαμπάνιας — με ισορροπημένη ένταση ήχου στο δείπνο ώστε η συζήτηση να ρέει ευχάριστα πριν ανοίξει πλήρως η πίστα.",
+    "h3_s2_2": "Από το ζωντανό πρόγραμμα του δείπνου στην πρόποση μεσανύχτων σε ζεστή αίθουσα",
+    "s2_p2": "Το δεύτερο μεγάλο πλεονέκτημα στα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και Voya Rooftop Milano (85 m, Viale Achille Papa 30) για το Πολυτελές VIP 2027 είναι η παραμονή όλη τη νύχτα κάτω από την ίδια θερμαινόμενη στέγη. Ενώ όσοι κλείνουν απλό εστιατόριο χωρίς πίστα βρίσκονται στις 23:40 στο κρύο ψάχνοντας ταξί, εδώ το ζωντανό θέαμα κορυφώνεται στην αντίστροφη μέτρηση στις 00:00 με ποτήρι στο χέρι και συνεχίζεται με DJ έως τις 05:00 το πρωί χωρίς δεύτερη αναμονή στην γκαρνταρόμπα.",
+    "h3_s2_3": "Πέντε πρακτικές συμβουλές για άνετο δείπνο και αλλαγή του χρόνου",
+    "s2_bullets": [
+      "Προσέλθετε για το δείπνο γκαλά μεταξύ 19:45 και 20:30 στο Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) για άνετη παράδοση παλτών και ζεστό πρώτο πιάτο.",
+      "Σημειώστε αλλεργίες, χορτοφαγικό μενού ή κοινό όνομα παρέας στις παρατηρήσεις πληρωμής ή στο WhatsApp +39 351 912 7047.",
+      "Με εισιτήριο πρόποσης 23:15 ή είσοδο κλαμπ 23:30 στα Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ή Voya Rooftop Milano (85 m, Viale Achille Papa 30), μπείτε τουλάχιστον είκοσι λεπτά πριν από τα μεσάνυχτα.",
+      "Έχετε έτοιμο τον ονομαστικό κωδικό QR στο κινητό μαζί με φυσικό πρωτότυπο διαβατήριο ή ταυτότητα.",
+      "Αν φίλοι πληρώνουν με ξεχωριστές κάρτες αλλά θέλουν να καθίσουν στο ίδιο τραπέζι δείπνου, γράψτε το ίδιο όνομα ομάδας στις σημειώσεις."
+    ],
+    "h2_s3": "Πραγματικές Ηλικίες Κοινού, Κάτοψη Αίθουσας & Διαφορά Δείπνου και VIP Privé",
+    "h3_s3_1": "Ποιοι συχνάζουν πραγματικά σε κάθε χώρο: ηλικιακές ομάδες και ατμόσφαιρα",
+    "s3_p1": "Συχνό λάθος την Πρωτοχρονιά είναι η κράτηση μόνο από μια αφίσα χωρίς γνώση της ηλικίας στα διπλανά τραπέζια. Στο Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) το ηλικιακό προφίλ (30-55) γύρω από το Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) τηρείται αυστηρά: το Pineta στη Via Messina 38 δέχεται αποκλειστικά ηλικίες 18–29 ετών, το Just Me κάτω από τον Torre Branca και το Philipp’s στην Porta Nuova συγκεντρώνουν κομψό κοινό 28–48 ετών, ο 20ός όροφος του Voya Rooftop προσελκύει ζευγάρια, διεθνείς επισκέπτες και φοιτητικές παρέες, ενώ το Carlsberg ØL φιλοξενεί άνετα οικογένειες με παιδιά.",
+    "h3_s3_2": "Πώς λειτουργούν τα τραπέζια VIP μετά τα μεσάνυχτα και η 100% πίστωση φιαλών",
+    "s3_p2": "Οι παρέες που επιθυμούν ιδιωτικό χώρο έως το ξημέρωμα στα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ή Voya Rooftop Milano (85 m, Viale Achille Papa 30) επιλέγουν συνδυαστικό πακέτο δείπνου με σουίτα ή ξεχωριστό τραπέζι VIP από τις 23:30. Ενώ μέρος των απλών τραπεζιών δείπνου αναδιαμορφώνεται γύρω στις 23:45 για την κεντρική πίστα, το κρατημένο τραπέζι VIP παραμένει δικό σας έως τις 05:00 και μετατρέπει το 100% της ελάχιστης κατανάλωσης σε φιάλες σαμπάνιας και εκλεκτών ποτών με προσωπικό σερβιτόρο και είσοδο προτεραιότητας. Για τους καλεσμένους στις σουίτες σκηνής 3.000, 5.000 και 10.000 EUR οργανώνουμε προσωπική υποδοχή VIP από το πεζοδρόμιο, υπερυψωμένο χώρο διαχωρισμένο από την πίστα, αποκλειστικό προσωπικό ασφαλείας πλησίον του τραπεζιού και επιλογή σπάνιων ετικετών έως τις 29 Δεκεμβρίου.",
+    "h3_s3_3": "Επιλογή της σωστής ζώνης τραπεζιού στην κάτοψη",
+    "s3_bullets": [
+      "Τραπέζι σερβιριστού δείπνου γκαλά: ιδανικό για ζευγάρια και μικρές παρέες με έμφαση στη γαστρονομία 20:00–23:45 και ελεύθερο χορό μετά.",
+      "Συνδυαστικό πακέτο δείπνο + τραπέζι VIP όλη τη νύχτα: διατηρεί το ιδιωτικό σας σαλόνι από το πρώτο ορεκτικό έως τις πέντε το πρωί.",
+      "Privé πίστας ή πανοραμικός εξώστης: ιδανική ισορροπία μουσικής ενέργειας, άνετων καναπέδων και σέρβις φιάλης.",
+      "Super Privé σκηνής ή DJ booth: υπερυψωμένη θέα, απόσταση από τον συνωστισμό και κορυφαία προτεραιότητα εξυπηρέτησης.",
+      "Ατομική θέση Single Pass σε κοινό τραπέζι: σχεδιασμένη για μεμονωμένους επισκέπτες, ζευγάρια ή τριάδες φίλων στην ίδια ηλικιακή ομάδα."
+    ],
+    "h2_s4": "Πώς να Επιλέξετε Ανάλογα με την Παρέα σας & Άλλες Γιορτινές Ημερομηνίες",
+    "h3_s4_1": "Ζευγάρια, μεικτές παρέες φίλων, μεμονωμένοι ταξιδιώτες ή οικογένειες",
+    "s4_p1": "Κάθε παρέα βιώνει το Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) με διαφορετικές προτεραιότητες. Ένα ζευγάρι που εκτιμά την άνετη συζήτηση στο δείπνο προτιμά την πανοραμική θέα ή τις ιστορικές αίθουσες του Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)· μια παρέα οκτώ έως δώδεκα φίλων με διαφορετικά μουσικά γούστα απολαμβάνει ευρύχωρες αίθουσες ή δύο ξεχωριστές πίστες όπως στα Voya Rooftop Milano (85 m, Viale Achille Papa 30) και Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), ενώ μεμονωμένοι επισκέπτες επιλέγουν ατομικές θέσεις ανά ηλικία.",
+    "h3_s4_2": "Πέρα από τις 31 Δεκεμβρίου: Χριστούγεννα 25/12, 13 Ιανουαρίου και χειμερινές βραδιές",
+    "s4_p2": "Αν μένετε στο Μιλάνο αρκετές γιορτινές ημέρες γύρω από το Πολυτελές VIP 2027 και το Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), το επιβεβαιωμένο πρόγραμμα καλύπτει όλη την εβδομάδα: την Πέμπτη 25 Δεκεμβρίου 2026 ο 20ός όροφος του Voya Rooftop σερβίρει το επίσημο χριστουγεννιάτικο μενού σε ύψος 85 μέτρων πάνω από το CityLife, το Just Me λειτουργεί επτά βράδια την εβδομάδα κάτω από τον Torre Branca και την Τετάρτη 13 Ιανουαρίου 2027 φιλοξενεί την επίσημη Ορθόδοξη Πρωτοχρονιά.",
+    "h3_s4_3": "Σύντομος οδηγός απόφασης σε δύο λεπτά",
+    "s4_bullets": [
+      "Θέλετε θέα 360 μοιρών στον 20ό όροφο (85 μέτρα) και θαλασσινό μενού έξι πιάτων: επιλέξτε Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Αναζητάτε ζωντανό καλλιτεχνικό πρόγραμμα στο δείπνο και κορυφαίο κλαμπ έως το πρωί: συγκρίνετε Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Όλη η παρέα είναι 18–29 ετών και θέλετε απεριόριστο κρασί στο δείπνο συν δύο αίθουσες: κλείστε το Pineta στη Via Messina 38.",
+      "Ταξιδεύετε με παιδιά κάτω των 12 ετών και θέλετε ήρεμο καθιστό δείπνο στο κέντρο: προτιμήστε Carlsberg ØL στην Porta Nuova ή το παιδικό μενού του Voya.",
+      "Διστάζετε ανάμεσα σε δύο χώρους: στείλτε αριθμό ατόμων και μέσο όρο ηλικίας στο WhatsApp +39 351 912 7047 για αμερόληπτη πρόταση."
+    ],
+    "h2_s5": "Ενδυματολογικός Κώδικας Ανδρών & Γυναικών, Πρωτότυπη Ταυτότητα & Εξαντλημένοι Χώροι",
+    "h3_s5_1": "Τι να φορέσετε (και τι να αποφύγετε) για άνετη είσοδο την Πρωτοχρονιά",
+    "s5_p1": "Το βράδυ της 31ης Δεκεμβρίου η προσεγμένη εμφάνιση στην είσοδο των Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) και Voya Rooftop Milano (85 m, Viale Achille Papa 30) προστατεύει την ατμόσφαιρα όλων των καλεσμένων. Για τους άνδρες ασφαλής επιλογή είναι σκούρο κοστούμι ή σακάκι με πουκάμισο και καθαρά καλά παπούτσια· αθλητικές φόρμες, φούτερ με κουκούλα, καπέλα, αθλητικά τσαντάκια και αθλητικά παπούτσια τρεξίματος δεν γίνονται δεκτά. Για τις γυναίκες ταιριάζουν βραδινά φορέματα, βελούδινα ή μεταξωτά σύνολα και άνετα τακούνια ή κομψά μποτάκια, με φυλασσόμενη εσωτερική γκαρνταρόμπα.",
+    "h3_s5_2": "Υποχρεωτικό φυσικό πρωτότυπο διαβατήριο ή ταυτότητα στον έλεγχο ασφαλείας",
+    "s5_p2": "Σύμφωνα με τους ιταλικούς κανονισμούς ασφαλείας στην είσοδο του Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) και των αιθουσών ηλικίας 30-55, το προσωπικό ασφαλείας ελέγχει υποχρεωτικά έγκυρο φυσικό πρωτότυπο έγγραφο (διαβατήριο, ταυτότητα ή δίπλωμα οδήγησης). Φωτογραφίες εγγράφων στο κινητό δεν γίνονται δεκτές.",
+    "s5_bullets": [
+      "Έχετε πάντα μαζί σας φυσικό πρωτότυπο διαβατήριο, ταυτότητα ή δίπλωμα — φωτογραφία στο κινητό δεν γίνεται δεκτή.",
+      "Προσέλθετε στη λωρίδα κρατήσεων μαζί με την παρέα σας έχοντας ανοιχτό τον κωδικό QR σε υψηλή φωτεινότητα.",
+      "Καταναλώστε υπεύθυνα πριν από την άφιξη: η ιταλική νομοθεσία υποχρεώνει τη διεύθυνση να αρνηθεί είσοδο σε εμφανώς μεθυσμένα άτομα.",
+      "Παραδώστε τα χειμερινά παλτά στη φυλασσόμενη εσωτερική γκαρνταρόμπα αμέσως μετά την είσοδο."
+    ],
+    "h3_s5_3": "Πλήρης διαφάνεια για χώρους που έχουν εξαντληθεί ή κλείνουν τον χειμώνα",
+    "s5_p3": "Για να μη χάνετε χρόνο με παλιές αγγελίες γύρω από το Πολυτελές VIP 2027, αναφέρουμε ανοιχτά ότι για τις 31 Δεκεμβρίου 2026 τόσο το TOM. The Ordinary Market όσο και το Radio Rooftop έχουν εξαντληθεί, ενώ ο καλοκαιρινός χώρος Aria Club στο San Siro παραμένει κλειστός όλο τον χειμώνα. Η κράτηση για το Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ή τις εναλλακτικές μέσω του Επίσημου Ταμείου αυτού του οδηγού εξασφαλίζει σίγουρη είσοδο.",
+    "h2_s6": "Νυχτερινό Μετρό, Ταξί, Ιδιωτικός Οδηγός NCC & Βήματα Κράτησης με Κάρτα",
+    "h3_s6_1": "Πώς λειτουργεί η άμεση πληρωμή με κάρτα και τι περιλαμβάνει το σύνολο",
+    "s6_p1": "Στο nightlifemilan.com δεν χρησιμοποιούνται προκαταβολές μετρητών στον δρόμο ούτε επισφαλείς χειρόγραφες λίστες: η θέση σας για Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) κλειδώνει άμεσα ηλεκτρονικά με τραπεζική κάρτα, Apple Pay, Google Pay ή σε 3 άτοκες δόσεις μέσω Klarna και Scalapay (έως 2.500 EUR). Το εμφανιζόμενο σύνολο πριν από την πληρωμή περιλαμβάνει την επίσημη τιμή χώρου και την Υπηρεσία Concierge & Transaction Fees (20%· 15% μόνο στο πενθήμερο αλπικό πακέτο στην Aprica) χωρίς επιπλέον χρεώσεις στην είσοδο.",
+    "s6_steps": [
+      "Επιλέξτε χώρο (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ή συγκρινόμενη πρόταση) και πακέτο στο Επίσημο Ταμείο αυτής της σελίδας.",
+      "Δηλώστε τον ακριβή αριθμό ατόμων και προσθέστε στις σημειώσεις τυχόν αλλεργίες ή το κοινό όνομα τραπεζιού.",
+      "Ολοκληρώστε την ασφαλή πληρωμή με κάρτα (ή σε 3 δόσεις Klarna / Scalapay) στο νόμισμά σας.",
+      "Λάβετε αμέσως με email τον ονομαστικό κωδικό QR με άμεση υποστήριξη WhatsApp (+39 351 912 7047) έως την είσοδο."
+    ],
+    "h3_s6_2": "Μετακίνηση στο Μιλάνο την Πρωτοχρονιά: νυχτερινό μετρό ATM, ταξί & NCC βαν",
+    "s6_p2": "Μεταξύ 23:00 και 03:30 η ζήτηση για ταξί στο κέντρο του Μιλάνου είναι κορυφαία, γι’ αυτό οι χώροι δίπλα σε σταθμούς μετρό (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) κοντά στο Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) προσφέρουν τεράστια πρακτική ευκολία. Το δίκτυο ATM επεκτείνει τη νυχτερινή λειτουργία στις γραμμές M1, M2, M3, M4 (απευθείας από το αεροδρόμιο Linate έως San Babila) και M5 (CityLife Portello, Cenisio, Monumentale, Domodossola και Garibaldi), με υποστήριξη νυχτερινών λεωφορείων έως το πρωί της 1ης Ιανουαρίου. Για τις κορυφαίες σουίτες σκηνής και DJ booth καταχωρούμε την πινακίδα του οχήματος NCC απευθείας στον υπεύθυνο VIP εισόδου στις οδούς Via Daniele Manin 21, Viale Luigi Camoens 2 και Viale Achille Papa 30 για άμεση άφιξη.",
+    "s6_bullets": [
+      "Κύριοι σταθμοί μετρό για αυτόν τον οδηγό: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — όλοι λίγα λεπτά με τα πόδια από την είσοδο.",
+      "Αν κλείσετε ιδιωτικό οδηγό ή βαν NCC για επιστροφή 03:30–05:00, συμφωνήστε ώρα και ακριβή γωνία ήδη από το απόγευμα.",
+      "Για ιδιωτικό αυτοκίνητο λειτουργούν 24ωρα υπόγεια πάρκινγκ σε Porta Nuova, Cadorna/Sempione και CityLife Portello.",
+      "Για αλλαγές ονομάτων ή οδηγίες πρόσβασης απαντάμε καθημερινά στο WhatsApp +39 351 912 7047 και στο concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Πρακτικός Πίνακας: Διευθύνσεις, Στάσεις Μετρό, Ώρες Άφιξης & Ένδυση",
+    "logisticsHeaders": [
+      "Χώρος",
+      "Διεύθυνση & στάση μετρό",
+      "Προτεινόμενη άφιξη",
+      "Ενδυματολογικός κώδικας"
+    ],
+    "s6_p3": "Μοιραστείτε τον παραπάνω πίνακα στην ομαδική συνομιλία της παρέας σας ώστε όλοι να έχουν την ακριβή διεύθυνση, την πλησιέστερη στάση μετρό και την προτεινόμενη ώρα άφιξης για το Πολυτελές VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)). Η ομάδα μας βρίσκεται στη διάθεσή σας στα επίσημα στοιχεία επικοινωνίας παρακάτω. Πριν αναχωρήσετε από το ξενοδοχείο για το Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), βεβαιωθείτε ότι κάθε μέλος της παρέας έχει αποθηκεύσει την ακριβή διεύθυνση στο κινητό, διαθέτει επαρκή μπαταρία για τον έλεγχο του κωδικού QR και φορά κομψά αλλά άνετα παπούτσια για δείπνο και χορό στους χώρους Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Ποιος είναι ο ασφαλέστερος τρόπος κράτησης για Πολυτελές VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) χωρίς απρόοπτα στην είσοδο;",
+    "faq1_a": "Συγκρίνετε τα Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) και Voya Rooftop Milano (85 m, Viale Achille Papa 30) στον επίσημο πίνακα του πρώτου κεφαλαίου και ολοκληρώστε την κράτηση απευθείας στο Επίσημο Ταμείο αυτής της σελίδας για άμεσο ονομαστικό κωδικό QR.",
+    "faq2_q": "Πρέπει οι καλεσμένοι του δείπνου γκαλά να βγουν από τον χώρο πριν από τα μεσάνυχτα;",
+    "faq2_a": "Όχι. Τόσο στο Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) όσο και στα Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) και Voya Rooftop Milano (85 m, Viale Achille Papa 30), οι καλεσμένοι του δείπνου και του μπουφέ παραμένουν στη θερμαινόμενη αίθουσα για την πρόποση στις 00:00 και όλο το πάρτι έως τις 05:00.",
+    "faq3_q": "Ετοιμάζει η κουζίνα μενού χωρίς γλουτένη, χορτοφαγικό ή προσαρμοσμένο σε αλλεργίες στις 31 Δεκεμβρίου;",
+    "faq3_a": "Ναι. Σημειώστε αλλεργίες ή διατροφικές ανάγκες στις παρατηρήσεις πληρωμής (ή στο WhatsApp +39 351 912 7047) έως τις 29 Δεκεμβρίου ώστε η κουζίνα να σερβίρει προσαρμοσμένα πιάτα ταυτόχρονα με το τραπέζι σας.",
+    "faq4_q": "Μπορούμε να πληρώσουμε με μετρητά στην είσοδο στις 31 Δεκεμβρίου αντί για ηλεκτρονική κράτηση με κάρτα;",
+    "faq4_a": "Οι θέσεις Πρωτοχρονιάς επιβεβαιώνονται αποκλειστικά online με κάρτα (Visa, Mastercard, Amex, Apple Pay, Google Pay ή 3 δόσεις Klarna / Scalapay έως 2.500 EUR)· το σύνολο περιλαμβάνει ήδη Υπηρεσία Concierge & Transaction Fees (20%).",
+    "faq5_q": "Δέχεται η ασφάλεια στην είσοδο φωτογραφία διαβατηρίου ή ταυτότητας στο κινητό;",
+    "faq5_a": "Όχι. Οι ιταλικοί κανονισμοί απαιτούν επίδειξη έγκυρου φυσικού πρωτότυπου εγγράφου (διαβατήριο, ταυτότητα ή δίπλωμα), ειδικά σε χώρους με ηλικιακό όριο 18–29 ετών.",
+    "faq6_q": "Πώς επιστρέφουμε πιο εύκολα στο ξενοδοχείο μετά τις 03:00 από το Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21);",
+    "faq6_a": "Χρησιμοποιήστε τους κοντινούς σταθμούς μετρό (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) κατά το διευρυμένο νυχτερινό ωράριο ATM, πάρτε ταξί από επίσημη πιάτσα μετά τις 03:30 ή κλείστε εκ των προτέρων όχημα NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Σερβιριστό δείπνο γκαλά 5 πιάτων με ζωντανό θέαμα (20:30-05:00) · Είσοδος για πρόποση 23:15 & πάρτι",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Κράτηση online · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Άτομα) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 Άτομα) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Σερβιριστό δείπνο γκαλά 5 πιάτων με ζωντανό θέαμα (19:30-05:30) · Είσοδος κλαμπ από 23:30 με ποτό",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Κράτηση online · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20ός όροφος στα 85 μέτρα · Θαλασσινό μενού 6 πιάτων + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Πανοραμικό θαλασσινό δείπνο 6 πιάτων στον 20ό όροφο (85 μ.) · Παιδικό μενού (0-11 ετών)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Κράτηση online · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console Τραπέζι VIP Privé (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Σερβιριστό δείπνο με απεριόριστο κρασί στο φαγητό & καμπαρέ · Βασιλικός μπουφές με ποτό & πρόποση μεσανύχτων",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Κράτηση online · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (Τραπέζι VIP Privé)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Σερβιριστό δείπνο γκαλά 5 πιάτων με ζωντανό θέαμα · Τραπέζι Super Privé δίπλα στη σκηνή & το DJ booth (100% σαμπάνια)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Κράτηση online · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Επιλογή Πακέτου ανά Προφίλ Παρέας και Ώρα Άφιξης (Ultra-VIP Μιλάνο 2027)",
     "thT2": [
-      "Προφίλ Παρέας & Προτεραιότητα",
-      "Προτεινόμενος Χώρος στο Μιλάνο & Πακέτο",
-      "Τιμή Καταλόγου & Σύνολο Κάρτας (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 Άτομα)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Μενού, Πίστωση Φιαλών και Ωρολόγιο Πρόγραμμα: Ultra-VIP Μιλάνο 2027",
-    "h3_s2_1": "Πιάτα Γκαλά, Κρασί και Σαμπάνια Μεσάνυχτων στο Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Η ακριβής γνώση των παροχών στις 31 Δεκεμβρίου 2026 ξεχωρίζει τα κορυφαία κλαμπ του Μιλάνου από τις πρόχειρες αίθουσες. Philipp's / Phillip's The Plein Hotel Τραπέζι VIP Privé Stage (1.000-10.000 EUR τιμή καταλόγου -> 1.200-12.000 EUR online πληρωμή με κάρτα (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20ός όροφος στα 85 μέτρα (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Υπηρεσία Concierge & Τέλη Συναλλαγής (20%)). Στο Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ισχύουν: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Άτομα) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Η online πληρωμή εμφανίζει την Υπηρεσία Concierge & Τέλη Συναλλαγής (20%) πριν την έγκριση και υποστηρίζει 3 δόσεις μέσω Klarna ή Scalapay.",
-    "h3_s2_2": "Ρυθμός της Βραδιάς από τις 20:00 έως τις 05:00 το Πρωί",
-    "s2_p2": "Η ώρα άφιξης καθορίζει την άνεση για ultra-VIP οικοδεσπότες, επιχειρηματίες και high-end παρέες με Super Privé από 1.000 έως 10.000 EUR, φιάλες Magnum και οδηγό NCC. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Οι καλεσμένοι του δείπνου προσέρχονται 19:45-20:30 με γρήγορη γκαρνταρόμπα, ενώ τα εισιτήρια κλαμπ και τα VIP τραπέζια μπαίνουν 23:15-23:45 για την πρόποση εντός της σάλας.",
-    "h3_s2_3": "Βασικά Σημεία Οργάνωσης (Ultra-VIP Μιλάνο 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Άτομα) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Υπηρεσία Concierge & Τέλη Συναλλαγής (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel Τραπέζι VIP Privé Stage (1.000-10.000 EUR τιμή καταλόγου -> 1.200-12.000 EUR online πληρωμή με κάρτα (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20ός όροφος στα 85 μέτρα (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Υπηρεσία Concierge & Τέλη Συναλλαγής (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Υπηρεσία Concierge & Τέλη Συναλλαγής (20%)."
-    ],
-    "h2_s3": "Ατμόσφαιρα, Επιλογή Κοινού και Ετήσια Ποιότητα: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Γιατί μια Ομάδα Ενεργή 52 Εβδομάδες τον Χρόνο Εγγυάται Άψογη Πρωτοχρονιά",
-    "s3_p1": "Χώροι με μόνιμη κουζίνα, ήχο και VIP εξυπηρέτηση όλο τον χρόνο προσφέρουν στις 31 Δεκεμβρίου 2026 άρτια εμπειρία. 20:30 Voya Rooftop 20ός όροφος στα 85 μέτρα (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Άτομα) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Ακουστική, φωτισμός και ασφάλεια στο Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ακολουθούν τα υψηλότερα μιλανέζικα πρότυπα.",
-    "h3_s3_2": "Θέση Τραπεζιών, Ηλικιακή Ισορροπία και Ακουστική Άνεση (ultra-VIP οικοδεσπότες, επιχειρηματίες και high-end παρέες με Super Privé από 1.000 έως 10.000 EUR, φιάλες Magnum και οδηγό NCC)",
-    "s3_p2": "Το σωστό κοινό μετράει όσο και το μενού. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR τιμή καταλόγου (20%)). Με υπερυψωμένα Super Privé, εξώστες και πανοραμικά τραπέζια, τα Philipp's 10k, Just Me 5k & Voya 20F και Pineta Console, MIB Affari & Super G Cortina εξασφαλίζουν άνετη συζήτηση στο δείπνο και δυνατή διασκέδαση μετά τα μεσάνυχτα.",
-    "h3_s3_3": "Στρατηγική Τραπεζιών VIP και Φιαλών Magnum (Ultra-VIP Μιλάνο 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20ός όροφος στα 85 μέτρα (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Άτομα) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR τιμή καταλόγου (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Άμεση Σύγκριση στο Μιλάνο: Philipp's 10k, Just Me 5k & Voya 20F vs Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Θέα στα 85 Μέτρα, Couture Dinner Show ή Εμβληματικό Κλαμπ στο Πάρκο",
-    "s4_p1": "Η αντιπαραβολή Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F και Pineta Console, MIB Affari & Super G Cortina βοηθά κάθε παρέα να βρει αμέσως τη μουσική, το ντύσιμο και το budget που της ταιριάζει. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Άτομα) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Είσοδος Κλαμπ 23:30 70 -> 84 EUR, Τραπέζι VIP Privé Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Σερβιριστό Εορταστικό Δείπνο 300 -> 360 EUR, Είσοδος Κλαμπ 23:30 80 -> 96 EUR, Τραπέζι VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Παρέες Φίλων, Ζευγάρια, Οικογένειες και Διεθνείς Ταξιδιώτες",
-    "s4_p2": "Η διαφάνεια τιμών και η κάτοψη των χώρων ολοκληρώνουν την επιλογή για Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027. Voya Rooftop Milano · 20ός όροφος στα 85 μέτρα (Viale Achille Papa 30, M5 Portello / CityLife: Θαλασσινό μενού 6 πιάτων · Σερβιριστό Εορταστικό Δείπνο 300 -> 360 EUR, παιδιά έως 11 ετών 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Σερβιριστό Εορταστικό Δείπνο + απεριόριστο κρασί στο δείπνο 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 αίθουσες Είσοδος Κλαμπ 23:30 40 -> 48 EUR, Τραπέζι VIP Privé 350-1.500 EUR) (Console 800-1.500 EUR). Προτείνουμε έναν εκπρόσωπο ανά παρέα για ενιαία πληρωμή με κάρτα ή συνεννόηση στο WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Γρήγοροι Κανόνες Επιλογής (Ultra-VIP Μιλάνο 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR τιμή καταλόγου, Gran Gala (2 Άτομα) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Επίσημη ενημέρωση 17 Δεκεμβρίου 2026: τα TOM. The Ordinary Market και Radio Rooftop 10ος όροφος είναι ΕΞΑΝΤΛΗΜΕΝΑ (SOLD OUT) για τις 31/12/2026, ενώ το Aria Club San Siro είναι κλειστό τον χειμώνα.",
-      "Μετρό M1-M5 + Πάρκινγκ εκτός ZTL + Ιδιωτικοί οδηγοί NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Πρωτότυπο φυσικό διαβατήριο ή αστυνομική ταυτότητα υποχρεωτικά στην είσοδο (δεν γίνονται δεκτές φωτογραφίες στο κινητό).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR τιμή καταλόγου (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Ο έλεγχος εισόδου για Ultra-VIP Μιλάνο 2027 στο Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) απαιτεί Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Ενδυματολογικός κώδικας Smart Elegant, σκούρο σακάκι ή βραδινό φόρεμα ανάλογα με τη σάλα· αθλητικά παπούτσια, φόρμες και σκισμένα τζιν απορρίπτονται ακόμη και με πληρωμένο QR. Πρωτότυπο φυσικό διαβατήριο ή αστυνομική ταυτότητα υποχρεωτικά στην είσοδο (δεν γίνονται δεκτές φωτογραφίες στο κινητό)· η φυλασσόμενη εσωτερική γκαρνταρόμπα παραλαμβάνει τα παλτά αμέσως μετά το QR.",
-    "s5_p2": "Η τήρηση του ωραρίου άφιξης προστατεύει ultra-VIP οικοδεσπότες, επιχειρηματίες και high-end παρέες με Super Privé από 1.000 έως 10.000 EUR, φιάλες Magnum και οδηγό NCC από τον συνωστισμό των μεσάνυχτων σε Parco Sempione, Porta Nuova και CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Αν μια κατηγορία εξαντληθεί, το ανεξάρτητο Super Partes concierge ενημερώνει με ειλικρίνεια και προτείνει μόνο πραγματικά διαθέσιμα κατάλληλα τραπέζια.",
-    "s6_p1": "Κάθε δείπνο, εισιτήριο κλαμπ και VIP τραπέζι αυτού του οδηγού (Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027) κρατείται αποκλειστικά με κάρτα online στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής στο WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna και Scalapay), εμφανίζοντας την Υπηρεσία Concierge & Τέλη Συναλλαγής (20%) πριν τη χρέωση (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) με άμεση ψηφιακή απόδειξη.",
-    "s6_p2": "Η πρόσβαση σε Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) και Pineta Console, MIB Affari & Super G Cortina είναι άμεση μέσω Μετρό M1-M5 + Πάρκινγκ εκτός ZTL + Ιδιωτικοί οδηγοί NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Μετακινηθείτε με αδειοδοτημένα λευκά ταξί, ιδιωτικό οδηγό NCC Mercedes V-Class ή το νυχτερινό μετρό ATM M1-M5 και λεωφορεία NM1-NM4 αποφεύγοντας τις κάμερες ZTL. Για αφίξεις από τα αεροδρόμια Malpensa MXP, Linate M4 ή Bergamo BGY κλείστε ιδιωτικό οδηγό στο WhatsApp +39 351 912 7047.",
-    "faq1_q": "Πώς λειτουργούν οι τιμές και η online κράτηση με κάρτα (20%) για Ultra-VIP Μιλάνο 2027;",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Άτομα) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Κάθε δείπνο, εισιτήριο κλαμπ και VIP τραπέζι αυτού του οδηγού (Ultra-VIP & High-End Πρωτοχρονιά Μιλάνο 2027) κρατείται αποκλειστικά με κάρτα online στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής στο WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna και Scalapay), εμφανίζοντας την Υπηρεσία Concierge & Τέλη Συναλλαγής (20%) πριν τη χρέωση (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) με άμεση ψηφιακή απόδειξη.",
-    "faq2_q": "Ποιοι ανοιχτοί χώροι στο Μιλάνο ξεχωρίζουν για Ultra-VIP Μιλάνο 2027 στις 31 Δεκεμβρίου 2026;",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR τιμή καταλόγου, Gran Gala (2 Άτομα) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Επίσημη ενημέρωση 17 Δεκεμβρίου 2026: τα TOM. The Ordinary Market και Radio Rooftop 10ος όροφος είναι ΕΞΑΝΤΛΗΜΕΝΑ (SOLD OUT) για τις 31/12/2026, ενώ το Aria Club San Siro είναι κλειστό τον χειμώνα.",
-    "faq3_q": "Τι ισχύει για dress code, ταυτότητα και πρόσβαση στο Philipp's 10k, Just Me 5k & Voya 20F;",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Πρωτότυπο φυσικό διαβατήριο ή αστυνομική ταυτότητα υποχρεωτικά στην είσοδο (δεν γίνονται δεκτές φωτογραφίες στο κινητό). Μετρό M1-M5 + Πάρκινγκ εκτός ZTL + Ιδιωτικοί οδηγοί NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Ραμμένο κοστούμι ή βραδινή τουαλέτα υψηλής ραπτικής"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Βραδινή επίσημη εμφάνιση ή ύφος δεκαετίας ’20 Υπέροχος Γκάτσμπυ"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Σκούρο κοστούμι ή κομψό βραδινό ένδυμα"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Περιποιημένη βραδινή κομψότητα (κόκκινο-μαύρο, 18-29 ετών)"
+      ]
+    ]
   },
   "hu": {
-    "title": "Ultra-VIP & Luxus Szilveszter Milánó 2027: Privé 10.000 EUR-ig",
-    "disp": "Ultra-VIP Szilveszter",
-    "exc": "Ultra-VIP Szilveszter Milánóban (Szilveszter 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Online kártyás foglalás (20%) a nightlifemilan.com oldalon.",
-    "primaryAnc": "hivatalos Super Privé asztalfoglalás: Philipp's 10.000 EUR, Just Me 5.000 EUR és Voya 20. emelet",
-    "h2_s1": "Ultra-VIP & Luxus Szilveszter Milánó 2027: Hivatalos Árak, Valós Szabad Helyek és Közvetlen Kártyás Foglalás",
-    "h3_s1_intro": "Miért foglalják le 1.000 és 10.000 EUR közötti Super Privé színpadi páholyt, Magnum pezsgőket és NCC sofőrt igénylő ultra-VIP vendégek a Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F asztalait a december végi teltház előtt",
-    "lead_pre": "A kijelölt asztallal, ellenőrzött árakkal és zökkenőmentes belépéssel tervezett Ultra-VIP & Luxus Szilveszter Milánó 2027 kiindulópontja a",
-    "lead_post": "ahol a Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) és a Pineta Console, MIB Affari & Super G Cortina helyei kizárólag online bankkártyával a nightlifemilan.com oldalon vagy a WhatsApp +39 351 912 7047 számon küldött hivatalos kártyás linken (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna és Scalapay) igazolhatók vissza. Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vendég) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Minden rendelés azonnal névre szóló QR-kódot és concierge-asztalbeosztást ad.",
-    "deep_p2": "Ultra-VIP & High-End Milánó (Szilveszter 2027): Philipp's / Phillip's The Plein Hotel VIP Privé Asztal Stage (1.000-10.000 EUR listaár -> 1.200-12.000 EUR online bankkártyás fizetés (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. emelet 85 méter magasan (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). A Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) belső tere egyetlen fedél alatt köti össze az ünnepi gálavacsorát és az éjféli táncteret, így 1.000 és 10.000 EUR közötti Super Privé színpadi páholyt, Magnum pezsgőket és NCC sofőrt igénylő ultra-VIP vendégek a desszert és az éjféli visszaszámlálás között is fűtött, elegáns térben maradnak. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 vendég) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbelépő 23:30-tól 70 -> 84 EUR, VIP Privé Asztal Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Felszolgált Gálavacsora 300 -> 360 EUR, Klubbelépő 23:30-tól 80 -> 96 EUR, VIP Privé Asztal 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. emelet 85 méter magasan (Viale Achille Papa 30, M5 Portello / CityLife: 6 fogásos tengeri menü · Felszolgált Gálavacsora 300 -> 360 EUR, gyermekek 11 éves korig 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-szolgáltatás és tranzakciós díj (20%)).",
-    "deep_p3": "Hivatalos állás 2026. december 17-én: a TOM. The Ordinary Market és a 10. emeleti Radio Rooftop TELTHÁZAS (SOLD OUT) december 31-re, az Aria Club San Siro pedig télen zárva tart. A Ultra-VIP & Luxus Szilveszter Milánó 2027 iránt érdeklődők kizárólag valóban nyitott helyszíneket vetnek össze: Philipp's / Phillip's Stage (1.000-10.000 EUR listaár, Gran Gala (2 vendég) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Minden online végösszeg előre tartalmazza a Concierge-szolgáltatás és tranzakciós díj (20%) tételét.",
-    "h3_s1_t1": "Hivatalos Ár- és Csomagtáblázat: Ultra-VIP Szilveszter",
-    "thT1Formula": "Megerősített 12.31. Csomag és Időpont",
+    "title": "Exkluzív VIP Szilveszter 2027 Milánó: Super Privé 10.000 €",
+    "disp": "Exkluzív VIP 2027",
+    "exc": "Exkluzív VIP Szilveszter 2027 Milánó: Super Privé 10.000 €: valós összehasonlítás, menük, korosztályok, éjszakai metró és kártyás foglalás (20%) a nightlifemilan.com oldalon.",
+    "primaryAnc": "hivatalos Exkluzív VIP 2027 foglalás a nightlifemilan.com oldalon",
+    "h2_s1": "Exkluzív VIP Szilveszter 2027 Milánó: Super Privé 10.000 €: Valós Összehasonlítás, Szabad Helyek és Hivatalos Ártáblázat",
+    "h3_s1_intro": "Hogyan válasszon biztosra Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) témában fagyos sorban állás nélkül",
+    "lead_pre": "A december 31-i este megtervezése Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) fókusszal a konyháról, az akusztikáról és a valódi vendégkörről szóló ellenőrzött tényekkel indul a",
+    "lead_post": "felületén, ahol valós időben szerepel Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) és Voya Rooftop Milano (85 m, Viale Achille Papa 30), olyan válogatott alternatívákkal együtt, mint Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). A(z) Exkluzív VIP 2027 keretében a(z) Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina terei egyetlen fűtött tető alatt kötik össze a gálavacsorát és az éjféli klubestet. Minden hely kizárólag biztonságos online kártyás fizetéssel a nightlifemilan.com oldalon vagy hivatalos WhatsApp fizetési linken (+39 351 912 7047; Visa, Mastercard, Amex, Apple Pay, Google Pay, illetve 2.500 EUR-ig 3 kamatmentes Klarna vagy Scalapay részlet) igazolódik vissza azonnali névre szóló QR-kóddal.",
+    "deep_p2": "Milánói helyzetkép 2026. december 17-én: szilveszter estére a TOM. The Ordinary Market és a Radio Rooftop minden helye elkelt, míg a nyári szabadtéri Aria Club San Siróban a teljes téli szezonban tavaszig zárva tart. A(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) iránt érdeklődő vendégeket ellenben ellenőrzött, fűtött belső helyek várják a(z) Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina helyszínein, közvetlen átmenettel a vacsorától a táncparkettig.",
+    "h3_s1_t1": "Hivatalos December 31-i Csomag- és Ártáblázat (Exkluzív VIP 2027)",
+    "thT1Formula": "Megerősített csomag és idők",
+    "h3_s1_t2": "A táblázat használata és közvetlen foglalás az alábbi Hivatalos Pénztárban",
+    "deep_p3": "A fenti egyetlen összehasonlító táblázat összefoglalja a(z) Exkluzív VIP 2027 kapcsán a pontos címeket, idősávokat, a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) hivatalos listaárait és a kártyás végösszeget, amely átláthatóan tartalmazza a Concierge-szolgáltatást és Transaction Fees díjat (20%; az ötnapos apricai alpesi csomagnál 15%). A kiválasztott sor Foglalás gombjára kattintva közvetlenül az alábbi Hivatalos Pénztárhoz ugrik, rejtett helyszíni felárak nélkül.",
+    "h2_s2": "Hogyan Zajlik az Este: Konyha, Élő Műsor és Zene 05:00 Óráig",
+    "h3_s2_1": "Saját állandó konyha, ételallergiák és borfelszolgálás az asztalnál",
+    "s2_p1": "A(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) kiválasztásakor a saját állandó konyha a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) és Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) helyszínein nyugodt éttermi ütemben biztosítja az előételek, a meleg olasz első fogások, a főétel és a desszert felszolgálását 23:45 előtt. Az étkezési igényeket — vegetáriánus menü, cöliákiás gluténmentes fogások, laktózmentes étrend vagy tengeri herkentyű allergia — elég december 29-ig beírni a rendelési megjegyzésbe. Az 1.000 és 10.000 EUR közötti Super Privé asztaloknál a kiszolgálás hőszigetelt hűtőket biztosít a Magnum és Jeroboam palackokhoz, kristálypoharakat, kézműves tonikokat, friss gyümölcsöt és előzetes egyeztetést a vezető sommelier-vel. Gasztronómiai és akusztikai szempontból a(z) Exkluzív VIP 2027 kínálatába válogatott helyszínek — mint a Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) és a Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) — az igazi milánói ünnepi hagyományokat (asztalnál felszolgált kézműves panettone, éjjel egy óra után kínált szerencsehozó meleg lencse, valamint Franciacorta vagy pezsgő) kiegyensúlyozott vacsora-hangerővel ötvözik, így kényelmesen beszélgethettek a tánctér teljes megnyitása előtt.",
+    "h3_s2_2": "A vacsora alatti élő műsortól az éjféli koccintásig ugyanazon fűtött tető alatt",
+    "s2_p2": "A második nagy előny a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) és Voya Rooftop Milano (85 m, Viale Achille Papa 30) foglalásánál (Exkluzív VIP 2027), hogy egész éjjel ugyanabban a fűtött épületben maradhatnak. Míg egy tánctér nélküli étterem vendégei 23:40-kor a ködös utcán keresnek szabad taxit, itt az élő előadók fogásról fogásra építik a hangulatot, elvezetnek a 00:00 órás visszaszámláláshoz pohárral a kézben, majd 05:00 óráig DJ-szett következik újabb ruhatári sorban állás nélkül.",
+    "h3_s2_3": "Öt gyakorlati tanács a nyugodt gálavacsorához és az éjféli átmenethez",
+    "s2_bullets": [
+      "Érkezzen a gálavacsorára 19:45 és 20:30 között a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) bejáratához a gyors ruhatár és a melegen tálalt előétel érdekében.",
+      "Írja be az ételallergiákat, a vegetáriánus menüt vagy a közös csoportnevet közvetlenül a fizetési megjegyzésbe vagy a WhatsApp +39 351 912 7047 számra.",
+      "23:15-ös koccintós vagy 23:30-as klubbelépővel a(z) Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) vagy Voya Rooftop Milano (85 m, Viale Achille Papa 30) helyszínre érkezzen legalább húsz perccel éjfél előtt.",
+      "Készítse elő telefonján az e-mailben kapott névre szóló QR-kódot a fizikai eredeti útlevéllel vagy személyi igazolvánnyal együtt.",
+      "Ha a barátok külön kártyával fizetnek, de egy vacsoraasztalnál szeretnének ülni, írják be ugyanazt a csoportnevet a megjegyzésbe."
+    ],
+    "h2_s3": "A Közönség Valódi Életkora, Teremtérkép és a Vacsora meg a VIP Páholy Különbsége",
+    "h3_s3_1": "Kik járnak valójában az egyes termekbe: korosztályok és hangulat",
+    "s3_p1": "Gyakori szilveszteri hiba pusztán plakát alapján foglalni a szomszédos asztalok valódi életkorának ismerete nélkül. A(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) körében a korosztályos profilt (30-55) a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) környezetében következetesen védik a bejáratnál: a Via Messina 38 alatti Pineta kizárólag 18–29 éveseket enged be, a Torre Branca alatti Just Me és a Porta Nuovában működő Philipp’s elegáns, 28–48 éves közönséget vonz, a Voya Rooftop 20. emelete párokat, nemzetközi utazókat és igényes egyetemi társaságokat fogad, a Carlsberg ØL pedig gyermekes családoknak is ideális.",
+    "h3_s3_2": "Hogyan működnek az éjfél utáni VIP asztalok és a 100% italkeret",
+    "s3_p2": "Azok a társaságok, amelyek hajnalig saját privát bázist szeretnének a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) vagy Voya Rooftop Milano (85 m, Viale Achille Papa 30) falai között, vacsora plusz páholy kombinációt vagy 23:30-tól külön VIP asztalt választanak. Míg a kizárólag vacsorára szóló asztalok egy részét 23:45 körül átrendezik a középső tánctér megnyitásához, a foglalt VIP páholy 05:00-ig az Önöké marad, és a minimumfogyasztás 100%-át a hivatalos itallap pezsgőire és prémium párlataira váltja saját pincérrel és elsőbbségi belépéssel. A 3.000, 5.000 és 10.000 EUR értékű színpadi páholyok vendégeinek személyes VIP fogadást szervezünk a járdától, emelt, elkülönített pódiumot, dedikált biztonsági személyzetet a páholy közelében és ritka évjáratok előjegyzését december 29-ig.",
+    "h3_s3_3": "A megfelelő asztalzóna kiválasztása az alaprajzon",
+    "s3_bullets": [
+      "Felszolgált gálavacsora-asztal: ideális pároknak és kisebb társaságoknak, akik 20:00–23:45 között a gasztronómiára figyelnek, utána pedig szabadon táncolnak.",
+      "Vacsora + egész éjszakás VIP páholy csomag: megőrzi saját ülőhelyüket az első előételtől hajnali ötig.",
+      "Tánctéri páholy vagy panorámás karzat: kiváló egyensúly a zenei hangulat, a saját kanapék és a palackszerviz között.",
+      "Színpadi vagy DJ-pult melletti Super Privé: emelt rálátás, elkülönülés a tömegtől és legmagasabb kiszolgálási prioritás.",
+      "Single Pass egyéni hely megosztott asztalnál: egyedül utazóknak, pároknak vagy hármasoknak azonos korosztályú társaságban."
+    ],
+    "h2_s4": "Hogyan Válasszon Társasága Szerint és További Ünnepi Dátumok Milánóban",
+    "h3_s4_1": "Párok, vegyes baráti társaságok, egyéni utazók vagy gyermekes családok",
+    "s4_p1": "Minden társaság más szempontok szerint éli meg a(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) élményét. A vacsora közbeni nyugodt beszélgetést értékelő párok a panorámát vagy a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) történelmi termeit kedvelik; a nyolc–tizenkét fős, vegyes zenei ízlésű baráti körök a tágas vagy két külön tánctérrel rendelkező helyeken, mint a(z) Voya Rooftop Milano (85 m, Viale Achille Papa 30) és Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), érzik a legjobban magukat, míg az egyéni utazók és párok korosztályos egyéni helyeket foglalhatnak.",
+    "h3_s4_2": "Több mint december 31.: karácsony december 25-én, január 13. és téli esték",
+    "s4_p2": "Ha több ünnepi napot tölt Milánóban a(z) Exkluzív VIP 2027 és Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) idején, az ellenőrzött program az egész hetet lefedi: 2026. december 25-én, csütörtökön a Voya Rooftop 20. emelete hivatalos karácsonyi menüt szolgál fel 85 méterrel a CityLife felett, a Just Me a hét minden estéjén nyitva tart a Torre Branca alatt, 2027. január 13-án, szerdán pedig ott rendezik a hivatalos Ortodox Újévet.",
+    "h3_s4_3": "Kétperces döntési segédlet a társaságnak",
+    "s4_bullets": [
+      "360 fokos kilátást szeretne a 20. emeleten (85 méter) és hatfogásos tengeri menüt: válassza a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vagy a Voya Rooftop helyszínét.",
+      "Élő színpadi műsort keres vacsora közben és csúcsklubot hajnalig: hasonlítsa össze a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) és Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ajánlatát.",
+      "Az egész társaság 18–29 éves, korlátlan vacsorabort és két zenetermet szeretnének: foglalják le a Pinetát a Via Messina 38 alatt.",
+      "12 év alatti gyermekekkel utazik és nyugodt ültetett vacsorát keres a központban: válassza a Carlsberg ØL-t a Porta Nuovánál vagy a Voya gyermekmenüjét.",
+      "Két terem között vacillál: küldje el a létszámot és az átlagéletkort a WhatsApp +39 351 912 7047 számra pártatlan tanácsért."
+    ],
+    "h2_s5": "Férfi és Női Öltözködés, Eredeti Okmány és Teltházas Klubok",
+    "h3_s5_1": "Mit vegyen fel (és mit kerüljön) a gördülékeny szilveszteri belépéshez",
+    "s5_p1": "December 31-én az igényes esti megjelenés a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) és Voya Rooftop Milano (85 m, Viale Achille Papa 30) bejáratánál minden vendég számára megőrzi az ünnepi hangulatot. Uraknak a sötét öltöny vagy zakó inggel és tiszta alkalmi cipővel a biztos választás; szabadidőruhát, kapucnis pulóvert, baseballsapkát, sportos oldaltáskát és futócipőt nem engednek be. Hölgyeknek az estélyi ruha, bársony- vagy selyemkosztüm és kényelmes magassarkú vagy elegáns bokacsizma tökéletes, őrzött belső ruhatárral.",
+    "h3_s5_2": "Kötelező fizikai eredeti útlevél vagy személyi igazolvány a biztonsági ellenőrzésnél",
+    "s5_p2": "Az olasz közbiztonsági előírások alapján a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) és a(z) 30-55 korosztályú termek biztonsági személyzetének érvényes fizikai eredeti okmányt (útlevél, személyi igazolvány vagy jogosítvány) kell ellenőriznie. A telefonon mutatott igazolványfotót nem fogadják el.",
+    "s5_bullets": [
+      "Mindig vigyen magával fizikai eredeti útlevelet, személyi igazolványt vagy jogosítványt — a telefonos fotót elutasítják.",
+      "Érkezzen együtt társaságával a foglalt sávhoz, nyitott QR-kóddal és maximális kijelzőfényerővel.",
+      "Fogyasszon mértékkel érkezés előtt: az olasz törvények kötelezik a vezetőséget a láthatóan ittas személyek beléptetésének megtagadására.",
+      "Belépés után azonnal adja le télikabátját az őrzött belső ruhatárban."
+    ],
+    "h3_s5_3": "Nyílt tájékoztatás a már teltházas és télen zárva tartó klubokról",
+    "s5_p3": "Hogy ne veszítsen időt elavult hirdetésekkel a(z) Exkluzív VIP 2027 kapcsán, nyíltan jelezzük: 2026. december 31-re a TOM. The Ordinary Market és a Radio Rooftop hivatalosan megtelt, a San Siró-i nyári Aria Club pedig egész télen zárva tart. A(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vagy az összehasonlított helyszínek foglalása ezen útmutató Hivatalos Pénztárában garantált belépést nyújt.",
+    "h2_s6": "Éjszakai Metró, Taxik, Privát NCC Sofőr és a Kártyás Foglalás Lépései",
+    "h3_s6_1": "Hogyan működik az azonnali kártyás fizetés és mit tartalmaz a végösszeg",
+    "s6_p1": "A nightlifemilan.com felületén nincsenek utcai készpénzes előlegek vagy bizonytalan papírlisták: a helyed a(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) programra azonnal, online kártyával, Apple Payjel, Google Payjel vagy 3 kamatmentes részletben a Klarna és Scalapay révén (2.500 EUR-ig) biztosítható. A fizetés előtt látható végösszeg nyíltan tartalmazza a helyszín hivatalos árát, valamint a Concierge-szolgáltatást és a Transaction Fees díját (20%; 15% kizárólag az öt napos apricai alpesi csomagnál), rejtett helyszíni felár nélkül.",
+    "s6_steps": [
+      "Válassza ki a helyszínt (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vagy egy összehasonlított opciót) és a kívánt csomagot az oldal Hivatalos Pénztárában.",
+      "Adja meg a pontos létszámot, és írja be a megjegyzésbe az esetleges allergiákat vagy a közös asztalnevet.",
+      "Fejezze be a biztonságos kártyás fizetést (vagy 3x Klarna / Scalapay részletet) a választott pénznemben.",
+      "Azonnal megkapja e-mailben névre szóló QR-igazolását közvetlen WhatsApp támogatással (+39 351 912 7047) a belépésig."
+    ],
+    "h3_s6_2": "Közlekedés Milánóban szilveszter éjjel: ATM éjszakai metró, taxik és NCC kisbuszok",
+    "s6_p2": "23:00 és 03:30 között Milánó belvárosában rendkívül erős a taxik iránti kereslet, ezért a metrómegállókhoz (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) közeli címek a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) környékén hatalmas gyakorlati előnyt jelentenek. Az ATM városi hálózata szilveszter éjjel meghosszabbítja az M1, M2, M3, M4 (közvetlen kapcsolat a Linate repülőtértől a San Babiláig) és az M5 (CityLife Portello, Cenisio, Monumentale, Domodossola és Garibaldi) vonalak üzemidejét, éjszakai buszokkal január 1. reggeléig. A kiemelt színpadi és DJ-pult melletti páholyoknál előre regisztráljuk az NCC jármű rendszámát a VIP bejárat vezetőjénél a Via Daniele Manin 21, Viale Luigi Camoens 2 és Viale Achille Papa 30 címeken a várakozásmentes érkezéshez.",
+    "s6_bullets": [
+      "Fő metrómegállók ehhez az útmutatóhoz: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — mindegyik néhány perc sétára a bejárattól.",
+      "Ha 03:30 és 05:00 közötti hazaútra privát sofőrt vagy NCC kisbuszt rendel, már délután rögzítse az időpontot és a pontos utcasarkot.",
+      "Saját autóval érkezőknek 0–24 órás mélygarázsok állnak rendelkezésre a Porta Nuova, Cadorna/Sempione és CityLife Portello környékén.",
+      "Névmódosítás vagy útvonalkérdés esetén naponta válaszolunk a WhatsApp +39 351 912 7047 számon és a concierge@nightlifemilan.com címen."
+    ],
+    "h3_s6_3": "Gyakorlati Táblázat: Címek, Metrómegállók, Érkezési Idősávok és Öltözet",
+    "logisticsHeaders": [
+      "Helyszín",
+      "Cím és metrómegálló",
+      "Ajánlott érkezés",
+      "Öltözködés"
+    ],
+    "s6_p3": "Ossza meg a fenti áttekintő táblázatot társasága csoportjában, hogy mindenkinél kéznél legyen a pontos utcacím, a legközelebbi metrómegálló és az ajánlott érkezési idő a(z) Exkluzív VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) programhoz. Csapatunk az alábbi hivatalos elérhetőségeken áll rendelkezésére. Mielőtt elindultok a szállodából a Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) felé, ellenőrizzétek, hogy a társaság minden tagja elmentette-e a pontos házszámot a telefonjára, fel van-e töltve a készülék a QR-kód bemutatásához, és elegáns, mégis kényelmes cipőt választott-e a(z) Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina termeibe.",
+    "faq1_q": "Mi a legbiztonságosabb módja a(z) Exkluzív VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) lefoglalásának beléptetési gondok nélkül?",
+    "faq1_a": "Hasonlítsa össze a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) és Voya Rooftop Milano (85 m, Viale Achille Papa 30) ajánlatát az első fejezet hivatalos táblázatában, és foglaljon közvetlenül az oldal Hivatalos Pénztárában az azonnali névre szóló QR-kódért.",
+    "faq2_q": "El kell hagyniuk a gálavacsora vendégeinek a helyszínt éjfél előtt és újra sorba állni?",
+    "faq2_a": "Nem. Mind a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), mind a(z) Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) és Voya Rooftop Milano (85 m, Viale Achille Papa 30) helyszínén a vacsora- és büfévendégek a fűtött teremben maradnak a 00:00 órás koccintásra és a 05:00-ig tartó bulira.",
+    "faq3_q": "Készít a konyha gluténmentes, vegetáriánus vagy allergiabarát menüt december 31-én?",
+    "faq3_a": "Igen. Írja be az allergiát vagy étrendet a fizetési megjegyzésbe (vagy a WhatsApp +39 351 912 7047 számra) december 29-ig, és a konyha az asztalával egy időben tálalja az igazított fogásokat.",
+    "faq4_q": "Fizethetünk készpénzzel a bejáratnál december 31-én az online kártyás foglalás helyett?",
+    "faq4_a": "A szilveszteri helyek kizárólag online kártyával igazolhatók vissza (Visa, Mastercard, Amex, Apple Pay, Google Pay vagy 2.500 EUR-ig 3x Klarna / Scalapay); a végösszeg tartalmazza a Concierge-szolgáltatást és Transaction Fees díjat (20%).",
+    "faq5_q": "Elfogadja a biztonsági szolgálat az útlevélről vagy igazolványról telefonon mutatott fotót?",
+    "faq5_a": "Nem. Az olasz előírások érvényes fizikai eredeti okmányt (útlevél, személyi igazolvány vagy jogosítvány) követelnek meg, különösen a 18–29 éves korhatárú helyeken.",
+    "faq6_q": "Hogyan jutunk vissza legkönnyebben a szállodába hajnali 03:00 után a(z) Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) helyszínről?",
+    "faq6_a": "Használja a közeli metrómegállókat (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) az ATM meghosszabbított éjszakai üzemidejében, vegyen igénybe hivatalos taxiállomást 03:30 után, vagy rendeljen előre engedélyezett NCC sofőrt.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Felszolgált 5 fogásos gálavacsora élő színpadi műsorral (20:30-05:00) · Belépés az éjféli koccintásra 23:15-től és buli",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Foglalás · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 vendég) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 vendég) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Felszolgált 5 fogásos gálavacsora élő színpadi műsorral (19:30-05:30) · Klubbelépő 23:30-tól itallal",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Foglalás · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. emelet 85 méter magasan · 6 fogásos tengeri menü + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 fogásos panorámás tengeri gálavacsora a 20. emeleten (85 m) · Gyermekmenü (0-11 év)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Foglalás · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé Asztal (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Felszolgált vacsora korlátlan borfogyasztással a vacsora alatt és kabaréval · Állófogadásos királyi büfé itallal és éjféli koccintással",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Foglalás · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé Asztal)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Felszolgált 5 fogásos gálavacsora élő színpadi műsorral · Super Privé asztal a színpad és DJ-pult mellett (100% pezsgőkeret)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Foglalás · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Csomagválasztás Társaság és Érkezési Idő Szerint (Ultra-VIP Szilveszter)",
     "thT2": [
-      "Vendégprofil és Prioritás",
-      "Ajánlott Milánói Helyszín és Csomag",
-      "Listaár és Kártyás Összeg (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 vendég)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Menük, Palackkeret és Éjszakai Menetrend: Ultra-VIP Szilveszter",
-    "h3_s2_1": "Gálafogások, Borcsomag és Éjféli Pezsgő a Philipp's 10k, Just Me 5k & Voya 20F Termében",
-    "s2_p1": "A 2026. december 31. éjszakájára szóló jegy pontos tartalmának ismerete választja el Milánó vezető házait az alkalmi termektől. Philipp's / Phillip's The Plein Hotel VIP Privé Asztal Stage (1.000-10.000 EUR listaár -> 1.200-12.000 EUR online bankkártyás fizetés (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. emelet 85 méter magasan (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-szolgáltatás és tranzakciós díj (20%)). A Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F kínálata: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vendég) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Az online fizetés jóváhagyás előtt mutatja a Concierge-szolgáltatás és tranzakciós díj (20%) díját, Klarna és Scalapay 3 részlettel.",
-    "h3_s2_2": "Az Este Ritmusa a 20:00 Órás Vacsorától Hajnali 05:00-ig",
-    "s2_p2": "Az érkezés ideje meghatározza 1.000 és 10.000 EUR közötti Super Privé színpadi páholyt, Magnum pezsgőket és NCC sofőrt igénylő ultra-VIP vendégek kényelmét. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. A vacsoravendégek 19:45 és 20:30 között gyors ruhatárral foglalnak helyet, míg a klubjegyes és VIP-asztalos vendégek 23:15 és 23:45 között érkezve már bent koccintanak éjfélkor.",
-    "h3_s2_3": "Gyakorlati Tudnivalók (Ultra-VIP Szilveszter)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vendég) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-szolgáltatás és tranzakciós díj (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé Asztal Stage (1.000-10.000 EUR listaár -> 1.200-12.000 EUR online bankkártyás fizetés (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. emelet 85 méter magasan (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Concierge-szolgáltatás és tranzakciós díj (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Concierge-szolgáltatás és tranzakciós díj (20%)."
-    ],
-    "h2_s3": "Hangulat, Közönségszűrés és Egész Éves Minőség: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Miért Nyújt Hibátlan Szilvesztert az Évi 52 Héten Át Működő Csapat",
-    "s3_p1": "Az egész évben saját konyhával, hangtechnikával és VIP-szervizzel dolgozó klubok 2026. december 31. éjjelén is biztos kezekben tartják az estét. 20:30 Voya Rooftop 20. emelet 85 méter magasan (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 vendég) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). A Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F akusztikája, fénytechnikája és biztonsága a legmagasabb milánói szintet hozza.",
-    "h3_s3_2": "Asztalelhelyezés, Korosztályi Egyensúly és Akusztika (1.000 és 10.000 EUR közötti Super Privé színpadi páholyt, Magnum pezsgőket és NCC sofőrt igénylő ultra-VIP vendégek)",
-    "s3_p2": "A megfelelő közönség ugyanolyan fontos, mint a menü. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listaár (20%)). Az emelt Super Privé páholyok, galériák és panorámaasztalok révén a Philipp's 10k, Just Me 5k & Voya 20F és a Pineta Console, MIB Affari & Super G Cortina vacsora alatt kellemes beszélgetést, éjfél után pedig telt házas klubhangulatot biztosít.",
-    "h3_s3_3": "VIP-Asztal és Magnum Palack Stratégia (Ultra-VIP Szilveszter)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. emelet 85 méter magasan (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 vendég) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listaár (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Közvetlen Milánói Összehasonlítás: Philipp's 10k, Just Me 5k & Voya 20F vs. Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panoráma 85 Méteren, Couture Dinner Show vagy Ikonikus Parkklub",
-    "s4_p1": "A Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F és a Pineta Console, MIB Affari & Super G Cortina összevetésével percek alatt kiválasztható a zenei stílusban, öltözködésben és keretben leginkább passzoló helyszín. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 vendég) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbelépő 23:30-tól 70 -> 84 EUR, VIP Privé Asztal Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Felszolgált Gálavacsora 300 -> 360 EUR, Klubbelépő 23:30-tól 80 -> 96 EUR, VIP Privé Asztal 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Baráti Társaságok, Párok, Családok és Külföldi Utazók",
-    "s4_p2": "Az átlátható árak és a teremrajz teljessé teszik a döntést (Ultra-VIP & Luxus Szilveszter Milánó 2027). Voya Rooftop Milano · 20. emelet 85 méter magasan (Viale Achille Papa 30, M5 Portello / CityLife: 6 fogásos tengeri menü · Felszolgált Gálavacsora 300 -> 360 EUR, gyermekek 11 éves korig 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Felszolgált Gálavacsora + korlátlan borfogyasztás a vacsoránál 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 terem Klubbelépő 23:30-tól 40 -> 48 EUR, VIP Privé Asztal 350-1.500 EUR) (Console 800-1.500 EUR). Érdemes egy asztalkapitánynak egyben rendezni a kártyás rendelést vagy egyeztetni a WhatsApp +39 351 912 7047 számon.",
-    "h3_s4_3": "Gyors Döntési Szempontok (Ultra-VIP Szilveszter)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR listaár, Gran Gala (2 vendég) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Hivatalos állás 2026. december 17-én: a TOM. The Ordinary Market és a 10. emeleti Radio Rooftop TELTHÁZAS (SOLD OUT) december 31-re, az Aria Club San Siro pedig télen zárva tart.",
-      "M1-M5 metró + ZTL-en kívüli parkolóházak + Privát NCC Mercedes V-osztály sofőrök · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Eredeti fizikai útlevél vagy személyi igazolvány kötelező a bejáratnál (telefonon mutatott fotót a biztonsági szolgálat nem fogad el).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR listaár (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "A beléptetés a Ultra-VIP Szilveszter estjén a Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) bejáratánál Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown megjelenést vár el. Smart Elegant dress code, sötét zakó vagy estélyi ruha a helyszínnek megfelelően; edzőcipőben, melegítőben és szakadt farmerban kifizetett QR-kóddal sem engednek be. Eredeti fizikai útlevél vagy személyi igazolvány kötelező a bejáratnál (telefonon mutatott fotót a biztonsági szolgálat nem fogad el); az őrzött belső ruhatár közvetlenül a QR-ellenőrzés után átveszi a kabátokat.",
-    "s5_p2": "Az igazoláson szereplő érkezési sáv betartása megkíméli 1.000 és 10.000 EUR közötti Super Privé színpadi páholyt, Magnum pezsgőket és NCC sofőrt igénylő ultra-VIP vendégek vendégeit az éjféli torlódástól a Parco Sempione, Porta Nuova és CityLife környékén. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Ha egy szektor betelik, független Super Partes concierge-ünk őszintén jelzi, és csak valóban szabad, illő asztalt ajánl.",
-    "s6_p1": "Az útmutatóban (Ultra-VIP & Luxus Szilveszter Milánó 2027) szereplő minden vacsora, klubbelépő és VIP-asztal kizárólag online bankkártyával a nightlifemilan.com oldalon vagy a WhatsApp +39 351 912 7047 számon küldött hivatalos kártyás linken (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna és Scalapay) foglalható, a fizetés előtt pontosan feltüntetett Concierge-szolgáltatás és tranzakciós díj (20%) mellett (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)), azonnali visszaigazolással.",
-    "s6_p2": "A Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) és a Pineta Console, MIB Affari & Super G Cortina könnyen elérhető a M1-M5 metró + ZTL-en kívüli parkolóházak + Privát NCC Mercedes V-osztály sofőrök · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello útvonalon. Válasszon hivatalos fehér taxit, privát NCC Mercedes V-osztály sofőrt vagy az ATM éjszakai M1-M5 metrót és NM1-NM4 buszokat a ZTL kamerazónák elkerülésével. Malpensa MXP, Linate M4 vagy Bergamo BGY érkezéskor privát sofőr kérhető a WhatsApp +39 351 912 7047 számon.",
-    "faq1_q": "Hogyan működnek az árak és az online kártyás foglalás (20%) a(z) Ultra-VIP Szilveszter esetén?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 vendég) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Az útmutatóban (Ultra-VIP & Luxus Szilveszter Milánó 2027) szereplő minden vacsora, klubbelépő és VIP-asztal kizárólag online bankkártyával a nightlifemilan.com oldalon vagy a WhatsApp +39 351 912 7047 számon küldött hivatalos kártyás linken (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna és Scalapay) foglalható, a fizetés előtt pontosan feltüntetett Concierge-szolgáltatás és tranzakciós díj (20%) mellett (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)), azonnali visszaigazolással.",
-    "faq2_q": "Mely nyitva tartó milánói helyszínek a legjobbak Ultra-VIP Szilveszter témában 2026. december 31. éjjelén?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR listaár, Gran Gala (2 vendég) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Hivatalos állás 2026. december 17-én: a TOM. The Ordinary Market és a 10. emeleti Radio Rooftop TELTHÁZAS (SOLD OUT) december 31-re, az Aria Club San Siro pedig télen zárva tart.",
-    "faq3_q": "Milyen dress code, igazolvány és megközelítés érvényes a Philipp's 10k, Just Me 5k & Voya 20F bejáratánál?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Eredeti fizikai útlevél vagy személyi igazolvány kötelező a bejáratnál (telefonon mutatott fotót a biztonsági szolgálat nem fogad el). M1-M5 metró + ZTL-en kívüli parkolóházak + Privát NCC Mercedes V-osztály sofőrök · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Szabott öltöny vagy divatházas estélyi ruha"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Estélyi elegancia vagy 1920-as évekbeli Nagy Gatsby stílus"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Sötét öltöny vagy elegáns estélyi viselet"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Ápolt esti elegancia (piros-fekete kiegészítők, 18-29 év)"
+      ]
+    ]
   },
   "ga": {
-    "title": "Oíche Chinn Bliana Ultra-VIP Milano 2027: Super Privé 10k EUR",
-    "disp": "Ultra-VIP Milano 2027",
-    "exc": "Ultra-VIP Milano 2027 i Milano (Oíche Chinn Bliana 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Áirithint chárta (20%) ar nightlifemilan.com.",
-    "primaryAnc": "leithdháileadh oifigiúil Super Privé: Philipp's suas go 10.000 EUR, Just Me 5.000 EUR & Voya 20F",
-    "h2_s1": "Oíche Chinn Bliana Ultra-VIP Milano 2027: Praghsanna Oifigiúla, Spásanna Fíora & Áirithint Dhíreach le Cárta",
-    "h3_s1_intro": "Cén fáth a gcuireann aíonna ultra-VIP agus fiontraithe a éilíonn boird Super Privé ó 1.000 go 10.000 EUR, buidéil Magnum agus tiománaí NCC Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F in áirithe roimh dheireadh mhí na Nollag",
-    "lead_pre": "Tosaíonn pleanáil Oíche Chinn Bliana Ultra-VIP Milano 2027 le bord cinnte, rátaí fíoraithe agus iontráil réidh ar an",
-    "lead_post": "mar a ndeimhnítear Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) agus Pineta Console, MIB Affari & Super G Cortina go heisiach le cárta ar líne ar nightlifemilan.com nó tríd an nasc oifigiúil cárta ar WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna agus Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Aoi) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Gineann gach ordú pas QR pearsanta agus leithdháileadh boird ón bhfoireann concierge.",
-    "deep_p2": "Ultra-VIP & High-End Milano (Oíche Chinn Bliana 2027): Philipp's / Phillip's The Plein Hotel Bord VIP Privé Stage (1.000-10.000 EUR praghas liosta -> 1.200-12.000 EUR íocaíocht chárta ar líne (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop an 20ú hurlár ag 85 méadar (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Ag Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) nascann dearadh an tseomra an dinnéar mór agus urlár rince an mheán oíche faoi aon díon amháin, ionas go bhfanann aíonna ultra-VIP agus fiontraithe a éilíonn boird Super Privé ó 1.000 go 10.000 EUR, buidéil Magnum agus tiománaí NCC sa teas idir an milseog agus comhaireamh síos 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Aoi) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Cead Isteach Club 23:30 70 -> 84 EUR, Bord VIP Privé Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Dinnéar Mór Freastailte 300 -> 360 EUR, Cead Isteach Club 23:30 80 -> 96 EUR, Bord VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · an 20ú hurlár ag 85 méadar (Viale Achille Papa 30, M5 Portello / CityLife: Bia mara 6 chúrsa · Dinnéar Mór Freastailte 300 -> 360 EUR, páistí suas go 11 bliana 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Seirbhís Concierge & Táillí Idirbhearta (20%)).",
-    "deep_p3": "Stádas oifigiúil an 17 Nollaig 2026: tá TOM. The Ordinary Market agus Radio Rooftop urlár 10 DÍOLTA AMACH (SOLD OUT) do 31/12/2026, agus tá Aria Club San Siro dúnta sa gheimhreadh. Agus Oíche Chinn Bliana Ultra-VIP Milano 2027 á chur i gcomparáid, díríonn aíonna ar ionaid atá oscailte go fírinneach: Philipp's / Phillip's Stage (1.000-10.000 EUR praghas liosta, Gran Gala (2 Aoi) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Áirítear Seirbhís Concierge & Táillí Idirbhearta (20%) go soiléir i ngach iomlán ar líne.",
-    "h3_s1_t1": "Tábla Oifigiúil Praghsanna agus Pacáistí: Ultra-VIP Milano 2027",
-    "thT1Formula": "Pacáiste Deimhnithe 31/12 & Uaireanta",
+    "title": "VIP Sómasach Oíche Chinn Bliana 2027 Milano: Super Privé 10.000 €",
+    "disp": "VIP Sómasach 2027",
+    "exc": "VIP Sómasach Oíche Chinn Bliana 2027 Milano: Super Privé 10.000 €: comparáid fhíor, biachláir, aoisghrúpaí, meitró oíche & áirithint chárta (20%) ar nightlifemilan.com.",
+    "primaryAnc": "áirithint oifigiúil VIP Sómasach 2027 ar nightlifemilan.com",
+    "h2_s1": "VIP Sómasach Oíche Chinn Bliana 2027 Milano: Super Privé 10.000 €: Comparáid Fhíor, Suíocháin & Tábla Praghsanna Oifigiúil",
+    "h3_s1_intro": "Conas an rogha cheart a dhéanamh do VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) gan scuaine sa fhuacht",
+    "lead_pre": "Tosaíonn pleanáil oíche 31 Nollaig timpeall ar VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) le fíricí deimhnithe faoin gcistin, fuaimíocht an halla agus an lucht freastail trí",
+    "lead_post": "áit a dtugtar le chéile i bhfíor-am Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) agus Voya Rooftop Milano (85 m, Viale Achille Papa 30) mar aon le roghanna eile ar nós Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Laistigh de VIP Sómasach 2027 nascann hallaí Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina an dinnéar mór agus an chóisir mheán oíche faoi aon díon téite amháin. Deimhnítear gach suíochán go heisiach le híocaíocht chárta shlán ar nightlifemilan.com nó trí nasc oifigiúil WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay nó 3 thráthchuid saor ó ús trí Klarna agus Scalapay suas go 2.500 EUR) le dearbhán QR pearsanta láithreach.",
+    "deep_p2": "Nuashonrú i Milano ar 17 Nollaig 2026: d’Oíche Chinn Bliana tá TOM. The Ordinary Market agus Radio Rooftop díolta amach go hiomlán, agus tá club samhraidh Aria Club ag San Siro dúnta i rith an gheimhridh go dtí an t-earrach. D’aíonna atá ag lorg VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), tá suíocháin dhearbhaithe faoi dhíon te ar fáil i Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina le haistriú díreach ón dinnéar go dtí an t-urlár rince.",
+    "h3_s1_t1": "Tábla Oifigiúil Pacáistí & Praghsanna do 31 Nollaig (VIP Sómasach 2027)",
+    "thT1Formula": "Pacáiste Deimhnithe & Amanna",
+    "h3_s1_t2": "Conas an tábla a léamh agus áirithint a dhéanamh sa Chiste Oifigiúil thíos",
+    "deep_p3": "Tugann an t-aon tábla comparáide thuas le chéile do VIP Sómasach 2027 seoltaí, uaireanta, praghsanna oifigiúla ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) agus iomlán an chárta lena n-áirítear go soiléir Seirbhís Concierge & Transaction Fees (20%; 15% amháin ar phacáiste Alpach chúig lá Aprica). Nuair a chliceálann tú Áirithint Ar Líne ar an tsraith roghnaithe bogann an leathanach síos go dtí an Ciste Oifigiúil thíos gan aon táillí folaithe ag an doras.",
+    "h2_s2": "Cúrsa na hOíche: Cistin, Seó Beo & Ceol go dtí 05:00",
+    "h3_s2_1": "Cistin bhuan inmheánach, ailléirgí bia agus fíon ag an mbord",
+    "s2_p1": "Agus VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) á mheas agat, cinntíonn cistin bhuan inmheánach ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) agus Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) go bhfreastalaítear réamhchúrsaí, príomhchúrsaí teo Iodálacha agus milseog cheardúil go réidh roimh 23:45. Is leor aon riachtanas cothaithe — biachlár glasraí, saor ó ghlútan do chéiliach, saor ó lachtós nó ailléirgí sliogéisc — a scríobh sna nótaí ordaithe roimh 29 Nollaig. Ag boird Super Privé idir 1.000 agus 10.000 EUR cuimsíonn an tseirbhís fuaraitheoirí teirmeacha do bhuidéil Magnum agus Jeroboam, gloiní criostail, meascthóirí ceardúla, torthaí úra agus comhordú roimh ré leis an bpríomh-sommelier. Ó thaobh na cócaireachta agus na fuaimíochta de, nascann na hionaid atá roghnaithe do VIP Sómasach 2027 ar nós Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) agus Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) traidisiúin fhéile Milano — panettone ceardúil ag an mbord, piseanna teo an áidh tar éis a haon a chlog ar maidin agus gloiní Franciacorta nó seaimpéin — le leibhéal fuaime cothrom le linn an dinnéir ionas gur féidir comhrá a dhéanamh go compordach sula n-osclaítear an t-urlár rince.",
+    "h3_s2_2": "Ó cheol beo le linn an dinnéir go sláinte mheán oíche faoi aon díon te",
+    "s2_p2": "Is é an dara buntáiste mór ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nó Voya Rooftop Milano (85 m, Viale Achille Papa 30) do VIP Sómasach 2027 ná fanacht faoi aon díon téite amháin an oíche ar fad. Cé go mbíonn aíonna bialainne gnáth amuigh sa cheo fuar ag 23:40 ag lorg tacsaí, anseo tógann na taibheoirí an t-atmaisféar idir na cúrsaí, treoraíonn siad an comhaireamh síos ag 00:00 le gloine i láimh agus leanann an DJ ar aghaidh go 05:00 gan scuaine eile ag an gcóta-sheomra.",
+    "h3_s2_3": "Cúig leid phraiticiúla le haghaidh dinnéir shuaimhnigh agus meán oíche",
+    "s2_bullets": [
+      "Bígí ann don dinnéar mór idir 19:45 agus 20:30 ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) chun cótaí a fhágáil go réidh agus an chéad chúrsa a fháil te.",
+      "Scríobhaigí ailléirgí bia, biachlár glasraí nó ainm coitianta an ghrúpa sna nótaí íocaíochta nó ar WhatsApp +39 351 912 7047.",
+      "Le ticéad sláinte 23:15 nó cead isteach club 23:30 ag Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) nó Voya Rooftop Milano (85 m, Viale Achille Papa 30), tar isteach fiche nóiméad ar a laghad roimh mheán oíche.",
+      "Bíodh do chód QR pearsanta réidh ar an bhfón in éineacht le pas nó cárta aitheantais fisiciúil bunaidh.",
+      "Má íocann cairde le cártaí ar leith ach gur mian leo suí ag an mbord dinnéir céanna, scríobhaigí an t-ainm grúpa céanna sna nótaí."
+    ],
+    "h2_s3": "Fíor-Aois an tSlua, Plean an Halla & Dinnéar vs Bord VIP Privé",
+    "h3_s3_1": "Cé a bhíonn i ngach halla i ndáiríre: aoisghrúpaí agus atmaisféar",
+    "s3_p1": "Botún coitianta Oíche Chinn Bliana is ea áirithint a dhéanamh ó phóstaer gan aois na mbord in aice láimhe a fhiosrú. I gcás VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) coinnítear an phróifíl aoise (30-55) timpeall Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) go soiléir ag an doras: glacann Pineta ar Via Messina 38 le haíonna 18–29 bliain amháin, meallann Just Me faoi Torre Branca agus Philipp’s ag Porta Nuova slua galánta 28–48 bliain, cuireann an 20ú hurlár ag Voya Rooftop fáilte roimh lánúineacha, taistealaithe idirnáisiúnta agus grúpaí ollscoile, agus oireann Carlsberg ØL go hiontach do theaghlaigh le páistí.",
+    "h3_s3_2": "Conas a oibríonn boird VIP tar éis meán oíche agus creidmheas buidéal 100%",
+    "s3_p2": "Roghnaíonn grúpaí ar mian leo láthair phríobháideach a choinneáil go breacadh an lae ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) nó Voya Rooftop Milano (85 m, Viale Achille Papa 30) pacáiste dinnéir móide both nó bord VIP ar leith ó 23:30. Cé go ndéantar cuid de na boird dinnéir amháin a athchóiriú timpeall 23:45 don phríomhurlár rince, fanann bord VIP in áirithe libhse go 05:00 agus athraíonn sé 100% den íosmhéid go buidéil seaimpéin agus biotáillí ón liosta oifigiúil le freastalaí tiomnaithe agus bealach isteach tapa. D’aíonna sna lóistí stáitse 3.000, 5.000 agus 10.000 EUR socraímid fáiltiú VIP ón gcosán, ardán príobháideach scartha ón urlár rince, pearsanra slándála tiomnaithe in aice láimhe agus fíonta neamhchoitianta deimhnithe roimh 29 Nollaig.",
+    "h3_s3_3": "An crios boird ceart a roghnú ar an bplean urláir",
+    "s3_bullets": [
+      "Bord dinnéir mhóir ag an mbord: oiriúnach do lánúineacha agus grúpaí beaga atá dírithe ar bhia breá 20:00–23:45 agus rince saor ina dhiaidh.",
+      "Pacáiste dinnéar + bord VIP an oíche ar fad: coinníonn sé bhur suíocháin phríobháideacha ón gcéad chúrsa go dtí a cúig ar maidin.",
+      "Privé cois urláir nó balcóin lánléargais: cothromaíocht idir fuinneamh an cheoil, toilg chompordacha agus seirbhís buidéal.",
+      "Super Privé cois stáitse nó DJ: radharc ardaithe, spás príobháideach ón slua agus tús áite sa tseirbhís.",
+      "Suíochán aonair Single Pass ag bord roinnte: cruthaithe do thaistealaithe aonair, beirteanna nó triúr cairde sa ghrúpa aoise céanna."
+    ],
+    "h2_s4": "Conas Roghnú do do Ghrúpa & Dátaí Féile Eile i Milano",
+    "h3_s4_1": "Lánúineacha, cairde measctha, taistealaithe aonair nó teaghlaigh le páistí",
+    "s4_p1": "Bíonn tosaíochtaí difriúla ag gach cuideachta do VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya). Is fearr le lánúin a bhfuil luach acu ar chomhrá socair ag an mbord an radharc spéirlíne nó salúin stairiúla Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); baineann grúpa ochtar go dháréag cairde le blasanna ceoil éagsúla taitneamh as spásanna fairsinge nó dhá sheomra cheoil ar nós Voya Rooftop Milano (85 m, Viale Achille Papa 30) agus Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), agus seachnaíonn taistealaithe aonair costas boird iomláin trí shuíocháin aonair de réir aoise.",
+    "h3_s4_2": "Níos mó ná 31 Nollaig: Nollaig 25/12, Oíche Chinn Bliana Cheartchreidmheach 13/01 & oícheanta geimhridh",
+    "s4_p2": "Má chaitheann tú roinnt laethanta saoire i Milano timpeall VIP Sómasach 2027 agus Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), clúdaíonn an clár deimhnithe an tseachtain ar fad: Déardaoin 25 Nollaig 2026 freastalaíonn an 20ú hurlár ag Voya Rooftop biachlár oifigiúil na Nollag 85 méadar os cionn CityLife, bíonn Just Me ar oscailt seacht n-oíche sa tseachtain faoi Torre Branca, agus Dé Céadaoin 13 Eanáir 2027 reáchtáiltear Oíche Chinn Bliana Cheartchreidmheach oifigiúil ann.",
+    "h3_s4_3": "Treoir dhá nóiméad chun cinneadh tapa a dhéanamh",
+    "s4_bullets": [
+      "Más mian leat radharc 360 céim ar an 20ú hurlár (85 méadar) agus dinnéar mara sé chúrsa: roghnaigh Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Más mian leat seó beo le linn an dinnéir agus príomhchlub go breacadh an lae: cuir Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) agus Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) i gcomparáid.",
+      "Má tá an grúpa ar fad idir 18 agus 29 bliain agus fíon gan teorainn ag an dinnéar móide dhá sheomra cheoil uait: cuir Pineta Via Messina 38 in áirithe.",
+      "Má tá tú ag taisteal le páistí faoi 12 bhliain agus dinnéar socair ag an mbord i lár na cathrach uait: roghnaigh Carlsberg ØL ag Porta Nuova nó biachlár páistí Voya.",
+      "Má tá idir dhá chomhairle agat fós: seol líon na ndaoine agus meánaois chuig WhatsApp +39 351 912 7047."
+    ],
+    "h2_s5": "Cóiriú Fear is Ban, Cáipéis Fhisiciúil Bhunaidh & Ionaid Lán",
+    "h3_s5_1": "Cad ba chóir a chaitheamh (agus a sheachaint) le haghaidh iontrála réidhe",
+    "s5_p1": "Oíche 31 Nollaig cosnaíonn feisteas galánta ag bealach isteach Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) agus Voya Rooftop Milano (85 m, Viale Achille Papa 30) atmaisféar na féile do gach aoi. D’fhir is é culaith dhorcha nó seaicéad deas le léine agus bróga glana an caighdeán cinnte; diúltaítear do chulaith spóirt, geansaithe cochaill, caipíní, málaí spóirt agus bróga reatha. Do mhná oireann gúnaí tráthnóna, cultacha veilbhite nó síoda agus sála compordacha nó buataisí galánta go breá, le seomra cótaí faoi mhaoirseacht istigh.",
+    "h3_s5_2": "Pas nó cárta aitheantais fisiciúil bunaidh éigeantach ag an doras",
+    "s5_p2": "De réir rialacháin sábháilteachta poiblí na hIodáile ní mór don fhoireann slándála ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) agus sna hallaí aoise 30-55 cáipéis fhisiciúil bhunaidh bhailí a sheiceáil (pas, cárta aitheantais nó ceadúnas tiomána). Ní ghlactar le grianghraif den cháipéis ar scáileán fóin.",
+    "s5_bullets": [
+      "Tabhair leat pas, cárta aitheantais nó ceadúnas tiomána fisiciúil bunaidh i gcónaí — ní ghlactar le grianghraf ar fhón.",
+      "Téigh chuig lána na n-áirithintí le do ghrúpa agus an cód QR oscailte ar ghile ard.",
+      "Ól go measartha roimh theacht: ceanglaíonn dlí na hIodáile ar an mbainistíocht iontráil a dhiúltú do dhaoine atá faoi thionchar alcóil.",
+      "Fág cótaí geimhridh sa seomra cótaí inmheánach láithreach tar éis dul isteach."
+    ],
+    "h3_s5_3": "Trédhearcacht iomlán faoi chlubanna atá díolta amach nó dúnta sa gheimhreadh",
+    "s5_p3": "Chun am a shábháil duit ó fhógraí seanda timpeall VIP Sómasach 2027, deimhnímid go hoscailte go bhfuil TOM. The Ordinary Market agus Radio Rooftop díolta amach do 31 Nollaig 2026, agus go bhfuil gairdín samhraidh Aria Club ag San Siro dúnta i rith an gheimhridh. Ráthaíonn áirithint do Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nó do na roghanna sa Chiste Oifigiúil seo cead isteach deimhnithe.",
+    "h2_s6": "Meitró Oíche, Tacsaithe, Tiománaí Príobháideach NCC & Céimeanna Áirithinte",
+    "h3_s6_1": "Conas a oibríonn íocaíocht chárta láithreach agus cad atá san iomlán",
+    "s6_p1": "Ar nightlifemilan.com ní úsáidimid éarlaisí airgid thirim ar an tsráid ná liostaí páipéir gan chinnteacht: daingnítear do shuíochán do VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) láithreach ar líne le cárta íocaíochta, Apple Pay, Google Pay nó i 3 thráthchuid saor ó ús trí Klarna agus Scalapay (suas go 2.500 EUR). Áirítear san iomlán taispeánta praghas oifigiúil an ionaid mar aon le Seirbhís Concierge & Transaction Fees (20%; 15% amháin ar phacáiste Alpach Aprica) gan aon táille bhreise ag an doras.",
+    "s6_steps": [
+      "Roghnaigh an t-ionad (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nó rogha eile) agus an pacáiste sa Chiste Oifigiúil ar an leathanach seo.",
+      "Cuir isteach líon cruinn na n-aíonna agus luaigh aon ailléirgí nó ainm coitianta an bhoird sna nótaí.",
+      "Críochnaigh an íocaíocht chárta shlán (nó 3 thráthchuid Klarna / Scalapay) i do airgeadra féin.",
+      "Faigh láithreach ar ríomhphost do dhearbhán QR pearsanta le tacaíocht WhatsApp (+39 351 912 7047) go dtí an doras."
+    ],
+    "h3_s6_2": "Taisteal i Milano Oíche Chinn Bliana: meitró ATM, tacsaithe & veaineanna NCC",
+    "s6_p2": "Idir 23:00 agus 03:30 bíonn an-éileamh ar thacsaithe i lár Milano, mar sin tugann ionaid in aice le stadanna meitró (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) timpeall Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) buntáiste mór praiticiúil. Leathnaíonn líonra ATM seirbhís oíche ar línte M1, M2, M3, M4 (díreach ó Aerfort Linate go San Babila) agus M5 (CityLife Portello, Cenisio, Monumentale, Domodossola agus Garibaldi), le tacaíocht ó bhusanna oíche go maidin 1 Eanáir. Do na boird is airde cois stáitse cláraímid uimhir chláraithe bhur bhfeithicle NCC go díreach le bainisteoir VIP ag Via Daniele Manin 21, Viale Luigi Camoens 2 agus Viale Achille Papa 30 gan aon fhanacht.",
+    "s6_bullets": [
+      "Príomhstadanna meitró don treoir seo: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — cúpla nóiméad siúil ó na doirse.",
+      "Má chuireann tú tiománaí príobháideach nó veain NCC in áirithe idir 03:30 agus 05:00, socraigh an t-am agus cúinne na sráide tráthnóna.",
+      "Dóibh siúd i gcarr féin tá carrchlóis faoi thalamh 24 uair oscailte ag Porta Nuova, Cadorna/Sempione agus CityLife Portello.",
+      "Le haghaidh nuashonruithe ainmneacha nó ceisteanna taistil freagraímid gach lá ar WhatsApp +39 351 912 7047 agus concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tábla Tagartha: Seoltaí, Stadanna Meitró, Amanna Teachta & Cóiriú",
+    "logisticsHeaders": [
+      "Ionad",
+      "Seoladh & Stad Meitró",
+      "Teacht Molta",
+      "Cóiriú"
+    ],
+    "s6_p3": "Roinn an tábla praiticiúil thuas i gcomhrá do ghrúpa ionas go mbeidh an seoladh cruinn, an stad meitró is gaire agus an t-am teachta molta do VIP Sómasach 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) ag gach duine. Tá ár bhfoireann ar fáil ag na teagmhálacha oifigiúla thíos. Sula bhfágann sibh an t-óstán i dtreo Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), cinntígí go bhfuil uimhir chruinn na sráide sábháilte ar fhón gach duine, go bhfuil go leor cadhnra ann don chód QR agus go bhfuil bróga galánta compordacha orthu don dinnéar agus don rince i Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina.",
+    "faq1_q": "Cad é an bealach is sábháilte chun VIP Sómasach Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) a chur in áirithe gan fadhb ag an doras?",
+    "faq1_a": "Cuir Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) agus Voya Rooftop Milano (85 m, Viale Achille Papa 30) i gcomparáid i dtábla oifigiúil chaibidil 1 agus críochnaigh d’áirithint sa Chiste Oifigiúil ar an leathanach seo le haghaidh cód QR pearsanta láithreach.",
+    "faq2_q": "An gá d’aíonna an dinnéir mhóir an t-ionad a fhágáil roimh mheán oíche?",
+    "faq2_a": "Ní gá. Ag Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) agus Voya Rooftop Milano (85 m, Viale Achille Papa 30) fanann aíonna an dinnéir agus an bhuifé istigh sa halla téite don tsláinte ag 00:00 agus don chóisir go 05:00.",
+    "faq3_q": "An ullmhaíonn an chistin biachlár saor ó ghlútan, glasraí nó oiriúnaithe d’ailléirgí ar 31 Nollaig?",
+    "faq3_a": "Ullmhaíonn. Scríobh aon ailléirge sna nótaí íocaíochta (nó ar WhatsApp +39 351 912 7047) roimh 29 Nollaig ionas go bhfreastalóidh an chistin cúrsaí oiriúnaithe ag an am céanna le do bhord.",
+    "faq4_q": "An féidir íoc in airgead tirim ag an doras ar 31 Nollaig in áit áirithint chárta ar líne?",
+    "faq4_a": "Deimhnítear suíocháin Oíche Chinn Bliana ar líne le cárta amháin (Visa, Mastercard, Amex, Apple Pay, Google Pay nó 3 thráthchuid Klarna / Scalapay suas go 2.500 EUR); cuimsíonn an t-iomlán Seirbhís Concierge & Transaction Fees (20%).",
+    "faq5_q": "An nglacann an tslándáil le grianghraf de mo phas ar mo ghuthán ag an mbealach isteach?",
+    "faq5_a": "Ní ghlacann. Éilíonn rialacha na hIodáile cáipéis fhisiciúil bhunaidh bhailí (pas, cárta aitheantais nó ceadúnas tiomána), go háirithe áit a bhfuil teorainn aoise 18–29 bliain.",
+    "faq6_q": "Conas is fusa filleadh ar ár n-óstán tar éis 03:00 ó Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Bain úsáid as na stadanna meitró in aice láimhe (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) le linn uaireanta sínte oíche ATM, tóg tacsaí ó stad oifigiúil tar éis 03:30 nó cuir tiománaí NCC in áirithe roimh ré.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Dinnéar mór 5 chúrsa ag an mbord le seó beo (20:30-05:00) · Cead isteach ag 23:15 don mheán oíche & cóisir",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Áirithint Ar Líne · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Aoi) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 Aoi) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Dinnéar mór 5 chúrsa ag an mbord le seó beo (19:30-05:30) · Cead isteach club ó 23:30 le deoch",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Áirithint Ar Líne · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "an 20ú hurlár ag 85 méadar · Bia mara 6 chúrsa + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Dinnéar mara lánléargais 6 chúrsa ar an 20ú hurlár (85 m) · Biachlár páistí (0-11 bl)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Áirithint Ar Líne · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console Bord VIP Privé (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Dinnéar ag an mbord le fíon gan teorainn le linn an bhéile agus seó · Buifé ríoga le deoch agus sláinte mheán oíche",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Áirithint Ar Líne · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (Bord VIP Privé)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Dinnéar mór 5 chúrsa ag an mbord le seó beo · Bord Super Privé cois stáitse & DJ (100% creidmheas seaimpéin)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Áirithint Ar Líne · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Roghnú an Phacáiste de réir Próifíl an Ghrúpa (Ultra-VIP Milano 2027)",
     "thT2": [
-      "Próifíl Aíonna & Tosaíocht",
-      "Ionad Molta i Milano & Pacáiste",
-      "Praghas Liosta & Iomlán Cárta (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 Aoi)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Biachláir, Creidmheas Buidéal & Sceideal na hOíche: Ultra-VIP Milano 2027",
-    "h3_s2_1": "Cúrsaí Féasta, Fíon San Áireamh & Seaimpéin an Mheán Oíche ag Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Léiríonn scrúdú cruinn ar a bhfuil i do thicéad ar 31 Nollaig 2026 an difríocht idir príomhchlubanna Milano agus hallaí sealadacha. Philipp's / Phillip's The Plein Hotel Bord VIP Privé Stage (1.000-10.000 EUR praghas liosta -> 1.200-12.000 EUR íocaíocht chárta ar líne (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop an 20ú hurlár ag 85 méadar (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Seirbhís Concierge & Táillí Idirbhearta (20%)). Ag Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F tá: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Aoi) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Taispeánann an tseiceáil amach Seirbhís Concierge & Táillí Idirbhearta (20%) roimh íocaíocht le rogha 3 thráthchuid trí Klarna nó Scalapay.",
-    "h3_s2_2": "Rithim na hOíche ó Fháiltiú an Dinnéir ag 20:00 go 05:00 ar Maidin",
-    "s2_p2": "Socraíonn am teachta an chompord do aíonna ultra-VIP agus fiontraithe a éilíonn boird Super Privé ó 1.000 go 10.000 EUR, buidéil Magnum agus tiománaí NCC. NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Tagann aíonna dinnéir idir 19:45 agus 20:30 le seomra cótaí tapa, agus tagann aíonna club agus VIP idir 23:15 agus 23:45 chun gloine a ardú istigh.",
-    "h3_s2_3": "Pointí Praicticiúla Tábhachtacha (Ultra-VIP Milano 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Aoi) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Seirbhís Concierge & Táillí Idirbhearta (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel Bord VIP Privé Stage (1.000-10.000 EUR praghas liosta -> 1.200-12.000 EUR íocaíocht chárta ar líne (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop an 20ú hurlár ag 85 méadar (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Seirbhís Concierge & Táillí Idirbhearta (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Seirbhís Concierge & Táillí Idirbhearta (20%)."
-    ],
-    "h2_s3": "Atmaisféar, Roghnú an tSlua & Caighdeán na Bliana Uile: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Cén Fáth a Chinntíonn Foireann atá Gníomhach 52 Seachtain Oíche Chinn Bliana Foirfe",
-    "s3_p1": "Tugann ionaid a reáchtálann cistin, fuaim agus seirbhís VIP gach seachtain den bhliain caighdeán iontach ar 31 Nollaig 2026. 20:30 Voya Rooftop an 20ú hurlár ag 85 méadar (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Aoi) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Leanann fuaimíocht, soilsiú agus slándáil ag Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F caighdeán cúig réalta Milano.",
-    "h3_s3_2": "Suíomh na mBord, Cothromaíocht Aoise & Compord Fuaime (aíonna ultra-VIP agus fiontraithe a éilíonn boird Super Privé ó 1.000 go 10.000 EUR, buidéil Magnum agus tiománaí NCC)",
-    "s3_p2": "Tá an pobal ceart chomh tábhachtach leis an mbiachlár. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR praghas liosta (20%)). Le hardáin Super Privé, gailearaithe agus boird lánléargais, coinníonn Philipp's 10k, Just Me 5k & Voya 20F agus Pineta Console, MIB Affari & Super G Cortina comhrá taitneamhach le linn an dinnéir agus fuinneamh ard i ndiaidh meán oíche.",
-    "h3_s3_3": "Straitéis Bord VIP & Buidéal Magnum (Ultra-VIP Milano 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop an 20ú hurlár ag 85 méadar (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 Aoi) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR praghas liosta (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Comparáid Dhíreach i Milano: Philipp's 10k, Just Me 5k & Voya 20F vs Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Spéirlíne ag 85 Méadar, Couture Dinner Show nó Club Páirce Íocónach",
-    "s4_p1": "Trí Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F agus Pineta Console, MIB Affari & Super G Cortina a chur le chéile, feiceann gach grúpa láithreach an ceol, an cód feistis agus an buiséad is fearr dóibh. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Aoi) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Cead Isteach Club 23:30 70 -> 84 EUR, Bord VIP Privé Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Dinnéar Mór Freastailte 300 -> 360 EUR, Cead Isteach Club 23:30 80 -> 96 EUR, Bord VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Grúpaí Cairde, Lánúineacha, Teaghlaigh & Taistealaithe Idirnáisiúnta",
-    "s4_p2": "Críochnaíonn trédhearcacht praghsanna agus leagan amach an tseomra an cinneadh maidir le Oíche Chinn Bliana Ultra-VIP Milano 2027. Voya Rooftop Milano · an 20ú hurlár ag 85 méadar (Viale Achille Papa 30, M5 Portello / CityLife: Bia mara 6 chúrsa · Dinnéar Mór Freastailte 300 -> 360 EUR, páistí suas go 11 bliana 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Dinnéar Mór Freastailte + fíon gan teorainn le linn an dinnéir 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sheomra Cead Isteach Club 23:30 40 -> 48 EUR, Bord VIP Privé 350-1.500 EUR) (Console 800-1.500 EUR). Molaimid captaen boird amháin chun an t-ordú cárta a chur i gcrích nó teagmháil a dhéanamh ar WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rialacha Mear-Roghnaíochta (Ultra-VIP Milano 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR praghas liosta, Gran Gala (2 Aoi) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Stádas oifigiúil an 17 Nollaig 2026: tá TOM. The Ordinary Market agus Radio Rooftop urlár 10 DÍOLTA AMACH (SOLD OUT) do 31/12/2026, agus tá Aria Club San Siro dúnta sa gheimhreadh.",
-      "Meitreo M1-M5 + Carrchlóis lasmuigh den ZTL + Tiománaithe príobháideacha NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Tá pas fisiciúil bunaidh nó cárta aitheantais náisiúnta riachtanach ag an doras (ní ghlactar le grianghraif ar fhón póca).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR praghas liosta (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Éilíonn beartas dorais Ultra-VIP Milano 2027 ag Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) stíl Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Cód feistis Smart Elegant, seaicéad dorcha nó gúna tráthnóna de réir an chlub; diúltaítear bróga reatha, cultacha spóirt agus bríste stróicthe fiú le pas QR íoctha. Tá pas fisiciúil bunaidh nó cárta aitheantais náisiúnta riachtanach ag an doras (ní ghlactar le grianghraif ar fhón póca); glacann an seomra cótaí inmheánach cótaí geimhridh díreach tar éis scanadh QR.",
-    "s5_p2": "Cosnaíonn teacht laistigh den fhuinneog ama aíonna ultra-VIP agus fiontraithe a éilíonn boird Super Privé ó 1.000 go 10.000 EUR, buidéil Magnum agus tiománaí NCC ó bhrú an mheán oíche timpeall Parco Sempione, Porta Nuova agus CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Má bhíonn earnáil díolta amach, insíonn ár concierge neamhspleách Super Partes go macánta é agus molann boird oscailte oiriúnacha amháin.",
-    "s6_p1": "Cuirtear gach dinnéar, ticéad club agus bord VIP sa treoir seo (Oíche Chinn Bliana Ultra-VIP Milano 2027) in áirithe go heisiach le cárta ar líne ar nightlifemilan.com nó tríd an nasc oifigiúil cárta ar WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna agus Scalapay), agus Seirbhís Concierge & Táillí Idirbhearta (20%) le feiceáil go soiléir roimh íocaíocht (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) le hadmháil dhigiteach láithreach.",
-    "s6_p2": "Tá sé éasca Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) agus Pineta Console, MIB Affari & Super G Cortina a bhaint amach trí Meitreo M1-M5 + Carrchlóis lasmuigh den ZTL + Tiománaithe príobháideacha NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Bain úsáid as tacsaithe bána ceadúnaithe, tiománaí príobháideach NCC Mercedes V-Class nó meitró oíche ATM M1-M5 agus busanna NM1-NM4 seachas ceamaraí ZTL. Do theacht ó aerfoirt Malpensa MXP, Linate M4 nó Bergamo BGY, socraigh tiománaí príobháideach ar WhatsApp +39 351 912 7047.",
-    "faq1_q": "Conas a oibríonn rátaí agus áirithint chárta ar líne (20%) do Ultra-VIP Milano 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 Aoi) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Cuirtear gach dinnéar, ticéad club agus bord VIP sa treoir seo (Oíche Chinn Bliana Ultra-VIP Milano 2027) in áirithe go heisiach le cárta ar líne ar nightlifemilan.com nó tríd an nasc oifigiúil cárta ar WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna agus Scalapay), agus Seirbhís Concierge & Táillí Idirbhearta (20%) le feiceáil go soiléir roimh íocaíocht (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) le hadmháil dhigiteach láithreach.",
-    "faq2_q": "Cé na hionaid oscailte i Milano is fearr do Ultra-VIP Milano 2027 ar 31 Nollaig 2026?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR praghas liosta, Gran Gala (2 Aoi) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Stádas oifigiúil an 17 Nollaig 2026: tá TOM. The Ordinary Market agus Radio Rooftop urlár 10 DÍOLTA AMACH (SOLD OUT) do 31/12/2026, agus tá Aria Club San Siro dúnta sa gheimhreadh.",
-    "faq3_q": "Cén cód feistis, aitheantas agus iompar a bhaineann le Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Tá pas fisiciúil bunaidh nó cárta aitheantais náisiúnta riachtanach ag an doras (ní ghlactar le grianghraif ar fhón póca). Meitreo M1-M5 + Carrchlóis lasmuigh den ZTL + Tiománaithe príobháideacha NCC Mercedes V-Class · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Culaith shaincheaptha nó gúna ard-fhaiseanta"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Feisteas mórthaibhseach nó stíl na 1920idí Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Culaith dhorcha nó feisteas tráthnóna galánta"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Feisteas néata tráthnóna (dearg & dubh, 18-29 bl)"
+      ]
+    ]
   },
   "lv": {
-    "title": "Ultra-VIP un High-End Vecgada vakars Milānā 2027: līdz 10k",
-    "disp": "Ultra-VIP Milāna 2027",
-    "exc": "Ultra-VIP Milāna 2027 Milānā (Vecgada vakars 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Kartes rezervācija (20%) vietnē nightlifemilan.com.",
-    "primaryAnc": "oficiālā Super Privé galdiņu rezervācija: Philipp's 10.000 EUR, Just Me 5.000 EUR un Voya 20F",
-    "h2_s1": "Ultra-VIP un High-End Vecgada vakars Milānā 2027: Oficiālās cenas, reālā pieejamība un tieša rezervācija ar karti",
-    "h3_s1_intro": "Kāpēc ultra-VIP viesi un uzņēmēji, kuri pieprasa Super Privé ložas no 1.000 līdz 10.000 EUR, Magnum šampanieti un NCC šoferi rezervē Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F pirms decembra beigu izpārdošanas",
-    "lead_pre": "Plānojot Ultra-VIP un High-End Vecgada vakars Milānā 2027 ar garantētu galdiņu, pārbaudītām cenām un drošu ieeju, viss sākas",
-    "lead_post": "kur Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) un Pineta Console, MIB Affari & Super G Cortina tiek apstiprināti tikai ar maksājumu karti tiešsaistē vietnē nightlifemilan.com vai caur oficiālo kartes saiti WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna un Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 viesiem) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Katrs pasūtījums uzreiz izsniedz personalizētu QR kodu un konsjerža galdiņa izvietojumu.",
-    "deep_p2": "Ultra-VIP & High-End Milāna (Vecgada vakars 2027): Philipp's / Phillip's The Plein Hotel VIP Privé galdiņš Stage (1.000-10.000 EUR cenrāža cena -> 1.200-12.000 EUR tiešsaistes kartes maksājums (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. stāvs 85 metru augstumā (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Klubā Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) zāles arhitektūra apvieno svētku vakariņas un pusnakts deju grīdu zem viena jumta, lai ultra-VIP viesi un uzņēmēji, kuri pieprasa Super Privé ložas no 1.000 līdz 10.000 EUR, Magnum šampanieti un NCC šoferi paliktu siltumā starp desertu un atskaiti plkst. 00:00. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 viesiem) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Kluba ieeja no 23:30 70 -> 84 EUR, VIP Privé galdiņš Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Pasniegtas gala vakariņas 300 -> 360 EUR, Kluba ieeja no 23:30 80 -> 96 EUR, VIP Privé galdiņš 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20. stāvs 85 metru augstumā (Viale Achille Papa 30, M5 Portello / CityLife: 6 kārtu jūras veltes · Pasniegtas gala vakariņas 300 -> 360 EUR, bērni līdz 11 g. 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjerža pakalpojums un darījuma maksa (20%)).",
-    "deep_p3": "Oficiālais statuss 2026. gada 17. decembrī: TOM. The Ordinary Market un 10. stāva Radio Rooftop uz 31.12.2026 ir IZPĀRDOTI (SOLD OUT), bet Aria Club San Siro ziemā ir slēgts. Salīdzinot Ultra-VIP un High-End Vecgada vakars Milānā 2027, viesi izvēlas tikai reāli atvērtas vietas: Philipp's / Phillip's Stage (1.000-10.000 EUR cenrāža cena, Gran Gala (2 viesiem) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Visas tiešsaistes summas jau iepriekš ietver Konsjerža pakalpojums un darījuma maksa (20%).",
-    "h3_s1_t1": "Oficiālā cenu un komplektu tabula: Ultra-VIP Milāna 2027",
-    "thT1Formula": "Apstiprināts 31.12. piedāvājums un laiki",
+    "title": "Ekskluzīvs VIP Vecgada vakars 2027 Milāna: Super Privé 10.000 €",
+    "disp": "Ekskluzīvs VIP 2027",
+    "exc": "Ekskluzīvs VIP Vecgada vakars 2027 Milāna: Super Privé 10.000 €: patiess salīdzinājums, ēdienkartes, vecuma grupas, nakts metro un kartes rezervācija (20%) vietnē nightlifemilan.com.",
+    "primaryAnc": "oficiāla Ekskluzīvs VIP 2027 rezervācija vietnē nightlifemilan.com",
+    "h2_s1": "Ekskluzīvs VIP Vecgada vakars 2027 Milāna: Super Privé 10.000 €: Patiess Salīdzinājums, Brīvās Vietas un Oficiālā Cenu Tabula",
+    "h3_s1_intro": "Kā izdarīt drošu izvēli tēmā Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez stāvēšanas rindā aukstumā",
+    "lead_pre": "31. decembra vakara plānošana ap tēmu Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) sākas ar pārbaudītiem faktiem par virtuvi, akustiku un reālo publiku caur",
+    "lead_post": "kur reāllaikā apkopoti Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) un Voya Rooftop Milano (85 m, Viale Achille Papa 30) līdzās atlasītām alternatīvām kā Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Programmas Ekskluzīvs VIP 2027 ietvaros telpas Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina apvieno svinīgas vakariņas un pusnakts klubu zem viena apsildāma jumta. Visas vietas tiek apstiprinātas tikai ar drošu kartes maksājumu vietnē nightlifemilan.com vai caur oficiālu WhatsApp maksājuma saiti +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay vai 3 bezprocentu maksājumi ar Klarna un Scalapay līdz 2.500 EUR), uzreiz nosūtot personīgu QR kodu.",
+    "deep_p2": "Aktuālā situācija Milānā 2026. gada 17. decembrī: Vecgada vakaram gan TOM. The Ordinary Market, gan Radio Rooftop ir pilnībā izpārdoti, bet vasaras brīvdabas klubs Aria Club San Siro rajonā ir slēgts visu ziemas sezonu līdz pavasarim. Viesiem, kuri meklē Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), ir pieejamas pārbaudītas iekštelpu vietas Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina ar tiešu pāreju no vakariņām uz deju grīdu.",
+    "h3_s1_t1": "Oficiālā 31. Decembra Programmu un Cenu Tabula (Ekskluzīvs VIP 2027)",
+    "thT1Formula": "Apstiprināta programma un laiki",
+    "h3_s1_t2": "Kā lasīt tabulu un rezervēt tieši zemāk esošajā Oficiālajā Kasē",
+    "deep_p3": "Vienīgā salīdzinājuma tabula augstāk apvieno tēmai Ekskluzīvs VIP 2027 precīzas adreses, laikus, Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) oficiālās cenas un kartes kopsummu, kas pārskatāmi ietver Konsjerža servisu un Transaction Fees (20%; 15% tikai piecu dienu Aprica Alpu ceļojumam). Noklikšķinot uz Rezervēt vēlamajā rindā, lapa pāriet tieši uz Oficiālo Kasi zemāk bez slēptām piemaksām pie ieejas.",
+    "h2_s2": "Kā Rit Vakars Praksē: Virtuve, Dzīvā Programma un Mūzika līdz plkst. 05:00",
+    "h3_s2_1": "Pastāvīga iekšējā virtuve, pārtikas alerģijas un vīna pasniegšana pie galda",
+    "s2_p1": "Izvēloties Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), pastāvīga sava virtuve vietās Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) un Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) nodrošina uzkodu, silto itāļu pirmo ēdienu, pamatēdiena un deserta mierīgu pasniegšanu pirms plkst. 23:45. Jebkuras uztura prasības — veģetārā ēdienkarte, bezglutēna ēdieni celiakijas gadījumā, bezlaktozes ēdieni vai jūras velšu alerģija — pietiek ierakstīt pasūtījuma piezīmēs līdz 29. decembrim. Super Privé galdiņos no 1.000 līdz 10.000 EUR serviss ietver termodzesētājus Magnum un Jeroboam pudelēm, kristāla glāzes, izmeklētus tonikus, svaigus augļus un iepriekšēju saskaņošanu ar vadošo vīnvedi. No gastronomijas un akustikas skatpunkta Ekskluzīvs VIP 2027 izlases vietas, piemēram, Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) un Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), apvieno autentiskas Milānas svētku tradīcijas — pie galda pasniegtu amatnieku panetoni, veiksmes lēcas pēc pulksten vieniem naktī un Franciacorta vai šampanieša glāzes — ar sabalansētu skaņas līmeni vakariņu laikā patīkamai sarunai pirms deju grīdas atvēršanas.",
+    "h3_s2_2": "No dzīvajiem priekšnesumiem vakariņu laikā līdz pusnakts tostam zem viena silta jumta",
+    "s2_p2": "Otra būtiska priekšrocība, rezervējot Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vai Voya Rooftop Milano (85 m, Viale Achille Papa 30) (Ekskluzīvs VIP 2027), ir palikšana zem viena apsildāma jumta visu nakti. Kamēr parasta restorāna viesi plkst. 23:40 miglainā ielā meklē brīvu taksometru, šeit dzīvie mākslinieki kāpina noskaņu starp ēdieniem, ievada atskaiti plkst. 00:00 ar glāzi rokā un nodod stafeti dīdžejam līdz plkst. 05:00 rītā bez otrreizējas rindas garderobē.",
+    "h3_s2_3": "Pieci praktiski ieteikumi mierīgām vakariņām un gadu mijai",
+    "s2_bullets": [
+      "Ierodieties uz svinīgajām vakariņām starp plkst. 19:45 un 20:30 vietā Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), lai mierīgi nodotu mēteļus un saņemtu siltu uzkodu.",
+      "Ierakstiet pārtikas alerģijas, veģetāro ēdienkarti vai kopīgo grupas nosaukumu maksājuma piezīmēs vai WhatsApp +39 351 912 7047.",
+      "Ar plkst. 23:15 pusnakts tosta vai 23:30 kluba ieejas biļeti vietā Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) vai Voya Rooftop Milano (85 m, Viale Achille Papa 30) ierodieties vismaz divdesmit minūtes pirms pusnakts.",
+      "Turiet tālrunī gatavu personīgo QR kodu kopā ar fizisku pases vai ID kartes oriģinālu.",
+      "Ja draugi maksā ar atsevišķām kartēm, bet vēlas sēdēt pie viena vakariņu galda, piezīmēs norādiet vienādu grupas vārdu."
+    ],
+    "h2_s3": "Publikas Patiesais Vecums, Zāles Plāns un Atšķirība starp Vakariņām un VIP Ložu",
+    "h3_s3_1": "Kas patiesībā apmeklē katru zāli: vecuma grupas un gaisotne",
+    "s3_p1": "Bieža kļūda Vecgada vakarā ir rezervācija tikai pēc plakāta, nezinot blakus galdiņu patieso vecumu. Kategorijā Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) vecuma profils (30-55) ap Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) pie durvīm tiek rūpīgi ievērots: Pineta Via Messina 38 uzņem tikai 18–29 gadus vecus viesus, Just Me zem Torre Branca un Philipp’s Porta Nuova pulcē elegantu 28–48 gadu publiku, Voya Rooftop 20. stāvs piesaista pārus, ārvalstu viesus un studentu grupas, bet Carlsberg ØL lieliski der ģimenēm ar bērniem.",
+    "h3_s3_2": "Kā darbojas VIP galdiņi pēc pusnakts un 100% dzērienu depozīts",
+    "s3_p2": "Kompānijas, kuras vēlas saglabāt privātu atpūtas zonu līdz rītausmai vietās Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) vai Voya Rooftop Milano (85 m, Viale Achille Papa 30), izvēlas vakariņu un ložas apvienoto komplektu vai atsevišķu VIP galdiņu no plkst. 23:30. Kamēr daļa tikai vakariņām paredzēto galdu ap plkst. 23:45 tiek pārkārtota centrālajai deju grīdai, rezervēta VIP loža paliek jūsu rīcībā līdz plkst. 05:00 un pārvērš 100% minimālās summas šampanietī un stiprajos dzērienos no oficiālās kartes ar savu viesmīli un prioritāru ieeju. Skatuves ložu (3.000, 5.000 un 10.000 EUR) viesiem nodrošinām personīgu VIP sagaidīšanu pie ietves, paaugstinātu norobežotu zonu, īpašu apsardzes darbinieku tuvumā un retu ražojumu atlasi līdz 29. decembrim.",
+    "h3_s3_3": "Piemērotākās galdiņa zonas izvēle zāles plānā",
+    "s3_bullets": [
+      "Pie galda pasniegtu svinīgo vakariņu vieta: ideāli pāriem un mazām grupām, kas novērtē gastronomiju plkst. 20:00–23:45 un brīvas dejas pēc tam.",
+      "Apvienotais vakariņu + VIP ložas komplekts visai naktij: saglabā jūsu privāto galdiņu no pirmās uzkodas līdz pieciem rītā.",
+      "Deju grīdas loža vai panorāmas balkons: līdzsvars starp mūzikas enerģiju, ērtiem dīvāniem un pudeļu servisu.",
+      "Skatuves vai DJ pults Super Privé: paaugstināts skats, distance no pūļa un augstākā apkalpošanas prioritāte.",
+      "Single Pass individuālā vieta pie kopīga galda: radīta solo ceļotājiem, pāriem vai trijotnēm vienaudžu kompānijā."
+    ],
+    "h2_s4": "Kā Izvēlēties Atbilstoši Kompānijai un Citi Svētku Datumi Milānā",
+    "h3_s4_1": "Pāri, jauktas draugu kompānijas, individuāli ceļotāji vai ģimenes ar bērniem",
+    "s4_p1": "Katra kompānija izbauda Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) ar citām prioritātēm. Pāris, kam svarīga mierīga saruna pie galda, novērtēs pilsētas panorāmu vai vēsturiskās zāles vietā Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21); astoņu līdz divpadsmit draugu kompānija ar dažādu mūzikas gaumi labāk jutīsies plašās telpās vai divās atsevišķās zālēs kā Voya Rooftop Milano (85 m, Viale Achille Papa 30) un Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), savukārt individuāli ceļotāji un pāri izmanto atsevišķas vietas pēc vecuma grupas.",
+    "h3_s4_2": "Vairāk nekā 31. decembris: Ziemassvētki 25. decembrī, 13. janvāris un ziemas vakari",
+    "s4_p2": "Ja pavadāt Milānā vairākas svētku dienas ap Ekskluzīvs VIP 2027 un Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), pārbaudītā programma aptver visu nedēļu: ceturtdien, 2026. gada 25. decembrī, Voya Rooftop 20. stāvs pasniedz oficiālo Ziemassvētku ēdienkarti 85 metru augstumā virs CityLife, Just Me strādā septiņus vakarus nedēļā zem Torre Branca, bet trešdien, 2027. gada 13. janvārī, tur notiek oficiālais Pareizticīgo Jaunais gads.",
+    "h3_s4_3": "Divu minūšu kopsavilkums ātram lēmumam",
+    "s4_bullets": [
+      "Vēlaties 360 grādu skatu 20. stāvā (85 metri) un sešu kārtu jūras velšu vakariņas: izvēlieties Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Meklējat dzīvo skatuves šovu vakariņu laikā un vadošo klubu līdz rītam: salīdziniet Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) un Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Visai kompānijai ir 18–29 gadi un vēlaties neierobežotu vīnu pie vakariņām plus divas mūzikas zāles: rezervējiet Pineta Via Messina 38.",
+      "Ceļojat ar bērniem līdz 12 gadiem un meklējat mierīgas vakariņas pie galda centrā: izvēlieties Carlsberg ØL pie Porta Nuova vai Voya bērnu ēdienkarti.",
+      "Šaubāties starp divām zālēm: atsūtiet viesu skaitu un vidējo vecumu uz WhatsApp +39 351 912 7047 objektīvam padomam."
+    ],
+    "h2_s5": "Vīriešu un Sieviešu Apģērbs, Oriģināls Dokuments un Izpārdotie Klubi",
+    "h3_s5_1": "Ko vilkt mugurā (un no kā izvairīties) raitai ieejai Vecgada vakarā",
+    "s5_p1": "31. decembra vakarā kopts svētku apģērbs pie Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) un Voya Rooftop Milano (85 m, Viale Achille Papa 30) ieejas sargā svinīgo noskaņu visiem viesiem. Kungiem droša izvēle ir tumšs uzvalks vai žakete ar kreklu un tīriem klasiskiem apaviem; sporta tērpi, džemperi ar kapuci, cepures ar nagu, sporta somiņas un skriešanas apavi netiek ielaisti. Dāmām lieliski der vakarkleitas, samta vai zīda kostīmi un ērti papēži vai eleganti puszābaki ar apsargātu iekštelpu garderobi.",
+    "h3_s5_2": "Obligāts fizisks pases vai ID kartes oriģināls pie apsardzes",
+    "s5_p2": "Saskaņā ar Itālijas sabiedriskās drošības noteikumiem pie ieejas Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) un vecuma grupas 30-55 zālēs apsardzei jāpārbauda derīgs fizisks dokumenta oriģināls (pase, ID karte vai vadītāja apliecība). Dokumenta fotoattēls tālruņa ekrānā netiek pieņemts.",
+    "s5_bullets": [
+      "Vienmēr ņemiet līdzi fizisku pases, ID kartes vai vadītāja apliecības oriģinālu — fotoattēls tālrunī neder.",
+      "Dodieties uz rezervāciju rindu kopā ar savu kompāniju ar atvērtu QR kodu un spilgtu ekrānu.",
+      "Lietojiet alkoholu mēreni pirms ierašanās: Itālijas likums liek vadībai atteikt ieeju manāmi reibušām personām.",
+      "Uzreiz pēc ienākšanas nododiet ziemas mēteļus apsargātajā iekštelpu garderobē."
+    ],
+    "h3_s5_3": "Atklāta informācija par jau izpārdotiem un ziemā slēgtiem klubiem",
+    "s5_p3": "Lai netērētu laiku novecojušiem sludinājumiem saistībā ar Ekskluzīvs VIP 2027, atklāti norādām, ka 2026. gada 31. decembrim gan TOM. The Ordinary Market, gan Radio Rooftop ir izpārdoti, bet vasaras dārzs Aria Club San Siro rajonā ir slēgts visu ziemu. Rezervējot Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vai salīdzinātās vietas šī ceļveža Oficiālajā Kasē, ieeja ir garantēta.",
+    "h2_s6": "Nakts Metro, Taksometri, Privāts Šoferis NCC un Kartes Rezervācijas Soļi",
+    "h3_s6_1": "Kā darbojas tūlītējs maksājums ar karti un ko ietver kopsumma",
+    "s6_p1": "Vietnē nightlifemilan.com netiek izmantotas skaidras naudas iemaksas uz ielas vai nedroši papīra saraksti: jūsu vieta izvēlei Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) tiek tūlītēji apstiprināta tiešsaistē ar maksājumu karti, Apple Pay, Google Pay vai 3 bezprocentu maksājumos ar Klarna un Scalapay (līdz 2.500 EUR). Pirms apmaksas redzamā gala summa pārskatāmi ietver oficiālo norises vietas cenu un Concierge pakalpojumu ar Transaction Fees (20%; 15% tikai piecu dienu Aprica Alpu komplektam) bez piemaksām pie ieejas.",
+    "s6_steps": [
+      "Izvēlieties vietu (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) vai salīdzinātu alternatīvu) un vēlamo komplektu šīs lapas Oficiālajā Kasē.",
+      "Norādiet precīzu viesu skaitu un piezīmēs pievienojiet alerģijas vai kopīgo galda nosaukumu.",
+      "Pabeidziet drošu kartes maksājumu (vai 3 maksājumus ar Klarna / Scalapay) izvēlētajā valūtā.",
+      "Uzreiz saņemiet e-pastā personīgo QR apstiprinājumu ar tiešu WhatsApp atbalstu (+39 351 912 7047) līdz ieejai."
+    ],
+    "h3_s6_2": "Pārvietošanās Milānā Vecgada naktī: ATM nakts metro, taksometri un NCC mikroautobusi",
+    "s6_p2": "No plkst. 23:00 līdz 03:30 pieprasījums pēc taksometriem Milānas centrā ir ļoti augsts, tādēļ adreses pie metro stacijām (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) netālu no Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) sniedz lielu praktisku priekšrocību. Pilsētas ATM tīkls pagarina nakts satiksmi līnijās M1, M2, M3, M4 (tiešais savienojums no Linates lidostas līdz San Babila) un M5 (CityLife Portello, Cenisio, Monumentale, Domodossola un Garibaldi) ar nakts autobusiem līdz 1. janvāra rītam. Augstākā līmeņa skatuves un DJ ložām reģistrējam jūsu NCC auto numuru tieši pie VIP ieejas vadītāja Via Daniele Manin 21, Viale Luigi Camoens 2 un Viale Achille Papa 30 tūlītējai iebraukšanai.",
+    "s6_bullets": [
+      "Galvenās metro stacijas šim ceļvedim: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — dažu minūšu gājienā no ieejas.",
+      "Pasūtot privātu šoferi vai NCC mikroautobusu atpakaļceļam plkst. 03:30–05:00, saskaņojiet laiku un ielas stūri jau pēcpusdienā.",
+      "Braucējiem ar savu auto ir pieejamas diennakts pazemes stāvvietas Porta Nuova, Cadorna/Sempione un CityLife Portello.",
+      "Vārdu precizēšanai vai maršruta jautājumiem atbildam katru dienu WhatsApp +39 351 912 7047 un concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktiska Tabula: Adreses, Metro Pieturas, Ierašanās Laiki un Apģērbs",
+    "logisticsHeaders": [
+      "Vieta",
+      "Adrese un metro pietura",
+      "Ieteicamā ierašanās",
+      "Apģērbs"
+    ],
+    "s6_p3": "Nosūtiet augstāk redzamo tabulu savas kompānijas sarakstē, lai ikvienam būtu precīza adrese, tuvākā metro izeja un ieteicamais ierašanās laiks programmai Ekskluzīvs VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)). Mūsu komanda ir sasniedzama zemāk norādītajos oficiālajos kontaktos. Pirms došanās no viesnīcas uz Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) pārliecinieties, ka katrs grupas dalībnieks tālrunī ir saglabājis precīzu ieejas adresi, akumulators ir uzlādēts QR koda uzrādīšanai un izvēlēti eleganti, bet ērti apavi vakariņām un dejām Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina zālēs.",
+    "faq1_q": "Kāds ir drošākais veids, kā rezervēt Ekskluzīvs VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) bez sarežģījumiem pie ieejas?",
+    "faq1_a": "Salīdziniet Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) un Voya Rooftop Milano (85 m, Viale Achille Papa 30) pirmās nodaļas oficiālajā tabulā un veiciet rezervāciju tieši šīs lapas Oficiālajā Kasē, lai uzreiz saņemtu personīgu QR kodu.",
+    "faq2_q": "Vai svinīgo vakariņu viesiem pirms pusnakts jāatstāj telpas un atkal jāstāv rindā?",
+    "faq2_a": "Nē. Gan Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), gan Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) un Voya Rooftop Milano (85 m, Viale Achille Papa 30) vakariņu un bufetes viesi paliek siltajā zālē uz pusnakts tostu plkst. 00:00 un visu ballīti līdz plkst. 05:00.",
+    "faq3_q": "Vai virtuve 31. decembrī gatavo bezglutēna, veģetāros vai alerģijām pielāgotus ēdienus?",
+    "faq3_a": "Jā. Norādiet alerģijas vai uztura prasības maksājuma piezīmēs (vai WhatsApp +39 351 912 7047) līdz 29. decembrim, un virtuve pasniegs pielāgotas kārtas vienlaikus ar jūsu galdu.",
+    "faq4_q": "Vai 31. decembrī var norēķināties skaidrā naudā pie ieejas tiešsaistes kartes rezervācijas vietā?",
+    "faq4_a": "Vecgada vietas tiek apstiprinātas tikai tiešsaistē ar karti (Visa, Mastercard, Amex, Apple Pay, Google Pay vai 3 maksājumi Klarna / Scalapay līdz 2.500 EUR); summa jau ietver Konsjerža servisu un Transaction Fees (20%).",
+    "faq5_q": "Vai apsardze pie ieejas pieņem pases vai ID kartes fotoattēlu tālrunī?",
+    "faq5_a": "Nē. Itālijas noteikumi prasa uzrādīt derīgu fizisku dokumenta oriģinālu (pasi, ID karti vai vadītāja apliecību), īpaši zālēs ar 18–29 gadu vecuma slieksni.",
+    "faq6_q": "Kā pēc plkst. 03:00 visvieglāk atgriezties viesnīcā no Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Izmantojiet tuvējās metro stacijas (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) ATM pagarinātajā nakts laikā, dodieties uz oficiālu taksometru stāvvietu pēc plkst. 03:30 vai iepriekš pasūtiet licencētu NCC šoferi.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Pie galda pasniegtas 5 kārtu svinīgas vakariņas ar dzīvo šovu (20:30-05:00) · Ieeja pusnakts tostam plkst. 23:15 un ballīte",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Rezervēt · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 viesiem) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 viesiem) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Pie galda pasniegtas 5 kārtu svinīgas vakariņas ar dzīvo šovu (19:30-05:30) · Kluba ieeja no 23:30 ar dzērienu",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Rezervēt · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20. stāvs 85 metru augstumā · 6 kārtu jūras veltes + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 kārtu panorāmas jūras velšu vakariņas 20. stāvā (85 m) · Bērnu ēdienkarte (0-11 g.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Rezervēt · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé galdiņš (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Vakariņas pie galda ar neierobežotu vīnu maltītes laikā un kabarē · Karaliska stāvbufete ar dzērienu un pusnakts tostu",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Rezervēt · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé galdiņš)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Pie galda pasniegtas 5 kārtu svinīgas vakariņas ar dzīvo šovu · Super Privé galdiņš pie skatuves un DJ pults (100% šampanieša depozīts)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Rezervēt · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Komplekta izvēle pēc kompānijas profila un ierašanās laika (Ultra-VIP Milāna 2027)",
     "thT2": [
-      "Viesu profils un prioritāte",
-      "Ieteicamā Milānas vieta un komplekts",
-      "Cenrādis un kartes kopsumma (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 viesiem)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Ēdienkartes, pudeļu kredīts un vakara gaita: Ultra-VIP Milāna 2027",
-    "h3_s2_1": "Gala kārtas, iekļautais vīns un pusnakts šampanietis klubā Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Precīzs pārskats par to, ko sedz biļete 2026. gada 31. decembris, atšķir Milānas vadošos klubus no pagaidu zālēm. Philipp's / Phillip's The Plein Hotel VIP Privé galdiņš Stage (1.000-10.000 EUR cenrāža cena -> 1.200-12.000 EUR tiešsaistes kartes maksājums (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. stāvs 85 metru augstumā (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjerža pakalpojums un darījuma maksa (20%)). Klubā Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ir spēkā: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 viesiem) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Tiešsaistes maksājums parāda Konsjerža pakalpojums un darījuma maksa (20%) pirms apstiprināšanas un atbalsta 3 maksājumus ar Klarna vai Scalapay.",
-    "h3_s2_2": "Vakara ritms no vakariņu sagaidīšanas plkst. 20:00 līdz 05:00 rītā",
-    "s2_p2": "Ierašanās laiks nosaka komfortu viesiem (ultra-VIP viesi un uzņēmēji, kuri pieprasa Super Privé ložas no 1.000 līdz 10.000 EUR, Magnum šampanieti un NCC šoferi). NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Vakariņu viesi ierodas 19:45-20:30 ar ātru garderobi, bet kluba biļešu un VIP galdiņu viesi - 23:15-23:45, lai paceltu glāzes zāles iekšpusē.",
-    "h3_s2_3": "Svarīgākie praktiskie punkti (Ultra-VIP Milāna 2027)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 viesiem) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Konsjerža pakalpojums un darījuma maksa (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé galdiņš Stage (1.000-10.000 EUR cenrāža cena -> 1.200-12.000 EUR tiešsaistes kartes maksājums (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20. stāvs 85 metru augstumā (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjerža pakalpojums un darījuma maksa (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Konsjerža pakalpojums un darījuma maksa (20%)."
-    ],
-    "h2_s3": "Atmosfēra, publikas atlase un kvalitāte visa gada garumā: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Kāpēc komanda, kas strādā 52 nedēļas gadā, garantē nevainojamu Vecgada vakaru",
-    "s3_p1": "Vietas ar pastāvīgu virtuvi, skaņu un VIP servisu visu gadu 2026. gada 31. decembris strādā bez kļūdām. 20:30 Voya Rooftop 20. stāvs 85 metru augstumā (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 viesiem) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustika, gaismas un drošība klubā Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F atbilst augstākajam Milānas standartam.",
-    "h3_s3_2": "Galdiņu izvietojums, vecuma līdzsvars un akustiskais komforts (ultra-VIP viesi un uzņēmēji, kuri pieprasa Super Privé ložas no 1.000 līdz 10.000 EUR, Magnum šampanieti un NCC šoferi)",
-    "s3_p2": "Piemērota publika ir tikpat svarīga kā ēdienkarte. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cenrāža cena (20%)). Paaugstinātas Super Privé ložas, balkoni un panorāmas galdiņi vietās Philipp's 10k, Just Me 5k & Voya 20F un Pineta Console, MIB Affari & Super G Cortina ļauj brīvi sarunāties vakariņās un baudīt jaudīgu ballīti pēc pusnakts.",
-    "h3_s3_3": "VIP galdiņu un magnum pudeļu stratēģija (Ultra-VIP Milāna 2027)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20. stāvs 85 metru augstumā (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 viesiem) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cenrāža cena (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Tiešs salīdzinājums Milānā: Philipp's 10k, Just Me 5k & Voya 20F pret Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panorāma 85 metru augstumā, Couture Dinner Show vai ikonisks parka klubs",
-    "s4_p1": "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F un Pineta Console, MIB Affari & Super G Cortina salīdzinājums pāris minūtēs parāda jūsu kompānijai piemērotāko mūziku, apģērbu un budžetu. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 viesiem) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Kluba ieeja no 23:30 70 -> 84 EUR, VIP Privé galdiņš Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Pasniegtas gala vakariņas 300 -> 360 EUR, Kluba ieeja no 23:30 80 -> 96 EUR, VIP Privé galdiņš 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Draugu kompānijas, pāri, ģimenes un ārvalstu ceļotāji",
-    "s4_p2": "Caurspīdīgas cenas un zāles plānojums noslēdz izvēli par Ultra-VIP un High-End Vecgada vakars Milānā 2027. Voya Rooftop Milano · 20. stāvs 85 metru augstumā (Viale Achille Papa 30, M5 Portello / CityLife: 6 kārtu jūras veltes · Pasniegtas gala vakariņas 300 -> 360 EUR, bērni līdz 11 g. 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Pasniegtas gala vakariņas + neierobežots vīns vakariņu laikā 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 zāles Kluba ieeja no 23:30 40 -> 48 EUR, VIP Privé galdiņš 350-1.500 EUR) (Console 800-1.500 EUR). Iesakām vienam galdiņa pārstāvim veikt kopēju kartes maksājumu vai saskaņot vietas WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Ātrie izvēles noteikumi (Ultra-VIP Milāna 2027)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR cenrāža cena, Gran Gala (2 viesiem) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Oficiālais statuss 2026. gada 17. decembrī: TOM. The Ordinary Market un 10. stāva Radio Rooftop uz 31.12.2026 ir IZPĀRDOTI (SOLD OUT), bet Aria Club San Siro ziemā ir slēgts.",
-      "Metro M1-M5 + Stāvvietas ārpus ZTL + Privāti NCC Mercedes V-klases šoferi · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Pie ieejas obligāti jāuzrāda fiziska oriģinālā pase vai ID karte (attēli viedtālrunī netiek pieņemti).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR cenrāža cena (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Ieejas kontrole pasākumā Ultra-VIP Milāna 2027 klubā Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) prasa Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Dress code Smart Elegant, tumša žakete vai vakarkleita atbilstoši klubam; sporta apavi, treniņtērpi un plēsti džinsi tiek noraidīti pat ar apmaksātu QR kodu. Pie ieejas obligāti jāuzrāda fiziska oriģinālā pase vai ID karte (attēli viedtālrunī netiek pieņemti); apsargāta iekštelpu garderobe pieņem mēteļus uzreiz pēc QR skenēšanas.",
-    "s5_p2": "Ierašanās norādītajā logā pasargā ultra-VIP viesi un uzņēmēji, kuri pieprasa Super Privé ložas no 1.000 līdz 10.000 EUR, Magnum šampanieti un NCC šoferi no pusnakts drūzmas pie Parco Sempione, Porta Nuova un CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Ja kāda zona ir izpārdota, mūsu neatkarīgais Super Partes konsjeržs to godīgi pasaka un iesaka tikai reāli brīvus piemērotus galdiņus.",
-    "s6_p1": "Katra šajā ceļvedī (Ultra-VIP un High-End Vecgada vakars Milānā 2027) aprakstītā vakariņu vieta, kluba biļete un VIP galdiņš tiek rezervēts tikai ar maksājumu karti tiešsaistē vietnē nightlifemilan.com vai caur oficiālo kartes saiti WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna un Scalapay), skaidri parādot Konsjerža pakalpojums un darījuma maksa (20%) pirms maksājuma (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) ar tūlītēju apstiprinājumu.",
-    "s6_p2": " nokļūšana līdz Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) un Pineta Console, MIB Affari & Super G Cortina ir ērta ar Metro M1-M5 + Stāvvietas ārpus ZTL + Privāti NCC Mercedes V-klases šoferi · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Izmantojiet licencētus baltos taksometrus, privātu NCC Mercedes V-klases šoferi vai ATM nakts metro M1-M5 un autobusus NM1-NM4, izvairoties no ZTL kamerām. Ielidojot Malpensa MXP, Linate M4 vai Bergamo BGY lidostās, piesakiet privāto šoferi WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kā darbojas cenas un tiešsaistes kartes rezervācija (20%) piedāvājumam Ultra-VIP Milāna 2027?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 viesiem) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Katra šajā ceļvedī (Ultra-VIP un High-End Vecgada vakars Milānā 2027) aprakstītā vakariņu vieta, kluba biļete un VIP galdiņš tiek rezervēts tikai ar maksājumu karti tiešsaistē vietnē nightlifemilan.com vai caur oficiālo kartes saiti WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna un Scalapay), skaidri parādot Konsjerža pakalpojums un darījuma maksa (20%) pirms maksājuma (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) ar tūlītēju apstiprinājumu.",
-    "faq2_q": "Kuras atvērtās Milānas vietas ir labākās izvēlei Ultra-VIP Milāna 2027 2026. gada 31. decembris?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR cenrāža cena, Gran Gala (2 viesiem) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Oficiālais statuss 2026. gada 17. decembrī: TOM. The Ordinary Market un 10. stāva Radio Rooftop uz 31.12.2026 ir IZPĀRDOTI (SOLD OUT), bet Aria Club San Siro ziemā ir slēgts.",
-    "faq3_q": "Kāds dress code, dokuments un transports attiecas uz Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Pie ieejas obligāti jāuzrāda fiziska oriģinālā pase vai ID karte (attēli viedtālrunī netiek pieņemti). Metro M1-M5 + Stāvvietas ārpus ZTL + Privāti NCC Mercedes V-klases šoferi · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Šūts uzvalks vai augstās modes vakarkleita"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Vakara elegance vai 20. gadu Lielais Getsbijs stils"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tumšs uzvalks vai elegants vakartērps"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        " Sakopts vakara tērps (sarkani un melni akcenti, 18-29 g.)"
+      ]
+    ]
   },
   "lt": {
-    "title": "Ultra-VIP ir Prabangūs Naujieji Milane 2027: Privé iki 10.000",
-    "disp": "Ultra-VIP Milanas",
-    "exc": "Ultra-VIP Milanas Milane (Naujieji metai 2027): Philipp's Stage 1.000-10.000 EUR, Just Me Console 2.500-5.000 EUR, Voya 20F + NCC. Rezervacija kortele (20%) nightlifemilan.com.",
-    "primaryAnc": "oficiali Super Privé staliukų rezervacija: Philipp's 10.000 EUR, Just Me 5.000 EUR ir Voya 20 a.",
-    "h2_s1": "Ultra-VIP ir Prabangūs Naujieji Milane 2027: Oficialios kainos, tikras užimtumas ir tiesioginė rezervacija kortele",
-    "h3_s1_intro": "Kodėl ultra-VIP svečiai ir verslininkai, užsakantys Super Privé ložes nuo 1.000 iki 10.000 EUR, Magnum butelius ir NCC vairuotoją rezervuoja Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F dar prieš gruodžio pabaigos išpardavimą",
-    "lead_pre": "Planuojant Ultra-VIP ir Prabangūs Naujieji Milane 2027 su priskirtu staliuku, patikrintomis kainomis ir sklandžiu įėjimu, viskas prasideda",
-    "lead_post": "kur Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ir Pineta Console, MIB Affari & Super G Cortina patvirtinami tik mokėjimo kortele internetu svetainėje nightlifemilan.com arba per oficialią mokėjimo nuorodą WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ir Scalapay). Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 svečiams) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Kiekvienas užsakymas iškart sukuria vardinį QR kodą ir konsjeržo staliuko paskyrimą.",
-    "deep_p2": "Ultra-VIP & High-End Milanas (Naujieji metai 2027): Philipp's / Phillip's The Plein Hotel VIP Privé staliukas Stage (1.000-10.000 EUR kainoraščio kaina -> 1.200-12.000 EUR atsiskaitymas kortele internetu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 aukštas 85 metrų aukštyje (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). Erdvėje Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) salės architektūra sujungia šventinę vakarienę ir vidurnakčio šokių aikštelę po vienu stogu, todėl ultra-VIP svečiai ir verslininkai, užsakantys Super Privé ložes nuo 1.000 iki 10.000 EUR, Magnum butelius ir NCC vairuotoją lieka šilumoje tarp deserto ir 00:00 skaičiavimo. 1) Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 svečiams) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubo įėjimas nuo 23:30 70 -> 84 EUR, VIP Privé staliukas Stage 1.000-10.000 EUR); 2) Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Patiekiama šventinė vakarienė 300 -> 360 EUR, Klubo įėjimas nuo 23:30 80 -> 96 EUR, VIP Privé staliukas 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR); 3) Voya Rooftop Milano · 20 aukštas 85 metrų aukštyje (Viale Achille Papa 30, M5 Portello / CityLife: 6 patiekalų jūros gėrybės · Patiekiama šventinė vakarienė 300 -> 360 EUR, vaikai iki 11 m. 100 -> 120 EUR, 25.12 100 -> 120 EUR). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjeržo paslauga ir operacijos mokestis (20%)).",
-    "deep_p3": "Oficiali 2026 m. gruodžio 17 d. būsena: TOM. The Ordinary Market ir 10 aukšto Radio Rooftop gruodžio 31-ajai IŠPARDUOTI (SOLD OUT), o Aria Club San Siro žiemą nedirba. Lygindami Ultra-VIP ir Prabangūs Naujieji Milane 2027, svečiai renkasi tik iš tikrųjų atviras vietas: Philipp's / Phillip's Stage (1.000-10.000 EUR kainoraščio kaina, Gran Gala (2 svečiams) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Visos internetinės sumos iš anksto apima Konsjeržo paslauga ir operacijos mokestis (20%).",
-    "h3_s1_t1": "Oficiali kainų ir paketų lentelė: Ultra-VIP Milanas",
-    "thT1Formula": "Patvirtinta 12-31 programa ir laikas",
+    "title": "Prabangus VIP Naujųjų metų sutikimas 2027 Milanas: Super Privé",
+    "disp": "Prabangus VIP 2027",
+    "exc": "Prabangus VIP Naujųjų metų sutikimas 2027 Milanas: Super Privé 10.000 €: tikras palyginimas, meniu, svečių amžius, naktinis metro ir rezervacija kortele (20 %) nightlifemilan.com.",
+    "primaryAnc": "oficiali Prabangus VIP 2027 rezervacija svetainėje nightlifemilan.com",
+    "h2_s1": "Prabangus VIP Naujųjų metų sutikimas 2027 Milanas: Super Privé 10.000 €: Tikras Palyginimas, Laisvos Vietos ir Oficiali Kainų Lentelė",
+    "h3_s1_intro": "Kaip teisingai pasirinkti temoje Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) be eilių šaltyje",
+    "lead_pre": "Gruodžio 31-osios vakaro planavimas pagal temą Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) prasideda nuo patikrintų duomenų apie virtuvę, akustiką ir realią publiką per",
+    "lead_post": "kur vienoje vietoje pateikiami Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ir Voya Rooftop Milano (85 m, Viale Achille Papa 30) kartu su atrinktomis alternatyvomis kaip Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria). Programos Prabangus VIP 2027 rėmuose erdvės Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina sujungia šventinę vakarienę ir vidurnakčio vakarėlį po vienu šildomu stogu. Visos vietos patvirtinamos tik saugiu mokėjimu kortele svetainėje nightlifemilan.com arba per oficialią WhatsApp mokėjimo nuorodą +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay arba 3 beprocentės įmokos per Klarna ir Scalapay iki 2.500 EUR) iš karto išsiunčiant vardinį QR kodą.",
+    "deep_p2": "Milano situacija 2026 m. gruodžio 17 d.: Naujųjų metų nakčiai tiek TOM. The Ordinary Market, tiek Radio Rooftop yra visiškai išparduoti, o vasaros lauko arena Aria Club prie San Siro uždaryta visam žiemos sezonui iki pavasario. Ieškantiems Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) siūlomos patvirtintos šildomos vidaus vietos erdvėse Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina su tiesioginiu perėjimu nuo vakarienės į šokių aikštelę.",
+    "h3_s1_t1": "Oficiali Gruodžio 31 d. Paketų ir Kainų Lentelė (Prabangus VIP 2027)",
+    "thT1Formula": "Patvirtintas paketas ir laikas",
+    "h3_s1_t2": "Kaip skaityti lentelę ir rezervuoti tiesiai Oficialioje Kasoje žemiau",
+    "deep_p3": "Vienintelė palyginimo lentelė viršuje apibendrina temai Prabangus VIP 2027 tikslius adresus, laikus, Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) oficialias kainas ir galutinę sumą kortele, į kurią skaidriai įskaičiuota Konsjeržo paslauga ir Transaction Fees (20 %; 15 % tik penkių dienų Aprica Alpių paketui). Paspaudę Rezervuoti norimoje eilutėje pereisite tiesiai prie Oficialios Kasos žemiau be paslėptų mokesčių prie durų.",
+    "h2_s2": "Kaip Vyksta Vakaras: Virtuvė, Gyva Programa ir Muzika iki 05:00",
+    "h3_s2_1": "Nuolatinė vidaus virtuvė, maisto alergijos ir vyno patiekimas prie stalo",
+    "s2_p1": "Renkantis Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya), nuolatinė nuosava virtuvė vietose Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ir Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) užtikrina sklandų užkandžių, karštųjų itališkų pirmųjų patiekalų, pagrindinio patiekalo ir deserto patiekimą iki 23:45. Bet kokius mitybos poreikius — vegetarišką meniu, patiekalus be glitimo sergantiems celiakija, be laktozės ar jūros gėrybių alergijas — pakanka įrašyti užsakymo pastabose iki gruodžio 29 d. Super Privé staliukuose nuo 1.000 iki 10.000 EUR aptarnavimas apima termo šaldytuvus Magnum ir Jeroboam buteliams, krištolo taures, rinktinius tonikus, šviežius vaisius ir išankstinį derinimą su vyriausiuoju someljė. Gastronomijos ir akustikos požiūriu Prabangus VIP 2027 atrinktos vietos, tokios kaip Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ir Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca), derina tikras Milano šventines tradicijas — prie stalo patiekiamą amatininkų panetonę, sėkmę nešančius šiltus lęšius po pirmos valandos nakties ir Franciacorta ar šampano taures — su subalansuotu garsu vakarienės metu maloniam pokalbiui prieš atidarant šokių aikštelę.",
+    "h3_s2_2": "Nuo gyvų pasirodymų vakarienės metu iki vidurnakčio taurės po vienu šiltu stogu",
+    "s2_p2": "Antrasis didelis Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) arba Voya Rooftop Milano (85 m, Viale Achille Papa 30) privalumas (Prabangus VIP 2027) — galimybė visą naktį praleisti tame pačiame šildomame pastate. Kol įprasto restorano svečiai 23:40 stovi šaltoje gatvėje ieškodami laisvo taksi, čia gyvi atlikėjai kelia nuotaiką tarp patiekalų, atveda iki vidurnakčio skaičiavimo 00:00 su taure rankoje ir perduoda sceną didžėjams iki 05:00 ryto be antros eilės rūbinėje.",
+    "h3_s2_3": "Penki praktiški patarimai sklandžiai vakarienei ir Naujųjų sutikimui",
+    "s2_bullets": [
+      "Atvykite į šventinę vakarienę tarp 19:45 ir 20:30 į Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), kad ramiai paliktumėte paltus ir gautumėte karštą pirmąjį patiekalą.",
+      "Įrašykite maisto alergijas, vegetarišką meniu ar bendrą grupės pavadinimą mokėjimo pastabose arba WhatsApp +39 351 912 7047.",
+      "Turėdami 23:15 vidurnakčio taurės ar 23:30 klubo bilietą į Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ar Voya Rooftop Milano (85 m, Viale Achille Papa 30), atvykite bent dvidešimt minučių prieš vidurnaktį.",
+      "Laikykite telefone paruoštą vardinį QR kodą kartu su fiziniu paso ar tapatybės kortelės originalu.",
+      "Jei draugai moka atskiromis kortelėmis, bet nori sėdėti prie vieno vakarienės stalo, pastabose nurodykite tą patį grupės vardą."
+    ],
+    "h2_s3": "Tikrasis Publikos Amžius, Salės Planas ir Vakarienės bei VIP Ložės Skirtumas",
+    "h3_s3_1": "Kas iš tikrųjų lankosi kiekvienoje salėje: amžiaus grupės ir atmosfera",
+    "s3_p1": "Dažna Naujųjų nakties klaida — rezervuoti tik pagal afišą nežinant gretimų staliukų amžiaus. Temoje Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) amžiaus profilis (30-55) aplink Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) nuosekliai saugomas prie įėjimo: Pineta Via Messina 38 priima tik 18–29 m. svečius, Just Me po Torre Branca ir Philipp’s prie Porta Nuova suburia elegantišką 28–48 m. publiką, Voya Rooftop 20 aukštas traukia poras, užsienio svečius ir studentų grupes, o Carlsberg ØL puikiai tinka šeimoms su vaikais.",
+    "h3_s3_2": "Kaip veikia VIP staliukai po vidurnakčio ir 100 % gėrimų kreditas",
+    "s3_p2": "Kompanijos, norinčios išlaikyti privačią erdvę iki aušros vietose Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ar Voya Rooftop Milano (85 m, Viale Achille Papa 30), renkasi vakarienės ir ložės derinį arba atskirą VIP staliuką nuo 23:30. Kol dalis vien vakarienei skirtų stalų apie 23:45 pertvarkoma centrinei šokių aikštelei, rezervuota VIP ložė lieka jūsų iki 05:00 ir paverčia 100 % minimalios sumos šampano bei stipriųjų gėrimų buteliais iš oficialaus meniu su asmeniniu padavėju ir greitu įėjimu. Scenos ložių (3.000, 5.000 ir 10.000 EUR) svečiams organizuojame asmeninį VIP pasitikimą nuo šaligatvio, paaukštintą atskirtą zoną, dedikuotą apsaugos darbuotoją netoliese ir retų leidimų rezervaciją iki gruodžio 29 d.",
+    "h3_s3_3": "Tinkamos staliuko zonos pasirinkimas salės plane",
+    "s3_bullets": [
+      "Patiekiamos šventinės vakarienės stalas: puikiai tinka poroms ir mažoms grupėms, vertinančioms gastronomiją 20:00–23:45 ir laisvus šokius po to.",
+      "Vakarienės + VIP ložės visai nakčiai derinys: išsaugo jūsų privačią vietą nuo pirmojo užkandžio iki penktos ryto.",
+      "Šokių aikštelės ložė arba panoraminis balkonas: muzikos energijos, patogių sofų ir butelių aptarnavimo pusiausvyra.",
+      "Scenos arba DJ pulto Super Privé: paaukštintas matomumas, atskirta erdvė ir aukščiausias aptarnavimo prioritetas.",
+      "Single Pass individuali vieta prie bendro stalo: skirta pavieniams keliautojams, poroms ar trejetams bendraamžių draugijoje."
+    ],
+    "h2_s4": "Kaip Pasirinkti Pagal Savo Kompaniją ir Kitos Šventinės Datos Milane",
+    "h3_s4_1": "Poros, mišrios draugų kompanijos, pavieniai keliautojai ar šeimos su vaikais",
+    "s4_p1": "Kiekviena kompanija Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) patiria su skirtingais lūkesčiais. Ramų pokalbį prie stalo vertinanti pora rinksis miesto panoramą arba istorines Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) sales; aštuonių–dvylikos draugų būrys su skirtingu muzikos skoniu geriausiai jausis erdviose patalpose ar dviejose atskirose salėse kaip Voya Rooftop Milano (85 m, Viale Achille Papa 30) ir Pineta Milano (1.500 EUR, Via Messina 38) & Super G Cortina (2.000-3.000 EUR, Faloria), o pavieniai keliautojai ir poros renkasi individualias vietas pagal amžių.",
+    "h3_s4_2": "Daugiau nei gruodžio 31-oji: Kalėdos gruodžio 25 d., sausio 13 d. ir žiemos vakarai",
+    "s4_p2": "Jei Milane praleidžiate kelias šventines dienas aplink Prabangus VIP 2027 ir Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), patvirtinta programa apima visą savaitę: ketvirtadienį, 2026 m. gruodžio 25 d., Voya Rooftop 20 aukštas patiekia oficialų Kalėdų meniu 85 metrų aukštyje virš CityLife, Just Me dirba septynis vakarus per savaitę po Torre Branca, o trečiadienį, 2027 m. sausio 13 d., ten vyksta oficialūs Stačiatikių Naujieji metai.",
+    "h3_s4_3": "Dviejų minučių atmintinė greitam sprendimui",
+    "s4_bullets": [
+      "Norite 360 laipsnių vaizdo 20 aukšte (85 metrai) ir šešių patiekalų jūros gėrybių vakarienės: rinkitės Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Ieškote gyvo scenos šou vakarienės metu ir pagrindinio klubo iki ryto: palyginkite Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ir Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca).",
+      "Visai kompanijai 18–29 metai ir norite neriboto vyno per vakarienę bei dviejų muzikos salių: rezervuokite Pineta Via Messina 38.",
+      "Keliaujate su vaikais iki 12 metų ir ieškote ramios vakarienės prie stalo centre: rinkitės Carlsberg ØL prie Porta Nuova arba Voya vaikų meniu.",
+      "Abejojate tarp dviejų salių: atsiųskite žmonių skaičių ir vidutinį amžių į WhatsApp +39 351 912 7047 nešališkam patarimui."
+    ],
+    "h2_s5": "Vyrų ir Moterų Apranga, Fizinis Dokumentas ir Išparduoti Klubai",
+    "h3_s5_1": "Ką apsirengti (ir ko vengti) sklandžiam patekimui Naujųjų išvakarėse",
+    "s5_p1": "Gruodžio 31-osios vakarą tvarkinga šventinė apranga prie Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ir Voya Rooftop Milano (85 m, Viale Achille Papa 30) įėjimo saugo vakaro estetiką visiems svečiams. Vyrams patikimas standartas — tamsus kostiumas arba švarkas su marškiniais ir švariais klasikiniais batais; sportiniai kostiumai, džemperiai su gobtuvu, kepuraitės, sportinės rankinės ir bėgimo bateliai neįleidžiami. Moterims puikiai tinka vakarinės suknelės, aksomo ar šilko kostiumėliai ir patogūs aukštakulniai ar elegantiški aulinukai su saugoma vidaus rūbine.",
+    "h3_s5_2": "Privalomas fizinis paso arba asmens tapatybės kortelės originalas",
+    "s5_p2": "Pagal Italijos viešojo saugumo taisykles apsaugos darbuotojai prie Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ir 30-55 amžiaus salių privalo patikrinti galiojantį fizinį dokumento originalą (pasą, asmens tapatybės kortelę ar vairuotojo pažymėjimą). Dokumento nuotrauka telefono ekrane netinka.",
+    "s5_bullets": [
+      "Visada turėkite fizinį paso, ID kortelės ar vairuotojo pažymėjimo originalą — nuotrauka telefone negalioja.",
+      "Eikite prie rezervacijų juostos kartu su savo kompanija atidarę QR kodą maksimaliu ekrano ryškumu.",
+      "Vartokite alkoholį saikingai prieš atvykdami: Italijos įstatymai įpareigoja neįleisti akivaizdžiai neblaivių asmenų.",
+      "Vos įėję palikite žieminius paltus saugomoje vidaus rūbinėje."
+    ],
+    "h3_s5_3": "Atvira informacija apie išparduotus ir žiemą uždarytus klubus",
+    "s5_p3": "Kad negaištumėte laiko pasenusiems skelbimams apie Prabangus VIP 2027, atvirai nurodome, kad 2026 m. gruodžio 31 d. tiek TOM. The Ordinary Market, tiek Radio Rooftop yra išparduoti, o vasaros sodas Aria Club prie San Siro uždarytas visą žiemą. Rezervuojant Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) ar lyginamas vietas šio gido Oficialioje Kasoje užtikrinamas garantuotas patekimas.",
+    "h2_s6": "Naktinis Metro, Taksi, Privatus Vairuotojas NCC ir Rezervacijos Kortele Žingsniai",
+    "h3_s6_1": "Kaip veikia momentinis mokėjimas kortele ir ką apima galutinė suma",
+    "s6_p1": "Svetainėje nightlifemilan.com nenaudojami grynųjų pinigų avansai gatvėje ar nepatikimi popieriniai sąrašai: jūsų vieta pasirinkimui Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)) iš karto patvirtinama internetu mokėjimo kortele, Apple Pay, Google Pay arba 3 beprocentėmis įmokomis per Klarna ir Scalapay (iki 2.500 EUR). Prieš apmokėjimą rodoma galutinė suma skaidriai apima oficialią vietos kainą bei Concierge paslaugą ir Transaction Fees (20 %; 15 % tik penkių dienų Aprica Alpių paketui) be jokių priemokų prie durų.",
+    "s6_steps": [
+      "Pasirinkite vietą (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) arba palygintą alternatyvą) ir pageidaujamą paketą šio puslapio Oficialioje Kasoje.",
+      "Nurodykite tikslų svečių skaičių ir pastabose įrašykite alergijas ar bendrą stalo pavadinimą.",
+      "Užbaikite saugų mokėjimą kortele (arba 3 įmokomis per Klarna / Scalapay) pasirinkta valiuta.",
+      "Iš karto gaukite el. paštu vardinį QR patvirtinimą su tiesiogine WhatsApp pagalba (+39 351 912 7047) iki įėjimo."
+    ],
+    "h3_s6_2": "Susisiekimas Milane Naujųjų naktį: ATM naktinis metro, taksi ir NCC mikroautobusai",
+    "s6_p2": "Tarp 23:00 ir 03:30 taksi paklausa Milano centre yra didžiausia, todėl adresai šalia metro stotelių (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) netoli Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) suteikia didžiulį praktinį patogumą. Miesto ATM tinklas Naujųjų naktį pratęsia M1, M2, M3, M4 (tiesiogiai iš Linatės oro uosto iki San Babila) ir M5 (CityLife Portello, Cenisio, Monumentale, Domodossola ir Garibaldi) linijų darbą kartu su naktiniais autobusais iki sausio 1-osios ryto. Aukščiausio lygio scenos ir DJ ložėms iš anksto registruojame jūsų NCC automobilio numerį pas VIP įėjimo vadovą Via Daniele Manin 21, Viale Luigi Camoens 2 ir Viale Achille Papa 30 be jokio laukimo.",
+    "s6_bullets": [
+      "Pagrindinės metro stotelės šiam gidui: Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife) — kelios minutės pėsčiomis nuo durų.",
+      "Užsakydami privatų vairuotoją ar NCC mikroautobusą grįžimui 03:30–05:00, suderinkite laiką ir gatvės kampą dar popiet.",
+      "Atvykstantiems nuosavu automobiliu visą parą veikia požeminės aikštelės Porta Nuova, Cadorna/Sempione ir CityLife Portello.",
+      "Dėl vardų pakeitimų ar maršruto klausimų atsakome kasdien WhatsApp +39 351 912 7047 ir concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktinė Lentelė: Adresai, Metro Stotelės, Atvykimo Laikas ir Apranga",
+    "logisticsHeaders": [
+      "Vieta",
+      "Adresas ir metro stotelė",
+      "Rekomenduojamas atvykimas",
+      "Aprangos kodas"
+    ],
+    "s6_p3": "Pasidalinkite aukščiau esančia lentele savo draugų pokalbyje, kad visi turėtų tikslų adresą, artimiausią metro išėjimą ir rekomenduojamą atvykimo laiką į Prabangus VIP 2027 (Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)). Mūsų komanda pasiekiama žemiau nurodytais oficialiais kontaktais. Prieš išvykdami iš viešbučio į Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21) (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)), įsitikinkite, kad kiekvienas grupės narys telefone išsisaugojo tikslų įėjimo adresą, baterija įkrauta QR kodo patikrai ir pasirinkta elegantiška, bet patogi avalynė vakarienei bei šokiams Palazzo Melzi d’Eril (10.000 EUR), Torre Branca (5.000 EUR), Voya Rooftop (85 m), Super G Cortina erdvėse.",
+    "faq1_q": "Koks yra patikimiausias būdas rezervuoti Prabangus VIP Super Privé (1.000 - 10.000 EUR, Philipp's, Just Me, Voya) be nesklandumų prie įėjimo?",
+    "faq1_a": "Palyginkite Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ir Voya Rooftop Milano (85 m, Viale Achille Papa 30) pirmojo skyriaus oficialioje lentelėje ir atlikite rezervaciją tiesiai šio puslapio Oficialioje Kasoje, kad iš karto gautumėte vardinį QR kodą.",
+    "faq2_q": "Ar šventinės vakarienės svečiai prieš vidurnaktį turi išeiti iš pastato ir vėl stovėti eilėje?",
+    "faq2_a": "Ne. Tiek Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21), tiek Just Me Milano Super Privé (1.500-5.000 EUR, Torre Branca) ir Voya Rooftop Milano (85 m, Viale Achille Papa 30) vakarienės bei furšeto svečiai lieka šildomoje salėje vidurnakčio tostui 00:00 ir visam vakarėliui iki 05:00.",
+    "faq3_q": "Ar virtuvė gruodžio 31 d. ruošia patiekalus be glitimo, vegetariškus ar pritaikytus alergiškiems?",
+    "faq3_a": "Taip. Įrašykite alergijas ar mitybos pageidavimus mokėjimo pastabose (arba WhatsApp +39 351 912 7047) iki gruodžio 29 d., ir virtuvė patieks pritaikytus patiekalus kartu su jūsų stalu.",
+    "faq4_q": "Ar gruodžio 31 d. galima sumokėti grynaisiais prie durų vietoj išankstinės rezervacijos kortele internetu?",
+    "faq4_a": "Naujųjų vietos patvirtinamos tik internetu kortele (Visa, Mastercard, Amex, Apple Pay, Google Pay arba 3 įmokomis Klarna / Scalapay iki 2.500 EUR); suma jau apima Konsjeržo paslaugą ir Transaction Fees (20 %).",
+    "faq5_q": "Ar apsauga prie įėjimo priima paso ar tapatybės kortelės nuotrauką telefone?",
+    "faq5_a": "Ne. Italijos taisyklės reikalauja pateikti galiojantį fizinį dokumento originalą (pasą, ID kortelę ar vairuotojo pažymėjimą), ypač salėse su 18–29 m. amžiaus riba.",
+    "faq6_q": "Kaip po 03:00 lengviausia grįžti į viešbutį iš Philipp's Milano Super Privé (1.000-10.000 EUR, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Naudokitės artimiausiomis metro stotelėmis (Via Daniele Manin 21 (M3 Turati), Viale Luigi Camoens 2 (Parco Sempione), Viale Achille Papa 30 (CityLife)) pratęstomis ATM naktinėmis valandomis, imkite taksi iš oficialios stotelės po 03:30 arba iš anksto užsisakykite licencijuotą NCC vairuotoją.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's / Phillip's · VIP Stage 10k",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Main Stage Super Privé + 100% Jeroboam / Dom Pérignon / Cristal",
-        "priceSummary": "2.500 - 10.000 EUR (3k-12k 20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Patiekiama 5 patiekalų šventinė vakarienė su gyva programa (20:30-05:00) · Įėjimas vidurnakčio tostui 23:15 ir vakarėlis",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's 10k Stage"
+        "anchorLabel": "Rezervuoti · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 svečiams) & Placée",
-        "district": "The Plein Hotel · Couture Room",
-        "formulaNote": "Gran Gala (2 svečiams) (1.000-2.500) / Placée (350)",
-        "priceSummary": "1.000-2.500 / 350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Just Me Milano · Console Super Privé",
-        "district": "Viale Luigi Camoens 2 · Torre Branca",
-        "formulaNote": "DJ Console & Ring Super Privé (108 m Torre Branca)",
-        "priceSummary": "1.500 - 5.000 EUR (1.8k-6k 20%)",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Patiekiama 5 patiekalų šventinė vakarienė su gyva programa (19:30-05:30) · Įėjimas į klubą nuo 23:30 su gėrimu",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me 5k Console"
+        "anchorLabel": "Rezervuoti · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · Penthouse 85 m",
-        "district": "Viale Achille Papa 30 · CityLife",
-        "formulaNote": "20 aukštas 85 metrų aukštyje · 6 patiekalų jūros gėrybės + Dom Pérignon / Cristal",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 patiekalų panoraminė jūros gėrybių vakarienė 20 aukšte (85 m) · Vaikų meniu (0-11 m.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F VIP"
+        "anchorLabel": "Rezervuoti · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Console & MIB Piazza Affari",
-        "district": "Via Messina 38 & Via Gaetano Negri 10",
-        "formulaNote": "DJ Console VIP Privé staliukas (800-1.500) & Duomo VIP (500-1.200)",
-        "priceSummary": "800-1.500 / 500-1.200 EUR (20%)",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Vakarienė prie stalo su neribotu vynu vakarienės metu ir šou · Karališkas furšetas su gėrimu ir vidurnakčio taure",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta & MIB VIP"
+        "anchorLabel": "Rezervuoti · Pineta"
       },
       {
-        "venueLabel": "Super G Cortina, Campiglio & Cervinia",
-        "district": "Dolomiti & Cervino Alps",
-        "formulaNote": "Après-Ski & Mountain Club Super Privé (VIP Privé staliukas)",
-        "priceSummary": "2.000 - 3.000 EUR (20%)",
+        "venueLabel": "Super G Cortina · Faloria",
+        "district": "Cortina d’Ampezzo · Dolomiti",
+        "formulaNote": "Patiekiama 5 patiekalų šventinė vakarienė su gyva programa · Super Privé staliukas prie scenos ir DJ pulto (100 % šampano kreditas)",
+        "priceSummary": "350 -> 420 EUR · VIP 2.000-3.000 EUR",
         "targetKind": "event",
-        "targetSlug": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
-        "anchorLabel": "Super G Alps VIP"
+        "targetSlug": "capodanno-super-g-cortina",
+        "anchorLabel": "Rezervuoti · Super G Cortina"
       }
     ],
-    "h3_s1_t2": "Paketo pasirinkimas pagal grupės profilį ir atvykimo laiką (Ultra-VIP Milanas)",
     "thT2": [
-      "Svečių profilis ir prioritetas",
-      "Rekomenduojama Milano vieta ir paketas",
-      "Kainoraštis ir suma kortele (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "8-14p · #1 Couture Stage 10.000 EUR",
-        "col2": "Philipp's / Phillip's · The Plein Hotel Via Manin 21",
-        "col3": "3.000 - 12.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's Stage"
-      },
-      {
-        "col1": "8-12p · #2 DJ Console 5.000 EUR",
-        "col2": "Just Me Milano · Torre Branca Parco Sempione",
-        "col3": "1.800 - 6.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Console"
-      },
-      {
-        "col1": "20:30 Voya 20F -> 00:15 Super Privé",
-        "col2": "Voya 85 m + NCC Maybach/V-Class -> Super Privé",
-        "col3": "360 EUR + Super Privé (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya + Super Privé"
-      },
-      {
-        "col1": "2p · Gran Gala (2 svečiams)",
-        "col2": "Philipp's (1.000-2.500) / Voya 20F (300 EUR x2)",
-        "col3": "1.200 - 3.000 EUR / 720 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "col1": "Concierge Luis · Ultra-VIP Desk",
-        "col2": "Jeroboam + NCC Mercedes-Maybach / V-Class",
-        "col3": "WhatsApp +39 351 912 7047",
-        "targetKind": "event",
-        "targetSlug": "/vip-concierge",
-        "anchorLabel": "VIP Concierge Luis"
-      }
-    ],
-    "h2_s2": "Meniu, butelių kreditas ir vakaro eiga: Ultra-VIP Milanas",
-    "h3_s2_1": "Šventiniai patiekalai, įskaičiuotas vynas ir vidurnakčio šampanas erdvėje Philipp's 10k, Just Me 5k & Voya 20F",
-    "s2_p1": "Tikslus žinojimas, ką apima bilietas 2026 m. gruodžio 31 d., atskiria Milano flagmanus nuo laikinų salių. Philipp's / Phillip's The Plein Hotel VIP Privé staliukas Stage (1.000-10.000 EUR kainoraščio kaina -> 1.200-12.000 EUR atsiskaitymas kortele internetu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 aukštas 85 metrų aukštyje (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjeržo paslauga ir operacijos mokestis (20%)). Vietoje Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F galioja: Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 svečiams) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Atsiskaitymas internetu parodo Konsjeržo paslauga ir operacijos mokestis (20%) prieš patvirtinimą ir palaiko 3 įmokas per Klarna ar Scalapay.",
-    "h3_s2_2": "Vakaro ritmas nuo vakarienės pradžios 20:00 iki 05:00 ryto",
-    "s2_p2": "Atvykimo laikas lemia patogumą grupei (ultra-VIP svečiai ir verslininkai, užsakantys Super Privé ložes nuo 1.000 iki 10.000 EUR, Magnum butelius ir NCC vairuotoją). NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047. Vakarienės svečiai atvyksta 19:45-20:30 su greita rūbine, o klubo bilietų ir VIP staliukų svečiai įeina 23:15-23:45 pakelti taurės viduje.",
-    "h3_s2_3": "Svarbiausi praktiniai patarimai (Ultra-VIP Milanas)",
-    "s2_bullets": [
-      "Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)): Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 svečiams) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR.",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Konsjeržo paslauga ir operacijos mokestis (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's The Plein Hotel VIP Privé staliukas Stage (1.000-10.000 EUR kainoraščio kaina -> 1.200-12.000 EUR atsiskaitymas kortele internetu (20%)), Just Me Torre Branca Super Privé Console (2.500-5.000 EUR -> 3.000-6.000 EUR), Voya Rooftop 20 aukštas 85 metrų aukštyje (300 -> 360 EUR), Pineta Console (800-1.500 EUR), MIB Piazza Affari (500-1.200 EUR) & Super G Cortina / Campiglio / Cervinia (2.000-3.000 EUR): 100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) + NCC Mercedes-Maybach S-Class & V-Class (Luis · WhatsApp +39 351 912 7047). 5.000-10.000 EUR Super Privé (Philipp's Via Daniele Manin 21 & Just Me Viale Luigi Camoens 2): 48h Jeroboam (3L) & Methuselah (6L) Dom Pérignon / Cristal / Ace of Spades + VIP Hostess & Security + NCC Mercedes-Maybach / V-Class (Luis · WhatsApp +39 351 912 7047 · Konsjeržo paslauga ir operacijos mokestis (20%)).",
-      "NCC Mercedes-Maybach S-Class & V-Class -> Via Daniele Manin 21 (Philipp's), Viale Luigi Camoens 2 (Just Me) & Viale Achille Papa 30 (Voya 20F) · Linate Prime & Malpensa MXP · Luis +39 351 912 7047.",
-      "100% Dom Pérignon Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades (Magnum 1.5L / Jeroboam 3L / Methuselah 6L) · Konsjeržo paslauga ir operacijos mokestis (20%)."
-    ],
-    "h2_s3": "Atmosfera, publikos atranka ir ištisus metus trunkanti kokybė: Philipp's 10k, Just Me 5k & Voya 20F",
-    "h3_s3_1": "Kodėl 52 savaites per metus dirbanti komanda užtikrina nepriekaištingus Naujuosius",
-    "s3_p1": "Vietos su nuolatine virtuve, garsu ir VIP aptarnavimu visus metus 2026 m. gruodžio 31 d. dirba sklandžiai. 20:30 Voya Rooftop 20 aukštas 85 metrų aukštyje (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 svečiams) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30). Akustika, apšvietimas ir saugumas erdvėje Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F atitinka aukščiausią Milano standartą.",
-    "h3_s3_2": "Staliukų išdėstymas, amžiaus balansas ir garso komfortas (ultra-VIP svečiai ir verslininkai, užsakantys Super Privé ložes nuo 1.000 iki 10.000 EUR, Magnum butelius ir NCC vairuotoją)",
-    "s3_p2": "Tinkama publika yra tokia pat svarbi kaip ir meniu. Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR kainoraščio kaina (20%)). Pakeltos Super Privé ložės, antresolės ir panoraminiai staliukai vietose Philipp's 10k, Just Me 5k & Voya 20F ir Pineta Console, MIB Affari & Super G Cortina leidžia maloniai bendrauti per vakarienę ir šokti po vidurnakčio.",
-    "h3_s3_3": "VIP staliukų ir magnum butelių strategija (Ultra-VIP Milanas)",
-    "s3_bullets": [
-      "20:30 Voya Rooftop 20 aukštas 85 metrų aukštyje (300 -> 360 EUR, Halal/Kosher/Gluten-Free) / Philipp's Gran Gala (2 svečiams) (1.000-2.500 EUR) -> 23:45 Super Privé Stage 5.000-10.000 EUR (05:30).",
-      "Jeroboam (3L) & Methuselah (6L) 48h · Dom Pérignon Vintage & Rosé Luminous, Louis Roederer Cristal, Armand de Brignac Ace of Spades, Krug Grande Cuvée, Belvedere 10, Clase Azul Reposado & Don Julio 1942 · Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR kainoraščio kaina (20%)).",
-      "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown.",
-      "WhatsApp +39 351 912 7047 · QR.",
-      "NCC Mercedes-Maybach S-Class & V-Class · Linate Prime / Malpensa MXP -> Via Daniele Manin 21, Viale Luigi Camoens 2 & Viale Achille Papa 30 (+39 351 912 7047)."
-    ],
-    "h2_s4": "Tiesioginis palyginimas Milane: Philipp's 10k, Just Me 5k & Voya 20F ir Pineta Console, MIB Affari & Super G Cortina",
-    "h3_s4_1": "Panorama 85 metrų aukštyje, Couture Dinner Show ar kultinis parko klubas",
-    "s4_p1": "Sugretinus Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F ir Pineta Console, MIB Affari & Super G Cortina, kiekviena kompanija per kelias minutes atranda tinkamiausią muziką, aprangos kodą ir biudžetą. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 svečiams) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubo įėjimas nuo 23:30 70 -> 84 EUR, VIP Privé staliukas Stage 1.000-10.000 EUR) (1.000-10.000 EUR -> 1.200-12.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Patiekiama šventinė vakarienė 300 -> 360 EUR, Klubo įėjimas nuo 23:30 80 -> 96 EUR, VIP Privé staliukas 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) (600-5.000 EUR -> 720-6.000 EUR).",
-    "h3_s4_2": "Draugų kompanijos, poros, šeimos ir užsienio keliautojai",
-    "s4_p2": "Aiškios kainos ir salių planas užbaigia sprendimą dėl Ultra-VIP ir Prabangūs Naujieji Milane 2027. Voya Rooftop Milano · 20 aukštas 85 metrų aukštyje (Viale Achille Papa 30, M5 Portello / CityLife: 6 patiekalų jūros gėrybės · Patiekiama šventinė vakarienė 300 -> 360 EUR, vaikai iki 11 m. 100 -> 120 EUR, 25.12 100 -> 120 EUR) (85 m) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Patiekiama šventinė vakarienė + neribotas vynas vakarienės metu 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salės Klubo įėjimas nuo 23:30 40 -> 48 EUR, VIP Privé staliukas 350-1.500 EUR) (Console 800-1.500 EUR). Rekomenduojame vienam stalo atstovui atlikti bendrą apmokėjimą kortele arba suderinti vietas per WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Greitos pasirinkimo taisyklės (Ultra-VIP Milanas)",
-    "s4_bullets": [
-      "Philipp's / Phillip's Stage (1.000-10.000 EUR kainoraščio kaina, Gran Gala (2 svečiams) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR).",
-      "Oficiali 2026 m. gruodžio 17 d. būsena: TOM. The Ordinary Market ir 10 aukšto Radio Rooftop gruodžio 31-ajai IŠPARDUOTI (SOLD OUT), o Aria Club San Siro žiemą nedirba.",
-      "Metro M1-M5 + Aikštelės už ZTL ribų + Privatūs NCC Mercedes V klasės vairuotojai · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello.",
-      "Prie durų būtinas fizinis originalus pasas arba asmens tapatybės kortelė (nuotraukos telefone nepriimamos).",
-      "Super G Cortina, Madonna di Campiglio & Cervinia (2.000-3.000 EUR kainoraščio kaina (20%)) + Pineta Console (800-1.500 EUR) + MIB Piazza Affari (500-1.200 EUR)."
-    ],
-    "s5_p1": "Įėjimo atranka į Ultra-VIP Milanas vietoje Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) reikalauja Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Aprangos kodas Smart Elegant, tamsus švarkas arba vakarinė suknelė pagal erdvę; sportiniai bateliai, treningai ir plėšyti džinsai neįleidžiami net su apmokėtu QR bilietu. Prie durų būtinas fizinis originalus pasas arba asmens tapatybės kortelė (nuotraukos telefone nepriimamos); saugoma vidaus rūbinė priima paltus iškart nuskenavus QR kodą.",
-    "s5_p2": "Atvykimas nurodytu laiku apsaugo ultra-VIP svečiai ir verslininkai, užsakantys Super Privé ložes nuo 1.000 iki 10.000 EUR, Magnum butelius ir NCC vairuotoją nuo vidurnakčio spūsčių ties Parco Sempione, Porta Nuova ir CityLife. VIP Security @ Via Daniele Manin 21, Viale Camoens 2 & Viale Papa 30 · WhatsApp Luis +39 351 912 7047 (48h Jeroboam). Jei kategorija išparduota, mūsų nepriklausomas Super Partes konsjeržas tai sąžiningai pasako ir pasiūlo tik realiai laisvus tinkamus staliukus.",
-    "s6_p1": "Kiekviena vakarienė, klubo bilietas ir VIP staliukas šiame gide (Ultra-VIP ir Prabangūs Naujieji Milane 2027) rezervuojamas tik mokėjimo kortele internetu svetainėje nightlifemilan.com arba per oficialią mokėjimo nuorodą WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ir Scalapay), prieš mokėjimą aiškiai parodant Konsjeržo paslauga ir operacijos mokestis (20%) (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) su momentiniu patvirtinimu.",
-    "s6_p2": "Atvykti į Philipp's Plein Hotel (Stage 10.000 EUR) · Just Me Console (5.000 EUR) · Voya 20F (Via Manin 21 · Viale Camoens 2 · Viale Papa 30 (20F)) ir Pineta Console, MIB Affari & Super G Cortina patogu maršrutu Metro M1-M5 + Aikštelės už ZTL ribų + Privatūs NCC Mercedes V klasės vairuotojai · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello. Rinkitės oficialius baltus taksi, privatų NCC Mercedes V klasės vairuotoją arba ATM naktinį metro M1-M5 ir autobusus NM1-NM4, aplenkdami ZTL kameras. Atskridus į Malpensa MXP, Linate M4 ar Bergamo BGY oro uostus, privatų vairuotoją užsisakykite per WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kaip veikia kainos ir rezervacija kortele internetu (20%) pasirinkimui Ultra-VIP Milanas?",
-    "faq1_a": "Philipp's Stage 1.000-10.000 EUR -> 1.200-12.000 EUR (20%), Gran Gala (2 svečiams) 1.000-2.500 EUR, Just Me Console 2.500-5.000 EUR -> 3.000-6.000 EUR (20%), Voya 20F 300 -> 360 EUR. Kiekviena vakarienė, klubo bilietas ir VIP staliukas šiame gide (Ultra-VIP ir Prabangūs Naujieji Milane 2027) rezervuojamas tik mokėjimo kortele internetu svetainėje nightlifemilan.com arba per oficialią mokėjimo nuorodą WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ir Scalapay), prieš mokėjimą aiškiai parodant Konsjeržo paslauga ir operacijos mokestis (20%) (Philipp's Stage 1.200-12.000 EUR · Gala 2p 1.200-3.000 · Just Me 1.800-6.000 · Voya 360 EUR (20%)) su momentiniu patvirtinimu.",
-    "faq2_q": "Kurios atviros Milano vietos geriausiai tinka programai Ultra-VIP Milanas 2026 m. gruodžio 31 d.?",
-    "faq2_a": "Philipp's / Phillip's Stage (1.000-10.000 EUR kainoraščio kaina, Gran Gala (2 svečiams) 1.000-2.500 EUR), Just Me Console Super Privé (2.500-5.000 EUR, Arena 600-1.500 EUR), Voya 20F (300->360 EUR + Vintage Cuvées), Pineta Console (800-1.500 EUR), MIB (500-1.200 EUR), Super G Cortina/Campiglio/Cervinia (2.000-3.000 EUR). Oficiali 2026 m. gruodžio 17 d. būsena: TOM. The Ordinary Market ir 10 aukšto Radio Rooftop gruodžio 31-ajai IŠPARDUOTI (SOLD OUT), o Aria Club San Siro žiemą nedirba.",
-    "faq3_q": "Koks aprangos kodas, dokumentas ir susisiekimas galioja erdvėje Philipp's 10k, Just Me 5k & Voya 20F?",
-    "faq3_a": "Black Tie, Tuxedo / Smoking, Haute Couture Evening Gown. Prie durų būtinas fizinis originalus pasas arba asmens tapatybės kortelė (nuotraukos telefone nepriimamos). Metro M1-M5 + Aikštelės už ZTL ribų + Privatūs NCC Mercedes V klasės vairuotojai · Linate Prime 15 min · M3 Turati / M1 Cadorna / M5 Portello."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Siūtas kostiumas arba aukštosios mados suknelė"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Vakarinė elegancija arba 1920-ųjų Didysis Getsbis stilius"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamsus kostiumas arba elegantiška vakarinė apranga"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Tvarkinga vakarinė apranga (raudona ir juoda, 18-29 m.)"
+      ]
+    ]
   }
 };

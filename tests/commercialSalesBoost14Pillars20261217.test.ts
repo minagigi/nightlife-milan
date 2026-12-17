@@ -120,7 +120,7 @@ test('Catalog reaches 202 guides and g-194..g-202 + upgraded g-162 satisfy 35-lo
       const h3Count = (fullHtml.match(/<h3>/g) || []).length;
       const tableCount = (fullHtml.match(/<table\b/g) || []).length;
       assert.equal(h3Count, 18, `${id} (${loc}) expected 18 H3 subsections, got ${h3Count}`);
-      assert.ok(tableCount >= 3, `${id} (${loc}) expected >= 3 tables, got ${tableCount}`);
+      assert.equal(tableCount, 2, `${id} (${loc}) expected 2 clean tables (1 price + 1 logistics), got ${tableCount}`);
 
       const plainAll = [
         title,

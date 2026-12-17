@@ -1606,42 +1606,161 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/pillars/concierge-05.webp': { caption: 'Logistica NCC, Sicurezza & Ospitalità Internazionale', district: 'Milano Centro · Linate M4 · Malpensa' },
 };
 
-function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
+const PLATE_PHRASE_35: Record<LocaleCode, {
+  dancefloor: string;
+  vipTables: string;
+  minSpend: string;
+  towerEntry: string;
+  twoRooms: string;
+  bottleService: string;
+  partnerNet: string;
+  conciergeDesk: string;
+  lombardyLakes: string;
+  floor20: string;
+  skyline85m: string;
+  dinnerShow: string;
+  cocktailBar: string;
+  crystalHall: string;
+  terraceCourt: string;
+}> = {
+  it: { dancefloor: 'Pista Principale', vipTables: 'Tavoli VIP Privé', minSpend: '100% Credito Bottiglie', towerEntry: 'Ingresso Torre Branca', twoRooms: 'Sala Principale e Sala Urban', bottleService: 'Servizio Bottiglie', partnerNet: 'Rete Locali Milano', conciergeDesk: 'Concierge Privato', lombardyLakes: 'Lombardia e Lago di Como', floor20: '20° Piano', skyline85m: '85 Metri sullo Skyline', dinnerShow: 'Cena Spettacolo', cocktailBar: 'Cocktail Bar', crystalHall: 'Salone dei Cristalli', terraceCourt: 'Corte e Terrazza Monumentale' },
+  en: { dancefloor: 'Main Dancefloor', vipTables: 'VIP Privé Tables', minSpend: '100% Bottle Credit', towerEntry: 'Torre Branca Entrance', twoRooms: 'Main Room & Urban Room', bottleService: 'Bottle Service', partnerNet: 'Milan Venue Network', conciergeDesk: 'Private Concierge', lombardyLakes: 'Lombardy & Lake Como', floor20: '20th Floor', skyline85m: '85m Above the Skyline', dinnerShow: 'Dinner Show', cocktailBar: 'Cocktail Bar', crystalHall: 'Crystal Hall', terraceCourt: 'Monumental Courtyard & Terrace' },
+  es: { dancefloor: 'Pista Principal', vipTables: 'Mesas VIP Privé', minSpend: '100% Crédito en Botellas', towerEntry: 'Entrada Torre Branca', twoRooms: 'Sala Principal y Sala Urban', bottleService: 'Servicio de Botellas', partnerNet: 'Red de Locales Milán', conciergeDesk: 'Conserjería Privada', lombardyLakes: 'Lombardía y Lago de Como', floor20: 'Planta 20', skyline85m: '85 m sobre Milán', dinnerShow: 'Cena Espectáculo', cocktailBar: 'Coctelería', crystalHall: 'Salón de Cristal', terraceCourt: 'Patio y Terraza Monumental' },
+  fr: { dancefloor: 'Piste Principale', vipTables: 'Tables VIP Privé', minSpend: '100 % Crédit Bouteilles', towerEntry: 'Entrée Torre Branca', twoRooms: 'Salle Principale et Salle Urbaine', bottleService: 'Service Bouteilles', partnerNet: 'Sélection Adresses Milan', conciergeDesk: 'Conciergerie Privée', lombardyLakes: 'Lombardie et Lac de Côme', floor20: '20e Étage', skyline85m: '85 m au-dessus de Milan', dinnerShow: 'Dîner-Spectacle', cocktailBar: 'Bar à Cocktails', crystalHall: 'Salon de Cristal', terraceCourt: 'Cour et Terrasse Monumentale' },
+  de: { dancefloor: 'Haupttanzfläche', vipTables: 'VIP-Privé-Tische', minSpend: '100 % Flaschenguthaben', towerEntry: 'Eingang Torre Branca', twoRooms: 'Hauptsaal & Urban-Saal', bottleService: 'Flaschenservice', partnerNet: 'Ausgewählte Adressen Mailand', conciergeDesk: 'Privater Concierge', lombardyLakes: 'Lombardei & Comer See', floor20: '20. Etage', skyline85m: '85 m über Mailand', dinnerShow: 'Galadinner & Show', cocktailBar: 'Cocktailbar', crystalHall: 'Kristallsaal', terraceCourt: 'Innenhof & Terrasse' },
+  pt: { dancefloor: 'Pista Principal', vipTables: 'Mesas VIP Privé', minSpend: '100% Crédito em Garrafas', towerEntry: 'Entrada Torre Branca', twoRooms: 'Sala Principal e Sala Urban', bottleService: 'Serviço de Garrafas', partnerNet: 'Seleção de Locais Milão', conciergeDesk: 'Concierge Privado', lombardyLakes: 'Lombardia e Lago de Como', floor20: '20.º Andar', skyline85m: '85 m sobre Milão', dinnerShow: 'Jantar Espetáculo', cocktailBar: 'Bar de Coquetéis', crystalHall: 'Salão de Cristal', terraceCourt: 'Pátio e Terraço Monumental' },
+  nl: { dancefloor: 'Hoofddansvloer', vipTables: 'VIP Privé-tafels', minSpend: '100% Flessentegoed', towerEntry: 'Ingang Torre Branca', twoRooms: 'Hoofdzaal & Urban-zaal', bottleService: 'Flessenservice', partnerNet: 'Locatieselectie Milaan', conciergeDesk: 'Privéconciërge', lombardyLakes: 'Lombardije & Comomeer', floor20: '20e Verdieping', skyline85m: '85 m boven Milaan', dinnerShow: 'Galadiner & Show', cocktailBar: 'Cocktailbar', crystalHall: 'Kristalzaal', terraceCourt: 'Binnenplaats & Terras' },
+  ru: { dancefloor: 'Главный танцпол', vipTables: 'VIP-столы в ложе', minSpend: '100% депозит на напитки', towerEntry: 'Вход у Torre Branca', twoRooms: 'Главный и урбан-зал', bottleService: 'Обслуживание столов', partnerNet: 'Клубы и рестораны Милана', conciergeDesk: 'Частный консьерж', lombardyLakes: 'Ломбардия и озеро Комо', floor20: '20-й этаж', skyline85m: 'Высота 85 метров', dinnerShow: 'Гала-ужин и шоу', cocktailBar: 'Коктейль-бар', crystalHall: 'Хрустальный зал', terraceCourt: 'Дворец и терраса' },
+  tr: { dancefloor: 'Ana Pist', vipTables: 'VIP Loca Masaları', minSpend: '%100 Şişe Kredisi', towerEntry: 'Torre Branca Girişi', twoRooms: 'Ana Salon ve Urban Salonu', bottleService: 'Şişe Servisi', partnerNet: 'Milano Mekan Seçkisi', conciergeDesk: 'Özel Concierge', lombardyLakes: 'Lombardiya ve Como Gölü', floor20: '20. Kat', skyline85m: '85 m Panoramik Manzara', dinnerShow: 'Gala Yemeği ve Gösteri', cocktailBar: 'Kokteyl Bar', crystalHall: 'Kristal Salon', terraceCourt: 'Tarihi Avlu ve Teras' },
+  zh: { dancefloor: '主舞池', vipTables: 'VIP包厢卡座', minSpend: '100%酒水消费额度', towerEntry: 'Torre Branca入口', twoRooms: '主厅与都会音乐厅', bottleService: '专属酒水服务', partnerNet: '米兰精选场地', conciergeDesk: '私人礼宾顾问', lombardyLakes: '伦巴第与科莫湖', floor20: '20层高空', skyline85m: '85米米兰天际线', dinnerShow: '晚宴演艺秀', cocktailBar: '特调鸡尾酒吧', crystalHall: '水晶宴会厅', terraceCourt: '古典庭院与露台' },
+  ar: { dancefloor: 'ساحة الرقص الرئيسية', vipTables: 'طاولات VIP خاصة', minSpend: 'رصيد مشروبات 100%', towerEntry: 'مدخل Torre Branca', twoRooms: 'القاعة الرئيسية وقاعة أيربان', bottleService: 'خدمة الزجاجات', partnerNet: 'وجهات ميلانو المختارة', conciergeDesk: 'كونسيرج خاص', lombardyLakes: 'لومبارديا وبحيرة كومو', floor20: 'الطابق العشرون', skyline85m: 'ارتفاع 85 متراً فوق ميلانو', dinnerShow: 'عشاء استعراضي فاخر', cocktailBar: 'ركن الكوكتيل', crystalHall: 'القاعة الكريستالية', terraceCourt: 'الفناء والشرفة التاريخية' },
+  bg: { dancefloor: 'Главен дансинг', vipTables: 'VIP маси и ложи', minSpend: '100% кредит за напитки', towerEntry: 'Вход Torre Branca', twoRooms: 'Основна и Urban зала', bottleService: 'Сервиз с бутилки', partnerNet: 'Избрани локации Милано', conciergeDesk: 'Частен консиерж', lombardyLakes: 'Ломбардия и езерото Комо', floor20: '20-и етаж', skyline85m: '85 м над Милано', dinnerShow: 'Гала вечеря и програма', cocktailBar: 'Коктейл бар', crystalHall: 'Кристална зала', terraceCourt: 'Двор и тераса' },
+  hr: { dancefloor: 'Glavni podij', vipTables: 'VIP stolovi i separei', minSpend: '100 % iznos za piće', towerEntry: 'Ulaz Torre Branca', twoRooms: 'Glavna i Urban dvorana', bottleService: 'Posluživanje boca', partnerNet: 'Odabrani klubovi Milano', conciergeDesk: 'Privatni concierge', lombardyLakes: 'Lombardija i jezero Como', floor20: '20. kat', skyline85m: '85 m iznad Milana', dinnerShow: 'Svečana večera i program', cocktailBar: 'Koktel-bar', crystalHall: 'Kristalna dvorana', terraceCourt: 'Dvorište i terasa' },
+  cs: { dancefloor: 'Hlavní parket', vipTables: 'VIP stoly a lóže', minSpend: '100 % kredit na lahve', towerEntry: 'Vstup Torre Branca', twoRooms: 'Hlavní a Urban sál', bottleService: 'Lahvový servis', partnerNet: 'Vybrané podniky Milán', conciergeDesk: 'Soukromý concierge', lombardyLakes: 'Lombardie a jezero Como', floor20: '20. patro', skyline85m: '85 m nad Milánem', dinnerShow: 'Galavečeře s programem', cocktailBar: 'Koktejlový bar', crystalHall: 'Křišťálový sál', terraceCourt: 'Nádvoří a terasa' },
+  da: { dancefloor: 'Hoveddansegulv', vipTables: 'VIP-borde i loge', minSpend: '100 % flaskekredit', towerEntry: 'Indgang Torre Branca', twoRooms: 'Hovedsal & Urban-sal', bottleService: 'Flaskeservice', partnerNet: 'Udvalgte steder i Milano', conciergeDesk: 'Privat concierge', lombardyLakes: 'Lombardiet & Comosøen', floor20: '20. etage', skyline85m: '85 m over Milano', dinnerShow: 'Gallamiddag & optræden', cocktailBar: 'Cocktailbar', crystalHall: 'Krystalsal', terraceCourt: 'Gårdhave & terrasse' },
+  et: { dancefloor: 'Peamine tantsupõrand', vipTables: 'VIP-lauad privaatalal', minSpend: '100% pudelikrediit', towerEntry: 'Torre Branca sissepääs', twoRooms: 'Peasaal ja Urban-saal', bottleService: 'Pudeliteenindus', partnerNet: 'Valitud klubid Milanos', conciergeDesk: 'Privaatne concierge', lombardyLakes: 'Lombardia ja Como järv', floor20: '20. korrus', skyline85m: '85 m Milano kohal', dinnerShow: 'Pidulik õhtusöök ja etendus', cocktailBar: 'Kokteilibaar', crystalHall: 'Kristallsaal', terraceCourt: 'Siseõu ja terrass' },
+  fi: { dancefloor: 'Päätanssilattia', vipTables: 'VIP-pöydät aitiossa', minSpend: '100 % juomahyvitys', towerEntry: 'Torre Brancan sisäänkäynti', twoRooms: 'Pääsali ja Urban-sali', bottleService: 'Pullotarjoilu', partnerNet: 'Valitut kohteet Milanossa', conciergeDesk: 'Yksityinen concierge', lombardyLakes: 'Lombardia ja Comojärvi', floor20: '20. kerros', skyline85m: '85 m Milanon yllä', dinnerShow: 'Juhlaillallinen ja esitys', cocktailBar: 'Cocktailbaari', crystalHall: 'Kristallisali', terraceCourt: 'Sisäpiha ja terassi' },
+  el: { dancefloor: 'Κεντρική πίστα', vipTables: 'Τραπέζια VIP Privé', minSpend: '100% πίστωση φιαλών', towerEntry: 'Είσοδος Torre Branca', twoRooms: 'Κεντρική & Urban αίθουσα', bottleService: 'Σέρβις φιάλης', partnerNet: 'Επιλεγμένοι χώροι Μιλάνο', conciergeDesk: 'Ιδιωτικό Concierge', lombardyLakes: 'Λομβαρδία & Λίμνη Κόμο', floor20: '20ός όροφος', skyline85m: '85 μ. πάνω από το Μιλάνο', dinnerShow: 'Δείπνο γκαλά & θέαμα', cocktailBar: 'Κοκτέιλ μπαρ', crystalHall: 'Κρυστάλλινη αίθουσα', terraceCourt: 'Αίθριο & βεράντα' },
+  hu: { dancefloor: 'Fő tánctér', vipTables: 'VIP Privé asztalok', minSpend: '100% italkeret', towerEntry: 'Torre Branca bejárat', twoRooms: 'Főterem és Urban terem', bottleService: 'Palackszerviz', partnerNet: 'Válogatott milánói helyszínek', conciergeDesk: 'Privát concierge', lombardyLakes: 'Lombardia és Comói-tó', floor20: '20. emelet', skyline85m: '85 m Milánó felett', dinnerShow: 'Gálavacsora és műsor', cocktailBar: 'Koktélbár', crystalHall: 'Kristályterem', terraceCourt: 'Udvar és terasz' },
+  ga: { dancefloor: 'Príomhurlár rince', vipTables: 'Boird VIP Privé', minSpend: 'Creidmheas buidéal 100%', towerEntry: 'Bealach isteach Torre Branca', twoRooms: 'Príomhsheomra & Seomra Urban', bottleService: 'Seirbhís buidéal', partnerNet: 'Ionaid roghnaithe Milano', conciergeDesk: 'Concierge príobháideach', lombardyLakes: 'An Lombaird & Loch Como', floor20: '20ú hUrlár', skyline85m: '85 m os cionn Milano', dinnerShow: 'Dinnéar mór & seó', cocktailBar: 'Beár mhanglam', crystalHall: 'Halla criostail', terraceCourt: 'Clós & ardán' },
+  lv: { dancefloor: 'Galvenā deju grīda', vipTables: 'VIP Privé galdiņi', minSpend: '100% dzērienu depozīts', towerEntry: 'Torre Branca ieeja', twoRooms: 'Galvenā un Urban zāle', bottleService: 'Pudeļu serviss', partnerNet: 'Atlasītas vietas Milānā', conciergeDesk: 'Privāts konsjeržs', lombardyLakes: 'Lombardija un Komo ezers', floor20: '20. stāvs', skyline85m: '85 m virs Milānas', dinnerShow: 'Svinīgas vakariņas un programma', cocktailBar: 'Kokteiļu bārs', crystalHall: 'Kristāla zāle', terraceCourt: 'Pagalms un terase' },
+  lt: { dancefloor: 'Pagrindinė šokių aikštelė', vipTables: 'VIP Privé staliukai', minSpend: '100 % gėrimų kreditas', towerEntry: 'Torre Branca įėjimas', twoRooms: 'Pagrindinė ir Urban salė', bottleService: 'Butelių aptarnavimas', partnerNet: 'Atrinktos Milano vietos', conciergeDesk: 'Privatus konsjeržas', lombardyLakes: 'Lombardija ir Komo ežeras', floor20: '20 aukštas', skyline85m: '85 m virš Milano', dinnerShow: 'Šventinė vakarienė ir programa', cocktailBar: 'Kokteilių baras', crystalHall: 'Krištolo salė', terraceCourt: 'Kiemas ir terasa' },
+  mt: { dancefloor: 'Pista ewlenija', vipTables: 'Imwejjed VIP Privé', minSpend: '100% kreditu fix-xorb', towerEntry: 'Daħla Torre Branca', twoRooms: 'Sala ewlenija u Urban', bottleService: 'Servizz tal-fliexken', partnerNet: 'Postijiet magħżula f’Milan', conciergeDesk: 'Concierge privat', lombardyLakes: 'Lombardija u l-Lag ta’ Como', floor20: '20 Sular', skyline85m: '85 m fuq Milan', dinnerShow: 'Ikla gala u spettaklu', cocktailBar: 'Cocktail bar', crystalHall: 'Sala tal-kristall', terraceCourt: 'Bitħa u terrazzin' },
+  pl: { dancefloor: 'Główny parkiet', vipTables: 'Stoliki VIP Privé', minSpend: '100% kwoty na butelki', towerEntry: 'Wejście przy Torre Branca', twoRooms: 'Sala główna i sala Urban', bottleService: 'Serwis butelkowy', partnerNet: 'Wybrane lokale w Mediolanie', conciergeDesk: 'Prywatny concierge', lombardyLakes: 'Lombardia i jezioro Como', floor20: '20. piętro', skyline85m: '85 m nad Mediolanem', dinnerShow: 'Kolacja galowa z programem', cocktailBar: 'Koktajlbar', crystalHall: 'Sala Kryształowa', terraceCourt: 'Dziedziniec i taras' },
+  ro: { dancefloor: 'Ringul principal', vipTables: 'Mese VIP Privé', minSpend: '100% credit de consumație', towerEntry: 'Intrare Torre Branca', twoRooms: 'Sala principală și sala Urban', bottleService: 'Serviciu de sticle', partnerNet: 'Locații selectate Milano', conciergeDesk: 'Concierge privat', lombardyLakes: 'Lombardia și Lacul Como', floor20: 'Etajul 20', skyline85m: '85 m deasupra orașului', dinnerShow: 'Cină festivă și spectacol', cocktailBar: 'Cocktail bar', crystalHall: 'Salonul de Cristal', terraceCourt: 'Curte și terasă' },
+  sk: { dancefloor: 'Hlavný parket', vipTables: 'VIP stoly a lóže', minSpend: '100 % kredit na fľaše', towerEntry: 'Vstup Torre Branca', twoRooms: 'Hlavná a Urban sála', bottleService: 'Fľašový servis', partnerNet: 'Vybrané kluby Miláno', conciergeDesk: 'Súkromný concierge', lombardyLakes: 'Lombardia a jazero Como', floor20: '20. poschodie', skyline85m: '85 m nad Milánom', dinnerShow: 'Galavečera s programom', cocktailBar: 'Kokteilový bar', crystalHall: 'Krištáľová sála', terraceCourt: 'Nádvorie a terasa' },
+  sl: { dancefloor: 'Glavno plesišče', vipTables: 'VIP mize in separeji', minSpend: '100 % dobropis za pijačo', towerEntry: 'Vhod Torre Branca', twoRooms: 'Glavna in Urban dvorana', bottleService: 'Postrežba steklenic', partnerNet: 'Izbrana prizorišča Milano', conciergeDesk: 'Zasebni concierge', lombardyLakes: 'Lombardija in jezero Como', floor20: '20. nadstropje', skyline85m: '85 m nad Milanom', dinnerShow: 'Slavnostna večerja s programom', cocktailBar: 'Koktajl bar', crystalHall: 'Kristalna dvorana', terraceCourt: 'Dvorišče in terasa' },
+  sv: { dancefloor: 'Huvuddansgolv', vipTables: 'VIP-bord i loge', minSpend: '100 % flaskkredit', towerEntry: 'Entré vid Torre Branca', twoRooms: 'Huvudsal & Urban-sal', bottleService: 'Flaskservering', partnerNet: 'Utvalda adresser i Milano', conciergeDesk: 'Privat concierge', lombardyLakes: 'Lombardiet & Comosjön', floor20: '20:e våningen', skyline85m: '85 m över Milano', dinnerShow: 'Galamiddag & föreställning', cocktailBar: 'Cocktailbar', crystalHall: 'Kristallsalen', terraceCourt: 'Innergård & terrass' },
+  no: { dancefloor: 'Hoveddansegulv', vipTables: 'VIP-bord i losje', minSpend: '100 % flaskekreditt', towerEntry: 'Inngang ved Torre Branca', twoRooms: 'Hovedsal & Urban-sal', bottleService: 'Flaskeservering', partnerNet: 'Utvalgte steder i Milano', conciergeDesk: 'Privat concierge', lombardyLakes: 'Lombardia & Comosjøen', floor20: '20. etasje', skyline85m: '85 m over Milano', dinnerShow: 'Gallamiddag & underholdning', cocktailBar: 'Cocktailbar', crystalHall: 'Krystallsalen', terraceCourt: 'Bakgård & terrasse' },
+  is: { dancefloor: 'Aðaldansgólf', vipTables: 'VIP-borð í stúku', minSpend: '100% inneign í flöskum', towerEntry: 'Inngangur við Torre Branca', twoRooms: 'Aðalsalur og Urban-salur', bottleService: 'Flöskuþjónusta', partnerNet: 'Valdir staðir í Mílanó', conciergeDesk: 'Einkaráðgjöf', lombardyLakes: 'Langbarðaland og Como-vatn', floor20: '20. hæð', skyline85m: '85 m yfir Mílanó', dinnerShow: 'Hátíðarkvöldverður og sýning', cocktailBar: 'Kokteilbar', crystalHall: 'Kristalsalur', terraceCourt: 'Garður og verönd' },
+  uk: { dancefloor: 'Головний танцпол', vipTables: 'VIP-столи в ложі', minSpend: '100% депозит на напої', towerEntry: 'Вхід біля Torre Branca', twoRooms: 'Головний та Urban зал', bottleService: 'Обслуговування столів', partnerNet: 'Обрані заклади Мілана', conciergeDesk: 'Приватний консьєрж', lombardyLakes: 'Ломбардія та озеро Комо', floor20: '20-й поверх', skyline85m: 'Висота 85 метрів', dinnerShow: 'Гала-вечеря та шоу', cocktailBar: 'Коктейль-бар', crystalHall: 'Кришталева зала', terraceCourt: 'Палацовий двір і тераса' },
+  sq: { dancefloor: 'Pista kryesore', vipTables: 'Tavolina VIP Privé', minSpend: '100% kredi në shishe', towerEntry: 'Hyrja Torre Branca', twoRooms: 'Salla kryesore & Urban', bottleService: 'Shërbim shishesh', partnerNet: 'Lokale të përzgjedhura Milano', conciergeDesk: 'Concierge privat', lombardyLakes: 'Lombardia dhe Liqeni i Komos', floor20: 'Kati i 20-të', skyline85m: '85 m mbi Milano', dinnerShow: 'Darkë gala dhe spektakël', cocktailBar: 'Bar koktejesh', crystalHall: 'Salla e Kristaltë', terraceCourt: 'Oborr dhe tarracë' },
+  sr: { dancefloor: 'Glavni podijum', vipTables: 'VIP stolovi i separei', minSpend: '100% iznos za piće', towerEntry: 'Ulaz kod Torre Branca', twoRooms: 'Glavna i Urban sala', bottleService: 'Servis flaša', partnerNet: 'Odabrani klubovi u Milanu', conciergeDesk: 'Privatni konsijerž', lombardyLakes: 'Lombardija i jezero Komo', floor20: '20. sprat', skyline85m: '85 m iznad Milana', dinnerShow: 'Svečana večera i program', cocktailBar: 'Koktel-bar', crystalHall: 'Kristalna dvorana', terraceCourt: 'Dvorište i terasa' },
+  bs: { dancefloor: 'Glavni podij', vipTables: 'VIP stolovi i separei', minSpend: '100% iznos za piće', towerEntry: 'Ulaz kod Torre Branca', twoRooms: 'Glavna i Urban sala', bottleService: 'Servis boca', partnerNet: 'Odabrani klubovi u Milanu', conciergeDesk: 'Privatni concierge', lombardyLakes: 'Lombardija i jezero Como', floor20: '20. sprat', skyline85m: '85 m iznad Milana', dinnerShow: 'Svečana večera i program', cocktailBar: 'Koktel-bar', crystalHall: 'Kristalna dvorana', terraceCourt: 'Dvorište i terasa' },
+  mk: { dancefloor: 'Главен подиум', vipTables: 'VIP маси и сепариња', minSpend: '100% износ за пијалаци', towerEntry: 'Влез кај Torre Branca', twoRooms: 'Главна и Urban сала', bottleService: 'Сервис со шишиња', partnerNet: 'Избрани локали во Милано', conciergeDesk: 'Приватен консиерж', lombardyLakes: 'Ломбардија и езерото Комо', floor20: '20. кат', skyline85m: '85 м над Милано', dinnerShow: 'Свечена вечера и програма', cocktailBar: 'Коктел-бар', crystalHall: 'Кристална сала', terraceCourt: 'Двор и тераса' },
+};
+
+function localizePlateString(raw: string, locale: LocaleCode): string {
+  if (locale === 'en') return raw;
+  const p = PLATE_PHRASE_35[locale] || PLATE_PHRASE_35.it;
+  return raw
+    .replace(/Main Dancefloor/gi, p.dancefloor)
+    .replace(/100% Minimum Spend/gi, p.minSpend)
+    .replace(/Tavoli VIP Privé/gi, p.vipTables)
+    .replace(/Ingresso Torre Branca/gi, p.towerEntry)
+    .replace(/Notte sotto la Torre Branca/gi, p.towerEntry)
+    .replace(/Main Room & Urban Room/gi, p.twoRooms)
+    .replace(/Royal Buffet & Lounge/gi, p.dinnerShow)
+    .replace(/Champagne & VIP Privé/gi, `Champagne · ${p.vipTables}`)
+    .replace(/Bottle Service/gi, p.bottleService)
+    .replace(/Bottle Parade/gi, p.bottleService)
+    .replace(/The Plein Hotel Crystal Hall/gi, `The Plein Hotel · ${p.crystalHall}`)
+    .replace(/The Philipp's Show & Fine Dining/gi, p.dinnerShow)
+    .replace(/Couture Monogram Cocktail Bar/gi, p.cocktailBar)
+    .replace(/Velvet Salon & Mezzanine/gi, p.vipTables)
+    .replace(/Corte & Terrazza Monumentale/gi, p.terraceCourt)
+    .replace(/Gala Dinner Show & Cena Cantata/gi, p.dinnerShow)
+    .replace(/Confronto Dinner Show & Tavolo Riservato/gi, `${p.dinnerShow} · ${p.vipTables}`)
+    .replace(/Milano Partner Network/gi, p.partnerNet)
+    .replace(/Nightlife Milan · Partner Network/gi, `Nightlife Milan · ${p.partnerNet}`)
+    .replace(/International Guests & VIP Nightlife Milan/gi, `Nightlife Milan · ${p.partnerNet}`)
+    .replace(/Private Advisory Desk & Piantine Tavoli VIP/gi, `${p.conciergeDesk} · ${p.vipTables}`)
+    .replace(/Selezione Super Partes su 40\+ Locali/gi, p.partnerNet)
+    .replace(/Consulenza Imparziale Orientata al Cliente/gi, p.conciergeDesk)
+    .replace(/Nightlife Milan Private Concierge/gi, `Nightlife Milan · ${p.conciergeDesk}`)
+    .replace(/Guida Concierge/gi, p.conciergeDesk)
+    .replace(/Lombardia & Lago di Como/gi, p.lombardyLakes)
+    .replace(/20° Piano Skyline \(85m\)/gi, `${p.floor20} · ${p.skyline85m}`)
+    .replace(/20° Piano/gi, p.floor20)
+    .replace(/85m di Altezza/gi, p.skyline85m)
+    .replace(/85 Metri sullo Skyline di Milano/gi, p.skyline85m)
+    .replace(/Fine Dining 6 Portate Vista Skyline/gi, `${p.dinnerShow} · ${p.floor20}`)
+    .replace(/The Great Gatsby NYE Gala & Torre Branca/gi, `${p.dinnerShow} · Torre Branca`)
+    .replace(/Main Hall & Royal Buffet/gi, p.dinnerShow)
+    .replace(/Main Hall/gi, p.dancefloor)
+    .replace(/Main Stage & Consolle/gi, p.dancefloor)
+    .replace(/Light Show & Arena/gi, p.dancefloor)
+    .replace(/Interni & Privé|Sala & Privé/gi, p.vipTables)
+    .replace(/Sala Panoramica/gi, p.floor20)
+    .replace(/Accoglienza Dedicata\s*&\s*Fast-Track Ingresso Riservato/gi, `${p.conciergeDesk} · ${p.vipTables}`)
+    .replace(/Coordinamento Cene di Gala,\s*Rooftop\s*&\s*Priv[eé]/gi, `${p.dinnerShow} · ${p.vipTables}`)
+    .replace(/Logistica NCC,\s*Sicurezza\s*&\s*Ospitalit[aà] Internazionale/gi, `${p.conciergeDesk} · ${p.partnerNet}`)
+    .replace(/Conciergerie Privata Super Partes/gi, p.conciergeDesk)
+    .replace(/Salotti Panoramici[^|·]*&\s*Fuochi/gi, `${p.floor20} · ${p.skyline85m}`)
+    .replace(/Salotti Panoramici/gi, p.vipTables)
+    .replace(/Vista Panoramica 360°\s*Torri CityLife/gi, `${p.skyline85m} · CityLife`)
+    .replace(/Vista Panoramica 360°/gi, p.skyline85m)
+    .replace(/Torri CityLife/gi, 'CityLife')
+    .replace(/Salotto VIP Bon Voyage\s*&\s*Brindisi Gala/gi, `${p.vipTables} · ${p.dinnerShow}`)
+    .replace(/Salotto VIP[^·|]*/gi, p.vipTables)
+    .replace(/Brindisi Gala/gi, p.dinnerShow)
+    .replace(/Cupola Italo Rota/gi, 'Italo Rota · Torre Branca')
+    .replace(/Cupola/gi, 'Torre Branca')
+    .replace(/Serate\s*&\s*Capodanno 30enni/gi, p.dinnerShow)
+    .replace(/Cena Cantata\s*&\s*Tavolate/gi, p.dinnerShow)
+    .replace(/Cena Spettacolo/gi, p.dinnerShow)
+    .replace(/Gran Cenone/gi, p.dinnerShow)
+    .replace(/Cantina Vini\s*&\s*Party DJ Set/gi, p.cocktailBar)
+    .replace(/Tavoli VIP(?:\s+Priv[eé])?/gi, p.vipTables)
+    .replace(/&\s*Fuochi/gi, '')
+    .replace(/\bPriv[eé]\s+Priv[eé]\b/gi, 'Privé');
+}
+
+export function describeSrc(src: string, fallbackTitle: string, locale: LocaleCode = 'it'): EditorialPlate {
   const known = CAPTION_BY_SRC[src];
-  if (known) return plate(src, known.caption, known.district);
-  if (src.includes('just-me')) return plate(src, 'Just Me Milano · Sala & Privé', 'Parco Sempione · Torre Branca');
-  if (src.includes('pineta')) return plate(src, 'Pineta Milano · Interni & Privé', 'Via Messina 38 · Garibaldi');
-  if (src.includes('voya-rooftop')) return plate(src, 'Voya Rooftop · Sala Panoramica 20° Piano', 'Viale Achille Papa 30 · Portello');
-  if (src.includes('repvblic')) return plate(src, 'REPVBLIC Milano · Interni & Privé', 'Piazza della Repubblica 12');
-  if (src.includes('aria-club')) return plate(src, 'Aria Club Milano · Interni & Garden', 'Piazzale dello Sport 14');
-  if (src.includes('55-milano') || src.includes('fiftyfive')) return plate(src, '55 Milano · Loft & Dinner Show', 'Via Piero della Francesca 55');
-  if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Lounge', 'Via Alessio di Tocqueville 11');
-  if (src.includes('church-81')) return plate(src, 'Church 81 · Location Monumentale', 'Milano');
-  if (src.includes('gattopardo')) return plate(src, 'Il Gattopardo · Interni Monumentali', 'Via Piero della Francesca 47');
-  if (src.includes('mib-milano')) return plate(src, 'MIB Milano · Piazza Affari', 'Centro Storico');
-  if (src.includes('armani-prive')) return plate(src, 'Armani/Privé · Interni Quadrilatero', 'Via Gastone Pisoni 1');
-  if (src.includes('hollywood')) return plate(src, 'Hollywood Milano · Dancefloor & Privé', 'Corso Como 15');
-  if (src.includes('the-club')) return plate(src, 'The Club Milano · Interni & Privé', 'Corso Garibaldi 97');
-  if (src.includes('ceresio-7')) return plate(src, 'Ceresio 7 · Interni & Terrazza', 'Via Ceresio 7');
-  if (src.includes('terrazza-21')) return plate(src, 'Terrazza Duomo 21 · Lounge Vista Duomo', 'Piazza del Duomo 21');
-  if (src.includes('magazzini-generali')) return plate(src, 'Magazzini Generali · Main Hall', 'Via Pietrasanta 16');
-  if (src.includes('pelledoca')) return plate(src, 'Pelledoca Milano · Dinner Show & Club', 'Viale Enrico Forlanini 121');
-  if (src.includes('setai')) return plate(src, 'Setai Club Bergamo · Multi-Room Arena', 'Orio al Serio · Bergamo');
-  if (src.includes('capogiro')) return plate(src, 'Capogiro Joyclub · Dinner Show & Club', 'Curno · Bergamo');
-  if (src.includes('tiky-klub')) return plate(src, 'Tiky Klub · House & Tech-House', 'Seriate · Bergamo');
-  if (src.includes('zero-club')) return plate(src, 'Zero Club Bergamo · Dual-Room Club', 'Bergamo Centro');
-  if (src.includes('amnesia')) return plate(src, 'Amnesia Milano · Sound System & Mainstage', 'Via Alfonso Gatto 14 · M4 Repetti');
-  if (src.includes('justme-garda')) return plate(src, 'JustMe Garda Lake · Resort & Arena Lonato', 'Via Lavagnone 13 · Lago di Garda');
-  if (src.includes('terrazza-gallia')) return plate(src, 'Terrazza Gallia Excelsior · Rooftop 5 Stelle', 'Piazza Duca d’Aosta 9 · Milano');
-  if (src.includes('super-g-cortina')) return plate(src, 'Super G Cortina · Faloria Mountain Club', 'Cortina d’Ampezzo · Dolomiti');
-  if (src.includes('super-g-campiglio')) return plate(src, 'Super G Madonna di Campiglio · Meraviglioso', 'Madonna di Campiglio · Brenta');
-  if (src.includes('super-g-cervinia')) return plate(src, 'Super G Cervinia · Mountain Club & Après-Ski', 'Breuil-Cervinia · Matterhorn');
-  if (src.includes('zangola')) return plate(src, 'Zangola Club · Historic Alpine Nightclub', 'Madonna di Campiglio · Trentino');
-  if (src.includes('chalet-dei-rododendri')) return plate(src, 'Chalet dei Rododendri · Baita in Quota', 'Bormio · Alta Valtellina');
-  if (src.includes('kosmo-livigno')) return plate(src, 'Kosmo Taste the Mountain · Alpine Dining', 'Livigno · Mottolino');
-  if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Clubroom & Privé', 'Via de Tocqueville 11 · 20154');
-  if (src.includes('palace-como-fireworks')) return plate(src, 'Capodanno 2027 · Countdown & Fuochi', 'Nightlife Milan · Partner Network');
-  return plate(src, fallbackTitle, 'Nightlife Milan · Partner Network');
+  if (known) return plate(src, localizePlateString(known.caption, locale), localizePlateString(known.district, locale));
+  if (src.includes('just-me')) return plate(src, localizePlateString('Just Me Milano · Sala & Privé', locale), 'Parco Sempione · Torre Branca');
+  if (src.includes('pineta')) return plate(src, localizePlateString('Pineta Milano · Interni & Privé', locale), 'Via Messina 38 · Garibaldi');
+  if (src.includes('voya-rooftop')) return plate(src, localizePlateString('Voya Rooftop · Sala Panoramica 20° Piano', locale), 'Viale Achille Papa 30 · Portello');
+  if (src.includes('repvblic')) return plate(src, localizePlateString('REPVBLIC Milano · Interni & Privé', locale), 'Piazza della Repubblica 12');
+  if (src.includes('aria-club')) return plate(src, localizePlateString('Aria Club Milano · Interni & Privé', locale), 'Piazzale dello Sport 14');
+  if (src.includes('55-milano') || src.includes('fiftyfive')) return plate(src, localizePlateString('55 Milano · Gala Dinner Show & Cena Cantata', locale), 'Via Piero della Francesca 55');
+  if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Via de Tocqueville 11', 'Corso Como');
+  if (src.includes('church-81')) return plate(src, 'Church 81 · Milano', 'Milano');
+  if (src.includes('gattopardo')) return plate(src, 'Il Gattopardo · Via Piero della Francesca 47', 'Sempione');
+  if (src.includes('mib-milano')) return plate(src, 'MIB Milano · Piazza Affari', 'Via Gaetano Negri 10');
+  if (src.includes('armani-prive')) return plate(src, 'Armani/Privé · Via Gastone Pisoni 1', 'Montenapoleone');
+  if (src.includes('hollywood')) return plate(src, localizePlateString('Hollywood Milano · Main Dancefloor', locale), 'Corso Como 15');
+  if (src.includes('the-club')) return plate(src, localizePlateString('The Club Milano · Interni & Privé', locale), 'Corso Garibaldi 97');
+  if (src.includes('ceresio-7')) return plate(src, 'Ceresio 7 · Via Ceresio 7', 'Porta Volta');
+  if (src.includes('terrazza-21')) return plate(src, 'Terrazza Duomo 21 · Piazza del Duomo 21', 'Duomo');
+  if (src.includes('magazzini-generali')) return plate(src, localizePlateString('Magazzini Generali · Main Hall', locale), 'Via Pietrasanta 16');
+  if (src.includes('pelledoca')) return plate(src, localizePlateString('Pelledoca Milano · Gala Dinner Show & Cena Cantata', locale), 'Viale Enrico Forlanini 121');
+  if (src.includes('setai')) return plate(src, 'Setai Club · Bergamo', 'Orio al Serio · Bergamo');
+  if (src.includes('capogiro')) return plate(src, 'Capogiro Joyclub · Bergamo', 'Curno · Bergamo');
+  if (src.includes('tiky-klub')) return plate(src, 'Tiky Klub · Bergamo', 'Seriate · Bergamo');
+  if (src.includes('zero-club')) return plate(src, 'Zero Club · Bergamo', 'Bergamo');
+  if (src.includes('amnesia')) return plate(src, 'Amnesia Milano · Via Alfonso Gatto 14', 'M4 Repetti');
+  if (src.includes('justme-garda')) return plate(src, 'JustMe Garda Lake · Lonato', 'Via Lavagnone 13');
+  if (src.includes('terrazza-gallia')) return plate(src, 'Terrazza Gallia Excelsior · Milano', 'Piazza Duca d’Aosta 9');
+  if (src.includes('super-g-cortina')) return plate(src, 'Super G Cortina · Faloria', 'Cortina d’Ampezzo');
+  if (src.includes('super-g-campiglio')) return plate(src, 'Super G Madonna di Campiglio', 'Madonna di Campiglio');
+  if (src.includes('super-g-cervinia')) return plate(src, 'Super G Cervinia', 'Breuil-Cervinia');
+  if (src.includes('zangola')) return plate(src, 'Zangola Club · Madonna di Campiglio', 'Trentino');
+  if (src.includes('chalet-dei-rododendri')) return plate(src, 'Chalet dei Rododendri · Bormio', 'Alta Valtellina');
+  if (src.includes('kosmo-livigno')) return plate(src, 'Kosmo · Livigno', 'Mottolino');
+  if (src.includes('palace-como-fireworks')) return plate(src, '2027 · Nightlife Milan', localizePlateString('Nightlife Milan · Partner Network', locale));
+  return plate(src, fallbackTitle, localizePlateString('Nightlife Milan · Partner Network', locale));
 }
 
 const ROOFTOP_IDS = new Set([
@@ -2825,6 +2944,19 @@ function extractInlineImgsFromGuide(guide: Guide, locale: LocaleCode): string[] 
   return out;
 }
 
+function isAriaSrc(src: string): boolean {
+  return /\/aria-|aria-club/i.test(src);
+}
+
+function isWinterClosedAriaExcludedGuide(guideId: string): boolean {
+  if (guideId === 'g-17' || guideId === 'g-185') return false;
+  if (guideId === 'g-new-years-eve-2027' || guideId === 'g-87' || guideId === 'g-88') return true;
+  const m = /^g-(\d+)$/.exec(guideId);
+  if (!m) return false;
+  const n = Number.parseInt(m[1], 10);
+  return n >= 117 && n <= 220;
+}
+
 export function getGuideEditorialBundle(
   guide: Guide,
   locale: LocaleCode,
@@ -2860,31 +2992,37 @@ export function getGuideEditorialBundle(
     orderedCandidates = [...guideInlines, ...THEME_CANDIDATES.clubbing, ...GLOBAL_EDITORIAL_FALLBACK_SRCS];
   }
 
+  if (isWinterClosedAriaExcludedGuide(guide.id)) {
+    orderedCandidates = orderedCandidates.filter((src) => !isAriaSrc(src));
+  }
+
   const stripPlates: EditorialPlate[] = [];
   for (let i = 0; i < 4; i++) {
     const picked = tracker.takeFirst(orderedCandidates);
-    if (picked) stripPlates.push(describeSrc(picked, shortLabel));
+    if (picked) stripPlates.push(describeSrc(picked, shortLabel, locale));
   }
 
   const chapterPlates: EditorialPlate[] = [];
   for (let i = 0; i < 4; i++) {
     const picked = tracker.takeFirst(orderedCandidates);
-    if (picked) chapterPlates.push(describeSrc(picked, shortLabel));
+    if (picked) chapterPlates.push(describeSrc(picked, shortLabel, locale));
   }
 
   let faqPlate: EditorialPlate | null = null;
   if (allowFaq) {
     const pickedFaq = tracker.takeFirst(orderedCandidates);
-    if (pickedFaq) faqPlate = describeSrc(pickedFaq, shortLabel);
+    if (pickedFaq) faqPlate = describeSrc(pickedFaq, shortLabel, locale);
   }
 
-  const heroLead = describeSrc(heroImg, shortLabel);
+  const heroLead = describeSrc(heroImg, shortLabel, locale);
   return {
     heroSlides: [
       {
         src: heroImg,
         caption: shortLabel,
-        district: TERME_IDS.has(guide.id) ? 'Lombardia & Lago di Como' : heroLead.district,
+        district: TERME_IDS.has(guide.id)
+          ? localizePlateString('Lombardia & Lago di Como', locale)
+          : heroLead.district,
       },
     ],
     stripPlates,
@@ -2945,6 +3083,13 @@ export function resolveDistinctGuidePageMedia(
 
   let adjustedExplorer: TasteExplorerData | null = explorerData ?? null;
   const partnerCards: Array<{ venue: Venue; coverSrc: string }> = [];
+  const excludeAria = isWinterClosedAriaExcludedGuide(guide.id);
+  const effectiveVenuesPool = excludeAria
+    ? venuesPool.filter((v) => v.id !== 'v-aria' && v.slugs.en !== 'aria-club-milano')
+    : venuesPool;
+  const effectiveFallbacks = excludeAria
+    ? GLOBAL_EDITORIAL_FALLBACK_SRCS.filter((src) => !isAriaSrc(src))
+    : GLOBAL_EDITORIAL_FALLBACK_SRCS;
 
   if (adjustedExplorer && adjustedExplorer.items.length > 0) {
     const clonedItems = adjustedExplorer.items.map((it, idx) => {
@@ -2955,7 +3100,7 @@ export function resolveDistinctGuidePageMedia(
         }
         const altPool = [
           ...(EXPLORER_ITEM_VENUE_POOL_MAP[it.id] || []),
-          ...GLOBAL_EDITORIAL_FALLBACK_SRCS,
+          ...effectiveFallbacks,
         ];
         const alt = tracker.takeFirst(altPool);
         return alt ? { ...it, image: alt } : it;
@@ -2964,7 +3109,7 @@ export function resolveDistinctGuidePageMedia(
     });
     adjustedExplorer = { ...adjustedExplorer, items: clonedItems };
   } else {
-    for (const venue of venuesPool) {
+    for (const venue of effectiveVenuesPool) {
       if (partnerCards.length >= 6) break;
       const slugEn = venue.slugs.en;
       const vPool = VENUE_PHOTO_CANDIDATES[slugEn];
@@ -2976,7 +3121,7 @@ export function resolveDistinctGuidePageMedia(
         // If all authentic photos of this venue were already shown above (e.g. g-20 REPVBLIC),
         // skip self-card so we never show another venue's photo under this venue's name!
       } else {
-        const fallback = tracker.takeFirst(GLOBAL_EDITORIAL_FALLBACK_SRCS);
+        const fallback = tracker.takeFirst(effectiveFallbacks);
         if (fallback) {
           partnerCards.push({ venue, coverSrc: fallback });
         }
@@ -2987,7 +3132,7 @@ export function resolveDistinctGuidePageMedia(
   const relatedGuideCards: Array<{ guide: Guide; coverSrc: string }> = [];
   const strictSpec = SINGLE_VENUE_SPECS[guide.id]?.strictVenueOnly ? SINGLE_VENUE_SPECS[guide.id] : null;
   for (const rg of otherGuides) {
-    const rgPool = strictSpec
+    const rawRgPool = strictSpec
       ? [
           GUIDE_HERO_IMAGES_114[rg.id] || rg.image || '',
           ...(GUIDE_INLINE_IMAGES_114[rg.id] || []),
@@ -2997,9 +3142,10 @@ export function resolveDistinctGuidePageMedia(
           GUIDE_HERO_IMAGES_114[rg.id] || rg.image || '',
           ...(GUIDE_INLINE_IMAGES_114[rg.id] || []),
           getGuideCardCover(rg.id),
-          ...GLOBAL_EDITORIAL_FALLBACK_SRCS,
+          ...effectiveFallbacks,
         ].filter(Boolean);
-    const picked = tracker.takeFirst(rgPool) || (strictSpec ? strictSpec.candidates[0] : GLOBAL_EDITORIAL_FALLBACK_SRCS[0]);
+    const rgPool = excludeAria ? rawRgPool.filter((src) => !isAriaSrc(src)) : rawRgPool;
+    const picked = tracker.takeFirst(rgPool) || (strictSpec ? strictSpec.candidates[0] : effectiveFallbacks[0]);
     relatedGuideCards.push({ guide: rg, coverSrc: picked });
   }
 

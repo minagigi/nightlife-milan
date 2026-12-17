@@ -195,7 +195,6 @@ export function getGsc20261208S1DisplayHeadline(guideId: string, locale: LocaleC
   if (guideId === 'g-159') return sanitizeText(lx.ort_disp, locale);
   if (guideId === 'g-160') return sanitizeText(lx.buf_disp, locale);
   if (guideId === 'g-161') return sanitizeText(lx.bal_disp, locale);
-  if (guideId === 'g-162') return sanitizeText(lx.uni_disp, locale);
   return null;
 }
 
@@ -1104,12 +1103,6 @@ export function applyGscGuidesBatch20261208S1(guidesList: Guide[]): void {
       renderer: renderAfterMidnight2027Guide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.REGGAETON],
       hero: '/images/guides-editorial/the-club-dancefloor.webp',
-    },
-    {
-      id: 'g-162',
-      renderer: renderUniversityErasmus2027Guide,
-      genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.REGGAETON],
-      hero: '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
     },
   ];
 

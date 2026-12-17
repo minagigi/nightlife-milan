@@ -745,7 +745,8 @@ export function resolveGuideSalesContext(params: {
 
 const TABLE_VENUE_MATCHERS: ReadonlyArray<{ pattern: RegExp; venueId: SinglePassVenueId }> = [
   { pattern: /\bjust\s*me\s*garda|\bgarda\s*lake\b|\blonato\b/i, venueId: 'justme-garda' },
-  { pattern: /\bortodoss|\b13\s*(?:gennaio|january|enero|janvier|januar)\b/i, venueId: 'justme-orthodox' },
+  { pattern: /\bortodoss|\borthodox|\b13(?:\/01|\s*(?:gennaio|january|enero|janvier|januar))\b/i, venueId: 'justme-orthodox' },
+  { pattern: /\b25(?:\/12|\s*(?:dicembre|december|diciembre|décembre|dezember))\b|\bnatale\b.*\bvoya\b|\bchristmas\b.*\bvoya\b/i, venueId: 'voya-christmas' },
   { pattern: /\bjust\s*me\b|\btorre\s*branca\b|\bjust\s*cavalli\b/i, venueId: 'justme' },
   { pattern: /\bpineta\b|\bmoulin\s*rouge\b/i, venueId: 'pineta' },
   { pattern: /\bvoya\b/i, venueId: 'voya' },
@@ -854,10 +855,22 @@ export function enhanceGuideSectionForSales(
         const lastIdx = cells.length - 1;
         const lastCell = cells[lastIdx];
         let upgradedAnchor = lastCell[2];
-        if (leadSpId && /\/single-pass|capodanno-/i.test(upgradedAnchor)) {
+        const rowText = cells.slice(0, 2).map((c) => stripHtmlTags(c[2])).join(' ');
+        let matchedSpVenueId: SinglePassVenueId | null = null;
+        if (salesContext.isExclusiveSingleVenue && leadSpId) {
+          matchedSpVenueId = leadSpId;
+        } else {
+          for (const matcher of TABLE_VENUE_MATCHERS) {
+            if (matcher.pattern.test(rowText) && activePageVenueIds.has(matcher.venueId)) {
+              matchedSpVenueId = matcher.venueId;
+              break;
+            }
+          }
+        }
+        if (matchedSpVenueId && /\/single-pass|capodanno-|#prenota-ora-guida/i.test(upgradedAnchor)) {
           upgradedAnchor = upgradedAnchor.replace(
             /<a\b([^>]*)>([\s\S]*?)<\/a>/i,
-            `<a href="#prenota-ora-guida" data-select-sp-venue="${leadSpId}" class="taste-table-cta-primary">${escapeHtmlAttr(copy.tableBookOnlineCta)}</a>`,
+            `<a href="#prenota-ora-guida" data-select-sp-venue="${matchedSpVenueId}" class="taste-table-cta-primary">${escapeHtmlAttr(copy.tableBookOnlineCta)}</a>`,
           );
         } else {
           upgradedAnchor = upgradedAnchor.replace(

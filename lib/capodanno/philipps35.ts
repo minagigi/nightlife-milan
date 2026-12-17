@@ -7507,27 +7507,27 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
   },
   "it": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Ingresso Party Dopocena + 1 Drink (dalle 00:30)",
+      "title": "Ingresso Dopocena · Ingresso Party Dopocena + 1 Consumazione (dalle 00:30)",
       "description": "Ingresso ufficiale dalle 00:30 alle 05:00 con 1 drink a scelta incluso (età minima 25 anni, dress code elegante). Acquisto diretto al checkout (+20% Servizio di Conciergerie & Transaction Fees) o via Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Flûte di Champagne + 1 Drink & Club (dalle 23:30)",
-      "description": "Ingresso dalle 23:30 con Flûte di Champagne per il brindisi di mezzanotte + 1 drink a scelta e serata club fino alle 05:00 (25+). Acquisto diretto al checkout (+20% Servizio di Conciergerie & Transaction Fees) o via Concierge WhatsApp +39 351 912 7047."
+      "title": "Formula Brindisi · Flûte di Champagne + 1 Consumazione & Club (dalle 23:30)",
+      "description": "Ingresso dalle 23:30 con Flûte di Champagne per il brindisi di mezzanotte + 1 Consumazione a scelta e serata club fino alle 05:00 (25+). Acquisto diretto al checkout (+20% Servizio di Conciergerie & Transaction Fees) o via Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Cenone NYE & The Philipp's Show (20:00 / 20:45)",
+      "title": "Gran Cenone Servito · Cenone NYE & The Philipp's Show (20:00 / 20:45)",
       "description": "Cenone servito a cura degli Executive Chef Eduardo Moles e Alberto Perelli (arrivo consigliato 20:00, inizio cena 20:45, spettacolo live The Philipp's Show dalle 21:30): Welcome Flûte Dom Pérignon Vintage 2018 + 4 finger, Crab cake e caviale italiano, Risotto scampi, Raviolo di Wagyu al tartufo nero, Astice alla bouillabaisse al bergamotto, Panettone artigianale e Cotechino con lenticchie a tarda notte (altre bevande à la carte)."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Formula · Silver (2 Ospiti · Cena + Tavolo Club Moët & Chandon)",
+      "title": "Gran Galà · Silver (2 Ospiti · Cena + Tavolo Club Moët & Chandon)",
       "description": "Pacchetto completo per 2 persone: Cenone NYE (arrivo 20:00, inizio 20:45) con The Philipp's Show + Tavolo Club riservato con 1 bottiglia di Moët & Chandon inclusa."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Formula · Gold (2 Ospiti · Cena + Tavolo Club Dom Pérignon)",
+      "title": "Gran Galà · Gold (2 Ospiti · Cena + Tavolo Club Dom Pérignon)",
       "description": "Pacchetto superiore per 2 persone: Cenone NYE (arrivo 20:00, inizio 20:45) + Tavolo Club Gold riservato con 1 bottiglia di Dom Pérignon inclusa."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Formula · Platinum (2 Ospiti · Cena + Tavolo Club Magnum Dom Pérignon)",
+      "title": "Gran Galà · Platinum (2 Ospiti · Cena + Tavolo Club Magnum Dom Pérignon)",
       "description": "Pacchetto ammiraglio per 2 persone: Cenone NYE in prima fila + Tavolo Club Platinum riservato con 1 bottiglia Magnum di Dom Pérignon inclusa."
     },
     "philipps-nye-table-basic-4p-1000": {
@@ -7557,15 +7557,15 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
   },
   "es": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Entrada Fiesta Post-Medianoche + 1 Drink",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milán). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
+      "title": "Entrada Nochevieja · Entrada Fiesta Post-Medianoche + 1 Copa",
+      "description": "00:30 - 05:00 · 1 Copa · 25+ · Via Daniele Manin 21 (Milán). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Brindis de Medianoche y Club (23:30 · Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milán). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
+      "title": "Fórmula Brindis · Brindis de Medianoche y Club (23:30 · Copa de Champán + 1 Copa)",
+      "description": "23:30 - 05:00 · Copa de Champán + 1 Copa · 25+ · The Plein Hotel (Milán). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Cena Servida en el Restaurante Philipp's (20:00 / 20:45)",
+      "title": "Cena de Gala Servida · Cena Servida en el Restaurante Philipp's (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Puntualidad en la cena: en caso de llegada tardía, la cocina no puede garantizar la disponibilidad de todos los platos del menú; se ruega máxima puntualidad a las 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
@@ -7581,991 +7581,991 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
       "description": "20:00 / 20:45 - 05:00 · Cena de Gala + Mesa Club + 1 Magnum Dom Pérignon (para 2 personas). Puntualidad en la cena: en caso de llegada tardía, la cocina no puede garantizar la disponibilidad de todos los platos del menú; se ruega máxima puntualidad a las 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Mesa VIP Club (máx. 4 personas · 00:30)",
+      "title": "Mesa VIP Club Basic · Mesa VIP Club (máx. 4 personas · 00:30)",
       "description": "00:30 - 05:00 · Basic (máx. 4 personas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Mesa VIP Club (máx. 4 personas · 00:30)",
+      "title": "Mesa VIP Club Premium · Mesa VIP Club (máx. 4 personas · 00:30)",
       "description": "00:30 - 05:00 · Premium (máx. 4 personas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Mesa VIP Club (máx. 8 personas · 00:30)",
+      "title": "Mesa VIP Club Classic · Mesa VIP Club (máx. 8 personas · 00:30)",
       "description": "00:30 - 05:00 · Classic (máx. 8 personas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Mesa VIP Club (máx. 8 personas · 00:30)",
+      "title": "Mesa VIP Club Deluxe · Mesa VIP Club (máx. 8 personas · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (máx. 8 personas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Mesa VIP Club (máx. 4 personas · 00:30)",
+      "title": "Escenario VIP · Mesa VIP Club (máx. 4 personas · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (máx. 4 personas) · 100% à la carte. Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Mesa VIP Club (máx. 8 personas · 00:30)",
+      "title": "Escenario VIP · Mesa VIP Club (máx. 8 personas · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (máx. 8 personas) · 100% à la carte. Reserva confirmada exclusivamente mediante pago íntegro en el checkout seguro de nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, con Klarna, Scalapay, Affirm y Clearpay) o mediante enlace seguro de pago con tarjeta enviado por el Concierge WhatsApp +39 351 912 7047."
     }
   },
   "fr": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Entrée Soirée Après-Minuit + 1 Drink",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milan). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
+      "title": "Entrée Soirée · Entrée Soirée Après-Minuit + 1 Boisson",
+      "description": "00:30 - 05:00 · 1 Boisson · 25+ · Via Daniele Manin 21 (Milan). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Coupe de Minuit et Club (23:30 · Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milan). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
+      "title": "Formule Toast Minuit · Coupe de Minuit et Club (23:30 · Coupe de Champagne + 1 Boisson)",
+      "description": "23:30 - 05:00 · Coupe de Champagne + 1 Boisson · 25+ · The Plein Hotel (Milan). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Dîner Servi au Restaurant Philipp's (20:00 / 20:45)",
+      "title": "Dîner de Gala Servi · Dîner Servi au Restaurant Philipp's (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Ponctualité pour le dîner : en cas d'arrivée tardive, la cuisine ne peut garantir la disponibilité de tous les plats du menu ; merci d'arriver à l'heure à 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Dîner de Gala + Table Club + Moët & Chandon (pour 2 convives)",
+      "title": "Grand Gala Silver · Dîner de Gala + Table Club + Moët & Chandon (pour 2 convives)",
       "description": "20:00 / 20:45 - 05:00 · Dîner de Gala + Table Club + 1 Moët & Chandon (pour 2 convives). Ponctualité pour le dîner : en cas d'arrivée tardive, la cuisine ne peut garantir la disponibilité de tous les plats du menu ; merci d'arriver à l'heure à 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Dîner de Gala + Table Club + Dom Pérignon (pour 2 convives)",
+      "title": "Grand Gala Gold · Dîner de Gala + Table Club + Dom Pérignon (pour 2 convives)",
       "description": "20:00 / 20:45 - 05:00 · Dîner de Gala + Table Club + 1 Dom Pérignon (pour 2 convives). Ponctualité pour le dîner : en cas d'arrivée tardive, la cuisine ne peut garantir la disponibilité de tous les plats du menu ; merci d'arriver à l'heure à 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Dîner de Gala + Table Club + Magnum Dom Pérignon (pour 2 convives)",
+      "title": "Grand Gala Platinum · Dîner de Gala + Table Club + Magnum Dom Pérignon (pour 2 convives)",
       "description": "20:00 / 20:45 - 05:00 · Dîner de Gala + Table Club + 1 Magnum Dom Pérignon (pour 2 convives). Ponctualité pour le dîner : en cas d'arrivée tardive, la cuisine ne peut garantir la disponibilité de tous les plats du menu ; merci d'arriver à l'heure à 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Table VIP Club (max. 4 convives · 00:30)",
+      "title": "Table VIP Club Basic · Table VIP Club (max. 4 convives · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 convives) · 100% à la carte (400 €+). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Table VIP Club (max. 4 convives · 00:30)",
+      "title": "Table VIP Club Premium · Table VIP Club (max. 4 convives · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 convives) · 100% à la carte (400 €+). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Table VIP Club (max. 8 convives · 00:30)",
+      "title": "Table VIP Club Classic · Table VIP Club (max. 8 convives · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 convives) · 100% à la carte (400 €+). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Table VIP Club (max. 8 convives · 00:30)",
+      "title": "Table VIP Club Deluxe · Table VIP Club (max. 8 convives · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 convives) · 100% à la carte (400 €+). Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Table VIP Club (max. 4 convives · 00:30)",
+      "title": "Scène VIP · Table VIP Club (max. 4 convives · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 convives) · 100% à la carte. Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Table VIP Club (max. 8 convives · 00:30)",
+      "title": "Scène VIP · Table VIP Club (max. 8 convives · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 convives) · 100% à la carte. Réservation confirmée uniquement après règlement intégral via le checkout sécurisé sur nightlifemilan.com (+20% Service de Conciergerie & Transaction Fees, éligible Klarna, Scalapay, Affirm et Clearpay) ou par lien sécurisé de paiement par carte auprès du Concierge WhatsApp +39 351 912 7047."
     }
   },
   "de": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Club-Eintritt nach Mitternacht + 1 Drink",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Mailand). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
+      "title": "Silvester-Clubeintritt · Club-Eintritt nach Mitternacht + 1 Getränk",
+      "description": "00:30 - 05:00 · 1 Getränk · 25+ · Via Daniele Manin 21 (Mailand). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Mitternachtsanstoß & Club (23:30 · Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Mailand). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
+      "title": "Mitternachtsanstoß · Mitternachtsanstoß & Club (23:30 · Champagnerglas + 1 Getränk)",
+      "description": "23:30 - 05:00 · Champagnerglas + 1 Getränk · 25+ · The Plein Hotel (Mailand). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Gesetztes Silvesterdinner im Restaurant (20:00 / 20:45)",
+      "title": "Serviertes Galadinner · Gesetztes Silvesterdinner im Restaurant (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Pünktlichkeit zum Dinner: Bei verspäteter Ankunft kann die Küche nicht alle Gänge des Menüs garantieren; bitte erscheinen Sie pünktlich um 20:00 / 20:45 Uhr."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galadinner + Club-Tisch + Moët & Chandon (für 2 Gäste)",
+      "title": "Große Gala Silver · Galadinner + Club-Tisch + Moët & Chandon (für 2 Gäste)",
       "description": "20:00 / 20:45 - 05:00 · Galadinner + Club-Tisch + 1 Moët & Chandon (für 2 Gäste). Pünktlichkeit zum Dinner: Bei verspäteter Ankunft kann die Küche nicht alle Gänge des Menüs garantieren; bitte erscheinen Sie pünktlich um 20:00 / 20:45 Uhr."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galadinner + Club-Tisch + Dom Pérignon (für 2 Gäste)",
+      "title": "Große Gala Gold · Galadinner + Club-Tisch + Dom Pérignon (für 2 Gäste)",
       "description": "20:00 / 20:45 - 05:00 · Galadinner + Club-Tisch + 1 Dom Pérignon (für 2 Gäste). Pünktlichkeit zum Dinner: Bei verspäteter Ankunft kann die Küche nicht alle Gänge des Menüs garantieren; bitte erscheinen Sie pünktlich um 20:00 / 20:45 Uhr."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galadinner + Club-Tisch + Magnum Dom Pérignon (für 2 Gäste)",
+      "title": "Große Gala Platinum · Galadinner + Club-Tisch + Magnum Dom Pérignon (für 2 Gäste)",
       "description": "20:00 / 20:45 - 05:00 · Galadinner + Club-Tisch + 1 Magnum Dom Pérignon (für 2 Gäste). Pünktlichkeit zum Dinner: Bei verspäteter Ankunft kann die Küche nicht alle Gänge des Menüs garantieren; bitte erscheinen Sie pünktlich um 20:00 / 20:45 Uhr."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · VIP-Clubtisch (max. 4 Gäste · 00:30)",
+      "title": "VIP-Clubtisch Basic · VIP-Clubtisch (max. 4 Gäste · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 Gäste) · 100% à la carte (400 €+). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · VIP-Clubtisch (max. 4 Gäste · 00:30)",
+      "title": "VIP-Clubtisch Premium · VIP-Clubtisch (max. 4 Gäste · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 Gäste) · 100% à la carte (400 €+). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · VIP-Clubtisch (max. 8 Gäste · 00:30)",
+      "title": "VIP-Clubtisch Classic · VIP-Clubtisch (max. 8 Gäste · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 Gäste) · 100% à la carte (400 €+). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · VIP-Clubtisch (max. 8 Gäste · 00:30)",
+      "title": "VIP-Clubtisch Deluxe · VIP-Clubtisch (max. 8 Gäste · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 Gäste) · 100% à la carte (400 €+). Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · VIP-Clubtisch (max. 4 Gäste · 00:30)",
+      "title": "VIP-Bühne · VIP-Clubtisch (max. 4 Gäste · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 Gäste) · 100% à la carte. Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · VIP-Clubtisch (max. 8 Gäste · 00:30)",
+      "title": "VIP-Bühne · VIP-Clubtisch (max. 8 Gäste · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 Gäste) · 100% à la carte. Die Reservierung wird ausschließlich nach vollständiger Zahlung über den sicheren Online-Checkout auf nightlifemilan.com (+20% Concierge-Service & Transaction Fees, inkl. Klarna, Scalapay, Affirm und Clearpay) oder über einen sicheren Kartenzahlungslink des WhatsApp Concierge +39 351 912 7047 bestätigt."
     }
   },
   "pt": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Entrada Festa Pós-Meia-Noite + 1 Drink",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milão). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
+      "title": "Entrada Réveillon · Entrada Festa Pós-Meia-Noite + 1 Bebida",
+      "description": "00:30 - 05:00 · 1 Bebida · 25+ · Via Daniele Manin 21 (Milão). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Brinde da Meia-Noite e Club (23:30 · Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milão). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
+      "title": "Fórmula Brinde · Brinde da Meia-Noite e Club (23:30 · Taça de Champanhe + 1 Bebida)",
+      "description": "23:30 - 05:00 · Taça de Champanhe + 1 Bebida · 25+ · The Plein Hotel (Milão). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Jantar Servido no Restaurante Philipp's (20:00 / 20:45)",
+      "title": "Ceia de Gala Servida · Jantar Servido no Restaurante Philipp's (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Pontualidade no jantar: em caso de atraso, a cozinha não garante a disponibilidade de todos os pratos do menu; recomenda-se chegada pontual às 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Ceia de Gala + Mesa Club + Moët & Chandon (para 2 pessoas)",
+      "title": "Grande Gala Silver · Ceia de Gala + Mesa Club + Moët & Chandon (para 2 pessoas)",
       "description": "20:00 / 20:45 - 05:00 · Ceia de Gala + Mesa Club + 1 Moët & Chandon (para 2 pessoas). Pontualidade no jantar: em caso de atraso, a cozinha não garante a disponibilidade de todos os pratos do menu; recomenda-se chegada pontual às 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Ceia de Gala + Mesa Club + Dom Pérignon (para 2 pessoas)",
+      "title": "Grande Gala Gold · Ceia de Gala + Mesa Club + Dom Pérignon (para 2 pessoas)",
       "description": "20:00 / 20:45 - 05:00 · Ceia de Gala + Mesa Club + 1 Dom Pérignon (para 2 pessoas). Pontualidade no jantar: em caso de atraso, a cozinha não garante a disponibilidade de todos os pratos do menu; recomenda-se chegada pontual às 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Ceia de Gala + Mesa Club + Magnum Dom Pérignon (para 2 pessoas)",
+      "title": "Grande Gala Platinum · Ceia de Gala + Mesa Club + Magnum Dom Pérignon (para 2 pessoas)",
       "description": "20:00 / 20:45 - 05:00 · Ceia de Gala + Mesa Club + 1 Magnum Dom Pérignon (para 2 pessoas). Pontualidade no jantar: em caso de atraso, a cozinha não garante a disponibilidade de todos os pratos do menu; recomenda-se chegada pontual às 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Mesa VIP Club (máx. 4 pessoas · 00:30)",
+      "title": "Mesa VIP Club Basic · Mesa VIP Club (máx. 4 pessoas · 00:30)",
       "description": "00:30 - 05:00 · Basic (máx. 4 pessoas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Mesa VIP Club (máx. 4 pessoas · 00:30)",
+      "title": "Mesa VIP Club Premium · Mesa VIP Club (máx. 4 pessoas · 00:30)",
       "description": "00:30 - 05:00 · Premium (máx. 4 pessoas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Mesa VIP Club (máx. 8 pessoas · 00:30)",
+      "title": "Mesa VIP Club Classic · Mesa VIP Club (máx. 8 pessoas · 00:30)",
       "description": "00:30 - 05:00 · Classic (máx. 8 pessoas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Mesa VIP Club (máx. 8 pessoas · 00:30)",
+      "title": "Mesa VIP Club Deluxe · Mesa VIP Club (máx. 8 pessoas · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (máx. 8 pessoas) · 100% à la carte (400 €+). Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Mesa VIP Club (máx. 4 pessoas · 00:30)",
+      "title": "Palco VIP · Mesa VIP Club (máx. 4 pessoas · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (máx. 4 pessoas) · 100% à la carte. Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Mesa VIP Club (máx. 8 pessoas · 00:30)",
+      "title": "Palco VIP · Mesa VIP Club (máx. 8 pessoas · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (máx. 8 pessoas) · 100% à la carte. Reserva confirmada exclusivamente mediante pagamento integral no checkout seguro de nightlifemilan.com (+20% Serviço de Concierge e Transaction Fees, com Klarna, Scalapay, Affirm e Clearpay) ou por link seguro de pagamento com cartão enviado pelo Concierge WhatsApp +39 351 912 7047."
     }
   },
   "nl": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Clubentree vanaf 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milaan). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
+      "title": "Oudjaarsavond Entree · Clubentree vanaf 00:30 (1 Drankje)",
+      "description": "00:30 - 05:00 · 1 Drankje · 25+ · Via Daniele Manin 21 (Milaan). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Middernachttoast & Club vanaf 23:30 (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milaan). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
+      "title": "Middernachttoast · Middernachttoast & Club vanaf 23:30 (Glas Champagne + 1 Drankje)",
+      "description": "23:30 - 05:00 · Glas Champagne + 1 Drankje · 25+ · The Plein Hotel (Milaan). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Uitgeserveerd Diner (20:00 / 20:45)",
+      "title": "Geserveerd Galadiner · Uitgeserveerd Diner (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Kom op tijd om 20:00 / 20:45 uur voor het diner: bij verlate aankomst kan de keuken niet alle gangen van het menu garanderen."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galadiner + Clubtafel + Moët & Chandon (voor 2 gasten)",
+      "title": "Groot Gala Silver · Galadiner + Clubtafel + Moët & Chandon (voor 2 gasten)",
       "description": "20:00 / 20:45 - 05:00 · Galadiner + Clubtafel + 1 Moët & Chandon (voor 2 gasten). Kom op tijd om 20:00 / 20:45 uur voor het diner: bij verlate aankomst kan de keuken niet alle gangen van het menu garanderen."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galadiner + Clubtafel + Dom Pérignon (voor 2 gasten)",
+      "title": "Groot Gala Gold · Galadiner + Clubtafel + Dom Pérignon (voor 2 gasten)",
       "description": "20:00 / 20:45 - 05:00 · Galadiner + Clubtafel + 1 Dom Pérignon (voor 2 gasten). Kom op tijd om 20:00 / 20:45 uur voor het diner: bij verlate aankomst kan de keuken niet alle gangen van het menu garanderen."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galadiner + Clubtafel + Magnum Dom Pérignon (voor 2 gasten)",
+      "title": "Groot Gala Platinum · Galadiner + Clubtafel + Magnum Dom Pérignon (voor 2 gasten)",
       "description": "20:00 / 20:45 - 05:00 · Galadiner + Clubtafel + 1 Magnum Dom Pérignon (voor 2 gasten). Kom op tijd om 20:00 / 20:45 uur voor het diner: bij verlate aankomst kan de keuken niet alle gangen van het menu garanderen."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
+      "title": "VIP-Clubtafel Basic · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 gasten) · 100% à la carte (400 €+). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
+      "title": "VIP-Clubtafel Premium · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 gasten) · 100% à la carte (400 €+). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
+      "title": "VIP-Clubtafel Classic · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 gasten) · 100% à la carte (400 €+). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
+      "title": "VIP-Clubtafel Deluxe · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 gasten) · 100% à la carte (400 €+). Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
+      "title": "VIP-Podium · Gereserveerde VIP-Clubtafel (max. 4 gasten · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 gasten) · 100% à la carte. Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
+      "title": "VIP-Podium · Gereserveerde VIP-Clubtafel (max. 8 gasten · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 gasten) · 100% à la carte. Reserveringen worden uitsluitend bevestigd na volledige betaling via de beveiligde online checkout op nightlifemilan.com (+20% Conciërgeservice & Transaction Fees, inclusief Klarna, Scalapay, Affirm en Clearpay) of via een beveiligde betaallink per kaart van onze WhatsApp Concierge +39 351 912 7047."
     }
   },
   "ru": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Вход на вечеринку с 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Милан). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
+      "title": "Ночной вход · Вход на вечеринку с 00:30 (1 напиток)",
+      "description": "00:30 - 05:00 · 1 напиток · 25+ · Via Daniele Manin 21 (Милан). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Полуночный тост и клуб с 23:30 (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Милан). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
+      "title": "Полуночный тост · Полуночный тост и клуб с 23:30 (Бокал шампанского + 1 напиток)",
+      "description": "23:30 - 05:00 · Бокал шампанского + 1 напиток · 25+ · The Plein Hotel (Милан). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Ужин по посадке (20:00 / 20:45)",
+      "title": "Сервированный гала-ужин · Ужин по посадке (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Пунктуальность к ужину: при опоздании кухня не может гарантировать подачу всех блюд меню; просим прибывать к 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Гала-ужин + Клубный стол + Moët & Chandon (на 2 персоны)",
+      "title": "Гранд-Гала Silver · Гала-ужин + Клубный стол + Moët & Chandon (на 2 персоны)",
       "description": "20:00 / 20:45 - 05:00 · Гала-ужин + Клубный стол + 1 Moët & Chandon (на 2 персоны). Пунктуальность к ужину: при опоздании кухня не может гарантировать подачу всех блюд меню; просим прибывать к 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Гала-ужин + Клубный стол + Dom Pérignon (на 2 персоны)",
+      "title": "Гранд-Гала Gold · Гала-ужин + Клубный стол + Dom Pérignon (на 2 персоны)",
       "description": "20:00 / 20:45 - 05:00 · Гала-ужин + Клубный стол + 1 Dom Pérignon (на 2 персоны). Пунктуальность к ужину: при опоздании кухня не может гарантировать подачу всех блюд меню; просим прибывать к 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Гала-ужин + Клубный стол + Magnum Dom Pérignon (на 2 персоны)",
+      "title": "Гранд-Гала Platinum · Гала-ужин + Клубный стол + Magnum Dom Pérignon (на 2 персоны)",
       "description": "20:00 / 20:45 - 05:00 · Гала-ужин + Клубный стол + 1 Magnum Dom Pérignon (на 2 персоны). Пунктуальность к ужину: при опоздании кухня не может гарантировать подачу всех блюд меню; просим прибывать к 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
+      "title": "VIP-стол в клубе Basic · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · Basic (до 4 гостей) · 100% à la carte (400 €+). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
+      "title": "VIP-стол в клубе Premium · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · Premium (до 4 гостей) · 100% à la carte (400 €+). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
+      "title": "VIP-стол в клубе Classic · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · Classic (до 8 гостей) · 100% à la carte (400 €+). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
+      "title": "VIP-стол в клубе Deluxe · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (до 8 гостей) · 100% à la carte (400 €+). Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
+      "title": "VIP-сцена · Резерв VIP-стола в клубе (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 4 гостей) · 100% à la carte. Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
+      "title": "VIP-сцена · Резерв VIP-стола в клубе (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 8 гостей) · 100% à la carte. Бронирование подтверждается исключительно после полной оплаты через защищенный онлайн-чекаут на nightlifemilan.com (+20% Сервис консьержа и Transaction Fees, включая Klarna, Scalapay, Affirm и Clearpay) либо по защищенной ссылке для оплаты картой через WhatsApp Concierge +39 351 912 7047."
     }
   },
   "tr": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · 00:30 Sonrası Kulüp Girişi (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
+      "title": "Gece Kulübü Girişi · 00:30 Sonrası Kulüp Girişi (1 İçecek)",
+      "description": "00:30 - 05:00 · 1 İçecek · 25+ · Via Daniele Manin 21 (Milano). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · 23:30 Gece Yarısı Kadehi ve Kulüp (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
+      "title": "Gece Yarısı Kadehi · 23:30 Gece Yarısı Kadehi ve Kulüp (Şampanya Kadehi + 1 İçecek)",
+      "description": "23:30 - 05:00 · Şampanya Kadehi + 1 İçecek · 25+ · The Plein Hotel (Milano). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Oturmalı Yılbaşı Yemeği (20:00 / 20:45)",
+      "title": "Servisli Gala Yemeği · Oturmalı Yılbaşı Yemeği (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Akşam yemeği için dakiklik: geç varışlarda mutfak tüm menü tabaklarının servisini garanti edemez; lütfen saat 20:00 / 20:45'de zamanında geliniz."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gala Yemeği + Kulüp Masası + Moët & Chandon (2 kişilik)",
+      "title": "Büyük Gala Silver · Gala Yemeği + Kulüp Masası + Moët & Chandon (2 kişilik)",
       "description": "20:00 / 20:45 - 05:00 · Gala Yemeği + Kulüp Masası + 1 Moët & Chandon (2 kişilik). Akşam yemeği için dakiklik: geç varışlarda mutfak tüm menü tabaklarının servisini garanti edemez; lütfen saat 20:00 / 20:45'de zamanında geliniz."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gala Yemeği + Kulüp Masası + Dom Pérignon (2 kişilik)",
+      "title": "Büyük Gala Gold · Gala Yemeği + Kulüp Masası + Dom Pérignon (2 kişilik)",
       "description": "20:00 / 20:45 - 05:00 · Gala Yemeği + Kulüp Masası + 1 Dom Pérignon (2 kişilik). Akşam yemeği için dakiklik: geç varışlarda mutfak tüm menü tabaklarının servisini garanti edemez; lütfen saat 20:00 / 20:45'de zamanında geliniz."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gala Yemeği + Kulüp Masası + Magnum Dom Pérignon (2 kişilik)",
+      "title": "Büyük Gala Platinum · Gala Yemeği + Kulüp Masası + Magnum Dom Pérignon (2 kişilik)",
       "description": "20:00 / 20:45 - 05:00 · Gala Yemeği + Kulüp Masası + 1 Magnum Dom Pérignon (2 kişilik). Akşam yemeği için dakiklik: geç varışlarda mutfak tüm menü tabaklarının servisini garanti edemez; lütfen saat 20:00 / 20:45'de zamanında geliniz."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
+      "title": "VIP Kulüp Masası Basic · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 kişi) · 100% à la carte (400 €+). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
+      "title": "VIP Kulüp Masası Premium · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 kişi) · 100% à la carte (400 €+). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
+      "title": "VIP Kulüp Masası Classic · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 kişi) · 100% à la carte (400 €+). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
+      "title": "VIP Kulüp Masası Deluxe · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 kişi) · 100% à la carte (400 €+). Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
+      "title": "VIP Sahne · Rezerve VIP Kulüp Masası (maks. 4 kişi · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 kişi) · 100% à la carte. Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
+      "title": "VIP Sahne · Rezerve VIP Kulüp Masası (maks. 8 kişi · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 kişi) · 100% à la carte. Rezervasyonlar yalnızca nightlifemilan.com üzerindeki güvenli online ödeme (+20% Concierge Hizmeti ve Transaction Fees; Klarna, Scalapay, Affirm ve Clearpay destekli) veya WhatsApp Concierge +39 351 912 7047 üzerinden gönderilen güvenli kart ödeme bağlantısı ile tam ödeme yapıldığında onaylanır."
     }
   },
   "zh": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · 00:30后跨年派对入场 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (米兰). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
+      "title": "午夜派对入场 · 00:30后跨年派对入场 (含 1 杯饮品)",
+      "description": "00:30 - 05:00 · 含 1 杯饮品 · 25+ · Via Daniele Manin 21 (米兰). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · 23:30午夜香槟祝酒及俱乐部派对 (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (米兰). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
+      "title": "零点香槟祝酒 · 23:30午夜香槟祝酒及俱乐部派对 (香槟祝酒 + 1 杯饮品)",
+      "description": "23:30 - 05:00 · 香槟祝酒 + 1 杯饮品 · 25+ · The Plein Hotel (米兰). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · 餐厅晚宴席位（礼宾部预订） (20:00 / 20:45)",
+      "title": "多道式入座晚宴 · 餐厅晚宴席位（礼宾部预订） (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. 晚宴准时须知：如迟到入场，厨房无法保证供应菜单上的全部菜品，请于 20:00 / 20:45 准时抵达以享完整体验。"
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · 晚宴 + 俱乐部卡座双人套票 + Moët & Chandon (双人套票)",
+      "title": "尊享晚宴卡座联票 Silver · 晚宴 + 俱乐部卡座双人套票 + Moët & Chandon (双人套票)",
       "description": "20:00 / 20:45 - 05:00 · 晚宴 + 俱乐部卡座双人套票 + 1 Moët & Chandon (双人套票). 晚宴准时须知：如迟到入场，厨房无法保证供应菜单上的全部菜品，请于 20:00 / 20:45 准时抵达以享完整体验。"
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · 晚宴 + 俱乐部卡座双人套票 + Dom Pérignon (双人套票)",
+      "title": "尊享晚宴卡座联票 Gold · 晚宴 + 俱乐部卡座双人套票 + Dom Pérignon (双人套票)",
       "description": "20:00 / 20:45 - 05:00 · 晚宴 + 俱乐部卡座双人套票 + 1 Dom Pérignon (双人套票). 晚宴准时须知：如迟到入场，厨房无法保证供应菜单上的全部菜品，请于 20:00 / 20:45 准时抵达以享完整体验。"
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · 晚宴 + 俱乐部卡座双人套票 + Magnum Dom Pérignon (双人套票)",
+      "title": "尊享晚宴卡座联票 Platinum · 晚宴 + 俱乐部卡座双人套票 + Magnum Dom Pérignon (双人套票)",
       "description": "20:00 / 20:45 - 05:00 · 晚宴 + 俱乐部卡座双人套票 + 1 Magnum Dom Pérignon (双人套票). 晚宴准时须知：如迟到入场，厨房无法保证供应菜单上的全部菜品，请于 20:00 / 20:45 准时抵达以享完整体验。"
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
+      "title": "俱乐部 VIP 卡座 Basic · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
       "description": "00:30 - 05:00 · Basic (最多4位宾客) · 100% à la carte (400 €+). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
+      "title": "俱乐部 VIP 卡座 Premium · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
       "description": "00:30 - 05:00 · Premium (最多4位宾客) · 100% à la carte (400 €+). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
+      "title": "俱乐部 VIP 卡座 Classic · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
       "description": "00:30 - 05:00 · Classic (最多8位宾客) · 100% à la carte (400 €+). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
+      "title": "俱乐部 VIP 卡座 Deluxe · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (最多8位宾客) · 100% à la carte (400 €+). 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
+      "title": "主舞台 VIP 卡座 · 俱乐部VIP专属卡座 (最多4位宾客 · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (最多4位宾客) · 100% à la carte. 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
+      "title": "主舞台 VIP 卡座 · 俱乐部VIP专属卡座 (最多8位宾客 · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (最多8位宾客) · 100% à la carte. 预订仅在全额付款后确认：可通过 nightlifemilan.com 安全在线结账（+20% 礼宾服务与电子交易费 Transaction Fees，支持 Klarna、Scalapay、Affirm 与 Clearpay），或联系 WhatsApp 礼宾部 +39 351 912 7047 获取安全银行卡支付链接。"
     }
   },
   "ar": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · دخول الحفل بعد منتصف الليل (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (ميلانو). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
+      "title": "دخول السهرة الليلية · دخول الحفل بعد منتصف الليل (00:30) (مشروب واحد)",
+      "description": "00:30 - 05:00 · مشروب واحد · 25+ · Via Daniele Manin 21 (ميلانو). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · نخب منتصف الليل والنادي (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (ميلانو). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
+      "title": "باقة نخب منتصف الليل · نخب منتصف الليل والنادي (23:30) (كأس شمبانيا + مشروب واحد)",
+      "description": "23:30 - 05:00 · كأس شمبانيا + مشروب واحد · 25+ · The Plein Hotel (ميلانو). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · عشاء فاخر في المطعم (حجز الكونسيرج) (20:00 / 20:45)",
+      "title": "عشاء غالا فاخر على الطاولة · عشاء فاخر في المطعم (حجز الكونسيرج) (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. الالتزام بموعد العشاء: في حال التأخر عن الساعة 20:00 / 20:45 لا يضمن المطبخ توفر جميع أطباق القائمة."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · عشاء غالا + طاولة نادي + Moët & Chandon (لشخصين)",
+      "title": "غران غالا Silver · عشاء غالا + طاولة نادي + Moët & Chandon (لشخصين)",
       "description": "20:00 / 20:45 - 05:00 · عشاء غالا + طاولة نادي + 1 Moët & Chandon (لشخصين). الالتزام بموعد العشاء: في حال التأخر عن الساعة 20:00 / 20:45 لا يضمن المطبخ توفر جميع أطباق القائمة."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · عشاء غالا + طاولة نادي + Dom Pérignon (لشخصين)",
+      "title": "غران غالا Gold · عشاء غالا + طاولة نادي + Dom Pérignon (لشخصين)",
       "description": "20:00 / 20:45 - 05:00 · عشاء غالا + طاولة نادي + 1 Dom Pérignon (لشخصين). الالتزام بموعد العشاء: في حال التأخر عن الساعة 20:00 / 20:45 لا يضمن المطبخ توفر جميع أطباق القائمة."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · عشاء غالا + طاولة نادي + Magnum Dom Pérignon (لشخصين)",
+      "title": "غران غالا Platinum · عشاء غالا + طاولة نادي + Magnum Dom Pérignon (لشخصين)",
       "description": "20:00 / 20:45 - 05:00 · عشاء غالا + طاولة نادي + 1 Magnum Dom Pérignon (لشخصين). الالتزام بموعد العشاء: في حال التأخر عن الساعة 20:00 / 20:45 لا يضمن المطبخ توفر جميع أطباق القائمة."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
+      "title": "طاولة VIP في النادي Basic · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · Basic (حتى 4 ضيوف) · 100% à la carte (400 €+). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
+      "title": "طاولة VIP في النادي Premium · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · Premium (حتى 4 ضيوف) · 100% à la carte (400 €+). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
+      "title": "طاولة VIP في النادي Classic · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · Classic (حتى 8 ضيوف) · 100% à la carte (400 €+). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
+      "title": "طاولة VIP في النادي Deluxe · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (حتى 8 ضيوف) · 100% à la carte (400 €+). يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
+      "title": "منصة VIP · طاولة VIP محجوزة في النادي (حتى 4 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (حتى 4 ضيوف) · 100% à la carte. يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
+      "title": "منصة VIP · طاولة VIP محجوزة في النادي (حتى 8 ضيوف · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (حتى 8 ضيوف) · 100% à la carte. يتم تأكيد الحجز حصرياً بعد السداد الكامل عبر الدفع الإلكتروني الآمن على موقع nightlifemilan.com (+20% خدمة الكونسيرج ورسوم المعاملات Transaction Fees مع خيارات التقسيط Klarna وScalapay وAffirm وClearpay) أو عبر رابط دفع آمن بالبطاقة من خلال كونسيرج واتساب +39 351 912 7047."
     }
   },
   "bg": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Вход за парти след 00:30 ч. (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Милано). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
+      "title": "Нощен вход · Вход за парти след 00:30 ч. (1 напитка)",
+      "description": "00:30 - 05:00 · 1 напитка · 25+ · Via Daniele Manin 21 (Милано). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Наздравица в полунощ и клуб (23:30 ч.) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Милано). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
+      "title": "Среднощен тост · Наздравица в полунощ и клуб (23:30 ч.) (Чаша шампанско + 1 напитка)",
+      "description": "23:30 - 05:00 · Чаша шампанско + 1 напитка · 25+ · The Plein Hotel (Милано). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Вечеря в ресторанта (20:00 / 20:45)",
+      "title": "Сервирана гала вечеря · Вечеря в ресторанта (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Точност за вечерята: при закъснение кухнята не може да гарантира всички ястия от менюто; моля, пристигнете навреме в 20:00 / 20:45 ч."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Гала вечеря + Клубна маса + Moët & Chandon (за 2 гости)",
+      "title": "Гранд Гала Silver · Гала вечеря + Клубна маса + Moët & Chandon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечеря + Клубна маса + 1 Moët & Chandon (за 2 гости). Точност за вечерята: при закъснение кухнята не може да гарантира всички ястия от менюто; моля, пристигнете навреме в 20:00 / 20:45 ч."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Гала вечеря + Клубна маса + Dom Pérignon (за 2 гости)",
+      "title": "Гранд Гала Gold · Гала вечеря + Клубна маса + Dom Pérignon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечеря + Клубна маса + 1 Dom Pérignon (за 2 гости). Точност за вечерята: при закъснение кухнята не може да гарантира всички ястия от менюто; моля, пристигнете навреме в 20:00 / 20:45 ч."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Гала вечеря + Клубна маса + Magnum Dom Pérignon (за 2 гости)",
+      "title": "Гранд Гала Platinum · Гала вечеря + Клубна маса + Magnum Dom Pérignon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечеря + Клубна маса + 1 Magnum Dom Pérignon (за 2 гости). Точност за вечерята: при закъснение кухнята не може да гарантира всички ястия от менюто; моля, пристигнете навреме в 20:00 / 20:45 ч."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
+      "title": "VIP маса в клуба Basic · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
       "description": "00:30 - 05:00 · Basic (до 4 гости) · 100% à la carte (400 €+). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
+      "title": "VIP маса в клуба Premium · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
       "description": "00:30 - 05:00 · Premium (до 4 гости) · 100% à la carte (400 €+). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
+      "title": "VIP маса в клуба Classic · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
       "description": "00:30 - 05:00 · Classic (до 8 гости) · 100% à la carte (400 €+). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
+      "title": "VIP маса в клуба Deluxe · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (до 8 гости) · 100% à la carte (400 €+). Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
+      "title": "VIP сцена · Резервирана VIP маса в клуба (до 4 гости · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 4 гости) · 100% à la carte. Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
+      "title": "VIP сцена · Резервирана VIP маса в клуба (до 8 гости · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 8 гости) · 100% à la carte. Резервацията се потвърждава само след пълно плащане през защитения онлайн чекаут на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, включително Klarna, Scalapay, Affirm и Clearpay) или чрез защитен линк за плащане с карта от WhatsApp Concierge +39 351 912 7047."
     }
   },
   "hr": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Ulaz na party nakon 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
+      "title": "Noćni ulaz · Ulaz na party nakon 00:30 (1 piće)",
+      "description": "00:30 - 05:00 · 1 piće · 25+ · Via Daniele Manin 21 (Milano). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Ponoćna zdravica i klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
+      "title": "Ponoćna zdravica · Ponoćna zdravica i klub (od 23:30) (Čaša šampanjca + 1 piće)",
+      "description": "23:30 - 05:00 · Čaša šampanjca + 1 piće · 25+ · The Plein Hotel (Milano). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Svečana večera u restoranu (20:00 / 20:45)",
+      "title": "Poslužena svečana večera · Svečana večera u restoranu (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Točnost za večeru: u slučaju kasnog dolaska kuhinja ne može jamčiti dostupnost svih jela s jelovnika; molimo dođite točno u 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gala večera + Klub stol + Moët & Chandon (za 2 gosta)",
+      "title": "Velika Gala Silver · Gala večera + Klub stol + Moët & Chandon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večera + Klub stol + 1 Moët & Chandon (za 2 gosta). Točnost za večeru: u slučaju kasnog dolaska kuhinja ne može jamčiti dostupnost svih jela s jelovnika; molimo dođite točno u 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gala večera + Klub stol + Dom Pérignon (za 2 gosta)",
+      "title": "Velika Gala Gold · Gala večera + Klub stol + Dom Pérignon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večera + Klub stol + 1 Dom Pérignon (za 2 gosta). Točnost za večeru: u slučaju kasnog dolaska kuhinja ne može jamčiti dostupnost svih jela s jelovnika; molimo dođite točno u 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gala večera + Klub stol + Magnum Dom Pérignon (za 2 gosta)",
+      "title": "Velika Gala Platinum · Gala večera + Klub stol + Magnum Dom Pérignon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večera + Klub stol + 1 Magnum Dom Pérignon (za 2 gosta). Točnost za večeru: u slučaju kasnog dolaska kuhinja ne može jamčiti dostupnost svih jela s jelovnika; molimo dođite točno u 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski stol Basic · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski stol Premium · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski stol Classic · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski stol Deluxe · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP pozornica · Rezervirani VIP stol u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 gosta) · 100% à la carte. Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP pozornica · Rezervirani VIP stol u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 gostiju) · 100% à la carte. Rezervacija je potvrđena isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurne poveznice za kartično plaćanje preko WhatsApp Conciergea +39 351 912 7047."
     }
   },
   "cs": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Vstup na party po půlnoci (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milán). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
+      "title": "Noční vstup · Vstup na party po půlnoci (00:30) (1 nápoj)",
+      "description": "00:30 - 05:00 · 1 nápoj · 25+ · Via Daniele Manin 21 (Milán). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Půlnoční přípitek a klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milán). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
+      "title": "Půlnoční přípitek · Půlnoční přípitek a klub (od 23:30) (Sklenka šampaňského + 1 nápoj)",
+      "description": "23:30 - 05:00 · Sklenka šampaňského + 1 nápoj · 25+ · The Plein Hotel (Milán). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Servírovaná večeře v restauraci (20:00 / 20:45)",
+      "title": "Servírovaná galavečeře · Servírovaná večeře v restauraci (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Dochvilnost na večeři: při pozdním příchodu nemůže kuchyně zaručit všechna jídla z menu; doražte prosím včas ve 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galavečeře + Klubový stůl + Moët & Chandon (pro 2 hosty)",
+      "title": "Velká Gala Silver · Galavečeře + Klubový stůl + Moët & Chandon (pro 2 hosty)",
       "description": "20:00 / 20:45 - 05:00 · Galavečeře + Klubový stůl + 1 Moët & Chandon (pro 2 hosty). Dochvilnost na večeři: při pozdním příchodu nemůže kuchyně zaručit všechna jídla z menu; doražte prosím včas ve 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galavečeře + Klubový stůl + Dom Pérignon (pro 2 hosty)",
+      "title": "Velká Gala Gold · Galavečeře + Klubový stůl + Dom Pérignon (pro 2 hosty)",
       "description": "20:00 / 20:45 - 05:00 · Galavečeře + Klubový stůl + 1 Dom Pérignon (pro 2 hosty). Dochvilnost na večeři: při pozdním příchodu nemůže kuchyně zaručit všechna jídla z menu; doražte prosím včas ve 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galavečeře + Klubový stůl + Magnum Dom Pérignon (pro 2 hosty)",
+      "title": "Velká Gala Platinum · Galavečeře + Klubový stůl + Magnum Dom Pérignon (pro 2 hosty)",
       "description": "20:00 / 20:45 - 05:00 · Galavečeře + Klubový stůl + 1 Magnum Dom Pérignon (pro 2 hosty). Dochvilnost na večeři: při pozdním příchodu nemůže kuchyně zaručit všechna jídla z menu; doražte prosím včas ve 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
+      "title": "VIP klubový stůl Basic · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 hosté) · 100% à la carte (400 €+). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
+      "title": "VIP klubový stůl Premium · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 hosté) · 100% à la carte (400 €+). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
+      "title": "VIP klubový stůl Classic · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 hostů) · 100% à la carte (400 €+). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
+      "title": "VIP klubový stůl Deluxe · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 hostů) · 100% à la carte (400 €+). Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
+      "title": "VIP pódium · Rezervovaný VIP stůl v klubu (max. 4 hosté · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 hosté) · 100% à la carte. Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
+      "title": "VIP pódium · Rezervovaný VIP stůl v klubu (max. 8 hostů · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 hostů) · 100% à la carte. Rezervace je potvrzena výhradně po plné úhradě přes zabezpečenou online pokladnu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, včetně Klarna, Scalapay, Affirm a Clearpay) nebo přes zabezpečený platební odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     }
   },
   "da": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Natklub-entré fra kl. 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
+      "title": "Natklub-entré · Natklub-entré fra kl. 00:30 (1 genstand)",
+      "description": "00:30 - 05:00 · 1 genstand · 25+ · Via Daniele Manin 21 (Milano). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Midnatsskål & Klub fra kl. 23:30 (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
+      "title": "Midnatsskål · Midnatsskål & Klub fra kl. 23:30 (Glas champagne + 1 genstand)",
+      "description": "23:30 - 05:00 · Glas champagne + 1 genstand · 25+ · The Plein Hotel (Milano). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Serveret middag i restauranten (20:00 / 20:45)",
+      "title": "Serveret gallamiddag · Serveret middag i restauranten (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Mød præcist kl. 20:00 / 20:45 til middagen: ved sen ankomst kan køkkenet ikke garantere alle retter på menuen."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gallamiddag + Klubbord + Moët & Chandon (for 2 gæster)",
+      "title": "Stor Galla Silver · Gallamiddag + Klubbord + Moët & Chandon (for 2 gæster)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Moët & Chandon (for 2 gæster). Mød præcist kl. 20:00 / 20:45 til middagen: ved sen ankomst kan køkkenet ikke garantere alle retter på menuen."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gallamiddag + Klubbord + Dom Pérignon (for 2 gæster)",
+      "title": "Stor Galla Gold · Gallamiddag + Klubbord + Dom Pérignon (for 2 gæster)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Dom Pérignon (for 2 gæster). Mød præcist kl. 20:00 / 20:45 til middagen: ved sen ankomst kan køkkenet ikke garantere alle retter på menuen."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gallamiddag + Klubbord + Magnum Dom Pérignon (for 2 gæster)",
+      "title": "Stor Galla Platinum · Gallamiddag + Klubbord + Magnum Dom Pérignon (for 2 gæster)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Magnum Dom Pérignon (for 2 gæster). Mød præcist kl. 20:00 / 20:45 til middagen: ved sen ankomst kan køkkenet ikke garantere alle retter på menuen."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
+      "title": "VIP-klubbord Basic · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 gæster) · 100% à la carte (400 €+). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
+      "title": "VIP-klubbord Premium · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 gæster) · 100% à la carte (400 €+). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
+      "title": "VIP-klubbord Classic · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 gæster) · 100% à la carte (400 €+). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
+      "title": "VIP-klubbord Deluxe · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 gæster) · 100% à la carte (400 €+). Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
+      "title": "VIP-scene · Reserveret VIP-bord i klubben (maks. 4 gæster · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 gæster) · 100% à la carte. Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
+      "title": "VIP-scene · Reserveret VIP-bord i klubben (maks. 8 gæster · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 gæster) · 100% à la carte. Reservation bekræftes udelukkende ved fuld betaling via sikker online checkout på nightlifemilan.com (+20% Concierge-service & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikkert kortbetalingslink fra WhatsApp Concierge +39 351 912 7047."
     }
   },
   "et": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Klubipääse pärast südaööd (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
+      "title": "Ööklubi pääse · Klubipääse pärast südaööd (00:30) (1 jook)",
+      "description": "00:30 - 05:00 · 1 jook · 25+ · Via Daniele Manin 21 (Milano). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Südaöö tervitusjook ja klubi (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
+      "title": "Kesköö tervitusjook · Südaöö tervitusjook ja klubi (23:30) (Klaas šampanjat + 1 jook)",
+      "description": "23:30 - 05:00 · Klaas šampanjat + 1 jook · 25+ · The Plein Hotel (Milano). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Õhtusöök restoranis (20:00 / 20:45)",
+      "title": "Serveeritud galaõhtusöök · Õhtusöök restoranis (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Õhtusöögi täpsus: hilinemise korral ei saa köök tagada kõigi menüüroogade saadavust; palume saabuda kell 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galaõhtusöök + Klubilaua pakett + Moët & Chandon (2 külalisele)",
+      "title": "Suur Gala Silver · Galaõhtusöök + Klubilaua pakett + Moët & Chandon (2 külalisele)",
       "description": "20:00 / 20:45 - 05:00 · Galaõhtusöök + Klubilaua pakett + 1 Moët & Chandon (2 külalisele). Õhtusöögi täpsus: hilinemise korral ei saa köök tagada kõigi menüüroogade saadavust; palume saabuda kell 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galaõhtusöök + Klubilaua pakett + Dom Pérignon (2 külalisele)",
+      "title": "Suur Gala Gold · Galaõhtusöök + Klubilaua pakett + Dom Pérignon (2 külalisele)",
       "description": "20:00 / 20:45 - 05:00 · Galaõhtusöök + Klubilaua pakett + 1 Dom Pérignon (2 külalisele). Õhtusöögi täpsus: hilinemise korral ei saa köök tagada kõigi menüüroogade saadavust; palume saabuda kell 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galaõhtusöök + Klubilaua pakett + Magnum Dom Pérignon (2 külalisele)",
+      "title": "Suur Gala Platinum · Galaõhtusöök + Klubilaua pakett + Magnum Dom Pérignon (2 külalisele)",
       "description": "20:00 / 20:45 - 05:00 · Galaõhtusöök + Klubilaua pakett + 1 Magnum Dom Pérignon (2 külalisele). Õhtusöögi täpsus: hilinemise korral ei saa köök tagada kõigi menüüroogade saadavust; palume saabuda kell 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
+      "title": "VIP-klubilaua pakett Basic · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
       "description": "00:30 - 05:00 · Basic (kuni 4 külalist) · 100% à la carte (400 €+). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
+      "title": "VIP-klubilaua pakett Premium · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
       "description": "00:30 - 05:00 · Premium (kuni 4 külalist) · 100% à la carte (400 €+). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
+      "title": "VIP-klubilaua pakett Classic · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
       "description": "00:30 - 05:00 · Classic (kuni 8 külalist) · 100% à la carte (400 €+). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
+      "title": "VIP-klubilaua pakett Deluxe · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (kuni 8 külalist) · 100% à la carte (400 €+). Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
+      "title": "VIP-lava · Reserveeritud VIP-laud klubis (kuni 4 külalist · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (kuni 4 külalist) · 100% à la carte. Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
+      "title": "VIP-lava · Reserveeritud VIP-laud klubis (kuni 8 külalist · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (kuni 8 külalist) · 100% à la carte. Broneering kinnitatakse üksnes pärast täielikku tasumist nightlifemilan.com turvalises e-poes (+20% Concierge-teenus ja Transaction Fees, sh Klarna, Scalapay, Affirm ja Clearpay) või WhatsApp Concierge'i +39 351 912 7047 turvalise kaardimakselingi kaudu."
     }
   },
   "fi": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Klubisisäänpääsy klo 00:30 alkaen (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
+      "title": "Yökerhon sisäänpääsy · Klubisisäänpääsy klo 00:30 alkaen (1 juoma)",
+      "description": "00:30 - 05:00 · 1 juoma · 25+ · Via Daniele Manin 21 (Milano). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Keskiyön malja & Klubi klo 23:30 (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
+      "title": "Keskiyön malja · Keskiyön malja & Klubi klo 23:30 (Samppanjalasi + 1 juoma)",
+      "description": "23:30 - 05:00 · Samppanjalasi + 1 juoma · 25+ · The Plein Hotel (Milano). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Pöytiintarjoiltu illallinen (20:00 / 20:45)",
+      "title": "Pöytiin tarjoiltu juhlaillallinen · Pöytiintarjoiltu illallinen (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Saavu ajoissa klo 20:00 / 20:45 illalliselle: myöhästyessä keittiö ei voi taata kaikkien menun annosten saatavuutta."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gaalaillallinen + Klubipöytä + Moët & Chandon (2 hengelle)",
+      "title": "Suuri Gaala Silver · Gaalaillallinen + Klubipöytä + Moët & Chandon (2 hengelle)",
       "description": "20:00 / 20:45 - 05:00 · Gaalaillallinen + Klubipöytä + 1 Moët & Chandon (2 hengelle). Saavu ajoissa klo 20:00 / 20:45 illalliselle: myöhästyessä keittiö ei voi taata kaikkien menun annosten saatavuutta."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gaalaillallinen + Klubipöytä + Dom Pérignon (2 hengelle)",
+      "title": "Suuri Gaala Gold · Gaalaillallinen + Klubipöytä + Dom Pérignon (2 hengelle)",
       "description": "20:00 / 20:45 - 05:00 · Gaalaillallinen + Klubipöytä + 1 Dom Pérignon (2 hengelle). Saavu ajoissa klo 20:00 / 20:45 illalliselle: myöhästyessä keittiö ei voi taata kaikkien menun annosten saatavuutta."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gaalaillallinen + Klubipöytä + Magnum Dom Pérignon (2 hengelle)",
+      "title": "Suuri Gaala Platinum · Gaalaillallinen + Klubipöytä + Magnum Dom Pérignon (2 hengelle)",
       "description": "20:00 / 20:45 - 05:00 · Gaalaillallinen + Klubipöytä + 1 Magnum Dom Pérignon (2 hengelle). Saavu ajoissa klo 20:00 / 20:45 illalliselle: myöhästyessä keittiö ei voi taata kaikkien menun annosten saatavuutta."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
+      "title": "VIP-klubipöytä Basic · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
       "description": "00:30 - 05:00 · Basic (enint. 4 vierasta) · 100% à la carte (400 €+). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
+      "title": "VIP-klubipöytä Premium · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
       "description": "00:30 - 05:00 · Premium (enint. 4 vierasta) · 100% à la carte (400 €+). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
+      "title": "VIP-klubipöytä Classic · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
       "description": "00:30 - 05:00 · Classic (enint. 8 vierasta) · 100% à la carte (400 €+). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
+      "title": "VIP-klubipöytä Deluxe · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (enint. 8 vierasta) · 100% à la carte (400 €+). Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
+      "title": "VIP-lava · Varattu VIP-klubipöytä (enint. 4 vierasta · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (enint. 4 vierasta) · 100% à la carte. Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
+      "title": "VIP-lava · Varattu VIP-klubipöytä (enint. 8 vierasta · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (enint. 8 vierasta) · 100% à la carte. Varaus vahvistetaan vain täyden maksun jälkeen nightlifemilan.com-sivuston suojatussa verkkokassassa (+20% Concierge-palvelu ja Transaction Fees, mukana Klarna, Scalapay, Affirm ja Clearpay) tai WhatsApp Conciergen +39 351 912 7047 lähettämällä suojatulla korttimaksulinkillä."
     }
   },
   "el": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Είσοδος στο πάρτι μετά τις 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Μιλάνο). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
+      "title": "Νυχτερινή Είσοδος · Είσοδος στο πάρτι μετά τις 00:30 (1 ποτό)",
+      "description": "00:30 - 05:00 · 1 ποτό · 25+ · Via Daniele Manin 21 (Μιλάνο). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Πρόποση Μεσονυκτίου & Club (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Μιλάνο). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
+      "title": "Πρόποση Μεσανύχτων · Πρόποση Μεσονυκτίου & Club (23:30) (Ποτήρι σαμπάνιας + 1 ποτό)",
+      "description": "23:30 - 05:00 · Ποτήρι σαμπάνιας + 1 ποτό · 25+ · The Plein Hotel (Μιλάνο). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Δείπνο στο εστιατόριο (20:00 / 20:45)",
+      "title": "Σερβιριστό Δείπνο Γκαλά · Δείπνο στο εστιατόριο (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Συνέπεια προσέλευσης: σε περίπτωση καθυστερημένης άφιξης η κουζίνα δεν εγγυάται τη διαθεσιμότητα όλων των πιάτων· παρακαλούμε προσέλθετε στις 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Δείπνο Gala + Τραπέζι Club + Moët & Chandon (για 2 άτομα)",
+      "title": "Μεγάλο Γκαλά Silver · Δείπνο Gala + Τραπέζι Club + Moët & Chandon (για 2 άτομα)",
       "description": "20:00 / 20:45 - 05:00 · Δείπνο Gala + Τραπέζι Club + 1 Moët & Chandon (για 2 άτομα). Συνέπεια προσέλευσης: σε περίπτωση καθυστερημένης άφιξης η κουζίνα δεν εγγυάται τη διαθεσιμότητα όλων των πιάτων· παρακαλούμε προσέλθετε στις 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Δείπνο Gala + Τραπέζι Club + Dom Pérignon (για 2 άτομα)",
+      "title": "Μεγάλο Γκαλά Gold · Δείπνο Gala + Τραπέζι Club + Dom Pérignon (για 2 άτομα)",
       "description": "20:00 / 20:45 - 05:00 · Δείπνο Gala + Τραπέζι Club + 1 Dom Pérignon (για 2 άτομα). Συνέπεια προσέλευσης: σε περίπτωση καθυστερημένης άφιξης η κουζίνα δεν εγγυάται τη διαθεσιμότητα όλων των πιάτων· παρακαλούμε προσέλθετε στις 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Δείπνο Gala + Τραπέζι Club + Magnum Dom Pérignon (για 2 άτομα)",
+      "title": "Μεγάλο Γκαλά Platinum · Δείπνο Gala + Τραπέζι Club + Magnum Dom Pérignon (για 2 άτομα)",
       "description": "20:00 / 20:45 - 05:00 · Δείπνο Gala + Τραπέζι Club + 1 Magnum Dom Pérignon (για 2 άτομα). Συνέπεια προσέλευσης: σε περίπτωση καθυστερημένης άφιξης η κουζίνα δεν εγγυάται τη διαθεσιμότητα όλων των πιάτων· παρακαλούμε προσέλθετε στις 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
+      "title": "Τραπέζι VIP Κλαμπ Basic · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
       "description": "00:30 - 05:00 · Basic (έως 4 άτομα) · 100% à la carte (400 €+). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
+      "title": "Τραπέζι VIP Κλαμπ Premium · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
       "description": "00:30 - 05:00 · Premium (έως 4 άτομα) · 100% à la carte (400 €+). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
+      "title": "Τραπέζι VIP Κλαμπ Classic · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
       "description": "00:30 - 05:00 · Classic (έως 8 άτομα) · 100% à la carte (400 €+). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
+      "title": "Τραπέζι VIP Κλαμπ Deluxe · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (έως 8 άτομα) · 100% à la carte (400 €+). Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
+      "title": "Σκηνή VIP · Κρατημένο VIP Τραπέζι Club (έως 4 άτομα · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (έως 4 άτομα) · 100% à la carte. Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
+      "title": "Σκηνή VIP · Κρατημένο VIP Τραπέζι Club (έως 8 άτομα · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (έως 8 άτομα) · 100% à la carte. Η κράτηση επιβεβαιώνεται αποκλειστικά με πλήρη εξόφληση μέσω ασφαλούς ηλεκτρονικού checkout στο nightlifemilan.com (+20% Υπηρεσία Concierge & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή μέσω ασφαλούς συνδέσμου πληρωμής με κάρτα από το WhatsApp Concierge +39 351 912 7047."
     }
   },
   "hu": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Éjfél utáni klubbelépő (00:30-tól) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milánó). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
+      "title": "Éjszakai belépő · Éjfél utáni klubbelépő (00:30-tól) (1 ital)",
+      "description": "00:30 - 05:00 · 1 ital · 25+ · Via Daniele Manin 21 (Milánó). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Éjféli koccintás és klub (23:30-től) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milánó). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
+      "title": "Éjféli koccintás · Éjféli koccintás és klub (23:30-től) (Pohár pezsgő + 1 ital)",
+      "description": "23:30 - 05:00 · Pohár pezsgő + 1 ital · 25+ · The Plein Hotel (Milánó). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Ültetett vacsora az étteremben (20:00 / 20:45)",
+      "title": "Felszolgált gálavacsora · Ültetett vacsora az étteremben (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Pontosság a vacsorához: késés esetén a konyha nem tudja garantálni a menü minden fogását; kérjük, érkezzen pontosan 20:00 / 20:45 órára."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gálavacsora + Klubasztal + Moët & Chandon (2 vendég részére)",
+      "title": "Nagy Gála Silver · Gálavacsora + Klubasztal + Moët & Chandon (2 vendég részére)",
       "description": "20:00 / 20:45 - 05:00 · Gálavacsora + Klubasztal + 1 Moët & Chandon (2 vendég részére). Pontosság a vacsorához: késés esetén a konyha nem tudja garantálni a menü minden fogását; kérjük, érkezzen pontosan 20:00 / 20:45 órára."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gálavacsora + Klubasztal + Dom Pérignon (2 vendég részére)",
+      "title": "Nagy Gála Gold · Gálavacsora + Klubasztal + Dom Pérignon (2 vendég részére)",
       "description": "20:00 / 20:45 - 05:00 · Gálavacsora + Klubasztal + 1 Dom Pérignon (2 vendég részére). Pontosság a vacsorához: késés esetén a konyha nem tudja garantálni a menü minden fogását; kérjük, érkezzen pontosan 20:00 / 20:45 órára."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gálavacsora + Klubasztal + Magnum Dom Pérignon (2 vendég részére)",
+      "title": "Nagy Gála Platinum · Gálavacsora + Klubasztal + Magnum Dom Pérignon (2 vendég részére)",
       "description": "20:00 / 20:45 - 05:00 · Gálavacsora + Klubasztal + 1 Magnum Dom Pérignon (2 vendég részére). Pontosság a vacsorához: késés esetén a konyha nem tudja garantálni a menü minden fogását; kérjük, érkezzen pontosan 20:00 / 20:45 órára."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
+      "title": "VIP klubasztal Basic · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 vendég) · 100% à la carte (400 €+). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
+      "title": "VIP klubasztal Premium · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 vendég) · 100% à la carte (400 €+). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
+      "title": "VIP klubasztal Classic · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 vendég) · 100% à la carte (400 €+). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
+      "title": "VIP klubasztal Deluxe · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 vendég) · 100% à la carte (400 €+). A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
+      "title": "VIP színpad · Foglalt VIP klubasztal (max. 4 vendég · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 vendég) · 100% à la carte. A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
+      "title": "VIP színpad · Foglalt VIP klubasztal (max. 8 vendég · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 vendég) · 100% à la carte. A foglalás kizárólag a teljes összeg kiegyenlítésével válik véglegessé a nightlifemilan.com biztonságos online pénztárában (+20% Concierge-szolgáltatás és Transaction Fees, Klarna, Scalapay, Affirm és Clearpay lehetőséggel) vagy a WhatsApp Concierge (+39 351 912 7047) biztonságos kártyás fizetési linkjén keresztül."
     }
   },
   "ga": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Cead Isteach tar éis Meán Oíche (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
+      "title": "Cead Isteach Oíche · Cead Isteach tar éis Meán Oíche (00:30) (1 deoch)",
+      "description": "00:30 - 05:00 · 1 deoch · 25+ · Via Daniele Manin 21 (Milano). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Sláinte Mheán Oíche & Club (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
+      "title": "Sláinte Mheán Oíche · Sláinte Mheán Oíche & Club (23:30) (Gloine seaimpéin + 1 deoch)",
+      "description": "23:30 - 05:00 · Gloine seaimpéin + 1 deoch · 25+ · The Plein Hotel (Milano). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Dinnéar Suíte sa Bhialann (20:00 / 20:45)",
+      "title": "Dinnéar Mór ag an mBord · Dinnéar Suíte sa Bhialann (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Bí in am ag 20:00 / 20:45 don dinnéar: i gcás teacht déanach ní féidir leis an gcistin gach cúrsa ar an mbiachlár a chinntiú."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Dinnéar Mór + Bord Club + Moët & Chandon (do 2 aoi)",
+      "title": "Mór-Ghala Silver · Dinnéar Mór + Bord Club + Moët & Chandon (do 2 aoi)",
       "description": "20:00 / 20:45 - 05:00 · Dinnéar Mór + Bord Club + 1 Moët & Chandon (do 2 aoi). Bí in am ag 20:00 / 20:45 don dinnéar: i gcás teacht déanach ní féidir leis an gcistin gach cúrsa ar an mbiachlár a chinntiú."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Dinnéar Mór + Bord Club + Dom Pérignon (do 2 aoi)",
+      "title": "Mór-Ghala Gold · Dinnéar Mór + Bord Club + Dom Pérignon (do 2 aoi)",
       "description": "20:00 / 20:45 - 05:00 · Dinnéar Mór + Bord Club + 1 Dom Pérignon (do 2 aoi). Bí in am ag 20:00 / 20:45 don dinnéar: i gcás teacht déanach ní féidir leis an gcistin gach cúrsa ar an mbiachlár a chinntiú."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Dinnéar Mór + Bord Club + Magnum Dom Pérignon (do 2 aoi)",
+      "title": "Mór-Ghala Platinum · Dinnéar Mór + Bord Club + Magnum Dom Pérignon (do 2 aoi)",
       "description": "20:00 / 20:45 - 05:00 · Dinnéar Mór + Bord Club + 1 Magnum Dom Pérignon (do 2 aoi). Bí in am ag 20:00 / 20:45 don dinnéar: i gcás teacht déanach ní féidir leis an gcistin gach cúrsa ar an mbiachlár a chinntiú."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
+      "title": "Bord VIP Club Basic · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
       "description": "00:30 - 05:00 · Basic (uas. 4 aoi) · 100% à la carte (400 €+). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
+      "title": "Bord VIP Club Premium · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
       "description": "00:30 - 05:00 · Premium (uas. 4 aoi) · 100% à la carte (400 €+). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
+      "title": "Bord VIP Club Classic · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
       "description": "00:30 - 05:00 · Classic (uas. 8 n-aoi) · 100% à la carte (400 €+). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
+      "title": "Bord VIP Club Deluxe · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (uas. 8 n-aoi) · 100% à la carte (400 €+). Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
+      "title": "Stáitse VIP · Bord VIP Club in Áirithe (uas. 4 aoi · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (uas. 4 aoi) · 100% à la carte. Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
+      "title": "Stáitse VIP · Bord VIP Club in Áirithe (uas. 8 n-aoi · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (uas. 8 n-aoi) · 100% à la carte. Deimhnítear áirithintí go heisiach tar éis íocaíocht iomlán ar nightlifemilan.com (+20% Seirbhís Concierge & Transaction Fees, lena n-áirítear Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc slán íocaíochta cárta ó WhatsApp Concierge +39 351 912 7047."
     }
   },
   "lv": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Ieeja klubā pēc pusnakts (no 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milāna). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
+      "title": "Nakts ieeja · Ieeja klubā pēc pusnakts (no 00:30) (1 dzēriens)",
+      "description": "00:30 - 05:00 · 1 dzēriens · 25+ · Via Daniele Manin 21 (Milāna). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Pusnakts tosts un klubs (no 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milāna). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
+      "title": "Pusnakts tosts · Pusnakts tosts un klubs (no 23:30) (Šampanieša glāze + 1 dzēriens)",
+      "description": "23:30 - 05:00 · Šampanieša glāze + 1 dzēriens · 25+ · The Plein Hotel (Milāna). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Vakariņas restorānā (20:00 / 20:45)",
+      "title": "Pasniegtas svinīgās vakariņas · Vakariņas restorānā (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Precizitāte vakariņām: kavēšanās gadījumā virtuve nevar garantēt visus ēdienkartes ēdienus; lūdzam ierasties plkst. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gala vakariņas + Kluba galdiņš + Moët & Chandon (2 viesiem)",
+      "title": "Lielā Gala Silver · Gala vakariņas + Kluba galdiņš + Moët & Chandon (2 viesiem)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakariņas + Kluba galdiņš + 1 Moët & Chandon (2 viesiem). Precizitāte vakariņām: kavēšanās gadījumā virtuve nevar garantēt visus ēdienkartes ēdienus; lūdzam ierasties plkst. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gala vakariņas + Kluba galdiņš + Dom Pérignon (2 viesiem)",
+      "title": "Lielā Gala Gold · Gala vakariņas + Kluba galdiņš + Dom Pérignon (2 viesiem)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakariņas + Kluba galdiņš + 1 Dom Pérignon (2 viesiem). Precizitāte vakariņām: kavēšanās gadījumā virtuve nevar garantēt visus ēdienkartes ēdienus; lūdzam ierasties plkst. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gala vakariņas + Kluba galdiņš + Magnum Dom Pérignon (2 viesiem)",
+      "title": "Lielā Gala Platinum · Gala vakariņas + Kluba galdiņš + Magnum Dom Pérignon (2 viesiem)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakariņas + Kluba galdiņš + 1 Magnum Dom Pérignon (2 viesiem). Precizitāte vakariņām: kavēšanās gadījumā virtuve nevar garantēt visus ēdienkartes ēdienus; lūdzam ierasties plkst. 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
+      "title": "VIP kluba galdiņš Basic · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
       "description": "00:30 - 05:00 · Basic (līdz 4 viesiem) · 100% à la carte (400 €+). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
+      "title": "VIP kluba galdiņš Premium · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
       "description": "00:30 - 05:00 · Premium (līdz 4 viesiem) · 100% à la carte (400 €+). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
+      "title": "VIP kluba galdiņš Classic · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
       "description": "00:30 - 05:00 · Classic (līdz 8 viesiem) · 100% à la carte (400 €+). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
+      "title": "VIP kluba galdiņš Deluxe · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (līdz 8 viesiem) · 100% à la carte (400 €+). Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
+      "title": "VIP skatuve · Rezervēts VIP galdiņš klubā (līdz 4 viesiem · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (līdz 4 viesiem) · 100% à la carte. Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
+      "title": "VIP skatuve · Rezervēts VIP galdiņš klubā (līdz 8 viesiem · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (līdz 8 viesiem) · 100% à la carte. Rezervācija tiek apstiprināta tikai pēc pilnas apmaksas nightlifemilan.com drošajā tiešsaistes kasē (+20% Konsjerža serviss un Transaction Fees, tostarp Klarna, Scalapay, Affirm un Clearpay) vai ar drošu kartes maksājuma saiti no WhatsApp Concierge +39 351 912 7047."
     }
   },
   "lt": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Įėjimas į klubą po vidurnakčio (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milanas). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
+      "title": "Naktinis įėjimas · Įėjimas į klubą po vidurnakčio (00:30) (1 gėrimas)",
+      "description": "00:30 - 05:00 · 1 gėrimas · 25+ · Via Daniele Manin 21 (Milanas). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Vidurnakčio tostas ir klubas (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milanas). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
+      "title": "Vidurnakčio tostas · Vidurnakčio tostas ir klubas (23:30) (Šampano taurė + 1 gėrimas)",
+      "description": "23:30 - 05:00 · Šampano taurė + 1 gėrimas · 25+ · The Plein Hotel (Milanas). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Vakarienė restorane (20:00 / 20:45)",
+      "title": "Patiekiama šventinė vakarienė · Vakarienė restorane (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Vakarienės punktualumas: pavėlavus virtuvė negali garantuoti visų meniu patiekalų, todėl prašome atvykti 20:00 / 20:45 val."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gala vakarienė + Klubo staliukas + Moët & Chandon (2 svečiams)",
+      "title": "Didžioji Gala Silver · Gala vakarienė + Klubo staliukas + Moët & Chandon (2 svečiams)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakarienė + Klubo staliukas + 1 Moët & Chandon (2 svečiams). Vakarienės punktualumas: pavėlavus virtuvė negali garantuoti visų meniu patiekalų, todėl prašome atvykti 20:00 / 20:45 val."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gala vakarienė + Klubo staliukas + Dom Pérignon (2 svečiams)",
+      "title": "Didžioji Gala Gold · Gala vakarienė + Klubo staliukas + Dom Pérignon (2 svečiams)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakarienė + Klubo staliukas + 1 Dom Pérignon (2 svečiams). Vakarienės punktualumas: pavėlavus virtuvė negali garantuoti visų meniu patiekalų, todėl prašome atvykti 20:00 / 20:45 val."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gala vakarienė + Klubo staliukas + Magnum Dom Pérignon (2 svečiams)",
+      "title": "Didžioji Gala Platinum · Gala vakarienė + Klubo staliukas + Magnum Dom Pérignon (2 svečiams)",
       "description": "20:00 / 20:45 - 05:00 · Gala vakarienė + Klubo staliukas + 1 Magnum Dom Pérignon (2 svečiams). Vakarienės punktualumas: pavėlavus virtuvė negali garantuoti visų meniu patiekalų, todėl prašome atvykti 20:00 / 20:45 val."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
+      "title": "VIP klubo staliukas Basic · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
       "description": "00:30 - 05:00 · Basic (iki 4 svečių) · 100% à la carte (400 €+). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
+      "title": "VIP klubo staliukas Premium · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
       "description": "00:30 - 05:00 · Premium (iki 4 svečių) · 100% à la carte (400 €+). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
+      "title": "VIP klubo staliukas Classic · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
       "description": "00:30 - 05:00 · Classic (iki 8 svečių) · 100% à la carte (400 €+). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
+      "title": "VIP klubo staliukas Deluxe · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (iki 8 svečių) · 100% à la carte (400 €+). Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
+      "title": "VIP scena · Rezervuotas VIP klubo staliukas (iki 4 svečių · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (iki 4 svečių) · 100% à la carte. Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
+      "title": "VIP scena · Rezervuotas VIP klubo staliukas (iki 8 svečių · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (iki 8 svečių) · 100% à la carte. Rezervacija patvirtinama tik visiškai apmokėjus saugioje nightlifemilan.com el. parduotuvėje (+20% Konsjeržo paslauga ir Transaction Fees, įskaitant Klarna, Scalapay, Affirm ir Clearpay) arba per saugią mokėjimo kortele nuorodą iš WhatsApp Concierge +39 351 912 7047."
     }
   },
   "mt": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Dħul fil-Klabb wara nofsillejl (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milan). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
+      "title": "Dħul ta’ Billejl · Dħul fil-Klabb wara nofsillejl (00:30) (1 xarba)",
+      "description": "00:30 - 05:00 · 1 xarba · 25+ · Via Daniele Manin 21 (Milan). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Toast ta' Nofsillejl u Klabb (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milan). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
+      "title": "Xarba ta’ Nofsillejl · Toast ta' Nofsillejl u Klabb (23:30) (Tazza xampanja + 1 xarba)",
+      "description": "23:30 - 05:00 · Tazza xampanja + 1 xarba · 25+ · The Plein Hotel (Milan). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Ikla fir-Ristorant (20:00 / 20:45)",
+      "title": "Ċena Gala Servuta · Ikla fir-Ristorant (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Puntwalità għall-ikla: f'każ ta' dewmien il-kċina ma tistax tiggarantixxi l-platti kollha tal-menu; jekk jogħġbok wasal fil-ħin fit-20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
@@ -8581,441 +8581,441 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
       "description": "20:00 / 20:45 - 05:00 · Ikla Gala + Mejda Klabb + 1 Magnum Dom Pérignon (għal 2 mistednin). Puntwalità għall-ikla: f'każ ta' dewmien il-kċina ma tistax tiggarantixxi l-platti kollha tal-menu; jekk jogħġbok wasal fil-ħin fit-20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
+      "title": "Mejda VIP Klabb Basic · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
       "description": "00:30 - 05:00 · Basic (mass. 4 mistednin) · 100% à la carte (400 €+). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
+      "title": "Mejda VIP Klabb Premium · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
       "description": "00:30 - 05:00 · Premium (mass. 4 mistednin) · 100% à la carte (400 €+). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
+      "title": "Mejda VIP Klabb Classic · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
       "description": "00:30 - 05:00 · Classic (mass. 8 mistednin) · 100% à la carte (400 €+). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
+      "title": "Mejda VIP Klabb Deluxe · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (mass. 8 mistednin) · 100% à la carte (400 €+). Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
+      "title": "Palk VIP · Mejda VIP Riservata fil-Klabb (mass. 4 mistednin · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (mass. 4 mistednin) · 100% à la carte. Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
+      "title": "Palk VIP · Mejda VIP Riservata fil-Klabb (mass. 8 mistednin · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (mass. 8 mistednin) · 100% à la carte. Il-prenotazzjoni tiġi kkonfermata biss wara ħlas sħiħ permezz taċ-checkout sigur fuq nightlifemilan.com (+20% Servizz ta' Concierge u Transaction Fees, inklużi Klarna, Scalapay, Affirm u Clearpay) jew permezz ta' link sigur għall-ħlas bil-kard mingħand il-WhatsApp Concierge +39 351 912 7047."
     }
   },
   "pl": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Wstęp do klubu po północy (od 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Mediolan). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
+      "title": "Wejście Nocne · Wstęp do klubu po północy (od 00:30) (1 napój)",
+      "description": "00:30 - 05:00 · 1 napój · 25+ · Via Daniele Manin 21 (Mediolan). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Toast o północy i klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Mediolan). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
+      "title": "Pakiet Toast Północny · Toast o północy i klub (od 23:30) (Kieliszek szampana + 1 napój)",
+      "description": "23:30 - 05:00 · Kieliszek szampana + 1 napój · 25+ · The Plein Hotel (Mediolan). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Kolacja zasiadana w restauracji (20:00 / 20:45)",
+      "title": "Serwowana Kolacja Galowa · Kolacja zasiadana w restauracji (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Punktualność na kolacji: w razie spóźnienia kuchnia nie gwarantuje dostępności wszystkich dań z menu; prosimy o przybycie o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Kolacja Galowa + Stolik w Klubie + Moët & Chandon (dla 2 gości)",
+      "title": "Wielka Gala Silver · Kolacja Galowa + Stolik w Klubie + Moët & Chandon (dla 2 gości)",
       "description": "20:00 / 20:45 - 05:00 · Kolacja Galowa + Stolik w Klubie + 1 Moët & Chandon (dla 2 gości). Punktualność na kolacji: w razie spóźnienia kuchnia nie gwarantuje dostępności wszystkich dań z menu; prosimy o przybycie o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Kolacja Galowa + Stolik w Klubie + Dom Pérignon (dla 2 gości)",
+      "title": "Wielka Gala Gold · Kolacja Galowa + Stolik w Klubie + Dom Pérignon (dla 2 gości)",
       "description": "20:00 / 20:45 - 05:00 · Kolacja Galowa + Stolik w Klubie + 1 Dom Pérignon (dla 2 gości). Punktualność na kolacji: w razie spóźnienia kuchnia nie gwarantuje dostępności wszystkich dań z menu; prosimy o przybycie o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Kolacja Galowa + Stolik w Klubie + Magnum Dom Pérignon (dla 2 gości)",
+      "title": "Wielka Gala Platinum · Kolacja Galowa + Stolik w Klubie + Magnum Dom Pérignon (dla 2 gości)",
       "description": "20:00 / 20:45 - 05:00 · Kolacja Galowa + Stolik w Klubie + 1 Magnum Dom Pérignon (dla 2 gości). Punktualność na kolacji: w razie spóźnienia kuchnia nie gwarantuje dostępności wszystkich dań z menu; prosimy o przybycie o 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
+      "title": "Stolik VIP w Klubie Basic · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 gości) · 100% à la carte (400 €+). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
+      "title": "Stolik VIP w Klubie Premium · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 gości) · 100% à la carte (400 €+). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
+      "title": "Stolik VIP w Klubie Classic · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 gości) · 100% à la carte (400 €+). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
+      "title": "Stolik VIP w Klubie Deluxe · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 gości) · 100% à la carte (400 €+). Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
+      "title": "Scena VIP · Rezerwowany stolik VIP w klubie (maks. 4 gości · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 gości) · 100% à la carte. Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
+      "title": "Scena VIP · Rezerwowany stolik VIP w klubie (maks. 8 gości · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 gości) · 100% à la carte. Rezerwacja jest potwierdzana wyłącznie po pełnej opłacie przez bezpieczny checkout online na nightlifemilan.com (+20% Usługa Concierge i Transaction Fees, w tym Klarna, Scalapay, Affirm i Clearpay) lub przez bezpieczny link do płatności kartą od WhatsApp Concierge +39 351 912 7047."
     }
   },
   "ro": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Intrare Party după Miezul Nopții (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
+      "title": "Intrare Club · Intrare Party după Miezul Nopții (00:30) (1 băutură)",
+      "description": "00:30 - 05:00 · 1 băutură · 25+ · Via Daniele Manin 21 (Milano). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Șampanie la Miezul Nopții & Club (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
+      "title": "Pachet Toast Miezul Nopții · Șampanie la Miezul Nopții & Club (23:30) (Cupă de șampanie + 1 băutură)",
+      "description": "23:30 - 05:00 · Cupă de șampanie + 1 băutură · 25+ · The Plein Hotel (Milano). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Cină Servită la Restaurant (20:00 / 20:45)",
+      "title": "Cină Festivă Servită · Cină Servită la Restaurant (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Punctualitate la cină: în caz de întârziere, bucătăria nu poate garanta disponibilitatea tuturor preparatelor din meniu; vă rugăm să sosiți la ora 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Cină Festivă + Masă Club + Moët & Chandon (pentru 2 oaspeți)",
+      "title": "Marele Gala Silver · Cină Festivă + Masă Club + Moët & Chandon (pentru 2 oaspeți)",
       "description": "20:00 / 20:45 - 05:00 · Cină Festivă + Masă Club + 1 Moët & Chandon (pentru 2 oaspeți). Punctualitate la cină: în caz de întârziere, bucătăria nu poate garanta disponibilitatea tuturor preparatelor din meniu; vă rugăm să sosiți la ora 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Cină Festivă + Masă Club + Dom Pérignon (pentru 2 oaspeți)",
+      "title": "Marele Gala Gold · Cină Festivă + Masă Club + Dom Pérignon (pentru 2 oaspeți)",
       "description": "20:00 / 20:45 - 05:00 · Cină Festivă + Masă Club + 1 Dom Pérignon (pentru 2 oaspeți). Punctualitate la cină: în caz de întârziere, bucătăria nu poate garanta disponibilitatea tuturor preparatelor din meniu; vă rugăm să sosiți la ora 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Cină Festivă + Masă Club + Magnum Dom Pérignon (pentru 2 oaspeți)",
+      "title": "Marele Gala Platinum · Cină Festivă + Masă Club + Magnum Dom Pérignon (pentru 2 oaspeți)",
       "description": "20:00 / 20:45 - 05:00 · Cină Festivă + Masă Club + 1 Magnum Dom Pérignon (pentru 2 oaspeți). Punctualitate la cină: în caz de întârziere, bucătăria nu poate garanta disponibilitatea tuturor preparatelor din meniu; vă rugăm să sosiți la ora 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
+      "title": "Masă VIP Club Basic · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 oaspeți) · 100% à la carte (400 €+). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
+      "title": "Masă VIP Club Premium · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 oaspeți) · 100% à la carte (400 €+). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
+      "title": "Masă VIP Club Classic · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 oaspeți) · 100% à la carte (400 €+). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
+      "title": "Masă VIP Club Deluxe · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 oaspeți) · 100% à la carte (400 €+). Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
+      "title": "Scenă VIP · Masă VIP Rezervată în Club (max. 4 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 oaspeți) · 100% à la carte. Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
+      "title": "Scenă VIP · Masă VIP Rezervată în Club (max. 8 oaspeți · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 oaspeți) · 100% à la carte. Rezervarea este confirmată exclusiv după plata integrală prin checkout-ul securizat de pe nightlifemilan.com (+20% Serviciu de Concierge & Transaction Fees, inclusiv Klarna, Scalapay, Affirm și Clearpay) sau prin link securizat de plată cu cardul transmis de Concierge WhatsApp +39 351 912 7047."
     }
   },
   "sk": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Vstup na párty po polnoci (od 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Miláno). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
+      "title": "Nočný vstup · Vstup na párty po polnoci (od 00:30) (1 nápoj)",
+      "description": "00:30 - 05:00 · 1 nápoj · 25+ · Via Daniele Manin 21 (Miláno). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Polnočný prípitok a klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Miláno). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
+      "title": "Polnočný prípitok · Polnočný prípitok a klub (od 23:30) (Pohár šampanského + 1 nápoj)",
+      "description": "23:30 - 05:00 · Pohár šampanského + 1 nápoj · 25+ · The Plein Hotel (Miláno). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Servírovaná večera v reštaurácii (20:00 / 20:45)",
+      "title": "Servírovaná galavečera · Servírovaná večera v reštaurácii (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Dochvíľnosť na večeru: pri neskorom príchode kuchyňa nevie zaručiť všetky chody z menu; príďte prosím načas o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galavečera + Klubový stôl + Moët & Chandon (pre 2 hostí)",
+      "title": "Veľká Gala Silver · Galavečera + Klubový stôl + Moët & Chandon (pre 2 hostí)",
       "description": "20:00 / 20:45 - 05:00 · Galavečera + Klubový stôl + 1 Moët & Chandon (pre 2 hostí). Dochvíľnosť na večeru: pri neskorom príchode kuchyňa nevie zaručiť všetky chody z menu; príďte prosím načas o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galavečera + Klubový stôl + Dom Pérignon (pre 2 hostí)",
+      "title": "Veľká Gala Gold · Galavečera + Klubový stôl + Dom Pérignon (pre 2 hostí)",
       "description": "20:00 / 20:45 - 05:00 · Galavečera + Klubový stôl + 1 Dom Pérignon (pre 2 hostí). Dochvíľnosť na večeru: pri neskorom príchode kuchyňa nevie zaručiť všetky chody z menu; príďte prosím načas o 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galavečera + Klubový stôl + Magnum Dom Pérignon (pre 2 hostí)",
+      "title": "Veľká Gala Platinum · Galavečera + Klubový stôl + Magnum Dom Pérignon (pre 2 hostí)",
       "description": "20:00 / 20:45 - 05:00 · Galavečera + Klubový stôl + 1 Magnum Dom Pérignon (pre 2 hostí). Dochvíľnosť na večeru: pri neskorom príchode kuchyňa nevie zaručiť všetky chody z menu; príďte prosím načas o 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
+      "title": "VIP klubový stôl Basic · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
       "description": "00:30 - 05:00 · Basic (max. 4 hostia) · 100% à la carte (400 €+). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
+      "title": "VIP klubový stôl Premium · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
       "description": "00:30 - 05:00 · Premium (max. 4 hostia) · 100% à la carte (400 €+). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
+      "title": "VIP klubový stôl Classic · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
       "description": "00:30 - 05:00 · Classic (max. 8 hostí) · 100% à la carte (400 €+). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
+      "title": "VIP klubový stôl Deluxe · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max. 8 hostí) · 100% à la carte (400 €+). Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
+      "title": "VIP pódium · Rezervovaný VIP stôl v klube (max. 4 hostia · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 4 hostia) · 100% à la carte. Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
+      "title": "VIP pódium · Rezervovaný VIP stôl v klube (max. 8 hostí · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max. 8 hostí) · 100% à la carte. Rezervácia je potvrdená výlučne po plnej úhrade cez zabezpečenú online pokladňu na nightlifemilan.com (+20% Concierge služba a Transaction Fees, vrátane Klarna, Scalapay, Affirm a Clearpay) alebo cez zabezpečený platobný odkaz kartou od WhatsApp Concierge +39 351 912 7047."
     }
   },
   "sl": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Vstop v klub po polnoči (od 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
+      "title": "Nočni vstop · Vstop v klub po polnoči (od 00:30) (1 pijača)",
+      "description": "00:30 - 05:00 · 1 pijača · 25+ · Via Daniele Manin 21 (Milano). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Polnočna zdravica in klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
+      "title": "Polnočna zdravica · Polnočna zdravica in klub (od 23:30) (Kozarec šampanjca + 1 pijača)",
+      "description": "23:30 - 05:00 · Kozarec šampanjca + 1 pijača · 25+ · The Plein Hotel (Milano). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Postrežena večerja v restavraciji (20:00 / 20:45)",
+      "title": "Strežena slavnostna večerja · Postrežena večerja v restavraciji (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Točnost za večerjo: ob poznem prihodu kuhinja ne more zagotoviti vseh jedi z menija; prosimo za točen prihod ob 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gala večerja + Klubska miza + Moët & Chandon (za 2 gosta)",
+      "title": "Velika Gala Silver · Gala večerja + Klubska miza + Moët & Chandon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večerja + Klubska miza + 1 Moët & Chandon (za 2 gosta). Točnost za večerjo: ob poznem prihodu kuhinja ne more zagotoviti vseh jedi z menija; prosimo za točen prihod ob 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gala večerja + Klubska miza + Dom Pérignon (za 2 gosta)",
+      "title": "Velika Gala Gold · Gala večerja + Klubska miza + Dom Pérignon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večerja + Klubska miza + 1 Dom Pérignon (za 2 gosta). Točnost za večerjo: ob poznem prihodu kuhinja ne more zagotoviti vseh jedi z menija; prosimo za točen prihod ob 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gala večerja + Klubska miza + Magnum Dom Pérignon (za 2 gosta)",
+      "title": "Velika Gala Platinum · Gala večerja + Klubska miza + Magnum Dom Pérignon (za 2 gosta)",
       "description": "20:00 / 20:45 - 05:00 · Gala večerja + Klubska miza + 1 Magnum Dom Pérignon (za 2 gosta). Točnost za večerjo: ob poznem prihodu kuhinja ne more zagotoviti vseh jedi z menija; prosimo za točen prihod ob 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
+      "title": "VIP klubska miza Basic · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
       "description": "00:30 - 05:00 · Basic (največ 4 gostje) · 100% à la carte (400 €+). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
+      "title": "VIP klubska miza Premium · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
       "description": "00:30 - 05:00 · Premium (največ 4 gostje) · 100% à la carte (400 €+). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
+      "title": "VIP klubska miza Classic · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
       "description": "00:30 - 05:00 · Classic (največ 8 gostov) · 100% à la carte (400 €+). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
+      "title": "VIP klubska miza Deluxe · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (največ 8 gostov) · 100% à la carte (400 €+). Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
+      "title": "VIP oder · Rezervirana VIP miza v klubu (največ 4 gostje · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (največ 4 gostje) · 100% à la carte. Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
+      "title": "VIP oder · Rezervirana VIP miza v klubu (največ 8 gostov · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (največ 8 gostov) · 100% à la carte. Rezervacija je potrjena izključno po celotnem plačilu prek varne spletne blagajne na nightlifemilan.com (+20% Storitev Concierge in Transaction Fees, vključno s Klarna, Scalapay, Affirm in Clearpay) ali prek varne povezave za plačilo s kartico pri WhatsApp Concierge +39 351 912 7047."
     }
   },
   "sv": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Klubbentré efter midnatt (från 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
+      "title": "Nattklubbsentré · Klubbentré efter midnatt (från 00:30) (1 dryck)",
+      "description": "00:30 - 05:00 · 1 dryck · 25+ · Via Daniele Manin 21 (Milano). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Midnattsskål & Klubb (från 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
+      "title": "Tolvslagsskål · Midnattsskål & Klubb (från 23:30) (Glas champagne + 1 dryck)",
+      "description": "23:30 - 05:00 · Glas champagne + 1 dryck · 25+ · The Plein Hotel (Milano). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Serverad middag i restaurangen (20:00 / 20:45)",
+      "title": "Bordsserverad galamiddag · Serverad middag i restaurangen (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Kom i tid kl. 20:00 / 20:45 till middagen: vid sen ankomst kan köket inte garantera samtliga rätter på menyn."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Galamiddag + Klubbord + Moët & Chandon (för 2 gäster)",
+      "title": "Stora Galan Silver · Galamiddag + Klubbord + Moët & Chandon (för 2 gäster)",
       "description": "20:00 / 20:45 - 05:00 · Galamiddag + Klubbord + 1 Moët & Chandon (för 2 gäster). Kom i tid kl. 20:00 / 20:45 till middagen: vid sen ankomst kan köket inte garantera samtliga rätter på menyn."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Galamiddag + Klubbord + Dom Pérignon (för 2 gäster)",
+      "title": "Stora Galan Gold · Galamiddag + Klubbord + Dom Pérignon (för 2 gäster)",
       "description": "20:00 / 20:45 - 05:00 · Galamiddag + Klubbord + 1 Dom Pérignon (för 2 gäster). Kom i tid kl. 20:00 / 20:45 till middagen: vid sen ankomst kan köket inte garantera samtliga rätter på menyn."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Galamiddag + Klubbord + Magnum Dom Pérignon (för 2 gäster)",
+      "title": "Stora Galan Platinum · Galamiddag + Klubbord + Magnum Dom Pérignon (för 2 gäster)",
       "description": "20:00 / 20:45 - 05:00 · Galamiddag + Klubbord + 1 Magnum Dom Pérignon (för 2 gäster). Kom i tid kl. 20:00 / 20:45 till middagen: vid sen ankomst kan köket inte garantera samtliga rätter på menyn."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
+      "title": "VIP-klubbord Basic · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
       "description": "00:30 - 05:00 · Basic (max 4 gäster) · 100% à la carte (400 €+). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
+      "title": "VIP-klubbord Premium · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
       "description": "00:30 - 05:00 · Premium (max 4 gäster) · 100% à la carte (400 €+). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
+      "title": "VIP-klubbord Classic · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
       "description": "00:30 - 05:00 · Classic (max 8 gäster) · 100% à la carte (400 €+). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
+      "title": "VIP-klubbord Deluxe · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (max 8 gäster) · 100% à la carte (400 €+). Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
+      "title": "VIP-scen · Reserverat VIP-bord i klubben (max 4 gäster · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max 4 gäster) · 100% à la carte. Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
+      "title": "VIP-scen · Reserverat VIP-bord i klubben (max 8 gäster · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (max 8 gäster) · 100% à la carte. Bokningen bekräftas endast efter full betalning via säker onlinekassa på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm och Clearpay) eller via säker kortbetalningslänk från WhatsApp Concierge +39 351 912 7047."
     }
   },
   "no": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Klubbinngang etter midnatt (fra 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
+      "title": "Nattklubbinngang · Klubbinngang etter midnatt (fra 00:30) (1 drikke)",
+      "description": "00:30 - 05:00 · 1 drikke · 25+ · Via Daniele Manin 21 (Milano). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Midnattsskål & Klubb (fra 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
+      "title": "Midnattsskål · Midnattsskål & Klubb (fra 23:30) (Glass champagne + 1 drikke)",
+      "description": "23:30 - 05:00 · Glass champagne + 1 drikke · 25+ · The Plein Hotel (Milano). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Servert middag i restauranten (20:00 / 20:45)",
+      "title": "Bordservert gallamiddag · Servert middag i restauranten (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Møt presis kl. 20:00 / 20:45 til middagen: ved sen ankomst kan kjøkkenet ikke garantere alle retter på menyen."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Gallamiddag + Klubbord + Moët & Chandon (for 2 gjester)",
+      "title": "Store Galla Silver · Gallamiddag + Klubbord + Moët & Chandon (for 2 gjester)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Moët & Chandon (for 2 gjester). Møt presis kl. 20:00 / 20:45 til middagen: ved sen ankomst kan kjøkkenet ikke garantere alle retter på menyen."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Gallamiddag + Klubbord + Dom Pérignon (for 2 gjester)",
+      "title": "Store Galla Gold · Gallamiddag + Klubbord + Dom Pérignon (for 2 gjester)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Dom Pérignon (for 2 gjester). Møt presis kl. 20:00 / 20:45 til middagen: ved sen ankomst kan kjøkkenet ikke garantere alle retter på menyen."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Gallamiddag + Klubbord + Magnum Dom Pérignon (for 2 gjester)",
+      "title": "Store Galla Platinum · Gallamiddag + Klubbord + Magnum Dom Pérignon (for 2 gjester)",
       "description": "20:00 / 20:45 - 05:00 · Gallamiddag + Klubbord + 1 Magnum Dom Pérignon (for 2 gjester). Møt presis kl. 20:00 / 20:45 til middagen: ved sen ankomst kan kjøkkenet ikke garantere alle retter på menyen."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
+      "title": "VIP-klubbord Basic · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks 4 gjester) · 100% à la carte (400 €+). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
+      "title": "VIP-klubbord Premium · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks 4 gjester) · 100% à la carte (400 €+). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
+      "title": "VIP-klubbord Classic · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks 8 gjester) · 100% à la carte (400 €+). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
+      "title": "VIP-klubbord Deluxe · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks 8 gjester) · 100% à la carte (400 €+). Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
+      "title": "VIP-scene · Reservert VIP-bord i klubben (maks 4 gjester · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks 4 gjester) · 100% à la carte. Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
+      "title": "VIP-scene · Reservert VIP-bord i klubben (maks 8 gjester · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks 8 gjester) · 100% à la carte. Bestillingen bekreftes kun ved full betaling i sikker nettkasse på nightlifemilan.com (+20% Conciergeservice & Transaction Fees, inkl. Klarna, Scalapay, Affirm og Clearpay) eller via sikker kortbetalingslenke fra WhatsApp Concierge +39 351 912 7047."
     }
   },
   "is": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Aðgangur í klúbb eftir miðnætti (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Mílanó). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
+      "title": "Næturaðgangur · Aðgangur í klúbb eftir miðnætti (00:30) (1 drykkur)",
+      "description": "00:30 - 05:00 · 1 drykkur · 25+ · Via Daniele Manin 21 (Mílanó). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Miðnætursskál & Klúbbur (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Mílanó). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
+      "title": "Miðnæturskál · Miðnætursskál & Klúbbur (23:30) (Kampavínsglas + 1 drykkur)",
+      "description": "23:30 - 05:00 · Kampavínsglas + 1 drykkur · 25+ · The Plein Hotel (Mílanó). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Kvöldverður á veitingastað (20:00 / 20:45)",
+      "title": "Borðþjónaður hátíðarkvöldverður · Kvöldverður á veitingastað (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Stundvísi í kvöldverð: ef komið er of seint getur eldhúsið ekki tryggt alla rétti á matseðli; vinsamlegast mætið kl. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Hátíðarkvöldverður + Klúbbborð + Moët & Chandon (fyrir 2 gesti)",
+      "title": "Stóra Gala Silver · Hátíðarkvöldverður + Klúbbborð + Moët & Chandon (fyrir 2 gesti)",
       "description": "20:00 / 20:45 - 05:00 · Hátíðarkvöldverður + Klúbbborð + 1 Moët & Chandon (fyrir 2 gesti). Stundvísi í kvöldverð: ef komið er of seint getur eldhúsið ekki tryggt alla rétti á matseðli; vinsamlegast mætið kl. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Hátíðarkvöldverður + Klúbbborð + Dom Pérignon (fyrir 2 gesti)",
+      "title": "Stóra Gala Gold · Hátíðarkvöldverður + Klúbbborð + Dom Pérignon (fyrir 2 gesti)",
       "description": "20:00 / 20:45 - 05:00 · Hátíðarkvöldverður + Klúbbborð + 1 Dom Pérignon (fyrir 2 gesti). Stundvísi í kvöldverð: ef komið er of seint getur eldhúsið ekki tryggt alla rétti á matseðli; vinsamlegast mætið kl. 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Hátíðarkvöldverður + Klúbbborð + Magnum Dom Pérignon (fyrir 2 gesti)",
+      "title": "Stóra Gala Platinum · Hátíðarkvöldverður + Klúbbborð + Magnum Dom Pérignon (fyrir 2 gesti)",
       "description": "20:00 / 20:45 - 05:00 · Hátíðarkvöldverður + Klúbbborð + 1 Magnum Dom Pérignon (fyrir 2 gesti). Stundvísi í kvöldverð: ef komið er of seint getur eldhúsið ekki tryggt alla rétti á matseðli; vinsamlegast mætið kl. 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
+      "title": "VIP-klúbbborð Basic · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
       "description": "00:30 - 05:00 · Basic (hám. 4 gestir) · 100% à la carte (400 €+). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
+      "title": "VIP-klúbbborð Premium · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
       "description": "00:30 - 05:00 · Premium (hám. 4 gestir) · 100% à la carte (400 €+). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
+      "title": "VIP-klúbbborð Classic · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
       "description": "00:30 - 05:00 · Classic (hám. 8 gestir) · 100% à la carte (400 €+). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
+      "title": "VIP-klúbbborð Deluxe · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (hám. 8 gestir) · 100% à la carte (400 €+). Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
+      "title": "VIP-svið · Frátekið VIP-borð í klúbbnum (hám. 4 gestir · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (hám. 4 gestir) · 100% à la carte. Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
+      "title": "VIP-svið · Frátekið VIP-borð í klúbbnum (hám. 8 gestir · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (hám. 8 gestir) · 100% à la carte. Bókun er eingöngu staðfest eftir fulla greiðslu í öruggri netgreiðslu á nightlifemilan.com (+20% Concierge-þjónusta og Transaction Fees, þ.m.t. Klarna, Scalapay, Affirm og Clearpay) eða með öruggum kortagreiðsluhlekk frá WhatsApp Concierge +39 351 912 7047."
     }
   },
   "uk": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Вхід на вечірку після 00:30 (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Мілан). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
+      "title": "Нічний вхід · Вхід на вечірку після 00:30 (1 напій)",
+      "description": "00:30 - 05:00 · 1 напій · 25+ · Via Daniele Manin 21 (Мілан). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Опівнічний тост і клуб (з 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Мілан). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
+      "title": "Опівнічний тост · Опівнічний тост і клуб (з 23:30) (Келих шампанського + 1 напій)",
+      "description": "23:30 - 05:00 · Келих шампанського + 1 напій · 25+ · The Plein Hotel (Мілан). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Вечеря в ресторані (20:00 / 20:45)",
+      "title": "Сервірована гала-вечеря · Вечеря в ресторані (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Пунктуальність на вечерю: у разі запізнення кухня не може гарантувати наявність усіх страв меню; просимо прибувати о 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Гала-вечеря + Клубний стіл + Moët & Chandon (на 2 гостей)",
+      "title": "Гранд-Гала Silver · Гала-вечеря + Клубний стіл + Moët & Chandon (на 2 гостей)",
       "description": "20:00 / 20:45 - 05:00 · Гала-вечеря + Клубний стіл + 1 Moët & Chandon (на 2 гостей). Пунктуальність на вечерю: у разі запізнення кухня не може гарантувати наявність усіх страв меню; просимо прибувати о 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Гала-вечеря + Клубний стіл + Dom Pérignon (на 2 гостей)",
+      "title": "Гранд-Гала Gold · Гала-вечеря + Клубний стіл + Dom Pérignon (на 2 гостей)",
       "description": "20:00 / 20:45 - 05:00 · Гала-вечеря + Клубний стіл + 1 Dom Pérignon (на 2 гостей). Пунктуальність на вечерю: у разі запізнення кухня не може гарантувати наявність усіх страв меню; просимо прибувати о 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Гала-вечеря + Клубний стіл + Magnum Dom Pérignon (на 2 гостей)",
+      "title": "Гранд-Гала Platinum · Гала-вечеря + Клубний стіл + Magnum Dom Pérignon (на 2 гостей)",
       "description": "20:00 / 20:45 - 05:00 · Гала-вечеря + Клубний стіл + 1 Magnum Dom Pérignon (на 2 гостей). Пунктуальність на вечерю: у разі запізнення кухня не може гарантувати наявність усіх страв меню; просимо прибувати о 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
+      "title": "VIP-стіл у клубі Basic · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · Basic (до 4 гостей) · 100% à la carte (400 €+). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
+      "title": "VIP-стіл у клубі Premium · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · Premium (до 4 гостей) · 100% à la carte (400 €+). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
+      "title": "VIP-стіл у клубі Classic · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · Classic (до 8 гостей) · 100% à la carte (400 €+). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
+      "title": "VIP-стіл у клубі Deluxe · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (до 8 гостей) · 100% à la carte (400 €+). Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
+      "title": "VIP-сцена · Резерв VIP-столу в клубі (до 4 гостей · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 4 гостей) · 100% à la carte. Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
+      "title": "VIP-сцена · Резерв VIP-столу в клубі (до 8 гостей · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (до 8 гостей) · 100% à la carte. Бронювання підтверджується виключно після повної оплати через захищений онлайн-чекаут на nightlifemilan.com (+20% Консьєрж-сервіс та Transaction Fees, включно з Klarna, Scalapay, Affirm і Clearpay) або за захищеним посиланням для оплати карткою від WhatsApp Concierge +39 351 912 7047."
     }
   },
   "sq": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Hyrje në Klub pas Mesnate (00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
+      "title": "Hyrje Nate · Hyrje në Klub pas Mesnate (00:30) (1 pije)",
+      "description": "00:30 - 05:00 · 1 pije · 25+ · Via Daniele Manin 21 (Milano). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Dolli e Mesnatës & Klub (23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
+      "title": "Dolli e Mesnatës · Dolli e Mesnatës & Klub (23:30) (Gotë shampanje + 1 pije)",
+      "description": "23:30 - 05:00 · Gotë shampanje + 1 pije · 25+ · The Plein Hotel (Milano). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Darkë e Shërbyer në Restorant (20:00 / 20:45)",
+      "title": "Darkë Gala e Shërbyer · Darkë e Shërbyer në Restorant (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Përpikmëria për darkën: në rast vonese kuzhina nuk mund të garantojë të gjitha pjatat e menusë; ju lutemi paraqituni në orën 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
@@ -9031,41 +9031,41 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
       "description": "20:00 / 20:45 - 05:00 · Darkë Gala + Tavolinë Klubi + 1 Magnum Dom Pérignon (për 2 të ftuar). Përpikmëria për darkën: në rast vonese kuzhina nuk mund të garantojë të gjitha pjatat e menusë; ju lutemi paraqituni në orën 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
+      "title": "Tavolinë VIP Klubi Basic · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 të ftuar) · 100% à la carte (400 €+). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
+      "title": "Tavolinë VIP Klubi Premium · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 të ftuar) · 100% à la carte (400 €+). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
+      "title": "Tavolinë VIP Klubi Classic · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 të ftuar) · 100% à la carte (400 €+). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
+      "title": "Tavolinë VIP Klubi Deluxe · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 të ftuar) · 100% à la carte (400 €+). Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
+      "title": "Skena VIP · Tavolinë VIP e Rezervuar në Klub (maks. 4 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 të ftuar) · 100% à la carte. Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
+      "title": "Skena VIP · Tavolinë VIP e Rezervuar në Klub (maks. 8 të ftuar · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 të ftuar) · 100% à la carte. Rezervimi konfirmohet vetëm pas pagesës së plotë përmes arkës së sigurt online në nightlifemilan.com (+20% Shërbimi Concierge & Transaction Fees, përfshirë Klarna, Scalapay, Affirm dhe Clearpay) ose me link të sigurt pagese me kartë nga WhatsApp Concierge +39 351 912 7047."
     }
   },
   "sr": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Ulaz u klub posle ponoći (od 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
+      "title": "Noćni ulaz · Ulaz u klub posle ponoći (od 00:30) (1 piće)",
+      "description": "00:30 - 05:00 · 1 piće · 25+ · Via Daniele Manin 21 (Milano). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Ponoćna zdravica i klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
+      "title": "Ponoćna zdravica · Ponoćna zdravica i klub (od 23:30) (Čaša šampanjca + 1 piće)",
+      "description": "23:30 - 05:00 · Čaša šampanjca + 1 piće · 25+ · The Plein Hotel (Milano). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Svečana večera u restoranu (20:00 / 20:45)",
+      "title": "Poslužena svečana večera · Svečana večera u restoranu (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Tačnost za večeru: u slučaju kašnjenja kuhinja ne može garantovati sva jela sa menija; molimo dođite tačno u 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
@@ -9081,41 +9081,41 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
       "description": "20:00 / 20:45 - 05:00 · Gala večera + Klub sto + 1 Magnum Dom Pérignon (za 2 gosta). Tačnost za večeru: u slučaju kašnjenja kuhinja ne može garantovati sva jela sa menija; molimo dođite tačno u 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski sto Basic · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski sto Premium · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski sto Classic · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski sto Deluxe · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP bina · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 gosta) · 100% à la carte. Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP bina · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 gostiju) · 100% à la carte. Rezervacija se potvrđuje isključivo nakon celokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za plaćanje karticom preko WhatsApp Concierge tima +39 351 912 7047."
     }
   },
   "bs": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Ulaz u klub poslije ponoći (od 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Milano). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
+      "title": "Noćni ulaz · Ulaz u klub poslije ponoći (od 00:30) (1 piće)",
+      "description": "00:30 - 05:00 · 1 piće · 25+ · Via Daniele Manin 21 (Milano). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Ponoćna zdravica i klub (od 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Milano). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
+      "title": "Ponoćna zdravica · Ponoćna zdravica i klub (od 23:30) (Čaša šampanjca + 1 piće)",
+      "description": "23:30 - 05:00 · Čaša šampanjca + 1 piće · 25+ · The Plein Hotel (Milano). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Svečana večera u restoranu (20:00 / 20:45)",
+      "title": "Poslužena svečana večera · Svečana večera u restoranu (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Tačnost za večeru: u slučaju kašnjenja kuhinja ne može garantovati sva jela sa jelovnika; molimo dođite tačno u 20:00 / 20:45."
     },
     "philipps-nye-grand-gala-silver-1000": {
@@ -9131,77 +9131,77 @@ const PHILIPPS_SKUS_35: Readonly<Record<LocaleCode, Readonly<Record<string, { ti
       "description": "20:00 / 20:45 - 05:00 · Gala večera + Klub sto + 1 Magnum Dom Pérignon (za 2 gosta). Tačnost za večeru: u slučaju kašnjenja kuhinja ne može garantovati sva jela sa jelovnika; molimo dođite tačno u 20:00 / 20:45."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski sto Basic · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Basic (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP klupski sto Premium · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · Premium (maks. 4 gosta) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski sto Classic · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Classic (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP klupski sto Deluxe · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (maks. 8 gostiju) · 100% à la carte (400 €+). Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
+      "title": "VIP bina · Rezervisan VIP sto u klubu (maks. 4 gosta · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 4 gosta) · 100% à la carte. Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
+      "title": "VIP bina · Rezervisan VIP sto u klubu (maks. 8 gostiju · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (maks. 8 gostiju) · 100% à la carte. Rezervacija se potvrđuje isključivo nakon cjelokupne uplate putem sigurne online naplate na nightlifemilan.com (+20% Concierge usluga i Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili putem sigurnog linka za kartično plaćanje preko WhatsApp Concierge tima +39 351 912 7047."
     }
   },
   "mk": {
     "philipps-nye-new-year-70": {
-      "title": "New Year Formula · Влез во клуб по полноќ (од 00:30) (1 Drink)",
-      "description": "00:30 - 05:00 · 1 drink · 25+ · Via Daniele Manin 21 (Милано). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
+      "title": "Ноќен влез · Влез во клуб по полноќ (од 00:30) (1 пијалак)",
+      "description": "00:30 - 05:00 · 1 пијалак · 25+ · Via Daniele Manin 21 (Милано). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-brindisi-100": {
-      "title": "Brindisi Formula · Полноќна наздравица и клуб (од 23:30) (Champagne flûte + 1 Drink)",
-      "description": "23:30 - 05:00 · Champagne flûte + 1 drink · 25+ · The Plein Hotel (Милано). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
+      "title": "Полноќна наздравица · Полноќна наздравица и клуб (од 23:30) (Чаша шампањ + 1 пијалак)",
+      "description": "23:30 - 05:00 · Чаша шампањ + 1 пијалак · 25+ · The Plein Hotel (Милано). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-dinner-placee-350": {
-      "title": "Dinner Placée Formula · Свечена вечера во ресторан (20:00 / 20:45)",
+      "title": "Свечена сервирана вечера · Свечена вечера во ресторан (20:00 / 20:45)",
       "description": "20:00 Welcome Flûte Dom Pérignon Vintage 2018 · 20:45 Gala Menu (Chefs Eduardo Moles & Alberto Perelli) · 21:30 The Philipp's Show. Точност за вечерата: во случај на доцнење кујната не може да ги гарантира сите јадења од менито; ве молиме пристигнете во 20:00 / 20:45 часот."
     },
     "philipps-nye-grand-gala-silver-1000": {
-      "title": "Gran Gala Silver · Гала вечера + Клуб маса + Moët & Chandon (за 2 гости)",
+      "title": "Гран Гала Silver · Гала вечера + Клуб маса + Moët & Chandon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечера + Клуб маса + 1 Moët & Chandon (за 2 гости). Точност за вечерата: во случај на доцнење кујната не може да ги гарантира сите јадења од менито; ве молиме пристигнете во 20:00 / 20:45 часот."
     },
     "philipps-nye-grand-gala-gold-1500": {
-      "title": "Gran Gala Gold · Гала вечера + Клуб маса + Dom Pérignon (за 2 гости)",
+      "title": "Гран Гала Gold · Гала вечера + Клуб маса + Dom Pérignon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечера + Клуб маса + 1 Dom Pérignon (за 2 гости). Точност за вечерата: во случај на доцнење кујната не може да ги гарантира сите јадења од менито; ве молиме пристигнете во 20:00 / 20:45 часот."
     },
     "philipps-nye-grand-gala-platinum-2500": {
-      "title": "Gran Gala Platinum · Гала вечера + Клуб маса + Magnum Dom Pérignon (за 2 гости)",
+      "title": "Гран Гала Platinum · Гала вечера + Клуб маса + Magnum Dom Pérignon (за 2 гости)",
       "description": "20:00 / 20:45 - 05:00 · Гала вечера + Клуб маса + 1 Magnum Dom Pérignon (за 2 гости). Точност за вечерата: во случај на доцнење кујната не може да ги гарантира сите јадења од менито; ве молиме пристигнете во 20:00 / 20:45 часот."
     },
     "philipps-nye-table-basic-4p-1000": {
-      "title": "Basic Table · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
+      "title": "ВИП клупска маса Basic · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
       "description": "00:30 - 05:00 · Basic (макс. 4 гости) · 100% à la carte (400 €+). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-premium-4p-1500": {
-      "title": "Premium Table · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
+      "title": "ВИП клупска маса Premium · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
       "description": "00:30 - 05:00 · Premium (макс. 4 гости) · 100% à la carte (400 €+). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-classic-8p-2000": {
-      "title": "Classic Table · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
+      "title": "ВИП клупска маса Classic · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
       "description": "00:30 - 05:00 · Classic (макс. 8 гости) · 100% à la carte (400 €+). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-deluxe-8p-3000": {
-      "title": "Deluxe Table · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
+      "title": "ВИП клупска маса Deluxe · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
       "description": "00:30 - 05:00 · Deluxe (макс. 8 гости) · 100% à la carte (400 €+). Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-4p-5000": {
-      "title": "VIP Stage · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
+      "title": "ВИП бина · Резервирана VIP маса во клуб (макс. 4 гости · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (макс. 4 гости) · 100% à la carte. Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     },
     "philipps-nye-table-vip-stage-8p-10000": {
-      "title": "VIP Stage · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
+      "title": "ВИП бина · Резервирана VIP маса во клуб (макс. 8 гости · 00:30)",
       "description": "00:30 - 05:00 · VIP Stage DJ Console (макс. 8 гости) · 100% à la carte. Резервацијата се потврдува исклучиво по целосна уплата преку безбедната онлајн наплата на nightlifemilan.com (+20% Консиерж услуга и Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или преку безбеден линк за плаќање со картичка од WhatsApp Concierge +39 351 912 7047."
     }
   }

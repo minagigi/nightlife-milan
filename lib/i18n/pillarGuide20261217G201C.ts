@@ -2,1807 +2,2038 @@ import type { OpusLocaleC, OpusWaveGuideLexicon } from './opus3WavesTypes2026121
 
 export const GSC_GUIDE_G201_SUPERPARTES_LEX_C: Record<OpusLocaleC, OpusWaveGuideLexicon> = {
   "mt": {
-    "title": "Concierge Privat Indipendenti Super Partes Milan NYE 2027",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes f'Milan (L-Ewwel tas-Sena 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Prenotazzjoni bil-kard (20%) fuq nightlifemilan.com.",
-    "primaryAnc": "uffiċċju indipendenti Super Partes Private Concierge f'Milan iffukat fuq il-klijent",
-    "h2_s1": "Concierge Privat Indipendenti Super Partes Milan NYE 2027: Prezzijiet Uffiċjali, Postijiet Reali u Prenotazzjoni Diretta bil-Kard",
-    "h3_s1_intro": "Għaliex klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb jibbukkjaw Super Partes Private Concierge Milano (Luis) qabel ma jimtlew il-postijiet f'Diċembru",
-    "lead_pre": "L-ippjanar ta' Concierge Privat Indipendenti Super Partes Milan NYE 2027 b'mejda assenjata, prezzijiet verifikati u dħul bla xkiel jibda fuq il-",
-    "lead_post": "fejn Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) u Voya 20F, Philipp's, Just Me, Pineta & Carlsberg jiġu konfermati esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Tariffa trasparenti uniformi (20%) madwar Milan kollu): klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb -> Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Mejda VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Kull ordni toħroġ mill-ewwel kodiċi QR personali u tqassim tal-mejda mill-concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Tariffa trasparenti uniformi (20%) madwar Milan kollu): Għażla imparzjali ta' 3 postijiet imfassla għalik u mappa tal-imwejjed -> Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Mejda VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa. Min iqabbel Concierge Privat Indipendenti Super Partes Milan NYE 2027 jiffoka biss fuq postijiet verament miftuħa: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Mejda VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Kull total online jinkludi b'mod trasparenti s-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%).",
-    "h3_s1_t1": "Tabella Uffiċjali tal-Prezzijiet u Pakketti: Concierge Super Partes",
-    "thT1Formula": "Pakkett Konfermat 31/12 u Ħinijiet",
+    "title": "Concierge Indipendenti Super Partes L-Ewwel tas-Sena 2027 Milan",
+    "disp": "Concierge Indipendenti",
+    "exc": "Concierge Indipendenti Super Partes L-Ewwel tas-Sena 2027 Milan: paragun reali, menus, etajiet fis-sala, metro ta’ billejl u prenotazzjoni bil-karta (20%) fuq nightlifemilan.com.",
+    "primaryAnc": "prenotazzjoni uffiċjali Concierge Indipendenti fuq nightlifemilan.com",
+    "h2_s1": "Concierge Indipendenti Super Partes L-Ewwel tas-Sena 2027 Milan: Paragun Reali, Postijiet Ħielsa u Tabella Uffiċjali tal-Prezzijiet",
+    "h3_s1_intro": "Kif tagħżel sewwa għal Concierge Indipendenti super partes (40+ Milan) mingħajr stennija fil-kesħa",
+    "lead_pre": "L-ippjanar tal-lejl tal-31 ta’ Diċembru madwar Concierge Indipendenti super partes (40+ Milan) jibda b’informazzjoni verifikata dwar il-kċina, l-akustika u n-nies fis-sala permezz ta’",
+    "lead_post": "fejn jinġabru f’ħin reali Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) flimkien ma’ alternattivi magħżula bħal Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Fil-qafas ta’ Concierge Indipendenti, is-swali Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) jgħaqqdu ċ-ċena gala u l-festa ta’ nofsillejl taħt saqaf wieħed imsaħħan. Kull post jiġi kkonfermat esklussivament bi ħlas sigur bil-karta fuq nightlifemilan.com jew permezz ta’ link uffiċjali fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay jew 3 pagamenti mingħajr imgħax permezz ta’ Klarna u Scalapay sa 2.500 EUR) bil-ħruġ immedjat ta’ kodiċi QR personali.",
+    "deep_p2": "Aġġornament f’Milan fis-17 ta’ Diċembru 2026: għal lejlet l-Ewwel tas-Sena kemm TOM. The Ordinary Market kif ukoll Radio Rooftop huma mibjugħa kollha għalkollox, filwaqt li l-ispazju tas-sajf Aria Club f’San Siro jibqa’ magħluq matul ix-xitwa kollha sar-rebbiegħa. Min qed ifittex Concierge Indipendenti super partes (40+ Milan) isib postijiet konfermati fi swali msaħħna f’Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) bi tranżizzjoni diretta miċ-ċena għaż-żfin.",
+    "h3_s1_t1": "Tabella Uffiċjali tal-Pakketti u Prezzijiet għall-31 ta’ Diċembru (Concierge Indipendenti)",
+    "thT1Formula": "Pakkett Konfermat u Ħinijiet",
+    "h3_s1_t2": "Kif taqra t-tabella u tibbukkja direttament fil-Kaxxa Uffiċjali hawn taħt",
+    "deep_p3": "L-unika tabella ta’ paragun hawn fuq tiġbor għal Concierge Indipendenti l-indirizzi, il-ħinijiet, il-prezzijiet uffiċjali f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u t-total finali bil-karta li jinkludi b’mod ċar is-Servizz ta’ Concierge u Transaction Fees (20%; 15% biss fuq il-pakkett Alpin ta’ ħamest ijiem f’Aprica). Billi tagħfas Ibbukkja Online fuq ir-ringiela magħżula tinżel direttament fil-Kaxxa Uffiċjali hawn taħt mingħajr spejjeż moħbija fil-bieb.",
+    "h2_s2": "Kif Tiżvolġi s-Serata: Kċina, Spettaklu Ħaj u Mużika sal-05:00",
+    "h3_s2_1": "Kċina interna stabbli, allerġiji tal-ikel u servizz tal-inbid mal-mejda",
+    "s2_p1": "Meta tevalwa Concierge Indipendenti super partes (40+ Milan), kċina interna stabbli f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u Voya Rooftop Milano (85 m, CityLife) tiżgura ritmu komdu bejn l-antipasti, l-ewwel platti sħan Taljani, il-platt prinċipali u d-deżerta artiġjanali qabel il-23:45. Kull bżonn alimentari — menu veġetarjan, platti mingħajr glutina għal min ibati bis-celiac, mingħajr lattosju jew allerġiji għall-frott tal-baħar — biżżejjed jitniżżel fin-noti tal-ordni sad-29 ta’ Diċembru. Mill-lat gastronomiku u akustiku, il-postijiet magħżula għal Concierge Indipendenti bħal Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u Voya Rooftop Milano (85 m, CityLife) jgħaqqdu t-tradizzjoni festiva Milaniża — panettone artiġjanali servut mal-mejda, għads sħun ta’ xorti tajba wara s-siegħa ta’ billejl u tazzi Franciacorta jew xampanja — ma’ livell ta’ ħoss bilanċjat waqt iċ-ċena biex tkunu tistgħu titkellmu bil-kumdità qabel tiftaħ il-pista.",
+    "h3_s2_2": "Mill-mużika ħajja waqt iċ-ċena għax-xarba ta’ nofsillejl taħt l-istess saqaf sħun",
+    "s2_p2": "It-tieni vantaġġ ewlieni f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) għal Concierge Indipendenti huwa li tqatta’ l-lejl kollu taħt l-istess saqaf imsaħħan. Filwaqt li min jibbukkja restorant komuni mingħajr sala taż-żfin isib ruħu fit-23:40 fiċ-ċpar kiesaħ ifittex taxi, hawnhekk l-ispettaklu ħaj jibni l-atmosfera bejn il-platti, iwassal għall-għadd ta’ nofsillejl f’00:00 bit-tazza f’idejk u jkompli bid-DJ sal-05:00 ta’ filgħodu mingħajr kju ieħor għall-kowtijiet.",
+    "h3_s2_3": "Ħames pariri prattiċi għal ċena komda u l-qabża fis-sena l-ġdida",
+    "s2_bullets": [
+      "Wasal għaċ-ċena gala bejn is-19:45 u t-20:30 f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) biex tħalli l-kowtijiet bil-kwiet u tirċievi l-ewwel platt sħun.",
+      "Niżżel allerġiji tal-ikel, menu veġetarjan jew l-isem komuni tal-grupp fin-noti tal-ħlas jew fuq WhatsApp +39 351 912 7047.",
+      "B’biljett tax-xarba tat-23:15 jew dħul tal-klabb tat-23:30 f’Voya Rooftop Milano (85 m, CityLife) jew Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), idħol mill-inqas għoxrin minuta qabel nofsillejl.",
+      "Żomm il-kodiċi QR personali lest fuq il-mowbajl flimkien ma’ passaport jew karta tal-identità fiżika oriġinali.",
+      "Jekk il-ħbieb iħallsu b’karti separati iżda jridu joqogħdu fl-istess mejda taċ-ċena, iktbu l-istess isem tal-grupp fin-noti."
+    ],
+    "h2_s3": "Età Reali tal-Pubbliku, Pjanta tas-Sala u Differenza bejn Ċena u Privé VIP",
+    "h3_s3_1": "Min jattendi verament f’kull sala: faxex ta’ età u atmosfera",
+    "s3_p1": "Żball komuni fl-Ewwel tas-Sena huwa li tibbukkja biss minn poster mingħajr ma tkun taf l-età tal-imwejjed ta’ ħdejk. Għal Concierge Indipendenti super partes (40+ Milan) il-profil tal-età (18-29 / 28-48 / 0-12) madwar Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) jinżamm b’mod ċar fil-bieb: Pineta fi Via Messina 38 jilqa’ biss żgħażagħ bejn 18 u 29 sena, Just Me taħt Torre Branca u Philipp’s f’Porta Nuova jiġbru pubbliku eleganti ta’ 28–48 sena, l-20 sular ta’ Voya Rooftop jilqa’ koppji, mistednin internazzjonali u gruppi universitarji, filwaqt li Carlsberg ØL huwa ideali għall-familji bit-tfal.",
+    "h3_s3_2": "Kif jaħdmu l-imwejjed VIP wara nofsillejl u l-100% kreditu fi fliexken",
+    "s3_p2": "Il-gruppi li jixtiequ spazju privat sa sbiħ il-jum f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) jew Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) jagħżlu pakkett imħallat ta’ ċena flimkien ma’ privé jew mejda VIP separata mit-23:30. Filwaqt li parti mill-imwejjed taċ-ċena biss tiġi rranġata madwar it-23:45 għall-pista ċentrali, mejda VIP riżervata tibqa’ tagħkom sal-05:00 u tibdel 100% tan-nefqa minima fi fliexken tax-xampanja u spirti mil-lista uffiċjali b’wejter dedikat u dħul prijoritarju.",
+    "h3_s3_3": "L-għażla taż-żona t-tajba tal-mejda fuq il-pjanta tas-sala",
+    "s3_bullets": [
+      "Mejda taċ-ċena gala servuta: ideali għal koppji u gruppi żgħar iffukati fuq ikel tajjeb 20:00–23:45 u żfin ħieles wara.",
+      "Pakkett imħallat ċena + mejda VIP il-lejl kollu: iżomm is-sufani privati tagħkom mill-antipasti sal-ħamsa ta’ filgħodu.",
+      "Privé ħdejn iż-żfin jew gallarija panoramika: bilanċ tajjeb bejn l-enerġija tal-mużika, kumdità u servizz tal-fliexken.",
+      "Super Privé ħdejn il-palk jew id-DJ: veduta ogħla, privatezza mill-folla u l-ogħla prijorità fis-servizz.",
+      "Post individwali Single Pass f’mejda kondiviża: maħsub għal vjaġġaturi waħedhom, koppji jew tliet ħbieb fl-istess faxxa ta’ età."
+    ],
+    "h2_s4": "Kif Tagħżel Skont il-Grupp Tiegħek u Dati Oħra tal-Festi f’Milan",
+    "h3_s4_1": "Koppji, gruppi ta’ ħbieb imħallta, vjaġġaturi waħedhom jew familji bit-tfal",
+    "s4_p1": "Kull grupp jgħix Concierge Indipendenti super partes (40+ Milan) bi prijoritajiet differenti. Koppja li tapprezza konverżazzjoni kwieta waqt l-ikel tippreferi l-veduta panoramika jew is-swali storiċi ta’ Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); grupp ta’ tmienja sa tnax-il ħabib b’gosti mużikali differenti jieħu gost bi spazji wesgħin jew żewġ swali separati bħal Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) u Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), filwaqt li vjaġġaturi waħedhom jevitaw l-ispiża ta’ mejda sħiħa permezz ta’ postijiet individwali skont l-età.",
+    "h3_s4_2": "Mhux biss il-31 ta’ Diċembru: il-Milied 25/12, l-Ewwel tas-Sena Ortodoss 13/01 u serati tax-xitwa",
+    "s4_p2": "Jekk tqatta’ diversi ġranet tal-festi f’Milan madwar Concierge Indipendenti u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), il-programm konfermat ikopri l-ġimgħa kollha: il-Ħamis 25 ta’ Diċembru 2026 l-20 sular ta’ Voya Rooftop iservi l-menu uffiċjali tal-Milied f’għoli ta’ 85 metru fuq CityLife, Just Me jiftaħ sebat iljieli fil-ġimgħa taħt Torre Branca, u l-Erbgħa 13 ta’ Jannar 2027 jospita l-Ewwel tas-Sena Ortodoss uffiċjali.",
+    "h3_s4_3": "Gwida qasira biex tiddeċiedi f’żewġ minuti",
+    "s4_bullets": [
+      "Trid veduta ta’ 360 grad fl-20 sular (85 metru) u ċena tal-ħut ta’ sitt platti: agħżel Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Qed tfittex spettaklu ħaj waqt iċ-ċena u klabb ewlieni sa filgħodu: qabbel Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u Voya Rooftop Milano (85 m, CityLife).",
+      "Il-grupp kollu għandu bejn 18 u 29 sena u tridu nbid bla limitu waqt iċ-ċena flimkien ma’ żewġ swali: ibbukkja Pineta fi Via Messina 38.",
+      "Tivvjaġġa bi tfal taħt it-12-il sena u trid ċena komda bilqiegħda fiċ-ċentru: agħżel Carlsberg ØL f’Porta Nuova jew il-menu tat-tfal ta’ Voya.",
+      "Għadek indeciz bejn żewġ swali: ibgħat l-għadd ta’ persuni u l-età medja fuq WhatsApp +39 351 912 7047."
+    ],
+    "h2_s5": "Ilbies għall-Irġiel u n-Nisa, Dokument Fiżiku Oriġinali u Postijiet Mibjugħa Kollha",
+    "h3_s5_1": "X’għandek tilbes (u x’għandek tevita) għal dħul bla xkiel fl-Ewwel tas-Sena",
+    "s5_p1": "Fil-lejl tal-31 ta’ Diċembru l-ilbies pulit u eleganti fid-dħul ta’ Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) jipproteġi l-atmosfera tal-festa għal kull mistieden. Għall-irġiel l-għażla sigura hija libsa skura jew ġakketta pulita bi qmis u żarbun eleganti nadif; ilbies sportiv, flokkijiet bil-barnuża, brieret, basktijiet sportivi u żraben tal-ġiri ma jitħallewx jidħlu. Għan-nisa jixirqu ilbiesi ta’ filgħaxija, bellus jew ħarir u takkuna komda jew stivali eleganti, b’kamra tal-kowtijiet mgħassa ġewwa.",
+    "h3_s5_2": "Passaport jew karta tal-identità fiżika oriġinali obbligatorja fid-dħul",
+    "s5_p2": "Skont ir-regolamenti Taljani tas-sigurtà pubblika, l-istaff tas-sigurtà f’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) u fis-swali tal-età 18-29 / 28-48 / 0-12 irid jiċċekkja dokument fiżiku oriġinali validu (passaport, karta tal-identità jew liċenzja tas-sewqan). Ritratti tad-dokument fuq il-mowbajl ma jiġux aċċettati.",
+    "s5_bullets": [
+      "Ġorr dejjem passaport, karta tal-identità jew liċenzja tas-sewqan fiżika oriġinali — ritratt fuq il-mowbajl ma jgħaddix.",
+      "Mur fil-korsija tar-riżervazzjonijiet mal-grupp tiegħek bil-kodiċi QR miftuħ b’dawl qawwi fuq l-iskrin.",
+      "Ixrob bil-moderazzjoni qabel tasal: il-liġi Taljana tobbliga lid-direzzjoni tirrifjuta d-dħul lil persuni fis-sakra.",
+      "Ħalli l-kowtijiet tax-xitwa fil-kamra tal-kowtijiet mgħassa ġewwa malli tidħol."
+    ],
+    "h3_s5_3": "Trasparenza sħiħa dwar postijiet mibjugħa kollha jew magħluqa fix-xitwa",
+    "s5_p3": "Biex ma taħlix ħin fuq reklami qodma madwar Concierge Indipendenti, ninfurmawk b’mod miftuħ li għall-31 ta’ Diċembru 2026 kemm TOM. The Ordinary Market kif ukoll Radio Rooftop huma mibjugħa kollha, filwaqt li l-ġnien tas-sajf Aria Club f’San Siro huwa magħluq fix-xitwa kollha. Il-prenotazzjoni ta’ Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) jew tal-alternattivi fil-Kaxxa Uffiċjali ta’ din il-gwida tiggarantixxi dħul konfermat.",
+    "h2_s6": "Metro ta’ Billejl, Taxis, Xufier Privat NCC u Passi tal-Prenotazzjoni bil-Karta",
+    "h3_s6_1": "Kif jaħdem il-ħlas immedjat bil-karta u x’jinkludi t-total",
+    "s6_p1": "Fuq nightlifemilan.com ma nużawx kappari fi flus kontanti fit-triq u lanqas listi tal-karti mingħajr garanzija: postok għal Concierge Indipendenti super partes (40+ Milan) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) jissakkar mill-ewwel online bil-karta tal-ħlas, Apple Pay, Google Pay jew fi 3 pagamenti mingħajr imgħax permezz ta’ Klarna u Scalapay (sa 2.500 EUR). It-total muri qabel il-ħlas jinkludi b’mod trasparenti l-prezz uffiċjali tal-post flimkien mas-Servizz ta’ Concierge u Transaction Fees (20%; 15% biss fuq il-pakkett Alpin ta’ Aprica) mingħajr ħlasijiet żejda fil-bieb.",
+    "s6_steps": [
+      "Agħżel il-post (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) jew alternattiva) u l-pakkett fil-Kaxxa Uffiċjali fuq din il-paġna.",
+      "Daħħal l-għadd eżatt ta’ mistednin u niżżel fin-noti kull allerġija jew l-isem komuni tal-mejda.",
+      "Ikkonferma l-ħlas sigur bil-karta (jew fi 3 pagamenti Klarna / Scalapay) fil-munita preferuta tiegħek.",
+      "Irċievi mill-ewwel il-kodiċi QR personali bl-email flimkien ma’ appoġġ dirett fuq WhatsApp (+39 351 912 7047)."
+    ],
+    "h3_s6_2": "Kif tivvjaġġa f’Milan fil-lejl tal-Ewwel tas-Sena: metro ATM, taxis u vannijiet NCC",
+    "s6_p2": "Bejn it-23:00 u t-03:30 id-domanda għat-taxis fiċ-ċentru ta’ Milan tkun għolja ħafna, għalhekk postijiet ħdejn il-waqfiet tal-metro (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) qrib Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) joffru vantaġġ prattiku kbir. In-netwerk ATM jestendi s-servizz ta’ billejl fuq il-linji M1, M2, M3, M4 (dirett mill-ajruport ta’ Linate sa San Babila) u M5 (CityLife Portello, Cenisio, Monumentale, Domodossola u Garibaldi), bl-appoġġ tax-xarabanks ta’ billejl sal-għodwa tal-1 ta’ Jannar.",
+    "s6_bullets": [
+      "Waqfiet ewlenin tal-metro għal din il-gwida: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — kollha ftit minuti mixi mid-daħla.",
+      "Jekk tibbukkja vann NCC jew xufier privat għar-ritorn bejn it-03:30 u l-05:00, afthem il-ħin u l-kantuniera sa minn waranofsinhar.",
+      "Min jasal bil-karozza privata jsib garaxxijiet miftuħa 24 siegħa f’Porta Nuova, Cadorna/Sempione u CityLife Portello.",
+      "Għal bidliet fl-ismijiet jew għajnuna dwar ir-rotta it-tim tagħna jwieġeb kuljum fuq WhatsApp +39 351 912 7047 u concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabella Prattika: Indirizzi, Waqfiet tal-Metro, Ħinijiet tad-Dħul u Ilbies",
+    "logisticsHeaders": [
+      "Post",
+      "Indirizz u Waqfa tal-Metro",
+      "Wasla Rakkomandata",
+      "Ilbies Mitlub"
+    ],
+    "s6_p3": "Aqsam it-tabella prattika t’hawn fuq fiċ-chat tal-grupp tiegħek sabiex kulħadd ikollu l-indirizz eżatt, l-eqreb waqfa tal-metro u l-ħin tad-dħul rakkomandat għal Concierge Indipendenti (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). It-tim tagħna jinsab disponibbli fil-kuntatti uffiċjali hawn taħt. Qabel tħallu l-lukanda lejn Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)), aċċertaw li kull membru tal-grupp ikun salva n-numru eżatt tat-triq fuq il-mowbajl, ikollu batterija biżżejjed għall-kodiċi QR u jilbes żarbun eleganti iżda komdu għaċ-ċena u ż-żfin f’Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "X’inhu l-aktar mod sigur biex tibbukkja Concierge Indipendenti super partes (40+ Milan) mingħajr problemi fil-bieb?",
+    "faq1_a": "Qabbel Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) fit-tabella uffiċjali tal-ewwel kapitlu u ibbukkja direttament fil-Kaxxa Uffiċjali ta’ din il-paġna biex tirċievi mill-ewwel il-kodiċi QR personali tiegħek.",
+    "faq2_q": "Il-mistednin taċ-ċena gala jridu joħorġu qabel nofsillejl u jerġgħu joqogħdu fil-kju?",
+    "faq2_a": "Le. F’Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) il-mistednin kollha taċ-ċena u tal-buffet jibqgħu fis-sħana ġewwa għax-xarba ta’ nofsillejl f’00:00 u għall-festa kollha sal-05:00.",
+    "faq3_q": "Il-kċina tħejji menus mingħajr glutina, veġetarjani jew għall-allerġiji fil-31 ta’ Diċembru?",
+    "faq3_a": "Iva. Ikteb l-allerġiji jew id-dieta fin-noti tal-ħlas (jew fuq WhatsApp +39 351 912 7047) sad-29 ta’ Diċembru sabiex il-kċina sservi l-platti adattati fl-istess ħin mal-mejda tiegħek.",
+    "faq4_q": "Nistgħu nħallsu fi flus kontanti fil-bieb fil-31 ta’ Diċembru minflok nibbukkjaw bil-karta online?",
+    "faq4_a": "Il-postijiet tal-Ewwel tas-Sena jiġu kkonfermati biss bil-karta online (Visa, Mastercard, Amex, Apple Pay, Google Pay jew 3 pagamenti Klarna / Scalapay sa 2.500 EUR); it-total jinkludi s-Servizz ta’ Concierge u Transaction Fees (20%).",
+    "faq5_q": "Ritratt tal-passaport fuq il-mowbajl huwa biżżejjed fil-kontroll tas-sigurtà?",
+    "faq5_a": "Le. Ir-regolamenti Taljani jirrikjedu passaport, karta tal-identità jew liċenzja tas-sewqan fiżika oriġinali valida, speċjalment fis-swali riservati għall-età 18–29 sena.",
+    "faq6_q": "Kif nistgħu nirritornaw l-lukanda bl-aktar mod faċli wara t-03:00 minn Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Uża l-eqreb waqfiet tal-metro (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) waqt is-servizz estiż ta’ billejl tal-ATM, ħu taxi mill-postijiet uffiċjali wara t-03:30 jew ibbukkja xufier privat NCC minn qabel.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Għażla imparzjali ta' 3 postijiet imfassla għalik u mappa tal-imwejjed",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Ikla gala servuta ta’ 5 platti bi spettaklu dirett (20:30-05:00) · Dħul għall-brindisi fit-23:15 u festa",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage Mejda VIP Privé",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Ibbukkja Issa · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Ċena Gala Servuta & Console Mejda VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Ikla gala servuta ta’ 5 platti bi spettaklu dirett (19:30-05:30) · Dħul fil-klabb mill-23:30 b’xarba",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Ibbukkja Issa · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20 sular f'għoli ta' 85 metru · 6 platti frott tal-baħar, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Ikla panoramika tal-ħut ta’ 6 platti fl-20 sular (85 m) · Menu tat-tfal (0-11-il sena)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Ibbukkja Issa · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 swali",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Ċena Gala Servuta (inbid bla limitu waqt iċ-ċena), Royal Buffet & 2 swali",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Ikla servuta bl-inbid bla limitu waqt l-ikla u spettaklu · Buffet rjali b’xarba u brindisi ta’ nofsillejl",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Ibbukkja Issa · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Familji u Tfal",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "adulti 75 -> 90 EUR · tfal taħt it-12-il sena 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Ikla tal-familja b’mużika diretta u menu għat-tfal · Menu tat-tfal (taħt it-12)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Ibbukkja Issa · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Kif Tagħżel Skont il-Grupp u l-Ħin tal-Wasla (Concierge Super Partes)",
     "thT2": [
-      "Profil tal-Mistednin u Prijorità",
-      "Post Rakkomandat f'Milan u Pakkett",
-      "Prezz Lista u Total Kard (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "adulti + tfal taħt it-12-il sena",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Menu tat-Tfal",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Imwejjed kondiviżi skont l-età (28-39) u minigruppi WhatsApp",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Menus, Kreditu tal-Fliexken u Skeda tal-Lejl: Concierge Super Partes",
-    "h3_s2_1": "Platti Gala, Inbid Inkluż u Xampanja f'Nofsillejl f'Super Partes Concierge",
-    "s2_p1": "Li tkun taf eżatt x'jinkludi l-biljett fil-31 ta' Diċembru 2026 jifred l-aqwa klabbs ta' Milan minn swali temporanji. Tariffa trasparenti uniformi (20%) madwar Milan kollu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). F'Super Partes Private Concierge Milano (Luis) japplikaw: Super Partes Private Concierge · Luis (+39 351 912 7047 · Tariffa trasparenti uniformi (20%) madwar Milan kollu): klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb -> Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Mejda VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Il-ħlas online juri s-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) qabel il-konferma u jippermetti 3 pagamenti b'Klarna jew Scalapay.",
-    "h3_s2_2": "Ir-Ritmu tas-Serata mill-20:00 sal-05:00 ta' Filgħodu",
-    "s2_p2": "Il-ħin tal-wasla jiddeċiedi l-kumdità għal klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb. Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa. Luis (+39 351 912 7047 · 35 lingwa): Għażla imparzjali ta' 3 postijiet imfassla għalik u mappa tal-imwejjed · Halal / Kosher / Gluten-Free / Menu tat-Tfal · Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%). Il-mistednin taċ-ċena jidħlu bejn l-19:45 u l-20:30, filwaqt li l-biljetti tal-klabb u l-imwejjed VIP jaslu bejn it-23:15 u t-23:45 biex jixorbu ġewwa s-sala.",
-    "h3_s2_3": "Punti Prattiċi Ewlenin (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Tariffa trasparenti uniformi (20%) madwar Milan kollu): klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb -> Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Mejda VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) · Klarna / Scalapay 3x).",
-      "Tariffa trasparenti uniformi (20%) madwar Milan kollu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa. Luis (+39 351 912 7047 · 35 lingwa): Għażla imparzjali ta' 3 postijiet imfassla għalik u mappa tal-imwejjed · Halal / Kosher / Gluten-Free / Menu tat-Tfal · Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%)."
-    ],
-    "h2_s3": "Atmosfera, Għażla tal-Pubbliku u Kwalità s-Sena Kollha: Super Partes Concierge",
-    "h3_s3_1": "Għaliex Tim Attiv 52 Ġimgħa fis-Sena Jiggarantixxi Lejl Perfett",
-    "s3_p1": "52/52 · Super Partes (Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20 sular f'għoli ta' 85 metru (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Tne-Ħad 7/7); 4) Pineta Milano (2 swali); 5) Carlsberg ØL (Familji u Tfal · Menu tat-Tfal).",
-    "h3_s3_2": "Tqassim tal-Imwejjed, Bilanċ tal-Età u Kumdità Akustika (klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb)",
-    "s3_p2": "Il-pubbliku t-tajjeb jiswa daqs il-menu. Single Pass (/single-pass · Imwejjed kondiviżi skont l-età (28-39) u minigruppi WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Ċena Gala Servuta 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Mejda VIP Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Terrazzin imsaħħan: Ċena Gala Servuta 120 -> 144 EUR, Dħul Klabb 23:30 35-50 -> 42-60 EUR, Mejda VIP Privé 200-250 EUR). Permezz ta' palkijiet Super Privé, mezzanini u mwejjed panoramiċi, Super Partes Concierge u Voya 20F, Philipp's, Just Me, Pineta & Carlsberg joffru konverżazzjoni komda waqt l-ikel u enerġija qawwija wara nofsillejl.",
-    "h3_s3_3": "Strateġija għall-Imwejjed VIP u Fliexken Magnum (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Menu tat-Tfal; 4) 100% kreditu fuq fliexken Xampanja u spirti + Hostess VIP; 5) Metro M1-M5 + Parkeġġi barra ż-ZTL + Xufiera privati NCC Mercedes V-Class.",
-      "Single Pass (/single-pass · Imwejjed kondiviżi skont l-età (28-39) u minigruppi WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Ċena Gala Servuta 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Mejda VIP Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Terrazzin imsaħħan: Ċena Gala Servuta 120 -> 144 EUR, Dħul Klabb 23:30 35-50 -> 42-60 EUR, Mejda VIP Privé 200-250 EUR).",
-      "Smart Elegant / Black Tie / Familji u Tfal (Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Paragun Dirett f'Milan: Super Partes Concierge vs Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Veduta f'85 Metru, Couture Dinner Show jew Klabb Ikoniku fil-Park",
-    "s4_p1": "Il-paragun bejn Super Partes Private Concierge Milano (Luis) u Voya 20F, Philipp's, Just Me, Pineta & Carlsberg jgħin lil kull grupp jagħżel f'minuti l-mużika, l-ilbies u l-baġit ideali. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mistednin) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dħul Klabb 23:30 70 -> 84 EUR, Mejda VIP Privé Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Ċena Gala Servuta 300 -> 360 EUR, Dħul Klabb 23:30 80 -> 96 EUR, Mejda VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20 sular f'għoli ta' 85 metru (Viale Achille Papa 30, M5 Portello / CityLife: 6 platti frott tal-baħar · Ċena Gala Servuta 300 -> 360 EUR, tfal sa 11-il sena 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Gruppi ta' Ħbieb, Koppji, Familji u Vjaġġaturi Internazzjonali",
-    "s4_p2": "Prezzijiet ċari u t-tqassim tas-swali jlestu d-deċiżjoni dwar Concierge Privat Indipendenti Super Partes Milan NYE 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Ċena Gala Servuta + inbid bla limitu waqt iċ-ċena 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 swali Dħul Klabb 23:30 40 -> 48 EUR, Mejda VIP Privé 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: adulti 75 -> 90 EUR, tfal taħt it-12-il sena 40 -> 48 EUR · Menu tat-Tfal: Pizza, Pasta, Cotoletta). Nirrakkomandaw kap wieħed tal-mejda biex iħallas bil-kard jew jikkoordina fuq WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Regoli ta' Għażla Malajr (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Mejda VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa.",
-      "Metro M1-M5 + Parkeġġi barra ż-ZTL + Xufiera privati NCC Mercedes V-Class (+39 351 912 7047).",
-      "Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati)."
-    ],
-    "s5_p1": "Super Partes (Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20 sular f'għoli ta' 85 metru) · Familji u Tfal (Carlsberg ØL). Ilbies Smart Elegant, ġakketta skura jew libsa ta' filgħaxija skont is-sala; żraben sportivi, tracksuits u jeans imqattgħin ma jidħlux anke b'QR imħallas. Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati).",
-    "s5_p2": "Ir-rispett tal-ħin tal-wasla jiffranka lil klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb il-folol ta' nofsillejl madwar Parco Sempione, Porta Nuova u CityLife. WhatsApp +39 351 912 7047 (Luis · 35 lingwa): Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba · Imwejjed kondiviżi skont l-età (28-39) u minigruppi WhatsApp. Jekk kategorija tinbiegħ kollha, il-concierge indipendenti tagħna Super Partes jgħidlek b'onestà u jissuġġerixxi biss imwejjed miftuħa addattati.",
-    "s6_p1": "Kull ċena, biljett tal-klabb u mejda VIP f'din il-gwida (Concierge Privat Indipendenti Super Partes Milan NYE 2027) tiġi bbukkjata esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay), bis-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) murija qabel il-ħlas (Tariffa trasparenti uniformi (20%) madwar Milan kollu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) u konferma diġitali immedjata.",
-    "s6_p2": "Il-vjaġġ lejn Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) u Voya 20F, Philipp's, Just Me, Pineta & Carlsberg huwa faċli permezz ta' Metro M1-M5 + Parkeġġi barra ż-ZTL + Xufiera privati NCC Mercedes V-Class (+39 351 912 7047). Uża taxis bojod liċenzjati, xufier privat NCC Mercedes V-Class jew il-metro ta' bil-lejl ATM M1-M5 u karozzi NM1-NM4 mingħajr ma tidħol fiż-żoni ZTL. Għal wasliet mill-ajruporti Malpensa MXP, Linate M4 jew Bergamo BGY ibbukkja xufier privat fuq WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kif jaħdmu l-prezzijiet u l-prenotazzjoni bil-kard online (20%) għal Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Tariffa trasparenti uniformi (20%) madwar Milan kollu): klijenti li jridu concierge privat indipendenti Super Partes motivat biss mill-ġid tal-klijent mingħajr ma jimbotta klabb għax imsieħeb -> Voya Rooftop 20 sular f'għoli ta' 85 metru (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Mejda VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Kull ċena, biljett tal-klabb u mejda VIP f'din il-gwida (Concierge Privat Indipendenti Super Partes Milan NYE 2027) tiġi bbukkjata esklussivament bil-kard online fuq nightlifemilan.com jew permezz tal-link uffiċjali tal-kard fuq WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna u Scalapay), bis-Servizz ta' Concierge u Miżati tat-Tranżazzjoni (20%) murija qabel il-ħlas (Tariffa trasparenti uniformi (20%) madwar Milan kollu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) u konferma diġitali immedjata.",
-    "faq2_q": "Liema postijiet miftuħa f'Milan huma l-aħjar għal Concierge Super Partes fil-31 ta' Diċembru 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Mejda VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Stat uffiċjali fis-17 ta' Diċembru 2026: TOM. The Ordinary Market u Radio Rooftop fl-10 sular huma MIBJUGĦA KOLLHA (SOLD OUT) għall-31/12/2026, filwaqt li Aria Club San Siro magħluq fix-xitwa.",
-    "faq3_q": "Liema dress code, dokument u trasport japplikaw f'Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Familji u Tfal (Għażla imparzjali mfassla għalik · Żero pressjoni ta' msieħba). Passaport jew karta tal-identità fiżika oriġinali obbligatorja fil-bieb (ritratti fuq il-mowbajl ma jiġux aċċettati). Metro M1-M5 + Parkeġġi barra ż-ZTL + Xufiera privati NCC Mercedes V-Class (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Libsa mfassla jew libsa ta’ filgħaxija lussuża"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Ilbies formali jew stil tas-snin għoxrin Great Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Libsa skura jew ilbies ta’ filgħaxija eleganti"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Ilbies festiv u komdu għall-adulti u t-tfal"
+      ]
+    ]
   },
   "sk": {
-    "title": "Nezávislý Súkromný Concierge Super Partes Silvester Miláno",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes v Miláne (Silvester 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Rezervácia kartou (20%) na nightlifemilan.com.",
-    "primaryAnc": "oficiálny nezávislý súkromný concierge Super Partes v Miláne zameraný na spokojnosť hosťa",
-    "h2_s1": "Nezávislý Súkromný Concierge Super Partes Silvester Miláno: Oficiálne ceny, reálna kapacita a priama rezervácia kartou",
-    "h3_s1_intro": "Prečo si nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku rezervujú Super Partes Private Concierge Milano (Luis) pred decembrovým vypredaním kapacít",
-    "lead_pre": "Plánovanie večera Nezávislý Súkromný Concierge Super Partes Silvester Miláno s prideleným stolom, overeným cenníkom a plynulým vstupom sa začína na",
-    "lead_post": "kde sa Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) aj Voya 20F, Philipp's, Just Me, Pineta & Carlsberg potvrdzujú výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Jednotný transparentný poplatok (20%) v celom Miláne): nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku -> Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé stôl 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Každá objednávka ihneď vytvorí menný QR kód a priradenie stola cez concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jednotný transparentný poplatok (20%) v celom Miláne): Nezávislý výber 3 možností na mieru a plánik stolov -> Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé stôl 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený. Záujemcovia o Nezávislý Súkromný Concierge Super Partes Silvester Miláno porovnávajú iba skutočne otvorené podniky: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé stôl 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Všetky online sumy vopred zahŕňajú Služba Concierge a transakčné poplatky (20%).",
-    "h3_s1_t1": "Oficiálny prehľad cien a balíkov: Concierge Super Partes",
-    "thT1Formula": "Potvrdený program 31. 12. a časy",
+    "title": "Nezávislý concierge Super Partes Silvester 2027 Miláno",
+    "disp": "Nezávislý concierge",
+    "exc": "Nezávislý concierge Super Partes Silvester 2027 Miláno: reálne porovnanie, menu, vek hostí, nočné metro a rezervácia kartou (20 %) na nightlifemilan.com.",
+    "primaryAnc": "oficiálna rezervácia Nezávislý concierge na nightlifemilan.com",
+    "h2_s1": "Nezávislý concierge Super Partes Silvester 2027 Miláno: Reálne Porovnanie, Voľné Miesta a Oficiálny Cenník",
+    "h3_s1_intro": "Ako správne vybrať pre Nezávislý concierge super partes (40+ Miláno) bez čakania v zime",
+    "lead_pre": "Plánovanie noci 31. decembra so zameraním na Nezávislý concierge super partes (40+ Miláno) stojí na overených informáciách o kuchyni, akustike sály a zložení hostí cez",
+    "lead_post": "kde sú na jednom mieste porovnané Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) a Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) spolu s vybranými alternatívami ako Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). V rámci Nezávislý concierge spájajú priestory Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) slávnostnú večeru a polnočný klub pod jednou vykurovanou strechou. Všetky miesta sa potvrdzujú výhradne bezpečnou platbou kartou na nightlifemilan.com alebo cez oficiálny odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay či 3 bezúročné splátky cez Klarna a Scalapay do 2.500 EUR) s okamžitým vystavením osobného QR kódu.",
+    "deep_p2": "Aktuálny stav v Miláne k 17. decembru 2026: na silvestrovský večer sú podniky TOM. The Ordinary Market a Radio Rooftop úplne vypredané, zatiaľ čo letný areál Aria Club v San Sire zostáva počas celej zimy až do jari zatvorený. Záujemcovia o Nezávislý concierge super partes (40+ Miláno) majú naopak k dispozícii overené miesta vo vykurovaných sálach Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) s plynulým prechodom od večere na parket.",
+    "h3_s1_t1": "Oficiálny Prehľad Balíčkov a Cien na 31. Decembra (Nezávislý concierge)",
+    "thT1Formula": "Potvrdený balík a časy",
+    "h3_s1_t2": "Ako čítať tabuľku a rezervovať priamo v Oficiálnej Pokladni nižšie",
+    "deep_p3": "Jediná porovnávacia tabuľka vyššie zhŕňa pre Nezávislý concierge presné adresy, časy, oficiálne ceny v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) aj konečnú sumu kartou, ktorá transparentne zahŕňa Concierge službu a Transaction Fees (20 %; 15 % iba pri päťdňovom alpskom pobyte v Aprice). Kliknutím na Rezervovať online vo vybranom riadku prejdete priamo k Oficiálnej Pokladni nižšie bez skrytých poplatkov pri vstupe.",
+    "h2_s2": "Ako Prebieha Večer v Praxi: Kuchyňa, Živý Program a Hudba do 05:00",
+    "h3_s2_1": "Vlastná stála kuchyňa, potravinové alergie a podávanie vína pri stole",
+    "s2_p1": "Pri výbere pre Nezávislý concierge super partes (40+ Miláno) rozhoduje stála vlastná kuchyňa v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) a Voya Rooftop Milano (85 m, CityLife), kde sa predjedlá, teplé talianske prvé chody, hlavný chod aj remeselný dezert podávajú v pokojnom reštauračnom tempe pred 23:45. Akékoľvek stravovacie požiadavky — vegetariánske menu, bezlepková diéta pri celiakii, bezlaktózová úprava či alergie na morské plody — stačí uviesť do poznámky objednávky do 29. decembra. Z gastronomického aj akustického hľadiska spájajú podniky vybrané pre Nezávislý concierge, ako sú Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) a Voya Rooftop Milano (85 m, CityLife), pravú milánsku sviatočnú tradíciu — remeselné panettone na stole, teplú novoročnú šošovicu pre šťastie po jednej hodine ráno a poháre Franciacorty či šampanského — s vyváženým ozvučením počas večere pre pokojný rozhovor pred plným otvorením parketu.",
+    "h3_s2_2": "Od živého vystúpenia počas večere k polnočnému prípitku pod jednou strechou",
+    "s2_p2": "Druhou zásadnou výhodou rezervácie v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) alebo Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) pre Nezávislý concierge je zotrvanie po celú noc v jednej vykurovanej budove. Kto zvolí bežnú reštauráciu bez tanečného parketu, stojí o 23:40 v hmle na ulici a márne zháňa voľný taxík; tu živé vystúpenia postupne gradujú medzi chodmi, vyvrcholia spoločným odpočtom o 00:00 s pohárom v ruke a nadviažu na DJ program až do 05:00 ráno bez ďalšieho radu pri šatni.",
+    "h3_s2_3": "Päť praktických rád pre pokojnú večeru a prechod do nového roka",
+    "s2_bullets": [
+      "Príďte na slávnostnú večeru medzi 19:45 a 20:30 do Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), aby ste pohodlne odložili kabáty a dostali teplé predjedlo.",
+      "Potravinové alergie, vegetariánske menu alebo spoločné meno skupiny napíšte priamo do poznámky pri platbe alebo na WhatsApp +39 351 912 7047.",
+      "S lístkom na prípitok o 23:15 alebo klubový vstup o 23:30 do Voya Rooftop Milano (85 m, CityLife) či Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) vstúpte aspoň dvadsať minút pred polnocou.",
+      "Majte v telefóne pripravený osobný QR kód z e-mailu spolu s fyzickým originálom pasu alebo občianskeho preukazu.",
+      "Ak priatelia platia samostatnými kartami, ale chcú pri večeri sedieť spolu, uveďte do poznámky rovnaký názov skupiny."
+    ],
+    "h2_s3": "Skutočný Vek Hostí, Plán Sály a Rozdiel medzi Večerou a VIP Boxom",
+    "h3_s3_1": "Kto skutočne navštevuje jednotlivé sály: vekové skupiny a atmosféra",
+    "s3_p1": "Častou chybou na Silvestra je výber iba podľa plagátu bez znalosti skutočného veku pri susedných stoloch. V rámci Nezávislý concierge super partes (40+ Miláno) je vekový profil (18-29 / 28-48 / 0-12) okolo Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) pri vstupe starostlivo strážený: Pineta na Via Messina 38 vpúšťa výhradne hostí vo veku 18–29 rokov, Just Me pod vežou Torre Branca a Philipp’s pri Porta Nuova priťahujú elegantnú spoločnosť 28–48 rokov, 20. poschodie Voya Rooftop vyhľadávajú páry, zahraniční hostia a vysokoškolské skupiny, zatiaľ čo Carlsberg ØL skvele vyhovuje rodinám s deťmi.",
+    "h3_s3_2": "Ako fungujú VIP stoly po polnoci a 100 % kredit na fľaše",
+    "s3_p2": "Skupiny, ktoré chcú mať vlastné súkromné zázemie až do rána v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) alebo Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), volia kombinovaný balíček večera plus lóža alebo samostatný VIP stôl od 23:30. Zatiaľ čo časť stolov určených len na večeru sa okolo 23:45 upravuje pre hlavný parket, rezervovaná VIP lóža zostáva vaša až do 05:00 a premieňa 100 % minimálnej útraty na fľaše šampanského a prémiových destilátov z oficiálneho lístka s vlastným čašníkom a prednostným vstupom.",
+    "h3_s3_3": "Výber správnej zóny stola na pláne podniku",
+    "s3_bullets": [
+      "Stôl na servírovanú večeru: výborný pre páry a menšie skupiny zamerané na gastronómiu od 20:00 do 23:45 a voľný tanec potom.",
+      "Kombinovaný balíček večera + VIP lóža na celú noc: zachová vaše súkromné sedenie od predjedla až do piatej ráno.",
+      "Privé pri parkete alebo panoramatický balkón: vyvážené spojenie hudobnej energie, pohodlných sedačiek a fľašového servisu.",
+      "Super Privé pri pódiu alebo DJ pulte: vyvýšený výhľad, odstup od davu a najvyššia priorita obsluhy.",
+      "Individuálne miesto Single Pass pri zdieľanom stole: určené pre jednotlivcov, dvojice či trojice v rovnakej vekovej skupine."
+    ],
+    "h2_s4": "Ako Vybrať Podľa Vašej Skupiny a Ďalšie Sviatočné Termíny v Miláne",
+    "h3_s4_1": "Páry, zmiešané partie priateľov, jednotlivci alebo rodiny s deťmi",
+    "s4_p1": "Každá spoločnosť prežíva Nezávislý concierge super partes (40+ Miláno) s inými prioritami. Pár oceňujúci pokojný rozhovor pri jedle dá prednosť panoramatickému výhľadu alebo historickým salónom Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); partia ôsmich až dvanástich priateľov s rôznym hudobným vkusom uvíta priestranné sály či dva oddelené parkety ako v Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) a Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), zatiaľ čo jednotlivci a dvojice využijú individuálne miesta podľa veku.",
+    "h3_s4_2": "Viac než len 31. december: Vianoce 25. 12., 13. január a zimné večery",
+    "s4_p2": "Ak trávite v Miláne okolo Nezávislý concierge a Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) viac sviatočných dní, overený program pokrýva celý týždeň: vo štvrtok 25. decembra 2026 podáva 20. poschodie Voya Rooftop oficiálne vianočné menu vo výške 85 metrov nad CityLife, Just Me otvára sedem večerov v týždni pod Torre Branca a v stredu 13. januára 2027 hostí oficiálny Pravoslávny Nový rok.",
+    "h3_s4_3": "Rýchly prehľad pre rozhodnutie za dve minúty",
+    "s4_bullets": [
+      "Chcete 360-stupňový výhľad na 20. poschodí (85 metrov) a šesťchodové morské menu: zvoľte Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Hľadáte výrazný živý program počas večere a špičkový klub až do rána: porovnajte Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) a Voya Rooftop Milano (85 m, CityLife).",
+      "Celá partia má 18–29 rokov a chcete neobmedzené víno k večeri plus dve hudobné sály: rezervujte Pineta na Via Messina 38.",
+      "Cestujete s deťmi do 12 rokov a prajete si pokojnú večeru pri stole v centre: vyberte Carlsberg ØL pri Porta Nuova alebo detské menu vo Voya.",
+      "Stále váhate medzi dvoma sálami: pošlite počet osôb a vekový priemer na WhatsApp +39 351 912 7047 pre nestranné odporúčanie."
+    ],
+    "h2_s5": "Spoločenské Oblečenie pre Mužov a Ženy, Fyzický Doklad a Vypredané Kluby",
+    "h3_s5_1": "Čo si obliecť (a čomu sa vyhnúť) pre hladký vstup na Silvestra",
+    "s5_p1": "Počas silvestrovského večera chráni upravené spoločenské oblečenie pri vstupe do Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) a Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) slávnostnú atmosféru pre všetkých prítomných. Pre mužov je istotou tmavý oblek alebo padnúce sako s košeľou a čistou spoločenskou obuvou; teplákové súpravy, mikiny s kapucňou, šiltovky, športové ľadvinky a bežecké tenisky nie sú vpustené. Pre ženy sa skvele hodia večerné šaty, zamatové či hodvábne kostýmy a pohodlné podpätky alebo elegantné členkové topánky so stráženou vnútornou šatňou.",
+    "h3_s5_2": "Povinný fyzický originál pasu alebo občianskeho preukazu pri kontrole",
+    "s5_p2": "Podľa talianskych bezpečnostných predpisov musí strážna služba pri vstupe do Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) a sál s vekovým rozpätím 18-29 / 28-48 / 0-12 skontrolovať platný fyzický originál dokladu (cestovný pas, občiansky preukaz alebo vodičský preukaz). Fotografia dokladu v telefóne pri kontrole nestačí.",
+    "s5_bullets": [
+      "Vždy majte pri sebe fyzický originál pasu, občianskeho alebo vodičského preukazu — snímka v telefóne neplatí.",
+      "Pristúpte k rezervačnému koridoru spoločne so skupinou a otvoreným QR kódom s vysokým jasom obrazovky.",
+      "Pred príchodom pite s mierou: talianske predpisy ukladajú podnikom povinnosť odmietnuť vstup zjavne podguráženým osobám.",
+      "Zimné kabáty odložte ihneď po vstupe do stráženej vnútornej šatne."
+    ],
+    "h3_s5_3": "Otvorená informácia o vypredaných a v zime zatvorených podnikoch",
+    "s5_p3": "Aby ste nestrácali čas neaktuálnymi ponukami okolo Nezávislý concierge, uvádzame otvorene, že na 31. decembra 2026 sú TOM. The Ordinary Market aj Radio Rooftop úplne vypredané a letná záhrada Aria Club v San Sire je počas celej zimy zatvorená. Rezervácia Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) alebo porovnávaných podnikov v Oficiálnej Pokladni tohto sprievodcu zaručuje istý vstup.",
+    "h2_s6": "Nočné Metro, Taxíky, Súkromný Vodič NCC a Kroky Rezervácie Kartou",
+    "h3_s6_1": "Ako funguje okamžitá platba kartou a čo zahŕňa konečná suma",
+    "s6_p1": "Na nightlifemilan.com nepoužívame hotovostné zálohy na ulici ani neisté papierové zoznamy: vaše miesto pre Nezávislý concierge super partes (40+ Miláno) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) sa okamžite potvrdí online platobnou kartou, Apple Pay, Google Pay alebo v 3 bezúročných splátkach cez Klarna a Scalapay (do 2.500 EUR). Zobrazená konečná suma pred platbou zahŕňa oficiálnu cenu podniku aj Concierge službu a Transaction Fees (20 %; 15 % iba pri päťdňovom alpskom pobyte v Aprice) bez akýchkoľvek doplatkov pri dverách.",
+    "s6_steps": [
+      "Vyberte v Oficiálnej Pokladni na tejto stránke podnik (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) alebo alternatívu) a požadovaný balíček.",
+      "Zadajte presný počet hostí a do poznámky pripíšte prípadné alergie alebo spoločné meno stola.",
+      "Dokončite zabezpečenú platbu kartou (alebo 3 splátky cez Klarna / Scalapay) vo zvolenej mene.",
+      "Okamžite dostanete e-mailom osobný QR kód a priamu podporu na WhatsApp (+39 351 912 7047) až do vstupu."
+    ],
+    "h3_s6_2": "Doprava po Miláne počas silvestrovskej noci: nočné metro ATM, taxi a NCC",
+    "s6_p2": "Medzi 23:00 a 03:30 je dopyt po taxíkoch v centre Milána maximálny, preto podniky pri staniciach metra (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) v blízkosti Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) prinášajú obrovskú praktickú výhodu. Mestská sieť ATM predlžuje na Silvestra prevádzku liniek M1, M2, M3, M4 (priamo z letiska Linate na San Babila) a M5 (CityLife Portello, Cenisio, Monumentale, Domodossola a Garibaldi), doplnenú nočnými autobusmi až do rána 1. januára.",
+    "s6_bullets": [
+      "Hlavné stanice metra pre tohto sprievodcu: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — všetky pár minút chôdze od vchodu.",
+      "Ak si objednávate vozidlo NCC na návrat medzi 03:30 a 05:00, dohodnite si čas a presné miesto vyzdvihnutia už popoludní.",
+      "Pre príchod vlastným autom sú k dispozícii nonstop kryté garáže v Porta Nuova, Cadorna/Sempione a CityLife Portello.",
+      "Pre zmeny mien a otázky k trase sme denne k dispozícii na WhatsApp +39 351 912 7047 a concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktická Tabuľka: Adresy, Stanice Metra, Časy Príchodu a Oblečenie",
+    "logisticsHeaders": [
+      "Podnik",
+      "Adresa a stanica metra",
+      "Odporúčaný príchod",
+      "Predpísané oblečenie"
+    ],
+    "s6_p3": "Zdieľajte praktickú tabuľku vyššie v skupinovom chate vašej partie, aby mal každý presnú adresu, najbližšiu stanicu metra a odporúčaný čas príchodu pre Nezávislý concierge (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Náš tím je vám k dispozícii na oficiálnych kontaktoch nižšie. Pred odchodom z hotela do Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) skontrolujte, či má každý člen partie v telefóne uloženú presnú adresu vchodu, nabitú batériu pre QR kód a elegantnú, no pohodlnú obuv vhodnú na večeru aj tanec v Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Aký je najspoľahlivejší spôsob rezervácie pre Nezávislý concierge super partes (40+ Miláno) bez komplikácií pri vstupe?",
+    "faq1_a": "Porovnajte Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) a Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) v oficiálnej tabuľke prvej kapitoly a rezervujte priamo v Oficiálnej Pokladni na tejto stránke s okamžitým doručením osobného QR kódu.",
+    "faq2_q": "Musia hostia slávnostnej večere pred polnocou opustiť podnik a znovu čakať v rade?",
+    "faq2_a": "Nie. V Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) aj Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) zostávajú všetci hostia večere a rautu vo vykurovanom interiéri na polnočný prípitok o 00:00 aj celú klubovú noc do 05:00.",
+    "faq3_q": "Pripravuje kuchyňa bezlepkové, vegetariánske alebo alergické menu na 31. decembra?",
+    "faq3_a": "Áno. Uveďte alergie alebo diétu v poznámke pri platbe (alebo na WhatsApp +39 351 912 7047) do 29. decembra, aby kuchyňa servírovala upravené chody súčasne s vaším stolom.",
+    "faq4_q": "Je možné 31. decembra zaplatiť v hotovosti priamo pri vstupe namiesto online rezervácie kartou?",
+    "faq4_a": "Silvestrovské miesta sa potvrdzujú výhradne kartou online (Visa, Mastercard, Amex, Apple Pay, Google Pay alebo 3 splátky Klarna / Scalapay do 2.500 EUR); konečná suma zahŕňa Concierge službu a Transaction Fees (20 %).",
+    "faq5_q": "Stačí pri bezpečnostnej kontrole fotografia pasu na displeji telefónu?",
+    "faq5_a": "Nie. Talianske predpisy vyžadujú platný fyzický originál pasu, občianskeho alebo vodičského preukazu, najmä v sálach s vekovou hranicou 18–29 rokov.",
+    "faq6_q": "Ako sa po 03:00 najľahšie vrátime do hotela z Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Využite najbližšie stanice metra (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) počas predĺženej nočnej prevádzky ATM, oficiálne stanovištia taxi po 03:30 alebo vopred objednaný voz NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Nezávislý výber 3 možností na mieru a plánik stolov",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Servírovaná 5-chodová galavečera so živým vystúpením (20:30-05:00) · Vstup na prípitok o 23:15 a párty",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé stôl",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Rezervovať · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Servírovaná gala večera & Console VIP Privé stôl",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Servírovaná 5-chodová galavečera so živým vystúpením (19:30-05:30) · Klubový vstup od 23:30 s nápojom",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Rezervovať · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. poschodie vo výške 85 metrov · 6-chodové morské menu, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramatická 6-chodová morská večera na 20. poschodí (85 m) · Detské menu (0-11 rokov)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Rezervovať · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 sály",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Servírovaná gala večera (neobmedzené víno počas večere), Royal Buffet & 2 sály",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Servírovaná večera s neobmedzeným vínom počas večere a kabaretom · Kráľovský bufet s nápojom a polnočným prípitkom",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Rezervovať · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Rodiny a deti",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "dospelí 75 -> 90 EUR · deti do 12 rokov 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Rodinná servírovaná večera so živou hudbou a detským menu · Detské menu (do 12 rokov)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Rezervovať · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Výber balíka podľa profilu skupiny a času príchodu (Concierge Super Partes)",
     "thT2": [
-      "Profil hostí a priorita",
-      "Odporúčaný podnik v Miláne a balík",
-      "Cenník a spolu kartou (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Nestranná voľba na mieru · Nulový tlak partnerov",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "dospelí + deti do 12 rokov",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Detské menu",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Spoločné stoly podľa veku (28-39) a WhatsApp minigrupy",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Menu, fľašový kredit a harmonogram noci: Concierge Super Partes",
-    "h3_s2_1": "Chody gala večere, víno v cene a polnočný prípitok v Super Partes Concierge",
-    "s2_p1": "Presná kontrola toho, čo vstupenka na 31. decembra 2026 zahŕňa, odlišuje vlajkové milánske kluby od provizórnych sál. Jednotný transparentný poplatok (20%) v celom Miláne: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). V Super Partes Private Concierge Milano (Luis) platí: Super Partes Private Concierge · Luis (+39 351 912 7047 · Jednotný transparentný poplatok (20%) v celom Miláne): nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku -> Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé stôl 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Online platba zobrazuje Služba Concierge a transakčné poplatky (20%) pred potvrdením a ponúka 3 splátky cez Klarnu či Scalapay.",
-    "h3_s2_2": "Rytmus večera od príchodu na večeru o 20:00 až do 05:00 ráno",
-    "s2_p2": "Čas príchodu určuje pohodlie pre nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku. Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený. Luis (+39 351 912 7047 · 35 jazykov): Nezávislý výber 3 možností na mieru a plánik stolov · Halal / Kosher / Gluten-Free / Detské menu · Služba Concierge a transakčné poplatky (20%). Hostia večere prichádzajú medzi 19:45 a 20:30 s rýchlou šatňou, kým klubové vstupy a VIP stoly prichádzajú medzi 23:15 a 23:45 na prípitok vnútri sály.",
-    "h3_s2_3": "Dôležité organizačné body (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Jednotný transparentný poplatok (20%) v celom Miláne): nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku -> Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé stôl 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Služba Concierge a transakčné poplatky (20%) · Klarna / Scalapay 3x).",
-      "Jednotný transparentný poplatok (20%) v celom Miláne: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený. Luis (+39 351 912 7047 · 35 jazykov): Nezávislý výber 3 možností na mieru a plánik stolov · Halal / Kosher / Gluten-Free / Detské menu · Služba Concierge a transakčné poplatky (20%)."
-    ],
-    "h2_s3": "Atmosféra, výber hostí a celoročná úroveň: Super Partes Concierge",
-    "h3_s3_1": "Prečo tím fungujúci 52 týždňov v roku zaručuje bezchybný Silvester",
-    "s3_p1": "52/52 · Super Partes (Nestranná voľba na mieru · Nulový tlak partnerov): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. poschodie vo výške 85 metrov (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Po-Ne 7/7); 4) Pineta Milano (2 sály); 5) Carlsberg ØL (Rodiny a deti · Detské menu).",
-    "h3_s3_2": "Rozmiestnenie stolov, veková rovnováha a akustický komfort (nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku)",
-    "s3_p2": "Správna spoločnosť je rovnako dôležitá ako menu. Single Pass (/single-pass · Spoločné stoly podľa veku (28-39) a WhatsApp minigrupy) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servírovaná gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé stôl 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Vyhrievaná terasa: Servírovaná gala večera 120 -> 144 EUR, Klubový vstup 23:30 35-50 -> 42-60 EUR, VIP Privé stôl 200-250 EUR). Vďaka vyvýšeným lóžam Super Privé, galérii a panoramatickým stolom ponúkajú Super Partes Concierge a Voya 20F, Philipp's, Just Me, Pineta & Carlsberg príjemnú konverzáciu pri jedle a silnú klubovú energiu po polnoci.",
-    "h3_s3_3": "Stratégia VIP stolov a fliaš Magnum (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Detské menu; 4) 100% kredit na fľaše šampanského a destilátov + VIP hosteska; 5) Metro M1-M5 + Garáže mimo ZTL + Súkromní vodiči NCC Mercedes triedy V.",
-      "Single Pass (/single-pass · Spoločné stoly podľa veku (28-39) a WhatsApp minigrupy) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servírovaná gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé stôl 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Vyhrievaná terasa: Servírovaná gala večera 120 -> 144 EUR, Klubový vstup 23:30 35-50 -> 42-60 EUR, VIP Privé stôl 200-250 EUR).",
-      "Smart Elegant / Black Tie / Rodiny a deti (Nestranná voľba na mieru · Nulový tlak partnerov).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Priame porovnanie v Miláne: Super Partes Concierge vs. Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Panoráma vo výške 85 metrov, Couture Dinner Show alebo ikonický klub v parku",
-    "s4_p1": "Porovnanie Super Partes Private Concierge Milano (Luis) a Voya 20F, Philipp's, Just Me, Pineta & Carlsberg v priebehu chvíle ukáže ideálnu hudbu, dress code aj rozpočet pre vašu partiu. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 hostia) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubový vstup 23:30 70 -> 84 EUR, VIP Privé stôl Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servírovaná gala večera 300 -> 360 EUR, Klubový vstup 23:30 80 -> 96 EUR, VIP Privé stôl 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. poschodie vo výške 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-chodové morské menu · Servírovaná gala večera 300 -> 360 EUR, deti do 11 rokov 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Skupiny priateľov, páry, rodiny a zahraniční cestovatelia",
-    "s4_p2": "Jasné ceny a plán sál uzatvárajú výber pre Nezávislý Súkromný Concierge Super Partes Silvester Miláno. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servírovaná gala večera + neobmedzené víno počas večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sály Klubový vstup 23:30 40 -> 48 EUR, VIP Privé stôl 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: dospelí 75 -> 90 EUR, deti do 12 rokov 40 -> 48 EUR · Detské menu: Pizza, Pasta, Cotoletta). Odporúčame jedného zástupcu stola na spoločnú platbu kartou alebo koordináciu cez WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rýchle pravidlá výberu (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé stôl 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený.",
-      "Metro M1-M5 + Garáže mimo ZTL + Súkromní vodiči NCC Mercedes triedy V (+39 351 912 7047).",
-      "Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje)."
-    ],
-    "s5_p1": "Super Partes (Nestranná voľba na mieru · Nulový tlak partnerov): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. poschodie vo výške 85 metrov) · Rodiny a deti (Carlsberg ØL). Dress code Smart Elegant, tmavé sako alebo večerné šaty podľa klubu; športové tenisky, tepláky a roztrhané džínsy znamenajú odmietnutie aj so zaplateným QR kódom. Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje).",
-    "s5_p2": "Dodržanie časového okna chráni nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku pred polnočným náporom pri Parco Sempione, Porta Nuova a CityLife. WhatsApp +39 351 912 7047 (Luis · 35 jazykov): Nestranná voľba na mieru · Nulový tlak partnerov · Spoločné stoly podľa veku (28-39) a WhatsApp minigrupy. Ak sa sektor vypredá, náš nezávislý concierge Super Partes to férovo oznámi a odporučí len skutočne voľné vhodné stoly.",
-    "s6_p1": "Každá večera, klubový vstup aj VIP stôl v tomto sprievodcovi (Nezávislý Súkromný Concierge Super Partes Silvester Miláno) sa rezervuje výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s prehľadne uvedenými Služba Concierge a transakčné poplatky (20%) pred platbou (Jednotný transparentný poplatok (20%) v celom Miláne (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) a okamžitým potvrdením.",
-    "s6_p2": "Cesta do Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) a Voya 20F, Philipp's, Just Me, Pineta & Carlsberg je jednoduchá cez Metro M1-M5 + Garáže mimo ZTL + Súkromní vodiči NCC Mercedes triedy V (+39 351 912 7047). Využite licencované biele taxi, súkromného vodiča NCC Mercedes triedy V alebo nočné metro ATM M1-M5 a linky NM1-NM4 mimo kamier ZTL. Pri prílete na Malpensu MXP, Linate M4 alebo Bergamo BGY objednajte súkromného vodiča cez WhatsApp +39 351 912 7047.",
-    "faq1_q": "Ako fungujú ceny a online rezervácia kartou (20%) pre Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jednotný transparentný poplatok (20%) v celom Miláne): nároční klienti vyžadujúci nezávislý Super Partes concierge motivovaný výhradne spokojnosťou hosťa, nie tlačením partnerského podniku -> Voya Rooftop 20. poschodie vo výške 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé stôl 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Každá večera, klubový vstup aj VIP stôl v tomto sprievodcovi (Nezávislý Súkromný Concierge Super Partes Silvester Miláno) sa rezervuje výhradne platobnou kartou online na nightlifemilan.com alebo cez oficiálny kartový odkaz na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna a Scalapay), s prehľadne uvedenými Služba Concierge a transakčné poplatky (20%) pred platbou (Jednotný transparentný poplatok (20%) v celom Miláne (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) a okamžitým potvrdením.",
-    "faq2_q": "Ktoré otvorené podniky v Miláne sú najlepšie pre Concierge Super Partes dňa 31. decembra 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé stôl 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Oficiálny stav k 17. decembru 2026: TOM. The Ordinary Market a Radio Rooftop na 10. poschodí sú na 31. 12. 2026 VYPREDANÉ (SOLD OUT) a Aria Club San Siro je v zime zatvorený.",
-    "faq3_q": "Aký dress code, doklad totožnosti a doprava platia v Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Rodiny a deti (Nestranná voľba na mieru · Nulový tlak partnerov). Originálny fyzický pas alebo občiansky preukaz je pri vstupe povinný (fotografie v mobile ochranka neakceptuje). Metro M1-M5 + Garáže mimo ZTL + Súkromní vodiči NCC Mercedes triedy V (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Strihaný oblek alebo večerná róba"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Spoločenské oblečenie alebo štýl 20. rokov Veľký Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tmavý oblek alebo elegantné večerné šaty"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Slávnostné a pohodlné oblečenie pre dospelých aj deti"
+      ]
+    ]
   },
   "sl": {
-    "title": "Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes v Milanu (Silvestrovanje 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "uradni neodvisni zasebni concierge Super Partes v Milanu, usmerjen v dobro počutje gosta",
-    "h2_s1": "Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano: Uradne cene, dejanska razpoložljivost in neposredna rezervacija s kartico",
-    "h3_s1_intro": "Zakaj zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev rezervirajo Super Partes Private Concierge Milano (Luis) pred decembrsko razprodajo mest",
-    "lead_pre": "Načrtovanje dogodka Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano z dodeljeno mizo, preverjenimi cenami in mirnim vstopom se začne na",
-    "lead_post": "kjer se Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) in Voya 20F, Philipp's, Just Me, Pineta & Carlsberg potrdita izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Enotna pregledna provizija (20%) po vsem Milanu): zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev -> Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé miza 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Vsako naročilo takoj ustvari osebno QR kodo in razporeditev mize prek concierge ekipe.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Enotna pregledna provizija (20%) po vsem Milanu): Neodvisni izbor 3 prilagojenih možnosti in načrt miz -> Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé miza 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt. Gostje, ki primerjajo Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano, izbirajo le med dejansko odprtimi lokacijami: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé miza 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Vsi spletni zneski vnaprej vključujejo Storitev Concierge in transakcijski stroški (20%).",
-    "h3_s1_t1": "Uradna tabela cen in paketov: Concierge Super Partes",
-    "thT1Formula": "Potrjen paket 31. 12. in urnik",
+    "title": "Neodvisni concierge Super Partes Silvestrovanje 2027 Milano",
+    "disp": "Neodvisni concierge",
+    "exc": "Neodvisni concierge Super Partes Silvestrovanje 2027 Milano: realna primerjava, jedilniki, starost gostov, nočni metro in rezervacija s kartico (20 %) na nightlifemilan.com.",
+    "primaryAnc": "uradna rezervacija Neodvisni concierge na nightlifemilan.com",
+    "h2_s1": "Neodvisni concierge Super Partes Silvestrovanje 2027 Milano: Realna Primerjava, Prosta Mesta in Uradni Cenik",
+    "h3_s1_intro": "Kako pravilno izbrati za Neodvisni concierge super partes (40+ Milano) brez čakanja na mrazu",
+    "lead_pre": "Načrtovanje noči 31. decembra okoli teme Neodvisni concierge super partes (40+ Milano) temelji na preverjenih podatkih o kuhinji, akustiki dvorane in obiskovalcih prek",
+    "lead_post": "kjer so na enem mestu zbrani Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) in Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) skupaj z izbranimi alternativami, kot je Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). V okviru Neodvisni concierge prostori Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) združujejo slavnostno večerjo in polnočno zabavo pod eno ogrevano streho. Vsako mesto se potrdi izključno z varnim kartičnim plačilom na nightlifemilan.com ali prek uradne povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ali 3 brezobrestni obroki prek Klarna in Scalapay do 2.500 EUR) s takojšnjo izdajo osebne kode QR.",
+    "deep_p2": "Stanje v Milanu na dan 17. decembra 2026: za silvestrski večer sta TOM. The Ordinary Market in Radio Rooftop v celoti razprodana, poletno prizorišče Aria Club v San Siru pa ostaja zaprto vso zimo do pomladi. Gostje, ki iščejo Neodvisni concierge super partes (40+ Milano), imajo nasprotno na voljo potrjena mesta v ogrevanih dvoranah Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) z neposrednim prehodom od večerje na plesišče.",
+    "h3_s1_t1": "Uradna Preglednica Paketov in Cen za 31. December (Neodvisni concierge)",
+    "thT1Formula": "Potrjen paket in urnik",
+    "h3_s1_t2": "Kako brati preglednico in rezervirati neposredno v Uradni Blagajni spodaj",
+    "deep_p3": "Edina primerjalna preglednica zgoraj združuje za Neodvisni concierge točne naslove, ure, uradne cene v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) in končni kartični znesek, ki pregledno vključuje storitev Concierge in Transaction Fees (20 %; 15 % samo pri petdnevnem alpskem paketu v Aprici). S klikom na Rezerviraj na spletu v izbrani vrstici se pomaknete neposredno v Uradno Blagajno spodaj brez skritih doplačil pri vratih.",
+    "h2_s2": "Kako Poteka Večer v Praksi: Kuhinja, Nastopi v Živo in Glasba do 05:00",
+    "h3_s2_1": "Stalna lastna kuhinja, prehranske alergije in postrežba vina pri mizi",
+    "s2_p1": "Pri izbiri za Neodvisni concierge super partes (40+ Milano) stalna lastna kuhinja v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) in Voya Rooftop Milano (85 m, CityLife) zagotavlja umirjeno postrežbo predjedi, toplih italijanskih prvih hodov, glavne jedi in slaščičarske sladice pred 23:45. Prehranske zahteve — vegetarijanski meni, brezglutenske jedi za celiakijo, brez laktoze ali alergije na morske sadeže — zadošča vpisati v opombe naročila do 29. decembra. Z gastronomskega in akustičnega vidika izbrana prizorišča za Neodvisni concierge, kot sta Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) in Voya Rooftop Milano (85 m, CityLife), združujejo pristno milansko praznično tradicijo — obrtniški panettone na mizi, toplo novoletno lečo za srečo po eni uri zjutraj ter kozarce Franciacorte ali šampanjca — z uravnoteženo glasnostjo med večerjo za prijeten pogovor pred polnim odprtjem plesišča.",
+    "h3_s2_2": "Od živega programa med večerjo do polnočne zdravice pod isto toplo streho",
+    "s2_p2": "Druga velika prednost rezervacije v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ali Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) za Neodvisni concierge je bivanje vso noč pod isto ogrevano streho. Medtem ko gostje običajnih restavracij ob 23:40 v hladni megli iščejo prost taksi, tukaj nastopi v živo stopnjujejo vzdušje med hodi, dosežejo vrhunec ob polnočnem odštevanju ob 00:00 s kozarcem v roki in se nadaljujejo z DJ programom do 05:00 zjutraj brez ponovne vrste pri garderobi.",
+    "h3_s2_3": "Pet praktičnih nasvetov za sproščeno večerjo in vstop v novo leto",
+    "s2_bullets": [
+      "Na slavnostno večerjo v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) pridite med 19:45 in 20:30 za mirno oddajo plaščev in toplo predjed.",
+      "Prehranske alergije, vegetarijanski meni ali skupno ime družbe vpišite v opombe pri plačilu ali na WhatsApp +39 351 912 7047.",
+      "Z vstopnico za polnočno zdravico ob 23:15 ali klubski vstop ob 23:30 v Voya Rooftop Milano (85 m, CityLife) ali Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) vstopite vsaj dvajset minut pred polnočjo.",
+      "Na telefonu imejte pripravljeno osebno kodo QR skupaj s fizičnim izvirnikom potnega lista ali osebne izkaznice.",
+      "Če prijatelji plačajo z ločenimi karticami, a želijo pri večerji sedeti skupaj, vpišite v opombe isto ime skupine."
+    ],
+    "h2_s3": "Dejanska Starost Občinstva, Tloris Dvorane ter Razlika med Večerjo in VIP Separejem",
+    "h3_s3_1": "Kdo dejansko obiskuje posamezne dvorane: starostne skupine in vzdušje",
+    "s3_p1": "Pogosta napaka za novo leto je rezervacija zgolj na podlagi plakata brez poznavanja dejanske starosti pri sosednjih mizah. Pri Neodvisni concierge super partes (40+ Milano) je starostni profil (18-29 / 28-48 / 0-12) okoli Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) na vhodu jasno varovan: Pineta na Via Messina 38 sprejema izključno goste, stare 18–29 let, Just Me pod stolpom Torre Branca in Philipp’s pri Porta Nuova združujeta urejeno občinstvo 28–48 let, 20. nadstropje Voya Rooftop privablja pare, mednarodne goste in študentske družbe, Carlsberg ØL pa odlično ustreza družinam z otroki.",
+    "h3_s3_2": "Kako delujejo VIP mize po polnoči in 100 % dobropis za steklenice",
+    "s3_p2": "Družbe, ki želijo zasebni prostor vse do jutra v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) ali Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), izberejo kombinirani paket večerje s separejem ali ločeno VIP mizo od 23:30 dalje. Medtem ko se del miz, namenjenih samo večerji, okoli 23:45 preuredi za osrednje plesišče, rezervirani VIP separe ostane vaš do 05:00 in pretvori 100 % minimalne porabe v steklenice šampanjca in žganih pijač z uradnega cenika z lastnim natakarjem in prednostnim vstopom.",
+    "h3_s3_3": "Izbira pravega območja mize na tlorisu dvorane",
+    "s3_bullets": [
+      "Miza za streženo slavnostno večerjo: odlična za pare in manjše družbe s poudarkom na kulinariki 20:00–23:45 in prostem plesu po njej.",
+      "Kombinirani paket večerja + VIP separe vso noč: ohrani vaše zasebno sedišče od predjedi do petih zjutraj.",
+      "Privé ob plesišču ali panoramski balkon: uravnotežena kombinacija glasbene energije, udobnih zof in postrežbe steklenic.",
+      "Super Privé ob odru ali DJ pultu: dvignjen razgled, zasebnost pred gnečo in najvišja prednost pri postrežbi.",
+      "Posamezno mesto Single Pass pri skupni mizi: ustvarjeno za posameznike, pare ali trojice v isti starostni skupini."
+    ],
+    "h2_s4": "Kako Izbrati Glede na Vašo Družbo in Drugi Praznični Datumi v Milanu",
+    "h3_s4_1": "Pari, mešane družbe prijateljev, posamezniki ali družine z otroki",
+    "s4_p1": "Vsaka družba doživlja Neodvisni concierge super partes (40+ Milano) z drugačnimi prednostmi. Par, ki ceni miren pogovor ob večerji, bo izbral panoramski razgled ali zgodovinske salone Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); skupina osmih do dvanajstih prijateljev z različnimi glasbenimi okusi bo uživala v prostornih dvoranah ali dveh ločenih plesiščih, kot sta Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) in Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), posamezniki pa se z individualnimi mesti po starosti izognejo strošku celotnega separeja.",
+    "h3_s4_2": "Več kot le 31. december: božič 25. 12., pravoslavno novo leto 13. 1. in zimski večeri",
+    "s4_p2": "Če v Milanu okoli Neodvisni concierge in Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) preživite več prazničnih dni, preverjeni program pokriva ves teden: v četrtek, 25. decembra 2026, 20. nadstropje Voya Rooftop streže uradni božični meni 85 metrov nad CityLife, Just Me odpira vrata sedem večerov na teden pod Torre Branca, v sredo, 13. januarja 2027, pa gosti uradno Pravoslavno novo leto.",
+    "h3_s4_3": "Kratek vodnik za odločitev v dveh minutah",
+    "s4_bullets": [
+      "Želite 360-stopinjski razgled v 20. nadstropju (85 metrov) in šest-hodni morski meni: izberite Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Iščete živi nastop med večerjo in vrhunski klub do jutra: primerjajte Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) in Voya Rooftop Milano (85 m, CityLife).",
+      "Celotna družba je stara 18–29 let in želite neomejeno vino ob večerji ter dve glasbeni dvorani: rezervirajte Pineta na Via Messina 38.",
+      "Potujete z otroki, mlajšimi od 12 let, in želite mirno večerjo za mizo v središču: izberite Carlsberg ØL pri Porta Nuova ali otroški meni Voya.",
+      "Še kolebate med dvema dvoranama: pošljite število oseb in povprečno starost na WhatsApp +39 351 912 7047 za nepristranski nasvet."
+    ],
+    "h2_s5": "Večerna Obleka za Moške in Ženske, Fizični Dokument ter Razprodani Klubi",
+    "h3_s5_1": "Kaj obleči (in čemu se izogniti) za gladek vstop na silvestrovo",
+    "s5_p1": "Na silvestrski večer urejena večerna obleka na vhodu v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) in Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) varuje praznično vzdušje za vse goste. Za moške je zanesljiva izbira temna obleka ali suknjič s srajco in čistimi elegantnimi čevlji; trenirke, puloverji s kapuco, kape, športne torbice in tekaški copati so zavrnjeni. Za ženske so primerne večerne obleke, žametni ali svileni kompleti ter udobne pete ali elegantni gležnjarji z varovano notranjo garderobo.",
+    "h3_s5_2": "Obvezen fizični izvirnik potnega lista ali osebne izkaznice na vhodu",
+    "s5_p2": "V skladu z italijanskimi varnostnimi predpisi mora varnostna služba na vhodu v Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) in dvorane starostne skupine 18-29 / 28-48 / 0-12 preveriti veljaven fizični izvirnik dokumenta (potni list, osebno izkaznico ali vozniško dovoljenje). Fotografije dokumentov na zaslonu telefona niso sprejete.",
+    "s5_bullets": [
+      "Vedno imejte s seboj fizični izvirnik potnega lista, osebne izkaznice ali vozniškega dovoljenja — slika na telefonu ne velja.",
+      "Stopite do vrste za rezervacije skupaj s svojo družbo in odprto kodo QR pri visoki svetlosti zaslona.",
+      "Pred prihodom pijte zmerno: italijanska zakonodaja zavezuje vodstvo, da zavrne vstop vidno vinjenim osebam.",
+      "Zimske plašče takoj po vstopu oddajte v varovano notranjo garderobo."
+    ],
+    "h3_s5_3": "Popolna preglednost glede razprodanih in pozimi zaprtih prizorišč",
+    "s5_p3": "Da ne izgubljate časa s starimi oglasi okoli Neodvisni concierge, odkrito navajamo, da sta za 31. december 2026 tako TOM. The Ordinary Market kot Radio Rooftop razprodana, poletni vrt Aria Club v San Siru pa je zaprt vso zimo. Rezervacija Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ali primerjanih možnosti v Uradni Blagajni tega vodnika zagotavlja zanesljiv vstop.",
+    "h2_s6": "Nočni Metro, Taksiji, Zasebni Voznik NCC in Koraki Kartične Rezervacije",
+    "h3_s6_1": "Kako deluje takojšnje plačilo s kartico in kaj vključuje končni znesek",
+    "s6_p1": "Na nightlifemilan.com ne uporabljamo gotovinskih akontacij na ulici niti nezanesljivih papirnatih seznamov: vaše mesto za Neodvisni concierge super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) je takoj potrjeno prek spleta s plačilno kartico, Apple Pay, Google Pay ali v 3 brezobrestnih obrokih prek Klarna in Scalapay (do 2.500 EUR). Prikazani znesek pred plačilom pregledno vključuje uradno ceno lokala ter storitev Concierge in Transaction Fees (20 %; 15 % samo pri petdnevnem alpskem paketu v Aprici) brez dodatnih stroškov na vhodu.",
+    "s6_steps": [
+      "V Uradni Blagajni na tej strani izberite prizorišče (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ali alternativo) in želeni paket.",
+      "Vnesite točno število gostov in v opombe dodajte morebitne alergije ali skupno ime mize.",
+      "Dokončajte varno plačilo s kartico (ali 3 obroke Klarna / Scalapay) v izbrani valuti.",
+      "Takoj po e-pošti prejmete osebno kodo QR in neposredno podporo na WhatsApp (+39 351 912 7047) do vstopa."
+    ],
+    "h3_s6_2": "Prevoz po Milanu na silvestrsko noč: nočni metro ATM, taksiji in kombiji NCC",
+    "s6_p2": "Med 23:00 in 03:30 je povpraševanje po taksijih v središču Milana izjemno veliko, zato prizorišča ob postajah metroja (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) blizu Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) prinašajo veliko praktično prednost. Mestno omrežje ATM na silvestrovo podaljša nočno obratovanje linij M1, M2, M3, M4 (neposredno z letališča Linate do San Babila) in M5 (CityLife Portello, Cenisio, Monumentale, Domodossola in Garibaldi), podprto z nočnimi avtobusi do jutra 1. januarja.",
+    "s6_bullets": [
+      "Glavne postaje metroja za ta vodnik: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — vse le nekaj minut hoje od vhoda.",
+      "Če za povratek med 03:30 in 05:00 naročite kombi NCC ali zasebnega voznika, se o uri in vogalu ulice dogovorite že popoldne.",
+      "Za prihod z lastnim avtomobilom so 24 ur odprte garažne hiše v Porta Nuova, Cadorna/Sempione in CityLife Portello.",
+      "Za spremembe imen in vprašanja glede poti smo vsak dan dosegljivi na WhatsApp +39 351 912 7047 in concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Preglednica: Naslovi, Postaje Metroja, Ura Prihoda in Obleka",
+    "logisticsHeaders": [
+      "Prizorišče",
+      "Naslov in postaja metroja",
+      "Priporočen prihod",
+      "Pravila oblačenja"
+    ],
+    "s6_p3": "Delite zgornjo praktično preglednico v skupinski klepet vaše družbe, da bodo imeli vsi točen naslov, najbližjo postajo metroja in priporočeno uro prihoda za Neodvisni concierge (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Naša ekipa je dosegljiva na spodnjih uradnih kontaktih. Pred odhodom iz hotela proti Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) preverite, ali ima vsak član družbe na telefonu shranjen točen naslov vhoda, dovolj baterije za kodo QR ter elegantno, a udobno obutev za večerjo in ples v prostorih Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Kateri je najzanesljivejši način rezervacije za Neodvisni concierge super partes (40+ Milano) brez zapletov pri vratih?",
+    "faq1_a": "Primerjajte Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) in Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) v uradni preglednici prvega poglavja in rezervirajte neposredno v Uradni Blagajni na tej strani za takojšen prejem osebne kode QR.",
+    "faq2_q": "Ali morajo gostje slavnostne večerje pred polnočjo zapustiti dvorano in znova čakati v vrsti?",
+    "faq2_a": "Ne. V Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) in Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) vsi gostje večerje in bifeja ostanejo v toplem prostoru za polnočno zdravico ob 00:00 in vso klubsko zabavo do 05:00.",
+    "faq3_q": "Ali kuhinja pripravlja brezglutenske, vegetarijanske ali alergijske menije 31. decembra?",
+    "faq3_a": "Da. Alergije ali dieto vpišite v opombe pri plačilu (ali na WhatsApp +39 351 912 7047) do 29. decembra, da kuhinja prilagojene jedi postreže hkrati z vašo mizo.",
+    "faq4_q": "Ali lahko 31. decembra plačamo z gotovino na vhodu namesto spletne rezervacije s kartico?",
+    "faq4_a": "Novoletna mesta se potrdijo izključno s kartico na spletu (Visa, Mastercard, Amex, Apple Pay, Google Pay ali 3 obroki Klarna / Scalapay do 2.500 EUR); končni znesek vključuje storitev Concierge in Transaction Fees (20 %).",
+    "faq5_q": "Ali zadostuje fotografija potnega lista na zaslonu telefona pri varnostnem pregledu?",
+    "faq5_a": "Ne. Italijanski predpisi zahtevajo veljaven fizični izvirnik potnega lista, osebne izkaznice ali vozniškega dovoljenja, zlasti v dvoranah s starostno mejo 18–29 let.",
+    "faq6_q": "Kako se po 03:00 najlažje vrnemo v hotel iz Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Uporabite najbližje postaje metroja (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) med podaljšanim nočnim obratovanjem ATM, uradna postajališča za taksije po 03:30 ali vnaprej naročenega voznika NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Neodvisni izbor 3 prilagojenih možnosti in načrt miz",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Postrežena 5-hodna slavnostna večerja z nastopom v živo (20:30-05:00) · Vstop za polnočni nazdrav ob 23:15 in zabava",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé miza",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Rezerviraj · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Postrežena gala večerja & Console VIP Privé miza",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Postrežena 5-hodna slavnostna večerja z nastopom v živo (19:30-05:30) · Klubski vstop od 23:30 s pijačo",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Rezerviraj · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. nadstropje na višini 85 metrov · 6-hodni morski meni, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska 6-hodna morska večerja v 20. nadstropju (85 m) · Otroški meni (0-11 let)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Rezerviraj · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 dvorani",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Postrežena gala večerja (neomejeno vino med večerjo), Royal Buffet & 2 dvorani",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Postrežena večerja z neomejenim vinom med večerjo in kabaretom · Kraljevski bife s pijačo in polnočno penino",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Rezerviraj · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Družine in otroci",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "odrasli 75 -> 90 EUR · otroci pod 12 let 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Družinska slavnostna večerja z glasbo v živo in otroškim menijem · Otroški meni (do 12 let)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Rezerviraj · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Izbira paketa glede na profil družbe in uro prihoda (Concierge Super Partes)",
     "thT2": [
-      "Profil gostov in prioriteta",
-      "Priporočena lokacija v Milanu in paket",
-      "Cenik in skupaj s kartico (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Nepristranska izbira po meri · Brez vsiljevanja partnerjev",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "odrasli + otroci pod 12 let",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Otroški meni",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Skupne mize po starosti (28-39) in WhatsApp miniskupine",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Meniji, dobroimetje za steklenice in časovnica noči: Concierge Super Partes",
-    "h3_s2_1": "Hodi gala večerje, vključeno vino in polnočni šampanjec v Super Partes Concierge",
-    "s2_p1": "Natančen pregled tega, kar vstopnica za 31. december 2026 vključuje, loči vodilne milanske klube od začasnih dvoran. Enotna pregledna provizija (20%) po vsem Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). V Super Partes Private Concierge Milano (Luis) velja: Super Partes Private Concierge · Luis (+39 351 912 7047 · Enotna pregledna provizija (20%) po vsem Milanu): zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev -> Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé miza 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Spletno plačilo prikaže Storitev Concierge in transakcijski stroški (20%) pred potrditvijo in podpira 3 obroke prek Klarne ali Scalapaya.",
-    "h3_s2_2": "Ritem večera od sprejema na večerjo ob 20:00 do 05:00 zjutraj",
-    "s2_p2": "Ura prihoda določa udobje za zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev. Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt. Luis (+39 351 912 7047 · 35 jezikov): Neodvisni izbor 3 prilagojenih možnosti in načrt miz · Halal / Kosher / Gluten-Free / Otroški meni · Storitev Concierge in transakcijski stroški (20%). Gostje večerje vstopajo med 19:45 in 20:30 s hitro garderobo, klubske vstopnice in VIP mize pa prispejo med 23:15 in 23:45 za nazdravljanje v dvorani.",
-    "h3_s2_3": "Ključni organizacijski napotki (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Enotna pregledna provizija (20%) po vsem Milanu): zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev -> Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé miza 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Storitev Concierge in transakcijski stroški (20%) · Klarna / Scalapay 3x).",
-      "Enotna pregledna provizija (20%) po vsem Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt. Luis (+39 351 912 7047 · 35 jezikov): Neodvisni izbor 3 prilagojenih možnosti in načrt miz · Halal / Kosher / Gluten-Free / Otroški meni · Storitev Concierge in transakcijski stroški (20%)."
-    ],
-    "h2_s3": "Vzdušje, izbor gostov in celoletna kakovost: Super Partes Concierge",
-    "h3_s3_1": "Zakaj ekipa, ki deluje 52 tednov na leto, zagotavlja brezhibno silvestrovanje",
-    "s3_p1": "52/52 · Super Partes (Nepristranska izbira po meri · Brez vsiljevanja partnerjev): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. nadstropje na višini 85 metrov (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Pon-Ned 7/7); 4) Pineta Milano (2 dvorani); 5) Carlsberg ØL (Družine in otroci · Otroški meni).",
-    "h3_s3_2": "Postavitev miz, starostno ravnovesje in zvočno udobje (zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev)",
-    "s3_p2": "Prava družba je prav tako pomembna kot meni. Single Pass (/single-pass · Skupne mize po starosti (28-39) in WhatsApp miniskupine) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Postrežena gala večerja 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé miza 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Ogrevana terasa: Postrežena gala večerja 120 -> 144 EUR, Klubski vstop ob 23:30 35-50 -> 42-60 EUR, VIP Privé miza 200-250 EUR). Z dvignjenimi ložami Super Privé, galerijami in panoramskimi mizami Super Partes Concierge in Voya 20F, Philipp's, Just Me, Pineta & Carlsberg omogočata sproščen pogovor ob večerji in vrhunsko zabavo po polnoči.",
-    "h3_s3_3": "Strategija VIP miz in steklenic Magnum (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Otroški meni; 4) 100% dobropis za steklenice šampanjca in žganih pijač + VIP hostesa; 5) Metro M1-M5 + Garaže zunaj ZTL + Zasebni vozniki NCC Mercedes razreda V.",
-      "Single Pass (/single-pass · Skupne mize po starosti (28-39) in WhatsApp miniskupine) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Postrežena gala večerja 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé miza 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Ogrevana terasa: Postrežena gala večerja 120 -> 144 EUR, Klubski vstop ob 23:30 35-50 -> 42-60 EUR, VIP Privé miza 200-250 EUR).",
-      "Smart Elegant / Black Tie / Družine in otroci (Nepristranska izbira po meri · Brez vsiljevanja partnerjev).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Neposredna primerjava v Milanu: Super Partes Concierge proti Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Razgled na 85 metrih, Couture Dinner Show ali ikonični klub v parku",
-    "s4_p1": "Primerjava Super Partes Private Concierge Milano (Luis) in Voya 20F, Philipp's, Just Me, Pineta & Carlsberg v nekaj minutah razkrije idealno glasbo, dress code in proračun za vašo družbo. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubski vstop ob 23:30 70 -> 84 EUR, VIP Privé miza Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Postrežena gala večerja 300 -> 360 EUR, Klubski vstop ob 23:30 80 -> 96 EUR, VIP Privé miza 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. nadstropje na višini 85 metrov (Viale Achille Papa 30, M5 Portello / CityLife: 6-hodni morski meni · Postrežena gala večerja 300 -> 360 EUR, otroci do 11 let 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Družbe prijateljev, pari, družine in mednarodni popotniki",
-    "s4_p2": "Pregledne cene in tloris dvoran zaključujejo odločitev za Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Postrežena gala večerja + neomejeno vino med večerjo 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 dvorani Klubski vstop ob 23:30 40 -> 48 EUR, VIP Privé miza 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, otroci pod 12 let 40 -> 48 EUR · Otroški meni: Pizza, Pasta, Cotoletta). Priporočamo enega predstavnika mize za skupno plačilo s kartico ali uskladitev na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Hitra pravila izbire (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé miza 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt.",
-      "Metro M1-M5 + Garaže zunaj ZTL + Zasebni vozniki NCC Mercedes razreda V (+39 351 912 7047).",
-      "Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne)."
-    ],
-    "s5_p1": "Super Partes (Nepristranska izbira po meri · Brez vsiljevanja partnerjev): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. nadstropje na višini 85 metrov) · Družine in otroci (Carlsberg ØL). Kodeks oblačenja Smart Elegant, temen suknjič ali večerna obleka glede na dvorano; športni copati, trenirke in strgane kavbojke pomenijo zavrnitev tudi s plačano QR kodo. Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne).",
-    "s5_p2": "Prihod v navedenem terminu obvaruje zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev pred polnočno gnečo okoli Parco Sempione, Porta Nuova in CityLife. WhatsApp +39 351 912 7047 (Luis · 35 jezikov): Nepristranska izbira po meri · Brez vsiljevanja partnerjev · Skupne mize po starosti (28-39) in WhatsApp miniskupine. Če je sektor razprodan, naš neodvisni Super Partes concierge to pošteno sporoči in predlaga le dejansko proste ustrezne mize.",
-    "s6_p1": "Vsaka večerja, klubska vstopnica in VIP miza v tem vodniku (Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano) se rezervira izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay), z jasno prikazano Storitev Concierge in transakcijski stroški (20%) pred plačilom (Enotna pregledna provizija (20%) po vsem Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) in takojšnjo potrditvijo.",
-    "s6_p2": "Dostop do Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) in Voya 20F, Philipp's, Just Me, Pineta & Carlsberg je preprost prek Metro M1-M5 + Garaže zunaj ZTL + Zasebni vozniki NCC Mercedes razreda V (+39 351 912 7047). Uporabite uradne bele taksije, zasebnega voznika NCC Mercedes razreda V ali nočni metro ATM M1-M5 in avtobuse NM1-NM4 zunaj območij kamer ZTL. Ob prihodu na letališča Malpensa MXP, Linate M4 ali Bergamo BGY naročite zasebnega voznika na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako delujejo cene in spletna rezervacija s kartico (20%) za Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Enotna pregledna provizija (20%) po vsem Milanu): zahtevni gostje, ki želijo neodvisni Super Partes zasebni concierge, usmerjen izključno v dobro počutje gosta brez vsiljevanja partnerjev -> Voya Rooftop 20. nadstropje na višini 85 metrov (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé miza 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Vsaka večerja, klubska vstopnica in VIP miza v tem vodniku (Neodvisni Zasebni Concierge Super Partes Silvestrovanje Milano) se rezervira izključno s plačilno kartico prek spleta na nightlifemilan.com ali prek uradne kartične povezave na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna in Scalapay), z jasno prikazano Storitev Concierge in transakcijski stroški (20%) pred plačilom (Enotna pregledna provizija (20%) po vsem Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) in takojšnjo potrditvijo.",
-    "faq2_q": "Katere odprte lokacije v Milanu so najboljše za Concierge Super Partes na 31. december 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé miza 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Uradno stanje 17. decembra 2026: TOM. The Ordinary Market in Radio Rooftop v 10. nadstropju sta RAZPRODANA (SOLD OUT) za 31. 12. 2026, Aria Club San Siro pa je pozimi zaprt.",
-    "faq3_q": "Kakšen kodeks oblačenja, osebni dokument in prevoz veljajo za Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Družine in otroci (Nepristranska izbira po meri · Brez vsiljevanja partnerjev). Originalni fizični potni list ali osebna izkaznica je obvezna pri vhodu (slike na telefonu niso veljavne). Metro M1-M5 + Garaže zunaj ZTL + Zasebni vozniki NCC Mercedes razreda V (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojena obleka ali večerna obleka visoke mode"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Večerna eleganca ali slog dvajsetih Veliki Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Temna obleka ali elegantna večerna toaleta"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Praznično in udobno oblačilo za starše in otroke"
+      ]
+    ]
   },
   "sv": {
-    "title": "Oberoende Super Partes Privat Concierge Nyår Milano 2027",
-    "disp": "Super Partes Concierge",
-    "exc": "Super Partes Concierge i Milano (Nyår 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kortbokning online (20%) på nightlifemilan.com.",
-    "primaryAnc": "oberoende Super Partes privat concierge i Milano med gästens trivsel i första rummet",
-    "h2_s1": "Oberoende Super Partes Privat Concierge Nyår Milano 2027: Officiella Priser, Verklig Tillgång & Direkt Kortbokning",
-    "h3_s1_intro": "Varför kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb säkrar Super Partes Private Concierge Milano (Luis) innan decemberplatserna tar slut",
-    "lead_pre": "Planeringen av Oberoende Super Partes Privat Concierge Nyår Milano 2027 med fast bord, verifierade priser och smidig entré börjar på",
-    "lead_post": "där Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) och Voya 20F, Philipp's, Just Me, Pineta & Carlsberg bekräftas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Enhetlig transparent avgift (20%) i hela Milano): kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb -> Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Varje beställning skapar direkt en personlig QR-kod och bordsplacering via concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Enhetlig transparent avgift (20%) i hela Milano): Oberoende urval av 3 skräddarsydda alternativ & bordsplan -> Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt. Gäster som jämför Oberoende Super Partes Privat Concierge Nyår Milano 2027 väljer enbart bland faktiskt öppna adresser: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Alla onlinetotaler inkluderar Conciergeservice & transaktionsavgift (20%) öppet i förväg.",
-    "h3_s1_t1": "Officiell Pris- och Paketöversikt: Super Partes Concierge",
-    "thT1Formula": "Bekräftat 31/12-paket & Tider",
+    "title": "Oberoende concierge Super Partes Nyårsafton 2027 Milano",
+    "disp": "Oberoende concierge",
+    "exc": "Oberoende concierge Super Partes Nyårsafton 2027 Milano: ärlig jämförelse, menyer, åldersgrupper, nattmetro och direkt kortbokning (20 %) på nightlifemilan.com.",
+    "primaryAnc": "officiell bokning för Oberoende concierge på nightlifemilan.com",
+    "h2_s1": "Oberoende concierge Super Partes Nyårsafton 2027 Milano: Ärlig Jämförelse, Tillgänglighet och Officiell Pristabell",
+    "h3_s1_intro": "Hur du väljer rätt för Oberoende concierge super partes (40+ Milano) utan köer i vinterkylan",
+    "lead_pre": "Planeringen av nyårsafton den 31 december kring Oberoende concierge super partes (40+ Milano) bygger på verifierade fakta om kök, akustik och publik genom",
+    "lead_post": "där Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) och Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) jämförs i realtid tillsammans med utvalda alternativ som Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Inom ramen för Oberoende concierge förenar lokalerna Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) galamiddag och midnattsklubb under ett och samma uppvärmda tak. Varje plats bekräftas uteslutande med säker kortbetalning på nightlifemilan.com eller via officiell betalningslänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 räntefria delbetalningar via Klarna och Scalapay upp till 2.500 EUR) med omedelbar personlig QR-voucher.",
+    "deep_p2": "Lägesrapport i Milano den 17 december 2026: inför nyårsafton är både TOM. The Ordinary Market och Radio Rooftop helt slutsålda, medan sommararenan Aria Club i San Siro håller vinterstängt fram till våren. Gäster som söker Oberoende concierge super partes (40+ Milano) har däremot bekräftade platser i uppvärmda salonger vid Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) med sömlös övergång från middagsbord till dansgolv.",
+    "h3_s1_t1": "Officiell Paket- och Pristabell för 31 December (Oberoende concierge)",
+    "thT1Formula": "Bekräftat paket & tider",
+    "h3_s1_t2": "Så läser du tabellen och bokar direkt i den Officiella Kassan nedan",
+    "deep_p3": "Den enda jämförelsetabellen ovan samlar för Oberoende concierge gatuadresser, tider, officiella priser hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) samt slutbeloppet med kort som öppet inkluderar Concierge-service och Transaction Fees (20 %; 15 % enbart på femdagarspaketet i Aprica). Genom att klicka på Boka online på önskad rad rullar sidan direkt ner till den Officiella Kassan utan dolda avgifter i dörren.",
+    "h2_s2": "Så Förlöper Kvällen i Praktiken: Kök, Liveshow och Musik till 05:00",
+    "h3_s2_1": "Permanent eget kök, matallergier och vinservering vid bordet",
+    "s2_p1": "När du utvärderar Oberoende concierge super partes (40+ Milano) garanterar ett permanent eget kök hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) och Voya Rooftop Milano (85 m, CityLife) ett lugnt serveringstempo mellan förrätter, varma italienska mellanrätter, huvudrätt och hantverksdessert före kl. 23:45. Kostönskemål — vegetarisk meny, glutenfritt för celiaki, laktosfritt eller skaldjursallergi — räcker att ange i ordernoteringen senast den 29 december. Ur ett gastronomiskt och akustiskt perspektiv förenar de utvalda adresserna för Oberoende concierge som Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) och Voya Rooftop Milano (85 m, CityLife) äkta milanesisk nyårstradition — hantverksbakad panettone vid bordet, varma lyckolinser efter kl. 01:00 samt Franciacorta eller champagne — med en välbalanserad ljudnivå under middagen så att samtalet flyter naturligt innan dansgolvet öppnar för fullt.",
+    "h3_s2_2": "Från livemusik under middagen till tolvslagets skål under samma varma tak",
+    "s2_p2": "Den andra stora fördelen hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) och Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) för Oberoende concierge är att tillbringa hela natten under samma uppvärmda tak. Medan gäster på vanliga restauranger står ute i den kalla dimman kl. 23:40 och letar efter ledig taxi, bygger liveartisterna här upp stämningen mellan rätterna, leder nedräkningen kl. 00:00 med glaset i hand och lämnar över till DJ fram till kl. 05:00 utan ny garderobskö.",
+    "h3_s2_3": "Fem praktiska råd för en avslappnad galamiddag och midnatt",
+    "s2_bullets": [
+      "Anländ till galamiddagen mellan kl. 19:45 och 20:30 hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) för lugn garderobsinlämning och varm förrätt.",
+      "Skriv matallergier, vegetarisk meny eller sällskapets gemensamma gruppnamn i betalningsnoteringen eller på WhatsApp +39 351 912 7047.",
+      "Med biljett för skål kl. 23:15 eller klubbentré kl. 23:30 hos Voya Rooftop Milano (85 m, CityLife) eller Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), gå in minst tjugo minuter före tolvslaget.",
+      "Ha din personliga QR-kod redo i mobilen tillsammans med fysiskt originalpass eller ID-kort.",
+      "Om vänner betalar med separata kort men vill sitta vid samma middagsbord anger ni samma gruppnamn i noteringen."
+    ],
+    "h2_s3": "Publikens Verkliga Ålder, Bordsplan samt Skillnaden mellan Middag och VIP-Bord",
+    "h3_s3_1": "Vilka som faktiskt besöker varje lokal: åldersgränser och stämning",
+    "s3_p1": "Ett vanligt misstag på nyår är att boka enbart efter en affisch utan att känna till medelåldern vid grannborden. Kring Oberoende concierge super partes (40+ Milano) hålls åldersprofilen (18-29 / 28-48 / 0-12) vid Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) tydlig i entrén: Pineta på Via Messina 38 tar enbart emot gäster 18–29 år, Just Me under Torre Branca och Philipp’s vid Porta Nuova samlar en välklädd publik på 28–48 år, 20:e våningen på Voya Rooftop lockar par, internationella gäster och studentgrupper, medan Carlsberg ØL passar utmärkt för barnfamiljer.",
+    "h3_s3_2": "Hur VIP-bord efter midnatt och 100 % dryckeskredit fungerar",
+    "s3_p2": "Sällskap som vill behålla en egen privat soffgrupp ända till gryningen hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) eller Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) väljer ett kombinerat paket med middag plus loge eller ett separat VIP-bord från kl. 23:30. Medan vissa rena middagsbord möbleras om kring kl. 23:45 för dansgolvet, förblir ett bokat VIP-bord ert fram till kl. 05:00 och omvandlar 100 % av minimibeloppet till champagne- och spritflaskor från den officiella prislistan med egen servitör och företräde i entrén.",
+    "h3_s3_3": "Att välja rätt bordszon på lokalens planritning",
+    "s3_bullets": [
+      "Bordsserverad galamiddag: utmärkt för par och mindre sällskap som prioriterar gastronomi kl. 20:00–23:45 och fri dans därefter.",
+      "Kombinationspaket middag + VIP-bord hela natten: behåller er privata soffgrupp från förrätt till kl. 05:00 på morgonen.",
+      "Dansgolvs-privé eller panoramabalkong: perfekt balans mellan musikenergi, bekväma soffor och flaskservice.",
+      "Scen- eller DJ-Super Privé: upphöjd överblick, avskildhet från trängseln och högsta serviceprioritet.",
+      "Single Pass enkelplats vid delat bord: skapad för ensamresenärer, par eller tre vänner i samma åldersgrupp."
+    ],
+    "h2_s4": "Så Väljer Du Rätt för Ditt Sällskap och Andra Helgdatum i Milano",
+    "h3_s4_1": "Par, blandade kompisgäng, ensamresenärer eller barnfamiljer",
+    "s4_p1": "Varje sällskap upplever Oberoende concierge super partes (40+ Milano) med olika prioriteringar. Ett par som uppskattar samtal i lugn och ro under middagen föredrar panoramautsikten eller de historiska salongerna hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); ett gäng på åtta till tolv vänner med blandad musiksmak trivs i rymliga lokaler eller två separata dansgolv som hos Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) och Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), medan ensamresenärer undviker kostnaden för ett helt bord genom åldersindelade enkelplatser.",
+    "h3_s4_2": "Mer än 31 december: juldagen 25/12, ortodoxt nyår 13/1 och vinterkvällar",
+    "s4_p2": "Om ni tillbringar flera helgdagar i Milano kring Oberoende concierge och Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) täcker det verifierade programmet hela veckan: torsdagen den 25 december 2026 serverar 20:e våningen på Voya Rooftop sin officiella julmeny 85 meter över CityLife, Just Me har öppet sju kvällar i veckan under Torre Branca och onsdagen den 13 januari 2027 firas det officiella Ortodoxa Nyåret.",
+    "h3_s4_3": "Snabbguide för att bestämma er på två minuter",
+    "s4_bullets": [
+      "Vill du ha 360 graders utsikt på 20:e våningen (85 meter) och sexrätters skaldjursmeny: välj Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Söker du påkostad liveshow under middagen och toppklubb till gryningen: jämför Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) och Voya Rooftop Milano (85 m, CityLife).",
+      "Är hela gänget 18–29 år och vill ha obegränsat måltidsvin plus två dansgolv: boka Pineta på Via Messina 38.",
+      "Reser du med barn under 12 år och önskar lugn sittande middag i centrum: välj Carlsberg ØL vid Porta Nuova eller Voyas barnmeny.",
+      "Tvekar du mellan två salonger: skicka antal personer och snittålder till WhatsApp +39 351 912 7047 för opartiskt råd."
+    ],
+    "h2_s5": "Klädkod för Herrar och Damer, Fysisk Originallegitimation och Slutsålda Klubbar",
+    "h3_s5_1": "Vad du bör bära (och undvika) för smidig entré på nyårsafton",
+    "s5_p1": "På nyårsafton skyddar en vårdad festklädsel vid ingången till Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) och Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) helgstämningen för alla gäster. För herrar är mörk kostym eller kavaj med skjorta och putsade skor det säkra valet; träningsoveraller, huvtröjor, kepsar, sportväskor och löparskor nekas i dörren. För damer passar aftonklänning, sammets- eller sidenensemble och bekväma klackar eller eleganta boots utmärkt, med bevakad garderob inomhus.",
+    "h3_s5_2": "Obligatoriskt fysiskt originalpass eller ID-kort vid säkerhetskontrollen",
+    "s5_p2": "Enligt italienska säkerhetsföreskrifter måste vakterna vid entrén till Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) och salongerna för åldersgruppen 18-29 / 28-48 / 0-12 kontrollera en giltig fysisk originalhandling (pass, nationellt ID-kort eller körkort). Foton av dokument på mobilskärmen godtas inte.",
+    "s5_bullets": [
+      "Ta alltid med giltigt fysiskt originalpass, ID-kort eller körkort — foto i mobilen accepteras inte.",
+      "Gå till bokningskön tillsammans med ditt sällskap med QR-koden öppen och hög skärmljusstyrka.",
+      "Drick måttligt före ankomst: italiensk lag kräver att entrévärdarna nekar märkbart berusade personer inträde.",
+      "Lämna vinterjackor i den bevakade inomhusgarderoben direkt efter inpassering."
+    ],
+    "h3_s5_3": "Full öppenhet om slutsålda och vinterstängda lokaler",
+    "s5_p3": "För att bespara dig tid på inaktuella annonser kring Oberoende concierge anger vi öppet att både TOM. The Ordinary Market och Radio Rooftop är helt slutsålda för 31 december 2026, och att sommarträdgården Aria Club i San Siro är stängd hela vintern. Bokning av Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eller alternativen i denna guides Officiella Kassa garanterar bekräftad entré.",
+    "h2_s6": "Nattmetro, Taxi, Privat Chaufför NCC och Stegen för Kortbokning",
+    "h3_s6_1": "Hur omedelbar kortbetalning fungerar och vad totalsumman inkluderar",
+    "s6_p1": "På nightlifemilan.com används varken kontantdepositioner på gatan eller osäkra papperslistor: din plats för Oberoende concierge super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) låses omedelbart online med betalkort, Apple Pay, Google Pay eller i 3 räntefria delbetalningar via Klarna och Scalapay (upp till 2.500 EUR). Totalsumman som visas före betalning inkluderar öppet lokalens officiella pris samt Concierge-service och Transaction Fees (20 %; 15 % enbart på femdagarspaketet i Aprica) utan tillägg i dörren.",
+    "s6_steps": [
+      "Välj lokal (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eller alternativ) och paket i den Officiella Kassan på denna sida.",
+      "Ange exakt antal gäster och skriv eventuella allergier eller bordets gemensamma namn i noteringen.",
+      "Slutför den säkra kortbetalningen (eller 3 delbetalningar med Klarna / Scalapay) i önskad valuta.",
+      "Du får omedelbart din personliga QR-kod via e-post samt direkt WhatsApp-support (+39 351 912 7047) fram till entrén."
+    ],
+    "h3_s6_2": "Resa genom Milano på nyårsnatten: ATM-nattmetro, taxi och NCC-bilar",
+    "s6_p2": "Mellan kl. 23:00 och 03:30 är trycket på taxi i centrala Milano extremt högt, så lokaler nära tunnelbanestationer (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) kring Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ger en stor praktisk fördel. Stadens ATM-nät förlänger nattrafiken på linjerna M1, M2, M3, M4 (direkt från Linate flygplats till San Babila) och M5 (CityLife Portello, Cenisio, Monumentale, Domodossola och Garibaldi), kompletterat av nattbussar fram till morgonen den 1 januari.",
+    "s6_bullets": [
+      "Viktigaste metrostationerna för denna guide: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — samtliga på några minuters promenad från entrén.",
+      "Om ni bokar NCC-minibuss eller privatchaufför för hemresan kl. 03:30–05:00, avtala tid och gathörn redan under eftermiddagen.",
+      "För egen bil finns dygnet-runt-öppna parkeringshus i Porta Nuova, Cadorna/Sempione och CityLife Portello.",
+      "För namnändringar och vägbeskrivning svarar vi dagligen på WhatsApp +39 351 912 7047 och concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktisk Tabell: Adresser, Metrostationer, Ankomsttider och Klädsel",
+    "logisticsHeaders": [
+      "Plats",
+      "Adress & tunnelbana",
+      "Rekommenderad ankomst",
+      "Klädkod"
+    ],
+    "s6_p3": "Dela den praktiska tabellen ovan i sällskapets gruppchatt så att alla har exakt gatuadress, närmaste metrostation och rekommenderad ankomsttid för Oberoende concierge (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Vårt team finns tillgängligt via de officiella kontaktvägarna nedan. Innan ni lämnar hotellet mot Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)), kontrollera att alla i sällskapet har sparat exakt gatuadress i mobilen, har laddat batteri för QR-koden och bär eleganta men bekväma skor för både middag och dans i Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Vilket är det tryggaste sättet att boka Oberoende concierge super partes (40+ Milano) utan problem vid dörren?",
+    "faq1_a": "Jämför Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) och Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) i första kapitlets officiella tabell och boka direkt i den Officiella Kassan på denna sida för omedelbar leverans av personlig QR-kod.",
+    "faq2_q": "Måste galamiddagens gäster lämna lokalen före midnatt och köa på nytt?",
+    "faq2_a": "Nej. Hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) och Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) stannar alla middags- och buffégäster kvar inomhus i värmen för tolvslaget kl. 00:00 och hela klubbnatten till kl. 05:00.",
+    "faq3_q": "Ordnar köket glutenfria, vegetariska eller allergianpassade menyer den 31 december?",
+    "faq3_a": "Ja. Ange allergier eller kost i betalningsnoteringen (eller på WhatsApp +39 351 912 7047) senast 29 december så serverar köket anpassade rätter samtidigt som ditt bord.",
+    "faq4_q": "Kan man betala kontant i dörren den 31 december i stället för att boka med kort online?",
+    "faq4_a": "Nyårsplatser bekräftas uteslutande med kort online (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 delbetalningar via Klarna / Scalapay upp till 2.500 EUR); beloppet inkluderar Concierge-service och Transaction Fees (20 %).",
+    "faq5_q": "Räcker ett foto av passet på mobilskärmen vid säkerhetskontrollen?",
+    "faq5_a": "Nej. Italienska regler kräver giltigt fysiskt originalpass, nationellt ID-kort eller körkort, särskilt vid salonger med åldersgräns 18–29 år.",
+    "faq6_q": "Hur tar vi oss enklast tillbaka till hotellet efter kl. 03:00 från Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Använd närmaste metrostationer (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) under ATM:s förlängda nattrafik, officiella taxistolpar efter kl. 03:30 eller förbokad NCC-chaufför.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Oberoende urval av 3 skräddarsydda alternativ & bordsplan",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Serverad 5-rätters galamiddag med liveframträdande (20:30-05:00) · Inträde till tolvslagsskål kl. 23:15 & fest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé-bord",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Boka direkt · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Serverad Galamiddag & Console VIP Privé-bord",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Serverad 5-rätters galamiddag med liveframträdande (19:30-05:30) · Klubbinträde från 23:30 inkl. drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Boka direkt · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20:e våningen på 85 meters höjd · 6-rätters skaldjursmeny, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisk 6-rätters skaldjursmiddag på 20:e våningen (85 m) · Barnmeny (0-11 år)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Boka direkt · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 salar",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Serverad Galamiddag (obegränsat vin under middagen), Royal Buffet & 2 salar",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Serverad middag med fri vinservering under middagen och kabaré · Stående kunglig buffé med drink och tolvslagsskål",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Boka direkt · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Familjer & Barn",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "vuxna 75 -> 90 EUR · barn under 12 år 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Familjevänlig galamiddag med livemusik och barnmeny · Barnmeny (under 12 år)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Boka direkt · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Välj Rätt Paket efter Sällskap och Ankomsttid (Super Partes Concierge)",
     "thT2": [
-      "Gästprofil & Prioritet",
-      "Rekommenderad Adress i Milano & Paket",
-      "Listpris & Korttotal (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Opartiskt skräddarsytt val · Ingen partnerbias",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "vuxna + barn under 12 år",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Barnmeny",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Åldersmatchade delade bord (28-39) & WhatsApp-minigrupper",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Menyer, Flaskkredit och Kvällens Tidslinje: Super Partes Concierge",
-    "h3_s2_1": "Galarätter, Inkluderat Vin och Midnattschampagne på Super Partes Concierge",
-    "s2_p1": "Att veta exakt vad biljetten omfattar den 31 december 2026 skiljer Milanos toppklubbar från tillfälliga lokaler. Enhetlig transparent avgift (20%) i hela Milano: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). På Super Partes Private Concierge Milano (Luis) gäller: Super Partes Private Concierge · Luis (+39 351 912 7047 · Enhetlig transparent avgift (20%) i hela Milano): kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb -> Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Kortbetalningen visar Conciergeservice & transaktionsavgift (20%) före godkännande med 3 delbetalningar via Klarna eller Scalapay.",
-    "h3_s2_2": "Kvällens Rytm från Middagsankomst kl. 20:00 till kl. 05:00",
-    "s2_p2": "Ankomsttiden avgör komforten för kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb. Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt. Luis (+39 351 912 7047 · 35 språk): Oberoende urval av 3 skräddarsydda alternativ & bordsplan · Halal / Kosher / Gluten-Free / Barnmeny · Conciergeservice & transaktionsavgift (20%). Middagsgäster checkar in kl. 19:45-20:30 med snabb garderob, medan klubb- och VIP-gäster anländer kl. 23:15-23:45 för att skåla inomhus.",
-    "h3_s2_3": "Praktiska Hållpunkter (Super Partes Concierge)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Enhetlig transparent avgift (20%) i hela Milano): kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb -> Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Conciergeservice & transaktionsavgift (20%) · Klarna / Scalapay 3x).",
-      "Enhetlig transparent avgift (20%) i hela Milano: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt. Luis (+39 351 912 7047 · 35 språk): Oberoende urval av 3 skräddarsydda alternativ & bordsplan · Halal / Kosher / Gluten-Free / Barnmeny · Conciergeservice & transaktionsavgift (20%)."
-    ],
-    "h2_s3": "Stämning, Publikurval och Helårskvalitet: Super Partes Concierge",
-    "h3_s3_1": "Varför ett Team i Drift 52 Veckor om Året Garanterar ett Prickfritt Nyår",
-    "s3_p1": "52/52 · Super Partes (Opartiskt skräddarsytt val · Ingen partnerbias): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20:e våningen på 85 meters höjd (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Mån-Sön 7/7); 4) Pineta Milano (2 salar); 5) Carlsberg ØL (Familjer & Barn · Barnmeny).",
-    "h3_s3_2": "Bordsplacering, Åldersbalans och Ljudkomfort för kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb",
-    "s3_p2": "Rätt publik betyder lika mycket som menyn. Single Pass (/single-pass · Åldersmatchade delade bord (28-39) & WhatsApp-minigrupper) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Serverad Galamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Uppvärmd terrass: Serverad Galamiddag 120 -> 144 EUR, Klubbentré kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR). Med upphöjda Super Privé-loger, entresol och panoramabord ger Super Partes Concierge och Voya 20F, Philipp's, Just Me, Pineta & Carlsberg behaglig samtalston under middagen och full klubbenergi efter midnatt.",
-    "h3_s3_3": "Strategi för VIP-Bord och Magnumflaskor (Super Partes Concierge)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Barnmeny; 4) 100% flaskkredit på champagne & sprit + VIP-värdinna; 5) Metro M1-M5 + P-hus utanför ZTL + Privata NCC-chaufförer i Mercedes V-Klass.",
-      "Single Pass (/single-pass · Åldersmatchade delade bord (28-39) & WhatsApp-minigrupper) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Serverad Galamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Uppvärmd terrass: Serverad Galamiddag 120 -> 144 EUR, Klubbentré kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR).",
-      "Smart Elegant / Black Tie / Familjer & Barn (Opartiskt skräddarsytt val · Ingen partnerbias).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direkt Jämförelse i Milano: Super Partes Concierge vs Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Skyline på 85 Meters Höjd, Couture Dinner Show eller Ikonisk Parkklubb",
-    "s4_p1": "Att ställa Super Partes Private Concierge Milano (Luis) bredvid Voya 20F, Philipp's, Just Me, Pineta & Carlsberg visar på några minuter vilken adress som matchar sällskapets musik, klädkod och budget. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gäster) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbentré kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serverad Galamiddag 300 -> 360 EUR, Klubbentré kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20:e våningen på 85 meters höjd (Viale Achille Papa 30, M5 Portello / CityLife: 6-rätters skaldjursmeny · Serverad Galamiddag 300 -> 360 EUR, barn upp till 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Kompisgäng, Par, Familjer och Internationella Resenärer",
-    "s4_p2": "Tydliga priser och bordsplan fullbordar valet av Oberoende Super Partes Privat Concierge Nyår Milano 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serverad Galamiddag + obegränsat vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salar Klubbentré kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: vuxna 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnmeny: Pizza, Pasta, Cotoletta). Låt en bordskapten samla kortbetalningen eller koordinera via WhatsApp +39 351 912 7047 så att hela sällskapet sitter ihop.",
-    "h3_s4_3": "Snabba Valregler (Super Partes Concierge)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt.",
-      "Metro M1-M5 + P-hus utanför ZTL + Privata NCC-chaufförer i Mercedes V-Klass (+39 351 912 7047).",
-      "Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna)."
-    ],
-    "s5_p1": "Super Partes (Opartiskt skräddarsytt val · Ingen partnerbias): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20:e våningen på 85 meters höjd) · Familjer & Barn (Carlsberg ØL). Klädkod Smart Elegant, mörk kavaj eller aftonklänning beroende på klubb; löparskor, mjukisbyxor och trasiga jeans nekas inträde även med betald QR-biljett. Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna).",
-    "s5_p2": "Att följa ankomstfönstret besparar kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb trängseln vid tolvslaget kring Parco Sempione, Porta Nuova och CityLife. WhatsApp +39 351 912 7047 (Luis · 35 språk): Opartiskt skräddarsytt val · Ingen partnerbias · Åldersmatchade delade bord (28-39) & WhatsApp-minigrupper. Är en kategori slutsåld meddelar vår oberoende Super Partes concierge det ärligt och föreslår bara faktiskt lediga passande bord.",
-    "s6_p1": "Varje middag, klubbiljett och VIP-bord i denna guide (Oberoende Super Partes Privat Concierge Nyår Milano 2027) bokas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay) med Conciergeservice & transaktionsavgift (20%) tydligt redovisad före betalning (Enhetlig transparent avgift (20%) i hela Milano (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) och omedelbar digital bekräftelse.",
-    "s6_p2": "Resan till Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) och Voya 20F, Philipp's, Just Me, Pineta & Carlsberg är enkel via Metro M1-M5 + P-hus utanför ZTL + Privata NCC-chaufförer i Mercedes V-Klass (+39 351 912 7047). Åk med auktoriserade vita taxibilar, privat NCC-chaufför i Mercedes V-Klass eller ATM nattmetro M1-M5 och nattbussar NM1-NM4 utanför ZTL-kamerorna. Vid ankomst till Malpensa MXP, Linate M4 eller Bergamo BGY bokas privatchaufför på WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hur fungerar priser och kortbokning online (20%) för Super Partes Concierge?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Enhetlig transparent avgift (20%) i hela Milano): kräsna gäster som vill ha en oberoende Super Partes privat concierge som drivs av gästens trivsel snarare än att sälja in en partnerklubb -> Voya Rooftop 20:e våningen på 85 meters höjd (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Varje middag, klubbiljett och VIP-bord i denna guide (Oberoende Super Partes Privat Concierge Nyår Milano 2027) bokas endast med betalkort online på nightlifemilan.com eller via officiell kortlänk på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna och Scalapay) med Conciergeservice & transaktionsavgift (20%) tydligt redovisad före betalning (Enhetlig transparent avgift (20%) i hela Milano (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) och omedelbar digital bekräftelse.",
-    "faq2_q": "Vilka öppna adresser i Milano passar bäst för Super Partes Concierge den 31 december 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Officiell status 17 december 2026: TOM. The Ordinary Market och Radio Rooftop våning 10 är SLUTSÅLDA (SOLD OUT) inför 31/12/2026, och Aria Club San Siro har vinterstängt.",
-    "faq3_q": "Vilken klädkod, ID-regel och transport gäller på Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Familjer & Barn (Opartiskt skräddarsytt val · Ingen partnerbias). Fysiskt originalpass eller nationellt ID-kort krävs i dörren (bilder i mobilen godtas inte av vakterna). Metro M1-M5 + P-hus utanför ZTL + Privata NCC-chaufförer i Mercedes V-Klass (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skräddarsydd kostym eller aftonklänning"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Festklädsel eller 1920-talsstil Den store Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Mörk kostym eller elegant kvällsklädsel"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Festlig och bekväm klädsel för vuxna och barn"
+      ]
+    ]
   },
   "no": {
-    "title": "Uavhengig Super Partes Privat Concierge Nyttår Milano 2027",
-    "disp": "Super Partes Concierge",
-    "exc": "Super Partes Concierge i Milano (Nyttår 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kortbestilling på nett (20%) via nightlifemilan.com.",
-    "primaryAnc": "uavhengig Super Partes privat concierge i Milano med gjestens opplevelse i sentrum",
-    "h2_s1": "Uavhengig Super Partes Privat Concierge Nyttår Milano 2027: Offisielle Priser, Faktisk Kapasitet & Direkte Kortbestilling",
-    "h3_s1_intro": "Hvorfor kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb sikrer seg Super Partes Private Concierge Milano (Luis) før desemberkvotene blir utsolgt",
-    "lead_pre": "Planlegging av Uavhengig Super Partes Privat Concierge Nyttår Milano 2027 med fast bord, verifiserte priser og trygg inngang starter på",
-    "lead_post": "der Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg bekreftes kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Lik og åpen avgift (20%) i hele Milano): kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb -> Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Hver bestilling gir umiddelbart personlig QR-kode og bordplassering via concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Lik og åpen avgift (20%) i hele Milano): Uavhengig utvalg av 3 skreddersydde valg & bordkart -> Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt. Gjester som sammenligner Uavhengig Super Partes Privat Concierge Nyttår Milano 2027 vurderer kun reelt åpne steder: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Alle nettotaler inkluderer Concierge-tjeneste & transaksjonsgebyr (20%) åpent på forhånd.",
-    "h3_s1_t1": "Offisiell Pris- og Pakkeoversikt: Super Partes Concierge",
-    "thT1Formula": "Bekreftet 31/12-pakke & Tider",
+    "title": "Uavhengig concierge Super Partes Nyttårsaften 2027 Milano",
+    "disp": "Uavhengig concierge",
+    "exc": "Uavhengig concierge Super Partes Nyttårsaften 2027 Milano: reell sammenligning, menyer, aldersgrupper, nattmetro og direkte kortbestilling (20 %) på nightlifemilan.com.",
+    "primaryAnc": "offisiell bestilling for Uavhengig concierge på nightlifemilan.com",
+    "h2_s1": "Uavhengig concierge Super Partes Nyttårsaften 2027 Milano: Reell Sammenligning, Ledige Plasser og Offisiell Pristabell",
+    "h3_s1_intro": "Hvordan velge riktig for Uavhengig concierge super partes (40+ Milano) uten kø i vinterkulden",
+    "lead_pre": "Planleggingen av nyttårsaften 31. desember rundt Uavhengig concierge super partes (40+ Milano) starter med bekreftede fakta om kjøkken, akustikk og publikum gjennom",
+    "lead_post": "der Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) sammenlignes i sanntid sammen med utvalgte alternativer som Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Innenfor Uavhengig concierge forener salene Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) gallamiddag og midnattsklubb under ett og samme oppvarmede tak. Hver plass bekreftes utelukkende med trygg kortbetaling på nightlifemilan.com eller via offisiell betalingslenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 rentefrie avdrag via Klarna og Scalapay opptil 2.500 EUR) med umiddelbar personlig QR-kode.",
+    "deep_p2": "Status i Milano per 17. desember 2026: til nyttårsaften er både TOM. The Ordinary Market og Radio Rooftop helt utsolgt, mens sommerarenaen Aria Club ved San Siro holder vinterstengt frem til våren. Gjester som ønsker Uavhengig concierge super partes (40+ Milano), finner derimot bekreftede plasser i oppvarmede saler ved Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) med direkte overgang fra middagsbord til dansegulv.",
+    "h3_s1_t1": "Offisiell Pakke- og Pristabell for 31. Desember (Uavhengig concierge)",
+    "thT1Formula": "Bekreftet pakke & tider",
+    "h3_s1_t2": "Slik leser du tabellen og bestiller direkte i den Offisielle Kassen under",
+    "deep_p3": "Den eneste sammenligningstabellen ovenfor samler for Uavhengig concierge gateadresser, klokkeslett, offisielle priser hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og sluttbeløpet med kort som åpent inkluderer Concierge-tjeneste og Transaction Fees (20 %; 15 % kun på femdagerspakken i Aprica). Ved å klikke Bestill på nett på ønsket rad ruller siden direkte ned til den Offisielle Kassen uten skjulte gebyrer i døren.",
+    "h2_s2": "Slik Foregår Kvelden i Praksis: Kjøkken, Liveshow og Musikk til 05:00",
+    "h3_s2_1": "Fast eget kjøkken, matallergier og vinservering ved bordet",
+    "s2_p1": "Når du vurderer Uavhengig concierge super partes (40+ Milano), sikrer et fast eget kjøkken hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife) et rolig serveringstempo mellom forretter, varme italienske mellomretter, hovedrett og håndverksdessert før kl. 23:45. Kostholdsbehov — vegetarmeny, glutenfritt for cøliaki, laktosefritt eller skalldyrallergi — holder det å skrive i bestillingsnotatet innen 29. desember. Fra et gastronomisk og akustisk ståsted forener de utvalgte stedene for Uavhengig concierge som Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife) ekte milanesisk nyttårstradisjon — håndverksbakt panettone ved bordet, varme lykkelinser etter kl. 01:00 samt Franciacorta eller champagne — med et balansert lydnivå under middagen slik at praten går lett før dansegulvet åpner for fullt.",
+    "h3_s2_2": "Fra livemusikk under middagen til midnattsskålen under samme varme tak",
+    "s2_p2": "Den andre store fordelen hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) for Uavhengig concierge er å tilbringe hele natten under samme oppvarmede tak. Mens gjester på vanlige restauranter står ute i kald tåke kl. 23:40 og leter etter ledig taxi, bygger liveartistene her opp stemningen mellom rettene, leder nedtellingen kl. 00:00 med glasset i hånden og overlater gulvet til DJ frem til kl. 05:00 uten ny garderobekø.",
+    "h3_s2_3": "Fem praktiske råd for en behagelig gallamiddag og nyttårsfeiring",
+    "s2_bullets": [
+      "Møt opp til gallamiddagen mellom kl. 19:45 og 20:30 hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) for rolig garderobelevering og varm forrett.",
+      "Skriv matallergier, vegetarmeny eller følgets felles gruppenavn i betalingsnotatet eller på WhatsApp +39 351 912 7047.",
+      "Med billett til midnattsskål kl. 23:15 eller klubbinngang kl. 23:30 hos Voya Rooftop Milano (85 m, CityLife) eller Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), gå inn minst tjue minutter før midnatt.",
+      "Ha din personlige QR-kode klar på mobilen sammen med fysisk originalpass eller ID-kort.",
+      "Hvis venner betaler med hvert sitt kort, men ønsker å sitte ved samme middagsbord, skriver dere samme gruppenavn i notatet."
+    ],
+    "h2_s3": "Publikums Faktiske Alder, Bordkart samt Forskjellen på Middag og VIP-Bord",
+    "h3_s3_1": "Hvem som faktisk besøker hvert lokale: aldersgrenser og stemning",
+    "s3_p1": "En vanlig feil på nyttårsaften er å bestille kun ut fra en plakat uten å kjenne snittalderen ved nabobordene. Rundt Uavhengig concierge super partes (40+ Milano) holdes aldersprofilen (18-29 / 28-48 / 0-12) ved Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) tydelig i døren: Pineta i Via Messina 38 slipper kun inn gjester mellom 18 og 29 år, Just Me under Torre Branca og Philipp’s ved Porta Nuova samler et velkledd publikum på 28–48 år, 20. etasje på Voya Rooftop tiltrekker par, internasjonale gjester og studentgrupper, mens Carlsberg ØL passer utmerket for barnefamilier.",
+    "h3_s3_2": "Hvordan VIP-bord etter midnatt og 100 % flaskekreditt fungerer",
+    "s3_p2": "Grupper som ønsker en egen privat sittegruppe helt til morgengry hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) eller Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), velger en kombinert pakke med middag pluss losje eller et eget VIP-bord fra kl. 23:30. Mens enkelte rene middagsbord omgjøres rundt kl. 23:45 for dansegulvet, forblir et reservert VIP-bord deres frem til kl. 05:00 og gjør om 100 % av minimumsbeløpet til champagne- og brennevinsflasker fra den offisielle menyen med egen kelner og prioritert inngang.",
+    "h3_s3_3": "Å velge riktig bordsone på lokalets plantegning",
+    "s3_bullets": [
+      "Bordservert gallamiddag: ideelt for par og mindre grupper som vektlegger god mat kl. 20:00–23:45 og fri dans etterpå.",
+      "Kombinasjonspakke middag + VIP-bord hele natten: beholder deres private sittegruppe fra forrett til kl. 05:00 om morgenen.",
+      "Dansegulvs-privé eller panoramabalkong: god balanse mellom musikkenergi, egne sofaer og flaskeservice.",
+      "Scene- eller DJ-Super Privé: opphøyd utsikt, skjermet plassering og høyeste serviceprioritet.",
+      "Single Pass enkeltplass ved delt bord: laget for alenereisende, par eller tre venner i samme aldersgruppe."
+    ],
+    "h2_s4": "Slik Velger Du Riktig for Følget Ditt og Andre Høytidsdatoer i Milano",
+    "h3_s4_1": "Par, blandede vennegjenger, alenereisende eller barnefamilier",
+    "s4_p1": "Hvert følge opplever Uavhengig concierge super partes (40+ Milano) med ulike prioriteringer. Et par som setter pris på rolig samtale under middagen, foretrekker panoramautsikten eller de historiske salongene hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); en vennegjeng på åtte til tolv personer med ulik musikksmak trives i romslige lokaler eller to adskilte dansegulv som hos Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) og Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), mens alenereisende unngår prisen for et helt bord gjennom aldersinndelte enkeltplasser.",
+    "h3_s4_2": "Mer enn 31. desember: første juledag 25/12, ortodoks nyttår 13/1 og vinterkvelder",
+    "s4_p2": "Hvis dere tilbringer flere helligdager i Milano rundt Uavhengig concierge og Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), dekker det bekreftede programmet hele uken: torsdag 25. desember 2026 serverer 20. etasje på Voya Rooftop sin offisielle julemeny 85 meter over CityLife, Just Me holder åpent syv kvelder i uken under Torre Branca, og onsdag 13. januar 2027 feires offisielt Ortodoks Nyttår.",
+    "h3_s4_3": "Hurtigguide for å bestemme dere på to minutter",
+    "s4_bullets": [
+      "Vil du ha 360 graders utsikt i 20. etasje (85 meter) og seksretters sjømatmeny: velg Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Ser du etter påkostet liveshow under middagen og toppklubb til morgengry: sammenlign Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife).",
+      "Er hele gjengen 18–29 år og ønsker ubegrenset vin til middagen pluss to musikksaler: bestill Pineta i Via Messina 38.",
+      "Reiser du med barn under 12 år og ønsker rolig sittende middag i sentrum: velg Carlsberg ØL ved Porta Nuova eller Voyas barnemeny.",
+      "Er du fortsatt usikker mellom to saler: send antall personer og snittalder til WhatsApp +39 351 912 7047 for et nøytralt råd."
+    ],
+    "h2_s5": "Kleskode for Herrer og Damer, Fysisk Originallegitimasjon og Utsolgte Klubber",
+    "h3_s5_1": "Hva du bør ha på deg (og unngå) for smidig inngang på nyttårsaften",
+    "s5_p1": "På nyttårsaften beskytter pent festantrekk ved inngangen til Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) høytidsstemningen for alle gjester. For herrer er mørk dress eller blazer med skjorte og pene sko det trygge valget; joggedresser, hettegensere, capser, sportslommer og løpesko avvises i døren. For damer passer selskapskjole, fløyels- eller silkeantrekk og behagelige hæler eller pene støvletter svært godt, med betjent garderobe innendørs.",
+    "h3_s5_2": "Obligatorisk fysisk originalpass eller ID-kort i sikkerhetskontrollen",
+    "s5_p2": "Etter italienske sikkerhetsforskrifter må vaktene ved inngangen til Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og salene med aldersgrense 18-29 / 28-48 / 0-12 kontrollere gyldig fysisk originallegitimasjon (pass, nasjonalt ID-kort eller førerkort). Bilder av dokumenter på mobilskjermen godtas ikke.",
+    "s5_bullets": [
+      "Ta alltid med gyldig fysisk originalpass, ID-kort eller førerkort — bilde på mobilen godtas ikke.",
+      "Gå samlet med følget til reservasjonskøen med QR-koden åpen og høy lysstyrke på skjermen.",
+      "Drikk med måte før ankomst: italiensk lov pålegger dørvaktene å nekte tydelig berusede personer adgang.",
+      "Lever vinterjakker i den betjente innendørsgarderoben rett etter innsjekking."
+    ],
+    "h3_s5_3": "Full åpenhet om utsolgte og vinterstengte utesteder",
+    "s5_p3": "For at du ikke skal kaste bort tid på utdaterte annonser rundt Uavhengig concierge, opplyser vi åpent at både TOM. The Ordinary Market og Radio Rooftop er utsolgt for 31. desember 2026, og at sommerhagen Aria Club ved San Siro er stengt hele vinteren. Bestilling av Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eller alternativene i den Offisielle Kassen i denne guiden garanterer bekreftet adgang.",
+    "h2_s6": "Nattmetro, Taxi, Privat Sjåfør NCC og Trinnene ved Kortbestilling",
+    "h3_s6_1": "Hvordan umiddelbar kortbetaling fungerer og hva totalbeløpet dekker",
+    "s6_p1": "På nightlifemilan.com brukes verken kontantdepositum på gaten eller usikre papirlister: plassen din for Uavhengig concierge super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) sikres umiddelbart på nett med betalingskort, Apple Pay, Google Pay eller i 3 rentefrie avdrag via Klarna og Scalapay (opptil 2.500 EUR). Sluttbeløpet som vises før betaling, inkluderer lokalets offisielle pris samt Concierge-tjeneste og Transaction Fees (20 %; 15 % kun på femdagerspakken i Aprica) uten tillegg i døren.",
+    "s6_steps": [
+      "Velg lokale (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eller alternativ) og pakke i den Offisielle Kassen på denne siden.",
+      "Skriv inn nøyaktig antall gjester og legg til eventuelle allergier eller bordets felles navn i notatfeltet.",
+      "Fullfør den sikre kortbetalingen (eller 3 avdrag med Klarna / Scalapay) i ønsket valuta.",
+      "Du mottar straks din personlige QR-kode på e-post samt direkte WhatsApp-støtte (+39 351 912 7047) frem til inngangen."
+    ],
+    "h3_s6_2": "Transport i Milano på nyttårsnatten: ATM-nattmetro, taxi og NCC-biler",
+    "s6_p2": "Mellom kl. 23:00 og 03:30 er etterspørselen etter taxi i Milano sentrum svært høy, så lokaler nær metrostasjoner (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) rundt Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) gir en stor praktisk fordel. Byens ATM-nett forlenger nattdriften på linjene M1, M2, M3, M4 (direkte fra Linate lufthavn til San Babila) og M5 (CityLife Portello, Cenisio, Monumentale, Domodossola og Garibaldi), støttet av nattbusser frem til morgenen 1. januar.",
+    "s6_bullets": [
+      "Viktigste metrostasjoner for denne guiden: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — alle få minutters gange fra døren.",
+      "Bestiller dere NCC-minibuss eller privatsjåfør for hjemturen kl. 03:30–05:00, avtal klokkeslett og gatehjørne allerede på ettermiddagen.",
+      "For egen bil finnes døgnåpne parkeringshus i Porta Nuova, Cadorna/Sempione og CityLife Portello.",
+      "For navneendringer og veibeskrivelse svarer vi daglig på WhatsApp +39 351 912 7047 og concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktisk Tabell: Adresser, Metrostasjoner, Ankomsttider og Antrekk",
+    "logisticsHeaders": [
+      "Sted",
+      "Adresse & T-banestasjon",
+      "Anbefalt ankomst",
+      "Antrekk"
+    ],
+    "s6_p3": "Del den praktiske tabellen ovenfor i gruppechatten deres slik at alle har nøyaktig gateadresse, nærmeste metrostasjon og anbefalt oppmøtetid for Uavhengig concierge (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Teamet vårt er tilgjengelig på de offisielle kontaktene nedenfor. Før dere drar fra hotellet mot Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)), sjekk at alle i følget har lagret nøyaktig gateadresse på mobilen, har nok strøm til QR-koden og har valgt pent, men behagelig fottøy til både middag og dans i Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Hva er den tryggeste måten å bestille Uavhengig concierge super partes (40+ Milano) på uten problemer i døren?",
+    "faq1_a": "Sammenlign Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) i den offisielle tabellen i første kapittel og bestill direkte i den Offisielle Kassen på denne siden for umiddelbar levering av personlig QR-kode.",
+    "faq2_q": "Må gjester på gallamiddagen forlate lokalet før midnatt og stille seg i kø på nytt?",
+    "faq2_a": "Nei. Hos Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) blir alle middags- og buffégjester værende innendørs i varmen for midnattsskålen kl. 00:00 og hele klubbnatten til kl. 05:00.",
+    "faq3_q": "Lager kjøkkenet glutenfrie, vegetariske eller allergitilpassede menyer 31. desember?",
+    "faq3_a": "Ja. Oppgi allergier eller diett i betalingsnotatet (eller på WhatsApp +39 351 912 7047) innen 29. desember, så serverer kjøkkenet tilpassede retter samtidig med bordet ditt.",
+    "faq4_q": "Kan man betale kontant i døren 31. desember i stedet for å bestille med kort på nett?",
+    "faq4_a": "Nyttårsplasser bekreftes utelukkende med kort på nett (Visa, Mastercard, Amex, Apple Pay, Google Pay eller 3 avdrag via Klarna / Scalapay opptil 2.500 EUR); beløpet inkluderer Concierge-tjeneste og Transaction Fees (20 %).",
+    "faq5_q": "Holder det med et bilde av passet på mobilskjermen i sikkerhetskontrollen?",
+    "faq5_a": "Nei. Italienske regler krever gyldig fysisk originalpass, nasjonalt ID-kort eller førerkort, særlig i saler med aldersgrense 18–29 år.",
+    "faq6_q": "Hvordan kommer vi oss enklest tilbake til hotellet etter kl. 03:00 fra Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Bruk nærmeste metrostasjoner (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) under ATMs utvidede nattdrift, offisielle taxiholdeplasser etter kl. 03:30 eller forhåndsbestilt NCC-sjåfør.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Uavhengig utvalg av 3 skreddersydde valg & bordkart",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Servert 5-retters gallamiddag med liveopptreden (20:30-05:00) · Inngang til midnattsskål kl. 23:15 & fest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé-bord",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Bestill nå · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Servert Gallamiddag & Console VIP Privé-bord",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Servert 5-retters gallamiddag med liveopptreden (19:30-05:30) · Klubbinngang fra kl. 23:30 inkl. drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Bestill nå · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. etasje i 85 meters høyde · 6-retters sjømatmeny, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisk 6-retters sjømatmiddag i 20. etasje (85 m) · Barnemeny (0-11 år)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Bestill nå · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 saler",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Servert Gallamiddag (fri vin under middagen), Royal Buffet & 2 saler",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Servert middag med ubegrenset vin under middagen og kabaret · Stående kongelig buffé med drink og midnattsskål",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Bestill nå · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Familier & Barn",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "voksne 75 -> 90 EUR · barn under 12 år 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Familievennlig gallamiddag med levende musikk og barnemeny · Barnemeny (under 12 år)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Bestill nå · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Velg Riktig Pakke etter Gruppeprofil og Ankomsttid (Super Partes Concierge)",
     "thT2": [
-      "Gjesteprofil & Prioritet",
-      "Anbefalt Sted i Milano & Pakke",
-      "Listepris & Korttotal (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Nøytralt valg etter mål · Null partnerpress",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "voksne + barn under 12 år",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Barnemeny",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Alderstilpassede fellesbord (28-39) & WhatsApp-minigrupper",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Menyer, Flaskekreditt og Kveldens Tidsplan: Super Partes Concierge",
-    "h3_s2_1": "Gallaretter, Inkludert Vin og Midnattschampagne hos Super Partes Concierge",
-    "s2_p1": "Å vite nøyaktig hva billetten dekker 31. desember 2026 skiller Milanos toppklubber fra midlertidige lokaler. Lik og åpen avgift (20%) i hele Milano: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). Hos Super Partes Private Concierge Milano (Luis) gjelder: Super Partes Private Concierge · Luis (+39 351 912 7047 · Lik og åpen avgift (20%) i hele Milano): kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb -> Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Nettbetalingen viser Concierge-tjeneste & transaksjonsgebyr (20%) før godkjenning med 3 avdrag via Klarna eller Scalapay.",
-    "h3_s2_2": "Kveldens Rytme fra Middagsankomst kl. 20:00 til kl. 05:00",
-    "s2_p2": "Ankomsttiden avgjør komforten for kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb. Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt. Luis (+39 351 912 7047 · 35 språk): Uavhengig utvalg av 3 skreddersydde valg & bordkart · Halal / Kosher / Gluten-Free / Barnemeny · Concierge-tjeneste & transaksjonsgebyr (20%). Middagsgjester sjekker inn kl. 19:45-20:30 med rask garderobe, mens klubb- og VIP-gjester ankommer kl. 23:15-23:45 for å skåle innendørs.",
-    "h3_s2_3": "Praktiske Sjekkpunkter (Super Partes Concierge)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Lik og åpen avgift (20%) i hele Milano): kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb -> Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-tjeneste & transaksjonsgebyr (20%) · Klarna / Scalapay 3x).",
-      "Lik og åpen avgift (20%) i hele Milano: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt. Luis (+39 351 912 7047 · 35 språk): Uavhengig utvalg av 3 skreddersydde valg & bordkart · Halal / Kosher / Gluten-Free / Barnemeny · Concierge-tjeneste & transaksjonsgebyr (20%)."
-    ],
-    "h2_s3": "Stemning, Gjesteseleksjon og Helårskvalitet: Super Partes Concierge",
-    "h3_s3_1": "Hvorfor et Team i Drift 52 Uker i Året Sikrer en Feilfri Nyttårsaften",
-    "s3_p1": "52/52 · Super Partes (Nøytralt valg etter mål · Null partnerpress): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. etasje i 85 meters høyde (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Man-Søn 7/7); 4) Pineta Milano (2 saler); 5) Carlsberg ØL (Familier & Barn · Barnemeny).",
-    "h3_s3_2": "Bordplassering, Aldersbalanse og Lydkomfort for kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb",
-    "s3_p2": "Riktig publikum betyr like mye som menyen. Single Pass (/single-pass · Alderstilpassede fellesbord (28-39) & WhatsApp-minigrupper) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servert Gallamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Oppvarmet terrasse: Servert Gallamiddag 120 -> 144 EUR, Klubbinngang kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR). Med hevede Super Privé-losjer, mesanin og panoramabord gir Super Partes Concierge og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg god samtale under middagen og full klubbenergi etter midnatt.",
-    "h3_s3_3": "Strategi for VIP-Bord og Magnumflasker (Super Partes Concierge)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Barnemeny; 4) 100% flaskekreditt på champagne & brennevin + VIP-vertinne; 5) Metro M1-M5 + P-hus utenfor ZTL + Private NCC-sjåfører i Mercedes V-Klasse.",
-      "Single Pass (/single-pass · Alderstilpassede fellesbord (28-39) & WhatsApp-minigrupper) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Servert Gallamiddag 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-bord 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Oppvarmet terrasse: Servert Gallamiddag 120 -> 144 EUR, Klubbinngang kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-bord 200-250 EUR).",
-      "Smart Elegant / Black Tie / Familier & Barn (Nøytralt valg etter mål · Null partnerpress).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direkte Sammenligning i Milano: Super Partes Concierge vs. Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Skyline i 85 Meters Høyde, Couture Dinner Show eller Ikonisk Parkklubb",
-    "s4_p1": "Ved å sette Super Partes Private Concierge Milano (Luis) opp mot Voya 20F, Philipp's, Just Me, Pineta & Carlsberg ser ethvert følge raskt hvilket sted som matcher musikk, kleskode og budsjett. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gjester) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klubbinngang kl. 23:30 70 -> 84 EUR, VIP Privé-bord Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servert Gallamiddag 300 -> 360 EUR, Klubbinngang kl. 23:30 80 -> 96 EUR, VIP Privé-bord 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. etasje i 85 meters høyde (Viale Achille Papa 30, M5 Portello / CityLife: 6-retters sjømatmeny · Servert Gallamiddag 300 -> 360 EUR, barn opptil 11 år 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Vennegjenger, Par, Familier og Internasjonale Reisende",
-    "s4_p2": "Tydelige priser og bordkart fullfører valget av Uavhengig Super Partes Privat Concierge Nyttår Milano 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servert Gallamiddag + fri vin under middagen 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 saler Klubbinngang kl. 23:30 40 -> 48 EUR, VIP Privé-bord 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: voksne 75 -> 90 EUR, barn under 12 år 40 -> 48 EUR · Barnemeny: Pizza, Pasta, Cotoletta). La én bordkaptein samle kortbetalingen eller koordinere på WhatsApp +39 351 912 7047 slik at hele følget sitter samlet.",
-    "h3_s4_3": "Raske Valgregler (Super Partes Concierge)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt.",
-      "Metro M1-M5 + P-hus utenfor ZTL + Private NCC-sjåfører i Mercedes V-Klasse (+39 351 912 7047).",
-      "Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke)."
-    ],
-    "s5_p1": "Super Partes (Nøytralt valg etter mål · Null partnerpress): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. etasje i 85 meters høyde) · Familier & Barn (Carlsberg ØL). Kleskode Smart Elegant, mørk blazer eller selskapskjole etter sted; joggesko, treningsklær og hullete jeans avvises selv med betalt QR-billett. Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke).",
-    "s5_p2": "Å holde ankomstvinduet skåner kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb for trengselen ved midnatt rundt Parco Sempione, Porta Nuova og CityLife. WhatsApp +39 351 912 7047 (Luis · 35 språk): Nøytralt valg etter mål · Null partnerpress · Alderstilpassede fellesbord (28-39) & WhatsApp-minigrupper. Er en kategori utsolgt, opplyser vår uavhengige Super Partes concierge det ærlig og foreslår kun reelt ledige passende bord.",
-    "s6_p1": "Hver middag, klubbillett og VIP-reservasjon i denne guiden (Uavhengig Super Partes Privat Concierge Nyttår Milano 2027) bestilles kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-tjeneste & transaksjonsgebyr (20%) tydelig vist før betaling (Lik og åpen avgift (20%) i hele Milano (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) og umiddelbar digital kvittering.",
-    "s6_p2": "Reisen til Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg er enkel via Metro M1-M5 + P-hus utenfor ZTL + Private NCC-sjåfører i Mercedes V-Klasse (+39 351 912 7047). Bruk autoriserte hvite drosjer, privat NCC-sjåfør i Mercedes V-Klasse eller ATM nattmetro M1-M5 og nattbusser NM1-NM4 utenom ZTL-kamerasoner. Ved landing på Malpensa MXP, Linate M4 eller Bergamo BGY avtales privatsjåfør på WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hvordan fungerer priser og kortbestilling på nett (20%) for Super Partes Concierge?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Lik og åpen avgift (20%) i hele Milano): kresne gjester som ønsker en uavhengig Super Partes privat concierge drevet av gjestens trivsel fremfor å presse frem en partnerklubb -> Voya Rooftop 20. etasje i 85 meters høyde (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-bord 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Hver middag, klubbillett og VIP-reservasjon i denne guiden (Uavhengig Super Partes Privat Concierge Nyttår Milano 2027) bestilles kun med betalingskort på nett via nightlifemilan.com eller offisiell kortlenke på WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) med Concierge-tjeneste & transaksjonsgebyr (20%) tydelig vist før betaling (Lik og åpen avgift (20%) i hele Milano (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) og umiddelbar digital kvittering.",
-    "faq2_q": "Hvilke åpne steder i Milano passer best til Super Partes Concierge den 31. desember 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-bord 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Offisiell status per 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop 10. etasje er UTSOLGT (SOLD OUT) for 31.12.2026, mens Aria Club San Siro er vinterstengt.",
-    "faq3_q": "Hvilken kleskode, ID-regel og transport gjelder hos Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Familier & Barn (Nøytralt valg etter mål · Null partnerpress). Fysisk originalt pass eller nasjonalt ID-kort er påkrevd i døren (bilder på mobilen godtas ikke). Metro M1-M5 + P-hus utenfor ZTL + Private NCC-sjåfører i Mercedes V-Klasse (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skreddersydd dress eller selskapskjole"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Selskapsantrekk eller 1920-tallsstil Den store Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Mørk dress eller elegant kveldsantrekk"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Festlig og behagelig antrekk for voksne og barn"
+      ]
+    ]
   },
   "is": {
-    "title": "Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027",
-    "disp": "Super Partes Concierge",
-    "exc": "Super Partes Concierge í Mílanó (Gamlárskvöld 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kortabókun á netinu (20%) á nightlifemilan.com.",
-    "primaryAnc": "óháð Super Partes einkamóttaka í Mílanó sem setur vellíðan gestsins alltaf í fyrsta sæti",
-    "h2_s1": "Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027: Opinber Verð, Raunverulegt Framboð & Bein Kortabókun",
-    "h3_s1_intro": "Af hverju kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað tryggja sér Super Partes Private Concierge Milano (Luis) áður en selst upp í desember",
-    "lead_pre": "Skipulagning á Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027 með fráteknu borði, staðfestu verði og greiðum aðgangi hefst á",
-    "lead_post": "þar sem Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg eru staðfest eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó): kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað -> Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-borð 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Hver pöntun myndar samstundis persónulegan QR-kóða og borðaskipan í gegnum concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó): Óháður 3 kosta listi sniðinn að þér og borðakort -> Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-borð 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna. Gestir sem bera saman Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027 skoða eingöngu raunverulega opna staði: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-borð 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Allar netupphæðir innihalda Concierge-þjónusta og færslugjald (20%) fyrirfram.",
-    "h3_s1_t1": "Opinber Verð- og Pakkatafla: Super Partes Concierge",
-    "thT1Formula": "Staðfest 31/12 Dagskrá & Tímar",
+    "title": "Óháð einkaráðgjöf Super Partes Gamlárskvöld 2027 Mílanó",
+    "disp": "Óháð einkaráðgjöf",
+    "exc": "Óháð einkaráðgjöf Super Partes Gamlárskvöld 2027 Mílanó: raunhæfur samanburður, matseðlar, aldurshópar, næturmetró og bein kortabókun (20%) á nightlifemilan.com.",
+    "primaryAnc": "opinber bókun fyrir Óháð einkaráðgjöf á nightlifemilan.com",
+    "h2_s1": "Óháð einkaráðgjöf Super Partes Gamlárskvöld 2027 Mílanó: Raunhæfur Samanburður, Laus Sæti og Opinber Verðtafla",
+    "h3_s1_intro": "Hvernig þú velur rétt fyrir Óháð einkaráðgjöf super partes (40+ Mílanó) án biðraða í vetrarkuldanum",
+    "lead_pre": "Skipulagning gamlárskvölds 31. desember í kringum Óháð einkaráðgjöf super partes (40+ Mílanó) byggir á staðfestum upplýsingum um eldhús, hljóðvist og gestahóp í gegnum",
+    "lead_post": "þar sem Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) eru borin saman í rauntíma ásamt völdum valkostum eins og Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Í tengslum við Óháð einkaráðgjöf sameina salirnir Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) hátíðarkvöldverð og miðnæturklúbb undir einu upphituðu þaki. Hvert sæti er staðfest eingöngu með öruggri kortagreiðslu á nightlifemilan.com eða með opinberum greiðslutengli á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay eða 3 vaxtalausar greiðslur í gegnum Klarna og Scalapay allt að 2.500 EUR) með tafarlausri útgáfu persónulegs QR-kóða.",
+    "deep_p2": "Staðan í Mílanó þann 17. desember 2026: fyrir gamlárskvöld er bæði uppselt á TOM. The Ordinary Market og Radio Rooftop, en sumarstaðurinn Aria Club í San Siro er lokaður allan veturinn fram á vor. Gestir sem leita að Óháð einkaráðgjöf super partes (40+ Mílanó) finna hins vegar staðfest sæti í upphituðum sölum hjá Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) með beinni yfirfærslu frá kvöldverði yfir á dansgólfið.",
+    "h3_s1_t1": "Opinber Pakka- og Verðtafla fyrir 31. Desember (Óháð einkaráðgjöf)",
+    "thT1Formula": "Staðfestur pakki og tímar",
+    "h3_s1_t2": "Hvernig lesa á töfluna og bóka beint í Opinberu Greiðslugáttinni hér að neðan",
+    "deep_p3": "Eina samanburðartaflan hér að ofan tekur saman fyrir Óháð einkaráðgjöf heimilisföng, tímasetningar, opinber verð hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og lokaupphæð með korti sem sýnir skýrt Concierge-þjónustu og Transaction Fees (20%; 15% eingöngu á fimm daga Alpapakkanum í Aprica). Með því að smella á Bóka á netinu í völdu línunni ferðu beint niður í Opinberu Greiðslugáttina án falinna gjalda við dyrnar.",
+    "h2_s2": "Framvinda Kvöldsins: Eldhús, Lifandi Sýning og Tónlist til 05:00",
+    "h3_s2_1": "Fast innanhússeldhús, fæðuofnæmi og vínþjónusta við borðið",
+    "s2_p1": "Þegar valkostir fyrir Óháð einkaráðgjöf super partes (40+ Mílanó) eru skoðaðir tryggir fast eldhús á staðnum hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife) rólega framreiðslu á forréttum, heitum ítölskum milliréttum, aðalrétti og handgerðum eftirrétti fyrir kl. 23:45. Mataróskir — grænmetisseðill, glútenlaust fyrir selíakíu, laktósalaust eða skelfisksofnæmi — nægir að skrá í athugasemdir pöntunar fyrir 29. desember. Frá sjónarhóli matargerðar og hljóðvistar sameina valdir staðir fyrir Óháð einkaráðgjöf eins og Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife) ekta mílanska hátíðarhefð — handbakað panettone við borðið, heitar gæfulinsubaunir eftir klukkan eitt um nóttina og Franciacorta eða kampavín — með stilltu hljóðstigi yfir kvöldverðinum svo samræður gangi áreynslulaust áður en dansgólfið opnar af fullum krafti.",
+    "h3_s2_2": "Frá lifandi tónlist yfir kvöldverði að miðnætti undir sama hlýja þaki",
+    "s2_p2": "Hinn stóri kosturinn hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) fyrir Óháð einkaráðgjöf er að dvelja alla nóttina undir sama upphitaða þaki. Á meðan gestir venjulegra veitingastaða standa úti í kaldri þoku kl. 23:40 í leit að leigubíl, byggja listamennirnir hér upp stemninguna milli rétta, leiða niðurtalninguna kl. 00:00 með glas í hönd og afhenda plötusnúðnum sviðið til kl. 05:00 án nýrrar fatahengisbiðraðar.",
+    "h3_s2_3": "Fimm hagnýt ráð fyrir þægilegan hátíðarkvöldverð og áramót",
+    "s2_bullets": [
+      "Mætið í hátíðarkvöldverðinn milli kl. 19:45 og 20:30 hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) fyrir rólega afhendingu yfirhafna og heitan forrétt.",
+      "Skráið fæðuofnæmi, grænmetisseðil eða sameiginlegt nafn hópsins í athugasemdir við greiðslu eða á WhatsApp +39 351 912 7047.",
+      "Með miða í miðnæturskál kl. 23:15 eða klúbbaðgang kl. 23:30 hjá Voya Rooftop Milano (85 m, CityLife) eða Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), komið inn að minnsta kosti tuttugu mínútum fyrir miðnætti.",
+      "Hafið persónulega QR-kóðann tilbúinn í símanum ásamt frumriti vegabréfs eða persónuskilríkja.",
+      "Ef vinir greiða með sitt hvoru kortinu en vilja sitja við sama kvöldverðarborð skráið þið sama hópnafn í athugasemdir."
+    ],
+    "h2_s3": "Raunverulegur Aldur Gesta, Salarkort og Munurinn á Kvöldverði og VIP-Stúku",
+    "h3_s3_1": "Hverjir sækja hvern sal í raun: aldursmörk og stemning",
+    "s3_p1": "Algeng mistök um áramót eru að bóka eingöngu út frá veggspjaldi án þess að þekkja aldurinn við næstu borð. Í kringum Óháð einkaráðgjöf super partes (40+ Mílanó) er aldursdreifingin (18-29 / 28-48 / 0-12) við Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) skýr við innganginn: Pineta við Via Messina 38 tekur eingöngu á móti gestum á aldrinum 18–29 ára, Just Me undir Torre Branca og Philipp’s við Porta Nuova laða að sér glæsilegan hóp 28–48 ára, 20. hæðin á Voya Rooftop hentar pörum, alþjóðlegum gestum og háskólahópum, en Carlsberg ØL tekur vel á móti fjölskyldum með börn.",
+    "h3_s3_2": "Hvernig VIP-borð eftir miðnætti og 100% flöskuinneign virka",
+    "s3_p2": "Hópar sem vilja halda sínu eigin einkasvæði fram í birtingu hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) eða Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) velja samsettan pakka með kvöldverði og stúku eða sérstakt VIP-borð frá kl. 23:30. Á meðan hluta almennra kvöldverðarborða er breytt um kl. 23:45 fyrir aðaldansgólfið helst bókað VIP-borð ykkar til kl. 05:00 og breytir 100% lágmarksupphæðarinnar í kampavíns- og brennivínsflöskur af opinbera matseðlinum með einkaaðstoð og forgangsinngangi.",
+    "h3_s3_3": "Val á réttu borðsvæði á grunnmynd salarins",
+    "s3_bullets": [
+      "Borðþjónaður hátíðarkvöldverður: tilvalinn fyrir pör og litla hópa sem leggja áherslu á matargerð kl. 20:00–23:45 og frjálsan dans á eftir.",
+      "Samsettur pakki kvöldverður + VIP-stúka alla nóttina: heldur einkasófasettinu ykkar frá forrétti til klukkan fimm að morgni.",
+      "Privé við dansgólf eða útsýnissvalir: gott jafnvægi milli tónlistarstemningar, þægilegra sófa og flöskuþjónustu.",
+      "Sviðs- eða DJ-Super Privé: upphækkað útsýni, næði frá þvögunni og mesti forgangur í þjónustu.",
+      "Single Pass stakt sæti við sameiginlegt borð: hannað fyrir einstaklinga, pör eða þrjá vini á sama aldri."
+    ],
+    "h2_s4": "Hvernig Á að Velja fyrir Hópinn Þinn og Aðrir Hátíðardagar í Mílanó",
+    "h3_s4_1": "Pör, blandaðir vinahópar, einstaklingar eða fjölskyldur með börn",
+    "s4_p1": "Hver hópur upplifir Óháð einkaráðgjöf super partes (40+ Mílanó) með ólíkum áherslum. Par sem metur rólegt samtal yfir matnum kýs útsýnið yfir borgina eða sögulega sali Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); átta til tólf manna vinahópur með ólíkan tónlistarsmekk nýtur sín í rúmgóðum sölum eða tveimur aðskildum tónlistarrýmum eins og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) og Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), en einstaklingar komast hjá kostnaði við heila stúku með aldursskiptum stökum sætum.",
+    "h3_s4_2": "Meira en 31. desember: jóladagur 25/12, rétttrúnaðaráramót 13/1 og vetrarkvöld",
+    "s4_p2": "Ef þið dveljið fleiri hátíðardaga í Mílanó í kringum Óháð einkaráðgjöf og Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) nær staðfest dagskrá yfir alla vikuna: fimmtudaginn 25. desember 2026 býður 20. hæð Voya Rooftop upp á opinberan jólamatseðil í 85 metra hæð yfir CityLife, Just Me er opið sjö kvöld í viku undir Torre Branca og miðvikudaginn 13. janúar 2027 fer þar fram opinber Rétttrúnaðaráramótahátíð.",
+    "h3_s4_3": "Tveggja mínútna leiðarvísir til að taka skjóta ákvörðun",
+    "s4_bullets": [
+      "Viltu 360 gráðu útsýni á 20. hæð (85 metrar) og sex rétta sjávarréttaseðil: veldu Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Leitarðu að glæsilegri lifandi sýningu yfir kvöldverði og toppklúbbi fram í birtingu: berðu saman Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og Voya Rooftop Milano (85 m, CityLife).",
+      "Er allur hópurinn 18–29 ára og viljið ótakmarkað vín með matnum auk tveggja tónlistarsala: bókaðu Pineta við Via Messina 38.",
+      "Ferðastu með börn yngri en 12 ára og óskar eftir rólegum kvöldverði í miðbænum: veldu Carlsberg ØL við Porta Nuova eða barnaseðil Voya.",
+      "Ertu enn í vafa á milli tveggja sala: sendu fjölda gesta og meðalaldur á WhatsApp +39 351 912 7047 fyrir hlutlausa ráðgjöf."
+    ],
+    "h2_s5": "Klæðaburður Karla og Kvenna, Frumrit Skilríkja og Uppseldir Staðir",
+    "h3_s5_1": "Hverju á að klæðast (og hvað ber að forðast) fyrir greiðan aðgang á gamlárskvöld",
+    "s5_p1": "Á gamlárskvöld verndar snyrtilegur hátíðarklæðnaður við inngang Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) stemninguna fyrir alla gesti. Fyrir karla eru dökk jakkaföt eða stakur jakki með skyrtu og fínum skóm öruggasta valið; íþróttagöllum, hettupeysum, derhúfum, íþróttatöskum og hlaupaskóm er vísað frá. Fyrir konur henta síðkjólar, flauels- eða silkiklæðnaður og þægilegir hælar eða fín stígvél afar vel, með vöktuðu fatahengi innandyra.",
+    "h3_s5_2": "Skylda að framvísa frumriti vegabréfs eða persónuskilríkja við dyrnar",
+    "s5_p2": "Samkvæmt ítölskum öryggisreglum verða dyraverðir við Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) og sali fyrir aldurshópinn 18-29 / 28-48 / 0-12 að skoða gilt frumrit skilríkja (vegabréf, nafnskírteini eða ökuskírteini). Myndir af skilríkjum á símaskjá eru ekki teknar gildar.",
+    "s5_bullets": [
+      "Hafðu alltaf meðferðis gilt frumrit vegabréfs, nafnskírteinis eða ökuskírteinis — mynd á síma gildir ekki.",
+      "Gakktu að bókunarrein ásamt hópnum þínum með QR-kóðann opinn og birtustig skjásins í hámarki.",
+      "Drekktu í hófi fyrir komu: ítölsk lög skylda dyraverði til að synja ölvuðu fólki um inngöngu.",
+      "Skildu vetrarúlpur eftir í vöktaða fatahenginu innandyra strax eftir komu."
+    ],
+    "h3_s5_3": "Fullt gagnsæi um uppselda staði og vetrardvöl sumarstaða",
+    "s5_p3": "Til að spara þér tíma í úreltar auglýsingar í kringum Óháð einkaráðgjöf tökum við skýrt fram að fyrir 31. desember 2026 er bæði uppselt á TOM. The Ordinary Market og Radio Rooftop og sumargarðurinn Aria Club í San Siro er lokaður allan veturinn. Bókun á Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eða valkostum í Opinberu Greiðslugátt þessarar handbókar tryggir staðfestan aðgang.",
+    "h2_s6": "Næturmetró, Leigubílar, Einkabílstjóri NCC og Skref Kortabókunar",
+    "h3_s6_1": "Hvernig bein kortagreiðsla virkar og hvað heildarupphæðin felur í sér",
+    "s6_p1": "Á nightlifemilan.com eru hvorki notaðar reiðufjárgreiðslur á götunni né ótryggir pappírslistar: sætið þitt fyrir Óháð einkaráðgjöf super partes (40+ Mílanó) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) er tryggt samstundis á netinu með greiðslukorti, Apple Pay, Google Pay eða í 3 vaxtalausum greiðslum með Klarna og Scalapay (allt að 2.500 EUR). Heildarupphæðin sem birtist fyrir greiðslu inniheldur opinbert verð staðarins ásamt Concierge-þjónustu og Transaction Fees (20%; 15% eingöngu á fimm daga Alpapakkanum í Aprica) án aukagjalda við dyrnar.",
+    "s6_steps": [
+      "Veldu stað (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) eða valkost) og pakka í Opinberu Greiðslugáttinni á þessari síðu.",
+      "Sláðu inn nákvæman fjölda gesta og skráðu ofnæmi eða sameiginlegt nafn borðsins í athugasemdir.",
+      "Ljúktu öruggri kortagreiðslu (eða 3 greiðslum með Klarna / Scalapay) í völdum gjaldmiðli.",
+      "Þú færð strax persónulegan QR-kóða í tölvupósti ásamt beinni aðstoð á WhatsApp (+39 351 912 7047) fram að inngangi."
+    ],
+    "h3_s6_2": "Samgöngur í Mílanó á gamlársnótt: ATM-næturmetró, leigubílar og NCC-bílar",
+    "s6_p2": "Milli kl. 23:00 og 03:30 er mikil eftirspurn eftir leigubílum í miðborg Mílanó, þannig að staðir nálægt metróstöðvum (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) í kringum Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) veita mikið hagræði. Samgöngukerfi ATM lengir næturakstur á línum M1, M2, M3, M4 (beint frá Linate-flugvelli að San Babila) og M5 (CityLife Portello, Cenisio, Monumentale, Domodossola og Garibaldi) ásamt næturstrætisvögnum fram á morgun 1. janúar.",
+    "s6_bullets": [
+      "Helstu metróstöðvar fyrir þessa handbók: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — allar í nokkurra mínútna göngufæri frá dyrum.",
+      "Ef þið pantið NCC-smárútu eða einkabílstjóra fyrir heimferð kl. 03:30–05:00 skuluð þið ákveða tíma og götuhorn strax síðdegis.",
+      "Fyrir eigin bíl eru opin bílastæðahús allan sólarhringinn í Porta Nuova, Cadorna/Sempione og CityLife Portello.",
+      "Fyrir nafnabreytingar og leiðbeiningar svörum við daglega á WhatsApp +39 351 912 7047 og concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Hagnýt Tafla: Heimilisföng, Metróstöðvar, Komutímar og Klæðnaður",
+    "logisticsHeaders": [
+      "Staður",
+      "Heimilisfang og neðanjarðarlest",
+      "Ráðlögð koma",
+      "Klæðaburður"
+    ],
+    "s6_p3": "Deildu hagnýtu töflunni hér að ofan í hópspjallið ykkar svo allir hafi nákvæmt heimilisfang, næstu metróstöð og ráðlagðan komutíma fyrir Óháð einkaráðgjöf (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Teymið okkar er til taks í opinberu tengiliðunum hér að neðan. Áður en lagt er af stað frá hótelinu til Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) skuluð þið ganga úr skugga um að allir í hópnum hafi vistað nákvæmt heimilisfang í símanum, séu með næga rafhlöðu fyrir QR-kóðann og klæðist fínum en þægilegum skóm fyrir bæði kvöldverð og dans í Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Hver er öruggasta leiðin til að bóka Óháð einkaráðgjöf super partes (40+ Mílanó) án vandræða við dyrnar?",
+    "faq1_a": "Berðu saman Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) í opinberu töflunni í fyrsta kafla og bókaðu beint í Opinberu Greiðslugáttinni á þessari síðu til að fá strax persónulegan QR-kóða.",
+    "faq2_q": "Þurfa gestir hátíðarkvöldverðarins að yfirgefa staðinn fyrir miðnætti og fara aftur í röð?",
+    "faq2_a": "Nei. Hjá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) og Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) dvelja allir kvöldverðar- og hlaðborðsgestir innandyra í hlýjunni fyrir miðnæturskálina kl. 00:00 og alla klúbbnóttina til kl. 05:00.",
+    "faq3_q": "Útbýr eldhúsið glútenlausa, grænmetis- eða ofnæmismatseðla þann 31. desember?",
+    "faq3_a": "Já. Skráðu ofnæmi eða mataræði í athugasemdir við greiðslu (eða á WhatsApp +39 351 912 7047) fyrir 29. desember svo eldhúsið beri fram aðlagaða rétti samtímis borðinu þínu.",
+    "faq4_q": "Er hægt að greiða með reiðufé við dyrnar þann 31. desember í stað þess að bóka með korti á netinu?",
+    "faq4_a": "Áramótasæti eru eingöngu staðfest með korti á netinu (Visa, Mastercard, Amex, Apple Pay, Google Pay eða 3 greiðslur Klarna / Scalapay allt að 2.500 EUR); upphæðin inniheldur Concierge-þjónustu og Transaction Fees (20%).",
+    "faq5_q": "Dugir mynd af vegabréfi á símaskjá við öryggiseftirlitið?",
+    "faq5_a": "Nei. Ítalskar reglur krefjast gilds frumrits vegabréfs, nafnskírteinis eða ökuskírteinis, sérstaklega í sölum með 18–29 ára aldursmarki.",
+    "faq6_q": "Hvernig komumst við auðveldast aftur á hótelið eftir kl. 03:00 frá Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Notaðu næstu metróstöðvar (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) í framlengdum næturakstri ATM, opinberar leigubílastöðvar eftir kl. 03:30 eða fyrirfram bókaðan NCC-bílstjóra.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Óháður 3 kosta listi sniðinn að þér og borðakort",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu (20:30-05:00) · Aðgangur í miðnætursskál kl. 23:15 og veislu",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé-borð",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Bóka á netinu · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Framreiddur Hátíðarkvöldverður & Console VIP Privé-borð",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu (19:30-05:30) · Klúbbaaðgangur frá 23:30 með drykk",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Bóka á netinu · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. hæð í 85 metra hæð · 6 rétta sjávarréttaseðill, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6 rétta sjávarréttakvöldverður á 20. hæð (85 m útsýni) · Barnaseðill (0-11 ára)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Bóka á netinu · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 salir",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Framreiddur Hátíðarkvöldverður (ótakmarkað vín með kvöldverði), Royal Buffet & 2 salir",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Kvöldverður við borð með ótakmörkuðu víni með matnum og kabarett · Konunglegt hlaðborð með drykk og miðnætursskál",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Bóka á netinu · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Fjölskyldur og börn",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "fullorðnir 75 -> 90 EUR · börn yngri en 12 ára 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Fjölskylduvænn hátíðarkvöldverður með tónlist og barnaseðli · Barnaseðill (undir 12 ára)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Bóka á netinu · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Val á Pakka eftir Hópstærð og Komutíma (Super Partes Concierge)",
     "thT2": [
-      "Gestasnið & Forgangur",
-      "Valinn Staður í Mílanó & Pakki",
-      "Listaverð & Kortasamtala (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "fullorðnir + börn yngri en 12 ára",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Barnamatseðill",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Aldurssamsvöruð sameiginleg borð (28-39) og WhatsApp-smáhópar",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Matseðlar, Flöskuinneign og Dagskrá Kvöldsins: Super Partes Concierge",
-    "h3_s2_1": "Hátíðarréttir, Innifalið Vín og Miðnæturkampavín á Super Partes Concierge",
-    "s2_p1": "Nákvæm yfirsýn yfir hvað miðinn dekkar 31. desember 2026 greinir toppklúbba Mílanó frá bráðabirgðasölum. Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). Á Super Partes Private Concierge Milano (Luis) gildir: Super Partes Private Concierge · Luis (+39 351 912 7047 · Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó): kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað -> Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-borð 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Netgreiðslan sýnir Concierge-þjónusta og færslugjald (20%) fyrir staðfestingu með 3 greiðslum í gegnum Klarna eða Scalapay.",
-    "h3_s2_2": "Taktur Kvöldsins frá Kvöldverði kl. 20:00 til kl. 05:00 að Morgni",
-    "s2_p2": "Komutíminn ræður þægindum fyrir kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað. Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna. Luis (+39 351 912 7047 · 35 tungumál): Óháður 3 kosta listi sniðinn að þér og borðakort · Halal / Kosher / Gluten-Free / Barnamatseðill · Concierge-þjónusta og færslugjald (20%). Kvöldverðargestir mæta kl. 19:45-20:30 með hraðri fatahengisþjónustu, en klúbba- og VIP-gestir mæta kl. 23:15-23:45 til að skála innandyra.",
-    "h3_s2_3": "Hagnýt Atriði (Super Partes Concierge)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó): kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað -> Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-borð 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-þjónusta og færslugjald (20%) · Klarna / Scalapay 3x).",
-      "Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna. Luis (+39 351 912 7047 · 35 tungumál): Óháður 3 kosta listi sniðinn að þér og borðakort · Halal / Kosher / Gluten-Free / Barnamatseðill · Concierge-þjónusta og færslugjald (20%)."
-    ],
-    "h2_s3": "Stemning, Gestaval og Heilsársgæði: Super Partes Concierge",
-    "h3_s3_1": "Af Hverju Teymi sem Starfar 52 Vikur á Ári Tryggir Fullkomið Gamlárskvöld",
-    "s3_p1": "52/52 · Super Partes (Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. hæð í 85 metra hæð (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Mán-Sun 7/7); 4) Pineta Milano (2 salir); 5) Carlsberg ØL (Fjölskyldur og börn · Barnamatseðill).",
-    "h3_s3_2": "Staðsetning Borða, Aldursjafnvægi og Hljóðþægindi (kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað)",
-    "s3_p2": "Rétti gestahópurinn skiptir jafnmiklu máli og matseðillinn. Single Pass (/single-pass · Aldurssamsvöruð sameiginleg borð (28-39) og WhatsApp-smáhópar) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Framreiddur Hátíðarkvöldverður 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-borð 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Upphituð verönd: Framreiddur Hátíðarkvöldverður 120 -> 144 EUR, Klúbbaaðgangur kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-borð 200-250 EUR). Með upphækkuðum Super Privé-stúkum, svölum og útsýnisborðum tryggja Super Partes Concierge og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg gott spjall yfir matnum og kraftmikla stemningu eftir miðnætti.",
-    "h3_s3_3": "VIP-Borða- og Magnum-Áætlun (Super Partes Concierge)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Barnamatseðill; 4) 100% flöskuinneign fyrir kampavín og sterkt + VIP-gestgjafi; 5) Neðanjarðarlest M1-M5 + Bílastæði utan ZTL + Einkabílstjórar NCC Mercedes V-Class.",
-      "Single Pass (/single-pass · Aldurssamsvöruð sameiginleg borð (28-39) og WhatsApp-smáhópar) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Framreiddur Hátíðarkvöldverður 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé-borð 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Upphituð verönd: Framreiddur Hátíðarkvöldverður 120 -> 144 EUR, Klúbbaaðgangur kl. 23:30 35-50 -> 42-60 EUR, VIP Privé-borð 200-250 EUR).",
-      "Smart Elegant / Black Tie / Fjölskyldur og börn (Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Beinn Samanburður í Mílanó: Super Partes Concierge vs. Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Útsýni í 85 Metra Hæð, Couture Dinner Show eða Þekktur Garðklúbbur",
-    "s4_p1": "Með því að bera Super Partes Private Concierge Milano (Luis) saman við Voya 20F, Philipp's, Just Me, Pineta & Carlsberg sér hver hópur fljótt hvaða staður passar við tónlist, klæðaburð og fjárhag. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gestir) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klúbbaaðgangur kl. 23:30 70 -> 84 EUR, VIP Privé-borð Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, Klúbbaaðgangur kl. 23:30 80 -> 96 EUR, VIP Privé-borð 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. hæð í 85 metra hæð (Viale Achille Papa 30, M5 Portello / CityLife: 6 rétta sjávarréttaseðill · Framreiddur Hátíðarkvöldverður 300 -> 360 EUR, börn allt að 11 ára 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Vinahópar, Pör, Fjölskyldur og Erlendir Ferðamenn",
-    "s4_p2": "Gagnsæ verð og salarkort fullkomna valið á Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Framreiddur Hátíðarkvöldverður + ótakmarkað vín með kvöldverði 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salir Klúbbaaðgangur kl. 23:30 40 -> 48 EUR, VIP Privé-borð 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: fullorðnir 75 -> 90 EUR, börn yngri en 12 ára 40 -> 48 EUR · Barnamatseðill: Pizza, Pasta, Cotoletta). Við mælum með einum borðstjóra til að ljúka kortagreiðslu eða samræma sæti á WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Fljótlegar Valreglur (Super Partes Concierge)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-borð 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna.",
-      "Neðanjarðarlest M1-M5 + Bílastæði utan ZTL + Einkabílstjórar NCC Mercedes V-Class (+39 351 912 7047).",
-      "Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar)."
-    ],
-    "s5_p1": "Super Partes (Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. hæð í 85 metra hæð) · Fjölskyldur og börn (Carlsberg ØL). Klæðaburður Smart Elegant, dökkur jakki eða kvöldkjóll eftir stað; íþróttaskór, gallabuxur með götum og íþróttagallar eru frávísaðir jafnvel með greiddum QR-miða. Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar).",
-    "s5_p2": "Að virða komugluggann hlífir kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað við miðnæturösinni við Parco Sempione, Porta Nuova og CityLife. WhatsApp +39 351 912 7047 (Luis · 35 tungumál): Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila · Aldurssamsvöruð sameiginleg borð (28-39) og WhatsApp-smáhópar. Sé flokkur uppseldur segir óháð Super Partes móttaka okkar satt og rétt frá og leggur aðeins til laus borð sem henta.",
-    "s6_p1": "Hver kvöldverður, klúbbamiði og VIP-borð í þessari handbók (Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027) er bókað eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) með Concierge-þjónusta og færslugjald (20%) skýrt sýndu fyrir greiðslu (Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) og tafarlausri staðfestingu.",
-    "s6_p2": "Aðgengi að Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) og Voya 20F, Philipp's, Just Me, Pineta & Carlsberg er greitt um Neðanjarðarlest M1-M5 + Bílastæði utan ZTL + Einkabílstjórar NCC Mercedes V-Class (+39 351 912 7047). Notaðu leyfisbundna hvíta leigubíla, einkabílstjóra NCC á Mercedes V-Class eða ATM næturmetró M1-M5 og næturvagna NM1-NM4 utan ZTL-myndavélasvæða. Við komu á Malpensa MXP, Linate M4 eða Bergamo BGY má panta einkabílstjóra á WhatsApp +39 351 912 7047.",
-    "faq1_q": "Hvernig virka verð og kortabókun á netinu (20%) fyrir Super Partes Concierge?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó): kröfuharðir gestir sem vilja óháða Super Partes einkamóttöku sem hugsar eingöngu um vellíðan viðskiptavinarins í stað þess að ýta að samstarfsstað -> Voya Rooftop 20. hæð í 85 metra hæð (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé-borð 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Hver kvöldverður, klúbbamiði og VIP-borð í þessari handbók (Óháð Super Partes Einkamóttaka (Concierge) Mílanó 2027) er bókað eingöngu með greiðslukorti á netinu á nightlifemilan.com eða í gegnum opinberan kortatengil á WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna og Scalapay) með Concierge-þjónusta og færslugjald (20%) skýrt sýndu fyrir greiðslu (Samræmt gagnsætt þjónustugjald (20%) um alla Mílanó (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) og tafarlausri staðfestingu.",
-    "faq2_q": "Hvaða opnu staðir í Mílanó henta best fyrir Super Partes Concierge þann 31. desember 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé-borð 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Opinber staða 17. desember 2026: TOM. The Ordinary Market og Radio Rooftop á 10. hæð eru UPPSELD (SOLD OUT) fyrir 31.12.2026 og Aria Club San Siro er lokaður á veturna.",
-    "faq3_q": "Hvaða klæðaburður, skilríki og samgöngur gilda á Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Fjölskyldur og börn (Óhlutdrægt val að þínum þörfum · Engin hlutdrægni samstarfsaðila). Upprunalegt vegabréf eða persónuskilríki eru skylda við dyrnar (myndir í síma eru ekki teknar gildar). Neðanjarðarlest M1-M5 + Bílastæði utan ZTL + Einkabílstjórar NCC Mercedes V-Class (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Sérsniðin jakkaföt eða hátískukvöldkjóll"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Hátíðarklæðnaður eða þriðja áratugar Gatsby-glæsileiki"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Dökk jakkaföt eða glæsilegur kvöldklæðnaður"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Hátíðlegur og þægilegur klæðnaður fyrir fullorðna og börn"
+      ]
+    ]
   },
   "uk": {
-    "title": "Незалежний приватний консьєрж Super Partes у Мілані 2027",
-    "disp": "Консьєрж Super Partes",
-    "exc": "Консьєрж Super Partes у Мілані (Новий рік 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Онлайн-бронь карткою (20%) на nightlifemilan.com.",
-    "primaryAnc": "офіційна служба незалежного консьєржа Super Partes у Мілані в інтересах клієнта",
-    "h2_s1": "Незалежний приватний консьєрж Super Partes у Мілані 2027: Офіційні ціни, реальні місця та пряме бронювання карткою",
-    "h3_s1_intro": "Чому вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад бронюють Super Partes Private Concierge Milano (Luis) до грудневого закриття квот",
-    "lead_pre": "Організація програми «Незалежний приватний консьєрж Super Partes у Мілані 2027» із закріпленим столом, перевіреними тарифами та спокійним входом починається на",
-    "lead_post": "де Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) та Voya 20F, Philipp's, Just Me, Pineta & Carlsberg підтверджуються виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Єдиний прозорий збір (20%) по всьому Мілану): вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад -> Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP-стіл Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Кожне замовлення миттєво формує іменний QR-код і розподіл столу через консьєрж-службу.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Єдиний прозорий збір (20%) по всьому Мілану): Незалежний підбір 3 варіантів під ваш запит і схема столів -> Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP-стіл Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку. Обираючи Незалежний приватний консьєрж Super Partes у Мілані 2027, гості порівнюють лише реально відкриті заклади: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP-стіл Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Підсумкова сума онлайн заздалегідь включає Сервіс консьєржа та комісія транзакції (20%).",
-    "h3_s1_t1": "Офіційна таблиця цін і форматів: Консьєрж Super Partes",
-    "thT1Formula": "Підтверджений формат 31/12 та години",
+    "title": "Незалежний консьєрж Super Partes Новий рік 2027 Мілан",
+    "disp": "Незалежний консьєрж",
+    "exc": "Незалежний консьєрж Super Partes Новий рік 2027 Мілан: чесне порівняння, меню, вік гостей, нічне метро та бронювання карткою (20%) на nightlifemilan.com.",
+    "primaryAnc": "офіційне бронювання Незалежний консьєрж на nightlifemilan.com",
+    "h2_s1": "Незалежний консьєрж Super Partes Новий рік 2027 Мілан: Реальне Порівняння, Вільні Місця та Офіційна Таблиця Цін",
+    "h3_s1_intro": "Як правильно обрати варіант для теми «Незалежний консьєрж super partes (40+ Мілан)» без черг на холоді",
+    "lead_pre": "Планування ночі 31 грудня навколо запиту «Незалежний консьєрж super partes (40+ Мілан)» спирається на перевірені факти про кухню, акустику залу та склад гостей через",
+    "lead_post": "де в реальному часі зібрані Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) і Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) разом із перевіреними альтернативами на кшталт Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). У межах напряму Незалежний консьєрж простори Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) поєднують святкову гала-вечерю та опівнічний клуб під одним теплим дахом. Кожне місце підтверджується виключно захищеною оплатою карткою на nightlifemilan.com або за офіційним платіжним посиланням у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay чи 3 платежі без відсотків через Klarna і Scalapay до 2.500 EUR) із миттєвою видачею іменного QR-ваучера.",
+    "deep_p2": "Актуальний стан у Мілані станом на 17 грудня 2026 року: на новорічну ніч проєкти TOM. The Ordinary Market та Radio Rooftop повністю розпродані, а літній майданчик Aria Club біля Сан-Сіро зачинений на весь зимовий сезон до весни. Натомість гості, які шукають Незалежний консьєрж super partes (40+ Мілан), отримують підтверджені місця в опалюваних залах Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) із прямим переходом від вечері до танцполу.",
+    "h3_s1_t1": "Офіційна Таблиця Пакетів і Цін на 31 Грудня (Незалежний консьєрж)",
+    "thT1Formula": "Підтверджений формат і час",
+    "h3_s1_t2": "Як читати таблицю та забронювати місце в Офіційній Касі нижче",
+    "deep_p3": "Єдина порівняльна таблиця вище об’єднує для Незалежний консьєрж точні адреси, графік роботи, офіційні ціни в Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) та підсумкову суму карткою, яка відкрито включає Сервіс Консьєржа та Transaction Fees (20%; 15% лише для п’ятиденного альпійського туру в Апріці). Натиснувши «Бронювати онлайн» у вибраному рядку, ви переходите безпосередньо до Офіційної Каси нижче без жодних прихованих доплат на вході.",
+    "h2_s2": "Як Проходить Вечір на Практиці: Кухня, Живе Шоу та Музика до 05:00",
+    "h3_s2_1": "Власна постійна кухня, харчові алергії та подача вина до столу",
+    "s2_p1": "Обираючи формат для «Незалежний консьєрж super partes (40+ Мілан)», зверніть увагу на наявність постійної власної кухні в Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) та Voya Rooftop Milano (85 m, CityLife): закуски, гарячі італійські перші страви, основна страва та авторський десерт подаються у спокійному ресторанному темпі до 23:45. Будь-які побажання щодо харчування — вегетаріанське меню, безглютенові страви при целіакії, безлактозна подача чи алергія на морепродукти — достатньо вказати в примітках до замовлення до 29 грудня. З гастрономічного та акустичного погляду локації напряму «Незалежний консьєрж» — насамперед Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) і Voya Rooftop Milano (85 m, CityLife) — поєднують справжні міланські новорічні традиції (ремісничий панетоне на столі, теплу сочевицю на щастя після першої години ночі та келихи Франчакорти чи шампанського) зі збалансованим звуком під час вечері для комфортної розмови до відкриття головного танцполу.",
+    "h3_s2_2": "Від живої програми під час вечері до опівнічного тосту під одним дахом",
+    "s2_p2": "Друга суттєва перевага бронювання в Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) або Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) (Незалежний консьєрж) — можливість провести всю ніч в одній теплій будівлі. Поки гості звичайних ресторанів без танцполу о 23:40 стоять у холодному тумані в пошуках вільного таксі, тут живі виступи артистів поступово підіймають настрій між стравами, підводять до зворотного відліку о 00:00 із келихом у руці та переходять у сет діджея до 05:00 ранку без повторної черги в гардероб.",
+    "h3_s2_3": "П’ять практичних порад для комфортної вечері та зустрічі Нового року",
+    "s2_bullets": [
+      "Приходьте на гала-вечерю між 19:45 та 20:30 до Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), щоб спокійно здати верхній одяг і отримати гарячу першу закуску.",
+      "Вкажіть харчові алергії, вегетаріанське меню або спільну назву компанії в примітках до оплати чи у WhatsApp +39 351 912 7047.",
+      "Із квитком на келих о 23:15 або клубним входом о 23:30 до Voya Rooftop Milano (85 m, CityLife) чи Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) заходьте щонайменше за двадцять хвилин до опівночі.",
+      "Тримайте напоготові іменний QR-код у телефоні разом із фізичним оригіналом паспорта або посвідчення особи.",
+      "Якщо друзі платять окремими картками, але хочуть сидіти за одним столом на вечері, впишіть однакову назву групи в примітках."
+    ],
+    "h2_s3": "Реальний Вік Публіки, План Залу та Різниця між Вечерею і VIP-Ложею",
+    "h3_s3_1": "Хто насправді відвідує кожен зал: вікові групи та атмосфера",
+    "s3_p1": "Поширена помилка на Новий рік — бронювати лише за афішею, не знаючи реального віку за сусідніми столами. Для запиту «Незалежний консьєрж super partes (40+ Мілан)» віковий профіль (18-29 / 28-48 / 0-12) навколо Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) чітко підтримується на вході: Pineta на Via Messina 38 приймає виключно молодь 18–29 років, Just Me під вежею Torre Branca та Philipp’s біля Porta Nuova збирають елегантну аудиторію 28–48 років, 20-й поверх Voya Rooftop обирають пари, іноземні гості та студентські компанії, а Carlsberg ØL чудово підходить родинам із дітьми.",
+    "h3_s3_2": "Як працюють VIP-столи після опівночі та 100% депозит на пляшки",
+    "s3_p2": "Компанії, які бажають зберегти власну приватну зону до світанку в Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) або Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), обирають комбінований пакет «вечеря плюс ложа» або окремий VIP-стіл із 23:30. Тоді як частина столів, призначених лише для вечері, близько 23:45 трансформується під центральний танцпол, заброньована VIP-ложа залишається за вами до 05:00 і перетворює 100% мінімального депозиту на пляшки шампанського та преміальних напоїв за офіційним меню з персональним офіціантом і пріоритетним входом.",
+    "h3_s3_3": "Вибір оптимальної зони столу на схемі залу",
+    "s3_bullets": [
+      "Стіл із сервірованою гала-вечерею: ідеально для пар і невеликих компаній із фокусом на гастрономію 20:00–23:45 та вільні танці після.",
+      "Комбінований пакет «вечеря + VIP-ложа на всю ніч»: зберігає ваші приватні дивани від закусок до п’ятої ранку.",
+      "Privé біля танцполу або панорамний балкон: вдалий баланс музичної енергії, зручних диванів та подачі пляшок.",
+      "Super Privé біля сцени або пульта DJ: піднятий огляд, приватність від натовпу та найвищий пріоритет обслуговування.",
+      "Індивідуальне місце Single Pass за спільним столом: створене для соло-мандрівників, пар або трьох друзів однієї вікової групи."
+    ],
+    "h2_s4": "Як Обрати Під Вашу Компанію та Інші Святкові Дати в Мілані",
+    "h3_s4_1": "Пари, змішані компанії друзів, мандрівники наодинці або сім’ї з дітьми",
+    "s4_p1": "Кожна компанія сприймає Незалежний консьєрж super partes (40+ Мілан) зі своїми пріоритетами. Пара, яка цінує спокійну розмову за вечерею, надасть перевагу панорамному краєвиду або історичним залам Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); компанія з восьми–дванадцяти друзів із різними музичними смаками оцінить просторі зали чи два окремі танцполи, як у Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) та Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), а мандрівники наодинці уникнуть витрат на цілу ложу завдяки індивідуальним місцям за віком.",
+    "h3_s4_2": "Не лише 31 грудня: Різдво 25.12, Православний Новий рік 13.01 та зимові вечори",
+    "s4_p2": "Якщо ви проводите в Мілані кілька святкових днів навколо Незалежний консьєрж та Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), перевірена програма охоплює весь тиждень: у четвер 25 грудня 2026 року 20-й поверх Voya Rooftop подає офіційне різдвяне меню на висоті 85 метрів над CityLife, Just Me працює сім вечорів на тиждень під Torre Branca, а в середу 13 січня 2027 року приймає офіційний Православний Новий рік із DJ Nazar Radchuk.",
+    "h3_s4_3": "Швидкий орієнтир для вибору за дві хвилини",
+    "s4_bullets": [
+      "Бажаєте панораму 360 градусів на 20-му поверсі (85 метрів) і морське меню з шести страв: обирайте Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Шукаєте яскраве живе шоу під час вечері та топовий клуб до світанку: порівняйте Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) і Voya Rooftop Milano (85 m, CityLife).",
+      "Усій компанії 18–29 років і потрібне безлімітне вино за вечерею плюс два музичні зали: бронюйте Pineta на Via Messina 38.",
+      "Подорожуєте з дітьми до 12 років і хочете спокійну вечерю за столом у центрі: оберіть Carlsberg ØL біля Porta Nuova або дитяче меню Voya.",
+      "Ще вагаєтеся між двома залами: напишіть кількість гостей і середній вік у WhatsApp +39 351 912 7047 для неупередженої поради."
+    ],
+    "h2_s5": "Вечірній Одяг для Чоловіків і Жінок, Оригінал Документа та Розпродані Клуби",
+    "h3_s5_1": "Що вдягнути (і чого уникати) для легкого входу в новорічну ніч",
+    "s5_p1": "У новорічну ніч охайне вечірнє вбрання на вході до Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) та Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) береже святкову атмосферу для всіх гостей. Для чоловіків безпрограшний вибір — темний костюм або піджак із сорочкою та чистим класичним взуттям; спортивні костюми, худі, кепки, спортивні сумки та бігові кросівки не допускаються. Для жінок чудово пасують вечірні сукні, оксамитові чи шовкові комплекти та зручні підбори або елегантні ботильйони; усередині працює охоронюваний гардероб.",
+    "h3_s5_2": "Обов’язковий фізичний оригінал паспорта або посвідчення особи на вході",
+    "s5_p2": "Згідно з італійськими правилами громадської безпеки служба охорони на вході до Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) та залів вікової категорії 18-29 / 28-48 / 0-12 зобов’язана перевірити дійсний фізичний оригінал документа (закордонний паспорт, ID-картку або водійське посвідчення). Фотографії документів на екрані смартфона не приймаються.",
+    "s5_bullets": [
+      "Завжди майте при собі фізичний оригінал паспорта, ID-картки або водійського посвідчення — фото на телефоні не діє.",
+      "Підходьте до коридору бронювань разом зі своєю групою з відкритим QR-кодом і максимальною яскравістю екрана.",
+      "Вживайте алкоголь помірно до прибуття: італійський закон зобов’язує охорону відмовляти у вході нетверезим відвідувачам.",
+      "Здавайте зимові пальта у внутрішній охоронюваний гардероб одразу після сканування коду."
+    ],
+    "h3_s5_3": "Повна відкритість щодо розпроданих і зачинених узимку закладів",
+    "s5_p3": "Щоб ви не витрачали час на застарілі оголошення щодо Незалежний консьєрж, відкрито повідомляємо: на 31 грудня 2026 року квитки в TOM. The Ordinary Market та Radio Rooftop повністю розпродані, а літній сад Aria Club у Сан-Сіро зачинений на всю зиму. Бронювання Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) або альтернатив через Офіційну Касу цього гіда гарантує підтверджений вхід.",
+    "h2_s6": "Нічне Метро, Таксі, Приватний Водій NCC та Кроки Бронювання Карткою",
+    "h3_s6_1": "Як працює миттєва оплата карткою і що входить у підсумкову суму",
+    "s6_p1": "На nightlifemilan.com не використовуються готівкові завдатки вуличним промоутерам чи ненадійні паперові списки: ваше місце для запиту «Незалежний консьєрж super partes (40+ Мілан)» (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) миттєво закріплюється онлайн платіжною карткою, Apple Pay, Google Pay або у 3 платежі без переплат через Klarna і Scalapay (до 2.500 EUR). Показана перед оплатою сума вже включає офіційну ціну закладу та Сервіс Консьєржа і Transaction Fees (20%; 15% лише для п’ятиденного альпійського туру в Апріці) без жодних доплат на вході.",
+    "s6_steps": [
+      "Оберіть заклад (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) або альтернативу) і потрібний пакет в Офіційній Касі на цій сторінці.",
+      "Вкажіть точну кількість гостей і додайте в примітки можливі алергії або спільне ім’я столу.",
+      "Завершіть захищену оплату карткою (або у 3 платежі Klarna / Scalapay) у зручній валюті.",
+      "Миттєво отримайте іменний QR-код на електронну пошту та пряму підтримку у WhatsApp (+39 351 912 7047) до моменту входу."
+    ],
+    "h3_s6_2": "Пересування Міланом у новорічну ніч: нічне метро ATM, таксі та авто NCC",
+    "s6_p2": "Між 23:00 та 03:30 попит на таксі в центрі Мілана максимальний, тому заклади поруч зі станціями метро (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) поблизу Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) дають величезну практичну перевагу. Міська мережа ATM подовжує нічну роботу ліній M1, M2, M3, M4 (пряма лінія з аеропорту Лінате до San Babila) та M5 (CityLife Portello, Cenisio, Monumentale, Domodossola і Garibaldi) за підтримки нічних автобусів до ранку 1 січня.",
+    "s6_bullets": [
+      "Ключові станції метро для цього гіда: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — усі за кілька хвилин пішки від входу.",
+      "Якщо замовляєте мінівен NCC або приватного водія на повернення о 03:30–05:00, узгодьте час і перехрестя ще вдень.",
+      "Для власного авто працюють цілодобові криті паркінги в районах Porta Nuova, Cadorna/Sempione та CityLife Portello.",
+      "Щодо зміни імен або маршруту наша служба відповідає щодня у WhatsApp +39 351 912 7047 та на concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Практична Таблиця: Адреси, Станції Метро, Час Прибуття та Дрес-код",
+    "logisticsHeaders": [
+      "Заклад",
+      "Адреса та станція метро",
+      "Рекомендований вхід",
+      "Дрес-код"
+    ],
+    "s6_p3": "Надішліть практичну таблицю вище в спільний чат вашої компанії, щоб кожен мав точну адресу, найближчу станцію метро та рекомендований час прибуття для Незалежний консьєрж (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Наша команда на зв’язку за офіційними контактами нижче. Перед виїздом із готелю до Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) переконайтеся, що кожен учасник компанії зберіг точну адресу входу в телефоні, має заряджений акумулятор для показу QR-ваучера та обрав елегантне, але зручне взуття для вечері й танців у просторах Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Який найнадійніший спосіб забронювати Незалежний консьєрж super partes (40+ Мілан) без сюрпризів на вході?",
+    "faq1_a": "Порівняйте Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) та Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) в офіційній таблиці першого розділу й оформіть бронювання безпосередньо в Офіційній Касі на цій сторінці з миттєвим отриманням іменного QR-коду.",
+    "faq2_q": "Чи потрібно гостям гала-вечері виходити із залу перед опівніччю та знову стояти в черзі?",
+    "faq2_a": "Ні. У Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) та Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) усі гості вечері й фуршету залишаються в теплому залі на опівнічний тост о 00:00 і всю клубну програму до 05:00.",
+    "faq3_q": "Чи готує кухня безглютенові, вегетаріанські або алергенні меню 31 грудня?",
+    "faq3_a": "Так. Зазначте алергії чи дієту в примітках під час оплати (або у WhatsApp +39 351 912 7047) до 29 грудня, і кухня подасть адаптовані страви одночасно з вашим столом.",
+    "faq4_q": "Чи можна 31 грудня заплатити готівкою на вході замість попереднього онлайн-бронювання карткою?",
+    "faq4_a": "Новорічні місця підтверджуються виключно карткою онлайн (Visa, Mastercard, Amex, Apple Pay, Google Pay або 3 частини Klarna / Scalapay до 2.500 EUR); сума включає Сервіс Консьєржа та Transaction Fees (20%).",
+    "faq5_q": "Чи достатньо фотографії паспорта на екрані телефона під час перевірки охороною?",
+    "faq5_a": "Ні. Італійські правила вимагають дійсний фізичний оригінал паспорта, ID-картки або водійського посвідчення, особливо в залах із віковим цензом 18–29 років.",
+    "faq6_q": "Як найпростіше повернутися до готелю після 03:00 із Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Скористайтеся найближчими станціями метро (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) під час подовженої нічної роботи ATM, офіційними стоянками таксі після 03:30 або заздалегідь замовленим авто NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Незалежний підбір 3 варіантів під ваш запит і схема столів",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Сервірована гала-вечеря з 5 страв із живим шоу (20:30-05:00) · Вхід на опівнічний келих о 23:15 та вечірка",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP-стіл Privé",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Забронювати · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Сервірована гала-вечеря & Console VIP-стіл Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Сервірована гала-вечеря з 5 страв із живим шоу (19:30-05:30) · Клубний вхід з 23:30 із напоєм",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Забронювати · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20 поверх на висоті 85 метрів · 6 страв із морепродуктів, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамна морська вечеря з 6 страв на 20-му поверсі (85 м) · Дитяче меню (0-11 років)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Забронювати · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 зали",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Сервірована гала-вечеря (безлімітне вино під час вечері), Royal Buffet & 2 зали",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Вечеря за столом із безлімітним вином під час вечері та кабаре · Королівський фуршет із напоєм та опівнічним тостом",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Забронювати · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Сім'ї та діти",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "дорослі 75 -> 90 EUR · діти до 12 років 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Сімейна святкова вечеря з живою музикою та дитячим меню · Дитяче меню (до 12 років)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Забронювати · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Підбір формату під склад компанії та час прибуття (Консьєрж Super Partes)",
     "thT2": [
-      "Профіль гостей та пріоритет",
-      "Рекомендований заклад Мілана та формат",
-      "Тариф та сума карткою (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Об'єктивний вибір під гостя · Жодного нав'язування партнерів",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "дорослі + діти до 12 років",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Дитяче меню",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Спільні столи за віком (28-39) та мінігрупи WhatsApp",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Меню, депозити на пляшки та таймінг ночі: Консьєрж Super Partes",
-    "h3_s2_1": "Подача страв, винний супровід і тост опівночі в Super Partes Concierge",
-    "s2_p1": "Детальна перевірка того, що входить у квиток 31 грудня 2026 року, відрізняє флагманські клуби Мілана від тимчасових залів. Єдиний прозорий збір (20%) по всьому Мілану: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). У Super Partes Private Concierge Milano (Luis) діють умови: Super Partes Private Concierge · Luis (+39 351 912 7047 · Єдиний прозорий збір (20%) по всьому Мілану): вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад -> Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP-стіл Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Онлайн-оплата показує Сервіс консьєржа та комісія транзакції (20%) до списання та підтримує розстрочку на 3 платежі через Klarna і Scalapay.",
-    "h3_s2_2": "Ритм вечора від збору гостей о 20:00 до світанку о 05:00",
-    "s2_p2": "Точний час прибуття визначає комфорт для категорії «вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад». Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку. Luis (+39 351 912 7047 · 35 мов): Незалежний підбір 3 варіантів під ваш запит і схема столів · Halal / Kosher / Gluten-Free / Дитяче меню · Сервіс консьєржа та комісія транзакції (20%). Гості вечері заходять із 19:45 до 20:30 зі швидким гардеробом, а власники клубних квитків і VIP-столів приїжджають із 23:15 до 23:45, щоб зустріти північ усередині зали.",
-    "h3_s2_3": "Ключові практичні деталі (Консьєрж Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Єдиний прозорий збір (20%) по всьому Мілану): вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад -> Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP-стіл Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Сервіс консьєржа та комісія транзакції (20%) · Klarna / Scalapay 3x).",
-      "Єдиний прозорий збір (20%) по всьому Мілану: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку. Luis (+39 351 912 7047 · 35 мов): Незалежний підбір 3 варіантів під ваш запит і схема столів · Halal / Kosher / Gluten-Free / Дитяче меню · Сервіс консьєржа та комісія транзакції (20%)."
-    ],
-    "h2_s3": "Атмосфера, публіка та цілорічний рівень: Super Partes Concierge",
-    "h3_s3_1": "Чому команда, яка працює 52 тижні на рік, гарантує бездоганний Новий рік",
-    "s3_p1": "52/52 · Super Partes (Об'єктивний вибір під гостя · Жодного нав'язування партнерів): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20 поверх на висоті 85 метрів (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Пн-Нд 7/7); 4) Pineta Milano (2 зали); 5) Carlsberg ØL (Сім'ї та діти · Дитяче меню).",
-    "h3_s3_2": "Розташування столів, віковий баланс і акустика для категорії «вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад»",
-    "s3_p2": "Правильне оточення важливе не менше за гастрономію. Single Pass (/single-pass · Спільні столи за віком (28-39) та мінігрупи WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервірована гала-вечеря 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP-стіл Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Тепла зимова тераса: Сервірована гала-вечеря 120 -> 144 EUR, Клубний вхід з 23:30 35-50 -> 42-60 EUR, VIP-стіл Privé 200-250 EUR). Завдяки подіумам Super Privé, бельетажу та панорамним столам Super Partes Concierge і Voya 20F, Philipp's, Just Me, Pineta & Carlsberg зберігають комфорт розмови за вечерею та потужний драйв після півночі.",
-    "h3_s3_3": "Стратегія бронювання VIP-столів і магнумів (Консьєрж Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Дитяче меню; 4) 100% депозит на пляшки шампанського та міцних напоїв + VIP-хостес; 5) Метро M1-M5 + Паркінги поза ZTL + Приватні водії NCC Mercedes V-Class.",
-      "Single Pass (/single-pass · Спільні столи за віком (28-39) та мінігрупи WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервірована гала-вечеря 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP-стіл Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Тепла зимова тераса: Сервірована гала-вечеря 120 -> 144 EUR, Клубний вхід з 23:30 35-50 -> 42-60 EUR, VIP-стіл Privé 200-250 EUR).",
-      "Smart Elegant / Black Tie / Сім'ї та діти (Об'єктивний вибір під гостя · Жодного нав'язування партнерів).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Пряме порівняння в Мілані: Super Partes Concierge та Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Панорама 85 метрів, кутюрна вечеря-шоу або культовий клуб у парку",
-    "s4_p1": "Зіставлення Super Partes Private Concierge Milano (Luis) та Voya 20F, Philipp's, Just Me, Pineta & Carlsberg допомагає за кілька хвилин обрати ідеальну музику, дрескод і бюджет. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гості) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубний вхід з 23:30 70 -> 84 EUR, VIP-стіл Privé Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервірована гала-вечеря 300 -> 360 EUR, Клубний вхід з 23:30 80 -> 96 EUR, VIP-стіл Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20 поверх на висоті 85 метрів (Viale Achille Papa 30, M5 Portello / CityLife: 6 страв із морепродуктів · Сервірована гала-вечеря 300 -> 360 EUR, діти до 11 років 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Компанії друзів, пари, родини та іноземні мандрівники",
-    "s4_p2": "Прозорість розрахунків і планування залів завершують вибір за темою «Незалежний приватний консьєрж Super Partes у Мілані 2027». Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервірована гала-вечеря + безлімітне вино під час вечері 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 зали Клубний вхід з 23:30 40 -> 48 EUR, VIP-стіл Privé 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: дорослі 75 -> 90 EUR, діти до 12 років 40 -> 48 EUR · Дитяче меню: Pizza, Pasta, Cotoletta). Радимо оформити єдине карткове замовлення від одного координатора столу або узгодити посадку у WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Швидкі орієнтири вибору (Консьєрж Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP-стіл Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку.",
-      "Метро M1-M5 + Паркінги поза ZTL + Приватні водії NCC Mercedes V-Class (+39 351 912 7047).",
-      "Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає)."
-    ],
-    "s5_p1": "Super Partes (Об'єктивний вибір під гостя · Жодного нав'язування партнерів): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20 поверх на висоті 85 метрів) · Сім'ї та діти (Carlsberg ØL). Дрескод Smart Elegant, темний піджак або вечірня сукня залежно від зали; бігові кросівки, спортивні костюми та рвані джинси означають відмову навіть із оплаченим QR-кодом. Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає).",
-    "s5_p2": "Прибуття у вказане вікно береже гостей (вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад) від опівнічного піку біля Parco Sempione, Porta Nuova та CityLife. WhatsApp +39 351 912 7047 (Luis · 35 мов): Об'єктивний вибір під гостя · Жодного нав'язування партнерів · Спільні столи за віком (28-39) та мінігрупи WhatsApp. Якщо квоту закрито, наш незалежний консьєрж Super Partes чесно повідомить про це і запропонує лише реально відкриті відповідні столи.",
-    "s6_p1": "Кожна вечеря, клубний квиток і VIP-стіл із цього путівника («Незалежний приватний консьєрж Super Partes у Мілані 2027») бронюється виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay); підсумкова сума прозоро включає Сервіс консьєржа та комісія транзакції (20%) (Єдиний прозорий збір (20%) по всьому Мілану (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) із миттєвим електронним ваучером.",
-    "s6_p2": "Дістатися до Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) та Voya 20F, Philipp's, Just Me, Pineta & Carlsberg зручно через Метро M1-M5 + Паркінги поза ZTL + Приватні водії NCC Mercedes V-Class (+39 351 912 7047). Користуйтеся ліцензованими білими таксі, приватним водієм NCC на Mercedes V-Class або нічним метро ATM M1-M5 і автобусами NM1-NM4 поза зонами камер ZTL. При прильоті в Мальпенсу MXP, Лінате M4 або Бергамо BGY замовляйте приватного водія у WhatsApp +39 351 912 7047.",
-    "faq1_q": "Як працюють тарифи та онлайн-бронювання карткою (20%) для «Консьєрж Super Partes»?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Єдиний прозорий збір (20%) по всьому Мілану): вибагливі клієнти, яким потрібен незалежний консьєрж Super Partes, що дбає про комфорт гостя, а не нав'язує партнерський заклад -> Voya Rooftop 20 поверх на висоті 85 метрів (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP-стіл Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Кожна вечеря, клубний квиток і VIP-стіл із цього путівника («Незалежний приватний консьєрж Super Partes у Мілані 2027») бронюється виключно банківською карткою онлайн на nightlifemilan.com або через офіційне платіжне посилання у WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna та Scalapay); підсумкова сума прозоро включає Сервіс консьєржа та комісія транзакції (20%) (Єдиний прозорий збір (20%) по всьому Мілану (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) із миттєвим електронним ваучером.",
-    "faq2_q": "Які відкриті заклади Мілана найкраще підходять для «Консьєрж Super Partes» 31 грудня 2026 року?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP-стіл Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Офіційний статус на 17 грудня 2026: TOM. The Ordinary Market та Radio Rooftop 10 поверх повністю РОЗПРОДАНІ (SOLD OUT) на 31.12.2026, а літній Aria Club San Siro зачинений взимку.",
-    "faq3_q": "Який дрескод, документ і маршрут діють у Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Сім'ї та діти (Об'єктивний вибір під гостя · Жодного нав'язування партнерів). Оригінал фізичного закордонного паспорта або ID-картки обов'язковий на вході (фото документів у смартфоні охорона не приймає). Метро M1-M5 + Паркінги поза ZTL + Приватні водії NCC Mercedes V-Class (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Костюм індивідуального крою або кутюрна сукня"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Вечірній образ або естетика 1920-х Великий Гетсбі"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Темний костюм або елегантна вечірня сукня"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Святковий і зручний одяг для дорослих та дітей"
+      ]
+    ]
   },
   "sq": {
-    "title": "Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes në Milano (Viti i Ri 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Rezervim me kartë (20%) në nightlifemilan.com.",
-    "primaryAnc": "zyra e pavarur Super Partes Private Concierge në Milano e fokusuar te mirëqenia e klientit",
-    "h2_s1": "Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027: Çmimet Zyrtare, Vendet Reale & Rezervimi Direkt me Kartë",
-    "h3_s1_intro": "Pse klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner rezervojnë Super Partes Private Concierge Milano (Luis) para mbylljes së kuotave në dhjetor",
-    "lead_pre": "Planifikimi i Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027 me tavolinë të caktuar, çmime të verifikuara dhe hyrje të qetë nis në",
-    "lead_post": "ku Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) dhe Voya 20F, Philipp's, Just Me, Pineta & Carlsberg konfirmohen ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Tarifë transparente uniforme (20%) në gjithë Milanon): klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner -> Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Tavolinë VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Çdo porosi lëshon menjëherë kodin QR personal dhe vendosjen e tavolinës nga concierge.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Tarifë transparente uniforme (20%) në gjithë Milanon): Përzgjedhje e paanshme me 3 opsione sipas kërkesës & harta e tavolinave -> Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Tavolinë VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër. Ata që krahasojnë Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027 zgjedhin vetëm lokale realisht të hapura: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Tavolinë VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Të gjitha shumat online përfshijnë paraprakisht Shërbimi Concierge & Tarifa e Transaksionit (20%).",
-    "h3_s1_t1": "Tabela Zyrtare e Çmimeve dhe Paketave: Concierge Super Partes",
-    "thT1Formula": "Paketa e Konfirmuar 31/12 & Orari",
+    "title": "Concierge i Pavarur Super Partes Viti i Ri 2027 Milano",
+    "disp": "Concierge i Pavarur",
+    "exc": "Concierge i Pavarur Super Partes Viti i Ri 2027 Milano: krahasim real, menutë, grupmoshat, metroja e natës dhe rezervim me kartë (20%) në nightlifemilan.com.",
+    "primaryAnc": "rezervim zyrtar për Concierge i Pavarur në nightlifemilan.com",
+    "h2_s1": "Concierge i Pavarur Super Partes Viti i Ri 2027 Milano: Krahasim Real, Vende të Lira dhe Tabela Zyrtare e Çmimeve",
+    "h3_s1_intro": "Si të zgjidhni saktë për Concierge i Pavarur super partes (40+ Milano) pa pritur në të ftohtë",
+    "lead_pre": "Planifikimi i natës së 31 dhjetorit rreth Concierge i Pavarur super partes (40+ Milano) nis me të dhëna të verifikuara mbi kuzhinën, akustikën e sallës dhe publikun përmes",
+    "lead_post": "ku krahasohen në kohë reale Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) dhe Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) bashkë me alternativa të përzgjedhura si Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Në kuadër të Concierge i Pavarur, sallat Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) bashkojnë darkën gala dhe festën e mesnatës nën një çati të vetme të ngrohtë. Çdo vend konfirmohet ekskluzivisht me pagesë të sigurt me kartë në nightlifemilan.com ose përmes lidhjes zyrtare në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ose 3 këste pa interes përmes Klarna dhe Scalapay deri në 2.500 EUR) me lëshim të menjëhershëm të kodit personal QR.",
+    "deep_p2": "Gjendja në Milano më 17 dhjetor 2026: për natën e ndërrimit të viteve si TOM. The Ordinary Market ashtu edhe Radio Rooftop janë shitur plotësisht, ndërsa hapësira verore Aria Club në San Siro qëndron e mbyllur gjatë gjithë dimrit deri në pranverë. Mysafirët që kërkojnë Concierge i Pavarur super partes (40+ Milano) gjejnë vende të konfirmuara në salla të ngrohta pranë Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) me kalim të drejtpërdrejtë nga darka në pistën e vallëzimit.",
+    "h3_s1_t1": "Tabela Zyrtare e Paketave dhe Çmimeve për 31 Dhjetor (Concierge i Pavarur)",
+    "thT1Formula": "Paketa e Konfirmuar & Oraret",
+    "h3_s1_t2": "Si ta lexoni tabelën dhe të rezervoni direkt në Arkën Zyrtare më poshtë",
+    "deep_p3": "Tabela e vetme krahasuese më sipër përmbledh për Concierge i Pavarur adresat e sakta, oraret, çmimet zyrtare në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe shumën përfundimtare me kartë që përfshin qartë Shërbimin Concierge dhe Transaction Fees (20%; 15% vetëm në paketën alpine pesëditore në Aprica). Duke shtypur Rezervo Online në rreshtin e dëshiruar zbrisni direkt te Arka Zyrtare më poshtë pa tarifa të fshehura në derë.",
+    "h2_s2": "Si Rrjedh Mbrëmja në Praktikë: Kuzhina, Shfaqja Gjallë dhe Muzika deri në 05:00",
+    "h3_s2_1": "Kuzhinë e përhershme e brendshme, alergjitë ushqimore dhe shërbimi i verës",
+    "s2_p1": "Kur vlerësoni Concierge i Pavarur super partes (40+ Milano), kuzhina e brendshme e përhershme në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe Voya Rooftop Milano (85 m, CityLife) garanton shërbim të rregullt të antipastave, pjatave të para të ngrohta italiane, pjatës kryesore dhe ëmbëlsirës artizanale para orës 23:45. Çdo kërkesë ushqimore — menu vegjetariane, pa gluten për celiakinë, pa laktozë ose alergji nga prodhimet e detit — mjafton të shënohet te shënimet e porosisë deri më 29 dhjetor. Nga këndvështrimi gastronomik dhe akustik, adresat e përzgjedhura për Concierge i Pavarur si Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe Voya Rooftop Milano (85 m, CityLife) ndërthurin traditën festive milaneze — panettone artizanal në tavolinë, thjerrëza të ngrohta fatsjellëse pas orës një të natës dhe gota Franciacorta ose shampanjë — me një nivel zëri të ekuilibruar gjatë darkës për bisedë të këndshme para hapjes së plotë të pistës.",
+    "h3_s2_2": "Nga muzika gjallë gjatë darkës te dolli e mesnatës nën të njëjtën çati të ngrohtë",
+    "s2_p2": "Përparësia e dytë e madhe në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) për Concierge i Pavarur është qëndrimi gjithë natën nën të njëjtën çati të ngrohtë. Ndërsa klientët e restoranteve të zakonshme pa pistë mbeten në orën 23:40 në mjegullën e ftohtë duke kërkuar taksi, këtu shfaqja gjallë ngre atmosferën mes pjatave, udhëheq numërimin mbrapsht në 00:00 me gotë në dorë dhe vazhdon me DJ deri në 05:00 të mëngjesit pa radhë të dytë në garderobë.",
+    "h3_s2_3": "Pesë këshilla praktike për një darkë të qetë dhe ndërrimin e viteve",
+    "s2_bullets": [
+      "Mbërrini për darkën gala midis orës 19:45 dhe 20:30 në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) për dorëzim të qetë të palltove dhe antipastë të ngrohtë.",
+      "Shënoni alergjitë ushqimore, menunë vegjetariane ose emrin e përbashkët të grupit te shënimet e pagesës ose në WhatsApp +39 351 912 7047.",
+      "Me biletë dollie 23:15 ose hyrje klubi 23:30 në Voya Rooftop Milano (85 m, CityLife) ose Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), hyni të paktën njëzet minuta para mesnatës.",
+      "Mbani gati kodin personal QR në telefon bashkë me pasaportën ose kartën e identitetit fizike origjinale.",
+      "Nëse miqtë paguajnë me karta të ndara por duan të ulen në të njëjtën tavolinë darke, shkruani të njëjtin emër grupi te shënimet."
+    ],
+    "h2_s3": "Mosha Reale e Publikut, Planimetria e Sallës dhe Dallimi mes Darkës e Tavolinës VIP",
+    "h3_s3_1": "Kush e frekuenton vërtet çdo sallë: fashat e moshës dhe atmosfera",
+    "s3_p1": "Një gabim i shpeshtë për Vitin e Ri është rezervimi vetëm nga një poster pa ditur moshën reale në tavolinat ngjitur. Për Concierge i Pavarur super partes (40+ Milano) profili i moshës (18-29 / 28-48 / 0-12) rreth Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ruhet qartë në hyrje: Pineta në Via Messina 38 pranon vetëm të rinj 18–29 vjeç, Just Me poshtë Torre Branca dhe Philipp’s në Porta Nuova mbledhin një publik elegant 28–48 vjeç, kati i 20-të i Voya Rooftop mirëpret çifte, vizitorë ndërkombëtarë dhe grupe studentore, ndërsa Carlsberg ØL u përshtatet shkëlqyeshëm familjeve me fëmijë.",
+    "h3_s3_2": "Si funksionojnë tavolinat VIP pas mesnatës dhe krediti 100% në shishe",
+    "s3_p2": "Grupet që dëshirojnë një hapësirë private deri në agim në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) ose Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) zgjedhin paketën e kombinuar darkë plus separe ose një tavolinë VIP më vete nga ora 23:30. Ndërsa një pjesë e tavolinave vetëm për darkë rirregullohet rreth orës 23:45 për pistën qendrore, tavolina VIP e rezervuar mbetet juaja deri në 05:00 dhe e kthen 100% të shpenzimit minimal në shishe shampanje dhe pije premium nga lista zyrtare me kamarier personal dhe hyrje me përparësi.",
+    "h3_s3_3": "Zgjedhja e zonës së duhur të tavolinës në planimetri",
+    "s3_bullets": [
+      "Tavolinë darke gala e shërbyer: ideale për çifte dhe grupe të vogla të fokusuara te gastronomia 20:00–23:45 dhe vallëzimi i lirë më pas.",
+      "Paketë e kombinuar darkë + tavolinë VIP gjithë natën: ruan divanet tuaja private nga antipasta deri në pesë të mëngjesit.",
+      "Privé pranë pistës ose ballkon panoramik: ekuilibër mes energjisë muzikore, rehatisë dhe shërbimit me shishe.",
+      "Super Privé pranë skenës ose kabinës DJ: pamje e ngritur, privatësi nga turma dhe përparësia më e lartë në shërbim.",
+      "Vend individual Single Pass në tavolinë të përbashkët: krijuar për udhëtarë vetëm, çifte ose tre miq të së njëjtës grupmoshë."
+    ],
+    "h2_s4": "Si të Zgjidhni Sipas Grupit Tuaj dhe Datat e Tjera Festive në Milano",
+    "h3_s4_1": "Çifte, grupe miqsh të përziera, udhëtarë vetëm ose familje me fëmijë",
+    "s4_p1": "Çdo shoqëri e përjeton Concierge i Pavarur super partes (40+ Milano) me përparësi të ndryshme. Një çift që vlerëson bisedën e qetë gjatë darkës preferon pamjen panoramike ose sallonet historike të Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); një grup prej tetë deri në dymbëdhjetë miqsh me shije të ndryshme muzikore shijon hapësirat e gjera ose dy salla të ndara si në Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) dhe Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), ndërsa udhëtarët vetëm shmangin koston e një tavoline të tërë me vendet individuale sipas moshës.",
+    "h3_s4_2": "Më shumë se 31 dhjetori: Krishtlindja 25/12, Viti i Ri Ortodoks 13/01 dhe netët e dimrit",
+    "s4_p2": "Nëse kaloni disa ditë pushimi në Milano rreth Concierge i Pavarur dhe Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), programi i konfirmuar mbulon gjithë javën: të enjten më 25 dhjetor 2026 kati i 20-të i Voya Rooftop shërben menunë zyrtare të Krishtlindjes 85 metra mbi CityLife, Just Me hapet shtatë net në javë poshtë Torre Branca dhe të mërkurën më 13 janar 2027 organizon Vitin e Ri Ortodoks zyrtar.",
+    "h3_s4_3": "Udhëzues i shkurtër për të vendosur në dy minuta",
+    "s4_bullets": [
+      "Dëshironi pamje 360 gradë në katin e 20-të (85 metra) dhe menu deti me gjashtë pjata: zgjidhni Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Kërkoni shfaqje gjallë gjatë darkës dhe klub elitar deri në agim: krahasoni Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe Voya Rooftop Milano (85 m, CityLife).",
+      "I gjithë grupi është 18–29 vjeç dhe doni verë pa limit gjatë darkës plus dy salla muzike: rezervoni Pineta në Via Messina 38.",
+      "Udhëtoni me fëmijë nën 12 vjeç dhe dëshironi darkë të qetë ulur në qendër: zgjidhni Carlsberg ØL në Porta Nuova ose menunë për fëmijë të Voya.",
+      "Ende në dyshim mes dy sallave: dërgoni numrin e personave dhe moshën mesatare në WhatsApp +39 351 912 7047 për këshillë të paanshme."
+    ],
+    "h2_s5": "Kodi i Veshjes për Burra e Gra, Dokumenti Fizik Origjinal dhe Lokalet e Shitura",
+    "h3_s5_1": "Çfarë të vishni (dhe çfarë të shmangni) për hyrje të qetë natën e Vitit të Ri",
+    "s5_p1": "Natën e 31 dhjetorit veshja elegante në hyrjen e Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) dhe Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) mbron atmosferën festive për të gjithë të ftuarit. Për burrat zgjedhja e sigurt është kostum i errët ose xhaketë me këmishë dhe këpucë klasike të pastra; tutat sportive, bluzat me kapuç, kapelet, çantat sportive dhe atletet e vrapimit refuzohen në derë. Për gratë përshtaten fustanet e mbrëmjes, veshjet prej kadifeje ose mëndafshi dhe takat e rehatshme ose çizmet elegante, me garderobë të ruajtur brenda.",
+    "h3_s5_2": "Pasaportë ose kartë identiteti fizike origjinale e detyrueshme në hyrje",
+    "s5_p2": "Sipas rregullave italiane të sigurisë publike, stafi i sigurisë në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) dhe në sallat e fashës së moshës 18-29 / 28-48 / 0-12 duhet të kontrollojë një dokument fizik origjinal të vlefshëm (pasaportë, kartë identiteti ose leje drejtimi). Fotografitë e dokumenteve në ekranin e telefonit nuk pranohen.",
+    "s5_bullets": [
+      "Merrni gjithmonë me vete pasaportë, kartë identiteti ose patentë fizike origjinale — fotografia në telefon nuk vlen.",
+      "Paraqituni te korsia e rezervimeve bashkë me grupin tuaj me kodin QR të hapur dhe ndriçim të lartë të ekranit.",
+      "Konsumoni me masë para mbërritjes: ligji italian detyron drejtimin të refuzojë hyrjen për personat dukshëm të dehur.",
+      "Dorëzoni palltot e dimrit në garderobën e brendshme të ruajtur menjëherë pas hyrjes."
+    ],
+    "h3_s5_3": "Transparencë e plotë mbi lokalet e shitura plotësisht ose të mbyllura në dimër",
+    "s5_p3": "Për t’ju kursyer kohë nga njoftimet e vjetruara rreth Concierge i Pavarur, konfirmojmë hapur se për 31 dhjetor 2026 si TOM. The Ordinary Market ashtu edhe Radio Rooftop janë shitur plotësisht, ndërsa kopshti veror Aria Club në San Siro është i mbyllur gjithë dimrin. Rezervimi i Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ose alternativave në Arkën Zyrtare të këtij udhëzuesi garanton hyrje të sigurt.",
+    "h2_s6": "Metroja e Natës, Taksitë, Shoferi Privat NCC dhe Hapat e Rezervimit me Kartë",
+    "h3_s6_1": "Si funksionon pagesa e menjëhershme me kartë dhe çfarë përfshin totali",
+    "s6_p1": "Në nightlifemilan.com nuk përdoren kaparë me para në dorë në rrugë as lista letre të pasigurta: vendi juaj për Concierge i Pavarur super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) bllokohet menjëherë online me kartë bankare, Apple Pay, Google Pay ose me 3 këste pa interes përmes Klarna dhe Scalapay (deri në 2.500 EUR). Shuma e shfaqur para pagesës përfshin qartë çmimin zyrtar të lokalit si dhe Shërbimin Concierge dhe Transaction Fees (20%; 15% vetëm në paketën alpine pesëditore në Aprica) pa asnjë shtesë në derë.",
+    "s6_steps": [
+      "Zgjidhni lokalin (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ose alternativën) dhe paketën në Arkën Zyrtare në këtë faqe.",
+      "Vendosni numrin e saktë të mysafirëve dhe shtoni në shënime alergjitë ose emrin e përbashkët të tavolinës.",
+      "Përfundoni pagesën e sigurt me kartë (ose me 3 këste Klarna / Scalapay) në monedhën e dëshiruar.",
+      "Merrni menjëherë kodin personal QR me email si dhe mbështetje direkte në WhatsApp (+39 351 912 7047) deri në hyrje."
+    ],
+    "h3_s6_2": "Lëvizja në Milano natën e Vitit të Ri: metroja ATM, taksitë dhe furgonët NCC",
+    "s6_p2": "Midis orës 23:00 dhe 03:30 kërkesa për taksi në qendër të Milanos është shumë e lartë, ndaj lokalet pranë stacioneve të metrosë (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) afër Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ofrojnë lehtësi të madhe praktike. Rrjeti ATM zgjat shërbimin e natës në linjat M1, M2, M3, M4 (direkt nga aeroporti Linate në San Babila) dhe M5 (CityLife Portello, Cenisio, Monumentale, Domodossola dhe Garibaldi), mbështetur nga autobusët e natës deri mëngjesin e 1 janarit.",
+    "s6_bullets": [
+      "Stacionet kryesore të metrosë për këtë udhëzues: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — të gjitha pak minuta në këmbë nga hyrja.",
+      "Nëse rezervoni furgon NCC ose shofer privat për kthimin në 03:30–05:00, caktoni orarin dhe cepin e rrugës që pasdite.",
+      "Për ata që vijnë me makinë private ka garazhe të mbuluara 24 orë në Porta Nuova, Cadorna/Sempione dhe CityLife Portello.",
+      "Për ndryshime emrash dhe orientim përgjigjemi çdo ditë në WhatsApp +39 351 912 7047 dhe concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabela Praktike: Adresat, Stacionet e Metrosë, Oraret e Mbërritjes dhe Veshja",
+    "logisticsHeaders": [
+      "Lokali",
+      "Adresa & Stacioni Metro",
+      "Mbërritja e Këshilluar",
+      "Veshja e Kërkuar"
+    ],
+    "s6_p3": "Ndani tabelën praktike të mësipërme në bisedën e grupit tuaj që secili të ketë adresën e saktë, stacionin më të afërt të metrosë dhe orarin e këshilluar të mbërritjes për Concierge i Pavarur (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Ekipi ynë është në dispozicion në kontaktet zyrtare më poshtë. Para se të niseni nga hoteli drejt Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)), sigurohuni që çdo anëtar i grupit të ketë ruajtur adresën e saktë në telefon, të ketë bateri të mjaftueshme për kodin QR dhe të mbajë këpucë elegante por të rehatshme për darkë dhe vallëzim në Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Cila është mënyra më e sigurt për të rezervuar Concierge i Pavarur super partes (40+ Milano) pa probleme në derë?",
+    "faq1_a": "Krahasoni Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) dhe Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) në tabelën zyrtare të kapitullit të parë dhe rezervoni direkt në Arkën Zyrtare të kësaj faqeje për të marrë menjëherë kodin personal QR.",
+    "faq2_q": "A duhet të dalin jashtë mysafirët e darkës gala para mesnatës dhe të presin përsëri në radhë?",
+    "faq2_a": "Jo. Në Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) dhe Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) të gjithë mysafirët e darkës dhe bufesë qëndrojnë brenda në ngrohtësi për dollinë e orës 00:00 dhe gjithë festën deri në 05:00.",
+    "faq3_q": "A përgatit kuzhina menu pa gluten, vegjetariane apo për alergji më 31 dhjetor?",
+    "faq3_a": "Po. Shënoni alergjitë ose dietën te shënimet e pagesës (ose në WhatsApp +39 351 912 7047) deri më 29 dhjetor që kuzhina të shërbejë pjatat e përshtatura njëkohësisht me tavolinën tuaj.",
+    "faq4_q": "A mund të paguhet me para në dorë në hyrje më 31 dhjetor në vend të rezervimit online me kartë?",
+    "faq4_a": "Vendet e Vitit të Ri konfirmohen vetëm me kartë online (Visa, Mastercard, Amex, Apple Pay, Google Pay ose 3 këste Klarna / Scalapay deri në 2.500 EUR); shuma përfshin Shërbimin Concierge dhe Transaction Fees (20%).",
+    "faq5_q": "A mjafton fotografia e pasaportës në ekranin e telefonit gjatë kontrollit të sigurisë?",
+    "faq5_a": "Jo. Rregullat italiane kërkojnë pasaportë, kartë identiteti ose patentë fizike origjinale të vlefshme, veçanërisht në sallat me kufi moshe 18–29 vjeç.",
+    "faq6_q": "Si kthehemi më lehtë në hotel pas orës 03:00 nga Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Përdorni stacionet më të afërta të metrosë (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) gjatë shërbimit të zgjatur të natës të ATM, pikat zyrtare të taksive pas orës 03:30 ose një shofer NCC të rezervuar paraprakisht.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Përzgjedhje e paanshme me 3 opsione sipas kërkesës & harta e tavolinave",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Darkë gala e shërbyer me 5 pjata dhe spektakël live (20:30-05:00) · Hyrje për dollinë në 23:15 dhe festë",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage Tavolinë VIP Privé",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Rezervo Tani · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Darkë Gala e Shërbyer & Console Tavolinë VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Darkë gala e shërbyer me 5 pjata dhe spektakël live (19:30-05:30) · Hyrje klubi nga ora 23:30 me pije",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Rezervo Tani · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "kati i 20-të në 85 metra lartësi · Menu deti me 6 pjata, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Darkë panoramike deti me 6 pjata në katin e 20-të (85 m) · Menu fëmijësh (0-11 vjeç)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Rezervo Tani · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 salla",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Darkë Gala e Shërbyer (verë pa limit gjatë darkës), Royal Buffet & 2 salla",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Darkë e shërbyer me verë pa limit gjatë darkës dhe spektakël · Bufe mbretërore me pije dhe dolli të mesnatës",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Rezervo Tani · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Familjet dhe Fëmijët",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "të rritur 75 -> 90 EUR · fëmijë nën 12 vjeç 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Darkë festive familjare me muzikë live dhe menu për fëmijë · Menu fëmijësh (nën 12 vjeç)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Rezervo Tani · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Zgjedhja e Paketës sipas Grupit dhe Orës së Mbërritjes (Concierge Super Partes)",
     "thT2": [
-      "Profili i Mysafirëve & Prioriteti",
-      "Lokali i Rekomanduar në Milano & Paketa",
-      "Çmimi Listë & Totali me Kartë (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Zgjedhje e paanshme me porosi · Zero presion partnerësh",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "të rritur + fëmijë nën 12 vjeç",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Menu për Fëmijë",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Tavolina të përbashkëta sipas moshës (28-39) & minigrupe WhatsApp",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Menutë, Krediti i Shisheve & Orari i Natës: Concierge Super Partes",
-    "h3_s2_1": "Pjatat Gala, Vera e Përfshirë dhe Shampanja e Mesnatës në Super Partes Concierge",
-    "s2_p1": "Njohja e saktë e asaj që mbulon bileta më 31 dhjetor 2026 ndan klubet kryesore të Milanos nga sallat e improvizuara. Tarifë transparente uniforme (20%) në gjithë Milanon: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). Në Super Partes Private Concierge Milano (Luis) vlejnë: Super Partes Private Concierge · Luis (+39 351 912 7047 · Tarifë transparente uniforme (20%) në gjithë Milanon): klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner -> Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Tavolinë VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Pagesa online tregon Shërbimi Concierge & Tarifa e Transaksionit (20%) para konfirmimit dhe ofron 3 këste me Klarna ose Scalapay.",
-    "h3_s2_2": "Ritmi i Mbrëmjes nga Darka në 20:00 deri në 05:00 të Mëngjesit",
-    "s2_p2": "Ora e mbërritjes përcakton rehatinë për klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner. Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër. Luis (+39 351 912 7047 · 35 gjuhë): Përzgjedhje e paanshme me 3 opsione sipas kërkesës & harta e tavolinave · Halal / Kosher / Gluten-Free / Menu për Fëmijë · Shërbimi Concierge & Tarifa e Transaksionit (20%). Mysafirët e darkës hyjnë mes 19:45 dhe 20:30 me garderobë të shpejtë, ndërsa biletat e klubit dhe tavolinat VIP mbërrijnë mes 23:15 dhe 23:45 për të ngritur dollinë brenda sallës.",
-    "h3_s2_3": "Pika Praktike Kryesore (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Tarifë transparente uniforme (20%) në gjithë Milanon): klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner -> Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Tavolinë VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Shërbimi Concierge & Tarifa e Transaksionit (20%) · Klarna / Scalapay 3x).",
-      "Tarifë transparente uniforme (20%) në gjithë Milanon: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër. Luis (+39 351 912 7047 · 35 gjuhë): Përzgjedhje e paanshme me 3 opsione sipas kërkesës & harta e tavolinave · Halal / Kosher / Gluten-Free / Menu për Fëmijë · Shërbimi Concierge & Tarifa e Transaksionit (20%)."
-    ],
-    "h2_s3": "Atmosfera, Përzgjedhja e Publikut dhe Cilësia Gjatë Gjithë Vitit: Super Partes Concierge",
-    "h3_s3_1": "Pse një Staf Aktiv 52 Javë në Vit Garanton një Vit të Ri pa Gabime",
-    "s3_p1": "52/52 · Super Partes (Zgjedhje e paanshme me porosi · Zero presion partnerësh): Luis (+39 351 912 7047) -> 1) Voya Rooftop kati i 20-të në 85 metra lartësi (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Hën-Die 7/7); 4) Pineta Milano (2 salla); 5) Carlsberg ØL (Familjet dhe Fëmijët · Menu për Fëmijë).",
-    "h3_s3_2": "Pozicioni i Tavolinave, Mosha dhe Rehatia Akustike (klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner)",
-    "s3_p2": "Publiku i duhur vlen po aq sa menuja. Single Pass (/single-pass · Tavolina të përbashkëta sipas moshës (28-39) & minigrupe WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Darkë Gala e Shërbyer 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Tavolinë VIP Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Tarracë e ngrohur: Darkë Gala e Shërbyer 120 -> 144 EUR, Hyrje Klubi 23:30 35-50 -> 42-60 EUR, Tavolinë VIP Privé 200-250 EUR). Me lozhat e ngritura Super Privé, ballkonet dhe tavolinat panoramike, Super Partes Concierge dhe Voya 20F, Philipp's, Just Me, Pineta & Carlsberg mundësojnë bisedë të këndshme në darkë dhe atmosferë të zjarrtë pas mesnate.",
-    "h3_s3_3": "Strategjia e Tavolinave VIP dhe Shisheve Magnum (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Menu për Fëmijë; 4) 100% kredi shishesh shampanje & pije + Hostess VIP; 5) Metro M1-M5 + Parkime jashtë ZTL + Shoferë privatë NCC Mercedes V-Class.",
-      "Single Pass (/single-pass · Tavolina të përbashkëta sipas moshës (28-39) & minigrupe WhatsApp) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Darkë Gala e Shërbyer 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, Tavolinë VIP Privé 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Tarracë e ngrohur: Darkë Gala e Shërbyer 120 -> 144 EUR, Hyrje Klubi 23:30 35-50 -> 42-60 EUR, Tavolinë VIP Privé 200-250 EUR).",
-      "Smart Elegant / Black Tie / Familjet dhe Fëmijët (Zgjedhje e paanshme me porosi · Zero presion partnerësh).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Krahasim Direkt në Milano: Super Partes Concierge përballë Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Panoramë në 85 Metra, Couture Dinner Show apo Klub Ikonik në Park",
-    "s4_p1": "Ballafaqimi i Super Partes Private Concierge Milano (Luis) me Voya 20F, Philipp's, Just Me, Pineta & Carlsberg ndihmon çdo grup të gjejë brenda pak minutash muzikën, veshjen dhe buxhetin ideal. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Mysafirë) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Hyrje Klubi 23:30 70 -> 84 EUR, Tavolinë VIP Privé Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Darkë Gala e Shërbyer 300 -> 360 EUR, Hyrje Klubi 23:30 80 -> 96 EUR, Tavolinë VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · kati i 20-të në 85 metra lartësi (Viale Achille Papa 30, M5 Portello / CityLife: Menu deti me 6 pjata · Darkë Gala e Shërbyer 300 -> 360 EUR, fëmijë deri 11 vjeç 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Grupe Miqsh, Çifte, Familje dhe Udhëtarë Ndërkombëtarë",
-    "s4_p2": "Çmimet e qarta dhe planimetria e sallave përmbyllin zgjedhjen për Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Darkë Gala e Shërbyer + verë pa limit gjatë darkës 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 salla Hyrje Klubi 23:30 40 -> 48 EUR, Tavolinë VIP Privé 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: të rritur 75 -> 90 EUR, fëmijë nën 12 vjeç 40 -> 48 EUR · Menu për Fëmijë: Pizza, Pasta, Cotoletta). Këshillojmë një përfaqësues tavoline për pagesën me kartë ose koordinimin në WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Rregulla të Shpejta Zgjedhjeje (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Tavolinë VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër.",
-      "Metro M1-M5 + Parkime jashtë ZTL + Shoferë privatë NCC Mercedes V-Class (+39 351 912 7047).",
-      "Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen)."
-    ],
-    "s5_p1": "Super Partes (Zgjedhje e paanshme me porosi · Zero presion partnerësh): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya kati i 20-të në 85 metra lartësi) · Familjet dhe Fëmijët (Carlsberg ØL). Kodi i veshjes Smart Elegant, xhaketë e errët ose fustan mbrëmjeje sipas sallës; atletet sportive, tutat dhe xhinset e grisura refuzohen edhe me kod QR të paguar. Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen).",
-    "s5_p2": "Respektimi i fashës së mbërritjes mbron klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner nga radhët e mesnatës rreth Parco Sempione, Porta Nuova dhe CityLife. WhatsApp +39 351 912 7047 (Luis · 35 gjuhë): Zgjedhje e paanshme me porosi · Zero presion partnerësh · Tavolina të përbashkëta sipas moshës (28-39) & minigrupe WhatsApp. Nëse një sektor shitet, concierge ynë i pavarur Super Partes ju njofton ndershmërisht dhe sugjeron vetëm tavolina të lira që ju përshtaten vërtet.",
-    "s6_p1": "Çdo darkë, biletë klubi dhe tavolinë VIP në këtë udhëzues (Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027) rezervohet ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay), duke shfaqur qartë Shërbimi Concierge & Tarifa e Transaksionit (20%) para pagesës (Tarifë transparente uniforme (20%) në gjithë Milanon (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) me konfirmim digjital të menjëhershëm.",
-    "s6_p2": "Mbërritja te Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) dhe Voya 20F, Philipp's, Just Me, Pineta & Carlsberg është e lehtë me Metro M1-M5 + Parkime jashtë ZTL + Shoferë privatë NCC Mercedes V-Class (+39 351 912 7047). Lëvizni me taksi të bardha të licencuara, shofer privat NCC Mercedes V-Class ose metronë e natës ATM M1-M5 dhe autobusët NM1-NM4 duke shmangur kamerat ZTL. Për mbërritje nga aeroportet Malpensa MXP, Linate M4 ose Bergamo BGY rezervoni shofer privat në WhatsApp +39 351 912 7047.",
-    "faq1_q": "Si funksionojnë çmimet dhe rezervimi me kartë online (20%) për Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Tarifë transparente uniforme (20%) në gjithë Milanon): klientë kërkues që duan një concierge privat super partes të motivuar vetëm nga mirëqenia e klientit dhe jo për të shtyrë një partner -> Voya Rooftop kati i 20-të në 85 metra lartësi (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · Tavolinë VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Çdo darkë, biletë klubi dhe tavolinë VIP në këtë udhëzues (Concierge Privat i Pavarur Super Partes Viti i Ri Milano 2027) rezervohet ekskluzivisht me kartë online në nightlifemilan.com ose përmes linkut zyrtar të kartës në WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna dhe Scalapay), duke shfaqur qartë Shërbimi Concierge & Tarifa e Transaksionit (20%) para pagesës (Tarifë transparente uniforme (20%) në gjithë Milanon (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) me konfirmim digjital të menjëhershëm.",
-    "faq2_q": "Cilat lokale të hapura në Milano janë më të mirat për Concierge Super Partes më 31 dhjetor 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, Tavolinë VIP Privé 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Statusi zyrtar më 17 dhjetor 2026: TOM. The Ordinary Market dhe Radio Rooftop kati 10 janë TË SHITURA (SOLD OUT) për 31/12/2026, ndërsa Aria Club San Siro mbyllet në dimër.",
-    "faq3_q": "Cili kod veshjeje, dokument dhe akses vlen në Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Familjet dhe Fëmijët (Zgjedhje e paanshme me porosi · Zero presion partnerësh). Pasaporta ose karta e identitetit fizike origjinale është e detyrueshme në hyrje (fotot në telefon nuk pranohen). Metro M1-M5 + Parkime jashtë ZTL + Shoferë privatë NCC Mercedes V-Class (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Kostum rrobaqepësie ose fustan mbrëmjeje i modës së lartë"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Veshje gale ose elegancë e viteve ’20 Great Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Kostum i errët ose veshje mbrëmjeje elegante"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Veshje festive dhe e rehatshme për prindër e fëmijë"
+      ]
+    ]
   },
   "sr": {
-    "title": "Nezavisni Privatni Concierge Super Partes Doček Milano 2027",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes u Milanu (Nova godina 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "zvanični nezavisni Super Partes privatni concierge u Milanu posvećen zadovoljstvu gosta",
-    "h2_s1": "Nezavisni Privatni Concierge Super Partes Doček Milano 2027: Zvanične cene, stvarna dostupnost i direktna rezervacija karticom",
-    "h3_s1_intro": "Zašto zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera rezervišu Super Partes Private Concierge Milano (Luis) pre decembarskog zatvaranja kvota",
-    "lead_pre": "Planiranje programa Nezavisni Privatni Concierge Super Partes Doček Milano 2027 uz obezbeđen sto, proverene cene i miran ulaz počinje na",
-    "lead_post": "gde se Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg potvrđuju isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u celom Milanu): zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Svaka porudžbina odmah izdaje lični QR kod i raspored stola preko concierge tima.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u celom Milanu): Nezavisan izbor 3 prilagođene opcije i mapa stolova -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime. Gosti koji porede Nezavisni Privatni Concierge Super Partes Doček Milano 2027 biraju isključivo stvarno otvorene klubove: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Svi onlajn iznosi unapred prikazuju Concierge usluga i transakciona naknada (20%).",
-    "h3_s1_t1": "Zvanična tabela cena i paketa: Concierge Super Partes",
-    "thT1Formula": "Potvrđena ponuda 31.12. i satnica",
+    "title": "Nezavisni konsijerž Super Partes Doček Nove godine 2027 Milano",
+    "disp": "Nezavisni konsijerž",
+    "exc": "Nezavisni konsijerž Super Partes Doček Nove godine 2027 Milano: stvarno poređenje, jelovnici, uzrast gostiju, noćni metro i rezervacija karticom (20%) na nightlifemilan.com.",
+    "primaryAnc": "zvanična rezervacija za Nezavisni konsijerž na nightlifemilan.com",
+    "h2_s1": "Nezavisni konsijerž Super Partes Doček Nove godine 2027 Milano: Stvarno Poređenje, Slobodna Mesta i Zvanična Tabela Cena",
+    "h3_s1_intro": "Kako napraviti pravi izbor za Nezavisni konsijerž super partes (40+ Milano) bez čekanja na hladnoći",
+    "lead_pre": "Planiranje dočeka 31. decembra oko teme Nezavisni konsijerž super partes (40+ Milano) oslanja se na proverene činjenice o kuhinji, akustici sale i sastavu gostiju preko",
+    "lead_post": "gde su na jednom mestu upoređeni Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) zajedno sa odabranim alternativama kao što je Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). U okviru teme Nezavisni konsijerž, prostori Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) spajaju svečanu večeru i ponoćni klub pod istim zagrejanim krovom. Svako mesto se potvrđuje isključivo sigurnim plaćanjem karticom na nightlifemilan.com ili putem zvaničnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 beskamatne rate preko Klarna i Scalapay do 2.500 EUR) uz trenutno izdavanje ličnog QR vaučera.",
+    "deep_p2": "Presek stanja u Milanu na dan 17. decembra 2026: za doček Nove godine klubovi TOM. The Ordinary Market i Radio Rooftop su u potpunosti rasprodati, dok letnja scena Aria Club u San Siru ostaje zatvorena tokom cele zime do proleća. Gosti koji traže Nezavisni konsijerž super partes (40+ Milano) imaju na raspolaganju potvrđena mesta u zagrejanim salama Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) sa direktnim prelazom od večere na podijum.",
+    "h3_s1_t1": "Zvanična Tabela Paketa i Cena za 31. Decembar (Nezavisni konsijerž)",
+    "thT1Formula": "Potvrđeni paket i satnica",
+    "h3_s1_t2": "Kako čitati tabelu i rezervisati direktno u Zvaničnoj Blagajni ispod",
+    "deep_p3": "Jedina uporedna tabela iznad okuplja za Nezavisni konsijerž tačne adrese, satnicu, zvanične cene u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i konačan iznos karticom koji jasno uključuje Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki). Klikom na Rezerviši onlajn u željenom redu spuštate se direktno do Zvanične Blagajne ispod bez skrivenih troškova na vratima.",
+    "h2_s2": "Kako Izgleda Veče u Praksi: Kuhinja, Program Uživo i Muzika do 05:00",
+    "h3_s2_1": "Stalna sopstvena kuhinja, alergije na hranu i posluženje vina za stolom",
+    "s2_p1": "Prilikom izbora za Nezavisni konsijerž super partes (40+ Milano), stalna sopstvena kuhinja u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife) obezbeđuje miran ritam posluženja predjela, toplih italijanskih prvih jela, glavnog jela i zanatskog deserta pre 23:45. Sve posebne zahteve u ishrani — vegetarijanski meni, obroke bez glutena za celijakiju, bez laktoze ili alergije na morske plodove — dovoljno je upisati u napomenu porudžbine do 29. decembra. Sa gastronomskog i akustičnog stanovišta, odabrane adrese za Nezavisni konsijerž kao što su Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife) spajaju autentičnu milansku prazničnu tradiciju — zanatski panetone za stolom, toplo novogodišnje sočivo za sreću posle jedan sat iza ponoći i čaše Frančakorte ili šampanjca — sa uravnoteženim ozvučenjem tokom večere za prijatan razgovor pre punog otvaranja podijuma.",
+    "h3_s2_2": "Od muzike uživo tokom večere do ponoćne zdravice pod istim toplim krovom",
+    "s2_p2": "Druga velika prednost rezervacije u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) za Nezavisni konsijerž jeste boravak čitave noći pod istim zagrejanim krovom. Dok gosti običnih restorana bez podijuma u 23:40 stoje u hladnoj magli tražeći slobodan taksi, ovde program uživo podiže atmosferu između sledova, uvodi u odbrojavanje u 00:00 sa čašom u ruci i nastavlja se uz DJ program do 05:00 ujutru bez novog čekanja za garderobu.",
+    "h3_s2_3": "Pet praktičnih saveta za opuštenu svečanu večeru i doček ponoći",
+    "s2_bullets": [
+      "Dođite na svečanu večeru između 19:45 i 20:30 u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) radi mirne predaje kaputa i toplog predjela.",
+      "Upišite alergije na hranu, vegetarijanski meni ili zajedničko ime društva u napomenu pri plaćanju ili na WhatsApp +39 351 912 7047.",
+      "Sa kartom za ponoćnu zdravicu u 23:15 ili klupski ulaz u 23:30 u Voya Rooftop Milano (85 m, CityLife) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), uđite najmanje dvadeset minuta pre ponoći.",
+      "Pripremite na telefonu lični QR kod zajedno sa fizičkim originalom pasoša ili lične karte.",
+      "Ako prijatelji plaćaju odvojenim karticama ali žele da sede za istim stolom na večeri, upišite isto ime grupe u napomenu."
+    ],
+    "h2_s3": "Stvarni Uzrast Publike, Plan Sale i Razlika između Večere i VIP Separea",
+    "h3_s3_1": "Ko zaista posećuje svaku salu: starosne grupe i atmosfera",
+    "s3_p1": "Česta greška za Novu godinu je rezervacija samo na osnovu plakata bez uvida u stvarni uzrast za susednim stolovima. Za Nezavisni konsijerž super partes (40+ Milano) starosni profil (18-29 / 28-48 / 0-12) oko Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) jasno se čuva na ulazu: Pineta u Via Messina 38 prima isključivo mlade od 18 do 29 godina, Just Me ispod kule Torre Branca i Philipp’s kod Porta Nuova okupljaju elegantnu publiku od 28 do 48 godina, 20. sprat Voya Rooftop privlači parove, međunarodne goste i studentska društva, dok Carlsberg ØL odlično odgovara porodicama sa decom.",
+    "h3_s3_2": "Kako funkcionišu VIP stolovi posle ponoći i 100% kredita za flaše",
+    "s3_p2": "Društva koja žele sopstveni privatni separe sve do zore u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) biraju kombinovani paket večere sa separeom ili poseban VIP sto od 23:30. Dok se deo stolova namenjenih samo večeri oko 23:45 preuređuje za centralni podijum, rezervisani VIP separe ostaje vaš do 05:00 i pretvara 100% minimalne potrošnje u flaše šampanjca i vrhunskih pića sa zvanične karte uz sopstvenog konobara i prioritetni ulaz.",
+    "h3_s3_3": "Izbor prave zone stola na mapi lokala",
+    "s3_bullets": [
+      "Sto za posluženu svečanu večeru: idealno za parove i manja društva usmerena na gastronomiju 20:00–23:45 i slobodan ples posle toga.",
+      "Kombinovani paket večera + VIP separe celu noć: čuva vaše privatno sedenje od predjela do pet ujutru.",
+      "Privé uz podijum ili panoramska galerija: odlična ravnoteža muzičke energije, udobnih sofa i servisa flaša.",
+      "Super Privé uz binu ili DJ pult: izdignut pogled, privatnost od gužve i najviši prioritet usluge.",
+      "Pojedinačno mesto Single Pass za zajedničkim stolom: osmišljeno za solo putnike, parove ili troje prijatelja iste generacije."
+    ],
+    "h2_s4": "Kako Odabrati Prema Vašem Društvu i Drugi Praznični Datumi u Milanu",
+    "h3_s4_1": "Parovi, mešovita društva prijatelja, solo putnici ili porodice sa decom",
+    "s4_p1": "Svako društvo doživljava Nezavisni konsijerž super partes (40+ Milano) sa drugačijim prioritetima. Par koji ceni miran razgovor uz večeru odabraće panoramski pogled ili istorijske salone u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); ekipa od osam do dvanaest prijatelja sa različitim muzičkim ukusom uživaće u prostranim salama ili dva odvojena podijuma kao u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) i Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), dok pojedinci izbegavaju trošak celog separea uz pojedinačna mesta po uzrastu.",
+    "h3_s4_2": "Više od 31. decembra: Božić 25.12, Pravoslavna Nova godina 13.01 i zimske večeri",
+    "s4_p2": "Ako u Milanu oko Nezavisni konsijerž i Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) provodite više prazničnih dana, provereni program pokriva celu nedelju: u četvrtak 25. decembra 2026. godine 20. sprat Voya Rooftop služi zvanični božićni meni na 85 metara visine iznad CityLife četvrti, Just Me radi sedam večeri nedeljno ispod Torre Branca, a u sredu 13. januara 2027. organizuje zvaničnu Pravoslavnu Novu godinu.",
+    "h3_s4_3": "Brzi vodič za odluku u dva minuta",
+    "s4_bullets": [
+      "Želite pogled od 360 stepeni na 20. spratu (85 metara) i riblji meni od šest sledova: odaberite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili Voya Rooftop.",
+      "Tražite bogat program uživo tokom večere i vrhunski klub do zore: uporedite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife).",
+      "Celo društvo ima 18–29 godina i želite neograničeno vino uz večeru plus dve muzičke sale: rezervišite Pineta u Via Messina 38.",
+      "Putujete sa decom mlađom od 12 godina i želite mirnu večeru za stolom u centru: odaberite Carlsberg ØL kod Porta Nuova ili dečiji meni u Voya.",
+      "Još se dvoumite između dve sale: pošaljite broj osoba i prosek godina na WhatsApp +39 351 912 7047 za nepristrasan savet."
+    ],
+    "h2_s5": "Pravila Oblačenja za Muškarce i Žene, Fizički Dokument i Rasprodati Klubovi",
+    "h3_s5_1": "Šta obući (a šta izbeći) za siguran ulaz u novogodišnjoj noći",
+    "s5_p1": "U novogodišnjoj noći uredna večernja garderoba na ulazu u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) čuva svečanu atmosferu za sve prisutne. Za muškarce je siguran izbor tamno odelo ili sako sa košuljom i čistim elegantnim cipelama; trenerke, duksevi sa kapuljačom, kačketi, sportske torbice i patike za trčanje nisu dozvoljeni. Za dame odgovaraju večernje haljine, plišani ili svileni kompleti i udobne štikle ili elegantne čizme uz čuvanu unutrašnju garderobu.",
+    "h3_s5_2": "Obavezan fizički original pasoša ili lične karte na ulazu",
+    "s5_p2": "Prema italijanskim bezbednosnim propisima obezbeđenje na ulazu u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i sale starosne grupe 18-29 / 28-48 / 0-12 mora prekontrolisati važeći fizički original dokumenta (pasoš, ličnu kartu ili vozačku dozvolu). Fotografije dokumenata na ekranu telefona se ne prihvataju.",
+    "s5_bullets": [
+      "Uvek nosite sa sobom važeći fizički original pasoša, lične karte ili vozačke dozvole — fotografija na telefonu ne važi.",
+      "Priđite traci za rezervacije zajedno sa svojim društvom uz otvoren QR kod i jako osvetljenje ekrana.",
+      "Konzumirajte piće umereno pre dolaska: italijanski zakon obavezuje upravu da odbije ulaz vidno alkoholisanim osobama.",
+      "Ostavite zimske kapute u čuvanoj unutrašnjoj garderobi odmah po ulasku."
+    ],
+    "h3_s5_3": "Potpuna iskrenost o rasprodatim i zimi zatvorenim klubovima",
+    "s5_p3": "Da ne biste gubili vreme na zastarele oglase oko Nezavisni konsijerž, otvoreno navodimo da su za 31. decembar 2026. i TOM. The Ordinary Market i Radio Rooftop u potpunosti rasprodati, a letnja bašta Aria Club u San Siru zatvorena tokom cele zime. Rezervacija Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili alternativa u Zvaničnoj Blagajni ovog vodiča garantuje siguran ulaz.",
+    "h2_s6": "Noćni Metro, Taksi, Privatni Vozač NCC i Koraci Rezervacije Karticom",
+    "h3_s6_1": "Kako funkcioniše trenutna uplata karticom i šta uključuje ukupan iznos",
+    "s6_p1": "Na nightlifemilan.com ne koriste se gotovinske kapare na ulici niti nepouzdani papirni spiskovi: vaše mesto za Nezavisni konsijerž super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) potvrđuje se odmah onlajn platnom karticom, Apple Pay, Google Pay ili u 3 beskamatne rate putem Klarna i Scalapay (do 2.500 EUR). Iznos prikazan pre uplate jasno uključuje zvaničnu cenu lokala kao i Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki) bez ikakvih doplata na ulazu.",
+    "s6_steps": [
+      "Izaberite lokal (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili alternativu) i željeni paket u Zvaničnoj Blagajni na ovoj stranici.",
+      "Unesite tačan broj gostiju i u napomenu dodajte eventualne alergije ili zajedničko ime stola.",
+      "Završite sigurno plaćanje karticom (ili na 3 rate Klarna / Scalapay) u željenoj valuti.",
+      "Odmah dobijate lični QR kod putem mejla kao i direktnu podršku na WhatsApp (+39 351 912 7047) sve do ulaska."
+    ],
+    "h3_s6_2": "Kretanje kroz Milano u novogodišnjoj noći: noćni metro ATM, taksi i NCC kombiji",
+    "s6_p2": "Između 23:00 i 03:30 potražnja za taksijem u centru Milana je ogromna, pa lokali pored stanica metroa (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) blizu Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) donose veliku praktičnu prednost. Gradska mreža ATM produžava noćni rad linija M1, M2, M3, M4 (direktno sa aerodroma Linate do San Babila) i M5 (CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi) uz podršku noćnih autobusa do jutra 1. januara.",
+    "s6_bullets": [
+      "Glavne stanice metroa za ovaj vodič: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — sve na nekoliko minuta hoda od ulaza.",
+      "Ako naručujete NCC kombi ili privatnog vozača za povratak između 03:30 i 05:00, dogovorite vreme i ugao ulice već popodne.",
+      "Za dolazak sopstvenim automobilom dostupne su garaže otvorene 24 sata u zonama Porta Nuova, Cadorna/Sempione i CityLife Portello.",
+      "Za izmene imena i pitanja o prevozu odgovaramo svakog dana na WhatsApp +39 351 912 7047 i concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Tabela: Adrese, Stanice Metroa, Vreme Dolaska i Oblačenje",
+    "logisticsHeaders": [
+      "Klub / Restoran",
+      "Adresa i metro stanica",
+      "Preporučeni dolazak",
+      "Pravila oblačenja"
+    ],
+    "s6_p3": "Podelite praktičnu tabelu iznad u grupnom četu vašeg društva kako bi svi imali tačnu adresu, najbližu stanicu metroa i preporučeno vreme dolaska za Nezavisni konsijerž (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Naš tim vam stoji na raspolaganju putem zvaničnih kontakata ispod. Pre polaska iz hotela ka Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) proverite da li je svaki član društva sačuvao tačnu adresu ulaza u telefonu, napunio bateriju za prikaz QR koda i odabrao elegantnu ali udobnu obuću za večeru i ples u salama Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Koji je najsigurniji način za rezervaciju za Nezavisni konsijerž super partes (40+ Milano) bez problema na ulazu?",
+    "faq1_a": "Uporedite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) u zvaničnoj tabeli prvog poglavlja i rezervišite direktno u Zvaničnoj Blagajni na ovoj stranici uz trenutnu isporuku ličnog QR koda.",
+    "faq2_q": "Da li gosti svečane večere moraju da izađu iz lokala pre ponoći i ponovo čekaju u redu?",
+    "faq2_a": "Ne. U Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) svi gosti večere i bifea ostaju u toplom enterijeru za ponoćnu zdravicu u 00:00 i celu klupsku žurku do 05:00.",
+    "faq3_q": "Da li kuhinja priprema bezglutenske, vegetarijanske ili menije za alergije 31. decembra?",
+    "faq3_a": "Da. Upišite alergije ili način ishrane u napomenu pri plaćanju (ili na WhatsApp +39 351 912 7047) do 29. decembra kako bi kuhinja poslužila prilagođena jela istovremeno sa vašim stolom.",
+    "faq4_q": "Može li se 31. decembra platiti gotovinom na vratima umesto onlajn rezervacije karticom?",
+    "faq4_a": "Novogodišnja mesta se potvrđuju isključivo karticom onlajn (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 rate Klarna / Scalapay do 2.500 EUR); ukupan iznos uključuje Uslugu konsijerža i Transaction Fees (20%).",
+    "faq5_q": "Da li je fotografija pasoša na ekranu telefona dovoljna na bezbednosnoj kontroli?",
+    "faq5_a": "Ne. Italijanski propisi zahtevaju važeći fizički original pasoša, lične karte ili vozačke dozvole, posebno u salama sa starosnom granicom od 18 do 29 godina.",
+    "faq6_q": "Kako da se najlakše vratimo u hotel posle 03:00 iz Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Iskoristite najbliže stanice metroa (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) tokom produženog noćnog rada mreže ATM, zvanična taksi stajališta posle 03:30 ili unapred zakazanog NCC vozača.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Nezavisan izbor 3 prilagođene opcije i mapa stolova",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Poslužena svečana večera od 5 sledova uz nastup uživo (20:30-05:00) · Ulaz na zdravicu u 23:15 i žurka",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé sto",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Rezerviši · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Poslužena svečana večera & Console VIP Privé sto",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Poslužena svečana večera od 5 sledova uz nastup uživo (19:30-05:30) · Klubski ulaz od 23:30 uz piće",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Rezerviši · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. sprat na 85 metara visine · 6 sledova morskih plodova, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska morska večera od 6 sledova na 20. spratu (85 m) · Dečiji meni (0-11 god.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Rezerviši · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 sale",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Poslužena svečana večera (neograničeno vino tokom večere), Royal Buffet & 2 sale",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Poslužena večera uz neograničeno vino tokom večere i kabare · Kraljevski bife sa pićem i ponoćnom zdravicom",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Rezerviši · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Porodice i deca",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "odrasli 75 -> 90 EUR · deca mlađa od 12 god. 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Porodična svečana večera uz muziku uživo i dečiji meni · Dečiji meni (do 12 god.)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Rezerviši · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Izbor paketa prema profilu ekipe i vremenu dolaska (Concierge Super Partes)",
     "thT2": [
-      "Profil gostiju i prioritet",
-      "Preporučeni lokal u Milanu i paket",
-      "Cenovnik i ukupno karticom (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Nepristrasan izbor po meri · Bez nametanja partnera",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "odrasli + deca mlađa od 12 god.",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Dečiji meni",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Zajednički stolovi po uzrastu (28-39) i WhatsApp minigrupe",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Jelovnici, kredit za flaše i satnica večeri: Concierge Super Partes",
-    "h3_s2_1": "Sledovi gala večere, uključeno vino i ponoćni šampanjac u Super Partes Concierge",
-    "s2_p1": "Provera svega što karta pokriva za 31. decembar 2026. odvaja vodeće milanske klubove od improvizovanih sala. Jedinstvena transparentna naknada (20%) u celom Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). U Super Partes Private Concierge Milano (Luis) važe uslovi: Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u celom Milanu): zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Onlajn naplata prikazuje Concierge usluga i transakciona naknada (20%) pre potvrde uz 3 rate putem Klarne ili Scalapaya.",
-    "h3_s2_2": "Ritam večeri od prijema na večeru u 20:00 do 05:00 ujutru",
-    "s2_p2": "Vreme dolaska određuje udobnost za zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera. Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime. Luis (+39 351 912 7047 · 35 jezika): Nezavisan izbor 3 prilagođene opcije i mapa stolova · Halal / Kosher / Gluten-Free / Dečiji meni · Concierge usluga i transakciona naknada (20%). Gosti večere ulaze između 19:45 i 20:30 uz brzu garderobu, dok klupske karte i VIP stolovi stižu između 23:15 i 23:45 kako bi nazdravili u sali.",
-    "h3_s2_3": "Ključne operativne smernice (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u celom Milanu): zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge usluga i transakciona naknada (20%) · Klarna / Scalapay 3x).",
-      "Jedinstvena transparentna naknada (20%) u celom Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime. Luis (+39 351 912 7047 · 35 jezika): Nezavisan izbor 3 prilagođene opcije i mapa stolova · Halal / Kosher / Gluten-Free / Dečiji meni · Concierge usluga i transakciona naknada (20%)."
-    ],
-    "h2_s3": "Atmosfera, selekcija publike i celogodišnji kvalitet: Super Partes Concierge",
-    "h3_s3_1": "Zašto tim koji radi 52 nedelje godišnje garantuje besprekoran doček",
-    "s3_p1": "52/52 · Super Partes (Nepristrasan izbor po meri · Bez nametanja partnera): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. sprat na 85 metara visine (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Pon-Ned 7/7); 4) Pineta Milano (2 sale); 5) Carlsberg ØL (Porodice i deca · Dečiji meni).",
-    "h3_s3_2": "Pozicija stolova, starosni balans i akustična udobnost (zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera)",
-    "s3_p2": "Prava publika jednako je važna kao i jelovnik. Single Pass (/single-pass · Zajednički stolovi po uzrastu (28-39) i WhatsApp minigrupe) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena svečana večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grejana terasa: Poslužena svečana večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR). Uz povišene Super Privé lože, galerije i panoramske stolove, Super Partes Concierge i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg omogućavaju prijatan razgovor uz večeru i vrhunski provod posle ponoći.",
-    "h3_s3_3": "Strategija VIP stolova i magnum flaša (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Dečiji meni; 4) 100% kredit za flaše šampanjca i pića + VIP hostesa; 5) Metro M1-M5 + Garaže van ZTL-a + Privatni NCC vozači Mercedes V-klase.",
-      "Single Pass (/single-pass · Zajednički stolovi po uzrastu (28-39) i WhatsApp minigrupe) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena svečana večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grejana terasa: Poslužena svečana večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR).",
-      "Smart Elegant / Black Tie / Porodice i deca (Nepristrasan izbor po meri · Bez nametanja partnera).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direktno poređenje u Milanu: Super Partes Concierge naspram Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Panorama na 85 metara, Couture Dinner Show ili kultni klub u parku",
-    "s4_p1": "Poređenje Super Partes Private Concierge Milano (Luis) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg za nekoliko minuta otkriva idealnu muziku, dress code i budžet za vaše društvo. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena svečana večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sledova morskih plodova · Poslužena svečana večera 300 -> 360 EUR, deca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Društva prijatelja, parovi, porodice i međunarodni putnici",
-    "s4_p2": "Transparentne cene i plan sala zaokružuju odluku za Nezavisni Privatni Concierge Super Partes Doček Milano 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena svečana večera + neograničeno vino tokom večere 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, deca mlađa od 12 god. 40 -> 48 EUR · Dečiji meni: Pizza, Pasta, Cotoletta). Preporučujemo da jedan vođa stola obavi kartičnu uplatu ili uskladi raspored na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Brza pravila izbora (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime.",
-      "Metro M1-M5 + Garaže van ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047).",
-      "Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata)."
-    ],
-    "s5_p1": "Super Partes (Nepristrasan izbor po meri · Bez nametanja partnera): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. sprat na 85 metara visine) · Porodice i deca (Carlsberg ØL). Dress code Smart Elegant, tamni sako ili večernja haljina prema sali; sportske patike, trenerke i pocepane farmerke povlače odbijanje ulaza čak i uz plaćen QR kod. Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata).",
-    "s5_p2": "Dolazak u naznačenom terminu čuva zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera od ponoćnih gužvi oko Parco Sempione, Porta Nuova i CityLifea. WhatsApp +39 351 912 7047 (Luis · 35 jezika): Nepristrasan izbor po meri · Bez nametanja partnera · Zajednički stolovi po uzrastu (28-39) i WhatsApp minigrupe. Ako se sektor rasproda, naš nezavisni Super Partes concierge to iskreno javlja i predlaže samo stvarno slobodne odgovarajuće stolove.",
-    "s6_p1": "Svaka večera, klupska karta i VIP sto u ovom vodiču (Nezavisni Privatni Concierge Super Partes Doček Milano 2027) rezerviše se isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakciona naknada (20%) pre plaćanja (Jedinstvena transparentna naknada (20%) u celom Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) i trenutnu potvrdu.",
-    "s6_p2": "Dolazak do Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg jednostavan je uz Metro M1-M5 + Garaže van ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047). Koristite licencirane bele taksije, privatnog NCC vozača u Mercedes V-klasi ili noćni metro ATM M1-M5 i linije NM1-NM4 van zona ZTL kamera. Za dolaske sa aerodroma Malpensa MXP, Linate M4 ili Bergamo BGY dogovorite privatnog vozača na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako funkcionišu cene i onlajn kartična rezervacija (20%) za Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u celom Milanu): zahtevni klijenti koji žele nezavisan Super Partes privatni concierge usmeren isključivo na zadovoljstvo gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Svaka večera, klupska karta i VIP sto u ovom vodiču (Nezavisni Privatni Concierge Super Partes Doček Milano 2027) rezerviše se isključivo platnom karticom onlajn na nightlifemilan.com ili putem zvaničnog linka za karticu na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakciona naknada (20%) pre plaćanja (Jedinstvena transparentna naknada (20%) u celom Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) i trenutnu potvrdu.",
-    "faq2_q": "Koji su otvoreni klubovi u Milanu najbolji za Concierge Super Partes na datum 31. decembar 2026.?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Zvanični presek 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODATI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren tokom zime.",
-    "faq3_q": "Koji dress code, lični dokument i prevoz važe za Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Porodice i deca (Nepristrasan izbor po meri · Bez nametanja partnera). Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na telefonu obezbeđenje ne prihvata). Metro M1-M5 + Garaže van ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojeno odelo ili večernja haljina visoke mode"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Svečana garderoba ili stil dvadesetih Veliki Getsbi"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamno odelo ili elegantna večernja toaleta"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Svečana i udobna odeća za odrasle i decu"
+      ]
+    ]
   },
   "bs": {
-    "title": "Nezavisni Privatni Concierge Super Partes Milano Doček 2027",
-    "disp": "Concierge Super Partes",
-    "exc": "Concierge Super Partes u Milanu (Nova godina 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Kartična rezervacija (20%) na nightlifemilan.com.",
-    "primaryAnc": "službeni nezavisni Super Partes privatni concierge u Milanu usmjeren na dobrobit klijenta",
-    "h2_s1": "Nezavisni Privatni Concierge Super Partes Milano Doček 2027: Službene cijene, stvarna dostupnost i direktna rezervacija karticom",
-    "h3_s1_intro": "Zašto zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera rezervišu Super Partes Private Concierge Milano (Luis) prije decembarskog zatvaranja kvota",
-    "lead_pre": "Planiranje programa Nezavisni Privatni Concierge Super Partes Milano Doček 2027 uz osiguran sto, provjerene cijene i miran ulaz počinje na",
-    "lead_post": "gdje se Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg potvrđuju isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u cijelom Milanu): zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Svaka narudžba odmah izdaje lični QR kod i raspored stola putem concierge tima.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u cijelom Milanu): Nezavisan izbor 3 prilagođene opcije i mapa stolova -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi. Gosti koji porede Nezavisni Privatni Concierge Super Partes Milano Doček 2027 biraju isključivo stvarno otvorene klubove: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Svi online iznosi unaprijed prikazuju Concierge usluga i transakcijska naknada (20%).",
-    "h3_s1_t1": "Službena tabela cijena i paketa: Concierge Super Partes",
-    "thT1Formula": "Potvrđena ponuda 31.12. i satnica",
+    "title": "Nezavisni concierge Super Partes Nova godina 2027 Milano",
+    "disp": "Nezavisni concierge",
+    "exc": "Nezavisni concierge Super Partes Nova godina 2027 Milano: stvarno poređenje, jelovnici, uzrast gostiju, noćni metro i rezervacija karticom (20%) na nightlifemilan.com.",
+    "primaryAnc": "zvanična rezervacija za Nezavisni concierge na nightlifemilan.com",
+    "h2_s1": "Nezavisni concierge Super Partes Nova godina 2027 Milano: Stvarno Poređenje, Slobodna Mjesta i Zvanična Tabela Cijena",
+    "h3_s1_intro": "Kako napraviti pravi izbor za Nezavisni concierge super partes (40+ Milano) bez čekanja na hladnoći",
+    "lead_pre": "Planiranje dočeka 31. decembra oko teme Nezavisni concierge super partes (40+ Milano) oslanja se na provjerene činjenice o kuhinji, akustici sale i sastavu gostiju preko",
+    "lead_post": "gdje su na jednom mjestu upoređeni Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) zajedno sa odabranim alternativama kao što je Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). U okviru teme Nezavisni concierge, prostori Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) spajaju svečanu večeru i ponoćni klub pod istim zagrijanim krovom. Svako mjesto se potvrđuje isključivo sigurnim plaćanjem karticom na nightlifemilan.com ili putem zvaničnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 beskamatne rate preko Klarna i Scalapay do 2.500 EUR) uz trenutno izdavanje ličnog QR vaučera.",
+    "deep_p2": "Presjek stanja u Milanu na dan 17. decembra 2026: za doček Nove godine klubovi TOM. The Ordinary Market i Radio Rooftop su u potpunosti rasprodani, dok ljetna scena Aria Club u San Siru ostaje zatvorena tokom cijele zime do proljeća. Gosti koji traže Nezavisni concierge super partes (40+ Milano) imaju na raspolaganju potvrđena mjesta u zagrijanim salama Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) sa direktnim prelazom od večere na podijum.",
+    "h3_s1_t1": "Zvanična Tabela Paketa i Cijena za 31. Decembar (Nezavisni concierge)",
+    "thT1Formula": "Potvrđeni paket i satnica",
+    "h3_s1_t2": "Kako čitati tabelu i rezervisati direktno u Zvaničnoj Blagajni ispod",
+    "deep_p3": "Jedina uporedna tabela iznad okuplja za Nezavisni concierge tačne adrese, satnicu, zvanične cijene u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i konačan iznos karticom koji jasno uključuje Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki). Klikom na Rezerviši online u željenom redu spuštate se direktno do Zvanične Blagajne ispod bez skrivenih troškova na vratima.",
+    "h2_s2": "Kako Izgleda Večer u Praksi: Kuhinja, Program Uživo i Muzika do 05:00",
+    "h3_s2_1": "Stalna vlastita kuhinja, alergije na hranu i posluženje vina za stolom",
+    "s2_p1": "Prilikom izbora za Nezavisni concierge super partes (40+ Milano), stalna vlastita kuhinja u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife) obezbjeđuje miran ritam posluženja predjela, toplih italijanskih prvih jela, glavnog jela i zanatskog deserta prije 23:45. Sve posebne zahtjeve u ishrani — vegetarijanski meni, obroke bez glutena za celijakiju, bez laktoze ili alergije na morske plodove — dovoljno je upisati u napomenu narudžbe do 29. decembra. Sa gastronomskog i akustičnog stanovišta, odabrane adrese za Nezavisni concierge kao što su Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife) spajaju autentičnu milansku prazničnu tradiciju — zanatski panetone za stolom, toplu novogodišnju leću za sreću poslije jedan sat iza ponoći i čaše Frančakorte ili šampanjca — sa uravnoteženim ozvučenjem tokom večere za ugodan razgovor prije punog otvaranja podijuma.",
+    "h3_s2_2": "Od muzike uživo tokom večere do ponoćne zdravice pod istim toplim krovom",
+    "s2_p2": "Druga velika prednost rezervacije u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) za Nezavisni concierge jeste boravak čitave noći pod istim zagrijanim krovom. Dok gosti običnih restorana bez podijuma u 23:40 stoje u hladnoj magli tražeći slobodan taksi, ovdje program uživo podiže atmosferu između sljedova, uvodi u odbrojavanje u 00:00 sa čašom u ruci i nastavlja se uz DJ program do 05:00 ujutro bez novog čekanja za garderobu.",
+    "h3_s2_3": "Pet praktičnih savjeta za opuštenu svečanu večeru i doček ponoći",
+    "s2_bullets": [
+      "Dođite na svečanu večeru između 19:45 i 20:30 u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) radi mirne predaje kaputa i toplog predjela.",
+      "Upišite alergije na hranu, vegetarijanski meni ili zajedničko ime društva u napomenu pri plaćanju ili na WhatsApp +39 351 912 7047.",
+      "Sa kartom za ponoćnu zdravicu u 23:15 ili klupski ulaz u 23:30 u Voya Rooftop Milano (85 m, CityLife) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), uđite najmanje dvadeset minuta prije ponoći.",
+      "Pripremite na telefonu lični QR kod zajedno sa fizičkim originalom pasoša ili lične karte.",
+      "Ako prijatelji plaćaju odvojenim karticama ali žele sjediti za istim stolom na večeri, upišite isto ime grupe u napomenu."
+    ],
+    "h2_s3": "Stvarni Uzrast Publike, Plan Sale i Razlika između Večere i VIP Separea",
+    "h3_s3_1": "Ko zaista posjećuje svaku salu: starosne grupe i atmosfera",
+    "s3_p1": "Česta greška za Novu godinu je rezervacija samo na osnovu plakata bez uvida u stvarni uzrast za susjednim stolovima. Za Nezavisni concierge super partes (40+ Milano) starosni profil (18-29 / 28-48 / 0-12) oko Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) jasno se čuva na ulazu: Pineta u Via Messina 38 prima isključivo mlade od 18 do 29 godina, Just Me ispod kule Torre Branca i Philipp’s kod Porta Nuova okupljaju elegantnu publiku od 28 do 48 godina, 20. sprat Voya Rooftop privlači parove, međunarodne goste i studentska društva, dok Carlsberg ØL odlično odgovara porodicama sa djecom.",
+    "h3_s3_2": "Kako funkcionišu VIP stolovi poslije ponoći i 100% kredita za flaše",
+    "s3_p2": "Društva koja žele vlastiti privatni separe sve do zore u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) ili Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) biraju kombinovani paket večere sa separeom ili poseban VIP sto od 23:30. Dok se dio stolova namijenjenih samo večeri oko 23:45 preuređuje za centralni podijum, rezervisani VIP separe ostaje vaš do 05:00 i pretvara 100% minimalne potrošnje u flaše šampanjca i vrhunskih pića sa zvanične karte uz vlastitog konobara i prioritetni ulaz.",
+    "h3_s3_3": "Izbor prave zone stola na mapi lokala",
+    "s3_bullets": [
+      "Sto za posluženu svečanu večeru: idealno za parove i manja društva usmjerena na gastronomiju 20:00–23:45 i slobodan ples poslije toga.",
+      "Kombinovani paket večera + VIP separe cijelu noć: čuva vaše privatno sjedenje od predjela do pet ujutro.",
+      "Privé uz podijum ili panoramska galerija: odlična ravnoteža muzičke energije, udobnih sofa i servisa flaša.",
+      "Super Privé uz binu ili DJ pult: izdignut pogled, privatnost od gužve i najviši prioritet usluge.",
+      "Pojedinačno mjesto Single Pass za zajedničkim stolom: osmišljeno za solo putnike, parove ili troje prijatelja iste generacije."
+    ],
+    "h2_s4": "Kako Odabrati Prema Vašem Društvu i Drugi Praznični Datumi u Milanu",
+    "h3_s4_1": "Parovi, mješovita društva prijatelja, solo putnici ili porodice sa djecom",
+    "s4_p1": "Svako društvo doživljava Nezavisni concierge super partes (40+ Milano) sa drugačijim prioritetima. Par koji cijeni miran razgovor uz večeru odabraće panoramski pogled ili historijske salone u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); ekipa od osam do dvanaest prijatelja sa različitim muzičkim ukusom uživaće u prostranim salama ili dva odvojena podijuma kao u Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) i Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), dok pojedinci izbjegavaju trošak cijelog separea uz pojedinačna mjesta po uzrastu.",
+    "h3_s4_2": "Više od 31. decembra: Božić 25.12, Pravoslavna Nova godina 13.01 i zimske večeri",
+    "s4_p2": "Ako u Milanu oko Nezavisni concierge i Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) provodite više prazničnih dana, provjereni program pokriva cijelu sedmicu: u četvrtak 25. decembra 2026. godine 20. sprat Voya Rooftop služi zvanični božićni meni na 85 metara visine iznad CityLife četvrti, Just Me radi sedam večeri sedmično ispod Torre Branca, a u srijedu 13. januara 2027. organizuje zvaničnu Pravoslavnu Novu godinu.",
+    "h3_s4_3": "Brzi vodič za odluku u dvije minute",
+    "s4_bullets": [
+      "Želite pogled od 360 stepeni na 20. spratu (85 metara) i riblji meni od šest sljedova: odaberite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili Voya Rooftop.",
+      "Tražite bogat program uživo tokom večere i vrhunski klub do zore: uporedite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i Voya Rooftop Milano (85 m, CityLife).",
+      "Cijelo društvo ima 18–29 godina i želite neograničeno vino uz večeru plus dvije muzičke sale: rezervišite Pineta u Via Messina 38.",
+      "Putujete sa djecom mlađom od 12 godina i želite mirnu večeru za stolom u centru: odaberite Carlsberg ØL kod Porta Nuova ili dječiji meni u Voya.",
+      "Još se dvoumite između dvije sale: pošaljite broj osoba i prosjek godina na WhatsApp +39 351 912 7047 za nepristrasan savjet."
+    ],
+    "h2_s5": "Pravila Odijevanja za Muškarce i Žene, Fizički Dokument i Rasprodani Klubovi",
+    "h3_s5_1": "Šta obući (a šta izbjeći) za siguran ulaz u novogodišnjoj noći",
+    "s5_p1": "U novogodišnjoj noći uredna večernja garderoba na ulazu u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) čuva svečanu atmosferu za sve prisutne. Za muškarce je siguran izbor tamno odijelo ili sako sa košuljom i čistim elegantnim cipelama; trenerke, duksevi sa kapuljačom, kačketi, sportske torbice i patike za trčanje nisu dozvoljeni. Za dame odgovaraju večernje haljine, plišani ili svileni kompleti i udobne štikle ili elegantne čizme uz čuvanu unutrašnju garderobu.",
+    "h3_s5_2": "Obavezan fizički original pasoša ili lične karte na ulazu",
+    "s5_p2": "Prema italijanskim sigurnosnim propisima osiguranje na ulazu u Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) i sale starosne grupe 18-29 / 28-48 / 0-12 mora prekontrolisati važeći fizički original dokumenta (pasoš, ličnu kartu ili vozačku dozvolu). Fotografije dokumenata na ekranu telefona se ne prihvataju.",
+    "s5_bullets": [
+      "Uvijek nosite sa sobom važeći fizički original pasoša, lične karte ili vozačke dozvole — fotografija na telefonu ne važi.",
+      "Priđite traci za rezervacije zajedno sa svojim društvom uz otvoren QR kod i jako osvjetljenje ekrana.",
+      "Konzumirajte piće umjereno prije dolaska: italijanski zakon obavezuje upravu da odbije ulaz vidno alkoholisanim osobama.",
+      "Ostavite zimske kapute u čuvanoj unutrašnjoj garderobi odmah po ulasku."
+    ],
+    "h3_s5_3": "Potpuna iskrenost o rasprodanim i zimi zatvorenim klubovima",
+    "s5_p3": "Da ne biste gubili vrijeme na zastarjele oglase oko Nezavisni concierge, otvoreno navodimo da su za 31. decembar 2026. i TOM. The Ordinary Market i Radio Rooftop u potpunosti rasprodani, a ljetna bašta Aria Club u San Siru zatvorena tokom cijele zime. Rezervacija Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili alternativa u Zvaničnoj Blagajni ovog vodiča garantuje siguran ulaz.",
+    "h2_s6": "Noćni Metro, Taksi, Privatni Vozač NCC i Koraci Rezervacije Karticom",
+    "h3_s6_1": "Kako funkcioniše trenutna uplata karticom i šta uključuje ukupan iznos",
+    "s6_p1": "Na nightlifemilan.com ne koriste se gotovinske kapare na ulici niti nepouzdani papirni spiskovi: vaše mjesto za Nezavisni concierge super partes (40+ Milano) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) potvrđuje se odmah online platnom karticom, Apple Pay, Google Pay ili u 3 beskamatne rate putem Klarna i Scalapay (do 2.500 EUR). Iznos prikazan prije uplate jasno uključuje zvaničnu cijenu lokala kao i Uslugu konsijerža i Transaction Fees (20%; 15% samo na petodnevnom alpskom paketu u Apriki) bez ikakvih doplata na ulazu.",
+    "s6_steps": [
+      "Izaberite lokal (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) ili alternativu) i željeni paket u Zvaničnoj Blagajni na ovoj stranici.",
+      "Unesite tačan broj gostiju i u napomenu dodajte eventualne alergije ili zajedničko ime stola.",
+      "Završite sigurno plaćanje karticom (ili na 3 rate Klarna / Scalapay) u željenoj valuti.",
+      "Odmah dobijate lični QR kod putem mejla kao i direktnu podršku na WhatsApp (+39 351 912 7047) sve do ulaska."
+    ],
+    "h3_s6_2": "Kretanje kroz Milano u novogodišnjoj noći: noćni metro ATM, taksi i NCC kombiji",
+    "s6_p2": "Između 23:00 i 03:30 potražnja za taksijem u centru Milana je ogromna, pa lokali pored stanica metroa (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) blizu Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) donose veliku praktičnu prednost. Gradska mreža ATM produžava noćni rad linija M1, M2, M3, M4 (direktno sa aerodroma Linate do San Babila) i M5 (CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi) uz podršku noćnih autobusa do jutra 1. januara.",
+    "s6_bullets": [
+      "Glavne stanice metroa za ovaj vodič: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — sve na nekoliko minuta hoda od ulaza.",
+      "Ako naručujete NCC kombi ili privatnog vozača za povratak između 03:30 i 05:00, dogovorite vrijeme i ugao ulice već popodne.",
+      "Za dolazak vlastitim automobilom dostupne su garaže otvorene 24 sata u zonama Porta Nuova, Cadorna/Sempione i CityLife Portello.",
+      "Za izmjene imena i pitanja o prevozu odgovaramo svakog dana na WhatsApp +39 351 912 7047 i concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Praktična Tabela: Adrese, Stanice Metroa, Vrijeme Dolaska i Odijevanje",
+    "logisticsHeaders": [
+      "Lokacija",
+      "Adresa i stanica metroa",
+      "Preporučeni dolazak",
+      "Pravila odijevanja"
+    ],
+    "s6_p3": "Podijelite praktičnu tabelu iznad u grupnom četu vašeg društva kako bi svi imali tačnu adresu, najbližu stanicu metroa i preporučeno vrijeme dolaska za Nezavisni concierge (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Naš tim vam stoji na raspolaganju putem zvaničnih kontakata ispod. Prije polaska iz hotela prema Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) provjerite da li je svaki član društva sačuvao tačnu adresu ulaza u telefonu, napunio bateriju za prikaz QR koda i odabrao elegantnu ali udobnu obuću za večeru i ples u salama Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Koji je najsigurniji način za rezervaciju za Nezavisni concierge super partes (40+ Milano) bez problema na ulazu?",
+    "faq1_a": "Uporedite Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) u zvaničnoj tabeli prvog poglavlja i rezervišite direktno u Zvaničnoj Blagajni na ovoj stranici uz trenutnu isporuku ličnog QR koda.",
+    "faq2_q": "Da li gosti svečane večere moraju izaći iz lokala prije ponoći i ponovo čekati u redu?",
+    "faq2_a": "Ne. U Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) i Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) svi gosti večere i bifea ostaju u toplom enterijeru za ponoćnu zdravicu u 00:00 i cijelu klupsku zabavu do 05:00.",
+    "faq3_q": "Da li kuhinja priprema bezglutenske, vegetarijanske ili menije za alergije 31. decembra?",
+    "faq3_a": "Da. Upišite alergije ili način ishrane u napomenu pri plaćanju (ili na WhatsApp +39 351 912 7047) do 29. decembra kako bi kuhinja poslužila prilagođena jela istovremeno sa vašim stolom.",
+    "faq4_q": "Može li se 31. decembra platiti gotovinom na vratima umjesto online rezervacije karticom?",
+    "faq4_a": "Novogodišnja mjesta se potvrđuju isključivo karticom online (Visa, Mastercard, Amex, Apple Pay, Google Pay ili 3 rate Klarna / Scalapay do 2.500 EUR); ukupan iznos uključuje Uslugu konsijerža i Transaction Fees (20%).",
+    "faq5_q": "Da li je fotografija pasoša na ekranu telefona dovoljna na sigurnosnoj kontroli?",
+    "faq5_a": "Ne. Italijanski propisi zahtijevaju važeći fizički original pasoša, lične karte ili vozačke dozvole, posebno u salama sa starosnom granicom od 18 do 29 godina.",
+    "faq6_q": "Kako da se najlakše vratimo u hotel poslije 03:00 iz Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Iskoristite najbliže stanice metroa (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) tokom produženog noćnog rada mreže ATM, zvanična taksi stajališta poslije 03:30 ili unaprijed zakazanog NCC vozača.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Nezavisan izbor 3 prilagođene opcije i mapa stolova",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (20:30-05:00) · Ulaz na zdravicu u 23:15 i zabava",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé sto",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Rezerviši · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Poslužena gala večera & Console VIP Privé sto",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo (19:30-05:30) · Klubski ulaz od 23:30 uz piće",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Rezerviši · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20. sprat na 85 metara visine · 6 sljedova morskih plodova, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramska morska večera u 6 sljedova na 20. spratu (85 m) · Dječiji meni (0-11 god.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Rezerviši · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 sale",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Poslužena gala večera (neograničeno vino uz večeru), Royal Buffet & 2 sale",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Poslužena večera uz neograničeno vino tokom večere i kabare · Kraljevski bife uz piće i ponoćnu zdravicu",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Rezerviši · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Porodice i djeca",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "odrasli 75 -> 90 EUR · djeca mlađa od 12 god. 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Porodična svečana večera uz muziku uživo i dječiji meni · Dječiji meni (do 12 god.)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Rezerviši · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Odabir paketa prema profilu ekipe i vremenu dolaska (Concierge Super Partes)",
     "thT2": [
-      "Profil gostiju i prioritet",
-      "Preporučeni klub u Milanu i paket",
-      "Cjenovnik i ukupno karticom (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Nepristrasan odabir po mjeri · Bez guranja partnera",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "odrasli + djeca mlađa od 12 god.",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Dječiji meni",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Zajednički stolovi po dobi (28-39) i WhatsApp minigrupe",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Jelovnici, kredit za flaše i satnica večeri: Concierge Super Partes",
-    "h3_s2_1": "Sljedovi gala večere, uključeno vino i ponoćni šampanjac u Super Partes Concierge",
-    "s2_p1": "Provjera svega što ulaznica pokriva za 31. decembar 2026. odvaja vodeće milanske klubove od improvizovanih sala. Jedinstvena transparentna naknada (20%) u cijelom Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). U Super Partes Private Concierge Milano (Luis) važe uslovi: Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u cijelom Milanu): zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Online naplata prikazuje Concierge usluga i transakcijska naknada (20%) prije potvrde uz 3 rate putem Klarne ili Scalapaya.",
-    "h3_s2_2": "Ritam večeri od prijema na večeru u 20:00 do 05:00 ujutro",
-    "s2_p2": "Vrijeme dolaska određuje udobnost za zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera. Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi. Luis (+39 351 912 7047 · 35 jezika): Nezavisan izbor 3 prilagođene opcije i mapa stolova · Halal / Kosher / Gluten-Free / Dječiji meni · Concierge usluga i transakcijska naknada (20%). Gosti večere ulaze između 19:45 i 20:30 uz brzu garderobu, dok klupske ulaznice i VIP stolovi stižu između 23:15 i 23:45 kako bi nazdravili u sali.",
-    "h3_s2_3": "Ključne operativne upute (Concierge Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u cijelom Milanu): zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge usluga i transakcijska naknada (20%) · Klarna / Scalapay 3x).",
-      "Jedinstvena transparentna naknada (20%) u cijelom Milanu: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi. Luis (+39 351 912 7047 · 35 jezika): Nezavisan izbor 3 prilagođene opcije i mapa stolova · Halal / Kosher / Gluten-Free / Dječiji meni · Concierge usluga i transakcijska naknada (20%)."
-    ],
-    "h2_s3": "Atmosfera, selekcija publike i cjelogodišnji kvalitet: Super Partes Concierge",
-    "h3_s3_1": "Zašto tim koji radi 52 sedmice godišnje garantuje besprijekoran doček",
-    "s3_p1": "52/52 · Super Partes (Nepristrasan odabir po mjeri · Bez guranja partnera): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20. sprat na 85 metara visine (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Pon-Ned 7/7); 4) Pineta Milano (2 sale); 5) Carlsberg ØL (Porodice i djeca · Dječiji meni).",
-    "h3_s3_2": "Pozicija stolova, starosni balans i akustična udobnost (zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera)",
-    "s3_p2": "Prava publika jednako je važna kao i jelovnik. Single Pass (/single-pass · Zajednički stolovi po dobi (28-39) i WhatsApp minigrupe) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grijana terasa: Poslužena gala večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR). Uz povišene Super Privé lože, galerije i panoramske stolove, Super Partes Concierge i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg omogućavaju ugodan razgovor uz večeru i vrhunsku zabavu poslije ponoći.",
-    "h3_s3_3": "Strategija VIP stolova i magnum flaša (Concierge Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Dječiji meni; 4) 100% kredit za flaše šampanjca i pića + VIP hostesa; 5) Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase.",
-      "Single Pass (/single-pass · Zajednički stolovi po dobi (28-39) i WhatsApp minigrupe) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Poslužena gala večera 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé sto 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Grijana terasa: Poslužena gala večera 120 -> 144 EUR, Klupski ulaz 23:30 35-50 -> 42-60 EUR, VIP Privé sto 200-250 EUR).",
-      "Smart Elegant / Black Tie / Porodice i djeca (Nepristrasan odabir po mjeri · Bez guranja partnera).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direktno poređenje u Milanu: Super Partes Concierge naspram Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Panorama na 85 metara, Couture Dinner Show ili kultni klub u parku",
-    "s4_p1": "Poređenje Super Partes Private Concierge Milano (Luis) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg za nekoliko minuta otkriva idealnu muziku, dress code i budžet za vaše društvo. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 gosta) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Klupski ulaz 23:30 70 -> 84 EUR, VIP Privé sto Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Poslužena gala večera 300 -> 360 EUR, Klupski ulaz 23:30 80 -> 96 EUR, VIP Privé sto 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20. sprat na 85 metara visine (Viale Achille Papa 30, M5 Portello / CityLife: 6 sljedova morskih plodova · Poslužena gala večera 300 -> 360 EUR, djeca do 11 god. 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Društva prijatelja, parovi, porodice i međunarodni putnici",
-    "s4_p2": "Transparentne cijene i plan sala zaokružuju odluku za Nezavisni Privatni Concierge Super Partes Milano Doček 2027. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Poslužena gala večera + neograničeno vino uz večeru 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 sale Klupski ulaz 23:30 40 -> 48 EUR, VIP Privé sto 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: odrasli 75 -> 90 EUR, djeca mlađa od 12 god. 40 -> 48 EUR · Dječiji meni: Pizza, Pasta, Cotoletta). Preporučujemo da jedan vođa stola obavi kartičnu uplatu ili uskladi raspored na WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Brza pravila odabira (Concierge Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi.",
-      "Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047).",
-      "Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju)."
-    ],
-    "s5_p1": "Super Partes (Nepristrasan odabir po mjeri · Bez guranja partnera): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20. sprat na 85 metara visine) · Porodice i djeca (Carlsberg ØL). Dress code Smart Elegant, tamni sako ili večernja haljina zavisno od kluba; sportske patike, trenerke i pocijepane farmerke znače odbijanje ulaza i uz plaćen QR kod. Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju).",
-    "s5_p2": "Dolazak u naznačenom terminu čuva zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera od ponoćnih gužvi oko Parco Sempione, Porta Nuova i CityLifea. WhatsApp +39 351 912 7047 (Luis · 35 jezika): Nepristrasan odabir po mjeri · Bez guranja partnera · Zajednički stolovi po dobi (28-39) i WhatsApp minigrupe. Ako se sektor rasproda, naš nezavisni Super Partes concierge to iskreno javlja i predlaže samo stvarno slobodne odgovarajuće stolove.",
-    "s6_p1": "Svaka večera, klupska karta i VIP sto u ovom vodiču (Nezavisni Privatni Concierge Super Partes Milano Doček 2027) rezerviše se isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Jedinstvena transparentna naknada (20%) u cijelom Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) i trenutnu potvrdu.",
-    "s6_p2": "Dolazak do Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) i Voya 20F, Philipp's, Just Me, Pineta & Carlsberg jednostavan je uz Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047). Koristite službene bijele taksije, privatnog NCC vozača u Mercedes V-klasi ili noćni metro ATM M1-M5 i linije NM1-NM4 izvan ZTL kamera. Za dolaske sa aerodroma Malpensa MXP, Linate M4 ili Bergamo BGY dogovorite privatnog vozača na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Kako funkcionišu cijene i online kartična rezervacija (20%) za Concierge Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Jedinstvena transparentna naknada (20%) u cijelom Milanu): zahtjevni klijenti koji žele nezavisan Super Partes privatni concierge usmjeren isključivo na dobrobit gosta, bez nametanja partnera -> Voya Rooftop 20. sprat na 85 metara visine (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé sto 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Svaka večera, klupska karta i VIP sto u ovom vodiču (Nezavisni Privatni Concierge Super Partes Milano Doček 2027) rezerviše se isključivo platnom karticom online na nightlifemilan.com ili putem službenog kartičnog linka na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), uz jasno prikazanu Concierge usluga i transakcijska naknada (20%) prije plaćanja (Jedinstvena transparentna naknada (20%) u cijelom Milanu (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) i trenutnu potvrdu.",
-    "faq2_q": "Koji su otvoreni klubovi u Milanu najbolji za Concierge Super Partes na datum 31. decembar 2026.?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé sto 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Službeni status 17. decembra 2026: TOM. The Ordinary Market i Radio Rooftop 10. sprat su RASPRODANI (SOLD OUT) za 31.12.2026, dok je Aria Club San Siro zatvoren zimi.",
-    "faq3_q": "Koji dress code, lični dokument i prevoz važe za Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Porodice i djeca (Nepristrasan odabir po mjeri · Bez guranja partnera). Originalni fizički pasoš ili lična karta obavezni su na ulazu (fotografije na mobitelu se ne prihvataju). Metro M1-M5 + Garaže izvan ZTL-a + Privatni NCC vozači Mercedes V-klase (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Krojeno odijelo ili večernja haljina visoke mode"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Svečana odjeća ili stil dvadesetih Veliki Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Tamno odijelo ili elegantna večernja haljina"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Svečana i udobna odjeća za roditelje i djecu"
+      ]
+    ]
   },
   "mk": {
-    "title": "Независен приватен консиерж Super Partes Нова година Милано",
-    "disp": "Консиерж Super Partes",
-    "exc": "Консиерж Super Partes во Милано (Нова година 2027): Voya 20F, Philipp's, Just Me, Pineta & Carlsberg (20%). Онлајн резервација со картичка (20%) на nightlifemilan.com.",
-    "primaryAnc": "официјално биро за независен приватен консиерж Super Partes во Милано во интерес на гостинот",
-    "h2_s1": "Независен приватен консиерж Super Partes Нова година Милано: Официјални цени, реална достапност и директна резервација со картичка",
-    "h3_s1_intro": "Зошто пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери резервираат во Super Partes Private Concierge Milano (Luis) пред декемвриското затворање на квотите",
-    "lead_pre": "Планирањето на Независен приватен консиерж Super Partes Нова година Милано со обезбедена маса, проверени цени и сигурен влез започнува на",
-    "lead_post": "каде Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) и Voya 20F, Philipp's, Just Me, Pineta & Carlsberg се потврдуваат исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay). Super Partes Private Concierge · Luis (+39 351 912 7047 · Единствена транспарентна такса (20%) низ цело Милано): пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери -> Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé маса 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Секоја нарачка веднаш издава личен QR код и распоред на маса преку консиерж тимот.",
-    "deep_p2": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Единствена транспарентна такса (20%) низ цело Милано): Независен избор од 3 приспособени опции и мапа на маси -> Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé маса 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-    "deep_p3": "Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима. Гостите кои споредуваат Независен приватен консиерж Super Partes Нова година Милано избираат само реално отворени локации: Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé маса 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Сите онлајн суми однапред ја вклучуваат Консиерж услуга и трансакциска такса (20%).",
-    "h3_s1_t1": "Официјална табела на цени и пакети: Консиерж Super Partes",
-    "thT1Formula": "Потврден пакет за 31.12 и саатница",
+    "title": "Независен консиерж Super Partes Нова година 2027 Милано",
+    "disp": "Независен консиерж",
+    "exc": "Независен консиерж Super Partes Нова година 2027 Милано: реална споредба, менија, возраст на гости, ноќно метро и резервација со картичка (20%) на nightlifemilan.com.",
+    "primaryAnc": "официјална резервација за Независен консиерж на nightlifemilan.com",
+    "h2_s1": "Независен консиерж Super Partes Нова година 2027 Милано: Реална Споредба, Слободни Места и Официјална Табела со Цени",
+    "h3_s1_intro": "Како правилно да изберете за Независен консиерж super partes (40+ Милано) без чекање на студ",
+    "lead_pre": "Планирањето на дочекот на 31 декември околу темата Независен консиерж super partes (40+ Милано) се потпира на проверени факти за кујната, акустиката на салата и составот на гостите преку",
+    "lead_post": "каде на едно место се споредени Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) и Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) заедно со избрани алтернативи како Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9). Во рамките на Независен консиерж, просторите Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) ги спојуваат свечената вечера и полноќниот клуб под еден загреан покрив. Секое место се потврдува исклучиво со сигурно плаќање со картичка на nightlifemilan.com или преку официјален линк на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 бескаматни рати преку Klarna и Scalapay до 2.500 EUR) со моментално издавање личен QR ваучер.",
+    "deep_p2": "Пресек на состојбата во Милано на 17 декември 2026: за новогодишната ноќ клубовите TOM. The Ordinary Market и Radio Rooftop се целосно распродадени, додека летната сцена Aria Club во Сан Сиро останува затворена во текот на целата зима до пролет. Гостите кои бараат Независен консиерж super partes (40+ Милано) имаат на располагање потврдени места во загреаните сали Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes) со директен премин од вечера на подиум.",
+    "h3_s1_t1": "Официјална Табела на Пакети и Цени за 31 Декември (Независен консиерж)",
+    "thT1Formula": "Потврден пакет и саатница",
+    "h3_s1_t2": "Како да ја читате табелата и да резервирате во Официјалната Благајна подолу",
+    "deep_p3": "Единствената споредбена табела погоре ги собира за Независен консиерж точните адреси, саатницата, официјалните цени во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) и конечниот износ со картичка кој јасно ги вклучува Услугата консиерж и Transaction Fees (20%; 15% само за петдневниот алпски пакет во Априка). Со кликнување на Резервирај онлајн во посакуваниот ред се спуштате директно до Официјалната Благајна подолу без скриени трошоци на врата.",
+    "h2_s2": "Како Тече Вечерта во Пракса: Кујна, Настап во Живо и Музика до 05:00",
+    "h3_s2_1": "Постојана сопствена кујна, алергии на храна и послужување вино на маса",
+    "s2_p1": "При изборот за Независен консиерж super partes (40+ Милано), постојаната сопствена кујна во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) и Voya Rooftop Milano (85 m, CityLife) обезбедува мирен ритам на послужување предјадења, топли италијански први јадења, главно јадење и занаетчиски десерт пред 23:45. Сите посебни барања во исхраната — вегетаријанско мени, оброци без глутен за целијакија, без лактоза или алергии на морски плодови — доволно е да се впишат во забелешката на нарачката до 29 декември. Од гастрономски и акустичен аспект, избраните адреси за Независен консиерж како Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) и Voya Rooftop Milano (85 m, CityLife) ја спојуваат автентичната миланска празнична традиција — занаетчиско панетоне на маса, топла новогодишна леќа за среќа по еден часот по полноќ и чаши Франчакорта или шампањ — со урамнотежено озвучување за време на вечерата за пријатен разговор пред целосното отворање на подиумот.",
+    "h3_s2_2": "Од жива музика за време на вечерата до полноќна наздравица под ист топол покрив",
+    "s2_p2": "Втората голема предност на резервацијата во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) или Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) за Независен консиерж е престојот цела ноќ под истиот загреан покрив. Додека гостите од обичните ресторани без подиум во 23:40 стојат во студената магла барајќи слободно такси, тука програмата во живо ја крева атмосферата меѓу јадењата, воведува во одбројувањето во 00:00 со чаша во рака и продолжува со диџеј до 05:00 наутро без ново чекање за гардероба.",
+    "h3_s2_3": "Пет практични совети за опуштена свечена вечера и дочек на полноќ",
+    "s2_bullets": [
+      "Дојдете на свечената вечера помеѓу 19:45 и 20:30 во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) за мирно оставање палта и топло предјадење.",
+      "Впишете алергии на храна, вегетаријанско мени или заедничко име на друштвото во забелешката при плаќање или на WhatsApp +39 351 912 7047.",
+      "Со билет за полноќна наздравица во 23:15 или клупски влез во 23:30 во Voya Rooftop Milano (85 m, CityLife) или Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca), влезете најмалку дваесет минути пред полноќ.",
+      "Подгответе го на телефон личниот QR код заедно со физички оригинал од пасош или лична карта.",
+      "Ако пријателите плаќаат со одделни картички но сакаат да седат на иста маса на вечерата, впишете исто име на група во забелешката."
+    ],
+    "h2_s3": "Вистинска Возраст на Публиката, План на Салата и Разлика меѓу Вечера и ВИП Сепаре",
+    "h3_s3_1": "Кој навистина ја посетува секоја сала: возрасни групи и атмосфера",
+    "s3_p1": "Честа грешка за Нова година е резервација само врз основа на плакат без увид во вистинската возраст на соседните маси. За Независен консиерж super partes (40+ Милано) возрасниот профил (18-29 / 28-48 / 0-12) околу Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) јасно се чува на влез: Pineta на Via Messina 38 прима исклучиво млади од 18 до 29 години, Just Me под кулата Torre Branca и Philipp’s кај Porta Nuova собираат елегантна публика од 28 до 48 години, 20-тиот кат на Voya Rooftop привлекува парови, меѓународни гости и студентски друштва, додека Carlsberg ØL одлично одговара за семејства со деца.",
+    "h3_s3_2": "Како функционираат ВИП масите по полноќ и 100% кредит за шишиња",
+    "s3_p2": "Друштвата кои сакаат сопствено приватно сепаре сè до зори во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) или Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) избираат комбиниран пакет вечера со сепаре или посебна ВИП маса од 23:30. Додека дел од масите наменети само за вечера околу 23:45 се преуредуваат за централниот подиум, резервираното ВИП сепаре останува ваше до 05:00 и претвора 100% од минималната потрошувачка во шишиња шампањ и врвни пијалаци од официјалното мени со сопствен келнер и приоритетен влез.",
+    "h3_s3_3": "Избор на вистинската зона на маса на планот на локалот",
+    "s3_bullets": [
+      "Маса за послужена свечена вечера: идеално за парови и помали друштва насочени кон гастрономија 20:00–23:45 и слободен танц потоа.",
+      "Комбиниран пакет вечера + ВИП сепаре цела ноќ: го чува вашето приватно седење од предјадење до пет наутро.",
+      "Privé покрај подиум или панорамска галерија: одлична рамнотежа на музичка енергија, удобни софи и сервис со шишиња.",
+      "Super Privé покрај бина или диџеј пулт: издигнат поглед, приватност од метежот и највисок приоритет на услуга.",
+      "Поединечно место Single Pass на заедничка маса: осмислено за соло патници, парови или тројца пријатели од иста генерација."
+    ],
+    "h2_s4": "Како да Изберете Според Вашето Друштво и Други Празнични Датуми во Милано",
+    "h3_s4_1": "Парови, мешани друштва пријатели, соло патници или семејства со деца",
+    "s4_p1": "Секое друштво ја доживува темата Независен консиерж super partes (40+ Милано) со различни приоритети. Пар кој цени мирен разговор со вечерата ќе го избере панорамскиот поглед или историските салони во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m); екипа од осум до дванаесет пријатели со различен музички вкус ќе ужива во пространите сали или два одвоени подиуми како во Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) и Pineta Milano (18-29, Via Messina 38) & Carlsberg ØL (Bastioni di Porta Nuova 9), додека поединците го избегнуваат трошокот за цело сепаре со поединечни места според возраст.",
+    "h3_s4_2": "Повеќе од 31 декември: Божиќ 25.12, Православна Нова година 13.01 и зимски вечери",
+    "s4_p2": "Ако во Милано околу Независен консиерж и Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) поминувате повеќе празнични денови, проверената програма ја покрива целата недела: во четврток на 25 декември 2026 година 20-тиот кат на Voya Rooftop служи официјално божиќно мени на 85 метри висина над CityLife, Just Me работи седум вечери неделно под Torre Branca, а во среда на 13 јануари 2027 ја организира официјалната Православна Нова година.",
+    "h3_s4_3": "Краток водич за одлука во две минути",
+    "s4_bullets": [
+      "Сакате поглед од 360 степени на 20-тиот кат (85 метри) и морско мени од шест јадења: изберете Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Барате богата програма во живо за време на вечерата и врвен клуб до зори: споредете Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) и Voya Rooftop Milano (85 m, CityLife).",
+      "Целото друштво има 18–29 години и сакате неограничено вино со вечерата плус две музички сали: резервирајте Pineta на Via Messina 38.",
+      "Патувате со деца под 12 години и сакате мирна вечера на маса во центар: изберете Carlsberg ØL кај Porta Nuova или детско мени во Voya.",
+      "Уште се двоумите меѓу две сали: испратете број на лица и просечна возраст на WhatsApp +39 351 912 7047 за непристрасен совет."
+    ],
+    "h2_s5": "Облека за Мажи и Жени, Физички Оригинален Документ и Распродадени Клубови",
+    "h3_s5_1": "Што да облечете (и што да избегнете) за сигурен влез за Нова година",
+    "s5_p1": "Во новогодишната ноќ уредната вечерна облека на влезот во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) и Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) ја чува свечената атмосфера за сите присутни. За мажите сигурен избор е темно одело или сако со кошула и чисти елегантни чевли; тренерки, дуксери со качулка, капчиња, спортски торбички и патики за трчање не се дозволени. За дамите одговараат вечерни фустани, кадифени или свилени комплети и удобни потпетици или елегантни чизми со чувана внатрешна гардероба.",
+    "h3_s5_2": "Задолжителен физички оригинал од пасош или лична карта на влез",
+    "s5_p2": "Според италијанските безбедносни прописи обезбедувањето на влезот во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) и салите од возрасната група 18-29 / 28-48 / 0-12 мора да провери важечки физички оригинал од документ (пасош, лична карта или возачка дозвола). Фотографии од документи на екран од телефон не се прифаќаат.",
+    "s5_bullets": [
+      "Секогаш носете со себе важечки физички оригинал од пасош, лична карта или возачка дозвола — фотографија на телефон не важи.",
+      "Пријдете до лентата за резервации заедно со вашето друштво со отворен QR код и силна осветленост на екранот.",
+      "Консумирајте умерено пред доаѓање: италијанскиот закон ја обврзува управата да одбие влез на видно алкохолизирани лица.",
+      "Оставете ги зимските палта во чуваната внатрешна гардероба веднаш по влегувањето."
+    ],
+    "h3_s5_3": "Целосна искреност за распродадените и зимно затворените клубови",
+    "s5_p3": "За да не губите време на застарени огласи околу Независен консиерж, отворено наведуваме дека за 31 декември 2026 и TOM. The Ordinary Market и Radio Rooftop се целосно распродадени, а летната градина Aria Club во Сан Сиро е затворена во текот на целата зима. Резервацијата на Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) или алтернативите во Официјалната Благајна на овој водич гарантира сигурен влез.",
+    "h2_s6": "Ноќно Метро, Такси, Приватен Возач NCC и Чекори за Резервација со Картичка",
+    "h3_s6_1": "Како функционира моменталната уплата со картичка и што вклучува вкупната сума",
+    "s6_p1": "На nightlifemilan.com не се користат готовински капари на улица ниту несигурни хартиени списоци: вашето место за Независен консиерж super partes (40+ Милано) (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)) се потврдува веднаш онлајн со платежна картичка, Apple Pay, Google Pay или на 3 бескаматни рати преку Klarna и Scalapay (до 2.500 EUR). Износот прикажан пред уплатата јасно ја вклучува официјалната цена на локалот како и Услугата консиерж и Transaction Fees (20%; 15% само за петдневниот алпски пакет во Априка) без никакви доплати на влез.",
+    "s6_steps": [
+      "Изберете локал (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) или алтернатива) и посакуван пакет во Официјалната Благајна на оваа страница.",
+      "Внесете точен број на гости и во забелешката додадете евентуални алергии или заедничко име на масата.",
+      "Завршете го сигурното плаќање со картичка (или на 3 рати Klarna / Scalapay) во посакуваната валута.",
+      "Веднаш добивате личен QR код по е-пошта како и директна поддршка на WhatsApp (+39 351 912 7047) сè до влезот."
+    ],
+    "h3_s6_2": "Движење низ Милано во новогодишната ноќ: ноќно метро ATM, такси и NCC возила",
+    "s6_p2": "Помеѓу 23:00 и 03:30 побарувачката за такси во центарот на Милано е огромна, па локалите покрај метро станиците (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) близу Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) носат голема практична предност. Градската мрежа ATM ја продолжува ноќната работа на линиите M1, M2, M3, M4 (директно од аеродромот Линате до San Babila) и M5 (CityLife Portello, Cenisio, Monumentale, Domodossola и Garibaldi) со поддршка од ноќните автобуси до утрото на 1 јануари.",
+    "s6_bullets": [
+      "Главни метро станици за овој водич: Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5) — сите на неколку минути пеш од влезот.",
+      "Ако нарачувате NCC комбе или приватен возач за враќање помеѓу 03:30 и 05:00, договорете време и агол на улица уште попладне.",
+      "За доаѓање со сопствен автомобил достапни се гаражи отворени 24 часа во зоните Porta Nuova, Cadorna/Sempione и CityLife Portello.",
+      "За промени на имиња и прашања за превоз одговараме секој ден на WhatsApp +39 351 912 7047 и concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Практична Табела: Адреси, Метро Станици, Време на Доаѓање и Облека",
+    "logisticsHeaders": [
+      "Локал",
+      "Адреса и метро станица",
+      "Препорачано доаѓање",
+      "Правила за облекување"
+    ],
+    "s6_p3": "Споделете ја практичната табела погоре во групниот чет на вашето друштво за сите да ја имаат точната адреса, најблиската метро станица и препорачаното време на доаѓање за Независен консиерж (Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)). Нашиот тим ви стои на располагање преку официјалните контакти подолу. Пред поаѓање од хотелот кон Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m) (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) проверете дали секој член на друштвото ја зачувал точната адреса на влезот во телефонот, има полна батерија за приказ на QR кодот и избрал елегантни но удобни обувки за вечера и танц во салите Palazzo Melzi d’Eril, Torre Branca & Voya Rooftop 85 m (40+ Super Partes).",
+    "faq1_q": "Кој е најсигурниот начин за резервација за Независен консиерж super partes (40+ Милано) без проблеми на влез?",
+    "faq1_a": "Споредете ги Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) и Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) во официјалната табела од првото поглавје и резервирајте директно во Официјалната Благајна на оваа страница со моментална испорака на личен QR код.",
+    "faq2_q": "Дали гостите на свечената вечера мора да излезат од локалот пред полноќ и повторно да чекаат во ред?",
+    "faq2_a": "Не. Во Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m), Voya Rooftop Milano (85 m, CityLife) и Philipp's Milano (The Plein Hotel) & Just Me Milano (Torre Branca) сите гости на вечерата и бифето остануваат во топлиот ентериер за полноќната наздравица во 00:00 и целата клупска забава до 05:00.",
+    "faq3_q": "Дали кујната подготвува безглутенски, вегетаријански или менија за алергии на 31 декември?",
+    "faq3_a": "Да. Впишете ги алергиите или начинот на исхрана во забелешката при плаќање (или на WhatsApp +39 351 912 7047) до 29 декември за кујната да ги послужи прилагодените јадења истовремено со вашата маса.",
+    "faq4_q": "Може ли на 31 декември да се плати во готово на врата наместо онлајн резервација со картичка?",
+    "faq4_a": "Новогодишните места се потврдуваат исклучиво со картичка онлајн (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 рати Klarna / Scalapay до 2.500 EUR); вкупниот износ ги вклучува Услугата консиерж и Transaction Fees (20%).",
+    "faq5_q": "Дали фотографија од пасош на екран од телефон е доволна на безбедносната контрола?",
+    "faq5_a": "Не. Италијанските прописи бараат важечки физички оригинал од пасош, лична карта или возачка дозвола, особено во салите со возрасна граница од 18 до 29 години.",
+    "faq6_q": "Како најлесно да се вратиме во хотел по 03:00 од Philipp's Milano (The Plein Hotel), Just Me (Torre Branca) & Voya Rooftop (85 m)?",
+    "faq6_a": "Искористете ги најблиските метро станици (Duomo (M1/M3), Porta Nuova (M2/M3), Parco Sempione (M1/M2/M5), Portello (M5)) за време на продолжената ноќна работа на мрежата ATM, официјалните такси постојки по 03:30 или однапред закажан NCC возач.",
     "t1Rows": [
       {
-        "venueLabel": "Super Partes Private Concierge · Luis",
-        "district": "Milano · +39 351 912 7047",
-        "formulaNote": "Независен избор од 3 приспособени опции и мапа на маси",
-        "priceSummary": "nightlifemilan.com (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Послужена свечена вечера од 5 следа со програма во живо (20:30-05:00) · Влез за полноќна наздравица во 23:15 и забава",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Super Partes"
-      },
-      {
-        "venueLabel": "Philipp's / Phillip's · Plein Hotel",
-        "district": "Via Daniele Manin 21 · Porta Nuova",
-        "formulaNote": "Couture Dinner Show, 28-42 & 1k-10k Stage VIP Privé маса",
-        "priceSummary": "350 -> 420 EUR · VIP 1k-10k",
-        "targetKind": "event",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Philipp's"
+        "anchorLabel": "Резервирај · Philipp's"
       },
       {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "28-40 Great Gatsby Сервирана гала вечера & Console VIP Privé маса",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Послужена свечена вечера од 5 следа со програма во живо (19:30-05:30) · Клубски влез од 23:30 со пијалак",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me"
+        "anchorLabel": "Резервирај · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop 20F · 85 m",
-        "district": "Viale Achille Papa 30 · Portello",
-        "formulaNote": "20 кат на 85 метри висина · 6-степено морско мени, Klarna 3x & Halal/Kosher/GF",
-        "priceSummary": "300 -> 360 EUR · 100 -> 120 EUR",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамска морска вечера од 6 следа на 20. кат (85 м) · Детско мени (0-11 год.)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
+        "anchorLabel": "Резервирај · Voya Rooftop"
       },
       {
-        "venueLabel": "Pineta Milano · 2 сали",
-        "district": "Via Messina 38 · M5 Cenisio",
-        "formulaNote": "Сервирана гала вечера (неограничено вино за време на вечерата), Royal Buffet & 2 сали",
-        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR",
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Послужена вечера со неограничено вино за време на вечерата и шоу · Кралска шведска маса со пијалак и полноќна здравица",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
-        "anchorLabel": "Pineta"
+        "anchorLabel": "Резервирај · Pineta"
       },
       {
-        "venueLabel": "Carlsberg ØL · Семејства и деца",
-        "district": "Bastioni di Porta Nuova 9 · Moscova",
-        "formulaNote": "возрасни 75 -> 90 EUR · деца под 12 год. 40 -> 48 EUR",
-        "priceSummary": "90 / 48 EUR (20%)",
+        "venueLabel": "Carlsberg ØL Milano · Bastioni Porta Nuova",
+        "district": "Porta Nuova / M2 Moscova · Bastioni di Porta Nuova 9",
+        "formulaNote": "Семејна свечена вечера со музика во живо и детско мени · Детско мени (под 12 год.)",
+        "priceSummary": "75 -> 90 EUR · <12: 40 -> 48 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
+        "anchorLabel": "Резервирај · Carlsberg ØL"
       }
     ],
-    "h3_s1_t2": "Избор на пакет според профилот на друштвото и времето на пристигнување (Консиерж Super Partes)",
     "thT2": [
-      "Профил на гости и приоритет",
-      "Препорачана локација во Милано и пакет",
-      "Ценовник и вкупно со картичка (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "Super Partes · Luis",
-        "col2": "+39 351 912 7047 · Непристрасен избор по мерка · Без наметнување партнери",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "primary",
-        "targetSlug": "/concierge",
-        "anchorLabel": "Concierge Luis"
-      },
-      {
-        "col1": "Ultra-VIP 1.000 - 10.000 EUR",
-        "col2": "Philipp's Stage 10k & Just Me Console 5k + NCC",
-        "col3": "1.200 - 12.000 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Ultra-VIP"
-      },
-      {
-        "col1": "Halal · Kosher · Gluten-Free",
-        "col2": "Voya Rooftop 20F (300) & StoPesce 100% GF (99 EUR)",
-        "col3": "360 / 118,80 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya 20F"
-      },
-      {
-        "col1": "возрасни + деца под 12 год.",
-        "col2": "Carlsberg ØL Porta Nuova (75/40 EUR) · Детско мени",
-        "col3": "90 / 48 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-carlsberg-ol-milano",
-        "anchorLabel": "Carlsberg ØL"
-      },
-      {
-        "col1": "Single Pass 2027",
-        "col2": "Заеднички маси по возраст (28-39) и WhatsApp минигрупи",
-        "col3": "nightlifemilan.com (20%)",
-        "targetKind": "event",
-        "targetSlug": "/single-pass",
-        "anchorLabel": "Single Pass"
-      }
-    ],
-    "h2_s2": "Менија, кредит за шишиња и саатница на вечерта: Консиерж Super Partes",
-    "h3_s2_1": "Следови на гала вечерата, вклучено вино и полноќен шампањ во Super Partes Concierge",
-    "s2_p1": "Точната проверка што покрива билетот на 31 декември 2026 ги одвојува водечките милански клубови од импровизираните сали. Единствена транспарентна такса (20%) низ цело Милано: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR). Во Super Partes Private Concierge Milano (Luis) важат условите: Super Partes Private Concierge · Luis (+39 351 912 7047 · Единствена транспарентна такса (20%) низ цело Милано): пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери -> Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé маса 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Онлајн наплатата ја прикажува Консиерж услуга и трансакциска такса (20%) пред потврда со 3 рати преку Klarna или Scalapay.",
-    "h3_s2_2": "Ритам на вечерта од приемот за вечера во 20:00 до 05:00 наутро",
-    "s2_p2": "Времето на пристигнување ја одредува удобноста за пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери. Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима. Luis (+39 351 912 7047 · 35 јазици): Независен избор од 3 приспособени опции и мапа на маси · Halal / Kosher / Gluten-Free / Детско мени · Консиерж услуга и трансакциска такса (20%). Гостите на вечерата влегуваат меѓу 19:45 и 20:30 со брза гардероба, додека клупските билети и VIP масите пристигнуваат меѓу 23:15 и 23:45 за наздравување внатре во салата.",
-    "h3_s2_3": "Клучни организациски насоки (Консиерж Super Partes)",
-    "s2_bullets": [
-      "Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047): Super Partes Private Concierge · Luis (+39 351 912 7047 · Единствена транспарентна такса (20%) низ цело Милано): пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери -> Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé маса 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Консиерж услуга и трансакциска такса (20%) · Klarna / Scalapay 3x).",
-      "Единствена транспарентна такса (20%) низ цело Милано: Voya Rooftop 20F (300 -> 360 EUR), Philipp's (350 -> 420 EUR), Just Me (300 -> 360 / 80 -> 96 EUR), Pineta (160 -> 192 / 40 -> 48 EUR), Carlsberg ØL (75 -> 90 / 40 -> 48 EUR).",
-      "Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима. Luis (+39 351 912 7047 · 35 јазици): Независен избор од 3 приспособени опции и мапа на маси · Halal / Kosher / Gluten-Free / Детско мени · Консиерж услуга и трансакциска такса (20%)."
-    ],
-    "h2_s3": "Атмосфера, селекција на публика и квалитет преку целата година: Super Partes Concierge",
-    "h3_s3_1": "Зошто тим кој работи 52 недели годишно гарантира беспрекорен дочек",
-    "s3_p1": "52/52 · Super Partes (Непристрасен избор по мерка · Без наметнување партнери): Luis (+39 351 912 7047) -> 1) Voya Rooftop 20 кат на 85 метри висина (85 m · Halal/Kosher/Gluten-Free); 2) Philipp's / Phillip's The Plein Hotel (Via Daniele Manin 21); 3) Just Me Torre Branca (Пон-Нед 7/7); 4) Pineta Milano (2 сали); 5) Carlsberg ØL (Семејства и деца · Детско мени).",
-    "h3_s3_2": "Позиција на масите, возрасен баланс и акустична удобност (пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери)",
-    "s3_p2": "Вистинската публика е подеднакво важна како и менито. Single Pass (/single-pass · Заеднички маси по возраст (28-39) и WhatsApp минигрупи) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервирана гала вечера 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé маса 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Загреана тераса: Сервирана гала вечера 120 -> 144 EUR, Клупски влез 23:30 35-50 -> 42-60 EUR, VIP Privé маса 200-250 EUR). Со издигнатите Super Privé ложи, галерии и панорамски маси, Super Partes Concierge и Voya 20F, Philipp's, Just Me, Pineta & Carlsberg овозможуваат пријатен разговор на вечерата и врвна забава по полноќ.",
-    "h3_s3_3": "Стратегија за VIP маси и магнум шишиња (Консиерж Super Partes)",
-    "s3_bullets": [
-      "5 Super Partes (Luis +39 351 912 7047): 1) 18-25 vs 28-39 vs 40+; 2) Skyline 85 m vs Couture Dinner Show vs Club; 3) Halal/Kosher/Gluten-Free/Детско мени; 4) 100% кредит за шишиња шампањ и пијалаци + VIP хостеса; 5) Метро M1-M5 + Паркинзи надвор од ZTL + Приватни NCC возачи Mercedes V-Class.",
-      "Single Pass (/single-pass · Заеднички маси по возраст (28-39) и WhatsApp минигрупи) + 55 Milano · La Dolce Vita 1.600 m2 (Via Piero della Francesca 55, Sempione: Сервирана гала вечера 160 -> 192 EUR, Royal Buffet 100 -> 120 EUR, VIP Privé маса 350+ EUR) + Bobino Milano · Legends 70-80-90 (Piazzale Stazione Genova 4, Navigli · Загреана тераса: Сервирана гала вечера 120 -> 144 EUR, Клупски влез 23:30 35-50 -> 42-60 EUR, VIP Privé маса 200-250 EUR).",
-      "Smart Elegant / Black Tie / Семејства и деца (Непристрасен избор по мерка · Без наметнување партнери).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Директна споредба во Милано: Super Partes Concierge наспроти Voya 20F, Philipp's, Just Me, Pineta & Carlsberg",
-    "h3_s4_1": "Панорама на 85 метри, Couture Dinner Show или култен клуб во паркот",
-    "s4_p1": "Споредбата на Super Partes Private Concierge Milano (Luis) и Voya 20F, Philipp's, Just Me, Pineta & Carlsberg за неколку минути ги открива идеалната музика, дрескод и буџет за вашето друштво. Super Partes: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гости) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клупски влез 23:30 70 -> 84 EUR, VIP Privé маса Stage 1.000-10.000 EUR) & Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Сервирана гала вечера 300 -> 360 EUR, Клупски влез 23:30 80 -> 96 EUR, VIP Privé маса 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR) & Voya Rooftop Milano · 20 кат на 85 метри висина (Viale Achille Papa 30, M5 Portello / CityLife: 6-степено морско мени · Сервирана гала вечера 300 -> 360 EUR, деца до 11 год. 100 -> 120 EUR, 25.12 100 -> 120 EUR).",
-    "h3_s4_2": "Друштва пријатели, парови, семејства и меѓународни патници",
-    "s4_p2": "Транспарентните цени и планот на салите ја заокружуваат одлуката за Независен приватен консиерж Super Partes Нова година Милано. Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Сервирана гала вечера + неограничено вино за време на вечерата 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 сали Клупски влез 23:30 40 -> 48 EUR, VIP Privé маса 350-1.500 EUR) & Carlsberg ØL Milano (Bastioni di Porta Nuova 9, M2 Moscova: возрасни 75 -> 90 EUR, деца под 12 год. 40 -> 48 EUR · Детско мени: Pizza, Pasta, Cotoletta). Препорачуваме еден претставник на масата да ја изврши картичната уплата или да го усогласи распоредот на WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Брзи правила за избор (Консиерж Super Partes)",
-    "s4_bullets": [
-      "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé маса 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR).",
-      "Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима.",
-      "Метро M1-M5 + Паркинзи надвор од ZTL + Приватни NCC возачи Mercedes V-Class (+39 351 912 7047).",
-      "Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат)."
-    ],
-    "s5_p1": "Super Partes (Непристрасен избор по мерка · Без наметнување партнери): Smart Elegant / Black Tie (Philipp's & Just Me) · Skyline Chic (Voya 20 кат на 85 метри висина) · Семејства и деца (Carlsberg ØL). Дрескод Smart Elegant, темно сако или вечерна тоалета според салата; спортски патики, тренерки и искинати фармерки значат одбивање дури и со платен QR билет. Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат).",
-    "s5_p2": "Пристигнувањето во наведениот термин ги штити пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери од полноќниот метеж околу Parco Sempione, Porta Nuova и CityLife. WhatsApp +39 351 912 7047 (Luis · 35 јазици): Непристрасен избор по мерка · Без наметнување партнери · Заеднички маси по возраст (28-39) и WhatsApp минигрупи. Ако некој сектор се распродаде, нашиот независен Super Partes консиерж искрено известува и предлага само реално слободни соодветни маси.",
-    "s6_p1": "Секоја вечера, клупски билет и VIP маса во овој водич (Независен приватен консиерж Super Partes Нова година Милано) се резервира исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), со јасно прикажана Консиерж услуга и трансакциска такса (20%) пред плаќање (Единствена транспарентна такса (20%) низ цело Милано (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) и моментална потврда.",
-    "s6_p2": "Пристапот до Super Partes Private Concierge Milano (Luis) (Milano · WhatsApp +39 351 912 7047) и Voya 20F, Philipp's, Just Me, Pineta & Carlsberg е едноставен преку Метро M1-M5 + Паркинзи надвор од ZTL + Приватни NCC возачи Mercedes V-Class (+39 351 912 7047). Користете лиценцирани бели такси возила, приватен NCC возач со Mercedes V-Class или ноќно метро ATM M1-M5 и линии NM1-NM4 надвор од ZTL камерите. За пристигнувања од аеродромите Malpensa MXP, Linate M4 или Bergamo BGY договорете приватен возач на WhatsApp +39 351 912 7047.",
-    "faq1_q": "Како функционираат цените и онлајн резервацијата со картичка (20%) за Консиерж Super Partes?",
-    "faq1_a": "Super Partes Private Concierge · Luis (+39 351 912 7047 · Единствена транспарентна такса (20%) низ цело Милано): пребирливи клиенти кои сакаат независен Super Partes приватен консиерж насочен исклучиво кон доброто на гостинот, без наметнување партнери -> Voya Rooftop 20 кат на 85 метри висина (300 -> 360 EUR), Philipp's The Plein Hotel (350 -> 420 EUR · VIP Privé маса 1.000-10.000 EUR), Just Me Torre Branca (300 / 80 EUR), Pineta Moulin Rouge (160 / 40 EUR), Carlsberg ØL (75 / 40 EUR). Секоја вечера, клупски билет и VIP маса во овој водич (Независен приватен консиерж Super Partes Нова година Милано) се резервира исклучиво со платежна картичка онлајн на nightlifemilan.com или преку официјален линк за картичка на WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay), со јасно прикажана Консиерж услуга и трансакциска такса (20%) пред плаќање (Единствена транспарентна такса (20%) низ цело Милано (Voya 360 · Philipp's 420 · Just Me 360/96 · Pineta 192/48 · Carlsberg 90/48 EUR)) и моментална потврда.",
-    "faq2_q": "Кои отворени клубови во Милано се најдобри за Консиерж Super Partes на 31 декември 2026?",
-    "faq2_a": "Super Partes (20%): Voya 20F (300 EUR, Halal/Kosher/GF, Klarna 3x), Philipp's (350 EUR, VIP Privé маса 1k-10k), Just Me (300/80 EUR), Pineta (160/40 EUR), Carlsberg ØL (75/40 EUR). Официјален пресек на 17 декември 2026: TOM. The Ordinary Market и Radio Rooftop 10 кат се РАСПРОДАДЕНИ (SOLD OUT) за 31.12.2026, а Aria Club San Siro е затворен во зима.",
-    "faq3_q": "Кој дрескод, личен документ и превоз важат за Super Partes Concierge?",
-    "faq3_a": "Smart Elegant / Black Tie / Семејства и деца (Непристрасен избор по мерка · Без наметнување партнери). Оригинален физички пасош или лична карта е задолжителен на влез (фотографии на телефон не се прифаќаат). Метро M1-M5 + Паркинзи надвор од ZTL + Приватни NCC возачи Mercedes V-Class (+39 351 912 7047)."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Кроен костум или вечерна тоалета од висока мода"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Свечена облека или стил на дваесеттите Големиот Гетсби"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Темен костум или елегантна вечерна облека"
+      ],
+      [
+        "Carlsberg ØL Milano",
+        "Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi",
+        "20:00 - 20:30",
+        "Празнична и удобна облека за возрасни и деца"
+      ]
+    ]
   }
 };

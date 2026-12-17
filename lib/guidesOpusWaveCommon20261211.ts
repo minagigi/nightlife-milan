@@ -91,9 +91,9 @@ export function sanitizeOpusText(raw: string, locale?: LocaleCode): string {
     .replace(/\+\s*15%/g, '(15%)')
     .replace(/(?<!\d)0%/g, '(20%)')
     .replace(LEGACY_XCEED_RE, 'nightlifemilan.com')
-    .replace(LEGACY_GATEWAY_RE, 'Online Checkout')
+    .replace(LEGACY_GATEWAY_RE, ui.online)
     .replace(LEGACY_CAVALLI_RE, 'Just Cavalli')
-    .replace(LEGACY_PRIVE_CAVALLI_RE, 'VIP Lounge')
+    .replace(LEGACY_PRIVE_CAVALLI_RE, 'Privé VIP')
     .replace(LEGACY_SEMPIONE_RE, '55 Milano')
     .replace(LEGACY_ARCO_RE, '55 Milano')
     .replace(LEGACY_SKYLINE_RE, 'Voya Rooftop Milano')
@@ -103,6 +103,15 @@ export function sanitizeOpusText(raw: string, locale?: LocaleCode): string {
     .replace(/diritti\s+d['’]agenzia/gi, ui.fee20)
     .replace(/\+39\s*335\s*529\s*0025/g, '+39 351 912 7047')
     .replace(/Top\s+Player(?:\s+S\.?r\.?l\.?)?/gi, 'Nightlife Milan');
+  if (locale === 'it') {
+    base = base
+      .replace(/\bSuper Prive\b/g, 'Super Privé')
+      .replace(/\bPrive\b/g, 'Privé')
+      .replace(/\bCitta\b/g, 'Città')
+      .replace(/\bUniversita\b/g, 'Università')
+      .replace(/\bEta\b/g, 'Età')
+      .replace(/\bpiu\b/g, 'più');
+  }
   if (locale === 'ro') {
     base = base
       .replace(/\u015f/g, 'ș')
@@ -315,7 +324,16 @@ export function renderOpusWaveGuide(
   const leadSepPre = locale === 'zh' ? '' : ' ';
   const leadPostTrim = lx.lead_post.trim();
   const leadSepPost = /^[,.;:!?，。、；：？]/.test(leadPostTrim) || locale === 'zh' ? '' : ' ';
-  const s1 = `<h3>${escapeOpusHtml(lx.h3_s1_intro, locale)}</h3>
+  const s1 = lx.omitTable2
+    ? `<h3>${escapeOpusHtml(lx.h3_s1_intro, locale)}</h3>
+<p>${escapeOpusHtml(lx.lead_pre, locale)}${leadSepPre}${opusLinkTag(primaryHref, lx.primaryAnc, locale)}${leadSepPost}${escapeOpusHtml(leadPostTrim, locale)}</p>
+<p>${escapeOpusHtml(lx.deep_p2, locale)}</p>
+<h3>${escapeOpusHtml(lx.h3_s1_t1, locale)}</h3>
+${t1Html}
+<h3>${escapeOpusHtml(lx.h3_s1_t2, locale)}</h3>
+<p>${escapeOpusHtml(lx.deep_p3, locale)}</p>
+${crossLinksHtml}`
+    : `<h3>${escapeOpusHtml(lx.h3_s1_intro, locale)}</h3>
 <p>${escapeOpusHtml(lx.lead_pre, locale)}${leadSepPre}${opusLinkTag(primaryHref, lx.primaryAnc, locale)}${leadSepPost}${escapeOpusHtml(leadPostTrim, locale)}</p>
 <p>${escapeOpusHtml(lx.deep_p2, locale)}</p>
 <p>${escapeOpusHtml(lx.deep_p3, locale)}</p>
@@ -353,7 +371,19 @@ ${lx.s4_bullets.map((b) => `<li>${escapeOpusHtml(b, locale)}</li>`).join('\n')}
 </ul>
 ${zoneLinksHtml}`;
 
-  const s5 = `<h3>${escapeOpusHtml(cp.h3[12], locale)}</h3>
+  const s5 = lx.h2_s5
+    ? `<h3>${escapeOpusHtml(lx.h3_s5_1 || cp.h3[12], locale)}</h3>
+<p>${escapeOpusHtml(lx.s5_p1, locale)}</p>
+<h3>${escapeOpusHtml(lx.h3_s5_2 || cp.h3[13], locale)}</h3>
+<p>${escapeOpusHtml(lx.s5_p2, locale)}</p>
+${
+  lx.s5_bullets && lx.s5_bullets.length > 0
+    ? `<ul class="list-disc pl-6 space-y-2 my-4">\n${lx.s5_bullets.map((b) => `<li>${escapeOpusHtml(b, locale)}</li>`).join('\n')}\n</ul>`
+    : ''
+}
+<h3>${escapeOpusHtml(lx.h3_s5_3 || cp.h3[14], locale)}</h3>
+<p>${escapeOpusHtml(lx.s5_p3 || '', locale)}</p>`
+    : `<h3>${escapeOpusHtml(cp.h3[12], locale)}</h3>
 <p>${escapeOpusHtml(lx.s5_p1, locale)}</p>
 <h3>${escapeOpusHtml(cp.h3[13], locale)}</h3>
 <p>${escapeOpusHtml(lx.s5_p2, locale)}</p>
@@ -387,7 +417,32 @@ ${buildClosedVenuesHtml(locale)}`;
   }
   const footerCta = `<p>${opusLinkTag(primaryHref, fPrimary, locale)} · ${opusLinkTag(secondaryHref, fSecondary, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeOpusHtml(fWa, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
-  const s6 = `<h3>${escapeOpusHtml(cp.h3[15], locale)}</h3>
+  const logisticsTableHtml =
+    lx.logisticsHeaders && lx.logisticsRows && lx.logisticsRows.length > 0
+      ? makeTable([...lx.logisticsHeaders], lx.logisticsRows.map((r) => [...r]), locale, false)
+      : '';
+
+  const s6 = lx.h2_s6
+    ? `<h3>${escapeOpusHtml(lx.h3_s6_1 || cp.h3[15], locale)}</h3>
+<p>${escapeOpusHtml(lx.s6_p1, locale)}</p>
+${
+  lx.s6_steps && lx.s6_steps.length > 0
+    ? `<ol class="list-decimal pl-6 space-y-2 my-4">\n${lx.s6_steps.map((st) => `<li>${escapeOpusHtml(st, locale)}</li>`).join('\n')}\n</ol>`
+    : ''
+}
+<h3>${escapeOpusHtml(lx.h3_s6_2 || cp.h3[16], locale)}</h3>
+<p>${escapeOpusHtml(lx.s6_p2, locale)}</p>
+${
+  lx.s6_bullets && lx.s6_bullets.length > 0
+    ? `<ul class="list-disc pl-6 space-y-2 my-4">\n${lx.s6_bullets.map((b) => `<li>${escapeOpusHtml(b, locale)}</li>`).join('\n')}\n</ul>`
+    : ''
+}
+<h3>${escapeOpusHtml(lx.h3_s6_3 || (ACTIVE_MATRIX_H3_35[locale] || ACTIVE_MATRIX_H3_35.en), locale)}</h3>
+${logisticsTableHtml}
+${lx.s6_p3 ? `<p>${escapeOpusHtml(lx.s6_p3, locale)}</p>` : ''}
+${lx.omitGenericPartnerMatrix ? '' : buildActivePartnerMatrixHtml(locale)}
+${footerCta}`
+    : `<h3>${escapeOpusHtml(cp.h3[15], locale)}</h3>
 <p>${escapeOpusHtml(lx.s6_p1, locale)}</p>
 <ol class="list-decimal pl-6 space-y-2 my-4">
 ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeOpusHtml(st, locale)}</li>`).join('\n')}
@@ -401,6 +456,11 @@ ${cp.overview.highlights.filter((h) => !LEGACY_TERME_RE.test(h)).map((h) => `<li
 ${buildActivePartnerMatrixHtml(locale)}
 ${footerCta}`;
 
+  const bespokeExtraFaqs: Array<[string, string]> = [];
+  if (lx.faq4_q && lx.faq4_a) bespokeExtraFaqs.push([lx.faq4_q, lx.faq4_a]);
+  if (lx.faq5_q && lx.faq5_a) bespokeExtraFaqs.push([lx.faq5_q, lx.faq5_a]);
+  if (lx.faq6_q && lx.faq6_a) bespokeExtraFaqs.push([lx.faq6_q, lx.faq6_a]);
+
   const baseFaqs = cp.faqs
     .filter(([q, a]) => !LEGACY_SEMPIONE_RE.test(`${q} ${a}`) && !LEGACY_SKYLINE_RE.test(`${q} ${a}`) && !LEGACY_TERME_RE.test(`${q} ${a}`))
     .map(([q, a]): [string, string] => [q, a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`)]);
@@ -408,6 +468,7 @@ ${footerCta}`;
     [lx.faq1_q, lx.faq1_a],
     [lx.faq2_q, lx.faq2_a],
     [lx.faq3_q, lx.faq3_a],
+    ...bespokeExtraFaqs,
     ...baseFaqs,
   ];
   const faqs = mergedFaqs.slice(0, 6).map(([q, a]) => ({
@@ -415,16 +476,19 @@ ${footerCta}`;
     answer: sanitizeOpusText(a, locale),
   }));
 
+  const h2Sec5 = sanitizeOpusText((lx.h2_s5 || cp.h2[4]).replace(/^\d+\.\s*/, ''), locale);
+  const h2Sec6 = sanitizeOpusText((lx.h2_s6 || cp.h2[5]).replace(/^\d+\.\s*/, ''), locale);
+
   const out: RenderedOpusGuide = {
     title: clampOpusSeoTitle(lx.title, locale),
     excerpt: clampOpusSeoExcerpt(lx.exc, locale),
     sections: [
-      { heading: sanitizeOpusText(lx.h2_s1, locale), content: s1 },
-      { heading: sanitizeOpusText(lx.h2_s2, locale), content: s2 },
-      { heading: sanitizeOpusText(lx.h2_s3, locale), content: s3 },
-      { heading: sanitizeOpusText(lx.h2_s4, locale), content: s4 },
-      { heading: sanitizeOpusText(cp.h2[4], locale), content: s5 },
-      { heading: sanitizeOpusText(cp.h2[5], locale), content: s6 },
+      { heading: sanitizeOpusText(lx.h2_s1.replace(/^\d+\.\s*/, ''), locale), content: s1 },
+      { heading: sanitizeOpusText(lx.h2_s2.replace(/^\d+\.\s*/, ''), locale), content: s2 },
+      { heading: sanitizeOpusText(lx.h2_s3.replace(/^\d+\.\s*/, ''), locale), content: s3 },
+      { heading: sanitizeOpusText(lx.h2_s4.replace(/^\d+\.\s*/, ''), locale), content: s4 },
+      { heading: h2Sec5, content: s5 },
+      { heading: h2Sec6, content: s6 },
     ],
     faqs,
   };

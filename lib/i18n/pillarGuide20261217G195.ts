@@ -4,1972 +4,2224 @@ import { GSC_GUIDE_G195_PHILIPPS_LEX_C } from './pillarGuide20261217G195C';
 
 const GSC_GUIDE_G195_PHILIPPS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon> = {
   "en": {
-    "title": "Philipp's / Phillip's Dinner Show Milan: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show in Milan (New Year 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Book by card (20%) on nightlifemilan.com.",
-    "primaryAnc": "official Philipp's Milano (Phillip's at The Plein Hotel) Dinner Show & NYE 2027 page",
-    "h2_s1": "Philipp's / Phillip's Dinner Show Milan: Verified Rates, Real Availability & Direct Card Booking",
-    "h3_s1_intro": "Why gourmet dinner-show lovers, fashion insiders and VIP stage guests searching Philipp's or Phillip's Milan book Philipp's Milano (Phillip's · The Plein Hotel) ahead of the final December rush",
-    "lead_pre": "Planning Philipp's / Phillip's Dinner Show Milan with verified table assignments and zero door surprises begins on the",
-    "lead_post": "where Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) and Just Me Torre Branca & Voya Rooftop 20F are confirmed exclusively by online card payment on nightlifemilan.com or official WhatsApp card link +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna and Scalapay). Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR). Couture Club (Thu-Sat): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Every reservation locks in named QR credentials and immediate concierge table mapping.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR). At Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli), the room architecture separates comfortable dinner service from high-impact midnight clubbing so gourmet dinner-show lovers, fashion insiders and VIP stage guests searching Philipp's or Phillip's Milan never stand outside in winter fog between dinner and the 00:00 countdown. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Guests) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, After-Dinner Party 70 -> 84 EUR, VIP Privé Table Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Official 17 December 2026 status: TOM. The Ordinary Market and Radio Rooftop 10F are SOLD OUT for 31/12/2026, while Aria Club San Siro is closed for the winter season. Instead of risking unverified street flyers, guests comparing Philipp's / Phillip's Dinner Show Milan focus on confirmed open allocations: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Table 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Table 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Every displayed online total includes Concierge Service & Transaction Fees (20%) upfront.",
-    "h3_s1_t1": "Official Price & Formula Matrix: Philipp's Dinner Show",
-    "thT1Formula": "Confirmed 31/12 Formula & Hours",
+    "title": "Philipp's Dinner Show Milan NYE 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "exc": "Philipp's Dinner Show Milan NYE 2027: Plein Hotel: verified comparison, dinner menus, crowd ages, night metro & direct card booking (20%) on nightlifemilan.com.",
+    "primaryAnc": "official Philipp's Gala 2027 online reservations on nightlifemilan.com",
+    "h2_s1": "Philipp's Dinner Show Milan NYE 2027: Plein Hotel: Real Comparison, Live Availability & Official Price Table",
+    "h3_s1_intro": "How to choose the right venue for Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel without door surprises or outdoor queues",
+    "lead_pre": "Planning 31 December around Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel starts with knowing the real kitchen quality, room acoustics, and crowd profile on the",
+    "lead_post": "bringing together Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione), and Voya Rooftop Milano (85 m, CityLife), alongside curated alternatives such as Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Whether guests search Philipp's Milano or spell it Phillip's, both lead to the same neoclassical landmark: Palazzo Melzi d'Eril on Via Daniele Manin 21 overlooking Giardini Indro Montanelli in Porta Nuova, where The Plein Hotel combines a seated five-course dinner under crystal chandeliers with close-up vocal and choreographed performances before transforming into a late-night club until 05:00. All allocations are secured exclusively by online card payment on nightlifemilan.com or official WhatsApp card link +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, plus 3 interest-free instalments via Klarna or Scalapay up to 2.500 EUR), issuing an instant named QR voucher.",
+    "deep_p2": "Milan availability update as of 17 December 2026: TOM. The Ordinary Market and Radio Rooftop are completely sold out for New Year's Eve, while summer open-air venue Aria Club at San Siro is closed for the entire winter season until spring. Guests looking for Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel instead have verified indoor table and entry allocations across Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), where dining comfort transitions seamlessly into midnight celebrations.",
+    "h3_s1_t1": "Official 31 December Formula & Price Comparison (Philipp's Gala 2027)",
+    "thT1Formula": "Confirmed Formula & Schedule",
+    "h3_s1_t2": "How to read the comparison table and reserve in the Direct Checkout below",
+    "deep_p3": "The single comparison table above summarizes addresses, hours, official venue list rates, and final card totals including Concierge Service & Transaction Fees (20%; 15% on the 5-day Aprica alpine package). Clicking Book Online on any row scrolls straight to the Direct Official Checkout right below pre-selected on that exact venue, with zero multi-step quote forms or hidden door fees (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "What Actually Happens During the Night: Dining, Live Show & Pacing to 05:00",
+    "h3_s2_1": "Kitchen execution, dietary requests, and wine pairing at the table",
+    "s2_p1": "When evaluating Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel, kitchen infrastructure matters far more than flyers suggest. Established venues with permanent in-house brigades such as Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) and Just Me Milano (Torre Branca, Parco Sempione) pace starters, freshly plated pasta or risotto courses, main dishes, and artisanal desserts cleanly before 23:45. Dietary requirements — vegetarian, celiac gluten-free, lactose-free, or shellfish allergies — simply need to be noted at checkout by 29 December so the maitre d' labels your place setting in advance. From a culinary and service standpoint, Philipp's Gala 2027 venues such as Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) and Just Me Milano (Torre Branca, Parco Sempione) pair traditional Italian festive traditions — artisanal panettone, warm midnight lentils for good fortune after 01:00, and Franciacorta or Champagne toasts — with calibrated sound zoning so dinner conversation flows naturally before the dancefloor opens at full club power.",
+    "h3_s2_2": "From live dinner performances to an indoor midnight toast",
+    "s2_p2": "The second major advantage of booking Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) or Voya Rooftop Milano (85 m, CityLife) is staying under one heated roof all night. Guests who book a standalone restaurant without a dancefloor end up stranded on foggy pavements at 23:40 searching for unavailable taxis; here live musicians and performers build momentum between courses, lead directly into the 00:00 champagne countdown indoors, and hand over to resident DJs until 05:00 without a second coat-check queue. Unlike oversized warehouse venues, the intimate proportions of Philipp's (Phillip's) keep every dining table and elevated stage booth within direct sightlines of the performers, avoiding dead time between dessert and the midnight countdown.",
+    "h3_s2_3": "Five practical tips for a smooth dinner and midnight transition",
+    "s2_bullets": [
+      "Arrive within the 19:45-20:30 dinner check-in window at Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) so your coat drop is effortless and your first course arrives hot with the rest of the room.",
+      "Enter dietary allergies, vegetarian menus, or group seating notes directly during online checkout or message WhatsApp +39 351 912 7047.",
+      "If you hold a 23:15 toast or 23:30 party pass at Just Me Milano (Torre Branca, Parco Sempione) or Voya Rooftop Milano (85 m, CityLife), arrive at least twenty minutes early so you are already inside with a glass in hand before midnight.",
+      "Keep your named mobile QR voucher ready on your phone alongside an original physical passport or national ID card.",
+      "Friends paying separately with individual cards who want to sit at the same dinner table simply write one shared group name in the order notes."
+    ],
+    "h2_s3": "Real Crowd Age, Room Layout & Seated Dinner vs VIP Privé Booths",
+    "h3_s3_1": "Who actually attends each venue: age brackets and social atmosphere",
+    "s3_p1": "A common New Year mistake is booking purely by price without checking who will surround your table. Across Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel, age profiles (28-48) are clearly defined at the door: Pineta on Via Messina 38 enforces a strict 18-29 door creating an energetic young adult crowd, Just Me beneath Torre Branca and Philipp's in Porta Nuova attract a dressed-up 28-48 international and fashion audience, Voya Rooftop on the 20th floor welcomes couples, global travelers, and university groups, while Carlsberg ØL comfortably hosts families with children.",
+    "h3_s3_2": "How post-midnight VIP booths and 100% bottle credit work",
+    "s3_p2": "Groups wanting a private base until dawn at Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione), or Voya Rooftop Milano (85 m, CityLife) can choose an all-night dinner-plus-booth package or a dedicated post-23:30 VIP table. While standard dinner-only tables in club venues may be reconfigured around 23:45 to open the central dancefloor, a reserved VIP Privé booth stays yours until 05:00 and converts 100% of its minimum spend into official bottle-list Champagne and premium spirits with dedicated table service and fast-track entry.",
+    "h3_s3_3": "Choosing the right table zone on the floor plan",
+    "s3_bullets": [
+      "Seated Gala Dinner table: ideal for couples and small groups prioritizing gastronomy from 20:00 to 23:45 before mingling freely on the dancefloor.",
+      "All-Night Dinner + Privé combo: keeps a dedicated table base from the first starter at 20:00 straight through to 05:00 without moving zones.",
+      "Dancefloor Privé or panoramic balcony booth: balanced proximity to the sound system with private seating and full bottle-credit conversion.",
+      "Stage or DJ-Console Super Privé: elevated sightlines, maximum separation from general floor traffic, and priority sommelier attention.",
+      "Single Pass age-matched shared table seat: tailored for solo travelers, duos, or trios joining peers of the exact same age bracket without buying a full ten-seat booth."
+    ],
+    "h2_s4": "How to Pick for Your Group Profile & Other Festive Dates in Milan",
+    "h3_s4_1": "Couples, mixed friend groups, solo visitors, or families: matching the right room",
+    "s4_p1": "Different groups experience Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel very differently. Couples looking for refined conversation during dinner gravitate toward panoramic skyline seating or historic palace halls at Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); groups of eight to twelve friends with mixed music tastes thrive in spacious or dual-room layouts like Voya Rooftop Milano (85 m, CityLife) or Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55), where everyone can move between vocal house and urban sets. Solo guests and duos avoid overpaying for whole booths by selecting individual age-matched seats.",
+    "h3_s4_2": "Beyond 31 December: Christmas 25 December, Orthodox NYE 13 January & winter nights",
+    "s4_p2": "Visitors spending several days in Milan over the holidays can pair New Year's Eve with verified dates across the festive calendar: on Thursday 25 December 2026 Voya Rooftop serves its official five-course Christmas menu 85 meters above CityLife, Just Me opens seven nights a week beneath Torre Branca from royal aperitivo to late clubbing, and on Wednesday 13 January 2027 Just Me hosts the official Orthodox New Year gala (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Two-minute decision checklist for your group",
+    "s4_bullets": [
+      "Want 360-degree 20th-floor skyline views at 85 meters and a 6-course seafood gala: pick Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Want theatrical live entertainment during dinner followed by a flagship club until sunrise: compare Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) and Just Me Milano (Torre Branca, Parco Sempione).",
+      "Everyone in your group is aged 18-29 and you want unlimited dinner wine plus two music rooms: book Pineta on Via Messina 38.",
+      "Traveling with children under 12 and want relaxed seated dining in central Milan: choose Carlsberg ØL in Porta Nuova or Voya Rooftop's kids menu.",
+      "Still undecided between two rooms: message WhatsApp +39 351 912 7047 with your group size and average age for unbiased advice."
+    ],
+    "h2_s5": "Men’s & Women’s Dress Code, Physical ID Rules & Sold-Out Venues",
+    "h3_s5_1": "What to wear (and what to avoid) for effortless door entry",
+    "s5_p1": "On 31 December evening presentation at Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione), and Voya Rooftop Milano (85 m, CityLife) is enforced to protect the atmosphere for every guest inside. For men, a dark suit or tailored blazer with a collared shirt and clean dress shoes (or sleek dark leather loafers) is the reliable standard; athletic sneakers, tracksuits, hoodies, caps, and sporty crossbody pouches are turned away. For women, evening dresses, velvet or silk trouser suits, and comfortable heels or smart ankle boots work beautifully, with staffed indoor cloakrooms ready for heavy winter coats.",
+    "h3_s5_2": "Mandatory physical passport or ID card and smooth security check-in",
+    "s5_p2": "Under Italian public-venue regulations, licensed door security must inspect an original physical government ID (passport, national identity card, or driving licence). Photos or scans stored on a smartphone are not legally valid at security checkpoints, especially at venues enforcing strict age boundaries such as 18-29 or 21+ evening rooms (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Carry your original physical passport, national ID card, or driving licence — never rely on a phone screenshot.",
+      "Approach the reserved check-in lane together with your party and brighten your phone screen for fast QR scanning.",
+      "Pace pre-dinner drinks responsibly: Italian venue managers are legally required to refuse visibly intoxicated arrivals even with tickets.",
+      "Use the staffed indoor cloakroom immediately on arrival so you enjoy dinner and dancing comfortably."
+    ],
+    "h3_s5_3": "Honest status of sold-out and winter-closed clubs in Milan",
+    "s5_p3": "To save your group from chasing unavailable listings or unverified resale posts, note that both TOM. The Ordinary Market and Radio Rooftop are officially sold out for 31 December 2026, while summer garden venue Aria Club at San Siro remains closed throughout the winter months. Booking directly from the live allocations shown in this guide's Official Checkout guarantees confirmed entry (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Night Metro, Taxis, Private Chauffeurs & Direct Card Booking Steps",
+    "h3_s6_1": "How instant online card booking works and what the total covers",
+    "s6_p1": "Reservations for Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) on nightlifemilan.com never use cash deposits to street promoters or manual paper lists: you lock in your exact table or entry pass immediately online by credit or debit card, Apple Pay, Google Pay, or in 3 interest-free instalments via Klarna and Scalapay (up to 2.500 EUR). The upfront total transparently includes the venue's official rate plus Concierge Service & Transaction Fees (20%; 15% solely on the five-day Aprica Alpine package), with zero extra charges at the door.",
+    "s6_steps": [
+      "Select your venue (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) or a compared option) and package in the Direct Official Checkout on this page.",
+      "Choose your exact guest count and add any dietary requests or shared table group name in the order notes.",
+      "Complete secure card checkout (or 3x Klarna / Scalapay instalments) in your preferred currency.",
+      "Receive your instant named QR voucher by email with direct human support via WhatsApp (+39 351 912 7047) right up to check-in."
+    ],
+    "h3_s6_2": "Getting around Milan on New Year's Eve: ATM night metro, taxi ranks & NCC vans",
+    "s6_p2": "Between 23:00 and 03:30 street taxis in central Milan experience peak demand, which is why choosing venues connected to metro stations (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) is a major practical advantage. Milan's ATM transit network runs extended New Year service across lines M1, M2, M3, M4 (direct from Linate Airport to San Babila), and M5 (serving CityLife Portello, Cenisio, Monumentale, Domodossola, and Garibaldi), backed by night surface buses until morning trains resume on 1 January (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Primary metro stops for the venues in this guide: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, each within a short paved walk of the entrance.",
+      "If booking a private NCC driver or van for your 03:30-05:00 return, lock in your pickup time and exact corner before dinner begins.",
+      "Drivers arriving by private car have 24-hour underground garages at Porta Nuova (Via Galileo Galilei), Cadorna/Sempione, and CityLife Portello.",
+      "For guest-name updates or itinerary questions, our concierge desk replies daily on WhatsApp +39 351 912 7047 and concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Quick Reference: Addresses, Metro Stops, Check-In Windows & Attire",
+    "logisticsHeaders": [
+      "Venue",
+      "Address & Metro Stop",
+      "Recommended Check-In",
+      "Required Attire"
+    ],
+    "s6_p3": "Share the quick logistics table above with your group chat so everyone knows the exact street address, closest metro exit, and arrival window for Philipp's Gala 2027. Our multilingual concierge team remains available via the official contacts below. Before leaving your hotel for Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), double-check that every member of your group has the exact entrance street number saved offline on their phone, a charged battery for QR check-in, and comfortable evening footwear suited for both seated dining and late-night dancing across Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "What is the most reliable way to book Philipp's (also searched as Phillip's) dinner show inside The Plein Hotel without door issues?",
+    "faq1_a": "Compare Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione), and Voya Rooftop Milano (85 m, CityLife) in Chapter 1's official price table and complete your reservation directly in the Official Checkout on this page to receive an instant named QR voucher.",
+    "faq2_q": "Do seated gala dinner guests have to leave the venue and queue again before midnight?",
+    "faq2_a": "No. At Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione), and Voya Rooftop Milano (85 m, CityLife), both seated gala and royal buffet guests remain inside the heated venue for the 00:00 toast and the entire club party until 05:00.",
+    "faq3_q": "Can the kitchen accommodate gluten-free, vegetarian, or allergy menus on 31 December?",
+    "faq3_a": "Yes. Note any dietary requirement or allergy at checkout (or via WhatsApp +39 351 912 7047) by 29 December so the kitchen brigade prepares dedicated courses served simultaneously with your table.",
+    "faq4_q": "Can we pay cash at the door on 31 December instead of booking online by card?",
+    "faq4_a": "New Year's Eve allocations are confirmed exclusively online by card (Visa, Mastercard, Amex, Apple Pay, Google Pay, or 3x Klarna / Scalapay up to 2.500 EUR). The upfront total includes Concierge Service & Transaction Fees (20%) with immediate QR issuance.",
+    "faq5_q": "Is a photo of my passport on my phone accepted by club security in Milan?",
+    "faq5_a": "No. Italian public-safety rules require an original physical passport, national ID card, or driving licence at venue security checkpoints, particularly where strict age brackets apply.",
+    "faq6_q": "What is the easiest way back to our hotel after 03:00 from Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Use the nearby metro corridors (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) during extended ATM night hours, wait until after 03:30 when official taxi ranks move much faster, or pre-arrange a licensed NCC chauffeur pickup.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + After-Dinner Party 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "5-course seated gala dinner & live show (20:30-05:00) · 23:15 midnight toast & party entry",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reserve Online · 350 EUR"
+        "anchorLabel": "Book Online · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Guests)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Seated Gran Cenone & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 After-Dinner Party (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Seated Gran Cenone & VIP Privé Table",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "5-course seated gala dinner & live show (19:30-05:30) · Late-night club entry from 23:30 with drink",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Book Online · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20th floor at 85 meters · 6-Course Seafood · Seated Gran Cenone",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6-course panoramic seafood gala at 85 m (20th floor) · Children menu (0-11 years)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Book Online · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Seated gala dinner with unlimited wine during dinner & live show · Standing royal buffet with drink & midnight toast",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Book Online · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "5-course seated gala dinner & live show · Standing royal buffet with drink & midnight toast",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Book Online · 55 Milano"
       }
     ],
-    "h3_s1_t2": "How to Match Your Group Profile & Arrival Window (Philipp's Dinner Show)",
     "thT2": [
-      "Guest Profile & Priority",
-      "Recommended Milan Venue & Formula",
-      "Official List & Card Total (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Seated Gran Cenone)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reserve Online · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP Privé Table (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / After-Dinner Party",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Thu-Sat · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Verified Comparison · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menus, Bottle Credits & Hour-by-Hour Schedule for Philipp's Dinner Show",
-    "h3_s2_1": "Gala Courses, Wine Ratios & Midnight Champagne Service at Philipp's / Phillip's Milano",
-    "s2_p1": "Looking closely at what your ticket actually covers on 31 December 2026 separates flagship venues from improvised halls. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Guests) (1.000-2.500 EUR list price (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + After-Dinner Party 05:00. At Philipp's Milano (Phillip's · The Plein Hotel), Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR). Couture Club (Thu-Sat): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Online checkout applies Concierge Service & Transaction Fees (20%) transparently before payment confirmation, with 3-instalment options via Klarna and Scalapay where eligible.",
-    "h3_s2_2": "Evening Pacing from 20:00 Dinner Check-In to 05:00 Sunrise Sets",
-    "s2_p2": "Arrival timing shapes the entire experience for gourmet dinner-show lovers, fashion insiders and VIP stage guests searching Philipp's or Phillip's Milan. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 After-Dinner Party (70 -> 84 EUR) & Stage VIP Privé Table (1.000-10.000 EUR list price (20%)); Thu-Sat Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Dinner guests check in between 19:45 and 20:30 for relaxed coat drop and table seating, while after-dinner and VIP bottle guests arrive between 23:15 and 23:45 to raise their midnight glass indoors rather than queuing on cold pavements.",
-    "h3_s2_3": "Operational Checkpoints for Philipp's Dinner Show",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR). Couture Club (Thu-Sat): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "100% online card checkout on nightlifemilan.com or official WhatsApp payment link +39 351 912 7047 (Concierge Service & Transaction Fees (20%), Klarna & Scalapay 3x available).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Guests) (1.000-2.500 EUR list price (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + After-Dinner Party 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 After-Dinner Party (70 -> 84 EUR) & Stage VIP Privé Table (1.000-10.000 EUR list price (20%)); Thu-Sat Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosphere, Crowd Curation & Year-Round Reputation: Philipp's / Phillip's Milano & Partners",
-    "h3_s3_1": "Why Regular Weekly Excellence Guarantees a Flawless New Year Night",
-    "s3_p1": "Venues that run full brigades every week of the year outperform one-night pop-up spaces on 31 December 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Acoustic tuning, lighting choreography, sommelier bottle service and table security at Philipp's Milano (Phillip's · The Plein Hotel) follow five-star Milanese hospitality standards rehearsed fifty-two weeks a year.",
-    "h3_s3_2": "Table Positioning, Age Balance & Acoustic Comfort for gourmet dinner-show lovers, fashion insiders and VIP stage guests searching Philipp's or Phillip's Milan",
-    "s3_p2": "Matching the right crowd energy matters just as much as the menu. 100% Champagne & Spirits Bottle Credit + VIP Hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. By grouping tables coherently across elevated Super Privé stages, mezzanine lounges and panoramic dining zones, Philipp's / Phillip's Milano and Just Me Torre Branca & Voya Rooftop 20F keep conversation effortless during dinner and electric once the main DJ set takes over.",
-    "h3_s3_3": "Insider Seating & VIP Bottle Strategy (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% Champagne & Spirits Bottle Credit + VIP Hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Dress code enforced at the door: Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "Group tables of 6 to 14 guests should appoint one table captain for unified card checkout so all seats stay contiguous."
-    ],
-    "h2_s4": "Head-to-Head Comparison Across Milan: Philipp's / Phillip's Milano vs Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Choosing Between Skyline Altitude, Couture Dinner Show & Landmark Clubbing",
-    "s4_p1": "No two groups visiting or living in Milan celebrate the exact same way, which is why comparing Philipp's Milano (Phillip's · The Plein Hotel) directly against Just Me Torre Branca & Voya Rooftop 20F clarifies your best fit in minutes. Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli) beneath Gio Ponti's 108 m Torre Branca in Parco Sempione (Viale Luigi Camoens 2: The Great Gatsby Gala 300 -> 360 EUR, 23:30 Party 80 -> 96 EUR, VIP & Super Privé 600-5.000 EUR, plus 13 January 2027 Orthodox NYE 20/60/80 EUR).",
-    "h3_s4_2": "Group Splits, Couples Privacy & Family or International Flexibility",
-    "s4_p2": "Budget transparency and spatial layout complete the comparison for Philipp's / Phillip's Dinner Show Milan. Voya Rooftop Milano on the 20th floor at 85 meters (Viale Achille Papa 30, M5 Portello / CityLife: 6-Course Seafood skyline gala 300 -> 360 EUR, kids up to 11 at 100 -> 120 EUR, plus 25 December Christmas Lunch/Dinner 100 -> 120 EUR) & Pineta Milano Moulin Rouge (Via Messina 38, M5 Cenisio / Porta Garibaldi: Seated Gran Cenone with unlimited dinner wine 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 23:30 2 Rooms Club 40 -> 48 EUR, VIP Tables 350-1.500 EUR). Whether you reserve two intimate seats or an elevated bottle table for twelve guests, one table captain should complete a unified card checkout or coordinate via WhatsApp +39 351 912 7047 so every seat stays together.",
-    "h3_s4_3": "Quick Decision Rules for Philipp's Dinner Show",
-    "s4_bullets": [
-      "Verified comparison venues: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Table 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Table 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Official 17 December 2026 status: TOM. The Ordinary Market and Radio Rooftop 10F are SOLD OUT for 31/12/2026, while Aria Club San Siro is closed for the winter season.",
-      "Direct transit & arrival: M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Original physical passport or national ID card mandatory at the door (phone screenshots are not accepted by security)."
-    ],
-    "s5_p1": "Door selection for Philipp's Dinner Show at Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) enforces Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Smart Elegant, Black Tie Optional or Evening Couture depending on the room; athletic sneakers, tracksuits and ripped denim are turned away even with a paid QR pass. Original physical passport or national ID card mandatory at the door (phone screenshots are not accepted by security), and staffed indoor cloakrooms handle winter overcoats right after QR check-in.",
-    "s5_p2": "Respecting the entry window listed on your confirmation keeps gourmet dinner-show lovers, fashion insiders and VIP stage guests searching Philipp's or Phillip's Milan ahead of peak midnight congestion around Parco Sempione, Porta Nuova, CityLife and Corso Como. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. If an allocation sells out, our Super Partes desk tells you immediately and proposes only open verified tables that genuinely suit your crew.",
-    "s6_p1": "Every seat, after-dinner pass and VIP table covered in this guide to Philipp's / Phillip's Dinner Show Milan is booked exclusively by online card payment on nightlifemilan.com or official WhatsApp card link +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna and Scalapay). Checkout totals display Concierge Service & Transaction Fees (20%) clearly before authorization (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)), issuing an instant digital receipt and named confirmation.",
-    "s6_p2": "Reaching Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) and Just Me Torre Branca & Voya Rooftop 20F is smooth when you follow M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Use licensed white taxis, private NCC Mercedes V-Class chauffeurs or ATM night metro lines M1-M5 and surface buses NM1-NM4, avoiding Area C and Navigli or Brera ZTL cameras. For multi-vehicle groups or airport arrivals from Malpensa MXP, Linate M4 and Bergamo BGY, message WhatsApp +39 351 912 7047 early to schedule dedicated door-to-door chauffeur timing.",
-    "faq1_q": "How do reservations, prices and Concierge Service & Transaction Fees (20%) work for Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano - also searched as Phillip's or Phillips - inside The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala for 2 Guests at 1.000-2.500 EUR, 23:15 Brindisi 100 -> 120 EUR, Party 70 -> 84 EUR, VIP Stage Tables 1.000-10.000 EUR). Couture Club (Thu-Sat): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Every seat, after-dinner pass and VIP table covered in this guide to Philipp's / Phillip's Dinner Show Milan is booked exclusively by online card payment on nightlifemilan.com or official WhatsApp card link +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna and Scalapay). Checkout totals display Concierge Service & Transaction Fees (20%) clearly before authorization (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)), issuing an instant digital receipt and named confirmation.",
-    "faq2_q": "Which open Milan venues compare best for Philipp's Dinner Show on 31 December 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Table 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Table 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Official 17 December 2026 status: TOM. The Ordinary Market and Radio Rooftop 10F are SOLD OUT for 31/12/2026, while Aria Club San Siro is closed for the winter season.",
-    "faq3_q": "What dress code, ID rules and metro or chauffeur access apply at Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Original physical passport or national ID card mandatory at the door (phone screenshots are not accepted by security). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Tailored evening suit or couture cocktail gown"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Formal evening wear or 1920s Gatsby elegance"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Black tie or formal evening attire"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Smart evening elegance (red & black accents welcome, ages 18-29)"
+      ]
+    ]
   },
   "it": {
-    "title": "Dinner Show Philipp's / Phillip's Milano: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show a Milano (Capodanno 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Prenotazione carta (20%) su nightlifemilan.com.",
-    "primaryAnc": "scheda ufficiale Dinner Show e Capodanno 2027 del Philipp's (Phillip's) Milano al The Plein Hotel",
-    "h2_s1": "Dinner Show Philipp's / Phillip's Milano: Prezzi Reali, Disponibilità Aggiornata e Prenotazione Diretta",
-    "h3_s1_intro": "Perché amanti del couture dinner show, pubblico moda e ospiti VIP che cercano Philipp's o Phillip's Milano bloccano Philipp's Milano (Phillip's · The Plein Hotel) prima degli ultimi rincari di dicembre",
-    "lead_pre": "Organizzare Dinner Show Philipp's / Phillip's Milano con tavolo assegnato, zero sorprese alla porta e listini verificati parte dalla",
-    "lead_post": "dove Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) e Just Me Torre Branca & Voya Rooftop 20F si confermano esclusivamente con carta online su nightlifemilan.com o tramite link carta ufficiale su WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay). Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR). Couture Club (Gio-Sab): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Ogni ordine genera subito conferma nominativa con codice QR e assegnazione del settore da parte del desk concierge.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR). Da Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) la pianta della sala separa con cura il servizio ristorante dall'esplosione del clubbing di mezzanotte, così amanti del couture dinner show, pubblico moda e ospiti VIP che cercano Philipp's o Phillip's Milano vivono l'intera serata al caldo senza mai spostarsi nella nebbia invernale tra il dolce e il brindisi delle 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Ospiti) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Ingresso Dopocena 70 -> 84 EUR, Tavolo VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Aggiornamento disponibilità 17 dicembre 2026: TOM. The Ordinary Market e Radio Rooftop 10° piano sono SOLD OUT per il 31/12/2026, mentre il giardino estivo Aria Club San Siro è chiuso nella stagione invernale. Anziché affidarsi a locandine improvvisate, chi valuta Dinner Show Philipp's / Phillip's Milano confronta le disponibilità realmente aperte: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Tavolo VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Tavolo VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Ogni totale al pagamento online espone in chiaro il Servizio di Conciergerie & Transaction Fees (20%).",
-    "h3_s1_t1": "Tabella Ufficiale Prezzi e Formule: Philipp's Dinner Show",
-    "thT1Formula": "Formula Confermata 31/12 e Orari",
+    "title": "Cena Spettacolo Philipp's Milano 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "exc": "Cena Spettacolo Philipp's Milano 2027: Plein Hotel: confronto reale, menù, età in sala, metro notturna e prenotazione con carta (20%) su nightlifemilan.com.",
+    "primaryAnc": "prenotazione ufficiale Philipp's Gala 2027 su nightlifemilan.com",
+    "h2_s1": "Cena Spettacolo Philipp's Milano 2027: Plein Hotel: Confronto Reale, Disponibilità e Tabella Prezzi",
+    "h3_s1_intro": "Come orientarsi davvero su cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel evitando locali improvvisati e code al freddo",
+    "lead_pre": "Organizzare il 31 dicembre puntando su cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel richiede informazioni concrete su cucina, spazi reali e pubblico in sala, a partire dalla",
+    "lead_post": "che riunisce in tempo reale Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife), insieme alle alternative selezionate come Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Chi cerca su Google Philipp's Milano oppure Phillip's con due elle punta allo stesso indirizzo d’eccezione: Palazzo Melzi d’Eril in Via Daniele Manin 21, affacciato sui Giardini Indro Montanelli a Porta Nuova, dove The Plein Hotel ospita una cena servita tra lampadari di cristallo e performance vocali ravvicinate prima che la sala diventi club fino alle cinque del mattino. Ogni prenotazione viene confermata esclusivamente con pagamento sicuro tramite carta sul sito oppure tramite link carta inviato dalla nostra assistenza WhatsApp +39 351 912 7047 (circuiti Visa, Mastercard, Amex, Apple Pay, Google Pay e pagamento in 3 rate senza interessi con Klarna o Scalapay fino a 2.500 EUR), con emissione immediata del voucher QR nominativo.",
+    "deep_p2": "Situazione aggiornata al 17 dicembre 2026 sulla piazza milanese: per la notte di San Silvestro TOM. The Ordinary Market e Radio Rooftop hanno già esaurito tutti i posti disponibili, mentre l’arena estiva Aria Club a San Siro osserva la normale chiusura stagionale invernale fino alla primavera. Chi desidera cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel trova invece disponibilità verificata e posti assegnati su pianta in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), dove l’accoglienza interna separa nettamente il momento gastronomico dall’apertura delle danze.",
+    "h3_s1_t1": "Tabella Ufficiale Formule e Prezzi Verifica 31 Dicembre (Philipp's Gala 2027)",
+    "thT1Formula": "Formula Confermata e Orari",
+    "h3_s1_t2": "Come leggere la tabella e prenotare nella Cassa Ufficiale qui sotto",
+    "deep_p3": "Nella tabella comparativa qui sopra trovi riassunti in un unico punto gli indirizzi, gli orari e le tariffe ufficiali del locale affiancate al totale finito con carta, comprensivo di Servizio di Conciergerie e Transaction Fees (20%; 15% solo sul pacchetto alpino di Aprica). Cliccando sul pulsante Prenota Online della riga che ti interessa scorri direttamente alla Cassa Ufficiale qui sotto già posizionata sul locale scelto, senza dover ricompilare moduli ripetitivi né attendere preventivi manuali (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Cosa Succede Durante la Serata: Cucina, Spettacolo e Ritmo fino all’Alba",
+    "h3_s2_1": "Qualità della cucina, gestione delle allergie e servizio vini al tavolo",
+    "s2_p1": "Quando si valuta cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel, il primo aspetto da verificare è l’organizzazione della brigata di cucina. Nelle strutture dotate di cucina interna stabile come Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione), il menù di San Silvestro segue tempi di uscita cadenzati tra antipasti, primi piatti espressi, secondo principale e dessert artigianale prima di mezzanotte. Eventuali esigenze alimentari — variante vegetariana, celiachia senza glutine, intolleranza al lattosio o allergie ai crostacei — vanno indicate nelle note dell’ordine entro il 29 dicembre, così che il maître prepari il coperto dedicato senza improvvisazioni. Dal punto di vista gastronomico e dell’accoglienza di sala, gli indirizzi selezionati per Philipp's Gala 2027 come Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione) uniscono la grande tradizione festiva milanese — panettone artigianale servito al tavolo, lenticchie calde augurali dopo l’una di notte e calici di bollicine italiane o Champagne — a una taratura acustica studiata per conversare piacevolmente durante le portate prima che l’impianto audio passi a pieno regime.",
+    "h3_s2_2": "Dalla musica dal vivo durante la cena al brindisi di mezzanotte al coperto",
+    "s2_p2": "Il secondo vantaggio decisivo per chi sceglie Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oppure Voya Rooftop Milano (85 m, CityLife) è la continuità sotto lo stesso tetto riscaldato. Chi prenota un ristorante tradizionale senza pista si ritrova alle 23:40 sui marciapiedi umidi a cercare un taxi introvabile; qui invece l’accompagnamento artistico cresce gradualmente tra una portata e l’altra, culmina nel conto alla rovescia delle 00:00 con calice al tavolo e prosegue con il DJ set fino alle 05:00 del mattino senza mai dover ritirare il cappotto. Rispetto ai grandi capannoni dispersivi, la pianta raccolta del Philipp's (Phillip's) mantiene ogni tavolo del cenone e ogni salotto intorno alla consolle a pochi metri dagli artisti, evitando tempi morti tra le portate e il brindisi delle 23:15.",
+    "h3_s2_3": "Cinque accorgimenti pratici per godersi cena e spettacolo",
+    "s2_bullets": [
+      "Rispetta la finestra di arrivo tra le 19:45 e le 20:30 presso Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21): arrivare puntuali garantisce guardaroba rapido e antipasto servito caldo a tutto il tavolo.",
+      "Comunica allergie, gravidanze o menù vegetariani direttamente nel campo note al momento dell’acquisto con carta o via WhatsApp al +39 351 912 7047.",
+      "Se preferisci entrare dopo cena tra le 23:15 e le 23:45 in Just Me Milano (Torre Branca, Parco Sempione) o Voya Rooftop Milano (85 m, CityLife), presentati almeno venti minuti prima di mezzanotte per brindare già all’interno della sala.",
+      "Tieni pronto sul telefono il codice QR nominativo ricevuto via email insieme a un documento d’identità fisico originale.",
+      "Per i gruppi numerosi che desiderano sedere vicini a cena ma acquistano con carte separate, basta scrivere lo stesso nome di riferimento del gruppo nelle note."
+    ],
+    "h2_s3": "Età Reale del Pubblico, Pianta della Sala e Differenza tra Cena e Privé",
+    "h3_s3_1": "Chi frequenta davvero ogni sala: fasce d’età omogenee e atmosfera",
+    "s3_p1": "Uno degli errori più frequenti a Capodanno è prenotare guardando solo una locandina grafica senza conoscere l’età reale di chi sarà seduto accanto a te. Nel perimetro di cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel la distinzione anagrafica (28-48) è netta e tutelata all’ingresso: il Pineta di Via Messina 38 accoglie esclusivamente giovani tra 18 e 29 anni creando un clima universitario ed energico, il Just Me sotto la Torre Branca e il Philipp’s a Porta Nuova riuniscono un pubblico adulto ed elegante tra 28 e 48 anni, il ventesimo piano del Voya Rooftop attrae coppie, ospiti internazionali e gruppi universitari curati, mentre il Carlsberg ØL accoglie con naturalezza anche famiglie con bambini.",
+    "h3_s3_2": "Come funzionano i tavoli riservati dopo mezzanotte e il credito bottiglie al 100%",
+    "s3_p2": "Chi desidera una base privata per tutta la notte in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) o Voya Rooftop Milano (85 m, CityLife) può abbinare o scegliere direttamente un tavolo riservato in area privé, pista rialzata o palco consolle. A differenza del posto a sedere del solo cenone (che in alcune sale viene rimodulato intorno alle 23:45 per liberare lo spazio centrale del ballo, salvo pacchetti combinati tutta la notte), il tavolo privé resta tuo fino alle 05:00 e converte il 100% della spesa minima in bottiglie di Champagne e distillati scelti dalla carta ufficiale, con cameriere dedicato e corsia d’ingresso prioritaria.",
+    "h3_s3_3": "Guida rapida alla scelta della posizione del tavolo in sala",
+    "s3_bullets": [
+      "Tavolo solo cenone servito: ideale per coppie e piccoli gruppi che puntano sulla qualità gastronomica dalle 20:00 alle 23:45 e poi vogliono muoversi liberamente in pista.",
+      "Formula combinata cena più tavolo privé tutta la notte: mantiene un punto d’appoggio riservato dall’antipasto fino alle cinque del mattino senza cambi di zona.",
+      "Privé pista o balconata panoramica: equilibrio ottimale tra coinvolgimento musicale, spazio per appoggiare borse e calici e servizio bottiglie dedicato.",
+      "Super Privé palco o lato consolle DJ: massima visibilità architettonica, distacco dalla calca centrale e priorità assoluta sul servizio di sala.",
+      "Quota individuale Single Pass a tavolo condiviso: pensata per chi partecipa da solo, in due o in tre amici e vuole unirsi a un tavolo già composto da coetanei della stessa fascia d’età."
+    ],
+    "h2_s4": "Come Scegliere in Base al Tuo Gruppo e alle Altre Date delle Feste",
+    "h3_s4_1": "Coppie, comitive di amici miste, viaggiatori singoli o famiglie: quale taglio scegliere",
+    "s4_p1": "Ogni compagnia vive cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel con priorità diverse. Una coppia in cerca di intimità e conversazione durante la cena apprezzerà il tavolo servito vista skyline o nelle sale panoramiche o storiche di Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); una comitiva di otto o dieci amici con gusti musicali differenti troverà invece più divertente una struttura con spazi ampi o doppia sala come Voya Rooftop Milano (85 m, CityLife) o Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55), dove nessuno resta costretto allo stesso volume tutta la sera. Chi viaggia in due o da solo può evitare la spesa di un intero salotto privato scegliendo le quote individuali per fascia d’età.",
+    "h3_s4_2": "Non solo 31 dicembre: Natale 25 dicembre, Capodanno Ortodosso 13 gennaio e serate invernali",
+    "s4_p2": "Per chi soggiorna in città più giorni attorno a San Silvestro, la programmazione verificata copre l’intero arco delle festività: giovedì 25 dicembre 2026 il ventesimo piano del Voya Rooftop propone il menù ufficiale di Natale a 85 metri di altezza su CityLife, tutte le sere della settimana il Just Me apre sotto la Torre Branca dall’aperitivo fino a tarda notte, mentre mercoledì 13 gennaio 2027 va in scena il Capodanno Ortodosso ufficiale con cena spettacolo e DJ set (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Riepilogo pratico per decidere in due minuti senza dubbi",
+    "s4_bullets": [
+      "Vuoi panorama dall’alto a 360 gradi sullo skyline illuminato e cucina di mare: orientati sul 20° piano in Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Cerchi scenografia d’impatto, spettacolo dal vivo durante la portata principale e club fino all’alba: confronta Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione).",
+      "Siete un gruppo giovane tutti sotto i 29 anni e volete vino incluso a cena più due sale musicali diverse: la scelta naturale è Pineta in Via Messina 38.",
+      "Festeggi con bambini o ragazzi sotto i 12 anni e cerchi atmosfera calda, musica dal vivo e prezzi chiari: punta su Carlsberg ØL a Porta Nuova o sul menù bimbi del Voya.",
+      "Hai ancora un dubbio tra due sale: scrivi su WhatsApp al +39 351 912 7047 indicando età media e numero di persone per un consiglio imparziale."
+    ],
+    "h2_s5": "Abbigliamento Uomo e Donna, Documenti Originali e Locali Esauriti",
+    "h3_s5_1": "Cosa indossare (e cosa evitare) per superare la selezione con eleganza",
+    "s5_p1": "La notte del 31 dicembre la cura dell’abbigliamento all’ingresso di Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife) è parte integrante dell’esperienza di tutti gli ospiti. Per gli uomini la scelta sicura è un completo scuro o spezzato sartoriale con camicia (cravatta o papillon benvenuti nei galà più formali) e scarpa elegante pulita; sono invece motivo di rimbalzo tute sportive, felpe con cappuccio, cappellini, borselli a tracolla sportivi e scarpe da ginnastica tecniche. Per le donne funzionano perfettamente abiti da sera, tailleur pantalone in velluto o seta e tacco comodo o stivaletto elegante, ricordando che i guardaroba interni custodiscono cappotti pesanti e cambi scarpe.",
+    "h3_s5_2": "Documento d’identità fisico obbligatorio e comportamento al varco d’ingresso",
+    "s5_p2": "In base alle norme italiane di pubblica sicurezza nei locali di spettacolo, il personale preposto al controllo deve verificare un documento originale fisico in corso di validità (carta d’identità, patente o passaporto originale per i cittadini extra-UE). Le fotografie del documento salvate nella galleria dello smartphone non hanno valore legale ai varchi di sicurezza, in particolare dove vige un limite anagrafico rigoroso come la fascia 18-29 anni o l’accesso riservato ai maggiorenni (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Porta sempre con te carta d’identità, patente o passaporto fisico originale: lascia in hotel solo i valori superflui ma non il documento.",
+      "Presentati al varco insieme al resto del tuo tavolo con il voucher QR già aperto sullo schermo con luminosità alta.",
+      "Evita arrivi in stato di alterazione alcolica: la direzione del locale conserva per legge la facoltà di tutelare la sicurezza interna della sala.",
+      "Sfrutta il guardaroba custodito interno appena entrato così da vivere cena e pista in pieno comfort termico."
+    ],
+    "h3_s5_3": "Trasparenza sui locali già esauriti o chiusi nella stagione invernale",
+    "s5_p3": "Per risparmiarti ricerche inutili o offerte non ufficiali sui social, segnaliamo con totale trasparenza che per il 31 dicembre 2026 sia TOM. The Ordinary Market (Via Molino delle Armi) sia Radio Rooftop (Via Marco Polo) risultano completamente esauriti, mentre il giardino estivo Aria Club in zona San Siro è chiuso per tutta la stagione fredda. Concentrare la prenotazione sulle disponibilità reali mostrate nella Cassa Ufficiale di questa guida mette al riparo l’intero gruppo da imprevisti dell’ultimo minuto (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Metro Notturna, Taxi, NCC e Conferma Prenotazione Passo per Passo",
+    "h3_s6_1": "Come funziona la prenotazione diretta con carta e cosa include il totale",
+    "s6_p1": "Su nightlifemilan.com non esistono acconti in contanti a PR di strada né liste cartacee incerte: il tuo posto per cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) viene bloccato istantaneamente online con carta di credito o debito, Apple Pay, Google Pay oppure in 3 rate senza interessi tramite Klarna e Scalapay (fino a 2.500 EUR). L’importo mostrato prima della conferma include in totale trasparenza il prezzo ufficiale del locale più il Servizio di Conciergerie e Transaction Fees (20%; 15% solo sul pacchetto alpino di cinque giorni ad Aprica), senza alcun sovrapprezzo all’ingresso.",
+    "s6_steps": [
+      "Seleziona il locale (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) o una delle alternative) e la formula desiderata nella Cassa Ufficiale di questa pagina.",
+      "Indica il numero esatto di partecipanti e inserisci nelle note eventuali allergie alimentari o il nome della compagnia per sedere allo stesso tavolo.",
+      "Completa il pagamento protetto con carta o in 3 rate Klarna/Scalapay nella tua valuta preferita.",
+      "Ricevi subito via email il riepilogo con codice QR nominativo e assistenza dedicata WhatsApp (+39 351 912 7047) fino all’ingresso in sala."
+    ],
+    "h3_s6_2": "Muoversi a Milano la notte di San Silvestro: linee metro ATM, taxi e van NCC",
+    "s6_p2": "Tra le 23:00 e le 03:30 i radiotaxi cittadini registrano fisiologicamente attese lunghe: per questo scegliere indirizzi serviti direttamente dalla metropolitana come M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova fa un’enorme differenza pratica. La rete urbana ATM potenzia le corse notturne sulle linee M1, M2, M3, M4 (collegata direttamente all’aeroporto di Linate e a San Babila) e M5 (comodissima per CityLife Portello, Cenisio, Monumentale, Domodossola e Garibaldi), affiancata dalle linee bus notturne sostitutive fino alle prime corse del mattino dell’1 gennaio (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Fermate metro di riferimento per questa guida: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, tutte raggiungibili a piedi in pochi minuti dagli ingressi.",
+      "Se utilizzi un autista privato NCC per l’andata o per il rientro tra le 03:30 e le 05:00, fissa l’orario e il punto di raccolta già nel pomeriggio del 31 dicembre.",
+      "Chi arriva in auto propria trova autorimesse coperte H24 a Porta Nuova (Via Galileo Galilei), Cadorna/Sempione e CityLife Portello, evitando divieti di sosta notturni.",
+      "Per qualsiasi modifica anagrafica o richiesta logistica il nostro desk risponde tutti i giorni su WhatsApp +39 351 912 7047 e via email a concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabella Operativa Indirizzi, Fermate Metro, Orari d’Ingresso e Abbigliamento",
+    "logisticsHeaders": [
+      "Locale",
+      "Indirizzo e Fermata Metro",
+      "Ingresso Consigliato",
+      "Abbigliamento Richiesto"
+    ],
+    "s6_p3": "Consultando lo specchietto logistico qui sopra puoi condividere in un attimo sul gruppo WhatsApp dei tuoi amici l’indirizzo preciso, la fermata metro più comoda e l’orario di ritrovo consigliato per Philipp's Gala 2027. Per assistenza personalizzata prima o dopo l’acquisto, il nostro team è a tua disposizione ai contatti ufficiali qui sotto. Prima di lasciare l’hotel o casa verso Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), verifica che ogni componente della compagnia abbia salvato sul telefono il civico esatto dell’ingresso, batteria sufficiente per mostrare il voucher QR all’accoglienza e calzature eleganti ma comode per godersi sia la cena servita sia la pista in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "Qual è la scelta migliore per cena spettacolo del Philipp's (cercato anche come Phillip's) dentro The Plein Hotel senza rischiare sorprese all’ingresso?",
+    "faq1_a": "La soluzione più affidabile è partire da Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oppure confrontare Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife) nella tabella prezzi del primo capitolo, bloccando il posto con voucher QR nominativo direttamente nella Cassa Ufficiale della pagina.",
+    "faq2_q": "Se prenoto il cenone servito devo uscire dal locale prima del brindisi di mezzanotte?",
+    "faq2_a": "No. Sia in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) sia in Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife) chi acquista il cenone o il buffet resta all’interno della struttura riscaldata per il brindisi delle 00:00 e per tutta la serata musicale fino all’alba, senza mai rifare la fila fuori.",
+    "faq3_q": "Come vengono gestite allergie, celiachia senza glutine o menù vegetariani a Capodanno?",
+    "faq3_a": "Basta scrivere le esigenze alimentari di ciascun ospite nel campo note durante il pagamento online (o comunicarle su WhatsApp al +39 351 912 7047) entro il 29 dicembre: la cucina prepara le portate alternative dedicate allo stesso tavolo del gruppo.",
+    "faq4_q": "È possibile pagare in contanti direttamente alla porta il 31 dicembre invece che con carta online?",
+    "faq4_a": "Per Capodanno la conferma avviene esclusivamente online tramite carta (Visa, Mastercard, Amex, Apple Pay, Google Pay o 3 rate Klarna e Scalapay fino a 2.500 EUR). Il totale mostrato include già il Servizio di Conciergerie e Transaction Fees (20%) e rilascia subito la ricevuta QR ufficiale.",
+    "faq5_q": "Quale documento serve mostrare alla sicurezza all’ingresso del locale?",
+    "faq5_a": "Serve sempre un documento d’identità fisico originale in corso di validità (carta d’identità, patente o passaporto). Le foto del documento sul telefono non vengono accettate dai controlli di sicurezza, specialmente nei locali con filtro d’età come 18-29 anni.",
+    "faq6_q": "Come conviene tornare in hotel o a casa a fine serata da Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Gli indirizzi consigliati sono collegati dalle direttrici M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova. Oltre alle corse prolungate della metropolitana ATM e alle linee notturne di superficie, consigliamo di rientrare dopo le 03:30 quando la richiesta taxi si normalizza oppure di prenotare in anticipo un transfer NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Ingresso Dopocena 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Gran cenone servito 5 portate con spettacolo dal vivo (20:30-05:00) · Ingresso brindisi delle 23:15 e serata",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Prenota Online · 350 EUR"
+        "anchorLabel": "Prenota Online · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Ospiti)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Gran Cenone Servito & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Ingresso Dopocena (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Gran Cenone Servito & Tavolo VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Gran cenone servito 5 portate con spettacolo dal vivo (19:30-05:30) · Ingresso serata dalle 23:30 con consumazione",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Prenota Online · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20° piano a 85 metri · 6 portate di mare · Gran Cenone Servito",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Cenone panoramico di mare 6 portate al 20° piano (85 metri) · Menù bambini (0-11 anni)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Prenota Online · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Cenone servito con vino illimitato a cena e spettacolo burlesque · Buffet imperiale in piedi con consumazione e brindisi",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Prenota Online · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Gran cenone servito 5 portate con spettacolo dal vivo · Buffet imperiale in piedi con consumazione e brindisi",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Prenota Online · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Quale Formula Scegliere in Base a Gruppo e Orario (Philipp's Dinner Show)",
     "thT2": [
-      "Profilo Ospiti e Priorità",
-      "Locale Consigliato e Formula",
-      "Listino e Totale Carta (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Gran Cenone Servito)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Prenota Online · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage Tavolo VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Ingresso Dopocena",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Gio-Sab · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Confronto Verificato · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menù, Credito Bottiglie e Scaletta Oraria per Philipp's Dinner Show",
-    "h3_s2_1": "Portate del Cenone, Vini Inclusi e Brindisi di Mezzanotte da Philipp's / Phillip's Milano",
-    "s2_p1": "Verificare nel dettaglio cosa include davvero ogni quota il 31 dicembre 2026 distingue le grandi case milanesi dalle sale improvvisate per una sola notte. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Ospiti) (1.000-2.500 EUR listino (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Ingresso Dopocena 05:00. Da Philipp's Milano (Phillip's · The Plein Hotel), Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR). Couture Club (Gio-Sab): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Il pagamento online mostra il Servizio di Conciergerie & Transaction Fees (20%) prima della conferma, con possibilità di dividere in 3 rate tramite Klarna o Scalapay dove previsto.",
-    "h3_s2_2": "Ritmo della Serata dall'Accoglienza Cena alle 20:00 fino alle 05:00",
-    "s2_p2": "La puntualità all'ingresso cambia radicalmente la qualità della notte per amanti del couture dinner show, pubblico moda e ospiti VIP che cercano Philipp's o Phillip's Milano. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Ingresso Dopocena (70 -> 84 EUR) & Stage Tavolo VIP Privé (1.000-10.000 EUR listino (20%)); Gio-Sab Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Chi prenota il cenone entra tra le 19:45 e le 20:30 godendosi guardaroba rapido e servizio al tavolo disteso, mentre chi sceglie ingresso dopocena o tavolo VIP arriva tra le 23:15 e le 23:45 per brindare già dentro la sala evitando il picco esterno.",
-    "h3_s2_3": "Punti Chiave Operativi (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR). Couture Club (Gio-Sab): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "Prenotazione 100% con carta online su nightlifemilan.com o link carta ufficiale WhatsApp +39 351 912 7047 (Servizio di Conciergerie & Transaction Fees (20%), rate Klarna e Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Ospiti) (1.000-2.500 EUR listino (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Ingresso Dopocena 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Ingresso Dopocena (70 -> 84 EUR) & Stage Tavolo VIP Privé (1.000-10.000 EUR listino (20%)); Gio-Sab Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosfera, Selezione del Pubblico e Garanzia Tutto l'Anno: Philipp's / Phillip's Milano e Partner",
-    "h3_s3_1": "Perché una Brigata Rodata 52 Settimane l'Anno Fa la Differenza a San Silvestro",
-    "s3_p1": "I locali che lavorano a pieno regime ogni settimana dell'anno offrono una tenuta incomparabile rispetto agli spazi affittati una tantum il 31 dicembre 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Calibrazione acustica, regia luci, servizio sommelier ai tavoli e sicurezza interna da Philipp's Milano (Phillip's · The Plein Hotel) seguono standard rodati tutto l'anno.",
-    "h3_s3_2": "Posizione dei Tavoli, Equilibrio d'Età e Comfort Acustico per amanti del couture dinner show, pubblico moda e ospiti VIP che cercano Philipp's o Phillip's Milano",
-    "s3_p2": "Trovare il pubblico giusto conta quanto la qualità dei piatti. 100% credito bottiglie Champagne e distillati + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Distribuendo con criterio palchi Super Privé, balconate panoramiche e tavoli ristorante, Philipp's / Phillip's Milano e Just Me Torre Branca & Voya Rooftop 20F permettono di conversare con piacere durante la cena e scatenarsi appena parte il DJ set centrale.",
-    "h3_s3_3": "Consigli del Concierge su Tavoli e Bottiglie (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% credito bottiglie Champagne e distillati + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Selezione abbigliamento alla porta: Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "Per tavolate da 6 a 14 persone conviene un unico referente d'acquisto con carta così da garantire posti tutti vicini."
-    ],
-    "h2_s4": "Confronto Diretto a Milano: Philipp's / Phillip's Milano vs Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Come Scegliere tra Skyline all'85° Metro, Couture Dinner Show e Club Iconico",
-    "s4_p1": "Ogni compagnia vive la notte di festa con aspettative diverse: mettere faccia a faccia Philipp's Milano (Phillip's · The Plein Hotel) e Just Me Torre Branca & Voya Rooftop 20F permette di individuare subito la sala cucita su misura per il proprio stile. Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR) vs Just Me Milano (ex Just Cavalli) sotto i 108 metri della Torre Branca di Gio Ponti nel Parco Sempione (Viale Luigi Camoens 2: Gran Cenone The Great Gatsby 300 -> 360 EUR, Ingresso Dopocena 23:30 80 -> 96 EUR, Tavoli VIP e Super Privé 600-5.000 EUR, oltre al Capodanno Ortodosso 13 gennaio 2027 a 20/60/80 EUR).",
-    "h3_s4_2": "Divisione Tavoli di Gruppo, Privacy di Coppia ed Esigenze Internazionali o Familiari",
-    "s4_p2": "Trasparenza dei costi e geometria degli spazi completano la scelta su Dinner Show Philipp's / Phillip's Milano. Voya Rooftop Milano al 20° piano a 85 metri d'altezza (Viale Achille Papa 30, M5 Portello / CityLife: Gran Cenone gourmet di 6 portate di mare vista fuochi a 360 gradi 300 -> 360 EUR, menù bimbi fino a 11 anni 100 -> 120 EUR e Pranzo o Cena di Natale 25 dicembre 100 -> 120 EUR) & Pineta Milano Moulin Rouge (Via Messina 38, M5 Cenisio / Porta Garibaldi: Gran Cenone Servito con vino illimitato durante la cena 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, Ingresso Dopocena 23:30 su 2 Sale musicali 40 -> 48 EUR, Tavoli VIP 350-1.500 EUR). Che si tratti di un tavolo romantico per due o di un Super Privé da dodici ospiti, consigliamo un unico referente per l'ordine carta o il coordinamento su WhatsApp +39 351 912 7047 così da tenere unito l'intero gruppo.",
-    "h3_s4_3": "Criteri Rapidi di Scelta (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Alternative aperte a confronto: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Tavolo VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Tavolo VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Aggiornamento disponibilità 17 dicembre 2026: TOM. The Ordinary Market e Radio Rooftop 10° piano sono SOLD OUT per il 31/12/2026, mentre il giardino estivo Aria Club San Siro è chiuso nella stagione invernale.",
-      "Accesso rapido e mezzi: M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Documento fisico originale (carta d'identità o passaporto) obbligatorio all'ingresso; le foto sullo smartphone non vengono accettate dalla sicurezza."
-    ],
-    "s5_p1": "La selezione all'ingresso per Philipp's Dinner Show da Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) richiede Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Dress code Smart Elegant, abito scuro, cocktail dress o gala a tema secondo la sala; scarpe da ginnastica sportive, tute e jeans strappati comportano il rimbalzo anche con QR pagato. Documento fisico originale (carta d'identità o passaporto) obbligatorio all'ingresso; le foto sullo smartphone non vengono accettate dalla sicurezza; il guardaroba interno custodito ritira cappotti e pellicce subito dopo la scansione del QR.",
-    "s5_p2": "Rispettare la fascia d'arrivo indicata sul voucher consente a amanti del couture dinner show, pubblico moda e ospiti VIP che cercano Philipp's o Phillip's Milano di anticipare i flussi di mezzanotte tra Parco Sempione, Porta Nuova, CityLife e Corso Como. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Quando un settore va esaurito, la nostra conciergerie Super Partes lo segnala con onestà e propone solo alternative aperte realmente adatte.",
-    "s6_p1": "Ogni posto a cena, ingresso dopocena e tavolo VIP illustrato in questa guida su Dinner Show Philipp's / Phillip's Milano si prenota esclusivamente con carta online su nightlifemilan.com o tramite link carta ufficiale su WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay). L'importo finale include in modo trasparente il Servizio di Conciergerie & Transaction Fees (20%) (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)), con ricevuta digitale istantanea.",
-    "s6_p2": "Raggiungere Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) e Just Me Torre Branca & Voya Rooftop 20F è immediato seguendo M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Muoviti con taxi bianchi autorizzati, autista privato NCC Mercedes Classe V o metro notturna ATM M1-M5 e linee NM1-NM4, evitando i varchi ZTL di Brera, Corso Como e Navigli. Per gruppi numerosi o arrivi dagli aeroporti di Malpensa MXP, Linate M4 e Bergamo BGY, scrivi in anticipo su WhatsApp +39 351 912 7047 per coordinare autisti dedicati.",
-    "faq1_q": "Come funzionano prenotazione carta, prezzi e Servizio di Conciergerie & Transaction Fees (20%) per Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano - cercato anche come Phillip's o Phillips - all'interno di The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show Placée 350 -> 420 EUR, Gran Gala per 2 ospiti 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Dopocena 70 -> 84 EUR, Tavoli VIP Stage da 1.000 fino a 10.000 EUR). Couture Club (Gio-Sab): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Ogni posto a cena, ingresso dopocena e tavolo VIP illustrato in questa guida su Dinner Show Philipp's / Phillip's Milano si prenota esclusivamente con carta online su nightlifemilan.com o tramite link carta ufficiale su WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay). L'importo finale include in modo trasparente il Servizio di Conciergerie & Transaction Fees (20%) (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)), con ricevuta digitale istantanea.",
-    "faq2_q": "Quali locali aperti a Milano sono i migliori per Philipp's Dinner Show il 31 dicembre 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Tavolo VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Tavolo VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Aggiornamento disponibilità 17 dicembre 2026: TOM. The Ordinary Market e Radio Rooftop 10° piano sono SOLD OUT per il 31/12/2026, mentre il giardino estivo Aria Club San Siro è chiuso nella stagione invernale.",
-    "faq3_q": "Quale dress code, documento e accesso metro o NCC valgono da Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Documento fisico originale (carta d'identità o passaporto) obbligatorio all'ingresso; le foto sullo smartphone non vengono accettate dalla sicurezza. M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Completo sartoriale scuro o abito da sera alta moda"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Abito da sera elegante o dettagli anni Venti Il Grande Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Abito scuro o tenuta da sera elegante"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Eleganza serale curata (dettagli rosso e nero graditi, età 18-29 anni)"
+      ]
+    ]
   },
   "es": {
-    "title": "Dinner Show Philipp's / Phillip's Milán: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show en Milán (Nochevieja 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Reserva con tarjeta (20%) en nightlifemilan.com.",
-    "primaryAnc": "ficha oficial del Dinner Show y Nochevieja 2027 en Philipp's (Phillip's) The Plein Hotel",
-    "h2_s1": "Dinner Show Philipp's / Phillip's Milán: Precios Oficiales, Cupos Reales y Reserva Directa con Tarjeta",
-    "h3_s1_intro": "Por qué amantes del dinner show de alta costura y clientes VIP que buscan Philipp's o Phillip's Milán aseguran Philipp's Milano (Phillip's · The Plein Hotel) antes del cierre de cupos en diciembre",
-    "lead_pre": "Organizar Dinner Show Philipp's / Phillip's Milán con mesa asignada y tarifas verificadas sin sorpresas en puerta comienza en la",
-    "lead_post": "donde Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) y Just Me Torre Branca & Voya Rooftop 20F se reservan exclusivamente con tarjeta online en nightlifemilan.com o mediante enlace oficial de pago por WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna y Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jue-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Cada compra emite confirmación nominal inmediata con código QR y ubicación gestionada por conserjería.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). En Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli), la arquitectura interior integra la cena de gala con la pista de medianoche para que amantes del dinner show de alta costura y clientes VIP que buscan Philipp's o Phillip's Milán celebren bajo techo cálido sin desplazarse bajo el frío invernal antes de las 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Estado oficial al 17 de diciembre de 2026: TOM. The Ordinary Market y Radio Rooftop planta 10 están SOLD OUT para el 31/12/2026, mientras que Aria Club San Siro permanece cerrado en invierno. Quienes buscan Dinner Show Philipp's / Phillip's Milán comparan únicamente cupos abiertos verificados: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). El importe online incluye de forma transparente el Servicio de Conserjería & Transaction Fees (20%).",
-    "h3_s1_t1": "Matriz Oficial de Tarifas y Fórmulas: Philipp's Dinner Show",
-    "thT1Formula": "Fórmula Confirmada 31/12 y Horario",
+    "title": "Cena Espectáculo Philipp's Milán 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Fórmula Confirmada y Horarios",
+    "logisticsHeaders": [
+      "Local",
+      "Dirección y Parada de Metro",
+      "Entrada Recomendada",
+      "Vestimenta Requerida"
+    ],
+    "exc": "Cena Espectáculo Philipp's Milán 2027: Plein Hotel: comparativa real, menús, edades, metro nocturno y reserva con tarjeta (20%) en nightlifemilan.com.",
+    "primaryAnc": "reserva oficial de Philipp's Gala 2027 en nightlifemilan.com",
+    "h2_s1": "Cena Espectáculo Philipp's Milán 2027: Plein Hotel: Comparativa Real, Disponibilidad y Tabla Oficial de Precios",
+    "h3_s1_intro": "Cómo elegir con acierto en cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel evitando locales improvisados y colas bajo el frío",
+    "lead_pre": "Organizar el 31 de diciembre centrándose en cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel exige datos reales sobre cocina, acústica y público en sala desde la",
+    "lead_post": "que reúne en tiempo real Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) y Voya Rooftop Milano (85 m, CityLife), junto con alternativas seleccionadas como Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Tanto quienes buscan Philipp's Milano como quienes escriben Phillip's llegan al mismo palacio neoclásico frente a los jardines de Porta Nuova: Palazzo Melzi d’Eril en Via Daniele Manin 21, donde The Plein Hotel une cena servida de cinco platos y espectáculo vocal cercano antes de abrir pista hasta las cinco de la mañana. Todas las plazas se confirman exclusivamente mediante pago seguro con tarjeta en nightlifemilan.com o enlace oficial por WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay y opción de 3 cuotas sin intereses con Klarna o Scalapay hasta 2.500 EUR), emitiendo al instante el código QR nominativo.",
+    "deep_p2": "Estado actualizado a 17 de diciembre de 2026 en Milán: para la noche de Fin de Año tanto TOM. The Ordinary Market como Radio Rooftop han agotado la totalidad de su aforo, mientras que el recinto estivo Aria Club en San Siro permanece cerrado durante toda la temporada de invierno hasta la primavera. Quienes buscan cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel cuentan en cambio con cupos verificados bajo techo climatizado en Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), pasando de la cena al baile sin salir a la calle.",
+    "h3_s1_t1": "Tabla Oficial de Fórmulas y Precios del 31 de Diciembre (Philipp's Gala 2027)",
+    "h3_s1_t2": "Cómo leer la tabla y reservar en la Caja Oficial situada justo debajo",
+    "deep_p3": "En la única tabla comparativa superior tienes reunidos direcciones, horarios, precios oficiales de cada local e importe final con tarjeta, que ya incluye de forma transparente el Servicio de Conserjería y Transaction Fees (20%; 15% únicamente en la semana alpina de Aprica). Al pulsar Reservar en Línea en cualquier fila bajas directamente a la Caja Oficial preseleccionada en ese local, sin formularios intermedios ni recargos ocultos en puerta (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Qué Ocurre Durante la Velada: Gastronomía, Espectáculo y Ritmo hasta las 05:00",
+    "h3_s2_1": "Calidad de cocina, gestión de alergias y servicio de vinos en mesa",
+    "s2_p1": "Al valorar cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel, la cocina propia marca toda la diferencia frente a salones alquilados por una noche. En espacios con brigada estable como Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) y Just Me Milano (Torre Branca, Parco Sempione), los entrantes, primeros platos calientes, plato principal y postre artesanal se sirven con ritmo fluido antes de las 23:45. Cualquier necesidad alimentaria — opción vegetariana, celiaquía sin gluten, intolerancia a la lactosa o alergia al marisco — basta con indicarla en las notas del pedido antes del 29 de diciembre para que el jefe de sala prepare el cubierto adaptado. Desde el punto de vista gastronómico y acústico, las salas elegidas para Philipp's Gala 2027 como Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) y Just Me Milano (Torre Branca, Parco Sempione) combinan la tradición festiva milanesa — panettone artesano en mesa, lentejas de la suerte pasadas la una de la madrugada y copas de espumoso italiano o champán — con un volumen calibrado que permite conversar cómodamente durante la cena antes de abrir la pista a plena potencia.",
+    "h3_s2_2": "De la música en directo durante la cena al brindis de medianoche bajo techo",
+    "s2_p2": "La segunda gran ventaja de reservar en Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) o Voya Rooftop Milano (85 m, CityLife) es permanecer toda la noche en el mismo recinto climatizado. Quien cena en un restaurante tradicional sin pista termina a las 23:40 en aceras húmedas buscando taxis imposibles; aquí el espectáculo crece entre plato y plato, desemboca en la cuenta atrás de las 00:00 con copa en mano y enlaza con la sesión del DJ hasta las 05:00 de la madrugada sin volver a pasar por guardarropa. Al ser un salón recogido y no una nave masiva, cada mesa de cena y cada reservado junto a cabina disfruta de visión directa al espectáculo sin tiempos muertos antes de las uvas y el brindis.",
+    "h3_s2_3": "Cinco consejos prácticos para disfrutar de la cena y la fiesta sin esperas",
+    "s2_bullets": [
+      "Llega dentro de la franja de 19:45 a 20:30 en Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) para dejar el abrigo con calma y recibir el primer plato caliente al mismo tiempo que toda la sala.",
+      "Anota alergias, menús vegetarianos o preferencias en las observaciones al pagar con tarjeta o escríbenos por WhatsApp al +39 351 912 7047.",
+      "Si eliges entrada de brindis a las 23:15 o entrada de fiesta a las 23:30 en Just Me Milano (Torre Branca, Parco Sempione) o Voya Rooftop Milano (85 m, CityLife), acude al menos veinte minutos antes de medianoche.",
+      "Lleva en el móvil el código QR nominativo recibido por correo junto con tu pasaporte o documento nacional físico original.",
+      "Si varios amigos pagáis con tarjetas separadas pero queréis sentaros juntos en la cena, indicad el mismo nombre de grupo en las notas."
+    ],
+    "h2_s3": "Edad Real del Público, Mapa de la Sala y Diferencia entre Cena y Reservado VIP",
+    "h3_s3_1": "Quién asiste realmente a cada sala: franjas de edad y ambiente social",
+    "s3_p1": "Uno de los errores habituales en Nochevieja es fijarse solo en un cartel sin comprobar la edad real de las mesas vecinas. En cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel el perfil de edad (28-48) está claramente cuidado en puerta: Pineta en Via Messina 38 aplica acceso exclusivo de 18 a 29 años con ambiente joven homogéneo, Just Me bajo la Torre Branca y Philipp’s en Porta Nuova reúnen público elegante de 28 a 48 años, la planta 20 de Voya Rooftop recibe parejas, viajeros internacionales y grupos universitarios cuidados, mientras que Carlsberg ØL acoge con comodidad a familias con niños.",
+    "h3_s3_2": "Cómo funcionan las mesas VIP después de medianoche y el 100% en botellas",
+    "s3_p2": "Quienes desean conservar un espacio privado hasta el amanecer en Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) o Voya Rooftop Milano (85 m, CityLife) pueden elegir fórmula combinada de cena más reservado o una mesa VIP desde las 23:30. Mientras las mesas de solo cena se reorganizan hacia las 23:45 para abrir la pista central, el reservado VIP permanece a tu disposición hasta las 05:00 y convierte el 100% de su importe mínimo en botellas de champán y destilados de carta oficial con camarero propio y acceso prioritario.",
+    "h3_s3_3": "Cómo elegir la ubicación exacta de tu mesa en el plano",
+    "s3_bullets": [
+      "Mesa de cena de gala servida: pensada para parejas y grupos pequeños que priorizan la gastronomía de 20:00 a 23:45 y luego bailan libremente en pista.",
+      "Fórmula combinada cena más reservado toda la noche: mantiene punto de apoyo privado desde el primer entrante hasta las cinco de la mañana.",
+      "Reservado de pista o balcón panorámico: equilibrio ideal entre cercanía a la música, asientos propios y servicio de botellas.",
+      "Super Privé de escenario o junto a cabina del DJ: máxima visibilidad, separación del paso general y prioridad absoluta de servicio.",
+      "Plaza individual Single Pass en mesa compartida: ideal para quienes viajan solos, en pareja o entre tres amigos y desean compartir mesa con personas de su misma edad."
+    ],
+    "h2_s4": "Cómo Elegir Según tu Grupo y Otras Fechas Festivas en Milán",
+    "h3_s4_1": "Parejas, grupos mixtos de amigos, viajeros individuales o familias",
+    "s4_p1": "Cada grupo vive cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel con prioridades distintas. Una pareja que valora conversar durante la cena disfrutará las vistas panorámicas o los salones históricos de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); un grupo de ocho o diez amigos con gustos musicales variados agradecerá espacios amplios o doble sala como Voya Rooftop Milano (85 m, CityLife) o Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55), donde cada uno elige entre ritmos house y música urbana. Los viajeros individuales o dúos evitan pagar un reservado entero eligiendo plazas por edad.",
+    "h3_s4_2": "Más allá del 31 de diciembre: Navidad 25 de diciembre, 13 de enero y noches de invierno",
+    "s4_p2": "Si tu estancia en Milán abarca varios días festivos, la programación verificada cubre toda la semana: el jueves 25 de diciembre de 2026 la planta 20 de Voya Rooftop sirve su menú oficial de Navidad a 85 metros sobre CityLife, Just Me abre las siete noches de la semana bajo la Torre Branca desde el aperitivo hasta la madrugada y el miércoles 13 de enero de 2027 celebra el Año Nuevo Ortodoxo oficial (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Resumen rápido para decidir en dos minutos",
+    "s4_bullets": [
+      "Buscas vistas de 360 grados desde la planta 20 a 85 metros y menú del mar de seis platos: apuesta por Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Prefieres espectáculo artístico en vivo durante la cena seguido de gran club hasta el alba: compara Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) y Just Me Milano (Torre Branca, Parco Sempione).",
+      "Todo vuestro grupo tiene entre 18 y 29 años y queréis vino incluido en la cena más dos pistas: elegid Pineta en Via Messina 38.",
+      "Viajas con niños menores de 12 años y buscas cena sentada tranquila en el centro: elige Carlsberg ØL en Porta Nuova o el menú infantil de Voya.",
+      "Dudas entre dos ambientes: escríbenos por WhatsApp al +39 351 912 7047 indicando edad media y número de personas para recibir consejo imparcial."
+    ],
+    "h2_s5": "Vestimenta Hombre y Mujer, Documentación Original y Locales Agotados",
+    "h3_s5_1": "Qué ponerse (y qué evitar) para entrar con elegancia el 31 de diciembre",
+    "s5_p1": "En Fin de Año el cuidado de la imagen a la entrada de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) y Voya Rooftop Milano (85 m, CityLife) protege el ambiente de todos los asistentes. Para hombres la apuesta segura es traje oscuro o americana de corte sastre con camisa y zapato de vestir limpio; quedan excluidos chándales, sudaderas con capucha, gorras, riñoneras deportivas y zapatillas de deporte. Para mujeres funcionan de maravilla vestidos de noche, trajes de terciopelo o seda y tacón cómodo o botín elegante, contando con guardarropa interior vigilado.",
+    "h3_s5_2": "Documento físico original obligatorio y acceso fluido por seguridad",
+    "s5_p2": "Conforme a la normativa italiana de seguridad en espectáculos públicos, el personal de puerta debe comprobar un documento físico original vigente (pasaporte, DNI o permiso de conducir). Las fotografías del documento guardadas en el teléfono móvil no son válidas en el control de acceso, especialmente en salas con filtro estricto de edad como 18-29 años (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Lleva siempre encima tu pasaporte o documento nacional físico original, nunca solo una foto en la galería del móvil.",
+      "Acércate a la fila de reservas junto a tus acompañantes con el código QR abierto y el brillo de pantalla alto.",
+      "Mantén un consumo responsable antes de llegar: por ley la dirección debe denegar el acceso a personas en estado de embriaguez.",
+      "Utiliza el guardarropa interior vigilado nada más entrar para cenar y bailar con total comodidad."
+    ],
+    "h3_s5_3": "Transparencia sobre locales ya agotados o cerrados en invierno",
+    "s5_p3": "Para ahorrarte búsquedas inútiles o reventas sin garantía, confirmamos que para el 31 de diciembre de 2026 tanto TOM. The Ordinary Market como Radio Rooftop tienen el aforo completamente agotado, mientras que el jardín de verano Aria Club en San Siro permanece cerrado toda la estación invernal. Reservar dentro de los cupos vivos de la Caja Oficial de esta guía asegura plaza confirmada (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Metro Nocturno, Taxis, Chofer Privado y Pasos de Reserva con Tarjeta",
+    "h3_s6_1": "Cómo funciona el pago directo con tarjeta y qué incluye el importe total",
+    "s6_p1": "En nightlifemilan.com no trabajamos con señales en efectivo en la calle ni listas manuales sin garantía: cualquier plaza para cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) queda confirmada al instante mediante tarjeta de crédito o débito, Apple Pay, Google Pay o en 3 plazos sin intereses con Klarna y Scalapay (hasta 2.500 EUR). El importe mostrado antes de confirmar incluye ya el precio oficial del local y el Servicio de Conserjería y Transaction Fees (20%; 15% únicamente en la escapada alpina de Aprica), sin suplementos al llegar.",
+    "s6_steps": [
+      "Selecciona el local (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) u otra opción comparada) y la fórmula deseada en la Caja Oficial de esta página.",
+      "Indica el número exacto de asistentes y añade en notas posibles alergias alimentarias o el nombre común de tu grupo.",
+      "Completa el pago seguro con tarjeta o en 3 cuotas Klarna / Scalapay en tu divisa habitual.",
+      "Recibe al instante por correo tu confirmación con código QR nominativo y asistencia directa por WhatsApp (+39 351 912 7047)."
+    ],
+    "h3_s6_2": "Moverse por Milán en Nochevieja: líneas de metro ATM, paradas de taxi y vehículos NCC",
+    "s6_p2": "Entre las 23:00 y las 03:30 los taxis urbanos registran alta demanda, por lo que elegir direcciones conectadas directamente por metro (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) resulta decisivo. La red municipal ATM refuerza el servicio nocturno en las líneas M1, M2, M3, M4 (directa desde el aeropuerto de Linate hasta San Babila) y M5 (óptima para CityLife Portello, Cenisio, Monumentale, Domodossola y Garibaldi), apoyada por autobuses nocturnos hasta la mañana del 1 de enero (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Estaciones de metro clave para los locales de esta guía: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, a pocos minutos a pie de cada puerta.",
+      "Si contratas chofer privado o furgoneta NCC para volver entre las 03:30 y las 05:00, deja cerrada la hora de recogida por la tarde.",
+      "Quienes acuden en coche propio disponen de aparcamientos subterráneos 24 horas en Porta Nuova, Cadorna/Sempione y CityLife Portello.",
+      "Para cualquier ajuste de nombres o duda logística atendemos a diario en WhatsApp +39 351 912 7047 y en concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabla Operativa de Direcciones, Paradas de Metro, Horarios y Vestimenta",
+    "s6_p3": "Comparte la tabla logística superior en el grupo de tus acompañantes para tener a mano la calle exacta, la estación de metro más cercana y la hora recomendada de llegada para Philipp's Gala 2027. Nuestro equipo multilingüe sigue disponible en los contactos oficiales inferiores. Antes de salir del hotel hacia Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), comprueba que todos los integrantes del grupo tengan guardado el número exacto de la calle en el móvil, batería suficiente para mostrar el código QR en recepción y calzado elegante pero cómodo para disfrutar tanto de la cena como del baile en Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "¿Cuál es la forma más segura de reservar cena espectáculo de Philipp's (también buscado como Phillip's) en The Plein Hotel sin contratiempos en puerta?",
+    "faq1_a": "Compara Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) y Voya Rooftop Milano (85 m, CityLife) en la tabla oficial del primer capítulo y completa la reserva en la Caja Oficial de esta página para recibir al momento tu código QR nominativo.",
+    "faq2_q": "¿Quienes reservan la cena de gala tienen que salir del local antes de medianoche?",
+    "faq2_a": "No. Tanto en Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) como en Just Me Milano (Torre Branca, Parco Sempione) y Voya Rooftop Milano (85 m, CityLife) los asistentes a la cena o al buffet permanecen dentro del recinto climatizado para el brindis de las 00:00 y toda la fiesta posterior hasta las 05:00.",
+    "faq3_q": "¿Preparan menú sin gluten para celíacos, opción vegetariana o adaptación por alergias?",
+    "faq3_a": "Sí. Basta con anotar las alergias o preferencias en el campo de observaciones al reservar (o avisar por WhatsApp al +39 351 912 7047) antes del 29 de diciembre para que cocina sirva platos adaptados en la misma mesa.",
+    "faq4_q": "¿Se puede pagar en efectivo en la puerta el 31 de diciembre en lugar de reservar con tarjeta online?",
+    "faq4_a": "En Nochevieja las plazas se confirman únicamente en línea con tarjeta (Visa, Mastercard, Amex, Apple Pay, Google Pay o 3 plazos Klarna / Scalapay hasta 2.500 EUR). El importe incluye ya el Servicio de Conserjería y Transaction Fees (20%).",
+    "faq5_q": "¿Acepta seguridad una foto del pasaporte o DNI en el móvil al entrar?",
+    "faq5_a": "No. La normativa italiana exige presentar un documento físico original vigente (pasaporte, documento nacional o carné de conducir), especialmente en locales con límite de edad como 18-29 años.",
+    "faq6_q": "¿Cómo conviene regresar al hotel al terminar la fiesta desde Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Aprovecha las conexiones de metro cercanas (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) durante el horario ampliado de ATM, espera pasadas las 03:30 cuando las paradas oficiales de taxi fluyen mejor o reserva con antelación un traslado privado NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Entrada Fiesta Noche 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Cena de gala servida de 5 platos con espectáculo en vivo (20:30-05:00) · Entrada de brindis a las 23:15 y fiesta",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reservar Online · 350 EUR"
+        "anchorLabel": "Reservar en Línea · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Personas)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Gran Cena Servida & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Entrada Fiesta Noche (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Gran Cena Servida & Mesa VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Cena de gala servida de 5 platos con espectáculo en vivo (19:30-05:30) · Entrada de fiesta desde las 23:30 con consumición",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Reservar en Línea · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "planta 20 a 85 metros · Marisco 6 tiempos · Gran Cena Servida",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Cena panorámica de marisco de 6 platos en la planta 20 (85 m) · Menú infantil (0-11 años)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Reservar en Línea · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Cena servida con vino ilimitado durante la cena y espectáculo · Buffet imperial con copa y brindis de medianoche",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Reservar en Línea · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Cena de gala servida de 5 platos con espectáculo en vivo · Buffet imperial con copa y brindis de medianoche",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Reservar en Línea · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Guía de Elección por Perfil de Grupo y Horario (Philipp's Dinner Show)",
     "thT2": [
-      "Perfil de Grupo y Prioridad",
-      "Sala Recomendada en Milán y Fórmula",
-      "Tarifa Oficial y Total Tarjeta (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Gran Cena Servida)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reservar Online · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage Mesa VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Entrada Fiesta Noche",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Jue-Sáb · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Comparativa Verificada · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menús, Crédito en Botellas y Cronograma Nocturno: Philipp's Dinner Show",
-    "h3_s2_1": "Platos de Gala, Vinos Incluidos y Brindis de Medianoche en Philipp's / Phillip's Milano",
-    "s2_p1": "Revisar qué incluye exactamente cada entrada el 31 de diciembre de 2026 marca la diferencia entre clubes insignia y salas improvisadas. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Personas) (1.000-2.500 EUR precio de lista (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrada Fiesta Noche 05:00. En Philipp's Milano (Phillip's · The Plein Hotel), Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jue-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). El pago online refleja el Servicio de Conserjería & Transaction Fees (20%) antes de confirmar y admite pago en 3 plazos con Klarna o Scalapay.",
-    "h3_s2_2": "Ritmo de la Noche desde las 20:00 hasta las 05:00 de la Madrugada",
-    "s2_p2": "El horario de llegada define la comodidad de toda la velada para amantes del dinner show de alta costura y clientes VIP que buscan Philipp's o Phillip's Milán. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrada Fiesta Noche (70 -> 84 EUR) & Stage Mesa VIP Privé (1.000-10.000 EUR precio de lista (20%)); Jue-Sáb Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Los comensales entran entre las 19:45 y las 20:30 sin colas en guardarropa, mientras que las entradas de fiesta y mesas VIP acceden entre las 23:15 y las 23:45 para brindar dentro de la sala.",
-    "h3_s2_3": "Claves Operativas para Philipp's Dinner Show",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jue-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Servicio de Conserjería & Transaction Fees (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Personas) (1.000-2.500 EUR precio de lista (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrada Fiesta Noche 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrada Fiesta Noche (70 -> 84 EUR) & Stage Mesa VIP Privé (1.000-10.000 EUR precio de lista (20%)); Jue-Sáb Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Ambiente, Selección de Público y Prestigio Anual: Philipp's / Phillip's Milano y Socios",
-    "h3_s3_1": "Por Qué un Equipo Activo Todo el Año Garantiza una Nochevieja Impecable",
-    "s3_p1": "Las salas que operan con cocina, sonido y hospitalidad propios cada semana superan ampliamente a los eventos ocasionales el 31 de diciembre de 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). La acústica, iluminación y servicio de botellas en Philipp's Milano (Phillip's · The Plein Hotel) responden al estándar milanés más exigente.",
-    "h3_s3_2": "Ubicación de Mesas, Media de Edad y Confort Acústico para amantes del dinner show de alta costura y clientes VIP que buscan Philipp's o Phillip's Milán",
-    "s3_p2": "La afinidad del público importa tanto como la gastronomía. 100% crédito en botellas Champagne y destilados + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Al distribuir palcos Super Privé, altillos panorámicos y mesas de gala, Philipp's / Phillip's Milano y Just Me Torre Branca & Voya Rooftop 20F permiten conversar cómodamente durante la cena y bailar hasta el amanecer.",
-    "h3_s3_3": "Estrategia de Mesas VIP y Botellas (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% crédito en botellas Champagne y destilados + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Comparativa Directa en Milán: Philipp's / Phillip's Milano frente a Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Altura Panorámica, Couture Dinner Show o Club Monumental",
-    "s4_p1": "Comparar frente a frente Philipp's Milano (Phillip's · The Plein Hotel) y Just Me Torre Branca & Voya Rooftop 20F permite a cada grupo acertar a la primera según música, etiqueta y presupuesto. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Gran Cena Servida 300 -> 360 EUR, Entrada Fiesta Noche 80 -> 96 EUR, Mesa VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Grupos, Parejas, Familias y Viajeros Internacionales",
-    "s4_p2": "La claridad tarifaria y la distribución espacial completan el análisis de Dinner Show Philipp's / Phillip's Milán. Voya Rooftop Milano · planta 20 a 85 metros (Viale Achille Papa 30, M5 Portello / CityLife: Marisco 6 tiempos · Gran Cena Servida 300 -> 360 EUR, niños hasta 11 años 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Gran Cena Servida + vino ilimitado durante la cena 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Salas Entrada Fiesta Noche 40 -> 48 EUR, Mesa VIP Privé 350-1.500 EUR). Recomendamos que un representante del grupo centralice el pago con tarjeta o escriba al WhatsApp +39 351 912 7047 para sentar a todos juntos.",
-    "h3_s4_3": "Reglas Rápidas de Decisión (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Estado oficial al 17 de diciembre de 2026: TOM. The Ordinary Market y Radio Rooftop planta 10 están SOLD OUT para el 31/12/2026, mientras que Aria Club San Siro permanece cerrado en invierno.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Pasaporte o documento nacional físico original obligatorio en puerta (no se aceptan fotos en el móvil)."
-    ],
-    "s5_p1": "El control de puerta para Philipp's Dinner Show en Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) aplica Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Código de vestimenta Smart Elegant, traje oscuro o vestido de gala según el club; zapatillas deportivas, chándal y vaqueros rotos impiden el acceso incluso con código QR pagado. Pasaporte o documento nacional físico original obligatorio en puerta (no se aceptan fotos en el móvil), con guardarropa interior vigilado al entrar.",
-    "s5_p2": "Respetar la franja horaria del bono evita a amantes del dinner show de alta costura y clientes VIP que buscan Philipp's o Phillip's Milán las aglomeraciones de medianoche en Parco Sempione, Porta Nuova y CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Si un sector se agota, nuestra conserjería Super Partes informa con total honestidad y sugiere solo opciones reales adecuadas.",
-    "s6_p1": "Toda cena, entrada de club y mesa VIP detallada en esta guía de Dinner Show Philipp's / Phillip's Milán se confirma exclusivamente con tarjeta online en nightlifemilan.com o mediante enlace oficial de pago por WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna y Scalapay), mostrando el Servicio de Conserjería & Transaction Fees (20%) antes del cargo (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) con código QR inmediato.",
-    "s6_p2": "Llegar a Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) y Just Me Torre Branca & Voya Rooftop 20F es sencillo mediante M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Utiliza taxis oficiales, chófer privado NCC Mercedes Clase V o el metro nocturno ATM M1-M5 y buses NM1-NM4, evitando las cámaras ZTL del centro y Navigli. Para llegadas desde Malpensa MXP, Linate M4 o Bérgamo BGY, coordina chófer dedicado en WhatsApp +39 351 912 7047.",
-    "faq1_q": "¿Cómo funcionan las tarifas y el pago online con tarjeta (20%) para Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Personas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Fiesta Noche 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jue-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Toda cena, entrada de club y mesa VIP detallada en esta guía de Dinner Show Philipp's / Phillip's Milán se confirma exclusivamente con tarjeta online en nightlifemilan.com o mediante enlace oficial de pago por WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna y Scalapay), mostrando el Servicio de Conserjería & Transaction Fees (20%) antes del cargo (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) con código QR inmediato.",
-    "faq2_q": "¿Qué locales abiertos en Milán destacan para Philipp's Dinner Show el 31 de diciembre de 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Estado oficial al 17 de diciembre de 2026: TOM. The Ordinary Market y Radio Rooftop planta 10 están SOLD OUT para el 31/12/2026, mientras que Aria Club San Siro permanece cerrado en invierno.",
-    "faq3_q": "¿Qué código de vestimenta, documento y transporte aplican en Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Pasaporte o documento nacional físico original obligatorio en puerta (no se aceptan fotos en el móvil). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Traje sastre oscuro o vestido de alta costura"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Vestimenta de gala o estilo años veinte Gran Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Traje oscuro o vestido de noche elegante"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Elegancia nocturna cuidada (toques rojo y negro, 18-29 años)"
+      ]
+    ]
   },
   "fr": {
-    "title": "Dinner Show Philipp's / Phillip's Milan : Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show à Milan (Nouvel An 2027) : Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Réservation carte (20%) sur nightlifemilan.com.",
-    "primaryAnc": "page officielle Dinner Show et Nouvel An 2027 du Philipp's (Phillip's) The Plein Hotel",
-    "h2_s1": "Dinner Show Philipp's / Phillip's Milan : Tarifs Officiels, Disponibilités Réelles & Réservation Carte",
-    "h3_s1_intro": "Pourquoi amateurs de dîner-spectacle haute couture et clients VIP recherchant Philipp's ou Phillip's Milan réservent Philipp's Milano (Phillip's · The Plein Hotel) avant la saturation de fin décembre",
-    "lead_pre": "Préparer Dinner Show Philipp's / Phillip's Milan avec table attitrée, tarifs vérifiés et accès fluide commence sur la",
-    "lead_post": "où Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) et Just Me Torre Branca & Voya Rooftop 20F se réservent exclusivement par carte bancaire en ligne sur nightlifemilan.com ou via le lien carte officiel envoyé sur WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna et Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jeu-Sam): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Chaque commande délivre un QR nominatif immédiat et un placement suivi par notre conciergerie.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR). Au sein de Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli), la scénographie relie harmonieusement le dîner de gala et le dancefloor de minuit afin que amateurs de dîner-spectacle haute couture et clients VIP recherchant Philipp's ou Phillip's Milan profitent de toute la nuit au chaud sans ressortir dans le brouillard hivernal. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Point officiel au 17 décembre 2026 : TOM. The Ordinary Market et Radio Rooftop 10e étage affichent COMPLET (SOLD OUT) pour le 31/12/2026, tandis qu'Aria Club San Siro est fermé l'hiver. Pour Dinner Show Philipp's / Phillip's Milan, notre sélection retient exclusivement les maisons ouvertes et fiables : Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Table VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Table VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Le total en ligne affiche clairement le Service de Conciergerie & Transaction Fees (20%).",
-    "h3_s1_t1": "Tableau Officiel des Tarifs et Formules : Philipp's Dinner Show",
-    "thT1Formula": "Formule Confirmée 31/12 & Horaires",
+    "title": "Dîner-Spectacle Philipp's Milan 2027 : Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Formule Confirmée et Horaires",
+    "logisticsHeaders": [
+      "Adresse",
+      "Rue et Station de Métro",
+      "Arrivée Conseillée",
+      "Tenue Demandée"
+    ],
+    "exc": "Dîner-Spectacle Philipp's Milan 2027 : Plein Hotel : comparatif réel, menus, âges, métro de nuit et réservation par carte (20 %) sur nightlifemilan.com.",
+    "primaryAnc": "réservation officielle Philipp's Gala 2027 sur nightlifemilan.com",
+    "h2_s1": "Dîner-Spectacle Philipp's Milan 2027 : Plein Hotel : Comparatif Réel, Disponibilités et Grille Officielle des Tarifs",
+    "h3_s1_intro": "Comment bien choisir pour le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel sans mauvaise surprise ni attente dans le froid",
+    "lead_pre": "Préparer la nuit du 31 décembre autour du dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel demande des repères concrets sur la cuisine, l’acoustique et la clientèle réelle dès la",
+    "lead_post": "qui rassemble en direct Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) et Voya Rooftop Milano (85 m, CityLife), ainsi que des adresses complémentaires telles que Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Que l’on recherche Philipp's Milano ou l’orthographe Phillip's, il s’agit du même palais néoclassique face aux jardins de Porta Nuova : le Palazzo Melzi d’Eril au Via Daniele Manin 21, où The Plein Hotel réunit dîner servi en cinq services et performances artistiques rapprochées avant de prolonger la fête jusqu’à cinq heures du matin. Chaque place est garantie exclusivement par paiement carte sécurisé sur nightlifemilan.com ou lien officiel WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay et règlement en 3 fois sans frais via Klarna ou Scalapay jusqu’à 2.500 EUR), avec envoi immédiat du bon QR nominatif.",
+    "deep_p2": "Point sur les disponibilités milanaises au 17 décembre 2026 : pour la Saint-Sylvestre, TOM. The Ordinary Market et Radio Rooftop affichent désormais complet, tandis que le jardin d’été Aria Club à San Siro observe sa fermeture hivernale habituelle jusqu’au printemps. Les hôtes recherchant le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel disposent en revanche de places vérifiées à l’intérieur dans Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), où le dîner se prolonge naturellement sur la piste.",
+    "h3_s1_t1": "Tableau Officiel des Formules et Tarifs du 31 Décembre (Philipp's Gala 2027)",
+    "h3_s1_t2": "Comment lire ce tableau et réserver dans la Caisse Officielle juste en dessous",
+    "deep_p3": "Le tableau unique ci-dessus réunit adresses, horaires, tarifs officiels de chaque établissement et montant final par carte incluant en toute transparence le Service de Conciergerie et Transaction Fees (20 % ; 15 % uniquement sur le séjour alpin d’Aprica). En cliquant sur Réserver en Ligne sur la ligne souhaitée, vous accédez directement à la Caisse Officielle ci-dessous déjà positionnée sur ce lieu, sans formulaire de devis ni supplément caché à l’entrée (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Déroulement Réel de la Soirée : Gastronomie, Spectacle et Rythme jusqu’à 05h00",
+    "h3_s2_1": "Qualité de la brigade en cuisine, régimes particuliers et service des vins",
+    "s2_p1": "Pour apprécier pleinement le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel, la présence d’une véritable cuisine sur place change tout face aux salles louées d’occasion. Dans des maisons établies comme Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) et Just Me Milano (Torre Branca, Parco Sempione), entrées, plats chauds italiens, plat principal et dessert artisanal s’enchaînent avec précision avant 23h45. Toute demande alimentaire — menu végétarien, sans gluten pour cœliaques, sans lactose ou allergie aux crustacés — s’indique simplement dans les notes de commande avant le 29 décembre afin que le maître d’hôtel adapte votre couvert. Sur le plan gastronomique et acoustique, les adresses retenues pour Philipp's Gala 2027 comme Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) et Just Me Milano (Torre Branca, Parco Sempione) associent les traditions festives milanaises — panettone artisanal servi à table, lentilles chaudes porte-bonheur après une heure du matin et flûtes de Franciacorta ou de champagne — à une sonorisation maîtrisée permettant d’échanger agréablement à table avant la montée en puissance du club.",
+    "h3_s2_2": "Des artistes pendant le dîner au toast de minuit sous un même toit chauffé",
+    "s2_p2": "Le second atout majeur d’une réservation chez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ou Voya Rooftop Milano (85 m, CityLife) réside dans l’unité de lieu toute la nuit. Ceux qui dînent dans un restaurant classique sans piste se retrouvent à 23h40 sur des trottoirs glacés à chercher un taxi introuvable ; ici la mise en scène monte en puissance entre les services, culmine avec le décompte de minuit coupe en main et enchaîne avec le DJ jusqu’à 05h00 sans repasser au vestiaire. Contrairement aux vastes hangars impersonnels, l’architecture intime du Philipp's offre à chaque table de dîner et à chaque carré surélevé une vue directe sur la scène.",
+    "h3_s2_3": "Cinq repères pratiques pour profiter du dîner et de la soirée",
+    "s2_bullets": [
+      "Respectez le créneau d’arrivée entre 19h45 et 20h30 chez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) pour déposer vos manteaux sans attente et savourer l’entrée servie chaude.",
+      "Mentionnez allergies, options végétariennes ou regroupement d’amis dans le champ notes lors du paiement ou sur WhatsApp au +39 351 912 7047.",
+      "Pour une entrée coupe de minuit à 23h15 ou soirée à 23h30 chez Just Me Milano (Torre Branca, Parco Sempione) ou Voya Rooftop Milano (85 m, CityLife), présentez-vous au moins vingt minutes avant minuit.",
+      "Gardez votre bon QR nominatif prêt sur le téléphone accompagné d’un passeport ou d’une carte d’identité physique originale.",
+      "Lorsque plusieurs amis paient séparément par carte mais souhaitent dîner à la même table, il suffit d’inscrire le même nom de groupe en note."
+    ],
+    "h2_s3": "Âge Réel de la Clientèle, Plan de Salle et Différence entre Dîner et Carré VIP",
+    "h3_s3_1": "Qui fréquente réellement chaque établissement : tranches d’âge et ambiance",
+    "s3_p1": "Une erreur fréquente au Nouvel An consiste à réserver sur une simple affiche sans connaître l’âge réel des tables voisines. Autour du dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel, les tranches d’âge (28-48) sont clairement respectées à l’entrée : le Pineta au Via Messina 38 applique un filtre strict 18-29 ans propice à une ambiance jeune homogène, le Just Me sous la Torre Branca et le Philipp’s à Porta Nuova réunissent un public élégant de 28 à 48 ans, le 20e étage du Voya Rooftop séduit couples, voyageurs internationaux et étudiants soignés, tandis que le Carlsberg ØL accueille volontiers les familles avec enfants.",
+    "h3_s3_2": "Fonctionnement des tables VIP après minuit et crédit bouteilles à 100 %",
+    "s3_p2": "Les groupes souhaitant conserver un espace privé jusqu’à l’aube chez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) ou Voya Rooftop Milano (85 m, CityLife) optent pour une formule combinée dîner plus carré ou une table VIP dès 23h30. Alors que certaines tables de dîner seul sont réaménagées vers 23h45 pour agrandir la piste centrale, une table VIP réservée reste la vôtre jusqu’à 05h00 et convertit 100 % de son minimum en bouteilles de champagne et spiritueux au tarif officiel avec serveur attitré et file prioritaire.",
+    "h3_s3_3": "Choisir le bon emplacement sur le plan de salle",
+    "s3_bullets": [
+      "Table de dîner de gala servi : idéale pour les couples et petits groupes privilégiant la gastronomie de 20h00 à 23h45 avant de danser librement.",
+      "Formule intégrale dîner + carré privé toute la nuit : conserve votre salon réservé de l’apéritif jusqu’à cinq heures du matin.",
+      "Carré VIP piste ou mezzanine panoramique : équilibre parfait entre proximité musicale, banquettes confortables et service bouteilles.",
+      "Super Privé scène ou cabine DJ : vue dominante, séparation nette du flux général et priorité absolue du service.",
+      "Place individuelle Single Pass en table partagée : conçue pour les personnes seules, duos ou trios souhaitant rejoindre une table de leur propre tranche d’âge."
+    ],
+    "h2_s4": "Bien Choisir Selon Votre Groupe et les Autres Dates des Fêtes à Milan",
+    "h3_s4_1": "Couples, bandes d’amis, voyageurs solos ou familles : quelle salle privilégier",
+    "s4_p1": "Chaque groupe aborde le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel avec ses propres attentes. Un couple attaché à une vraie conversation à table appréciera la vue panoramique ou le cadre historique de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ; une bande de huit à douze amis aux goûts musicaux variés préférera les volumes généreux ou la double salle de Voya Rooftop Milano (85 m, CityLife) ou Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55), permettant d’alterner house vocale et sons urbains. Les duos et solos évitent le coût d’un carré complet grâce aux places individuelles par âge.",
+    "h3_s4_2": "Au-delà du 31 décembre : Noël le 25 décembre, Nouvel An Orthodoxe le 13 janvier et soirées d’hiver",
+    "s4_p2": "Si votre séjour milanais s’étend sur plusieurs jours, d’autres rendez-vous vérifiés ponctuent les fêtes : le jeudi 25 décembre 2026, le 20e étage du Voya Rooftop sert son menu officiel de Noël à 85 mètres au-dessus de CityLife, le Just Me ouvre sept soirs sur sept sous la Torre Branca dès l’apéritif, et le mercredi 13 janvier 2027 célèbre le Nouvel An Orthodoxe officiel (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Synthèse express pour trancher en deux minutes",
+    "s4_bullets": [
+      "Vous voulez une vue à 360 degrés au 20e étage à 85 mètres et un menu mer en six services : choisissez Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Vous cherchez un vrai spectacle vivant pendant le repas suivi d’un grand club jusqu’à l’aube : comparez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) et Just Me Milano (Torre Branca, Parco Sempione).",
+      "Tout votre groupe a entre 18 et 29 ans et souhaite le vin inclus au dîner ainsi que deux salles : réservez au Pineta Via Messina 38.",
+      "Vous voyagez avec des enfants de moins de 12 ans et voulez dîner assis au calme dans le centre : privilégiez Carlsberg ØL à Porta Nuova ou le menu enfant du Voya.",
+      "Vous hésitez encore entre deux ambiances : écrivez sur WhatsApp au +39 351 912 7047 avec votre taille de groupe et âge moyen."
+    ],
+    "h2_s5": "Tenue Homme et Femme, Pièce d’Identité Originale et Lieux Complets",
+    "h3_s5_1": "Quelle tenue porter (et éviter) pour franchir l’entrée avec aisance",
+    "s5_p1": "Le soir de la Saint-Sylvestre, l’élégance vestimentaire à l’entrée de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) et Voya Rooftop Milano (85 m, CityLife) garantit la qualité de la soirée pour chacun. Pour les hommes, un costume sombre ou une veste tailleur avec chemise et chaussures habillées propres constitue la règle sûre ; survêtements, sweats à capuche, casquettes, sacoches sportives et baskets de sport sont refusés. Pour les femmes, robes du soir, tailleurs en velours ou soie et talons confortables ou bottines chics conviennent parfaitement, avec vestiaire intérieur gardé.",
+    "h3_s5_2": "Pièce d’identité physique obligatoire et contrôle de sécurité fluide",
+    "s5_p2": "Conformément à la réglementation italienne des établissements de spectacle, le service de sécurité vérifie obligatoirement une pièce d’identité physique originale en cours de validité (passeport, carte nationale d’identité ou permis de conduire). Les photos de documents sur smartphone ne sont pas acceptées aux portiques, notamment là où s’applique la limite 18-29 ans (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Emportez toujours votre passeport ou carte d’identité physique originale — jamais une simple photo sur téléphone.",
+      "Présentez-vous ensemble dans la file réservée avec votre code QR affiché en luminosité maximale.",
+      "Gardez une consommation mesurée avant l’arrivée : la direction est légalement tenue de refuser toute personne manifestement ivre.",
+      "Déposez vos manteaux d’hiver dès l’entrée au vestiaire intérieur surveillé pour profiter du dîner et de la piste."
+    ],
+    "h3_s5_3": "Transparence sur les établissements déjà complets ou fermés cet hiver",
+    "s5_p3": "Afin de vous éviter toute fausse piste ou revente non garantie, précisons que TOM. The Ordinary Market et Radio Rooftop sont officiellement complets pour le 31 décembre 2026, tandis que le club plein air Aria Club à San Siro est fermé durant toute la saison hivernale. Réserver parmi les disponibilités actives de la Caisse Officielle de ce guide garantit un accès confirmé (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Métro de Nuit, Taxis, Chauffeurs Privés et Étapes de Réservation Carte",
+    "h3_s6_1": "Fonctionnement du paiement carte immédiat et détail du montant affiché",
+    "s6_p1": "Sur nightlifemilan.com, il n’existe ni acompte en espèces dans la rue ni liste papier incertaine : votre place pour le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) est bloquée immédiatement en ligne par carte bancaire, Apple Pay, Google Pay ou en 3 échéances sans frais via Klarna et Scalapay (jusqu’à 2.500 EUR). Le montant affiché avant validation comprend en toute transparence le tarif officiel de l’établissement ainsi que le Service de Conciergerie et Transaction Fees (20 % ; 15 % uniquement sur le séjour alpin d’Aprica), sans aucun supplément à l’entrée.",
+    "s6_steps": [
+      "Choisissez l’établissement (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ou une option comparée) et la formule souhaitée dans la Caisse Officielle de cette page.",
+      "Indiquez le nombre exact de convives et précisez en note toute allergie alimentaire ou le nom commun de votre table.",
+      "Validez le règlement sécurisé par carte ou en 3 fois Klarna / Scalapay dans votre devise.",
+      "Recevez aussitôt par courriel votre bon QR nominatif avec accompagnement WhatsApp (+39 351 912 7047) jusqu’à l’entrée."
+    ],
+    "h3_s6_2": "Se déplacer à Milan la nuit du Nouvel An : métro ATM, stations de taxi et vans NCC",
+    "s6_p2": "Entre 23h00 et 03h30, les taxis milanais connaissent un pic de demande important ; privilégier des adresses reliées aux stations de métro (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) change donc concrètement votre fin de soirée. Le réseau municipal ATM assure un service prolongé sur les lignes M1, M2, M3, M4 (liaison directe aéroport de Linate - San Babila) et M5 (desservant CityLife Portello, Cenisio, Monumentale, Domodossola et Garibaldi), relayé par les bus nocturnes jusqu’au matin du 1er janvier (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Stations de métro desservant directement les lieux de ce guide : M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, toutes accessibles en quelques minutes à pied.",
+      "Si vous réservez un chauffeur privé ou van NCC pour un retour entre 03h30 et 05h00, fixez l’heure et l’angle précis dès l’après-midi.",
+      "En voiture personnelle, privilégiez les parkings souterrains ouverts 24h/24 à Porta Nuova, Cadorna/Sempione et CityLife Portello.",
+      "Pour toute mise à jour de liste ou question pratique, notre équipe répond chaque jour sur WhatsApp +39 351 912 7047 et concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tableau Pratique : Adresses, Stations de Métro, Créneaux d’Arrivée et Tenue",
+    "s6_p3": "Partagez le tableau récapitulatif ci-dessus avec vos amis afin que chacun dispose de l’adresse exacte, de la sortie de métro la plus proche et de l’heure de rendez-vous pour Philipp's Gala 2027. Notre équipe reste joignable aux coordonnées officielles ci-dessous. Avant de quitter votre hôtel pour rejoindre Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), assurez-vous que chaque convive dispose de l’adresse exacte enregistrée sur son téléphone, d’une batterie chargée pour présenter le code QR à l’accueil et de chaussures élégantes mais confortables pour profiter du dîner comme de la piste au sein de Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "Quelle est la méthode la plus sûre pour réserver le dîner-spectacle du Philipp's (aussi recherché Phillip's) au sein du Plein Hotel sans aléa à l’entrée ?",
+    "faq1_a": "Comparez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) et Voya Rooftop Milano (85 m, CityLife) dans le tableau officiel du premier chapitre puis réservez directement dans la Caisse Officielle de cette page pour obtenir immédiatement votre bon QR nominatif.",
+    "faq2_q": "Les convives du dîner de gala doivent-ils ressortir de l’établissement avant minuit ?",
+    "faq2_a": "Non. Chez Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) et Voya Rooftop Milano (85 m, CityLife), les hôtes du dîner assis comme du buffet royal restent à l’intérieur au chaud pour le toast de minuit et toute la soirée club jusqu’à 05h00.",
+    "faq3_q": "La cuisine peut-elle prévoir un menu sans gluten, végétarien ou adapté aux allergies ?",
+    "faq3_a": "Oui. Indiquez toute allergie ou préférence alimentaire dans les notes lors du paiement (ou sur WhatsApp au +39 351 912 7047) avant le 29 décembre afin que la brigade serve des assiettes adaptées à votre table.",
+    "faq4_q": "Peut-on régler en espèces directement à la porte le 31 décembre au lieu de réserver par carte en ligne ?",
+    "faq4_a": "Pour la Saint-Sylvestre, toute réservation se confirme exclusivement en ligne par carte (Visa, Mastercard, Amex, Apple Pay, Google Pay ou 3x Klarna / Scalapay jusqu’à 2.500 EUR). Le total affiché inclut le Service de Conciergerie et Transaction Fees (20 %).",
+    "faq5_q": "Une photo de passeport ou de carte d’identité sur téléphone suffit-elle à la sécurité ?",
+    "faq5_a": "Non. La loi italienne impose la présentation d’un document physique original valide (passeport, carte d’identité ou permis de conduire), a fortiori dans les salles appliquant un contrôle d’âge.",
+    "faq6_q": "Comment rentrer facilement à l’hôtel en fin de nuit depuis Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ?",
+    "faq6_a": "Utilisez les stations de métro voisines (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) pendant le service nocturne prolongé ATM, patientez après 03h30 lorsque les stations de taxi redeviennent fluides ou réservez à l’avance un chauffeur privé NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Entrée Soirée Club 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Dîner de gala servi en 5 services avec spectacle vivant (20:30-05:00) · Entrée coupe de minuit dès 23h15 et soirée",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Réserver en Ligne · 350 EUR"
+        "anchorLabel": "Réserver en Ligne · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Convives)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Grand Dîner Servi & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Entrée Soirée Club (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Grand Dîner Servi & Table VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Dîner de gala servi en 5 services avec spectacle vivant (19:30-05:30) · Entrée soirée dès 23h30 avec consommation",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Réserver en Ligne · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20e étage à 85 mètres · Fruits de mer 6 services · Grand Dîner Servi",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Dîner panoramique mer en 6 services au 20e étage (85 m) · Menu enfant (0-11 ans)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Réserver en Ligne · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Dîner servi avec vin à discrétion pendant le repas et spectacle · Buffet royal dînatoire avec coupe et toast de minuit",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Réserver en Ligne · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Dîner de gala servi en 5 services avec spectacle vivant · Buffet royal dînatoire avec coupe et toast de minuit",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Réserver en Ligne · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Quelle Formule Choisir Selon Votre Groupe et Horaire (Philipp's Dinner Show)",
     "thT2": [
-      "Profil d'Invités & Priorité",
-      "Adresse Recommandée à Milan & Formule",
-      "Tarif Liste & Total Carte (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Grand Dîner Servi)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Réserver en Ligne · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage Table VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Entrée Soirée Club",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Jeu-Sam · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Comparatif Vérifié · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menus, Crédit Bouteilles et Déroulé Horaire : Philipp's Dinner Show",
-    "h3_s2_1": "Services Gastronomiques, Vins Inclus et Coupe de Minuit chez Philipp's / Phillip's Milano",
-    "s2_p1": "Examiner précisément les prestations incluses le 31 décembre 2026 distingue les grandes adresses milanaises des salles éphémères. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Convives) (1.000-2.500 EUR tarif officiel (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrée Soirée Club 05:00. Chez Philipp's Milano (Phillip's · The Plein Hotel), Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jeu-Sam): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Le règlement en ligne intègre le Service de Conciergerie & Transaction Fees (20%) en toute transparence, avec paiement en 3 fois Klarna ou Scalapay.",
-    "h3_s2_2": "Rythme de la Soirée de l'Accueil Dîner 20h00 jusqu'à 05h00",
-    "s2_p2": "L'heure d'arrivée conditionne le confort de amateurs de dîner-spectacle haute couture et clients VIP recherchant Philipp's ou Phillip's Milan. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrée Soirée Club (70 -> 84 EUR) & Stage Table VIP Privé (1.000-10.000 EUR tarif officiel (20%)); Jeu-Sam Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Les convives du dîner arrivent entre 19h45 et 20h30 pour un vestiaire fluide, tandis que les entrées club et tables VIP se présentent entre 23h15 et 23h45 pour célébrer minuit à l'intérieur.",
-    "h3_s2_3": "Repères Pratiques (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jeu-Sam): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Service de Conciergerie & Transaction Fees (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Convives) (1.000-2.500 EUR tarif officiel (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrée Soirée Club 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrée Soirée Club (70 -> 84 EUR) & Stage Table VIP Privé (1.000-10.000 EUR tarif officiel (20%)); Jeu-Sam Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosphère, Sélection Clientèle et Savoir-Faire Annuel : Philipp's / Phillip's Milano",
-    "h3_s3_1": "Pourquoi une Brigade Active 52 Semaines par An Change Tout au Réveillon",
-    "s3_p1": "Les établissements rodés toute l'année offrent une maîtrise incomparable le 31 décembre 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Acoustique, mise en lumière, service sommelier et sécurité chez Philipp's Milano (Phillip's · The Plein Hotel) reposent sur une exigence permanente.",
-    "h3_s3_2": "Placement des Tables, Tranche d'Âge et Confort Sonore pour amateurs de dîner-spectacle haute couture et clients VIP recherchant Philipp's ou Phillip's Milan",
-    "s3_p2": "L'harmonie du public compte autant que l'assiette. 100% crédit bouteilles Champagne & spiritueux + Hôtesse VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Grâce aux estrades Super Privé, mezzanines et tables de gala, Philipp's / Phillip's Milano et Just Me Torre Branca & Voya Rooftop 20F préservent l'échange à table avant la montée musicale du DJ set.",
-    "h3_s3_3": "Conseils Tables VIP & Flacons (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% crédit bouteilles Champagne & spiritueux + Hôtesse VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Comparatif Direct à Milan : Philipp's / Phillip's Milano face à Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Panorama 20e Étage, Couture Dinner Show ou Club Monumental",
-    "s4_p1": "Confronter Philipp's Milano (Phillip's · The Plein Hotel) et Just Me Torre Branca & Voya Rooftop 20F aide chaque groupe à cibler immédiatement l'ambiance, le dress code et le budget idéaux. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Grand Dîner Servi 300 -> 360 EUR, Entrée Soirée Club 80 -> 96 EUR, Table VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Groupes d'Amis, Couples, Familles et Voyageurs Internationaux",
-    "s4_p2": "Transparence tarifaire et configuration spatiale complètent ce guide dédié à Dinner Show Philipp's / Phillip's Milan. Voya Rooftop Milano · 20e étage à 85 mètres (Viale Achille Papa 30, M5 Portello / CityLife: Fruits de mer 6 services · Grand Dîner Servi 300 -> 360 EUR, enfants jusqu'à 11 ans 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Grand Dîner Servi + vin à volonté pendant le dîner 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Salles Entrée Soirée Club 40 -> 48 EUR, Table VIP Privé 350-1.500 EUR). Désignez un référent unique pour valider la commande carte ou coordonner le plan de table sur WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Critères de Choix Rapides (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Table VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Table VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Point officiel au 17 décembre 2026 : TOM. The Ordinary Market et Radio Rooftop 10e étage affichent COMPLET (SOLD OUT) pour le 31/12/2026, tandis qu'Aria Club San Siro est fermé l'hiver.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Passeport ou carte d'identité physique originale obligatoire à l'entrée (les captures d'écran sur téléphone sont refusées)."
-    ],
-    "s5_p1": "La politique d'entrée pour Philipp's Dinner Show chez Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) applique Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Tenue Smart Elegant, smoking souple ou robe de soirée couture selon l'adresse ; baskets de sport, survêtements et jeans déchirés entraînent un refus même avec QR payé. Passeport ou carte d'identité physique originale obligatoire à l'entrée (les captures d'écran sur téléphone sont refusées), avec vestiaire intérieur surveillé dès l'accueil.",
-    "s5_p2": "Respecter le créneau d'arrivée indiqué sur votre confirmation évite à amateurs de dîner-spectacle haute couture et clients VIP recherchant Philipp's ou Phillip's Milan l'afflux de minuit autour de Parco Sempione, Porta Nuova et CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. En cas de complet, notre conciergerie Super Partes vous oriente honnêtement vers une table ouverte réellement adaptée.",
-    "s6_p1": "Chaque dîner, billet club et table VIP présenté dans ce guide sur Dinner Show Philipp's / Phillip's Milan se réserve exclusivement par carte bancaire en ligne sur nightlifemilan.com ou via le lien carte officiel envoyé sur WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna et Scalapay), avec Service de Conciergerie & Transaction Fees (20%) affiché avant validation (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) et confirmation numérique instantanée.",
-    "s6_p2": "Rejoindre Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) et Just Me Torre Branca & Voya Rooftop 20F est direct via M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Privilégiez les taxis blancs officiels, un chauffeur privé NCC Mercedes Classe V ou le métro nocturne ATM M1-M5 et bus NM1-NM4 sans franchir les caméras ZTL. Pour les arrivées depuis Malpensa MXP, Linate M4 ou Bergame BGY, réservez votre chauffeur sur WhatsApp +39 351 912 7047.",
-    "faq1_q": "Comment fonctionnent les tarifs et la réservation par carte (20%) pour Philipp's Dinner Show ?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Convives) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrée Soirée Club 70 -> 84 EUR, Table VIP Privé Stage 1.000-10.000 EUR). Couture Club (Jeu-Sam): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Chaque dîner, billet club et table VIP présenté dans ce guide sur Dinner Show Philipp's / Phillip's Milan se réserve exclusivement par carte bancaire en ligne sur nightlifemilan.com ou via le lien carte officiel envoyé sur WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna et Scalapay), avec Service de Conciergerie & Transaction Fees (20%) affiché avant validation (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) et confirmation numérique instantanée.",
-    "faq2_q": "Quelles adresses ouvertes à Milan privilégier pour Philipp's Dinner Show le 31 décembre 2026 ?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Table VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Table VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Point officiel au 17 décembre 2026 : TOM. The Ordinary Market et Radio Rooftop 10e étage affichent COMPLET (SOLD OUT) pour le 31/12/2026, tandis qu'Aria Club San Siro est fermé l'hiver.",
-    "faq3_q": "Quel dress code, quelle pièce d'identité et quel accès prévoir chez Philipp's / Phillip's Milano ?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Passeport ou carte d'identité physique originale obligatoire à l'entrée (les captures d'écran sur téléphone sont refusées). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Costume tailleur sombre ou robe haute couture"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Tenue de gala ou élégance années vingt Gatsby le Magnifique"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Costume sombre ou tenue de soirée élégante"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Tenue de soirée soignée (touches rouge et noir bienvenues, 18-29 ans)"
+      ]
+    ]
   },
   "de": {
-    "title": "Philipp's / Phillip's Dinner Show Mailand: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show in Mailand (Silvester 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Online-Kartenbuchung (20%) auf nightlifemilan.com.",
-    "primaryAnc": "offizielle Seite für Philipp's (Phillip's) Dinner Show & Silvester 2027 im The Plein Hotel",
-    "h2_s1": "Philipp's / Phillip's Dinner Show Mailand: Offizielle Preise, Echte Verfügbarkeit & Direkte Kartenbuchung",
-    "h3_s1_intro": "Warum Liebhaber exklusiver Couture Dinner Shows und VIP-Gäste auf der Suche nach Philipp's oder Phillip's Mailand Philipp's Milano (Phillip's · The Plein Hotel) vor dem Jahresend-Ansturm fest buchen",
-    "lead_pre": "Die verlässliche Planung für Philipp's / Phillip's Dinner Show Mailand mit fester Tischzuteilung und geprüften Konditionen startet auf der",
-    "lead_post": "wo Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) sowie Just Me Torre Branca & Voya Rooftop 20F ausschließlich per Online-Kartenzahlung auf nightlifemilan.com oder über den offiziellen WhatsApp-Kartenlink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna und Scalapay) bestätigt werden. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR). Couture Club (Do-Sa): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Jede Buchung erzeugt sofort einen personalisierten QR-Pass samt Concierge-Tischzuweisung.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR). Im Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) verbindet die Raumarchitektur entspannten Galaservice mit energiegeladenem Clubbing ab Mitternacht, sodass Liebhaber exklusiver Couture Dinner Shows und VIP-Gäste auf der Suche nach Philipp's oder Phillip's Mailand die gesamte Nacht im Warmen genießen. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Offizieller Stand am 17. Dezember 2026: TOM. The Ordinary Market und Radio Rooftop (10. Stock) sind für den 31.12.2026 AUSVERKAUFT (SOLD OUT), Aria Club San Siro ist im Winter geschlossen. Wer Philipp's / Phillip's Dinner Show Mailand vergleicht, konzentriert sich auf real geöffnete Kontingente: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-Privé-Tisch 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-Privé-Tisch 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Alle Online-Endpreise weisen den Concierge-Service & Transaction Fees (20%) transparent im Voraus aus.",
-    "h3_s1_t1": "Offizielle Preis- und Paketmatrix: Philipp's Dinner Show",
-    "thT1Formula": "Bestätigtes Silvester-Paket & Zeiten",
+    "title": "Philipp's Galadinner & Show Mailand 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Bestätigtes Paket & Zeiten",
+    "logisticsHeaders": [
+      "Adresse",
+      "Straße & Metrostation",
+      "Empfohlener Einlass",
+      "Kleiderordnung"
+    ],
+    "exc": "Philipp's Galadinner & Show Mailand 2027: Plein Hotel: echter Vergleich, Menüs, Altersstruktur, Nachtmetro & direkte Kartenbuchung (20 %) auf nightlifemilan.com.",
+    "primaryAnc": "offizielle Philipp's Gala 2027 Buchung auf nightlifemilan.com",
+    "h2_s1": "Philipp's Galadinner & Show Mailand 2027: Plein Hotel: Echter Vergleich, Verfügbarkeit & Offizielle Preistabelle",
+    "h3_s1_intro": "Worauf es bei Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel wirklich ankommt – ohne Warteschlangen in der Winterkälte",
+    "lead_pre": "Wer den 31. Dezember rund um Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel plant, braucht verlässliche Fakten zu Küche, Raumakustik und Publikum direkt über die",
+    "lead_post": "mit Echtzeit-Kontingenten für Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) und Voya Rooftop Milano (85 m, CityLife) sowie geprüften Alternativen wie Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Ob Gäste nach Philipp's Milano oder mit Doppel-L nach Phillip's suchen – gemeint ist dasselbe neoklassizistische Palais gegenüber den Gärten von Porta Nuova: der Palazzo Melzi d’Eril in der Via Daniele Manin 21, wo The Plein Hotel ein serviertes Fünf-Gänge-Menü unter Kristallkronleuchtern mit Live-Gesang verbindet und nahtlos in die Clubnacht bis fünf Uhr früh übergeht. Sämtliche Plätze werden ausschließlich per sicherer Kartenzahlung auf nightlifemilan.com oder über den offiziellen WhatsApp-Zahlungslink +39 351 912 7047 bestätigt (Visa, Mastercard, Amex, Apple Pay, Google Pay sowie 3 zinsfreie Raten via Klarna oder Scalapay bis 2.500 EUR) – inklusive sofortigem namentlichem QR-Beleg.",
+    "deep_p2": "Aktueller Stand in Mailand am 17. Dezember 2026: Für den Silvesterabend sind TOM. The Ordinary Market und Radio Rooftop bereits restlos ausgebucht, während die Sommerarena Aria Club in San Siro regulär über die gesamte Wintersaison bis zum Frühjahr geschlossen bleibt. Gäste mit Fokus auf Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel finden dagegen gesicherte Innenplätze in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), wo Galadinner und Mitternachtsparty nahtlos unter einem Dach stattfinden.",
+    "h3_s1_t1": "Offizielle Paket- & Preistabelle für den 31. Dezember (Philipp's Gala 2027)",
+    "h3_s1_t2": "So nutzen Sie die Tabelle und buchen direkt in der Offiziellen Kasse darunter",
+    "deep_p3": "Die einzige Vergleichstabelle oben bündelt Adressen, Einlasszeiten, offizielle Hauspreise und den Kartengesamtbetrag inklusive Concierge-Service & Transaction Fees (20 %; 15 % nur beim 5-Tage-Alpenpaket in Aprica). Ein Klick auf Direkt Buchen in der gewünschten Zeile führt unmittelbar zur Offiziellen Kasse darunter, bereits voreingestellt auf Ihr Haus – ohne Angebotsformulare oder versteckte Abendkassenaufschläge (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Ablauf des Abends: Küche, Bühnenprogramm & Musikdramaturgie bis 05:00 Uhr",
+    "h3_s2_1": "Küchenbrigade, Berücksichtigung von Allergien und Weinbegleitung am Tisch",
+    "s2_p1": "Bei der Auswahl für Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel entscheidet eine feste Hausküche über die tatsächliche Qualität am Silvesterabend. Etablierte Adressen wie Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) und Just Me Milano (Torre Branca, Parco Sempione) servieren Vorspeisen, frisch zubereitete erste Gänge, Hauptgang und Dessert im ruhigen Restauranttakt vor 23:45 Uhr. Ernährungswünsche – vegetarisch, glutenfrei bei Zöliakie, laktosefrei oder Meeresfrüchte-Allergien – tragen Sie einfach bis zum 29. Dezember im Notizfeld der Bestellung ein, damit der Saalleiter Ihr Gedeck vorab einplant. Auch kulinarisch und akustisch verbinden die für Philipp's Gala 2027 ausgewählten Häuser wie Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) und Just Me Milano (Torre Branca, Parco Sempione) echte Mailänder Festtagstradition – handwerklicher Panettone am Tisch, herzhafte Glückslinsen nach ein Uhr nachts sowie Franciacorta oder Champagner zum Anstoßen – mit einer ausgewogenen Lautstärke während des Menüs, bevor die Tonanlage ab Mitternacht auf vollen Clubbetrieb umschaltet.",
+    "h3_s2_2": "Von der Live-Darbietung beim Essen zum Mitternachtsanstoß im Warmen",
+    "s2_p2": "Der zweite entscheidende Vorteil in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oder Voya Rooftop Milano (85 m, CityLife) liegt darin, das beheizte Haus die ganze Nacht nicht verlassen zu müssen. Wer ein reines Restaurant ohne Tanzfläche bucht, steht um 23:40 Uhr im kalten Nebel ohne freies Taxi; hier steigert sich das Live-Programm zwischen den Gängen, führt direkt in den gemeinsamen Countdown um 00:00 Uhr mit Glas in der Hand und geht bis 05:00 Uhr morgens in das DJ-Set über. Durch den intimen Grundriss des Philipp's haben sowohl alle Dinnertische als auch die erhöhten Logen freie Sicht auf Bühne und Künstler.",
+    "h3_s2_3": "Fünf praxiserprobte Tipps für einen entspannten Silvesterablauf",
+    "s2_bullets": [
+      "Treffen Sie zum Galadinner zwischen 19:45 und 20:30 Uhr in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ein, damit Garderobe und heißer erster Gang ohne Hektik starten.",
+      "Hinterlegen Sie Allergien, vegetarische Menüs oder Gruppenwünsche direkt bei der Kartenbuchung oder per WhatsApp unter +39 351 912 7047.",
+      "Mit Einlass zum Mitternachtssekt (23:15 Uhr) oder Partyticket (23:30 Uhr) in Just Me Milano (Torre Branca, Parco Sempione) oder Voya Rooftop Milano (85 m, CityLife) sollten Sie mindestens zwanzig Minuten vor Mitternacht vor Ort sein.",
+      "Halten Sie Ihren namentlichen QR-Code auf dem Telefon zusammen mit einem physischen Original-Reisepass oder Personalausweis bereit.",
+      "Wenn Freunde getrennt mit eigenen Karten zahlen, aber am selben Dinnertisch sitzen möchten, genügt ein gemeinsamer Gruppenname im Notizfeld."
+    ],
+    "h2_s3": "Reales Alter im Saal, Saalplan & Unterschied zwischen Dinnertisch und VIP-Loge",
+    "h3_s3_1": "Welches Publikum Sie tatsächlich erwartet: Altersstruktur und Atmosphäre",
+    "s3_p1": "Ein häufiger Fehler an Silvester ist die Buchung allein nach Flyer-Optik ohne Blick auf die Altersstruktur am Nachbartisch. Rund um Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel wird das Altersprofil (28-48) am Einlass konsequent gewahrt: Das Pineta in der Via Messina 38 lässt ausschließlich 18- bis 29-Jährige ein und schafft so ein homogenes junges Umfeld, das Just Me unter dem Torre Branca und das Philipp’s an der Porta Nuova ziehen elegantes Publikum zwischen 28 und 48 Jahren an, die 20. Etage im Voya Rooftop verbindet Paare, internationale Reisende und gepflegte Hochschulgruppen, während das Carlsberg ØL ideal für Familien mit Kindern ist.",
+    "h3_s3_2": "Wie VIP-Privé-Tische nach Mitternacht und 100 % Flaschenguthaben funktionieren",
+    "s3_p2": "Wer bis zum Morgen einen festen Rückzugsort in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) oder Voya Rooftop Milano (85 m, CityLife) behalten möchte, wählt ein Kombi-Paket aus Dinner plus Loge oder einen eigenen VIP-Tisch ab 23:30 Uhr. Während reine Dinnertische gegen 23:45 Uhr teilweise für die zentrale Tanzfläche umgebaut werden, bleibt eine reservierte VIP-Loge bis 05:00 Uhr exklusiv für Ihre Gruppe bestehen und wandelt 100 % des Mindestumsatzes zum offiziellen Kartenpreis in Champagner und Spirituosen inklusive Kellnerservice und Schnelleinlass um.",
+    "h3_s3_3": "Die passende Tischzone auf dem Grundriss wählen",
+    "s3_bullets": [
+      "Servierter Galadinnertisch: ideal für Paare und kleine Runden mit Fokus auf Kulinarik von 20:00 bis 23:45 Uhr und freiem Tanzen danach.",
+      "Kombi-Paket Dinner + VIP-Loge für die ganze Nacht: sichert Ihren privaten Sitzbereich von der Vorspeise bis fünf Uhr früh.",
+      "Tanzflächen-Privé oder Panorama-Galerie: ausgewogene Nähe zur Musik mit eigener Sitzgruppe und vollem Flaschenguthaben.",
+      "Bühnen- oder DJ-Pult-Super-Privé: erhöhte Perspektive, klarer Abstand zum Hauptstrom und höchste Servicepriorität.",
+      "Einzelplatz über Single Pass am Gemeinschaftstisch: maßgeschneidert für Alleinreisende, Paare oder Dreiergruppen, die Gleichaltrige derselben Altersstufe treffen möchten."
+    ],
+    "h2_s4": "Welches Haus zu Ihrer Gruppe Passt & Weitere Festtermine in Mailand",
+    "h3_s4_1": "Paare, gemischte Freundeskreise, Alleinreisende oder Familien",
+    "s4_p1": "Je nach Konstellation setzen Gruppen bei Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel unterschiedliche Schwerpunkte. Paare mit Wunsch nach echter Unterhaltung beim Essen bevorzugen den Skyline-Blick oder das historische Palais von Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); Freundesgruppen aus acht bis zwölf Personen mit gemischtem Musikgeschmack profitieren von weitläufigen Häusern oder zwei getrennten Floors wie in Voya Rooftop Milano (85 m, CityLife) oder Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Alleinreisende und Duos sparen sich die Kosten einer ganzen Zehn-Personen-Loge über altersgerechte Einzelplätze.",
+    "h3_s4_2": "Mehr als nur der 31. Dezember: Weihnachten am 25.12., Orthodoxes Neujahr am 13.01. & Winterabende",
+    "s4_p2": "Wer mehrere Feiertage in Mailand verbringt, kann Silvester mit geprüften Terminen ergänzen: Am Donnerstag, den 25. Dezember 2026, serviert das Voya Rooftop auf der 20. Etage sein offizielles Weihnachtsmenü in 85 Metern Höhe über CityLife, das Just Me öffnet an sieben Abenden pro Woche unter dem Torre Branca vom Aperitivo bis in die Nacht, und am Mittwoch, den 13. Januar 2027, steigt dort das offizielle Orthodoxe Neujahrsfest (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Schnellcheck für die Entscheidung in zwei Minuten",
+    "s4_bullets": [
+      "360-Grad-Skylineblick auf der 20. Etage in 85 Metern Höhe und 6-Gänge-Meeresmenü gewünscht: Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) bzw. Voya Rooftop wählen.",
+      "Live-Show während des Galadinners und nahtloser Spitzenclub bis zum Morgen gesucht: Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) und Just Me Milano (Torre Branca, Parco Sempione) vergleichen.",
+      "Alle Gäste sind zwischen 18 und 29 Jahren alt und wünschen Tischwein inklusive plus zwei Musikräume: Pineta in der Via Messina 38 buchen.",
+      "Mit Kindern unter 12 Jahren entspannt im Zentrum am Tisch feiern: Carlsberg ØL an der Porta Nuova oder das Kindermenü im Voya wählen.",
+      "Noch unsicher zwischen zwei Häusern: kurz per WhatsApp an +39 351 912 7047 mit Gruppengröße und Durchschnittsalter schreiben."
+    ],
+    "h2_s5": "Kleiderordnung für Damen & Herren, Ausweispflicht & Ausgebuchte Clubs",
+    "h3_s5_1": "Was Sie anziehen (und vermeiden) sollten, um souverän eingelassen zu werden",
+    "s5_p1": "Am Silvesterabend schützt ein gepflegter Auftritt am Einlass von Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) und Voya Rooftop Milano (85 m, CityLife) das Ambiente für alle Gäste im Saal. Herren liegen mit dunklem Anzug oder Sakko, Hemd und sauberen Lederschuhen richtig; Trainingsanzüge, Kapuzenpullover, Kappen, sportliche Bauchtaschen und Laufschuhe werden abgewiesen. Damen wählen Abendkleid, Samt- oder Seidenhosenanzug sowie bequeme Absätze oder elegante Stiefeletten – bewachte Innengarderoben nehmen Wintermäntel direkt am Eingang entgegen.",
+    "h3_s5_2": "Physischer Originalausweis erforderlich und reibungsloser Sicherheitscheck",
+    "s5_p2": "Nach italienischem Veranstaltungsrecht muss das Sicherheitspersonal am Eingang ein gültiges physisches Originaldokument prüfen (Reisepass, Personalausweis oder Führerschein). Fotos oder Scans auf dem Smartphone sind rechtlich nicht zulässig, insbesondere bei Häusern mit fester Altersgrenze wie 18-29 Jahren (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Führen Sie zwingend Ihren physischen Original-Reisepass, Personalausweis oder Führerschein mit – kein Handyfoto.",
+      "Gehen Sie geschlossen mit Ihrer Tischgruppe zur Reservierungsspur und stellen Sie die Bildschirmhelligkeit für den QR-Code hoch.",
+      "Trinken Sie vorab maßvoll: Die Hausleitung ist gesetzlich verpflichtet, stark alkoholisierten Personen auch mit Ticket den Zutritt zu verwehren.",
+      "Nutzen Sie direkt nach dem Check-in die bewachte Innengarderobe für entspanntes Speisen und Tanzen."
+    ],
+    "h3_s5_3": "Offene Information zu bereits ausgebuchten oder im Winter geschlossenen Häusern",
+    "s5_p3": "Damit Sie keine Zeit mit veralteten Anzeigen oder unsicheren Zweitmarkt-Tickets verlieren: TOM. The Ordinary Market und Radio Rooftop sind für den 31. Dezember 2026 offiziell ausgebucht, und die Freiluftanlage Aria Club in San Siro bleibt über den gesamten Winter geschlossen. Alle in der Offiziellen Kasse dieses Ratgebers wählbaren Pakete basieren auf echten, offenen Kontingenten (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Nachtmetro, Taxis, Chauffeurservice & Direkte Kartenbuchung Schritt für Schritt",
+    "h3_s6_1": "So funktioniert die sofortige Online-Kartenbuchung inklusive Gebührentransparenz",
+    "s6_p1": "Auf nightlifemilan.com gibt es weder Baranzahlungen an Straßenpromoter noch unsichere Papierlisten: Ihr Platz für Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) wird sofort online per Kredit- oder Debitkarte, Apple Pay, Google Pay oder in 3 zinsfreien Raten über Klarna und Scalapay (bis 2.500 EUR) fest bestätigt. Der vor Zahlungsabschluss angezeigte Gesamtbetrag enthält transparent den offiziellen Hauspreis sowie Concierge-Service & Transaction Fees (20 %; 15 % ausschließlich beim fünftägigen Alpenpaket in Aprica) ohne Nachforderungen am Einlass.",
+    "s6_steps": [
+      "Wählen Sie Ihr Haus (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oder eine verglichene Alternative) und das gewünschte Paket in der Offiziellen Kasse auf dieser Seite.",
+      "Geben Sie die genaue Personenzahl an und notieren Sie etwaige Allergien oder Ihren gemeinsamen Gruppennamen.",
+      "Schließen Sie die verschlüsselte Kartenzahlung (oder 3x Klarna / Scalapay) in Ihrer bevorzugten Währung ab.",
+      "Sie erhalten umgehend per E-Mail Ihren namentlichen QR-Beleg samt persönlicher WhatsApp-Betreuung (+39 351 912 7047) bis zum Einlass."
+    ],
+    "h3_s6_2": "Silvesternacht in Mailand mobil: ATM-Nachtmetro, Taxistände & NCC-Fahrzeuge",
+    "s6_p2": "Zwischen 23:00 und 03:30 Uhr sind Taxis in der Mailänder Innenstadt stark gefragt – umso wertvoller sind Veranstaltungsorte mit direkter Metroanbindung (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova). Die Verkehrsbetriebe ATM verlängern in der Silvesternacht den Betrieb auf den Linien M1, M2, M3, M4 (direkt vom Flughafen Linate nach San Babila) und M5 (ideal für CityLife Portello, Cenisio, Monumentale, Domodossola und Garibaldi), ergänzt durch Nachtbusse bis zum Morgen des 1. Januar (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Wichtigste Metrostationen für diesen Ratgeber: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova – jeweils in wenigen Gehminuten vom Eingang erreichbar.",
+      "Wer für die Rückfahrt zwischen 03:30 und 05:00 Uhr einen lizenzierten NCC-Chauffeur nutzt, vereinbart Abholzeit und Treffpunkt bereits am Nachmittag.",
+      "Für die Anreise im eigenen Pkw stehen 24-Stunden-Tiefgaragen an der Porta Nuova, Cadorna/Sempione und CityLife Portello bereit.",
+      "Bei Namensänderungen oder Rückfragen erreichen Sie unser Team täglich per WhatsApp +39 351 912 7047 und unter concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Übersichtstabelle: Adressen, Metrostationen, Einlassfenster & Kleiderordnung",
+    "s6_p3": "Teilen Sie die kompakte Logistiktabelle oben einfach im Gruppenchat Ihrer Begleitung, damit Straße, nächste Metrostation und empfohlene Ankunftszeit für Philipp's Gala 2027 sofort griffbereit sind. Unser Team steht Ihnen über die offiziellen Kontakte unten jederzeit zur Seite. Prüfen Sie vor dem Aufbruch zum Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), dass alle Begleitpersonen die genaue Hausnummer auf dem Smartphone gespeichert haben, der Akku für den QR-Scan geladen ist und elegantes, aber bequemes Schuhwerk gewählt wurde, um Dinner und Tanzfläche in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) bis in die Morgenstunden entspannt zu genießen.",
+    "faq1_q": "Wie buche ich Galadinner und Bühnenshow im Philipp's (auch Phillip's geschrieben) im The Plein Hotel am zuverlässigsten ohne Probleme am Einlass?",
+    "faq1_a": "Vergleichen Sie Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) und Voya Rooftop Milano (85 m, CityLife) in der Preistabelle des ersten Kapitels und buchen Sie direkt in der Offiziellen Kasse dieser Seite – Sie erhalten sofort Ihren namentlichen QR-Beleg.",
+    "faq2_q": "Müssen Gäste des Galadinners das Haus vor Mitternacht verlassen und sich neu anstellen?",
+    "faq2_a": "Nein. Sowohl in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) als auch in Just Me Milano (Torre Branca, Parco Sempione) und Voya Rooftop Milano (85 m, CityLife) bleiben alle Dinner- und Buffetgäste für den Mitternachtsanstoß und die anschließende Clubnacht bis 05:00 Uhr im beheizten Haus.",
+    "faq3_q": "Werden glutenfreie, vegetarische oder allergiegerechte Menüs am 31. Dezember zubereitet?",
+    "faq3_a": "Ja. Vermerken Sie Allergien oder Ernährungswünsche bis zum 29. Dezember im Bestellkommentar (oder per WhatsApp an +39 351 912 7047), damit die Küche abgestimmte Gänge gleichzeitig an Ihrem Tisch serviert.",
+    "faq4_q": "Kann man am 31. Dezember bar an der Abendkasse zahlen statt vorab online mit Karte zu buchen?",
+    "faq4_a": "Silvesterplätze werden ausschließlich online per Karte bestätigt (Visa, Mastercard, Amex, Apple Pay, Google Pay oder 3 Raten über Klarna / Scalapay bis 2.500 EUR). Der angezeigte Endbetrag enthält bereits Concierge-Service & Transaction Fees (20 %).",
+    "faq5_q": "Reicht am Eingang ein Foto des Reisepasses oder Ausweises auf dem Smartphone?",
+    "faq5_a": "Nein. Italienische Sicherheitsvorschriften verlangen ein gültiges physisches Originaldokument (Reisepass, Personalausweis oder Führerschein), besonders bei Altersgrenzen wie 18-29 Jahren.",
+    "faq6_q": "Wie kommen wir nach 03:00 Uhr von Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) am besten zurück ins Hotel?",
+    "faq6_a": "Nutzen Sie die nahen Metrolinien (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) während der verlängerten ATM-Nachtzeiten, fahren Sie nach 03:30 Uhr ab offiziellen Taxiständen oder reservieren Sie vorab einen NCC-Fahrer.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Club-Eintritt ab 23:30 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Serviertes 5-Gänge-Galadinner mit Live-Bühnenshow (20:30-05:00) · Einlass zum Mitternachtsanstoß ab 23:15 Uhr & Party",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Buchen · 350 EUR"
+        "anchorLabel": "Direkt Buchen · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Gäste)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Serviertes Galadinner & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Club-Eintritt ab 23:30 (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Serviertes Galadinner & VIP-Privé-Tisch",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Serviertes 5-Gänge-Galadinner mit Live-Bühnenshow (19:30-05:30) · Partyeintritt ab 23:30 Uhr inklusive Getränk",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Direkt Buchen · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. Etage auf 85 Metern · 6-Gänge-Meeresmenü · Serviertes Galadinner",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6-Gänge-Meeresfrüchte-Galadinner auf der 20. Etage (85 m) · Kindermenü (0-11 Jahre)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Direkt Buchen · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Serviertes Galadinner inklusive Wein zum Essen und Bühnenshow · Stehbuffet mit Getränk und Mitternachtssekt",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Direkt Buchen · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Serviertes 5-Gänge-Galadinner mit Live-Bühnenshow · Stehbuffet mit Getränk und Mitternachtssekt",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Direkt Buchen · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Welches Paket zu Gruppenprofil und Ankunftszeit Passt (Philipp's Dinner Show)",
     "thT2": [
-      "Gästeprofil & Priorität",
-      "Empfohlene Mailänder Location & Paket",
-      "Listenpreis & Kartensumme (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Serviertes Galadinner)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Buchen · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP-Privé-Tisch (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Club-Eintritt ab 23:30",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Do-Sa · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Geprüfter Vergleich · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menüfolge, Flaschenguthaben & Zeitplan für Philipp's Dinner Show",
-    "h3_s2_1": "Galagänge, Weinbegleitung und Mitternachts-Champagner im Philipp's / Phillip's Milano",
-    "s2_p1": "Ein genauer Blick auf die Inklusivleistungen am 31. Dezember 2026 trennt etablierte Mailänder Spitzenhäuser von improvisierten Sälen. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gäste) (1.000-2.500 EUR Listenpreis (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Club-Eintritt ab 23:30 05:00. Im Philipp's Milano (Phillip's · The Plein Hotel) gelten Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR). Couture Club (Do-Sa): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Beim Online-Checkout wird der Concierge-Service & Transaction Fees (20%) klar angezeigt; Klarna und Scalapay ermöglichen 3 Raten.",
-    "h3_s2_2": "Ablauf vom Dinner-Empfang um 20:00 Uhr bis zum Finale um 05:00 Uhr",
-    "s2_p2": "Das richtige Timing entscheidet über den Komfort für Liebhaber exklusiver Couture Dinner Shows und VIP-Gäste auf der Suche nach Philipp's oder Phillip's Mailand. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Club-Eintritt ab 23:30 (70 -> 84 EUR) & Stage VIP-Privé-Tisch (1.000-10.000 EUR Listenpreis (20%)); Do-Sa Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Dinner-Gäste checken zwischen 19:45 und 20:30 Uhr entspannt an der Garderobe ein, während Party- und VIP-Tischgäste zwischen 23:15 und 23:45 Uhr eintreffen, um um 00:00 Uhr drinnen anzustoßen.",
-    "h3_s2_3": "Wichtige Eckpunkte für Philipp's Dinner Show",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR). Couture Club (Do-Sa): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge-Service & Transaction Fees (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gäste) (1.000-2.500 EUR Listenpreis (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Club-Eintritt ab 23:30 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Club-Eintritt ab 23:30 (70 -> 84 EUR) & Stage VIP-Privé-Tisch (1.000-10.000 EUR Listenpreis (20%)); Do-Sa Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosphäre, Gästestruktur & Ganzjährige Qualität: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Warum ein 52 Wochen Eingespieltes Team an Silvester den Unterschied Macht",
-    "s3_p1": "Häuser mit ganzjährigem Küchen-, Sound- und Servicebetrieb liefern am 31. Dezember 2026 verlässliche Spitzenqualität. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Akustik, Lichtregie, Sommelier-Service und Einlass im Philipp's Milano (Phillip's · The Plein Hotel) folgen höchsten Mailänder Standards.",
-    "h3_s3_2": "Tischzonen, Altersstruktur und Akustischer Komfort für Liebhaber exklusiver Couture Dinner Shows und VIP-Gäste auf der Suche nach Philipp's oder Phillip's Mailand",
-    "s3_p2": "Das passende Publikum ist ebenso entscheidend wie das Menü. 100% Flaschenguthaben für Champagner & Spirituosen + VIP-Hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Durch erhöhte Super-Privé-Logen, Mezzanine-Galerien und Panoramatische bieten Philipp's / Phillip's Milano und Just Me Torre Branca & Voya Rooftop 20F angenehme Tischgespräche beim Essen und volle Club-Energie ab Mitternacht.",
-    "h3_s3_3": "VIP-Tisch- und Flaschenstrategie (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% Flaschenguthaben für Champagner & Spirituosen + VIP-Hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Direktvergleich in Mailand: Philipp's / Phillip's Milano vs. Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Skyline in 85 m Höhe, Couture Dinner Show oder Monumentaler Park-Club",
-    "s4_p1": "Der direkte Vergleich zwischen Philipp's Milano (Phillip's · The Plein Hotel) und Just Me Torre Branca & Voya Rooftop 20F zeigt binnen Minuten, welche Adresse exakt zu Musikgeschmack, Dresscode und Budget Ihrer Gruppe passt. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serviertes Galadinner 300 -> 360 EUR, Club-Eintritt ab 23:30 80 -> 96 EUR, VIP-Privé-Tisch 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Gruppenaufteilung, Paare, Familien und Internationale Gäste",
-    "s4_p2": "Preistransparenz und Raumaufteilung runden die Entscheidung für Philipp's / Phillip's Dinner Show Mailand ab. Voya Rooftop Milano · 20. Etage auf 85 Metern (Viale Achille Papa 30, M5 Portello / CityLife: 6-Gänge-Meeresmenü · Serviertes Galadinner 300 -> 360 EUR, Kinder bis 11 J. 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serviertes Galadinner + unbegrenzter Wein zum Dinner 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Floors Club-Eintritt ab 23:30 40 -> 48 EUR, VIP-Privé-Tisch 350-1.500 EUR). Ein Gruppenverantwortlicher sollte die Kartenbuchung bündeln oder sich per WhatsApp +39 351 912 7047 abstimmen, damit alle gemeinsam platziert werden.",
-    "h3_s4_3": "Schnelle Entscheidungshilfe (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-Privé-Tisch 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-Privé-Tisch 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Offizieller Stand am 17. Dezember 2026: TOM. The Ordinary Market und Radio Rooftop (10. Stock) sind für den 31.12.2026 AUSVERKAUFT (SOLD OUT), Aria Club San Siro ist im Winter geschlossen.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Physischer Original-Reisepass oder Personalausweis am Einlass zwingend erforderlich (Handyfotos werden vom Sicherheitsdienst abgelehnt)."
-    ],
-    "s5_p1": "Die Türpolitik für Philipp's Dinner Show im Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) verlangt Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Dresscode Smart Elegant, dunkles Sakko oder Abendkleid je nach Haus; Laufschuhe, Trainingsanzüge und zerrissene Jeans führen trotz bezahltem QR-Ticket zur Abweisung. Physischer Original-Reisepass oder Personalausweis am Einlass zwingend erforderlich (Handyfotos werden vom Sicherheitsdienst abgelehnt); bewachte Innengarderoben nehmen Wintermäntel direkt nach dem Scan entgegen.",
-    "s5_p2": "Wer das Zeitfenster auf der Bestätigung einhält, erspart Liebhaber exklusiver Couture Dinner Shows und VIP-Gäste auf der Suche nach Philipp's oder Phillip's Mailand den Mitternachtsandrang rund um Parco Sempione, Porta Nuova und CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Ist ein Bereich ausgebucht, informiert unser Super-Partes-Concierge ehrlich und empfiehlt nur wirklich passende freie Tische.",
-    "s6_p1": "Alle Galaplätze, Partytickets und VIP-Tische in diesem Ratgeber zu Philipp's / Phillip's Dinner Show Mailand werden ausschließlich per Online-Kartenzahlung auf nightlifemilan.com oder über den offiziellen WhatsApp-Kartenlink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna und Scalapay) gebucht; der Endbetrag enthält den Concierge-Service & Transaction Fees (20%) transparent vorab (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)).",
-    "s6_p2": "Die Anreise zu Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) und Just Me Torre Branca & Voya Rooftop 20F gelingt bequem über M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Nutzen Sie offizielle Taxis, private NCC-Chauffeure in der Mercedes V-Klasse oder die Nacht-U-Bahnen M1-M5 sowie Nachtbusse NM1-NM4 und meiden Sie ZTL-Kamerazonen. Für Ankünfte über Malpensa MXP, Linate M4 oder Bergamo BGY koordiniert WhatsApp +39 351 912 7047 private Chauffeure.",
-    "faq1_q": "Wie funktionieren Preise und Online-Kartenbuchung (20%) für Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gäste) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Club-Eintritt ab 23:30 70 -> 84 EUR, VIP-Privé-Tisch Stage 1.000-10.000 EUR). Couture Club (Do-Sa): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Alle Galaplätze, Partytickets und VIP-Tische in diesem Ratgeber zu Philipp's / Phillip's Dinner Show Mailand werden ausschließlich per Online-Kartenzahlung auf nightlifemilan.com oder über den offiziellen WhatsApp-Kartenlink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna und Scalapay) gebucht; der Endbetrag enthält den Concierge-Service & Transaction Fees (20%) transparent vorab (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)).",
-    "faq2_q": "Welche geöffneten Mailänder Häuser empfehlen sich am 31. Dezember 2026 für Philipp's Dinner Show?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-Privé-Tisch 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-Privé-Tisch 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Offizieller Stand am 17. Dezember 2026: TOM. The Ordinary Market und Radio Rooftop (10. Stock) sind für den 31.12.2026 AUSVERKAUFT (SOLD OUT), Aria Club San Siro ist im Winter geschlossen.",
-    "faq3_q": "Welcher Dresscode, Ausweis und Anfahrtsweg gilt im Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Physischer Original-Reisepass oder Personalausweis am Einlass zwingend erforderlich (Handyfotos werden vom Sicherheitsdienst abgelehnt). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Maßanzug oder festliches Abendkleid"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Abendgarderobe oder 1920er-Jahre-Eleganz (Der Große Gatsby)"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Dunkler Anzug oder elegante Abendgarderobe"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Gepflegte Abendkleidung (Rot-Schwarz willkommen, 18-29 Jahre)"
+      ]
+    ]
   },
   "pt": {
-    "title": "Dinner Show Philipp's / Phillip's Milão: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show em Milão (Réveillon 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Reserva com cartão (20%) em nightlifemilan.com.",
-    "primaryAnc": "página oficial do Dinner Show e Réveillon 2027 no Philipp's (Phillip's) The Plein Hotel",
-    "h2_s1": "Dinner Show Philipp's / Phillip's Milão: Preços Oficiais, Vagas Reais e Reserva Direta com Cartão",
-    "h3_s1_intro": "Por que fãs de dinner show couture e convidados VIP que buscam Philipp's ou Phillip's Milão garantem Philipp's Milano (Phillip's · The Plein Hotel) antes do esgotamento de dezembro",
-    "lead_pre": "Planejar Dinner Show Philipp's / Phillip's Milão com mesa marcada, valores auditados e entrada sem imprevistos começa na",
-    "lead_post": "onde Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) e Just Me Torre Branca & Voya Rooftop 20F são confirmados exclusivamente com cartão online em nightlifemilan.com ou pelo link oficial de pagamento no WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Qui-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Cada pedido gera QR nominal imediato e alocação acompanhada pelo concierge.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). No Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli), o projeto do salão une o jantar de gala à pista da meia-noite para que fãs de dinner show couture e convidados VIP que buscam Philipp's ou Phillip's Milão celebrem no conforto interno sem sair no frio de inverno. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Status oficial em 17 de dezembro de 2026: TOM. The Ordinary Market e Radio Rooftop 10º andar estão ESGOTADOS (SOLD OUT) para 31/12/2026, e o Aria Club San Siro fecha na temporada de inverno. Quem pesquisa Dinner Show Philipp's / Phillip's Milão compara apenas casas realmente abertas: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Todos os totais online exibem o Serviço de Concierge & Transaction Fees (20%) com total transparência.",
-    "h3_s1_t1": "Tabela Oficial de Preços e Formatos: Philipp's Dinner Show",
-    "thT1Formula": "Formato Confirmado 31/12 e Horários",
+    "title": "Jantar Espetáculo Philipp's Milão 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Fórmula Confirmada e Horários",
+    "logisticsHeaders": [
+      "Local",
+      "Endereço e Estação de Metrô",
+      "Chegada Recomendada",
+      "Traje Exigido"
+    ],
+    "exc": "Jantar Espetáculo Philipp's Milão 2027: Plein Hotel: comparativo real, menus, faixa etária, metrô noturno e reserva com cartão (20%) em nightlifemilan.com.",
+    "primaryAnc": "reserva oficial de Philipp's Gala 2027 em nightlifemilan.com",
+    "h2_s1": "Jantar Espetáculo Philipp's Milão 2027: Plein Hotel: Comparativo Real, Vagas e Tabela Oficial de Preços",
+    "h3_s1_intro": "Como escolher com segurança em jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel sem filas no frio nem surpresas na porta",
+    "lead_pre": "Planejar a noite de 31 de dezembro com foco em jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel exige informações claras sobre cozinha, acústica e público real na",
+    "lead_post": "que reúne em tempo real Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife), além de opções selecionadas como Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Quem pesquisa Philipp's Milano ou escreve Phillip's encontra o mesmo palácio neoclássico em frente aos jardins de Porta Nuova: Palazzo Melzi d’Eril na Via Daniele Manin 21, onde The Plein Hotel une ceia servida em cinco pratos e espetáculo vocal próximo antes de abrir a pista até as cinco da manhã. Todas as reservas são confirmadas exclusivamente por pagamento seguro com cartão em nightlifemilan.com ou link oficial via WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay e parcelamento em 3 vezes sem juros via Klarna ou Scalapay até 2.500 EUR), gerando na hora o comprovante QR nominal.",
+    "deep_p2": "Panorama atualizado em 17 de dezembro de 2026 em Milão: para a virada do ano, TOM. The Ordinary Market e Radio Rooftop já estão totalmente esgotados, enquanto o espaço de verão Aria Club em San Siro permanece fechado durante todo o inverno até a primavera. Quem procura jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel encontra lugares confirmados em ambiente interno aquecido em Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), unindo jantar e festa sob o mesmo teto.",
+    "h3_s1_t1": "Tabela Oficial de Fórmulas e Valores de 31 de Dezembro (Philipp's Gala 2027)",
+    "h3_s1_t2": "Como consultar a tabela e concluir sua reserva no Caixa Oficial abaixo",
+    "deep_p3": "A tabela única acima reúne endereços, horários, tarifas oficiais de cada casa e o valor final no cartão já com Serviço de Concierge e Transaction Fees (20%; 15% apenas no pacote alpino de Aprica). Ao clicar em Reservar Agora na linha desejada, a página desce direto para o Caixa Oficial abaixo já posicionado na casa escolhida, sem formulários repetitivos nem taxas extras na entrada (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Como Funciona a Noite na Prática: Gastronomia, Espetáculo e Festa até as 05:00",
+    "h3_s2_1": "Cozinha própria, restrições alimentares e serviço de vinhos à mesa",
+    "s2_p1": "Ao avaliar jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel, contar com brigada gastronômica fixa faz toda a diferença diante de salões improvisados. Em casas estruturadas como Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione), entradas, massas ou risotos quentes, prato principal e sobremesa artesanal chegam à mesa em ritmo organizado antes das 23:45. Qualquer restrição alimentar — opção vegetariana, celíacos sem glúten, intolerância à lactose ou alergia a frutos do mar — basta ser anotada nas observações até 29 de dezembro para preparo dedicado. Do ponto de vista gastronômico e acústico, os endereços selecionados para Philipp's Gala 2027 como Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione) unem a tradição festiva milanesa — panettone artesanal à mesa, lentilhas da sorte servidas após uma hora da manhã e taças de espumante italiano ou champanhe — a uma sonorização equilibrada que permite conversar com conforto durante o jantar antes da abertura total da pista.",
+    "h3_s2_2": "Das apresentações ao vivo no jantar ao brinde da meia-noite no ambiente aquecido",
+    "s2_p2": "A segunda grande vantagem de reservar em Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ou Voya Rooftop Milano (85 m, CityLife) é permanecer a noite inteira no mesmo espaço climatizado. Quem janta em restaurante comum sem pista acaba às 23:40 na rua fria tentando achar táxi; aqui os músicos e artistas elevam o clima entre os pratos, conduzem a contagem regressiva das 00:00 com taça na mão e entregam a pista ao DJ até as 05:00 sem nova fila de chapelaria. Por ter salão intimista e não um galpão gigante, cada mesa de jantar e cada camarote elevado mantém visão direta do palco sem intervalos frios antes da virada.",
+    "h3_s2_3": "Cinco recomendações práticas para aproveitar ceia e virada sem pressa",
+    "s2_bullets": [
+      "Chegue na janela das 19:45 às 20:30 em Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) para guardar casacos com calma e receber a entrada quente junto com o salão.",
+      "Informe alergias, menu vegetariano ou pedido de mesa conjunta no campo de notas do pagamento ou pelo WhatsApp +39 351 912 7047.",
+      "Com ingresso de brinde às 23:15 ou festa às 23:30 em Just Me Milano (Torre Branca, Parco Sempione) ou Voya Rooftop Milano (85 m, CityLife), chegue ao menos vinte minutos antes da meia-noite.",
+      "Mantenha o código QR nominal aberto no celular acompanhado de passaporte ou documento de identidade físico original.",
+      "Se amigos pagarem em cartões separados mas quiserem sentar juntos na ceia, basta escrever o mesmo nome de grupo nas observações."
+    ],
+    "h2_s3": "Idade Real do Público, Mapa do Salão e Diferença entre Ceia e Camarote VIP",
+    "h3_s3_1": "Quem frequenta cada casa de verdade: faixas etárias e atmosfera",
+    "s3_p1": "Um erro comum no Réveillon é escolher apenas pelo cartaz sem saber a idade real das mesas vizinhas. Nas opções de jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel, o perfil etário (28-48) é preservado na recepção: o Pineta na Via Messina 38 atende exclusivamente jovens de 18 a 29 anos, o Just Me sob a Torre Branca e o Philipp’s em Porta Nuova reúnem público elegante de 28 a 48 anos, o 20.º andar do Voya Rooftop recebe casais, viajantes internacionais e grupos universitários alinhados, enquanto o Carlsberg ØL acolhe muito bem famílias com crianças.",
+    "h3_s3_2": "Como funcionam as mesas VIP após a meia-noite e o crédito de 100% em garrafas",
+    "s3_p2": "Grupos que desejam manter base privativa até o amanhecer em Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) ou Voya Rooftop Milano (85 m, CityLife) escolhem pacote combinado de ceia mais camarote ou mesa VIP a partir das 23:30. Enquanto mesas exclusivas de jantar podem ser reorganizadas perto das 23:45 para abrir a pista central, o camarote VIP segue reservado até as 05:00 e converte 100% do valor mínimo em garrafas de champanhe e destilados da carta oficial com garçom dedicado e entrada prioritária.",
+    "h3_s3_3": "Como escolher a posição ideal da mesa na planta",
+    "s3_bullets": [
+      "Mesa de ceia de gala servida: excelente para casais e pequenos grupos focados na alta gastronomia das 20:00 às 23:45 antes de circular pela pista.",
+      "Pacote combinado ceia + camarote a noite toda: preserva seu espaço sentado desde a primeira entrada até as cinco da manhã.",
+      "Camarote de pista ou mezanino panorâmico: equilíbrio ideal entre energia musical, sofás privativos e serviço de garrafas.",
+      "Super Privé de palco ou cabine do DJ: vista privilegiada, isolamento do fluxo geral e máxima prioridade de atendimento.",
+      "Lugar individual Single Pass em mesa compartilhada: ideal para quem viaja só, em dupla ou trio e quer dividir mesa com pessoas da mesma faixa etária."
+    ],
+    "h2_s4": "Qual Casa Escolher para o Seu Grupo e Outras Datas Festivas em Milão",
+    "h3_s4_1": "Casais, turmas mistas de amigos, viajantes individuais ou famílias",
+    "s4_p1": "Cada perfil aproveita jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel de maneira própria. Um casal que valoriza boa conversa durante o jantar prefere a vista panorâmica ou os salões clássicos de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); já uma turma de oito a doze amigos com gostos musicais variados aproveita melhor espaços amplos ou pista dupla como Voya Rooftop Milano (85 m, CityLife) ou Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Viajantes solo e duplas evitam custear um camarote inteiro reservando lugares individuais por idade.",
+    "h3_s4_2": "Além de 31 de dezembro: Natal em 25 de dezembro, 13 de janeiro e noites de inverno",
+    "s4_p2": "Quem passa vários dias em Milão durante as festas encontra programação confirmada durante toda a temporada: na quinta-feira 25 de dezembro de 2026 o 20.º andar do Voya Rooftop serve seu menu oficial de Natal a 85 metros sobre CityLife, o Just Me funciona sete noites por semana sob a Torre Branca desde o aperitivo, e na quarta-feira 13 de janeiro de 2027 acontece o Ano-Novo Ortodoxo oficial (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Resumo prático para decidir em dois minutos",
+    "s4_bullets": [
+      "Quer vista 360 graus no 20.º andar a 85 metros e menu do mar em seis tempos: escolha Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Busca espetáculo artístico ao vivo durante a ceia seguido de grande pista até o amanhecer: compare Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) e Just Me Milano (Torre Branca, Parco Sempione).",
+      "Todo o grupo tem entre 18 e 29 anos e quer vinho liberado no jantar mais duas pistas: reserve o Pineta na Via Messina 38.",
+      "Viaja com crianças menores de 12 anos e quer jantar sentado tranquilo no centro: prefira Carlsberg ØL em Porta Nuova ou o menu infantil do Voya.",
+      "Ainda em dúvida entre duas salas: chame no WhatsApp +39 351 912 7047 informando idade média e número de pessoas."
+    ],
+    "h2_s5": "Traje Masculino e Feminino, Documento Físico Original e Locais Esgotados",
+    "h3_s5_1": "O que vestir (e o que evitar) para passar pela recepção com tranquilidade",
+    "s5_p1": "Na noite de Ano-Novo a apresentação visual na entrada de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife) garante a harmonia do salão para todos. Para homens, terno escuro ou blazer bem cortado com camisa e sapato social limpo é a escolha certa; agasalhos esportivos, moletons com capuz, bonés, bolsas esportivas transversais e tênis de corrida são barrados. Para mulheres, vestidos de festa, conjuntos de veludo ou seda e salto confortável ou bota elegante funcionam perfeitamente, com chapelaria interna guardada.",
+    "h3_s5_2": "Passaporte ou identidade física obrigatória na entrada",
+    "s5_p2": "Pelas normas italianas de segurança em casas de espetáculo, a equipe da porta precisa conferir um documento físico original válido (passaporte, carteira de identidade ou habilitação). Fotos do documento na tela do celular não têm validade legal nos controles de acesso, sobretudo em casas com faixa etária estrita como 18-29 anos (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Leve sempre seu passaporte ou documento físico original — nunca dependa apenas de foto no celular.",
+      "Aproxime-se da fila de reservas junto com seu grupo com o código QR aberto em brilho máximo.",
+      "Mantenha consumo moderado antes de chegar: por lei a gerência deve recusar entrada a pessoas visivelmente alcoolizadas.",
+      "Deixe casacos pesados na chapelaria interna logo na chegada para jantar e dançar com conforto térmico."
+    ],
+    "h3_s5_3": "Transparência sobre casas já esgotadas ou fechadas no inverno",
+    "s5_p3": "Para evitar perda de tempo com anúncios desatualizados ou revendas informais, informamos que TOM. The Ordinary Market e Radio Rooftop já estão com lotação esgotada para 31 de dezembro de 2026, enquanto a arena de verão Aria Club em San Siro permanece fechada durante todo o inverno. Reservar diretamente pelas vagas ativas do Caixa Oficial deste guia assegura entrada garantida (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Metrô Noturno, Táxis, Motorista Particular e Passo a Passo da Reserva",
+    "h3_s6_1": "Como funciona a confirmação imediata com cartão e o que compõe o total",
+    "s6_p1": "Em nightlifemilan.com não trabalhamos com sinal em dinheiro na rua nem listas de papel sem garantia: sua vaga para jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) é confirmada na hora online via cartão de crédito ou débito, Apple Pay, Google Pay ou em 3 parcelas sem juros pelo Klarna e Scalapay (até 2.500 EUR). O valor total exibido antes da confirmação já inclui o preço oficial da casa e o Serviço de Concierge e Transaction Fees (20%; 15% apenas no pacote alpino de Aprica), sem cobranças extras na chegada.",
+    "s6_steps": [
+      "Escolha a casa (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ou uma alternativa comparada) e a fórmula desejada no Caixa Oficial desta página.",
+      "Defina a quantidade exata de pessoas e registre nas observações eventuais alergias ou o nome comum da sua turma.",
+      "Finalize o pagamento protegido por cartão ou em 3 vezes Klarna / Scalapay na sua moeda.",
+      "Receba imediatamente por e-mail seu comprovante QR nominal com suporte direto pelo WhatsApp (+39 351 912 7047)."
+    ],
+    "h3_s6_2": "Deslocamento em Milão na noite da virada: metrô ATM, pontos de táxi e vans NCC",
+    "s6_p2": "Entre 23:00 e 03:30 a procura por táxis em Milão atinge o pico; por isso escolher endereços atendidos pelas estações de metrô (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) facilita enormemente a logística. A rede urbana ATM amplia a operação noturna nas linhas M1, M2, M3, M4 (ligação direta do aeroporto de Linate a San Babila) e M5 (atendendo CityLife Portello, Cenisio, Monumentale, Domodossola e Garibaldi), apoiada por ônibus noturnos até a manhã de 1.º de janeiro (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Estações de metrô mais próximas das casas deste guia: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, a poucos minutos de caminhada.",
+      "Se contratar motorista particular ou van NCC para voltar entre 03:30 e 05:00, combine horário e esquina exata ainda à tarde.",
+      "Quem vai de carro próprio encontra estacionamentos subterrâneos 24 horas em Porta Nuova, Cadorna/Sempione e CityLife Portello.",
+      "Para ajustes de nomes ou dúvidas de roteiro atendemos todos os dias no WhatsApp +39 351 912 7047 e em concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Quadro Prático: Endereços, Estações de Metrô, Horários de Chegada e Traje",
+    "s6_p3": "Envie o quadro logístico acima no grupo dos seus amigos para que todos tenham endereço exato, estação de metrô e horário recomendado de chegada para Philipp's Gala 2027. Nossa equipe segue à disposição nos contatos oficiais abaixo. Antes de sair do hotel rumo a Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova), confira se todos os integrantes do grupo salvaram o número exato da rua no celular, estão com bateria carregada para apresentar o código QR na recepção e escolheram calçados elegantes e confortáveis para aproveitar jantar e pista em Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "Qual é a maneira mais segura de reservar jantar espetáculo do Philipp's (também buscado como Phillip's) no The Plein Hotel sem imprevistos na entrada?",
+    "faq1_a": "Compare Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife) na tabela oficial do primeiro capítulo e finalize sua reserva diretamente no Caixa Oficial desta página para receber na hora seu código QR nominal.",
+    "faq2_q": "Quem reserva a ceia de gala precisa sair da casa antes do brinde da meia-noite?",
+    "faq2_a": "Não. Tanto em Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) quanto em Just Me Milano (Torre Branca, Parco Sempione) e Voya Rooftop Milano (85 m, CityLife), os convidados da ceia servida e do buffet permanecem dentro do espaço aquecido para a virada das 00:00 e toda a festa até as 05:00.",
+    "faq3_q": "A cozinha atende menu sem glúten, vegetariano ou alergias alimentares em 31 de dezembro?",
+    "faq3_a": "Sim. Basta informar alergias ou restrições nas observações do pedido (ou pelo WhatsApp +39 351 912 7047) até 29 de dezembro para que a brigada sirva pratos adaptados na mesma mesa.",
+    "faq4_q": "É possível pagar em dinheiro na porta em 31 de dezembro em vez de reservar com cartão online?",
+    "faq4_a": "No Réveillon as vagas são confirmadas exclusivamente online por cartão (Visa, Mastercard, Amex, Apple Pay, Google Pay ou 3x Klarna / Scalapay até 2.500 EUR). O valor exibido já inclui Serviço de Concierge e Transaction Fees (20%).",
+    "faq5_q": "Uma foto do passaporte na tela do celular é aceita pela segurança na porta?",
+    "faq5_a": "Não. A legislação italiana exige apresentação de documento físico original válido (passaporte, identidade ou habilitação), principalmente em casas com controle estrito de idade.",
+    "faq6_q": "Qual a melhor forma de voltar para o hotel de madrugada saindo de Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Use as estações de metrô próximas (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) durante o horário estendido da ATM, aguarde após as 03:30 quando os pontos oficiais de táxi fluem melhor ou agende previamente um motorista NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Entrada Festa Club 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Ceia de gala servida em 5 pratos com espetáculo ao vivo (20:30-05:00) · Entrada para o brinde às 23:15 e festa",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reservar Online · 350 EUR"
+        "anchorLabel": "Reservar Agora · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Pessoas)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Ceia de Gala Servida & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Entrada Festa Club (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Ceia de Gala Servida & Mesa VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Ceia de gala servida em 5 pratos com espetáculo ao vivo (19:30-05:30) · Entrada para a festa a partir das 23:30 com bebida",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Reservar Agora · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20º andar a 85 metros · Frutos do mar 6 tempos · Ceia de Gala Servida",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Ceia panorâmica do mar em 6 pratos no 20.º andar (85 m) · Menu infantil (0-11 anos)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Reservar Agora · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Ceia servida com vinho liberado durante o jantar e espetáculo · Buffet imperial com bebida e brinde da meia-noite",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Reservar Agora · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Ceia de gala servida em 5 pratos com espetáculo ao vivo · Buffet imperial com bebida e brinde da meia-noite",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Reservar Agora · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Como Escolher pelo Perfil do Grupo e Horário (Philipp's Dinner Show)",
     "thT2": [
-      "Perfil do Grupo e Prioridade",
-      "Casa Recomendada em Milão e Formato",
-      "Tabela e Total no Cartão (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Ceia de Gala Servida)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Reservar Online · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage Mesa VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Entrada Festa Club",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Qui-Sáb · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Comparativo Verificado · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Cardápios, Crédito em Garrafas e Programação: Philipp's Dinner Show",
-    "h3_s2_1": "Pratos da Ceia, Vinhos Inclusos e Brinde da Meia-Noite no Philipp's / Phillip's Milano",
-    "s2_p1": "Conferir tudo o que cada ingresso inclui em 31 de dezembro de 2026 diferencia os clubes referência de salões improvisados. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Pessoas) (1.000-2.500 EUR preço de tabela (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrada Festa Club 05:00. No Philipp's Milano (Phillip's · The Plein Hotel), Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Qui-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). O checkout online mostra o Serviço de Concierge & Transaction Fees (20%) antes da confirmação e aceita parcelamento em 3x via Klarna ou Scalapay.",
-    "h3_s2_2": "Ritmo da Noite das 20:00 até as 05:00 da Manhã",
-    "s2_p2": "O horário de chegada define a tranquilidade de fãs de dinner show couture e convidados VIP que buscam Philipp's ou Phillip's Milão. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrada Festa Club (70 -> 84 EUR) & Stage Mesa VIP Privé (1.000-10.000 EUR preço de tabela (20%)); Qui-Sáb Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Convidados da ceia entram entre 19:45 e 20:30 com chapelaria rápida, enquanto ingressos de festa e mesas VIP chegam entre 23:15 e 23:45 para brindar já dentro da casa.",
-    "h3_s2_3": "Pontos Operacionais Essenciais (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Qui-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Serviço de Concierge & Transaction Fees (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Pessoas) (1.000-2.500 EUR preço de tabela (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Entrada Festa Club 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Entrada Festa Club (70 -> 84 EUR) & Stage Mesa VIP Privé (1.000-10.000 EUR preço de tabela (20%)); Qui-Sáb Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosfera, Curadoria de Público e Excelência o Ano Todo: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Por Que uma Equipe Ativa 52 Semanas por Ano Garante um Réveillon Perfeito",
-    "s3_p1": "Casas que operam cozinha, som e serviço de garrafas todas as semanas entregam padrão superior em 31 de dezembro de 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Acústica, iluminação e hospitalidade no Philipp's Milano (Phillip's · The Plein Hotel) seguem o alto nível milanês.",
-    "h3_s3_2": "Mapa de Mesas, Faixa Etária e Conforto Acústico para fãs de dinner show couture e convidados VIP que buscam Philipp's ou Phillip's Milão",
-    "s3_p2": "A sintonia do público vale tanto quanto a gastronomia. 100% crédito em garrafas de Champagne e destilados + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Com camarotes Super Privé, mezaninos e mesas panorâmicas, Philipp's / Phillip's Milano e Just Me Torre Branca & Voya Rooftop 20F garantem boa conversa no jantar e pista vibrante após a meia-noite.",
-    "h3_s3_3": "Dicas de Camarotes VIP e Garrafas (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% crédito em garrafas de Champagne e destilados + Hostess VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Comparativo Direto em Milão: Philipp's / Phillip's Milano vs Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Skyline no 20º Andar, Couture Dinner Show ou Clube Icônico",
-    "s4_p1": "Comparar lado a lado Philipp's Milano (Phillip's · The Plein Hotel) e Just Me Torre Branca & Voya Rooftop 20F ajuda cada grupo a escolher rapidamente o estilo musical, traje e investimento ideais. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Ceia de Gala Servida 300 -> 360 EUR, Entrada Festa Club 80 -> 96 EUR, Mesa VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Grupos, Casais, Famílias e Viajantes Internacionais",
-    "s4_p2": "Transparência de valores e layout de salão completam a decisão sobre Dinner Show Philipp's / Phillip's Milão. Voya Rooftop Milano · 20º andar a 85 metros (Viale Achille Papa 30, M5 Portello / CityLife: Frutos do mar 6 tempos · Ceia de Gala Servida 300 -> 360 EUR, crianças até 11 anos 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Ceia de Gala Servida + vinho ilimitado durante o jantar 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Pistas Entrada Festa Club 40 -> 48 EUR, Mesa VIP Privé 350-1.500 EUR). Indicamos um líder de mesa para unificar a compra no cartão ou alinhar pelo WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Critérios Rápidos de Escolha (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Status oficial em 17 de dezembro de 2026: TOM. The Ordinary Market e Radio Rooftop 10º andar estão ESGOTADOS (SOLD OUT) para 31/12/2026, e o Aria Club San Siro fecha na temporada de inverno.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Passaporte ou documento de identidade físico original obrigatório na porta (fotos no telemóvel ou celular não são aceitas)."
-    ],
-    "s5_p1": "A seleção na porta para Philipp's Dinner Show no Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) exige Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Traje Smart Elegant, blazer escuro ou vestido de festa conforme a casa; ténis esportivos, abrigo e jeans rasgados barram a entrada mesmo com QR pago. Passaporte ou documento de identidade físico original obrigatório na porta (fotos no telemóvel ou celular não são aceitas), com chapelaria interna logo na entrada.",
-    "s5_p2": "Respeitar a janela de chegada do voucher poupa fãs de dinner show couture e convidados VIP que buscam Philipp's ou Phillip's Milão do pico da meia-noite em Parco Sempione, Porta Nuova e CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Se um setor esgotar, nosso concierge Super Partes avisa com franqueza e indica apenas mesas abertas compatíveis.",
-    "s6_p1": "Cada ceia, ingresso pós-ceia e mesa VIP deste guia sobre Dinner Show Philipp's / Phillip's Milão é reservado exclusivamente com cartão online em nightlifemilan.com ou pelo link oficial de pagamento no WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay), exibindo o Serviço de Concierge & Transaction Fees (20%) antes da cobrança (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) com comprovante imediato.",
-    "s6_p2": "Chegar ao Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) e Just Me Torre Branca & Voya Rooftop 20F é prático seguindo M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Desloque-se com táxis brancos licenciados, motorista privado NCC Mercedes Classe V ou metrô noturno ATM M1-M5 e linhas NM1-NM4, evitando câmeras ZTL. Para desembarques em Malpensa MXP, Linate M4 ou Bérgamo BGY, agende motorista privado no WhatsApp +39 351 912 7047.",
-    "faq1_q": "Como funcionam os preços e a reserva online com cartão (20%) para Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Pessoas) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Entrada Festa Club 70 -> 84 EUR, Mesa VIP Privé Stage 1.000-10.000 EUR). Couture Club (Qui-Sáb): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Cada ceia, ingresso pós-ceia e mesa VIP deste guia sobre Dinner Show Philipp's / Phillip's Milão é reservado exclusivamente com cartão online em nightlifemilan.com ou pelo link oficial de pagamento no WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna e Scalapay), exibindo o Serviço de Concierge & Transaction Fees (20%) antes da cobrança (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) com comprovante imediato.",
-    "faq2_q": "Quais casas abertas em Milão se destacam para Philipp's Dinner Show em 31 de dezembro de 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Mesa VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Mesa VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Status oficial em 17 de dezembro de 2026: TOM. The Ordinary Market e Radio Rooftop 10º andar estão ESGOTADOS (SOLD OUT) para 31/12/2026, e o Aria Club San Siro fecha na temporada de inverno.",
-    "faq3_q": "Qual traje, documento e acesso de metrô ou motorista valem no Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Passaporte ou documento de identidade físico original obrigatório na porta (fotos no telemóvel ou celular não são aceitas). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Alfaiataria escura ou vestido de alta-costura"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Traje de gala ou elegância anos vinte Grande Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Terno escuro ou traje de noite elegante"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Traje noturno elegante (detalhes em vermelho e preto, 18-29 anos)"
+      ]
+    ]
   },
   "nl": {
-    "title": "Philipp's / Phillip's Dinner Show Milaan: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show in Milaan (Oud & Nieuw 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Directe kaartboeking (20%) op nightlifemilan.com.",
-    "primaryAnc": "officiële pagina voor Philipp's (Phillip's) Dinner Show & Oud en Nieuw in The Plein Hotel",
-    "h2_s1": "Philipp's / Phillip's Dinner Show Milaan: Officiële Prijzen, Actuele Beschikbaarheid & Directe Kaartboeking",
-    "h3_s1_intro": "Waarom liefhebbers van couture dinershows en VIP-gasten die Philipp's of Phillip's Milaan zoeken Philipp's Milano (Phillip's · The Plein Hotel) vastleggen vóór de laatste decemberpiek",
-    "lead_pre": "Het plannen van Philipp's / Phillip's Dinner Show Milaan met vaste tafelindeling, gecontroleerde tarieven en vlotte toegang begint op de",
-    "lead_post": "waar Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) en Just Me Torre Branca & Voya Rooftop 20F worden bevestigd uitsluitend via online kaartbetaling op nightlifemilan.com of via de officiële WhatsApp-betaallink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna en Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR). Couture Club (Do-Za): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Elke boeking levert direct een persoonlijke QR-pas en tafeltoewijzing via onze conciërge.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR). Bij Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) verbindt het interieur een ontspannen galadiner naadloos met de dansvloer rond middernacht, zodat liefhebbers van couture dinershows en VIP-gasten die Philipp's of Phillip's Milaan zoeken warm binnen blijven tussen het dessert en de countdown om 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Officiële status op 17 december 2026: TOM. The Ordinary Market en Radio Rooftop 10e verdieping zijn UITVERKOCHT (SOLD OUT) voor 31/12/2026; Aria Club San Siro is in de winter gesloten. Wie Philipp's / Phillip's Dinner Show Milaan vergelijkt, kiest uitsluitend uit echt geopende locaties: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé-tafel 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé-tafel 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Alle online totaalprijzen tonen vooraf transparant de Concierge Service & Transaction Fees (20%).",
-    "h3_s1_t1": "Officieel Overzicht van Prijzen en Formules: Philipp's Dinner Show",
-    "thT1Formula": "Bevestigde 31/12 Formule & Tijden",
+    "title": "Philipp's Galadiner & Show Milaan 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Bevestigde Formule & Tijden",
+    "logisticsHeaders": [
+      "Locatie",
+      "Adres & Metrohalte",
+      "Aanbevolen Aankomst",
+      "Kledingvoorschrift"
+    ],
+    "exc": "Philipp's Galadiner & Show Milaan 2027: Plein Hotel: eerlijke vergelijking, menu’s, leeftijden, nachtmetro & directe kaartboeking (20%) op nightlifemilan.com.",
+    "primaryAnc": "officiële reservering Philipp's Gala 2027 op nightlifemilan.com",
+    "h2_s1": "Philipp's Galadiner & Show Milaan 2027: Plein Hotel: Eerlijke Vergelijking, Beschikbaarheid & Officiële Prijstabel",
+    "h3_s1_intro": "Hoe je de juiste keuze maakt voor galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel zonder wachtrij in de winterkou",
+    "lead_pre": "Wie 31 december plant rond galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel heeft concrete feiten nodig over keuken, akoestiek en publiek via de",
+    "lead_post": "waar Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) en Voya Rooftop Milano (85 m, CityLife) rechtstreeks samenkomen naast geselecteerde alternatieven zoals Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Wie zoekt op Philipp's Milano of Phillip's komt uit bij hetzelfde neoclassicistische paleis aan de tuinen van Porta Nuova: Palazzo Melzi d’Eril aan de Via Daniele Manin 21, waar The Plein Hotel een uitgeserveerd vijfgangendiner combineert met zang en dans op korte afstand voordat de zaal tot vijf uur ’s ochtends verandert in een club. Elke plek wordt uitsluitend bevestigd via beveiligde kaartbetaling op nightlifemilan.com of een officiële WhatsApp-betaallink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay en betaling in 3 rentevrije delen via Klarna of Scalapay tot 2.500 EUR), met directe verzending van je persoonlijke QR-bewijs.",
+    "deep_p2": "Actuele stand in Milaan op 17 december 2026: voor oudejaarsavond zijn zowel TOM. The Ordinary Market als Radio Rooftop volledig uitverkocht, terwijl zomerlocatie Aria Club bij San Siro het hele winterseizoen tot het voorjaar gesloten blijft. Voor galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel zijn er daarentegen gecontroleerde binnenplaatsen beschikbaar in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), waar diner en middernachtfeest naadloos onder één verwarmd dak plaatsvinden.",
+    "h3_s1_t1": "Officiële Formule- & Prijstabel voor 31 December (Philipp's Gala 2027)",
+    "h3_s1_t2": "Zo lees je de tabel en boek je direct in de Officiële Kassa hieronder",
+    "deep_p3": "De enige vergelijkingstabel hierboven bundelt adressen, tijden, officiële locatieprijzen en het eindbedrag per kaart inclusief Conciërgeservice & Transaction Fees (20%; 15% alleen op het vijfdaagse Alpenpakket in Aprica). Klik op Direct Boeken in de gewenste rij om meteen naar de Officiële Kassa hieronder te gaan, al ingesteld op jouw locatie zonder offerteformulieren of verborgen toeslagen aan de deur (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Verloop van de Avond: Keuken, Liveoptredens & Opbouw tot 05:00 Uur",
+    "h3_s2_1": "Vaste keukenbrigade, dieetwensen en wijnservice aan tafel",
+    "s2_p1": "Bij het kiezen van galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel maakt een vaste eigen keuken het verschil ten opzichte van tijdelijk afgehuurde zalen. Gevestigde adressen zoals Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) en Just Me Milano (Torre Branca, Parco Sempione) serveren voorgerechten, warme Italiaanse eerste gangen, hoofdgerecht en ambachtelijk dessert in een rustig restauranttempo vóór 23:45 uur. Dieetwensen — vegetarisch, glutenvrij bij coeliakie, lactosevrij of schaaldierenallergie — geef je uiterlijk 29 december door in het opmerkingenveld zodat de maître jouw couverts vooraf inplant. Op culinair en akoestisch vlak combineren de voor Philipp's Gala 2027 geselecteerde huizen zoals Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) en Just Me Milano (Torre Branca, Parco Sempione) echte Milanese feesttradities — ambachtelijke panettone aan tafel, warme gelukslinzen na één uur ’s nachts en Franciacorta of champagne — met een uitgebalanceerd geluidsniveau tijdens het diner voordat de geluidsinstallatie om middernacht overschakelt op volledig clubvolume.",
+    "h3_s2_2": "Van live-entertainment tijdens het eten naar het middernachtglas binnen in de warmte",
+    "s2_p2": "Het tweede grote voordeel van Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) of Voya Rooftop Milano (85 m, CityLife) is dat je het verwarmde pand de hele nacht niet hoeft te verlaten. Wie een los restaurant zonder dansvloer boekt, staat om 23:40 uur in de mist zonder vrije taxi; hier bouwt het liveprogramma spanning op tussen de gangen, telt iedereen binnen af naar 00:00 uur met een glas in de hand en neemt de dj het over tot 05:00 uur zonder tweede garderobewachtrij. Dankzij de intieme indeling van Philipp's heeft elke dinertafel en elke verhoogde loge vrij zicht op het podium zonder dode momenten voor middernacht.",
+    "h3_s2_3": "Vijf praktische tips voor een ontspannen diner en jaarwisseling",
+    "s2_bullets": [
+      "Kom voor het galadiner tussen 19:45 en 20:30 uur aan bij Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) zodat jassen afgeven vlot verloopt en het eerste gerecht warm op tafel komt.",
+      "Vermeld allergieën, vegetarische menu’s of groepsnamen direct bij de kaartbetaling of via WhatsApp op +39 351 912 7047.",
+      "Met een 23:15 middernachttoost of 23:30 feestticket bij Just Me Milano (Torre Branca, Parco Sempione) of Voya Rooftop Milano (85 m, CityLife) kom je minstens twintig minuten vóór middernacht binnen.",
+      "Houd je persoonlijke QR-code op je telefoon gereed samen met een fysiek origineel paspoort of identiteitsbewijs.",
+      "Betalen vrienden apart met eigen kaarten maar willen jullie aan dezelfde dinertafel zitten, noteer dan één gezamenlijke groepsnaam."
+    ],
+    "h2_s3": "Werkelijke Leeftijd in de Zaal, Plattegrond & Diner versus VIP-Loge",
+    "h3_s3_1": "Welk publiek elke locatie echt trekt: leeftijdsgroepen en sfeer",
+    "s3_p1": "Een veelgemaakte fout met Oud en Nieuw is boeken op basis van een poster zonder te weten wie er naast je zit. Binnen galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel wordt het leeftijdsprofiel (28-48) aan de deur zorgvuldig bewaakt: Pineta aan de Via Messina 38 hanteert een strikte grens van 18 tot 29 jaar voor een energieke jonge sfeer, Just Me onder de Torre Branca en Philipp’s bij Porta Nuova trekken een verzorgd publiek van 28 tot 48 jaar, de 20e verdieping van Voya Rooftop verwelkomt stellen, internationale reizigers en studentengroepen, terwijl Carlsberg ØL uitstekend past bij gezinnen met kinderen.",
+    "h3_s3_2": "Hoe VIP-privétafels na middernacht en 100% flessentegoed werken",
+    "s3_p2": "Wie tot in de vroege ochtend een eigen zitplek wil houden in Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) of Voya Rooftop Milano (85 m, CityLife) kiest een combinatiepakket diner plus loge of een eigen VIP-tafel vanaf 23:30 uur. Terwijl losse dinertafels rond 23:45 uur deels plaatsmaken voor de centrale dansvloer, blijft een gereserveerde VIP-loge tot 05:00 uur van jullie en wordt 100% van het minimumbedrag omgezet in flessen champagne en sterke drank van de officiële kaart inclusief eigen bediening en snelle entree.",
+    "h3_s3_3": "De juiste tafelzone op de plattegrond kiezen",
+    "s3_bullets": [
+      "Uitgeserveerde galadinertafel: ideaal voor stellen en kleine groepen die tussen 20:00 en 23:45 uur culinair willen genieten en daarna vrij dansen.",
+      "Combinatie diner + VIP-loge de hele nacht: behoudt jullie eigen zithoek vanaf het voorgerecht tot vijf uur ’s ochtends.",
+      "Dansvloer-privé of panoramisch balkon: mooie balans tussen muziekbeleving, eigen banken en flessenservice.",
+      "Super Privé bij podium of dj-booth: verhoogd uitzicht, maximale rust rond je tafel en hoogste serviceprioriteit.",
+      "Individuele plek via Single Pass aan een gedeelde tafel: bedoeld voor soloreizigers, duo’s of trio’s die willen aansluiten bij leeftijdsgenoten."
+    ],
+    "h2_s4": "Welke Zaal Past bij Jouw Gezelschap & Andere Feestdagen in Milaan",
+    "h3_s4_1": "Stellen, gemengde vriendengroepen, soloreizigers of gezinnen",
+    "s4_p1": "Elk gezelschap beleeft galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel met andere prioriteiten. Een stel dat tijdens het eten rustig wil praten kiest graag het skyline-uitzicht of het historische paleis van Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); een vriendengroep van acht tot twaalf personen met uiteenlopende muzieksmaak voelt zich thuis in ruime locaties of twee aparte zalen zoals Voya Rooftop Milano (85 m, CityLife) of Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Soloreizigers en duo’s vermijden de prijs van een hele tienpersoonsloge via individuele plekken op leeftijd.",
+    "h3_s4_2": "Meer dan 31 december: Kerst op 25 december, Orthodox Nieuwjaar op 13 januari & winteravonden",
+    "s4_p2": "Wie meerdere dagen rond de jaarwisseling in Milaan verblijft kan oudejaarsavond combineren met vaste topdata: op donderdag 25 december 2026 serveert Voya Rooftop op de 20e verdieping het officiële kerstmenu op 85 meter boven CityLife, Just Me opent zeven avonden per week onder de Torre Branca vanaf aperitivo tot laat, en op woensdag 13 januari 2027 vindt daar het officiële Orthodox Nieuwjaar plaats (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Keuzehulp om in twee minuten te beslissen",
+    "s4_bullets": [
+      "360-graden uitzicht op de 20e verdieping op 85 meter hoogte en 6-gangenvisdiner: kies Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Live-entertainment tijdens het eten gevolgd door een topclub tot zonsopgang: vergelijk Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) en Just Me Milano (Torre Branca, Parco Sempione).",
+      "Iedereen in de groep is tussen 18 en 29 jaar en jullie willen onbeperkt tafelwijn plus twee zalen: boek Pineta aan de Via Messina 38.",
+      "Met kinderen onder 12 jaar ontspannen aan tafel dineren in het centrum: kies Carlsberg ØL bij Porta Nuova of het kindermenu van Voya.",
+      "Twijfel je nog tussen twee zalen: stuur een WhatsApp naar +39 351 912 7047 met groepsgrootte en gemiddelde leeftijd."
+    ],
+    "h2_s5": "Kledingvoorschrift Dames & Heren, Origineel ID-Bewijs & Uitverkochte Clubs",
+    "h3_s5_1": "Wat je draagt (en vermijdt) voor een vlotte entree op oudejaarsavond",
+    "s5_p1": "Op 31 december bewaakt verzorgde avondkleding bij Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) en Voya Rooftop Milano (85 m, CityLife) de sfeer voor iedereen binnen. Voor heren is een donker pak of colbert met overhemd en nette schoenen de veilige norm; trainingspakken, hoodies, petten, sporttasjes en sportschoenen worden geweigerd. Voor dames passen avondjurken, fluwelen of zijden broekpakken en comfortabele hakken of nette enkellaarsjes uitstekend, met bewaakte binnengarderobe voor winterjassen.",
+    "h3_s5_2": "Fysiek origineel identiteitsbewijs verplicht bij de beveiliging",
+    "s5_p2": "Volgens de Italiaanse veiligheidsregels voor uitgaansgelegenheden moet de beveiliging aan de deur een geldig fysiek origineel document controleren (paspoort, identiteitskaart of rijbewijs). Foto’s op je telefoonscherm zijn wettelijk niet geldig, zeker niet bij locaties met een strikte leeftijdsgrens zoals 18-29 jaar (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Neem altijd je fysieke originele paspoort, ID-kaart of rijbewijs mee — geen foto op je smartphone.",
+      "Loop samen met je tafelgezelschap naar de reserveringsrij met je QR-code op maximale schermhelderheid.",
+      "Drink vooraf met mate: volgens Italiaanse wetgeving moet de leiding zichtbaar dronken bezoekers de toegang weigeren.",
+      "Gebruik direct na binnenkomst de bewaakte binnengarderobe zodat je comfortabel dineert en danst."
+    ],
+    "h3_s5_3": "Eerlijke status van reeds uitverkochte of ’s winters gesloten clubs",
+    "s5_p3": "Om te voorkomen dat je tijd verliest aan achterhaalde berichten of onbetrouwbare doorverkoop: zowel TOM. The Ordinary Market als Radio Rooftop zijn officieel uitverkocht voor 31 december 2026, en zomertuin Aria Club bij San Siro is de hele winter gesloten. Boeken uit het actuele aanbod in de Officiële Kassa van deze gids geeft gegarandeerde toegang (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Nachtmetro, Taxi’s, Privéchauffeur & Directe Kaartboeking Stap voor Stap",
+    "h3_s6_1": "Hoe directe online kaartbetaling werkt en wat het totaalbedrag dekt",
+    "s6_p1": "Op nightlifemilan.com werken wij nooit met contante aanbetalingen op straat of onzekere papieren gastenlijsten: uw plaats voor galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) wordt direct online vastgelegd met creditcard, betaalpas, Apple Pay, Google Pay of in 3 rentevrije termijnen via Klarna en Scalapay (tot 2.500 EUR). Het getoonde totaalbedrag vóór betaling omvat transparant de officiële locatieprijs plus Concierge-service en Transaction Fees (20%; 15% uitsluitend bij het vijfdaagse Alpenpakket in Aprica), zonder toeslagen aan de deur.",
+    "s6_steps": [
+      "Kies je locatie (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) of een vergeleken alternatief) en het gewenste pakket in de Officiële Kassa op deze pagina.",
+      "Vul het exacte aantal gasten in en vermeld eventuele dieetwensen of jullie gezamenlijke groepsnaam.",
+      "Rond de beveiligde kaartbetaling (of 3x Klarna / Scalapay) af in je eigen valuta.",
+      "Ontvang direct per e-mail je persoonlijke QR-bevestiging met WhatsApp-ondersteuning (+39 351 912 7047) tot aan de deur."
+    ],
+    "h3_s6_2": "Vervoer in Milaan tijdens Oud en Nieuw: ATM-nachtmetro, taxistandplaatsen & NCC-busjes",
+    "s6_p2": "Tussen 23:00 en 03:30 uur is de vraag naar straattaxi’s in Milaan erg hoog; locaties bij metrostations (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) bieden daarom een groot praktisch voordeel. Vervoerder ATM verruimt in de nieuwjaarsnacht de dienstregeling op de lijnen M1, M2, M3, M4 (rechtstreeks vanaf luchthaven Linate naar San Babila) en M5 (ideaal voor CityLife Portello, Cenisio, Monumentale, Domodossola en Garibaldi), aangevuld met nachtbussen tot de ochtend van 1 januari (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Belangrijkste metrohaltes voor deze gids: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova, allemaal op enkele minuten lopen van de ingang.",
+      "Regel bij gebruik van een privéchauffeur of NCC-busje tussen 03:30 en 05:00 uur al ’s middags het ophaaltijdstip en de straathoek.",
+      "Wie met eigen auto komt vindt 24-uurs parkeergarages bij Porta Nuova, Cadorna/Sempione en CityLife Portello.",
+      "Voor naamswijzigingen of praktische vragen reageert ons team dagelijks via WhatsApp +39 351 912 7047 en concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Overzichtstabel: Adressen, Metrohaltes, Aankomsttijden & Kledingvoorschrift",
+    "s6_p3": "Deel de overzichtstabel hierboven in jullie groepschat zodat iedereen straatnaam, dichtstbijzijnde metrohalte en aanbevolen aankomsttijd voor Philipp's Gala 2027 direct bij de hand heeft. Ons team blijft bereikbaar via onderstaande officiële kanalen. Controleer vóór vertrek vanuit uw hotel naar Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) of iedereen het exacte huisnummer op de telefoon heeft opgeslagen, voldoende batterij heeft voor de QR-controle en nette maar comfortabele schoenen draagt om zowel het diner als de dansvloer in Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) ontspannen te beleven.",
+    "faq1_q": "Wat is de veiligste manier om galadiner en show bij Philipp's (ook gezocht als Phillip's) in The Plein Hotel te boeken zonder verrassingen aan de deur?",
+    "faq1_a": "Vergelijk Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) en Voya Rooftop Milano (85 m, CityLife) in de prijstabel van hoofdstuk 1 en boek rechtstreeks in de Officiële Kassa op deze pagina voor een onmiddellijk persoonlijk QR-bewijs.",
+    "faq2_q": "Moeten gasten van het galadiner het pand vóór middernacht verlaten en opnieuw in de rij staan?",
+    "faq2_a": "Nee. Zowel bij Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) als bij Just Me Milano (Torre Branca, Parco Sempione) en Voya Rooftop Milano (85 m, CityLife) blijven alle diner- en buffetgasten binnen in het verwarmde pand voor de toost om 00:00 uur en het hele feest tot 05:00 uur.",
+    "faq3_q": "Kan de keuken op 31 december rekening houden met glutenvrij, vegetarisch of allergieën?",
+    "faq3_a": "Ja. Geef allergieën of dieetwensen uiterlijk 29 december door in het opmerkingenveld (of via WhatsApp +39 351 912 7047) zodat de keuken aangepaste gangen gelijktijdig aan jullie tafel serveert.",
+    "faq4_q": "Kunnen we op 31 december contant aan de deur betalen in plaats van online met kaart te reserveren?",
+    "faq4_a": "Oudejaarsplaatsen worden uitsluitend online per kaart bevestigd (Visa, Mastercard, Amex, Apple Pay, Google Pay of 3x Klarna / Scalapay tot 2.500 EUR). Het getoonde totaal bevat al Conciërgeservice & Transaction Fees (20%).",
+    "faq5_q": "Wordt een foto van mijn paspoort of ID-kaart op mijn telefoon geaccepteerd bij de ingang?",
+    "faq5_a": "Nee. De Italiaanse wet vereist een geldig fysiek origineel document (paspoort, ID-kaart of rijbewijs), zeker bij locaties met leeftijdsgrenzen zoals 18-29 jaar.",
+    "faq6_q": "Hoe komen we na 03:00 uur vanaf Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) het makkelijkst terug naar ons hotel?",
+    "faq6_a": "Gebruik de nabijgelegen metrolijnen (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) tijdens de verruimde ATM-nachturen, neem na 03:30 uur een taxi vanaf een officiële standplaats of reserveer vooraf een NCC-chauffeur.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Clubentree vanaf 23:30 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Uitgeserveerd 5-gangengaladiner met liveoptreden (20:30-05:00) · Toegang voor middernachttoost om 23:15 uur en feest",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Boeken · 350 EUR"
+        "anchorLabel": "Direct Boeken · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Gasten)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Uitgeserveerd Galadiner & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Clubentree vanaf 23:30 (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Uitgeserveerd Galadiner & VIP Privé-tafel",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Uitgeserveerd 5-gangengaladiner met liveoptreden (19:30-05:30) · Clubtoegang vanaf 23:30 uur inclusief drankje",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Direct Boeken · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20e verdieping op 85 meter · 6-gangen zeevruchten · Uitgeserveerd Galadiner",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Panoramisch 6-gangenvisdiner op de 20e verdieping (85 m) · Kindermenu (0-11 jaar)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Direct Boeken · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Uitgeserveerd diner inclusief onbeperkt wijn tijdens het eten en show · Luxe staand buffet met drankje en middernachttoost",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Direct Boeken · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Uitgeserveerd 5-gangengaladiner met liveoptreden · Luxe staand buffet met drankje en middernachttoost",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Direct Boeken · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Welke Formule Past bij Groepsprofiel en Aankomsttijd (Philipp's Dinner Show)",
     "thT2": [
-      "Gastprofiel & Prioriteit",
-      "Aanbevolen Locatie in Milaan & Formule",
-      "Lijstprijs & Kaarttotaal (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Uitgeserveerd Galadiner)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Boeken · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP Privé-tafel (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Clubentree vanaf 23:30",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Do-Za · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Geverifieerde Vergelijking · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menu's, Flessenkrediet en Tijdschema voor Philipp's Dinner Show",
-    "h3_s2_1": "Galagangen, Wijnarrangement en Middernachttoast bij Philipp's / Phillip's Milano",
-    "s2_p1": "Precies weten wat je ticket op 31 december 2026 omvat maakt het verschil tussen Milanese topclubs en geïmproviseerde zalen. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gasten) (1.000-2.500 EUR lijstprijs (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Clubentree vanaf 23:30 05:00. Bij Philipp's Milano (Phillip's · The Plein Hotel) gelden Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR). Couture Club (Do-Za): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Online afrekenen toont de Concierge Service & Transaction Fees (20%) vooraf en ondersteunt 3 termijnen via Klarna of Scalapay.",
-    "h3_s2_2": "Avondritme van Dinerontvangst om 20:00 tot 05:00 in de Ochtend",
-    "s2_p2": "Je aankomsttijd bepaalt het comfort voor liefhebbers van couture dinershows en VIP-gasten die Philipp's of Phillip's Milaan zoeken. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Clubentree vanaf 23:30 (70 -> 84 EUR) & Stage VIP Privé-tafel (1.000-10.000 EUR lijstprijs (20%)); Do-Za Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Dinergasten arriveren tussen 19:45 en 20:30 voor een vlotte garderobe, terwijl club- en VIP-gasten tussen 23:15 en 23:45 binnenstappen om binnen te proosten.",
-    "h3_s2_3": "Praktische Aandachtspunten (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR). Couture Club (Do-Za): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge Service & Transaction Fees (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gasten) (1.000-2.500 EUR lijstprijs (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Clubentree vanaf 23:30 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Clubentree vanaf 23:30 (70 -> 84 EUR) & Stage VIP Privé-tafel (1.000-10.000 EUR lijstprijs (20%)); Do-Za Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Sfeer, Publieksselectie en Jaarronde Kwaliteit: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Waarom een 52 Weken Ingespeeld Team met Oud & Nieuw het Verschil Maakt",
-    "s3_p1": "Locaties die het hele jaar door topgastronomie en clubavonden draaien presteren op 31 december 2026 op een veel hoger niveau. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Geluid, lichtregie, sommeliers en beveiliging bij Philipp's Milano (Phillip's · The Plein Hotel) werken volgens vaste Milanese topstandaarden.",
-    "h3_s3_2": "Tafelpositie, Leeftijdsbalans en Akoestisch Comfort voor liefhebbers van couture dinershows en VIP-gasten die Philipp's of Phillip's Milaan zoeken",
-    "s3_p2": "De juiste sfeer rond je tafel telt net zo zwaar als het menu. 100% flessentegoed Champagne & sterke drank + VIP-hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Met verhoogde Super Privé-loges, mezzanines en panoramatafels bieden Philipp's / Phillip's Milano en Just Me Torre Branca & Voya Rooftop 20F rustig gesprek tijdens het diner en volle energie na middernacht.",
-    "h3_s3_3": "VIP-Tafel & Flessenadvies (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% flessentegoed Champagne & sterke drank + VIP-hostess: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Directe Vergelijking in Milaan: Philipp's / Phillip's Milano vs. Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Skyline op 85 Meter, Couture Dinershow of Iconische Parkclub",
-    "s4_p1": "Door Philipp's Milano (Phillip's · The Plein Hotel) rechtstreeks naast Just Me Torre Branca & Voya Rooftop 20F te leggen ziet elk gezelschap direct welke locatie past bij muziekstijl, dresscode en budget. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Uitgeserveerd Galadiner 300 -> 360 EUR, Clubentree vanaf 23:30 80 -> 96 EUR, VIP Privé-tafel 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Groepen, Stellen, Gezinnen en Internationale Reizigers",
-    "s4_p2": "Heldere prijzen en zaalindeling maken de keuze voor Philipp's / Phillip's Dinner Show Milaan compleet. Voya Rooftop Milano · 20e verdieping op 85 meter (Viale Achille Papa 30, M5 Portello / CityLife: 6-gangen zeevruchten · Uitgeserveerd Galadiner 300 -> 360 EUR, kinderen t/m 11 jaar 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Uitgeserveerd Galadiner + onbeperkt wijn tijdens het diner 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Zalen Clubentree vanaf 23:30 40 -> 48 EUR, VIP Privé-tafel 350-1.500 EUR). Laat één tafelcaptain de kaartbetaling afronden of afstemmen via WhatsApp +39 351 912 7047 zodat iedereen samen zit.",
-    "h3_s4_3": "Snelle Keuzeregels (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé-tafel 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé-tafel 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Officiële status op 17 december 2026: TOM. The Ordinary Market en Radio Rooftop 10e verdieping zijn UITVERKOCHT (SOLD OUT) voor 31/12/2026; Aria Club San Siro is in de winter gesloten.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Origineel fysiek paspoort of ID-bewijs verplicht aan de deur (foto's op je telefoon worden geweigerd)."
-    ],
-    "s5_p1": "Het deurbeleid voor Philipp's Dinner Show bij Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) vereist Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Dresscode Smart Elegant, colbert of avondjurk afhankelijk van de club; sportschoenen, trainingspakken en gescheurde jeans worden geweigerd, ook met betaalde QR-pas. Origineel fysiek paspoort of ID-bewijs verplicht aan de deur (foto's op je telefoon worden geweigerd); bewaakte binnengarderobes nemen winterjassen direct na de QR-scan aan.",
-    "s5_p2": "Aankomen binnen het tijdvak op je bevestiging bespaart liefhebbers van couture dinershows en VIP-gasten die Philipp's of Phillip's Milaan zoeken de drukte rond middernacht bij Parco Sempione, Porta Nuova en CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Is een zone vol, dan meldt onze Super Partes conciërge dat eerlijk en stelt alleen echt passende open tafels voor.",
-    "s6_p1": "Elk diner, clubticket en VIP-arrangement in deze gids voor Philipp's / Phillip's Dinner Show Milaan wordt geboekt uitsluitend via online kaartbetaling op nightlifemilan.com of via de officiële WhatsApp-betaallink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna en Scalapay), waarbij de Concierge Service & Transaction Fees (20%) vooraf zichtbaar is (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) met directe digitale bevestiging.",
-    "s6_p2": "Reizen naar Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) en Just Me Torre Branca & Voya Rooftop 20F gaat vlot via M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Reis met officiële witte taxi's, privéchauffeur NCC Mercedes V-Klasse of nachtmetro ATM M1-M5 en nachtbussen NM1-NM4 buiten de ZTL-camerazones. Voor aankomsten vanaf Malpensa MXP, Linate M4 of Bergamo BGY regelt WhatsApp +39 351 912 7047 privéchauffeurs.",
-    "faq1_q": "Hoe werken de prijzen en online kaartbetaling (20%) voor Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gasten) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Clubentree vanaf 23:30 70 -> 84 EUR, VIP Privé-tafel Stage 1.000-10.000 EUR). Couture Club (Do-Za): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Elk diner, clubticket en VIP-arrangement in deze gids voor Philipp's / Phillip's Dinner Show Milaan wordt geboekt uitsluitend via online kaartbetaling op nightlifemilan.com of via de officiële WhatsApp-betaallink +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna en Scalapay), waarbij de Concierge Service & Transaction Fees (20%) vooraf zichtbaar is (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) met directe digitale bevestiging.",
-    "faq2_q": "Welke geopende locaties in Milaan passen het best bij Philipp's Dinner Show op 31 december 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé-tafel 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé-tafel 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Officiële status op 17 december 2026: TOM. The Ordinary Market en Radio Rooftop 10e verdieping zijn UITVERKOCHT (SOLD OUT) voor 31/12/2026; Aria Club San Siro is in de winter gesloten.",
-    "faq3_q": "Welke dresscode, ID-regels en bereikbaarheid gelden bij Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Origineel fysiek paspoort of ID-bewijs verplicht aan de deur (foto's op je telefoon worden geweigerd). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Maatpak of verfijnde avondjurk"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Avondkleding of jaren-twintigstijl Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Donker pak of elegante avondkleding"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Verzorgde avondkleding (rood-zwart welkom, 18-29 jaar)"
+      ]
+    ]
   },
   "ru": {
-    "title": "Ужин-шоу Philipp's / Phillip's Милан: The Plein Hotel 2027",
-    "disp": "Philipp's Ужин-шоу",
-    "exc": "Philipp's Ужин-шоу в Милане (Новый год 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Онлайн-бронь картой (20%) на nightlifemilan.com.",
-    "primaryAnc": "официальная страница ужин-шоу и Нового года 2027 в Philipp's (The Plein Hotel)",
-    "h2_s1": "Ужин-шоу Philipp's / Phillip's Милан: Официальные цены, реальные места и бронь картой",
-    "h3_s1_intro": "Почему ценители кутюрного ужин-шоу и VIP-гости, ищущие Philipp's или Phillip's в Милане бронируют Philipp's Milano (Phillip's · The Plein Hotel) до декабрьского закрытия квот",
-    "lead_pre": "Организация программы «Ужин-шоу Philipp's / Phillip's Милан» с закрепленным столом, проверенными тарифами и спокойным входом начинается на",
-    "lead_post": "где Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) и Just Me Torre Branca & Voya Rooftop 20F подтверждаются исключительно банковской картой онлайн на nightlifemilan.com или по официальной платежной ссылке в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR). Couture Club (Чт-Сб): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Каждый заказ мгновенно формирует именной QR-код и привязку стола через консьерж-службу.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR). В Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) архитектура зала органично объединяет гала-ужин и полуночный танцпол, поэтому ценители кутюрного ужин-шоу и VIP-гости, ищущие Philipp's или Phillip's в Милане проводят всю ночь в тепле без переездов сквозь зимний туман к бою курантов в 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Официальный статус на 17 декабря 2026: TOM. The Ordinary Market и Radio Rooftop 10 этаж полностью ПРОДАНЫ (SOLD OUT) на 31.12.2026, а летний Aria Club San Siro закрыт на зиму. Выбирая Ужин-шоу Philipp's / Phillip's Милан, гости сравнивают только реально открытые площадки: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-стол Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-стол Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Итоговая сумма онлайн заранее включает Сервис консьержа и сбор транзакции (20%).",
-    "h3_s1_t1": "Официальная таблица цен и форматов: Philipp's Ужин-шоу",
-    "thT1Formula": "Подтвержденный формат 31/12 и часы",
+    "title": "Гала-ужин и шоу Philipp's Милан 2027: The Plein Hotel",
+    "disp": "Philipp's Милан 2027",
+    "thT1Formula": "Подтверждённый формат и время",
+    "logisticsHeaders": [
+      "Площадка",
+      "Адрес и станция метро",
+      "Рекомендуемый вход",
+      "Дресс-код"
+    ],
+    "exc": "Гала-ужин и шоу Philipp's Милан 2027: The Plein Hotel: честное сравнение, меню, возраст гостей, ночное метро и оплата картой (20%) на nightlifemilan.com.",
+    "primaryAnc": "официальное бронирование Philipp's Милан 2027 на nightlifemilan.com",
+    "h2_s1": "Гала-ужин и шоу Philipp's Милан 2027: The Plein Hotel: Честное Сравнение, Наличие Мест и Официальная Таблица Цен",
+    "h3_s1_intro": "Как грамотно выбрать площадку в категории «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» без очередей на холоде",
+    "lead_pre": "Планирование ночи 31 декабря вокруг направления «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» требует точных сведений о кухне, акустике зала и реальной публике через",
+    "lead_post": "где в реальном времени собраны Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) и Voya Rooftop Milano (85 m, CityLife), а также проверенные альтернативы Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Независимо от того, ищут ли гости Philipp's Milano или пишут Phillip's, речь идёт об одном неоклассическом особняке у садов Porta Nuova — Palazzo Melzi d’Eril на Via Daniele Manin 21, где The Plein Hotel объединяет гала-ужин из пяти перемен и камерное вокально-танцевальное шоу с последующим клубом до пяти утра. Все места подтверждаются исключительно защищённой онлайн-оплатой по карте на nightlifemilan.com или через официальную платёжную ссылку в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay и беспроцентная оплата 3 частями через Klarna или Scalapay до 2.500 EUR) с мгновенной выдачей именного QR-ваучера.",
+    "deep_p2": "Актуальная сводка по Милану на 17 декабря 2026 года: на новогоднюю ночь площадки TOM. The Ordinary Market и Radio Rooftop уже полностью распроданы, а летняя открытая арена Aria Club в районе Сан-Сиро закрыта на весь зимний сезон до весны. Для гостей, выбирающих гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel, доступны подтверждённые места в тёплых залах Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), где ужин плавно переходит в полуночный праздник.",
+    "h3_s1_t1": "Официальная Таблица Форматов и Цен на 31 Декабря (Philipp's Милан 2027)",
+    "h3_s1_t2": "Как пользоваться таблицей и оформить бронь в Официальной Кассе ниже",
+    "deep_p3": "В единственной сравнительной таблице выше собраны адреса, время работы, официальные тарифы заведений и итоговая сумма при оплате картой, уже включающая Сервис консьержа и Transaction Fees (20%; 15% только на пятидневный альпийский тур в Априке). Нажав кнопку «Забронировать» в нужной строке, вы сразу переходите к Официальной Кассе ниже с уже выбранным залом — без анкет ожидания и доплат на входе (Philipp's Милан 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Как Проходит Вечер на Практике: Кухня, Живое Шоу и Ритм до 05:00 Утра",
+    "h3_s2_1": "Собственная кухня, учёт аллергий и подача вин к столу",
+    "s2_p1": "При выборе формата «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» наличие постоянной кухни внутри заведения решает всё по сравнению с разовыми арендованными залами. В таких местах, как Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano (Torre Branca, Parco Sempione), закуски, горячие итальянские первые блюда, основное блюдо и авторский десерт подаются в чётком ресторанном ритме до 23:45. Любые пожелания по питанию — вегетарианское меню, безглютеновые блюда при целиакии, безлактозный стол или аллергия на морепродукты — достаточно указать в примечании к заказу до 29 декабря, чтобы метрдотель заранее подготовил подачу. С гастрономической и акустической точки зрения площадки программы «Philipp's Милан 2027» — прежде всего Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano (Torre Branca, Parco Sempione) — сочетают миланские новогодние традиции (ремесленный панеттоне за столом, традиционную чечевицу на удачу после часу ночи и бокалы Франчакорты или шампанского) с выверенным балансом звука во время ужина, позволяющим спокойно общаться до открытия главного танцпола.",
+    "h3_s2_2": "От живых выступлений за ужином к полуночному тосту под одной тёплой крышей",
+    "s2_p2": "Второе ключевое преимущество Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Voya Rooftop Milano (85 m, CityLife) — возможность провести всю ночь в одном отапливаемом пространстве. Те, кто бронирует обычный ресторан без танцпола, в 23:40 оказываются на сырой зимней улице в безуспешных поисках такси; здесь же живые артисты постепенно поднимают настроение между подачами блюд, подводят зал к полуночному отсчёту с бокалом в руке и передают сцену диджеям до 05:00 утра без повторной очереди в гардероб. В отличие от огромных ангаров, камерная планировка Philipp's обеспечивает каждому столу ужина и каждой приподнятой ложе прямой обзор сцены без пауз перед полуночным боем часов.",
+    "h3_s2_3": "Пять практических советов для комфортного ужина и встречи полуночи",
+    "s2_bullets": [
+      "Приезжайте на гала-ужин в интервале 19:45–20:30 в Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), чтобы спокойно сдать верхнюю одежду и получить горячую закуску одновременно со всем залом.",
+      "Укажите пищевые аллергии, вегетарианские блюда или общее имя компании прямо при оплате картой либо напишите в WhatsApp +39 351 912 7047.",
+      "Если у вас вход на полуночный бокал в 23:15 или клубный билет с 23:30 в Just Me Milano (Torre Branca, Parco Sempione) или Voya Rooftop Milano (85 m, CityLife), приходите минимум за двадцать минут до полуночи.",
+      "Держите на экране смартфона именной QR-ваучер вместе с физическим оригиналом загранпаспорта или удостоверения личности.",
+      "Если друзья оплачивают места разными картами, но хотят сидеть за одним столом на ужине, просто впишите одно общее название компании в комментарий."
+    ],
+    "h2_s3": "Реальный Возраст Публики, Схема Зала и Разница между Ужином и Ложей VIP",
+    "h3_s3_1": "Кто действительно собирается в каждом зале: возрастные группы и атмосфера",
+    "s3_p1": "Частая ошибка в новогоднюю ночь — выбирать клуб только по афише, не зная реального возраста соседних столов. В рамках темы «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» возрастной профиль (28-48) чётко соблюдается на входе: Pineta на Via Messina 38 принимает строго гостей 18–29 лет, формируя живую молодёжную среду; Just Me у башни Torre Branca и Philipp’s в Porta Nuova собирают нарядную публику 28–48 лет; 20-й этаж Voya Rooftop выбирают пары, иностранные путешественники и студенческие компании, а Carlsberg ØL прекрасно подходит семьям с детьми.",
+    "h3_s3_2": "Как работают приватные VIP-столы после полуночи и 100% депозит на бутылки",
+    "s3_p2": "Компании, которым нужна собственная приватная зона до рассвета в Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) или Voya Rooftop Milano (85 m, CityLife), выбирают комбинированный пакет «ужин плюс ложа» либо отдельный VIP-стол с 23:30. В то время как часть столов только для ужина около 23:45 трансформируется для расширения центрального танцпола, забронированная VIP-ложа остаётся за вами до 05:00 и переводит 100% минимальной суммы в заказ шампанского и крепких напитков по официальному меню с персональным официантом и приоритетным входом.",
+    "h3_s3_3": "Как выбрать оптимальное расположение стола на плане зала",
+    "s3_bullets": [
+      "Стол на сервированном гала-ужине: оптимален для пар и небольших компаний, ценящих гастрономию с 20:00 до 23:45 и свободные танцы после полуночи.",
+      "Комбинированный формат «ужин + VIP-ложа на всю ночь»: сохраняет ваш персональный стол от первой закуски до пяти утра.",
+      "Ложа у танцпола или панорамный балкон: удачный баланс энергии зала, мягких диванов и бутылочного сервиса.",
+      "Ложа Super Privé у сцены или пульта DJ: приподнятый обзор, дистанция от плотного потока и высший приоритет обслуживания.",
+      "Индивидуальное место Single Pass за общим столом: создано для тех, кто идёт один, вдвоём или втроём и хочет присоединиться к ровесникам своей возрастной категории."
+    ],
+    "h2_s4": "Как Выбрать Зал под Вашу Компанию и Другие Праздничные Даты в Милане",
+    "h3_s4_1": "Пары, смешанные компании друзей, индивидуальные гости или семьи",
+    "s4_p1": "Каждая компания проживает формат «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» со своими приоритетами. Пара, которой важна спокойная беседа за ужином, оценит панорамные окна или дворцовые интерьеры Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); компания из восьми–двенадцати друзей с разными музыкальными вкусами комфортнее чувствует себя в просторных залах или на двух танцполах, как в Voya Rooftop Milano (85 m, CityLife) или Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Одиночные путешественники и дуэты не переплачивают за десятиместную ложу благодаря индивидуальным местам по возрасту.",
+    "h3_s4_2": "Не только 31 декабря: Рождество 25 декабря, Старый Новый год 13 января и зимние вечера",
+    "s4_p2": "Если вы проводите в Милане несколько праздничных дней, новогоднюю ночь легко дополнить проверенными событиями: в четверг 25 декабря 2026 года на 20-м этаже Voya Rooftop подают официальное рождественское меню на высоте 85 метров над CityLife, клуб Just Me открыт семь вечеров в неделю под Torre Branca с аперитива до глубокой ночи, а в среду 13 января 2027 года там проходит официальный Старый Новый год (Philipp's Милан 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Короткая памятка для выбора за две минуты",
+    "s4_bullets": [
+      "Нужна круговая панорама с 20-го этажа на высоте 85 метров и морской ужин из шести блюд: выбирайте Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Хочется яркого сценического шоу во время ужина и флагманского клуба до рассвета: сравните Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) и Just Me Milano (Torre Branca, Parco Sempione).",
+      "Всем участникам компании от 18 до 29 лет, нужно безлимитное вино за ужином и два музыкальных зала: бронируйте Pineta на Via Messina 38.",
+      "Путешествуете с детьми до 12 лет и ищете спокойный ужин за столом в центре: подойдут Carlsberg ØL у Porta Nuova или детское меню Voya.",
+      "Остались сомнения между двумя залами: напишите в WhatsApp +39 351 912 7047 количество гостей и средний возраст для честной рекомендации."
+    ],
+    "h2_s5": "Дресс-Код для Мужчин и Женщин, Оригинал Документа и Распроданные Клубы",
+    "h3_s5_1": "Что надеть (и чего избегать) для лёгкого прохождения фейсконтроля",
+    "s5_p1": "В новогоднюю ночь продуманный вечерний образ у входа в Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) и Voya Rooftop Milano (85 m, CityLife) поддерживает праздничную атмосферу для всех гостей. Для мужчин надёжный стандарт — тёмный костюм или пиджак с рубашкой и классической чистой обувью; спортивные костюмы, худи с капюшоном, кепки, спортивные сумки через плечо и беговые кроссовки не допускаются. Для женщин отлично подходят вечерние платья, бархатные или шёлковые брючные костюмы и удобные туфли либо элегантные ботильоны — внутри работают охраняемые гардеробы.",
+    "h3_s5_2": "Обязательный физический оригинал паспорта или удостоверения на входе",
+    "s5_p2": "По итальянским правилам общественной безопасности служба контроля обязана проверить действительный физический оригинал документа (загранпаспорт, национальную ID-карту или водительское удостоверение). Фотографии документа в памяти телефона юридической силы на входе не имеют, особенно в клубах со строгим возрастным фильтром 18–29 лет (Philipp's Милан 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s5_bullets": [
+      "Всегда берите с собой физический оригинал паспорта или водительских прав — скриншот на телефоне не подойдёт.",
+      "Подходите к выделенной линии бронирования всей компанией, заранее открыв QR-ваучер на максимальной яркости экрана.",
+      "Соблюдайте умеренность с алкоголем до приезда: по закону администрация обязана отказать во входе нетрезвым посетителям даже при наличии билета.",
+      "Сразу после входа сдайте зимнее пальто в охраняемый внутренний гардероб, чтобы комфортно провести ужин и танцы."
+    ],
+    "h3_s5_3": "Честная информация о распроданных и закрытых на зиму площадках",
+    "s5_p3": "Чтобы сберечь ваше время от устаревших объявлений и ненадёжных перекупщиков, сообщаем открыто: на 31 декабря 2026 года билеты в TOM. The Ordinary Market и Radio Rooftop полностью распроданы, а летний парк Aria Club у Сан-Сиро закрыт на весь зимний период. Бронирование из актуальных квот в Официальной Кассе этого гида гарантирует подтверждённый вход (Philipp's Милан 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Ночное Метро, Такси, Частный Трансфер NCC и Шаги Бронирования Картой",
+    "h3_s6_1": "Как устроена мгновенная оплата картой и что входит в итоговую сумму",
+    "s6_p1": "На nightlifemilan.com не практикуются наличные задатки уличным промоутерам или бумажные списки без гарантий: ваше место для формата «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) мгновенно закрепляется онлайн банковской картой, Apple Pay, Google Pay либо в 3 беспроцентных платежа через Klarna и Scalapay (до 2.500 EUR). Итоговая сумма перед оплатой открыто включает официальную цену площадки, Сервис консьержа и Transaction Fees (20%; 15% только для пятидневного альпийского пакета в Априке) без каких-либо доплат на входе.",
+    "s6_steps": [
+      "Выберите площадку (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) или один из сравниваемых вариантов) и нужный формат в Официальной Кассе на этой странице.",
+      "Укажите точное число гостей и добавьте в комментарий пожелания по меню либо общее имя компании.",
+      "Завершите защищённую оплату картой (или 3 частями Klarna / Scalapay) в удобной валюте.",
+      "Мгновенно получите на электронную почту именной QR-ваучер и прямую поддержку в WhatsApp (+39 351 912 7047) вплоть до посадки за стол."
+    ],
+    "h3_s6_2": "Как передвигаться по Милану в новогоднюю ночь: метро ATM, стоянки такси и минивэны NCC",
+    "s6_p2": "Между 23:00 и 03:30 спрос на городские такси в центре Милана максимален, поэтому выбор площадок рядом со станциями метро (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) даёт огромное практическое преимущество. Городская сеть ATM продлевает ночное движение на линиях M1, M2, M3, M4 (прямая ветка из аэропорта Линате до Сан-Бабила) и M5 (удобные станции CityLife Portello, Cenisio, Monumentale, Domodossola и Garibaldi), дополняя их ночными автобусами до утра 1 января (Philipp's Милан 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Ближайшие станции метро для площадок этого гида: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova — несколько минут пешком по освещённым улицам.",
+      "При заказе частного водителя или минивэна NCC на возвращение между 03:30 и 05:00 согласуйте точное время и точку подачи ещё днём 31 декабря.",
+      "Для личного автомобиля круглосуточно открыты подземные паркинги в Porta Nuova, Cadorna/Sempione и CityLife Portello.",
+      "По любым вопросам и уточнению списков наш консьерж-отдел отвечает ежедневно в WhatsApp +39 351 912 7047 и по почте concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Справочная Таблица: Адреса, Станции Метро, Время Входа и Дресс-Код",
+    "s6_p3": "Отправьте сводную таблицу выше в общий чат вашей компании, чтобы точный адрес, ближайший выход метро и время сбора для «Philipp's Милан 2027» были под рукой у каждого гостя. Наша команда на связи по официальным контактам ниже. Перед выездом из отеля в Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) убедитесь, что у каждого участника компании сохранён точный адрес входа на смартфоне, заряжен аккумулятор для сканирования QR-ваучера и выбрана элегантная, но удобная обувь для комфортного вечера в пространствах Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "Какой способ бронирования в категории «гала-ужин и шоу в Philipp's (также ищут как Phillip's) в отеле The Plein Hotel» самый надёжный?",
+    "faq1_a": "Сравните Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) и Voya Rooftop Milano (85 m, CityLife) в официальной таблице первого раздела и оформите бронь напрямую в Официальной Кассе на этой странице — именной QR-ваучер приходит сразу после оплаты.",
+    "faq2_q": "Нужно ли гостям гала-ужина выходить на улицу и снова стоять в очереди перед полуночью?",
+    "faq2_a": "Нет. И в Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), и в Just Me Milano (Torre Branca, Parco Sempione), и в Voya Rooftop Milano (85 m, CityLife) гости ужина за столом и королевского фуршета остаются внутри тёплого зала на полуночный тост в 00:00 и на всю клубную программу до 05:00.",
+    "faq3_q": "Готовит ли кухня безглютеновые, вегетарианские блюда или меню с учётом аллергий?",
+    "faq3_a": "Да. Укажите любые аллергии или ограничения по питанию в примечании при оплате (или в WhatsApp +39 351 912 7047) до 29 декабря, и шеф-повар подаст адаптированные блюда одновременно с вашим столом.",
+    "faq4_q": "Можно ли оплатить вход наличными на двери 31 декабря вместо онлайн-бронирования картой?",
+    "faq4_a": "Новогодние квоты подтверждаются исключительно онлайн по карте (Visa, Mastercard, Amex, Apple Pay, Google Pay или 3 частями через Klarna / Scalapay до 2.500 EUR). Итоговая сумма сразу включает Сервис консьержа и Transaction Fees (20%).",
+    "faq5_q": "Подойдёт ли на входе фотография загранпаспорта на экране телефона?",
+    "faq5_a": "Нет. Итальянские правила безопасности требуют предъявить физический оригинал действующего паспорта, ID-карты или водительского удостоверения, особенно там, где действует возрастной порог 18–29 лет.",
+    "faq6_q": "Как удобнее всего вернуться в отель после 03:00 утра из Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Воспользуйтесь ближайшими станциями метро (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) в часы продлённой работы ATM, вызовите такси с официальной стоянки после 03:30 или заранее закажите лицензированный автомобиль NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Клубный вход с 23:30 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Гала-ужин из 5 блюд с подачей за стол и живым шоу (20:30-05:00) · Вход к полуночному бокалу в 23:15 и вечеринка",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Бронь Онлайн · 350 EUR"
+        "anchorLabel": "Забронировать · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 гостя)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Гала-ужин с подачей & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Клубный вход с 23:30 (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Гала-ужин с подачей & VIP-стол Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Гала-ужин из 5 блюд с подачей за стол и живым шоу (19:30-05:30) · Вход на вечеринку с 23:30 с напитком",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Забронировать · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20 этаж на высоте 85 метров · 6 перемен морепродуктов · Гала-ужин с подачей",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "Панорамный морской ужин из 6 блюд на 20-м этаже (85 м) · Детское меню (0-11 лет)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Забронировать · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Гала-ужин с безлимитным вином во время ужина и бурлеск-шоу · Королевский фуршет с напитком и полуночным тостом",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Забронировать · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Гала-ужин из 5 блюд с подачей за стол и живым шоу · Королевский фуршет с напитком и полуночным тостом",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Забронировать · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Подбор формата под состав компании и время входа (Philipp's Ужин-шоу)",
     "thT2": [
-      "Профиль гостей и приоритет",
-      "Рекомендуемая площадка Милана и формат",
-      "Тариф и сумма картой (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Гала-ужин с подачей)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Бронь Онлайн · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP-стол Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Клубный вход с 23:30",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Чт-Сб · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Проверенное сравнение · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Меню, депозиты на бутылки и тайминг ночи: Philipp's Ужин-шоу",
-    "h3_s2_1": "Подача блюд, винное сопровождение и тост в полночь в Philipp's / Phillip's Milano",
-    "s2_p1": "Детальная проверка того, что входит в билет 31 декабря 2026, отличает флагманские дома Милана от разовых залов. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 гостя) (1.000-2.500 EUR базовый тариф (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Клубный вход с 23:30 05:00. В Philipp's Milano (Phillip's · The Plein Hotel) действуют условия: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR). Couture Club (Чт-Сб): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). При онлайн-оплате Сервис консьержа и сбор транзакции (20%) отображается прозрачно до списания, доступна рассрочка на 3 платежа через Klarna и Scalapay.",
-    "h3_s2_2": "Ритм вечера от сбора гостей в 20:00 до рассвета в 05:00",
-    "s2_p2": "Точное время прибытия определяет комфорт для категории «ценители кутюрного ужин-шоу и VIP-гости, ищущие Philipp's или Phillip's в Милане». Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Клубный вход с 23:30 (70 -> 84 EUR) & Stage VIP-стол Privé (1.000-10.000 EUR базовый тариф (20%)); Чт-Сб Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Гости ужина заходят с 19:45 до 20:30 без очереди в гардероб, а обладатели клубных билетов и VIP-столов приезжают с 23:15 до 23:45, чтобы встретить полночь внутри зала.",
-    "h3_s2_3": "Ключевые практические детали (Philipp's Ужин-шоу)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR). Couture Club (Чт-Сб): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Сервис консьержа и сбор транзакции (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 гостя) (1.000-2.500 EUR базовый тариф (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Клубный вход с 23:30 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Клубный вход с 23:30 (70 -> 84 EUR) & Stage VIP-стол Privé (1.000-10.000 EUR базовый тариф (20%)); Чт-Сб Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Атмосфера, публика и круглогодичный уровень: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Почему команда, работающая 52 недели в году, гарантирует идеальный Новый год",
-    "s3_p1": "Заведения с постоянной кухней, звуком и сервисом проводят ночь 31 декабря 2026 без сбоев. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Акустика, световое шоу, подача шампанского и охрана в Philipp's Milano (Phillip's · The Plein Hotel) отточены круглый год.",
-    "h3_s3_2": "Расположение столов, возрастной баланс и акустика для категории «ценители кутюрного ужин-шоу и VIP-гости, ищущие Philipp's или Phillip's в Милане»",
-    "s3_p2": "Правильное окружение важно не меньше гастрономии. 100% депозит на бутылки шампанского и крепкого алкоголя + VIP-хостес: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Благодаря подиумам Super Privé, бельэтажу и панорамным столам Philipp's / Phillip's Milano и Just Me Torre Branca & Voya Rooftop 20F сохраняют комфорт беседы за ужином и мощный драйв после полуночи.",
-    "h3_s3_3": "Стратегия бронирования VIP-столов и магнумов (Philipp's Ужин-шоу)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% депозит на бутылки шампанского и крепкого алкоголя + VIP-хостес: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Прямое сравнение в Милане: Philipp's / Phillip's Milano и Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Панорама 85 метров, кутюрное ужин-шоу или культовый клуб в парке",
-    "s4_p1": "Сопоставление Philipp's Milano (Phillip's · The Plein Hotel) и Just Me Torre Branca & Voya Rooftop 20F помогает за пару минут выбрать идеальный музыкальный формат, дресс-код и бюджет. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Гала-ужин с подачей 300 -> 360 EUR, Клубный вход с 23:30 80 -> 96 EUR, VIP-стол Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Компании друзей, пары, семьи и иностранные путешественники",
-    "s4_p2": "Прозрачность расчетов и планировка залов завершают выбор по теме «Ужин-шоу Philipp's / Phillip's Милан». Voya Rooftop Milano · 20 этаж на высоте 85 метров (Viale Achille Papa 30, M5 Portello / CityLife: 6 перемен морепродуктов · Гала-ужин с подачей 300 -> 360 EUR, дети до 11 лет 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Гала-ужин с подачей + безлимитное вино во время ужина 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 зала Клубный вход с 23:30 40 -> 48 EUR, VIP-стол Privé 350-1.500 EUR). Рекомендуем оформить единый карточный заказ от одного организатора стола или согласовать рассадку в WhatsApp +39 351 912 7047.",
-    "h3_s4_3": "Быстрые ориентиры выбора (Philipp's Ужин-шоу)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-стол Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-стол Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Официальный статус на 17 декабря 2026: TOM. The Ordinary Market и Radio Rooftop 10 этаж полностью ПРОДАНЫ (SOLD OUT) на 31.12.2026, а летний Aria Club San Siro закрыт на зиму.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Оригинал физического загранпаспорта или ID-карты обязателен на входе (фотографии документов на экране смартфона охраной не принимаются)."
-    ],
-    "s5_p1": "Фейсконтроль на программе «Philipp's Ужин-шоу» в Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) требует соблюдения стиля: Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Дресс-код Smart Elegant, темный пиджак или вечернее платье в зависимости от зала; беговые кроссовки, спортивные костюмы и рваный деним ведут к отказу даже с оплаченным QR-кодом. Оригинал физического загранпаспорта или ID-карты обязателен на входе (фотографии документов на экране смартфона охраной не принимаются); охраняемый внутренний гардероб принимает верхнюю одежду сразу после сканирования QR.",
-    "s5_p2": "Прибытие в указанное окно бережет гостей (ценители кутюрного ужин-шоу и VIP-гости, ищущие Philipp's или Phillip's в Милане) от полуночного пика у Parco Sempione, Porta Nuova и CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Если квота закрыта, наш независимый консьерж Super Partes честно сообщит об этом и предложит только реально открытые подходящие столы.",
-    "s6_p1": "Каждый ужин, входной билет и VIP-стол из этого гида («Ужин-шоу Philipp's / Phillip's Милан») бронируется исключительно банковской картой онлайн на nightlifemilan.com или по официальной платежной ссылке в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay); итоговая сумма прозрачно включает Сервис консьержа и сбор транзакции (20%) (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) с мгновенным электронным ваучером.",
-    "s6_p2": "Добраться до Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) и Just Me Torre Branca & Voya Rooftop 20F удобно через M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Пользуйтесь официальным белым такси, личным водителем NCC на Mercedes V-Class или ночным метро ATM M1-M5 и автобусами NM1-NM4, объезжая камеры ZTL. При прилете в Мальпенсу MXP, Линате M4 или Бергамо BGY закажите индивидуального водителя через WhatsApp +39 351 912 7047.",
-    "faq1_q": "Как работают тарифы и онлайн-бронь картой (20%) по направлению «Philipp's Ужин-шоу»?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 гостя) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Клубный вход с 23:30 70 -> 84 EUR, VIP-стол Privé Stage 1.000-10.000 EUR). Couture Club (Чт-Сб): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Каждый ужин, входной билет и VIP-стол из этого гида («Ужин-шоу Philipp's / Phillip's Милан») бронируется исключительно банковской картой онлайн на nightlifemilan.com или по официальной платежной ссылке в WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna и Scalapay); итоговая сумма прозрачно включает Сервис консьержа и сбор транзакции (20%) (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) с мгновенным электронным ваучером.",
-    "faq2_q": "Какие открытые площадки Милана лучше всего подходят для «Philipp's Ужин-шоу» 31 декабря 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP-стол Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP-стол Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Официальный статус на 17 декабря 2026: TOM. The Ordinary Market и Radio Rooftop 10 этаж полностью ПРОДАНЫ (SOLD OUT) на 31.12.2026, а летний Aria Club San Siro закрыт на зиму.",
-    "faq3_q": "Какой дресс-код, документ и маршрут действуют в Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Оригинал физического загранпаспорта или ID-карты обязателен на входе (фотографии документов на экране смартфона охраной не принимаются). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Костюм индивидуального кроя или кутюрное платье"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Вечерний наряд или эстетика 1920-х Великий Гэтсби"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Тёмный костюм или элегантное вечернее платье"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Элегантный вечерний образ (красно-чёрные акценты, 18-29 лет)"
+      ]
+    ]
   },
   "tr": {
-    "title": "Philipp's / Phillip's Dinner Show Milano: Plein Hotel 2027",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Milano'da Philipp's Dinner Show (Yılbaşı 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. nightlifemilan.com kartlı rezervasyon (20%).",
-    "primaryAnc": "The Plein Hotel bünyesindeki Philipp's (Phillip's) Milano resmi Dinner Show ve Yılbaşı sayfası",
-    "h2_s1": "Philipp's / Phillip's Dinner Show Milano: Resmi Fiyatlar, Gerçek Kontenjan ve Online Kartlı Rezervasyon",
-    "h3_s1_intro": "couture dinner show tutkunları ve Philipp's ya da Phillip's Milano arayan VIP misafirler neden Aralık sonu yoğunluğundan önce Philipp's Milano (Phillip's · The Plein Hotel) masasını kesinleştiriyor",
-    "lead_pre": "Masa garantili, doğrulanmış fiyatlı ve kapıda sürprizsiz Philipp's / Phillip's Dinner Show Milano planlaması doğrudan şu bağlantıda başlar:",
-    "lead_post": "burada Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) ve Just Me Torre Branca & Voya Rooftop 20F rezervasyonları yalnızca nightlifemilan.com üzerinden online kartla veya WhatsApp +39 351 912 7047 hattından gönderilen resmi kart ödeme bağlantısıyla (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ve Scalapay) onaylanır. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR). Couture Club (Per-Cmt): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Her işlem anında isme özel QR kod ve concierge masa yerleşimi üretir.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR). Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) mimarisi, şık gala yemeğini gece yarısı kulüp enerjisiyle aynı çatı altında buluşturur; böylece couture dinner show tutkunları ve Philipp's ya da Phillip's Milano arayan VIP misafirler tatlı ile 00:00 geri sayımı arasında kış soğuğuna çıkmaz. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "17 Aralık 2026 resmi durumu: TOM. The Ordinary Market ve 10. kattaki Radio Rooftop 31/12/2026 için TÜKENDİ (SOLD OUT); Aria Club San Siro ise kış sezonunda kapalıdır. Philipp's / Phillip's Dinner Show Milano arayan misafirler yalnızca açık ve doğrulanmış mekanları karşılaştırır: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Masa 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Masa 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Online toplam tutarlara Concierge Hizmeti ve İşlem Ücreti (20%) baştan şeffaf biçimde dahildir.",
-    "h3_s1_t1": "Resmi Fiyat ve Paket Tablosu: Philipp's Dinner Show",
-    "thT1Formula": "Onaylı 31/12 Paketi ve Saatler",
+    "title": "Philipp's Yılbaşı Gala Şovu Milano 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Onaylı Paket ve Saatler",
+    "logisticsHeaders": [
+      "Mekan",
+      "Adres ve Metro Durağı",
+      "Önerilen Giriş Saati",
+      "Kıyafet Kuralı"
+    ],
+    "exc": "Philipp's Yılbaşı Gala Şovu Milano 2027: Plein Hotel: gerçek karşılaştırma, menüler, yaş kitlesi, gece metrosu ve kartla anında rezervasyon (%20) nightlifemilan.com’da.",
+    "primaryAnc": "nightlifemilan.com resmi Philipp's Gala 2027 rezervasyonu",
+    "h2_s1": "Philipp's Yılbaşı Gala Şovu Milano 2027: Plein Hotel: Gerçek Karşılaştırma, Kontenjan ve Resmi Fiyat Tablosu",
+    "h3_s1_intro": "Soğukta sıra beklemeden The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi için doğru mekan nasıl seçilir",
+    "lead_pre": "31 Aralık gecesini The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi odağında planlarken mutfak kalitesi, salon akustiği ve gerçek kitle yapısını doğrudan",
+    "lead_post": "üzerinden incelemek gerekir; burada Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) ve Voya Rooftop Milano (85 m, CityLife) ile birlikte Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55) gibi seçkin alternatifler tek noktada buluşur. Misafirler ister Philipp's Milano ister çift L ile Phillip's yazsın, her iki arama da Porta Nuova bahçelerine bakan tarihi Palazzo Melzi d’Eril’e (Via Daniele Manin 21) çıkar: The Plein Hotel burada beş servisli oturmalı gala yemeğini yakın mesafe sahne şovlarıyla birleştirir ve geceyi sabah beşe kadar kulüp temposuna taşır. Tüm yerler yalnızca nightlifemilan.com üzerinden güvenli kart ödemesiyle veya resmi WhatsApp ödeme bağlantısı +39 351 912 7047 aracılığıyla onaylanır (Visa, Mastercard, Amex, Apple Pay, Google Pay ve 2.500 EUR’ya kadar Klarna veya Scalapay ile 3 vade farksız taksit) ve anında isme özel QR onay belgesi üretilir.",
+    "deep_p2": "17 Aralık 2026 itibarıyla Milano güncel durumu: Yılbaşı gecesi için TOM. The Ordinary Market ve Radio Rooftop tamamen dolmuştur; yazlık açık hava mekanı Aria Club San Siro ise ilkbahara kadar kış sezonunda kapalıdır. Buna karşılık The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi arayan misafirler için Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) bünyesinde yemekten gece yarısı partisine aynı ısıtmalı çatı altında geçilen onaylı kontenjanlar açıktır.",
+    "h3_s1_t1": "31 Aralık Resmi Paket ve Fiyat Karşılaştırma Tablosu (Philipp's Gala 2027)",
+    "h3_s1_t2": "Tabloyu okuma ve hemen aşağıdaki Resmi Gişeden rezervasyon adımları",
+    "deep_p3": "Yukarıdaki tek karşılaştırma tablosu adresleri, saatleri, mekanların resmi liste fiyatlarını ve Concierge Hizmeti ve Transaction Fees (%20; yalnızca 5 günlük Aprica Alp paketinde %15) dahil kart toplamını şeffaf biçimde bir araya getirir. İstediğiniz satırdaki Hemen Ayırt düğmesine tıkladığınızda sayfa doğrudan o mekana ayarlı Resmi Gişeye iner; tekrarlayan teklif formları veya kapıda gizli ek ücret yoktur (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Gece Boyunca Neler Yaşanır: Mutfak, Canlı Sahne ve 05:00’e Kadar Müzik Akışı",
+    "h3_s2_1": "Yerleşik mutfak ekibi, alerji yönetimi ve masada şarap servisi",
+    "s2_p1": "Konu The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi olduğunda mekanın kendi yerleşik mutfağına sahip olması tek gecelik kiralık salonlara kıyasla büyük fark yaratır. Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ve Just Me Milano (Torre Branca, Parco Sempione) gibi köklü adreslerde başlangıçlar, sıcak İtalyan ara sıcakları, ana yemek ve tatlı saat 23:45’ten önce düzenli restoran temposuyla servis edilir. Vejetaryen, çölyak glutensiz, laktozsuz veya deniz ürünü alerjisi gibi talepleri 29 Aralık tarihine kadar sipariş notuna yazmanız şefin size özel tabak hazırlaması için yeterlidir. Gastronomi ve salon akustiği açısından Philipp's Gala 2027 kapsamında öne çıkan Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ve Just Me Milano (Torre Branca, Parco Sempione), geleneksel Milano yılbaşı ikramlarını — masada el yapımı panettone, gece 01:00 sonrasında şans getiren sıcak mercimek servisi ve İtalyan köpüklü şarabı veya şampanya kadehleri — yemek boyunca rahat sohbet imkanı tanıyan dengeli ses düzeniyle birleştirir.",
+    "h3_s2_2": "Yemek sırasındaki canlı şovlardan kapalı alanda gece yarısı kutlamasına geçiş",
+    "s2_p2": "Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) veya Voya Rooftop Milano (85 m, CityLife) rezervasyonunun ikinci büyük avantajı tüm geceyi tek bir sıcak çatı altında geçirmektir. Pisti olmayan klasik bir restoranda yemek yiyenler saat 23:40’ta sisli sokaklarda boş taksi ararken, burada canlı performanslar servisler arasında tempoyu yükseltir, 00:00 geri sayımında kadehlerle zirveye ulaşır ve ikinci kez vestiyer sırasına girmeden sabah 05:00’e kadar DJ performansına bağlanır. Devasa depo mekanların aksine Philipp's’in butik yerleşimi her yemek masasına ve her yüksek locaya doğrudan sahne görüşü sağlar.",
+    "h3_s2_3": "Sorunsuz bir gala yemeği ve gece yarısı geçişi için beş pratik ipucu",
+    "s2_bullets": [
+      "Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) gala yemeği için 19:45–20:30 aralığında giriş yapın; böylece vestiyer işlemi hızlı tamamlanır ve ilk tabak sıcak servis edilir.",
+      "Besin alerjilerini, vejetaryen menü talebini veya ortak grup adını kartla ödeme notuna yazın ya da WhatsApp +39 351 912 7047 hattına iletin.",
+      "Just Me Milano (Torre Branca, Parco Sempione) veya Voya Rooftop Milano (85 m, CityLife) için 23:15 kadeh ya da 23:30 kulüp girişiniz varsa gece yarısından en az yirmi dakika önce içeride olun.",
+      "E-postayla gelen isme özel QR kodunuzu telefonunuzda hazır tutun ve yanınızda mutlaka fiziksel orijinal pasaport veya kimlik bulundurun.",
+      "Arkadaşlar ayrı kartlarla ödeme yapıp yemekte aynı masada oturmak istiyorsa sipariş notuna aynı grup adını yazmaları yeterlidir."
+    ],
+    "h2_s3": "Salondaki Gerçek Yaş Kitlesi, Masa Planı ve Yemek ile VIP Loca Farkı",
+    "h3_s3_1": "Hangi mekana kimler gidiyor: yaş aralıkları ve sosyal atmosfer",
+    "s3_p1": "Yılbaşında en sık yapılan hata yan masadaki gerçek yaş ortalamasını bilmeden yalnızca afişe bakarak yer ayırtmaktır. The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi kapsamında yaş dengesi (28-48) kapıda titizlikle korunur: Via Messina 38’deki Pineta yalnızca 18–29 yaş aralığını kabul ederek enerjik bir genç kitle oluşturur; Torre Branca altındaki Just Me ve Porta Nuova’daki Philipp’s 28–48 yaş şık ve uluslararası misafirleri ağırlar; Voya Rooftop 20. kat çiftleri, gezginleri ve özenli üniversite gruplarını buluştururken Carlsberg ØL çocuklu ailelere rahat bir ortam sunar.",
+    "h3_s3_2": "Gece yarısı sonrası VIP localar ve %100 şişe kredisi nasıl işler",
+    "s3_p2": "Sabaha kadar kendine ait özel bir alan tutmak isteyen gruplar Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) veya Voya Rooftop Milano (85 m, CityLife) bünyesinde yemek artı loca kombinasyonunu ya da 23:30 sonrası VIP masayı seçer. Yalnızca yemek masalarının bir kısmı 23:45 civarında orta pisti açmak için yeniden düzenlenirken, rezerve edilen VIP loca 05:00’e kadar grubunuza ait kalır ve minimum tutarın %100’ü resmi menüden şampanya ve premium içkilere dönüşür; özel garson ve öncelikli giriş dahildir.",
+    "h3_s3_3": "Kat planında doğru masa bölgesini seçme rehberi",
+    "s3_bullets": [
+      "Oturmalı Gala Yemeği masası: 20:00–23:45 arası gastronomiye odaklanıp sonrasında pistte özgürce dans etmek isteyen çiftler ve küçük gruplar için idealdir.",
+      "Tüm Gece Yemek + VIP Loca paketi: ilk başlangıç tabağından sabah beşe kadar sabit koltuk ve masa konforu sağlar.",
+      "Pist çevresi Privé veya panoramik balkon locası: müzik enerjisi, özel oturma alanı ve şişe servisi arasında dengeli seçimdir.",
+      "Sahne veya DJ kabini yanı Super Privé: yüksek görüş açısı, genel kalabalıktan ayrışma ve en yüksek servis önceliği sunar.",
+      "Single Pass yaş uyumlu paylaşımlı masa koltuğu: on kişilik loca kapatmadan kendi yaş grubundaki katılımcılarla tanışmak isteyen tek misafirler ve ikililer içindir."
+    ],
+    "h2_s4": "Grubunuza Göre Doğru Mekan Seçimi ve Milano’daki Diğer Tatil Tarihleri",
+    "h3_s4_1": "Çiftler, karma arkadaş grupları, bireysel gezginler veya aileler",
+    "s4_p1": "Her grubun The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi beklentisi farklıdır. Yemek sırasında sohbet edebilmeyi önemseyen bir çift Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) panoramik manzarasını veya tarihi saray atmosferini tercih ederken, farklı müzik zevklerine sahip sekiz-on kişilik arkadaş grupları Voya Rooftop Milano (85 m, CityLife) ya da Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55) gibi geniş veya çift salonlu mekanlarda çok daha rahat eder. Tek veya iki kişi seyahat edenler yaş grubuna göre bireysel koltuk seçerek tüm loca maliyetinden kurtulur.",
+    "h3_s4_2": "31 Aralık dışında: 25 Aralık Noel yemeği, 13 Ocak Ortodoks Yılbaşısı ve kış geceleri",
+    "s4_p2": "Milano’da birkaç gün geçirecek ziyaretçiler yılbaşı gecesini diğer onaylı etkinliklerle birleştirebilir: 25 Aralık 2026 Perşembe günü Voya Rooftop 20. kat CityLife üzerinde 85 metrede resmi Noel menüsünü sunar, Just Me haftanın yedi akşamı Torre Branca altında aperitivodan gece kulübüne kadar açıktır ve 13 Ocak 2027 Çarşamba gecesi resmi Ortodoks Yılbaşısı kutlanır (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "İki dakikada karar vermenizi sağlayacak özet kontrol listesi",
+    "s4_bullets": [
+      "20. katta 85 metrede 360 derece şehir manzarası ve 6 servisli deniz ürünleri galası istiyorsanız: Voya Rooftop Milano (Viale Achille Papa 30) seçin.",
+      "Yemekte güçlü canlı sahne şovu ve ardından sabaha kadar üst düzey kulüp arıyorsanız: Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) ile Just Me Milano (Torre Branca, Parco Sempione) seçeneklerini karşılaştırın.",
+      "Grubun tamamı 18–29 yaş arasındaysa, yemekte sınırsız şarap ve iki ayrı müzik salonu istiyorsanız: Via Messina 38’deki Pineta’yı ayırtın.",
+      "12 yaş altı çocuklarla merkezde rahat oturmalı yılbaşı yemeği arıyorsanız: Porta Nuova’daki Carlsberg ØL veya Voya çocuk menüsünü tercih edin.",
+      "İki salon arasında kararsızsanız: kişi sayısı ve yaş ortalamasını WhatsApp +39 351 912 7047 hattına yazarak tarafsız görüş alın."
+    ],
+    "h2_s5": "Kadın ve Erkek Kıyafet Kuralları, Orijinal Kimlik Zorunluluğu ve Dolu Mekanlar",
+    "h3_s5_1": "Kapı seçiminden rahatça geçmek için ne giymeli (ve nelerden kaçınmalı)",
+    "s5_p1": "31 Aralık gecesi Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) ve Voya Rooftop Milano (85 m, CityLife) girişindeki özenli kıyafet kuralı içerideki tüm davetlilerin atmosferini korur. Erkekler için koyu takım elbise veya şık ceket, gömlek ve temiz klasik ayakkabı güvenli standarttır; eşofman, kapüşonlu üst, şapka, spor çapraz çanta ve koşu ayakkabıları kabul edilmez. Kadınlar için gece elbisesi, kadife veya ipek pantolon takımlar ve rahat topuklu ayakkabı ya da şık botlar idealdir; içeride görevli vestiyer mevcuttur.",
+    "h3_s5_2": "Fiziksel orijinal pasaport veya kimlik kontrolü",
+    "s5_p2": "İtalyan kamu güvenliği kuralları gereği kapı güvenliği geçerli bir fiziksel orijinal belge (pasaport, kimlik kartı veya ehliyet) görmek zorundadır. Telefon ekranındaki belge fotoğrafları özellikle 18–29 yaş sınırı uygulanan mekanlarda geçerli kabul edilmez.",
+    "s5_bullets": [
+      "Yanınızda mutlaka fiziksel orijinal pasaport, kimlik veya ehliyet bulundurun — telefon fotoğrafına güvenmeyin.",
+      "Rezervasyon sırasına grubunuzla birlikte yaklaşın ve hızlı okuma için QR kod ekran parlaklığını açın.",
+      "Mekana gelmeden önce alkol tüketimini dengeli tutun; İtalyan yasaları gereği aşırı alkollü kişilerin girişi bileti olsa dahi reddedilir.",
+      "Giriş yapar yapmaz kışlık paltolarınızı içerideki görevli vestiyere teslim ederek geceyi konforla geçirin."
+    ],
+    "h3_s5_3": "Kontenjanı dolan ve kışın kapalı olan mekanlar hakkında şeffaf bilgi",
+    "s5_p3": "Güncel olmayan ilanlarla veya güvencesiz devir biletleriyle vakit kaybetmemeniz için açıkça belirtelim: 31 Aralık 2026 gecesi TOM. The Ordinary Market ve Radio Rooftop tamamen dolmuştur; yazlık bahçe mekanı Aria Club San Siro ise kış boyunca kapalıdır. Bu rehberdeki Resmi Gişede yer alan açık kontenjanlardan rezervasyon yapmak kesin giriş güvencesi sağlar (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Gece Metrosu, Taksiler, Özel Şoförlü VIP Araçlar ve Kartla Rezervasyon Adımları",
+    "h3_s6_1": "Anında online kart ödemesi nasıl çalışır ve toplam tutara neler dahildir",
+    "s6_p1": "nightlifemilan.com üzerinde sokak organizatörlerine nakit kapora veya garantisiz kağıt listeler kesinlikle kullanılmaz: The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) için yeriniz kredi veya banka kartı, Apple Pay, Google Pay ya da Klarna ve Scalapay üzerinden 3 faizsiz taksitle (2.500 EUR tutarına kadar) anında çevrimiçi onaylanır. Ödeme öncesinde gösterilen toplam tutar mekanın resmi fiyatını ve Concierge Hizmeti ile Transaction Fees (20%; yalnızca beş günlük Aprica Alp paketinde 15%) kalemini şeffaf biçimde içerir; kapıda ek ücret çıkmaz.",
+    "s6_steps": [
+      "Bu sayfadaki Resmi Gişeden mekanınızı (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) veya karşılaştırılan alternatif) ve istediğiniz paketi seçin.",
+      "Kesin kişi sayısını belirleyin; varsa besin alerjilerini veya ortak masa grup adını not alanına ekleyin.",
+      "Kendi para biriminizde güvenli kart ödemesini (veya 3x Klarna / Scalapay) tamamlayın.",
+      "İsme özel QR onay belgenizi anında e-postayla alın ve girişe kadar WhatsApp (+39 351 912 7047) desteğinden yararlanın."
+    ],
+    "h3_s6_2": "Yılbaşı gecesi Milano’da ulaşım: ATM gece metrosu, taksi durakları ve NCC transfer",
+    "s6_p2": "Saat 23:00 ile 03:30 arasında merkezde taksi talebi zirve yaptığı için metro istasyonlarına (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) yürüme mesafesindeki mekanları seçmek büyük kolaylık sağlar. Milano ATM ulaşım ağı yılbaşı gecesi M1, M2, M3, M4 (Linate Havalimanı’ndan San Babila’ya doğrudan bağlantı) ve M5 (CityLife Portello, Cenisio, Monumentale, Domodossola ve Garibaldi) hatlarında seferleri uzatır; 1 Ocak sabahına kadar gece otobüsleri destek verir (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Bu rehberdeki mekanlar için ana metro durakları: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova — tamamı giriş kapılarına birkaç dakikalık yürüyüş mesafesindedir.",
+      "03:30–05:00 arası dönüş için özel şoförlü NCC araç kullanacaksanız alış saatini ve tam köşe noktasını öğleden sonra netleştirin.",
+      "Özel araçla gelenler Porta Nuova, Cadorna/Sempione ve CityLife Portello’daki 24 saat açık kapalı otoparkları kullanabilir.",
+      "İsim güncellemesi veya ulaşım soruları için ekibimiz her gün WhatsApp +39 351 912 7047 ve concierge@nightlifemilan.com üzerinden yanıt verir."
+    ],
+    "h3_s6_3": "Hızlı Başvuru Tablosu: Adresler, Metro Durakları, Giriş Saatleri ve Kıyafet",
+    "s6_p3": "Yukarıdaki pratik ulaşım tablosunu arkadaş grubunuzla paylaşarak Philipp's Gala 2027 için tam sokak adresini, en yakın metro çıkışını ve önerilen buluşma saatini tek mesajda iletebilirsiniz. Ekibimiz aşağıdaki resmi iletişim kanallarında yanınızdadır. Otelinizden Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) yönüne çıkmadan önce gruptaki herkesin tam kapı numarasını telefonuna kaydettiğinden, QR kod kontrolü için şarjının yeterli olduğundan ve Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) atmosferinde hem akşam yemeği hem dans pisti için şık ama rahat ayakkabılar seçtiğinden emin olun.",
+    "faq1_q": "Kapıda sorun yaşamadan The Plein Hotel içindeki Philipp's (Phillip's olarak da aranır) gala gecesi rezervasyonu yapmanın en güvenli yolu nedir?",
+    "faq1_a": "Birinci bölümdeki resmi fiyat tablosunda Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) ve Voya Rooftop Milano (85 m, CityLife) seçeneklerini karşılaştırıp bu sayfadaki Resmi Gişeden rezervasyonunuzu tamamlayarak anında isme özel QR belgenizi alabilirsiniz.",
+    "faq2_q": "Gala yemeği misafirlerinin gece yarısından önce mekandan çıkıp tekrar sıraya girmesi gerekir mi?",
+    "faq2_a": "Hayır. Hem Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) hem de Just Me Milano (Torre Branca, Parco Sempione) ve Voya Rooftop Milano (85 m, CityLife) bünyesinde oturmalı yemek ve açık büfe misafirleri 00:00 kutlaması ve 05:00’e kadar süren kulüp gecesi boyunca sıcak salonda kalır.",
+    "faq3_q": "Mutfak 31 Aralık gecesi glutensiz, vejetaryen veya alerjiye uygun tabak hazırlıyor mu?",
+    "faq3_a": "Evet. Alerji veya diyet talebinizi 29 Aralık tarihine kadar sipariş notuna (veya WhatsApp +39 351 912 7047 hattına) iletmeniz halinde mutfak ekibi uyarlanmış tabakları masanızla aynı anda servis eder.",
+    "faq4_q": "31 Aralık gecesi çevrimiçi kartla rezervasyon yerine kapıda nakit ödeme yapılabilir mi?",
+    "faq4_a": "Yılbaşı kontenjanları yalnızca online kart ödemesiyle kesinleşir (Visa, Mastercard, Amex, Apple Pay, Google Pay veya 2.500 EUR’ya kadar 3x Klarna / Scalapay). Gösterilen toplama Concierge Hizmeti ve Transaction Fees (%20) dahildir.",
+    "faq5_q": "Girişte pasaport veya kimliğimin telefondaki fotoğrafı güvenlik tarafından kabul edilir mi?",
+    "faq5_a": "Hayır. İtalyan güvenlik mevzuatı geçerli fiziksel orijinal pasaport, kimlik veya ehliyet ibrazını zorunlu tutar; özellikle 18–29 yaş kuralı olan mekanlarda telefon fotoğrafı geçersizdir.",
+    "faq6_q": "Gece sonunda Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) çıkışından otele dönmenin en kolay yolu nedir?",
+    "faq6_a": "ATM uzatılmış gece seferleri boyunca yakın metro duraklarını (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) kullanabilir, taksi akışının rahatladığı 03:30 sonrasını tercih edebilir veya önceden lisanslı NCC transfer aracı ayırtabilirsiniz.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + 23:30 Kulüp Girişi 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Canlı sahne şovlu 5 servisli oturmalı gala yemeği (20:30-05:00) · 23:15 gece yarısı kutlaması ve parti girişi",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Rezervasyon · 350 EUR"
+        "anchorLabel": "Hemen Ayırt · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Kişilik)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Servisli Gala Yemeği & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 23:30 Kulüp Girişi (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Servisli Gala Yemeği & VIP Privé Masa",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Canlı sahne şovlu 5 servisli oturmalı gala yemeği (19:30-05:30) · 23:30 sonrası içecek dahil kulüp girişi",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Hemen Ayırt · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "85 metrede 20. kat · 6 servis deniz ürünleri · Servisli Gala Yemeği",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "20. katta (85 m) 6 servisli panoramik deniz ürünleri galası · Çocuk menüsü (0-11 yaş)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Hemen Ayırt · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Yemek boyunca sınırsız şarap dahil oturmalı gala ve kabare şovu · İçecek ve gece yarısı kadehi dahil zengin açık büfe",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Hemen Ayırt · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Canlı sahne şovlu 5 servisli oturmalı gala yemeği · İçecek ve gece yarısı kadehi dahil zengin açık büfe",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Hemen Ayırt · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Grup Profili ve Varış Saatine Göre Doğru Seçim (Philipp's Dinner Show)",
     "thT2": [
-      "Misafir Profili ve Öncelik",
-      "Önerilen Milano Mekanı ve Paket",
-      "Liste Fiyatı ve Kart Toplamı (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Servisli Gala Yemeği)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Online Rezervasyon · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP Privé Masa (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / 23:30 Kulüp Girişi",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Per-Cmt · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Doğrulanmış Karşılaştırma · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menüler, Şişe Kredisi ve Saat Saat Akış: Philipp's Dinner Show",
-    "h3_s2_1": "Philipp's / Phillip's Milano Gala Tabakları, Şarap Dahiliyeti ve Gece Yarısı Kutlaması",
-    "s2_p1": "31 Aralık 2026 gecesi biletinizin tam olarak neleri kapsadığını bilmek, Milano'nun amiral gemisi mekanlarını geçici salonlardan ayırır. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Kişilik) (1.000-2.500 EUR liste fiyatı (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + 23:30 Kulüp Girişi 05:00. Philipp's Milano (Phillip's · The Plein Hotel) bünyesinde Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR). Couture Club (Per-Cmt): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Online ödeme ekranı Concierge Hizmeti ve İşlem Ücreti (20%) tutarını onaydan önce açıkça gösterir; Klarna ve Scalapay ile 3 taksit imkanı sunulur.",
-    "h3_s2_2": "20:00 Gala Karşılamasından 05:00 Sabah Setine Kadar Gece Ritmi",
-    "s2_p2": "Doğru giriş saati couture dinner show tutkunları ve Philipp's ya da Phillip's Milano arayan VIP misafirler için tüm gecenin konforunu belirler. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 23:30 Kulüp Girişi (70 -> 84 EUR) & Stage VIP Privé Masa (1.000-10.000 EUR liste fiyatı (20%)); Per-Cmt Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Yemek misafirleri 19:45-20:30 arasında hızlı vestiyerle masalarına yerleşirken, parti ve VIP masa misafirleri 23:15-23:45 arasında girerek yeni yılı içeride karşılar.",
-    "h3_s2_3": "Operasyonel Kontrol Listesi (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR). Couture Club (Per-Cmt): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Concierge Hizmeti ve İşlem Ücreti (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Kişilik) (1.000-2.500 EUR liste fiyatı (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + 23:30 Kulüp Girişi 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 23:30 Kulüp Girişi (70 -> 84 EUR) & Stage VIP Privé Masa (1.000-10.000 EUR liste fiyatı (20%)); Per-Cmt Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Atmosfer, Kitle Seçimi ve Yıl Boyu Kalite: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Yılın 52 Haftası Çalışan Profesyonel Ekip Yılbaşında Neden Fark Yaratır",
-    "s3_p1": "Yıl boyunca mutfak, ses ve şişe servisi işleten mekanlar 31 Aralık 2026 gecesi kusursuz işleyiş sunar. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Philipp's Milano (Phillip's · The Plein Hotel) akustiği, ışık şovu, sommelier servisi ve güvenliği en üst Milano standardındadır.",
-    "h3_s3_2": "couture dinner show tutkunları ve Philipp's ya da Phillip's Milano arayan VIP misafirler İçin Masa Konumu, Yaş Dengesi ve Akustik Konfor",
-    "s3_p2": "Doğru kitle enerjisi en az menü kadar önemlidir. Şampanya ve içkilerde %100 şişe kredisi + VIP Hostes: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Yükseltilmiş Super Privé sahneleri, asma kat locaları ve panoramik masalar sayesinde Philipp's / Phillip's Milano ve Just Me Torre Branca & Voya Rooftop 20F, yemek sırasında rahat sohbet, gece yarısından sonra ise yüksek kulüp temposu sağlar.",
-    "h3_s3_3": "VIP Masa ve Magnum Şişe Stratejisi (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "Şampanya ve içkilerde %100 şişe kredisi + VIP Hostes: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Milano'da Bire Bir Karşılaştırma: Philipp's / Phillip's Milano ve Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "85 Metrede Skyline, Couture Dinner Show veya İkonik Park Kulübü",
-    "s4_p1": "Philipp's Milano (Phillip's · The Plein Hotel) ile Just Me Torre Branca & Voya Rooftop 20F seçeneklerini yan yana koymak, müzik tarzı, kıyafet kodu ve bütçeye göre en doğru mekanı dakikalar içinde netleştirir. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Servisli Gala Yemeği 300 -> 360 EUR, 23:30 Kulüp Girişi 80 -> 96 EUR, VIP Privé Masa 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Arkadaş Grupları, Çiftler, Aileler ve Uluslararası Misafirler",
-    "s4_p2": "Fiyat şeffaflığı ve salon yerleşimi Philipp's / Phillip's Dinner Show Milano kararını tamamlar. Voya Rooftop Milano · 85 metrede 20. kat (Viale Achille Papa 30, M5 Portello / CityLife: 6 servis deniz ürünleri · Servisli Gala Yemeği 300 -> 360 EUR, 11 yaş altı çocuklar 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Servisli Gala Yemeği + yemek boyunca sınırsız şarap 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Salon 23:30 Kulüp Girişi 40 -> 48 EUR, VIP Privé Masa 350-1.500 EUR). Tüm grubun tek masada oturması için bir masa kaptanının kart ödemesini tek siparişte tamamlaması veya WhatsApp +39 351 912 7047 hattından koordinasyon sağlaması önerilir.",
-    "h3_s4_3": "Hızlı Karar Kriterleri (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Masa 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Masa 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "17 Aralık 2026 resmi durumu: TOM. The Ordinary Market ve 10. kattaki Radio Rooftop 31/12/2026 için TÜKENDİ (SOLD OUT); Aria Club San Siro ise kış sezonunda kapalıdır.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Kapıda fiziksel orijinal pasaport veya kimlik kartı zorunludur (telefondaki ekran görüntüleri güvenlik tarafından kabul edilmez)."
-    ],
-    "s5_p1": "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) kapı politikası Philipp's Dinner Show gecesinde Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel) çizgisini uygular. Mekana göre Smart Elegant, koyu ceket veya gece elbisesi uygulanır; spor ayakkabı, eşofman ve yırtık kot pantolon ödenmiş QR biletle dahi kapıdan çevrilir. Kapıda fiziksel orijinal pasaport veya kimlik kartı zorunludur (telefondaki ekran görüntüleri güvenlik tarafından kabul edilmez); görevli iç vestiyer kışlık paltoları QR taramasından hemen sonra teslim alır.",
-    "s5_p2": "Onay belgesindeki giriş saatine uymak, couture dinner show tutkunları ve Philipp's ya da Phillip's Milano arayan VIP misafirler kitlesini Parco Sempione, Porta Nuova ve CityLife çevresindeki gece yarısı yoğunluğundan korur. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Bir kategori tükendiğinde Super Partes concierge ekibimiz bunu dürüstçe bildirir ve yalnızca grubunuza gerçekten uyan açık masaları önerir.",
-    "s6_p1": "Bu Philipp's / Phillip's Dinner Show Milano rehberindeki tüm gala yemekleri, kulüp girişleri ve VIP masalar yalnızca nightlifemilan.com üzerinden online kartla veya WhatsApp +39 351 912 7047 hattından gönderilen resmi kart ödeme bağlantısıyla (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ve Scalapay) rezerve edilir; ödeme ekranı Concierge Hizmeti ve İşlem Ücreti (20%) kalemini onay öncesi net biçimde gösterir (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)).",
-    "s6_p2": "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) ve Just Me Torre Branca & Voya Rooftop 20F adreslerine ulaşım M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21 üzerinden son derece rahattır. Resmi beyaz taksileri, özel NCC Mercedes V-Serisi şoförlü araçları veya ATM gece metrosu M1-M5 ile NM1-NM4 gece otobüslerini kullanın; ZTL kameralı sokaklara araçla girmeyin. Malpensa MXP, Linate M4 veya Bergamo BGY havalimanı inişlerinde özel şoförlü araç için WhatsApp +39 351 912 7047 hattına önceden yazabilirsiniz.",
-    "faq1_q": "Philipp's Dinner Show için fiyatlar ve online kartlı rezervasyon (20%) nasıl işler?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Kişilik) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30 Kulüp Girişi 70 -> 84 EUR, VIP Privé Masa Stage 1.000-10.000 EUR). Couture Club (Per-Cmt): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Bu Philipp's / Phillip's Dinner Show Milano rehberindeki tüm gala yemekleri, kulüp girişleri ve VIP masalar yalnızca nightlifemilan.com üzerinden online kartla veya WhatsApp +39 351 912 7047 hattından gönderilen resmi kart ödeme bağlantısıyla (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna ve Scalapay) rezerve edilir; ödeme ekranı Concierge Hizmeti ve İşlem Ücreti (20%) kalemini onay öncesi net biçimde gösterir (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)).",
-    "faq2_q": "31 Aralık 2026 gecesi Philipp's Dinner Show için açık olan en iyi Milano mekanları hangileridir?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP Privé Masa 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP Privé Masa 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). 17 Aralık 2026 resmi durumu: TOM. The Ordinary Market ve 10. kattaki Radio Rooftop 31/12/2026 için TÜKENDİ (SOLD OUT); Aria Club San Siro ise kış sezonunda kapalıdır.",
-    "faq3_q": "Philipp's / Phillip's Milano girişinde kıyafet kodu, kimlik kuralı ve ulaşım nasıldır?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Kapıda fiziksel orijinal pasaport veya kimlik kartı zorunludur (telefondaki ekran görüntüleri güvenlik tarafından kabul edilmez). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Özel dikim takım veya yüksek moda gece elbisesi"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Gece şıklığı veya 1920’ler Muhteşem Gatsby tarzı"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Koyu takım elbise veya şık gece kıyafeti"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Özenli gece şıklığı (kırmızı-siyah detaylar, 18-29 yaş)"
+      ]
+    ]
   },
   "zh": {
-    "title": "米兰Philipp's / Phillip's晚宴秀指南：The Plein酒店跨年",
-    "disp": "Philipp's晚宴秀",
-    "exc": "米兰Philipp's晚宴秀（2027跨年）：Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR。nightlifemilan.com 线上刷卡预订 (20%)。",
-    "primaryAnc": "The Plein Hotel酒店Philipp's Milano晚宴秀与2027跨年官方预订页",
-    "h2_s1": "米兰Philipp's / Phillip's晚宴秀指南：官方核验票价、实时余位与线上银行卡直订",
-    "h3_s1_intro": "为何钟情高定晚宴秀、搜索Philipp's或Phillip's Milano的VIP宾客会在12月下旬满房前优先锁定Philipp's Milano (Phillip's · The Plein Hotel)",
-    "lead_pre": "想要稳妥规划米兰Philipp's / Phillip's晚宴秀指南、提前锁定专属席位并杜绝门口临时加价，第一步请访问",
-    "lead_post": "在此页面，Philipp's Milano (Phillip's · The Plein Hotel)（Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli）与Just Me Torre Branca & Voya Rooftop 20F席位均仅限通过 nightlifemilan.com 线上刷卡或通过 WhatsApp +39 351 912 7047 获取官方刷卡链接完成预订（支持 Visa、Mastercard、Amex、Apple Pay、Google Pay、Klarna 与 Scalapay）确认。Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR). Couture Club (周四至周六): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). 每笔订单即刻生成实名二维码凭证，并由礼宾台完成桌位排布。",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR).在Philipp's Milano (Phillip's · The Plein Hotel)（Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli），空间设计将精致晚宴与午夜派对无缝衔接，让钟情高定晚宴秀、搜索Philipp's或Phillip's Milano的VIP宾客整晚身处温暖室内，无需在甜点与零点倒计时之间冒着冬夜寒雾换场。31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "2026年12月17日官方库存：TOM. The Ordinary Market 与10层 Radio Rooftop 跨年席位已售罄（SOLD OUT），圣西罗 Aria Club 冬季闭馆。对比米兰Philipp's / Phillip's晚宴秀指南时，宾客只需聚焦真正开放的核验席位：Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP卡座 Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP卡座 Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR)。线上结算总价均已预先透明包含礼宾服务与交易费 (20%)。",
-    "h3_s1_t1": "官方票价与方案对比矩阵：Philipp's晚宴秀",
-    "thT1Formula": "12月31日确认方案与时段",
+    "title": "2027 米兰 Philipp's 跨年晚宴秀：The Plein Hotel",
+    "disp": "Philipp's 晚宴秀",
+    "thT1Formula": "官方确认套餐与时间",
+    "logisticsHeaders": [
+      "场地名称",
+      "详细地址与地铁站",
+      "建议入场时段",
+      "着装规范"
+    ],
+    "exc": "2027 米兰 Philipp's 跨年晚宴秀：The Plein Hotel：真实对比、晚宴菜单、客群年龄、夜间地铁与线上刷卡直订 (20%) nightlifemilan.com。",
+    "primaryAnc": "nightlifemilan.com 官方 Philipp's 晚宴秀 在线直订通道",
+    "h2_s1": "2027 米兰 Philipp's 跨年晚宴秀：The Plein Hotel：真实对比、实时余位与官方价格总表",
+    "h3_s1_intro": "如何围绕 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀 做出明智选择，告别寒夜排队与现场踩雷",
+    "lead_pre": "在 米兰 规划 12 月 31 日的 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀，最关键的是提前掌握真实的后厨水准、厅堂声学与同场客群结构，第一步便是查阅",
+    "lead_post": "实时汇集 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)、 Just Me Milano (Torre Branca, Parco Sempione) 与 Voya Rooftop Milano (85 m, CityLife)，并同步覆盖 Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55) 等精选方案。 无论在搜索引擎输入 Philipp's Milano 还是拼作 Phillip's，指向的都是 Porta Nuova 花园旁同一座历史宫殿 Palazzo Melzi d’Eril（Via Daniele Manin 21）：The Plein Hotel 在水晶灯大厅内将五道式入座晚宴与近距离声乐舞蹈演出融为一体，零点后无缝切换为营业至凌晨 05:00 的高定俱乐部。 所有席位均通过 nightlifemilan.com 线上安全刷卡或官方 WhatsApp +39 351 912 7047 支付链接即时锁定（支持 Visa、 Mastercard、 Amex、 Apple Pay、 Google Pay 以及 2.500 EUR 以内 Klarna / Scalapay 免息分 3 期），付款完成后立即签发实名 QR 入场凭证。",
+    "deep_p2": "截至 2026 年 12 月 17 日的 米兰 跨年场地动态： TOM. The Ordinary Market 与 Radio Rooftop 的 12 月 31 日名额已全部售罄，而圣西罗夏季露天场地 Aria Club San Siro 整个冬季例行闭馆至春季。相比之下，关注 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀 的宾客可在 Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) 获得核验确认的室内恒温席位，在同一屋檐下顺畅衔接跨年晚宴与午夜派对。",
+    "h3_s1_t1": "12 月 31 日官方套餐与价格对比总表 (Philipp's 晚宴秀)",
+    "h3_s1_t2": "如何阅读价格总表并在正下方官方收银台完成直订",
+    "deep_p3": "上方唯一的一张官方对比表清晰汇总了各场地街道地址、开放时段、场地官方原价以及含礼宾服务与电子交易费 (20%；仅 Aprica 五日雪山行程为 15%) 的线上刷卡总价。点击任意一行右侧的 在线预订 按钮，页面将直接滑至正下方已自动选中该场地的官方直订收银台，无需填写繁琐询价单，到店更无任何隐形附加费。",
+    "h2_s2": "跨年当晚真实流程：多道式料理、现场演艺与直至 05:00 的音乐节奏",
+    "h3_s2_1": "常驻主厨团队、过敏忌口定制与席间葡萄酒侍酒服务",
+    "s2_p1": "评估 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀 时，是否拥有常驻自有厨房远比宣传海报重要。在 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 与 Just Me Milano (Torre Branca, Parco Sempione) 等成熟地标内，开胃前菜、现做意式头盘、主菜与手工甜点均在 23:45 前按正式餐厅节奏有序上桌。如有素食、无麸质乳糜泻饮食、无乳糖或海鲜甲壳类过敏等需求，只需在 12 月 29 日前写入订单备注，餐厅领班便会提前为您备妥专属餐位。  在餐饮细节与声学设计层面， Philipp's 晚宴秀 精选地标如 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 与 Just Me Milano (Torre Branca, Parco Sempione) 将地道米兰跨年传统 —— 席间奉上手工经典潘妮朵尼圣诞糕点 Panettone 、凌晨一点后寓意新年招财纳福的意式热扁豆以及 Franciacorta 起泡酒与香槟 —— 同分时段声场调校巧妙融合，确保晚宴期间宾客可惬意交谈，零点倒数后音响系统再切换至震撼俱乐部功率。",
+    "h3_s2_2": "从席间现场音乐演艺到温暖室内的零点香槟倒数",
+    "s2_p2": "预订 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 或 Voya Rooftop Milano (85 m, CityLife) 的第二大核心优势，是整晚无需离开温暖的室内空间。若只预订没有舞池的普通餐厅，往往在 23:40 站在冬夜寒雾弥漫的街头苦等出租车；而在这里，现场歌手与表演者在菜品间隙逐步推高气氛，带领全场在室内举杯迎接 00:00 新年倒数，随后无缝衔接驻场 DJ 直至凌晨 05:00，省去二次排队存取大衣的烦恼。 与空旷嘈杂的大型仓库场地不同，Philipp's 紧凑精致的厅堂布局让每一张晚宴餐桌与舞台包厢都拥有清晰视野，衔接零点倒数毫无冷场。",
+    "h3_s2_3": "从容享受跨年晚宴与午夜派对的五项实用建议",
+    "s2_bullets": [
+      "预订 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 入座晚宴的宾客请于 19:45 至 20:30 之间抵达，以便快速寄存冬装并准时享用热腾腾的头道前菜。",
+      "请在刷卡下单备注栏直接注明食物过敏、素食菜单或同行团队统一名称，亦可随时发送消息至 WhatsApp +39 351 912 7047。",
+      "若持有 Just Me Milano (Torre Branca, Parco Sempione) 或 Voya Rooftop Milano (85 m, CityLife) 的 23:15 零点祝酒票或 23:30 派对入场券，建议至少提前二十分钟到场安检。",
+      "请提前在手机上打开邮件收到的实名 QR 凭证并调高屏幕亮度，同时随身携带实体护照原件或居留身份证件原件。",
+      "若多位好友使用各自银行卡分开付款但希望晚宴同桌就座，只需在各自订单备注中填写相同的团队口令名称即可。"
+    ],
+    "h2_s3": "现场真实客群年龄、厅堂平面分区与晚宴餐桌及 VIP 卡座的区别",
+    "h3_s3_1": "每家场地究竟聚集哪些宾客：清晰年龄分层与社交氛围",
+    "s3_p1": "跨年预订最常见的失误，是只看票价却忽略了邻桌宾客的真实年龄层。围绕 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀，各大场地的年龄定位 (28-48) 在入口处严格执行： Via Messina 38 的 Pineta Milano 严格限定 18–29 岁年轻客群，充满活力与高校气息； Torre Branca 铁塔下的 Just Me Milano 与 Porta Nuova 的 Philipp’s 汇聚 28–48 岁注重穿搭的时尚与国际宾客； Voya Rooftop 20 层深受情侣、国际旅客与精品高校团队喜爱；而 Carlsberg ØL 则对携儿童出行的家庭格外友好。",
+    "h3_s3_2": "零点后 VIP 专属卡座运作方式与 100% 酒水消费额度说明",
+    "s3_p2": "希望在 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)、 Just Me Milano (Torre Branca, Parco Sempione) 或 Voya Rooftop Milano (85 m, CityLife) 整晚拥有私人沙发的团队，可选择 晚宴加整晚卡座 联票或 23:30 后的独立 VIP 包厢。仅含晚宴的常规餐桌在 23:45 左右可能配合中央舞池调整布局，而预订 VIP 包厢卡座则可一直专属保留至凌晨 05:00，且卡座最低消费 100% 按官方酒单原价兑换香槟与高端烈酒，并享有免排队快速通道与专属侍应服务。 ",
+    "h3_s3_3": "如何根据厅堂平面图挑选最合适的席位区域",
+    "s3_bullets": [
+      "多道式入座晚宴席位：适合看重 20:00 至 23:45 精致餐饮体验、零点后喜欢自由步入舞池互动的情侣与三五好友。",
+      "晚宴 + 整晚 VIP 卡座联票：从晚上八点第一道前菜直至凌晨五点始终保留专属私密座位，无需中途换区。",
+      "主舞池环绕包厢或全景挑高看台：兼顾音浪沉浸感、舒适沙发座以及 100% 瓶装酒水额度。",
+      "主舞台或 DJ 台核心 Super Privé 尊享卡座：视野制高点、与普通人流物理区隔，并享有最高优先级侍酒服务。",
+      "Single Pass 同龄共享拼桌个人席位：专为独自出行、双人伴侣或三人好友设计，无需包下十人大桌即可匹配同龄国际伙伴。"
+    ],
+    "h2_s4": "按同行人数与团队类型精准对号入座，兼顾圣诞与一月节庆安排",
+    "h3_s4_1": "情侣约会、多人好友团、独自旅行者或亲子家庭该如何选择",
+    "s4_p1": "不同组合在体验 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀 时诉求截然不同。注重席间浪漫交谈的情侣往往偏爱 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 的高空天际线窗景或古典宫殿大厅；八至十二位音乐口味各异的好友团队，在空间开阔或拥有双音乐厅的 Voya Rooftop Milano (85 m, CityLife) 与 Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55) 会玩得更尽兴；独自或两人出行的宾客通过按年龄匹配的个人拼桌席位即可轻松融入高品质社交圈。",
+    "h3_s4_2": "不止 12 月 31 日： 12 月 25 日圣诞高空晚宴、 1 月 13 日东正教新年与冬日夜生活",
+    "s4_p2": "若您在 米兰 停留整个假期，还可将跨年之夜与多场官方核验活动串联： 2026 年 12 月 25 日星期四圣诞节当天， Voya Rooftop 20 层在 CityLife 85 米高空奉上官方五道式圣诞大餐； Just Me Milano 每周七晚在 Torre Branca 铁塔下从开胃酒营业至深夜； 2027 年 1 月 13 日星期三更有官方东正教新年盛典。",
+    "h3_s4_3": "两分钟快速拍板清单",
+    "s4_bullets": [
+      "向往 20 层 85 米高空 360 度全景玻璃厅与六道式海鲜盛宴：优先锁定 Voya Rooftop Milano (Viale Achille Papa 30)。",
+      "期待席间沉浸式现场舞台演艺并直通凌晨五点旗舰俱乐部：重点对比 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 与 Just Me Milano (Torre Branca, Parco Sempione)。",
+      "同行全员 18–29 岁，希望晚宴葡萄酒畅饮加双音乐舞池自由切换：直接预订 Via Messina 38 的 Pineta Milano。",
+      "携 12 岁以下儿童出行、希望在市中心温暖入座共度跨年：推荐 Porta Nuova 的 Carlsberg ØL 或 Voya 儿童专属套餐。",
+      "仍在两家场地之间犹豫不决：将人数与平均年龄发至 WhatsApp +39 351 912 7047 获取中立建议。"
+    ],
+    "h2_s5": "男女着装礼仪、实体证件原件核验规定与已售罄场地提醒",
+    "h3_s5_1": "跨年当晚怎么穿得体又保暖（以及哪些穿搭会被婉拒入场）",
+    "s5_p1": "12 月 31 日晚在 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)、 Just Me Milano (Torre Branca, Parco Sempione) 与 Voya Rooftop Milano (85 m, CityLife) 入口处执行的着装礼仪，是为了维护场内每一位宾客的整体格调。男士建议穿着深色西装套装或修身西装外套配衬衫与干净皮鞋，切勿穿着运动卫衣套装、连帽衫、棒球帽、运动斜挎包或跑步球鞋；女士推荐晚礼服、丝绒或真丝裤装搭配舒适高跟鞋或优雅短靴，入场后室内均设有专人看管的温暖衣帽间。",
+    "h3_s5_2": "意大利公共演艺场所必须查验实体护照或身份证原件",
+    "s5_p2": "根据意大利公共安全法规，俱乐部安保人员必须在入口核验有效期内的实体身份证件原件（护照原件、欧盟身份证或驾照原件）。手机相册中的证件照片或扫描件在安检通道不具法律效力，尤其在严格核查 18–29 岁年龄区间的场地务必携带原件。",
+    "s5_bullets": [
+      "随身携带实体护照、居留卡或身份证原件——切勿仅凭手机里的证件照片前往。",
+      "请与同桌伙伴一同走预订专属通道，提前调亮手机屏幕展示实名 QR 凭证。",
+      "入场前请适度饮酒：依据意大利法规，即使持有已付款凭证，场地方亦有权拒绝明显醉酒失态者入内。",
+      "进门后先将厚重大衣寄存于室内看管衣帽间，轻松享用晚宴与舞池时光。"
+    ],
+    "h3_s5_3": "关于已售罄场地与冬季闭馆俱乐部的透明说明",
+    "s5_p3": "为免您浪费时间搜寻过期信息或非官方转票，在此公开说明： 2026 年 12 月 31 日当晚 TOM. The Ordinary Market 与 Radio Rooftop 所有席位均已正式售罄，而圣西罗露天花园场地 Aria Club San Siro 整个冬季闭馆停业。直接在本指南官方收银台显示的实时余位中下单，即可确保 100% 实名入场。",
+    "h2_s6": "跨年夜地铁交通、出租车与包车接送及线上刷卡预订四步流程",
+    "h3_s6_1": "线上刷卡即时确认机制与透明费用构成",
+    "s6_p1": "nightlifemilan.com 全程绝不向街头推销员收取现金定金，也不采用无保障的纸质名单：您预订的 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀（Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)）席位均通过国际信用卡、借记卡、 Apple Pay、 Google Pay 或 Klarna 与 Scalapay 免息分 3 期（最高 2.500 EUR）在线即时锁定。付款前显示的总金额已公开包含场地官方原价以及礼宾服务与电子交易费 Transaction Fees (20%；仅 Aprica 五日雪山行程为 15%)，抵达现场绝无任何隐形附加费。",
+    "s6_steps": [
+      "在本页正中官方直订收银台选择目标场地（Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 或对比方案）与对应跨年套餐。",
+      "选定准确人数，并在备注栏填写过敏忌口需求或同桌好友的统一团队名称。",
+      "使用您偏好的结算货币完成加密刷卡支付（或 Klarna / Scalapay 分 3 期付款）。",
+      "电子邮箱即时收到实名 QR 入场凭证，并享有直至入场落座的 WhatsApp (+39 351 912 7047) 人工礼宾跟进。"
+    ],
+    "h3_s6_2": "米兰跨年夜出行攻略： ATM 延时地铁、官方出租车站与 NCC 专车接送",
+    "s6_p2": "跨年夜 23:00 至凌晨 03:30 期间 米兰 市区街头出租车需求极高，因此选择紧邻地铁站 (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) 的场地具有极大的现实便利。米兰 ATM 公交地铁集团在跨年夜延长 M1、 M2、 M3、 M4（由 Linate 机场直达市中心 San Babila）以及紫线 M5（串联 CityLife Portello、 Cenisio、 Monumentale、 Domodossola 与 Garibaldi）运营时间，并辅以通宵夜班巴士衔接至 1 月 1 日清晨首班车。 ",
+    "s6_bullets": [
+      "本指南核心场地对应的地铁站： M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova，出站后沿照明步道步行数分钟即达正门。",
+      "若计划在凌晨 03:30 至 05:00 乘坐正规 NCC 商务专车返程，请务必于 12 月 31 日下午提前敲定接驾时间与街角定位。",
+      "自驾宾客可使用 Porta Nuova、 Cadorna / Sempione 以及 CityLife Portello 的 24 小时地下室内停车场。",
+      "如需更新同行名单或咨询路线，礼宾团队每日通过 WhatsApp +39 351 912 7047 与邮箱 concierge@nightlifemilan.com 提供服务。"
+    ],
+    "h3_s6_3": "实用速查表：场地地址、地铁站点、建议入场时段与着装要求",
+    "s6_p3": "您可以将上方交通速查表直接转发至同行好友群，方便每位成员随时查看 Philipp's 晚宴秀 的精确门牌号、最近地铁出口与集合时间。如需一对一协助，欢迎随时通过下方官方渠道联系我们。 从酒店出发前往 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) （邻近地铁 M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova ）之前，建议确认同行每位伙伴均已在手机离线保存准确街道门牌号、保持充足电量以便快速核验实名 QR 凭证，并选择兼顾正式晚宴格调与午夜舞池舒适度的精致鞋履，尽情享受 Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) 的跨年之夜。",
+    "faq1_q": "预订 位于 The Plein Hotel 内的 Philipp's（亦常写作 Phillip's）高定跨年晚宴秀 如何确保万无一失、避免现场门口受阻？",
+    "faq1_a": "建议先在第一章官方价格总表中对比 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)、 Just Me Milano (Torre Branca, Parco Sempione) 与 Voya Rooftop Milano (85 m, CityLife)，随后直接在本页官方直订收银台完成刷卡锁定，系统会即刻发送实名 QR 入场凭证。",
+    "faq2_q": "预订入座跨年晚宴的宾客，零点前需要离开场地重新排队吗？",
+    "faq2_a": "完全不需要。在 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)、 Just Me Milano (Torre Branca, Parco Sempione) 与 Voya Rooftop Milano (85 m, CityLife)，无论是入座晚宴还是皇家自助餐宾客，均全程留在恒温室内参与 00:00 香槟倒数及直至凌晨 05:00 的俱乐部派对。",
+    "faq3_q": "12 月 31 日当晚厨房能否提供无麸质、素食或过敏定制菜单？",
+    "faq3_a": "可以。请在 12 月 29 日前于下单备注栏（或通过 WhatsApp +39 351 912 7047）告知具体过敏源或素食需求，主厨团队会为该席位同步奉上定制菜品。",
+    "faq4_q": "12 月 31 日跨年当晚可以到现场门口付现金，而不提前在线刷卡预订吗？",
+    "faq4_a": "跨年夜名额仅限线上刷卡确认（支持 Visa、 Mastercard、 Amex、 Apple Pay、 Google Pay 或 2.500 EUR 内 Klarna / Scalapay 分 3 期）。页面总价已透明包含礼宾服务与电子交易费 (20%)。",
+    "faq5_q": "入场安检时出示手机相册里的护照照片可以吗？",
+    "faq5_a": "不可以。意大利公共安全法规要求必须出示有效期内的实体护照、身份证或驾照原件，尤其在执行 18–29 岁年龄核验的场地手机照片均无效。",
+    "faq6_q": "凌晨散场后从 Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) 返回酒店最省心的方式是什么？",
+    "faq6_a": "可充分利用 ATM 延时运营期间的邻近地铁站 (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova)，或待 03:30 用车高峰回落后在官方出租车候客点乘车，亦可提前预约正规 NCC 专车接驾。",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + 23:30跨年派对票 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "五道式入座跨年晚宴与现场演艺秀 (20:30-05:00) · 23:15 零点倒数祝酒与派对入场",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "线上预订 · 350 EUR"
+        "anchorLabel": "在线预订 · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala（双人尊享）",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture 位上晚宴 Gran Cenone & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 23:30跨年派对票 (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby 位上晚宴 Gran Cenone & VIP卡座 Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "五道式入座跨年晚宴与现场演艺秀 (19:30-05:30) · 23:30 后跨年派对入场（含饮品）",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "在线预订 · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "85米高空20层 · 六道式海鲜盛宴 · 位上晚宴 Gran Cenone",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "20 层 85 米高空六道式海鲜全景晚宴 · 儿童菜单（0-11 岁）",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "在线预订 · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "入座晚宴（席间葡萄酒畅饮）配歌舞表演 · 皇家自助晚宴，含饮品与零点香槟祝酒",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "在线预订 · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "五道式入座跨年晚宴与现场演艺秀 · 皇家自助晚宴，含饮品与零点香槟祝酒",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "在线预订 · 55 Milano"
       }
     ],
-    "h3_s1_t2": "按同行人群与入场时段精准匹配方案（Philipp's晚宴秀）",
     "thT2": [
-      "宾客画像与核心诉求",
-      "米兰推荐场馆与方案",
-      "官方牌价与刷卡总价 (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (位上晚宴 Gran Cenone)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "线上预订 · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage VIP卡座 Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / 23:30跨年派对票",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "周四至周六 · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "官方核验对比 · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "晚宴菜单、酒水抵扣额度与跨年全时段流程：Philipp's晚宴秀",
-    "h3_s2_1": "Philipp's / Phillip's Milano晚宴菜品结构、配酒比例与零点香槟祝酒",
-    "s2_p1": "看清2026年12月31日当晚门票包含的每一项细节，是区分米兰殿堂级名店与临时拼凑场地的关键。Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala（双人尊享） (1.000-2.500 EUR 官方牌价 (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + 23:30跨年派对票 05:00.在Philipp's Milano (Phillip's · The Plein Hotel)，Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR). Couture Club (周四至周六): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).线上支付界面在扣款前清晰列明礼宾服务与交易费 (20%)，符合条件还可选择Klarna或Scalapay三期分期。",
-    "h3_s2_2": "从20:00晚宴迎宾到次日05:00日出舞池的节奏把控",
-    "s2_p2": "入场时段直接决定钟情高定晚宴秀、搜索Philipp's或Phillip's Milano的VIP宾客的整晚体验。Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 23:30跨年派对票 (70 -> 84 EUR) & Stage VIP卡座 Privé (1.000-10.000 EUR 官方牌价 (20%)); 周四至周六 Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)).晚宴宾客于19:45至20:30从容寄存大衣落座；跨年派对票与VIP卡座宾客建议在23:15至23:45抵达，以便在室内举杯迎接零点钟声。",
-    "h3_s2_3": "预订与入场核心核查清单（Philipp's晚宴秀）",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR). Couture Club (周四至周六): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (礼宾服务与交易费 (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala（双人尊享） (1.000-2.500 EUR 官方牌价 (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + 23:30跨年派对票 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 23:30跨年派对票 (70 -> 84 EUR) & Stage VIP卡座 Privé (1.000-10.000 EUR 官方牌价 (20%)); 周四至周六 Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "现场氛围、客群筛选与全年品质保障：Philipp's / Phillip's Milano及合作名店",
-    "h3_s3_1": "全年52周成熟运营团队为何能在跨年夜呈现零失误体验",
-    "s3_p1": "每周持续运营厨房、音响与侍酒团队的旗舰场馆，在2026年12月31日的表现远胜单夜临时包场。The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).Philipp's Milano (Phillip's · The Plein Hotel)的声学调校、灯光舞美、香槟侍酒与安保体系均遵循米兰高奢款待标准。",
-    "h3_s3_2": "面向钟情高定晚宴秀、搜索Philipp's或Phillip's Milano的VIP宾客的桌位分区、年龄层次与声学舒适度",
-    "s3_p2": "同场客群的气质与菜单同样重要。100%香槟与烈酒抵扣额度 + VIP礼宾接待: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.依托抬升式Super Privé主舞台包厢、夹层观景席与全景餐区，Philipp's / Phillip's Milano与Just Me Torre Branca & Voya Rooftop 20F在用餐时段保持舒适交谈，零点后瞬间切换至高能舞池。",
-    "h3_s3_3": "VIP卡座与大瓶装名庄香槟选位策略（Philipp's晚宴秀）",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100%香槟与烈酒抵扣额度 + VIP礼宾接待: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "米兰核心场馆横向对比：Philipp's / Phillip's Milano vs Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "85米高空全景、高定晚宴秀与地标铁塔俱乐部如何取舍",
-    "s4_p1": "将Philipp's Milano (Phillip's · The Plein Hotel)与Just Me Torre Branca & Voya Rooftop 20F同台对比，几分钟内即可根据音乐风格、着装礼仪与预算锁定最契合的一站。Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby 位上晚宴 Gran Cenone 300 -> 360 EUR, 23:30跨年派对票 80 -> 96 EUR, VIP卡座 Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "好友拼桌、情侣私密席位、家庭出行与国际游客方案",
-    "s4_p2": "价格透明度与动线布局进一步完善米兰Philipp's / Phillip's晚宴秀指南的决策。Voya Rooftop Milano · 85米高空20层 (Viale Achille Papa 30, M5 Portello / CityLife: 六道式海鲜盛宴 · 位上晚宴 Gran Cenone 300 -> 360 EUR, 11岁以下儿童 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: 位上晚宴 Gran Cenone + 晚宴期间葡萄酒畅饮 160 -> 192 EUR, 皇家自助晚宴 40 -> 48 EUR, 双舞池 23:30跨年派对票 40 -> 48 EUR, VIP卡座 Privé 350-1.500 EUR).无论是双人景观席还是十二人主舞台包厢，建议由一位代表统一刷卡下单或联系WhatsApp +39 351 912 7047排定连坐桌位。",
-    "h3_s4_3": "三分钟快速选店法则（Philipp's晚宴秀）",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP卡座 Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP卡座 Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "2026年12月17日官方库存：TOM. The Ordinary Market 与10层 Radio Rooftop 跨年席位已售罄（SOLD OUT），圣西罗 Aria Club 冬季闭馆.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "入场须出示实体护照或身份证件原件（安保不接受手机照片或截图）."
-    ],
-    "s5_p1": "Philipp's Milano (Phillip's · The Plein Hotel)（Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli）针对Philipp's晚宴秀执行严格的着装礼仪：Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel)。着装要求为 Smart Elegant 正装或晚礼服；运动跑鞋、卫衣运动裤与破洞牛仔裤即使持有已付款二维码也会被婉拒入场。入场须出示实体护照或身份证件原件（安保不接受手机照片或截图）；扫码入场后室内专人衣帽间即可寄存冬装大衣。",
-    "s5_p2": "严格按确认函时段抵达，可帮助钟情高定晚宴秀、搜索Philipp's或Phillip's Milano的VIP宾客避开森皮奥内公园、新门与CityLife周边的零点人流高峰。Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00.若某档席位售罄，我们的Super Partes独立礼宾台会坦诚告知，并仅推荐真正契合您需求的在售席位。",
-    "s6_p1": "本篇米兰Philipp's / Phillip's晚宴秀指南指南涵盖的所有晚宴、跨年派对票及VIP卡座均仅限通过 nightlifemilan.com 线上刷卡或通过 WhatsApp +39 351 912 7047 获取官方刷卡链接完成预订（支持 Visa、Mastercard、Amex、Apple Pay、Google Pay、Klarna 与 Scalapay），结算页预先透明展示礼宾服务与交易费 (20%)（Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)），付款后即刻发送电子确认单。",
-    "s6_p2": "前往Philipp's Milano (Phillip's · The Plein Hotel)（Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli）与Just Me Torre Branca & Voya Rooftop 20F可便捷搭乘M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21。建议搭乘白色正规出租车、预约 NCC 奔驰V级专车司导，或使用 ATM 跨年通宵地铁 M1-M5 及夜间巴士 NM1-NM4，避免误入 ZTL 限行抓拍区。若从马尔彭萨MXP、利纳特M4或贝加莫BGY机场抵达，欢迎提前通过WhatsApp +39 351 912 7047预约点对点专车司导。",
-    "faq1_q": "Philipp's晚宴秀的官方票价与线上刷卡预订（含20%服务费）如何操作？",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala（双人尊享） 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, 23:30跨年派对票 70 -> 84 EUR, VIP卡座 Privé Stage 1.000-10.000 EUR). Couture Club (周四至周六): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). 本篇米兰Philipp's / Phillip's晚宴秀指南指南涵盖的所有晚宴、跨年派对票及VIP卡座均仅限通过 nightlifemilan.com 线上刷卡或通过 WhatsApp +39 351 912 7047 获取官方刷卡链接完成预订（支持 Visa、Mastercard、Amex、Apple Pay、Google Pay、Klarna 与 Scalapay），结算页预先透明展示礼宾服务与交易费 (20%)（Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)），付款后即刻发送电子确认单。",
-    "faq2_q": "2026年12月31日当晚米兰有哪些真正开放的名店最适合Philipp's晚宴秀？",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, VIP卡座 Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, VIP卡座 Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). 2026年12月17日官方库存：TOM. The Ordinary Market 与10层 Radio Rooftop 跨年席位已售罄（SOLD OUT），圣西罗 Aria Club 冬季闭馆.",
-    "faq3_q": "Philipp's / Phillip's Milano的着装要求、证件核验与地铁或专车交通如何安排？",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). 入场须出示实体护照或身份证件原件（安保不接受手机照片或截图）. M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "剪裁考究的深色西装或高定晚装"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "正式晚装或 1920 年代了不起的盖茨比复古雅致造型"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "深色西装礼服或优雅晚礼服"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "精致晚间穿搭（欢迎红黑配色元素，限 18-29 岁）"
+      ]
+    ]
   },
   "ar": {
-    "title": "عشاء وعرض Philipp's / Phillip's ميلانو: فندق Plein 2027",
-    "disp": "عرض Philipp's ميلانو",
-    "exc": "عرض Philipp's ميلانو في ميلانو (رأس السنة 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. حجز بالبطاقة أونلاين (20%) عبر nightlifemilan.com.",
-    "primaryAnc": "الصفحة الرسمية لعشاء وعرض Philipp's في فندق The Plein Hotel ورأس السنة 2027",
-    "h2_s1": "عشاء وعرض Philipp's / Phillip's ميلانو: الأسعار الرسمية والتوفر الفعلي والحجز المباشر بالبطاقة",
-    "h3_s1_intro": "لماذا يحجز عشاق عروض العشاء الفاخرة والباحثون عن Philipp's أو Phillip's ميلانو في فندق Plein مقاعدهم في Philipp's Milano (Phillip's · The Plein Hotel) قبل نفاد الحصص في ديسمبر",
-    "lead_pre": "يبدأ تنظيم عشاء وعرض Philipp's / Phillip's ميلانو بطاولة مخصصة وأسعار موثقة ودخول سلس دون مفاجآت عند البوابة من خلال",
-    "lead_post": "حيث يتم تأكيد حجوزات Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) وكذلك Just Me Torre Branca & Voya Rooftop 20F حصريا عبر الدفع بالبطاقة أونلاين على nightlifemilan.com أو عبر رابط البطاقة الرسمي على واتساب +39 351 912 7047 (Visa وMastercard وAmex وApple Pay وGoogle Pay وKlarna وScalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR). Couture Club (الخميس-السبت): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). يصدر كل طلب فورا رمز QR اسميا وتخصيصا للطاولة عبر فريق الكونسيرج.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR). داخل Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) يجمع التصميم الداخلي بين عشاء الغالا الراقي وحماس السهرة بعد منتصف الليل تحت سقف دافئ واحد، فلا يضطر عشاق عروض العشاء الفاخرة والباحثون عن Philipp's أو Phillip's ميلانو في فندق Plein للخروج في برد الشتاء قبل العد التنازلي عند 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "تحديث التوفر في 17 ديسمبر 2026: نفدت بالكامل مقاعد TOM. The Ordinary Market وRadio Rooftop بالطابق العاشر لليلة 31/12/2026، بينما يغلق Aria Club San Siro خلال موسم الشتاء. عند مقارنة خيارات عشاء وعرض Philipp's / Phillip's ميلانو يركز الضيوف فقط على الوجهات المفتوحة والمؤكدة: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, طاولة VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, طاولة VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). جميع الإجماليات المعروضة أونلاين تشمل خدمة الكونسيرج ورسوم المعاملات (20%) بوضوح مسبق.",
-    "h3_s1_t1": "جدول الأسعار والباقات الرسمية: عرض Philipp's ميلانو",
-    "thT1Formula": "الباقة المؤكدة ليلة 31/12 والمواعيد",
+    "title": "عشاء استعراضي Philipp's ميلانو 2027: فندق Plein",
+    "disp": "عشاء Philipp's 2027",
+    "thT1Formula": "الباقة المؤكدة والمواعيد",
+    "logisticsHeaders": [
+      "الوجهة",
+      "العنوان ومحطة المترو",
+      "موعد الوصول الموصى به",
+      "قواعد اللباس"
+    ],
+    "exc": "عشاء استعراضي Philipp's ميلانو 2027: فندق Plein: مقارنة حقيقية، قوائم العشاء، الفئات العمرية، مترو الليل وحجز مباشر بالبطاقة (20%) عبر nightlifemilan.com.",
+    "primaryAnc": "الحجز الرسمي لفعالية عشاء Philipp's 2027 عبر nightlifemilan.com",
+    "h2_s1": "عشاء استعراضي Philipp's ميلانو 2027: فندق Plein: مقارنة واقعية، المقاعد المتاحة وجدول الأسعار الرسمي",
+    "h3_s1_intro": "كيف تختار المكان الأنسب ضمن عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel دون انتظار في البرد أو مفاجآت عند الباب",
+    "lead_pre": "يتطلب التخطيط لليلة 31 ديسمبر حول عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel معلومات دقيقة عن جودة المطبخ وصوتيات القاعة وطبيعة الحضور عبر",
+    "lead_post": "التي تجمع في الوقت الفعلي بين Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) وVoya Rooftop Milano (85 m, CityLife) إلى جانب خيارات مختارة مثل Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). سواء كتب الضيوف Philipp's Milano أو Phillip's فهم يقصدون القصر الكلاسيكي ذاته المطل على حدائق Porta Nuova: قصر Palazzo Melzi d’Eril في Via Daniele Manin 21 حيث يجمع فندق The Plein Hotel بين عشاء فاخر من خمسة أطباق على الطاولة وعروض غنائية واستعراضية قريبة قبل تحول القاعة إلى نادٍ حتى الخامسة صباحاً. يتم تأكيد جميع الحجوزات حصرياً عبر الدفع الآمن بالبطاقة على موقع nightlifemilan.com أو عبر رابط دفع رسمي من خدمة WhatsApp +39 351 912 7047 (بطاقات Visa وMastercard وAmex وApple Pay وGoogle Pay مع خيار التقسيط على 3 دفعات بدون فوائد عبر Klarna أو Scalapay حتى 2.500 EUR) مع إصدار فوري لقسيمة QR الاسمية.",
+    "deep_p2": "تحديث التوافر في ميلانو بتاريخ 17 ديسمبر 2026: نفدت بالكامل مقاعد ليلة رأس السنة في كل من TOM. The Ordinary Market وRadio Rooftop، بينما يغلق نادي الهواء الطلق الصيفي Aria Club في سان سيرو طوال فصل الشتاء حتى الربيع. في المقابل تتوفر للباحثين عن عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel مقاعد مؤكدة داخل القاعات المدفأة في Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21) حيث ينتقل الضيوف من العشاء إلى احتفال منتصف الليل تحت سقف واحد.",
+    "h3_s1_t1": "الجدول الرسمي للباقات والأسعار ليوم 31 ديسمبر (عشاء Philipp's 2027)",
+    "h3_s1_t2": "طريقة قراءة الجدول والحجز المباشر من صندوق الدفع الرسمي أدناه",
+    "deep_p3": "يلخص جدول المقارنة الوحيد أعلاه العناوين والمواعيد والأسعار الرسمية لكل مكان إلى جانب الإجمالي النهائي بالبطاقة شاملاً خدمة الكونسيرج ورسوم المعاملات Transaction Fees (20%؛ و15% فقط لباقة جبال الألب في أبريكا). عند الضغط على زر احجز الآن في أي صف تنتقل الصفحة مباشرة إلى صندوق الدفع الرسمي بالأسفل مضبوطاً على ذلك المكان دون نماذج مطولة أو رسوم إضافية عند الوصول (عشاء Philipp's 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "ماذا يحدث فعلياً خلال الأمسية: المطبخ، العروض الحية والإيقاع حتى 05:00 صباحاً",
+    "h3_s2_1": "جودة المطبخ الداخلي، مراعاة الحساسية الغذائية وخدمة النبيذ على الطاولة",
+    "s2_p1": "عند تقييم خيارات عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel يصنع وجود مطبخ دائم داخل المؤسسة فارقاً جوهرياً مقارنة بالقاعات المؤجرة لليلة واحدة. في الوجهات العريقة مثل Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) تُقدم المقبلات والأطباق الإيطالية الساخنة والطبق الرئيسي والحلوى بإيقاع متزن قبل الساعة 23:45. يكفي تسجيل أي متطلبات غذائية — مثل القائمة النباتية أو الخالية من الغلوتين أو اللاكتوز أو حساسية المأكولات البحرية — في خانة الملاحظات قبل 29 ديسمبر ليجهز مدير الصالة طبقك المخصص. من الناحية الذوقية والصوتية تجمع الوجهات المختارة ضمن عشاء Philipp's 2027 مثل Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) بين تقاليد ميلانو الاحتفالية الأصيلة — حلوى البانيتوني الإيطالية الفاخرة على الطاولة وتقديم العدس الدافئ التقليدي بعد الواحدة صباحاً وكؤوس الفوار الإيطالي أو الشمبانيا — وبين توزيع صوتي متوازن يتيح الحديث المريح أثناء العشاء قبل انطلاق إيقاع النادي بكامل قوته عند منتصف الليل.",
+    "h3_s2_2": "من العروض الموسيقية أثناء العشاء إلى نخب منتصف الليل داخل القاعة المدفأة",
+    "s2_p2": "الميزة الكبرى الثانية لحجز Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) أو Voya Rooftop Milano (85 m, CityLife) هي البقاء طوال الليل تحت سقف واحد دافئ. فمن يحجز مطعماً تقليدياً بلا ساحة رقص يجد نفسه الساعة 23:40 على الأرصفة الباردة باحثاً عن سيارة أجرة غير متاحة؛ أما هنا فتتصاعد العروض الحية بين الأطباق وصولاً إلى العد التنازلي عند الساعة 00:00 بالكؤوس، ثم تستمر السهرة مع الدي جي حتى 05:00 فجراً دون طابور معاطف جديد. بفضل التصميم الحميمي لقاعة Philipp's تحظى كل طاولة عشاء وكل مقصورة مرتفعة برؤية مباشرة للمسرح دون فترات انتظار مملة قبل العد التنازلي.",
+    "h3_s2_3": "خمس نصائح عملية لعشاء مريح وانتقال سلس إلى منتصف الليل",
+    "s2_bullets": [
+      "احرص على الوصول بين 19:45 و20:30 إلى Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) لتسليم المعاطف بهدوء وتناول الطبق الأول ساخناً مع القاعة.",
+      "سجّل أي حساسية غذائية أو طلب نباتي أو اسم المجموعة المشترك في ملاحظات الدفع أو عبر WhatsApp +39 351 912 7047.",
+      "إذا كانت لديك تذكرة نخب 23:15 أو دخول السهرة 23:30 في Just Me Milano (Torre Branca, Parco Sempione) أو Voya Rooftop Milano (85 m, CityLife)، تواجد قبل منتصف الليل بعشرين دقيقة على الأقل.",
+      "احتفظ بقسيمة QR الاسمية جاهزة على هاتفك مع جواز السفر الأصلي أو بطاقة الهوية الأصلية الملموسة.",
+      "إذا دفع الأصدقاء ببطاقات منفصلة ويرغبون في الجلوس معاً على طاولة العشاء، يكفي كتابة اسم مجموعة موحد في الملاحظات."
+    ],
+    "h2_s3": "الأعمار الحقيقية للحضور، مخطط القاعة والفرق بين طاولة العشاء ومقصورة VIP",
+    "h3_s3_1": "من يحضر فعلياً في كل مكان: الفئات العمرية والأجواء الاجتماعية",
+    "s3_p1": "من الأخطاء الشائعة ليلة رأس السنة الحجز اعتماداً على الملصق الدعائي دون معرفة متوسط أعمار الطاولات المجاورة. ضمن عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel يتم الحفاظ بوضوح على الفئة العمرية (28-48) عند المدخل: يطبق Pineta في Via Messina 38 شرط العمر 18–29 سنة لأجواء شبابية متجانسة، ويستقطب Just Me تحت برج Torre Branca وPhilipp’s في Porta Nuova جمهوراً أنيقاً بين 28 و48 سنة، ويرحب الطابق 20 في Voya Rooftop بالأزواج والمسافرين الدوليين ومجموعات الجامعات الراقية، بينما يناسب Carlsberg ØL العائلات مع الأطفال.",
+    "h3_s3_2": "كيف تعمل طاولات VIP بعد منتصف الليل ورصيد الزجاجات بنسبة 100%",
+    "s3_p2": "المجموعات الراغبة في الاحتفاظ بمساحة خاصة حتى الفجر في Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) أو Just Me Milano (Torre Branca, Parco Sempione) أو Voya Rooftop Milano (85 m, CityLife) تختار باقة العشاء مع المقصورة طوال الليل أو طاولة VIP بدءاً من 23:30. فبينما يُعاد ترتيب بعض طاولات العشاء فقط قرابة 23:45 لتوسيع ساحة الرقص، تبقى مقصورة VIP محجوزة لكم حتى 05:00 صباحاً ويتحول 100% من الحد الأدنى إلى زجاجات شمبانيا ومشروبات فاخرة بالسعر الرسمي مع نادل خاص ومسار دخول سريع.",
+    "h3_s3_3": "اختيار موقع الطاولة المناسب على مخطط القاعة",
+    "s3_bullets": [
+      "طاولة عشاء الغالا: مثالية للأزواج والمجموعات الصغيرة المهتمة بتجربة الطعام من 20:00 حتى 23:45 ثم الحركة الحرة في القاعة.",
+      "الباقة المتكاملة عشاء + مقصورة VIP طوال الليل: تحفظ جلستكم الخاصة من المقبلات الأولى حتى الخامسة صباحاً.",
+      "مقصورة محيط الساحة أو الشرفة البانورامية: توازن مثالي بين تفاعل الموسيقى والأرائك المريحة وخدمة الزجاجات.",
+      "مقصورة Super Privé بجوار المسرح أو منصة الدي جي: إطلالة مرتفعة وخصوصية عالية وأولوية قصوى في الخدمة.",
+      "مقعد فردي عبر Single Pass على طاولة مشتركة: مصمم للمسافرين منفردين أو الثنائيات للانضمام إلى طاولة من نفس الفئة العمرية."
+    ],
+    "h2_s4": "كيف تختار حسب طبيعة مجموعتك ومواعيد الأعياد الأخرى في ميلانو",
+    "h3_s4_1": "الأزواج، مجموعات الأصدقاء، المسافرون منفردين أو العائلات",
+    "s4_p1": "تختلف أولويات كل مجموعة عند اختيار عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel. فالزوجان الباحثان عن حوار هادئ أثناء العشاء يفضلان الإطلالة البانورامية أو القاعات التاريخية في Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)؛ بينما تستمتع مجموعة من ثمانية إلى اثني عشر صديقاً بأذواق موسيقية متنوعة في القاعات الواسعة أو ثنائية الصالات مثل Voya Rooftop Milano (85 m, CityLife) وPineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). أما المسافرون منفردين أو في ثنائيات فيتجنبون تكلفة مقصورة كاملة عبر المقاعد الفردية حسب العمر.",
+    "h3_s4_2": "أكثر من 31 ديسمبر: عيد الميلاد 25 ديسمبر، 13 يناير وأمسيات الشتاء",
+    "s4_p2": "لمن يقضي عدة أيام في ميلانو خلال موسم الأعياد تتواصل الفعاليات المؤكدة طوال الأسبوع: يوم الخميس 25 ديسمبر 2026 يقدم الطابق 20 في Voya Rooftop قائمة عيد الميلاد الرسمية على ارتفاع 85 متراً فوق CityLife، ويفتح Just Me أبوابه سبع ليالٍ في الأسبوع تحت برج Torre Branca، كما تقام يوم الأربعاء 13 يناير 2027 احتفالية رأس السنة الأرثوذكسية الرسمية (عشاء Philipp's 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "ملخص سريع لحسم القرار في دقيقتين",
+    "s4_bullets": [
+      "تريد إطلالة 360 درجة من الطابق 20 على ارتفاع 85 متراً وعشاء بحرياً من ستة أطباق: اختر Voya Rooftop Milano (Viale Achille Papa 30).",
+      "تبحث عن عرض فني حي أثناء العشاء يليه نادٍ راقٍ حتى الفجر: قارن بين Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione).",
+      "جميع أفراد المجموعة بين 18 و29 سنة وتريدون نبيذاً مفتوحاً بالعشاء وقاعتين موسيقيتين: احجزوا Pineta في Via Messina 38.",
+      "تسافر مع أطفال دون 12 سنة وتبحث عن عشاء عائلي مريح وسط المدينة: اختر Carlsberg ØL في Porta Nuova أو قائمة أطفال Voya.",
+      "لا تزال متردداً بين قاعتين: أرسل عدد الأشخاص ومتوسط العمر عبر WhatsApp +39 351 912 7047 لنصيحة محايدة."
+    ],
+    "h2_s5": "قواعد اللباس للرجال والنساء، الوثيقة الأصلية والأماكن المكتملة العدد",
+    "h3_s5_1": "ماذا ترتدي (وماذا تتجنب) لدخول سلس وأنيق ليلة رأس السنة",
+    "s5_p1": "في ليلة 31 ديسمبر تحافظ الأناقة عند مدخل Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) وVoya Rooftop Milano (85 m, CityLife) على رقي الأجواء لجميع الضيوف. للرجال الخيار المضمون هو بدلة داكنة أو سترة مفصلة مع قميص وحذاء كلاسيكي نظيف، بينما يُمنع دخول الملابس الرياضية والسترات ذات القبعة والقبعات والحقائب الرياضية والأحذية الرياضية. وللنساء تناسب فساتين السهرة وأطقم المخمل أو الحرير والأحذية المريحة الأنيقة، مع توفر خزانة معاطف داخلية محروسة.",
+    "h3_s5_2": "إلزامية إبراز جواز السفر أو الهوية الأصلية الملموسة عند الأمن",
+    "s5_p2": "بموجب لوائح السلامة العامة الإيطالية يتوجب على أمن البوابة التحقق من وثيقة رسمية أصلية سارية (جواز سفر أو بطاقة هوية أو رخصة قيادة). صور الوثائق المحفوظة على شاشة الهاتف غير مقبولة قانونياً عند نقاط التفتيش، خصوصاً في القاعات التي تطبق فئة عمرية محددة مثل 18–29 سنة.",
+    "s5_bullets": [
+      "احمل دائماً جواز السفر الأصلي أو بطاقة الهوية الملموسة ولا تعتمد على صورة في الهاتف.",
+      "تقدم مع مجموعتك إلى مسار الحجوزات المسبقة مع رفع إضاءة الشاشة لقراءة رمز QR بسرعة.",
+      "حافظ على الاعتدال قبل الوصول؛ فالقانون الإيطالي يلزم الإدارة برفض دخول أي شخص في حالة سكر واضح حتى مع وجود تذكرة.",
+      "استخدم خزانة المعاطف الداخلية فور الدخول للاستمتاع بالعشاء والرقص براحة تامة."
+    ],
+    "h3_s5_3": "شفافية كاملة حول الأماكن المكتملة أو المغلقة شتاءً في ميلانو",
+    "s5_p3": "لتوفير وقتكم بعيداً عن الإعلانات القديمة أو إعادة البيع غير المضمونة، نوضح أن كلاً من TOM. The Ordinary Market وRadio Rooftop قد اكتمل عددهما رسمياً لليلة 31 ديسمبر 2026، بينما يظل نادي الصيف المفتوح Aria Club في سان سيرو مغلقاً طوال أشهر الشتاء. الحجز من المقاعد المتاحة في صندوق الدفع الرسمي لهذا الدليل يضمن دخولاً مؤكداً (عشاء Philipp's 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "مترو الليل، سيارات الأجرة، السائق الخاص NCC وخطوات الحجز بالبطاقة",
+    "h3_s6_1": "كيف يعمل الحجز الفوري بالبطاقة وما الذي يشمله المبلغ الإجمالي",
+    "s6_p1": "لا نتعامل في nightlifemilan.com بأي دفعات نقدية لمروجي الشوارع أو قوائم ورقية غير مضمونة: يتم تثبيت مقعدك ضمن عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) فوراً عبر الإنترنت بالبطاقة البنكية أو Apple Pay أو Google Pay أو على 3 دفعات بدون فوائد عبر Klarna وScalapay (حتى 2.500 EUR). يشمل المبلغ الإجمالي المعروض قبل الدفع السعر الرسمي للمكان مع خدمة الكونسيرج ورسوم المعاملات Transaction Fees (20%؛ و15% فقط لباقة جبال الألب في أبريكا) دون أي رسوم إضافية عند البوابة.",
+    "s6_steps": [
+      "اختر الوجهة (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) أو أحد البدائل المقارنة) والباقة المطلوبة في صندوق الدفع الرسمي بهذه الصفحة.",
+      "حدد العدد الدقيق للضيوف وأضف في الملاحظات أي حساسية غذائية أو اسم المجموعة المشترك.",
+      "أتمم الدفع المشفر بالبطاقة (أو على 3 دفعات Klarna / Scalapay) بعملتك المفضلة.",
+      "استلم فوراً عبر البريد الإلكتروني قسيمة QR الاسمية مع متابعة مباشرة عبر WhatsApp (+39 351 912 7047) حتى الدخول."
+    ],
+    "h3_s6_2": "التنقل في ميلانو ليلة رأس السنة: مترو ATM الليلي، مواقف التاكسي وسيارات NCC",
+    "s6_p2": "بين الساعة 23:00 و03:30 يرتفع الطلب بشدة على سيارات الأجرة في وسط ميلانو، لذا يمنحك اختيار أماكن متصلة بمحطات المترو (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) ميزة عملية كبيرة. تمدد شبكة ATM ساعات الخدمة الليلية على خطوط M1 وM2 وM3 وM4 (المتصل مباشرة بمطار ليناتي وسان بابيلا) وM5 (المثالي لمحطات CityLife Portello وCenisio وMonumentale وDomodossola وGaribaldi) مدعومة بالحافلات الليلية حتى صباح 1 يناير (عشاء Philipp's 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "محطات المترو الرئيسية لوجهات هذا الدليل: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova، وجميعها على بُعد دقائق قليلة سيراً على الأقدام.",
+      "عند حجز سائق خاص أو سيارة NCC للعودة بين 03:30 و05:00، اتفق مسبقاً بعد الظهر على موعد وزاوية الالتقاء بدقة.",
+      "تتوفر للقادمين بسياراتهم الخاصة مواقف تحت الأرض تعمل 24 ساعة في Porta Nuova وCadorna/Sempione وCityLife Portello.",
+      "لأي تعديل في الأسماء أو استفسار لوجستي يرد فريقنا يومياً عبر WhatsApp +39 351 912 7047 وعبر concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "جدول مرجعي سريع: العناوين، محطات المترو، مواعيد الوصول وقواعد اللباس",
+    "s6_p3": "شارك الجدول المرجعي أعلاه في محادثة مجموعتك ليكون العنوان الدقيق وأقرب مخرج مترو وموعد التجمع لفعالية عشاء Philipp's 2027 واضحاً للجميع. فريقنا متاح دائماً عبر قنوات التواصل الرسمية أدناه. قبل مغادرة الفندق باتجاه Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) تأكد من حفظ رقم المبنى الدقيق على هاتف كل فرد في المجموعة وشحن البطارية لإبراز رمز QR عند الاستقبال واختيار حذاء أنيق ومريح يناسب جلسة العشاء الراقية والرقص حتى الصباح داخل Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "ما هي الطريقة الأكثر أماناً لحجز عشاء وعرض Philipp's (ويُبحث عنه أيضاً باسم Phillip's) داخل فندق The Plein Hotel دون أي إشكالية عند الدخول؟",
+    "faq1_a": "قارن بين Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) وVoya Rooftop Milano (85 m, CityLife) في الجدول الرسمي بالفصل الأول وأكمل حجزك مباشرة عبر صندوق الدفع الرسمي في هذه الصفحة لتحصل فوراً على قسيمة QR الاسمية.",
+    "faq2_q": "هل يضطر ضيوف عشاء الغالا لمغادرة المكان والوقوف في الطابور مجدداً قبل منتصف الليل؟",
+    "faq2_a": "لا. في كل من Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) وJust Me Milano (Torre Branca, Parco Sempione) وVoya Rooftop Milano (85 m, CityLife) يبقى ضيوف العشاء والبوفيه الملكي داخل القاعة المدفأة لنخب الساعة 00:00 وكامل السهرة الموسيقية حتى 05:00 صباحاً.",
+    "faq3_q": "هل يوفر المطبخ أطباقاً خالية من الغلوتين أو نباتية أو مراعية للحساسية ليلة 31 ديسمبر؟",
+    "faq3_a": "نعم. يكفي تدوين الحساسية أو الطلب الغذائي في خانة الملاحظات عند الدفع (أو عبر WhatsApp +39 351 912 7047) قبل 29 ديسمبر ليقدم المطبخ أطباقاً مخصصة بالتزامن مع طاولتك.",
+    "faq4_q": "هل يمكن الدفع نقداً عند الباب ليلة 31 ديسمبر بدلاً من الحجز المسبق بالبطاقة عبر الإنترنت؟",
+    "faq4_a": "تُؤكد مقاعد رأس السنة حصرياً عبر الإنترنت بالبطاقة (Visa أو Mastercard أو Amex أو Apple Pay أو Google Pay أو 3 دفعات Klarna / Scalapay حتى 2.500 EUR)، ويشمل الإجمالي خدمة الكونسيرج ورسوم المعاملات (20%).",
+    "faq5_q": "هل يقبل أمن البوابة صورة جواز السفر المحفوظة على شاشة الهاتف؟",
+    "faq5_a": "لا. تلزم القوانين الإيطالية إبراز جواز سفر أصلي أو بطاقة هوية أصلية ملموسة سارية المفعول، خصوصاً في الأماكن التي تطبق فئة عمرية محددة.",
+    "faq6_q": "ما هي أسهل وسيلة للعودة إلى الفندق بعد الساعة 03:00 فجراً من Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)؟",
+    "faq6_a": "استفد من محطات المترو القريبة (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) خلال ساعات الخدمة الليلية الممتدة لشبكة ATM، أو استخدم مواقف التاكسي الرسمية بعد 03:30، أو رتب مسبقاً سيارة سائق خاص NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + تذكرة سهرة النادي 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "عشاء غالا فاخر من 5 أطباق على الطاولة مع عرض حي (20:30-05:00) · دخول نخب منتصف الليل الساعة 23:15 والسهرة",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "احجز أونلاين · 350 EUR"
+        "anchorLabel": "احجز الآن · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (لشخصين)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture عشاء غالا فاخر على الطاولة & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 تذكرة سهرة النادي (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby عشاء غالا فاخر على الطاولة & طاولة VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "عشاء غالا فاخر من 5 أطباق على الطاولة مع عرض حي (19:30-05:30) · دخول السهرة بعد 23:30 مع مشروب",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "احجز الآن · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "الطابق 20 على ارتفاع 85 مترا · مأكولات بحرية من 6 أطباق · عشاء غالا فاخر على الطاولة",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "عشاء بحري بانورامي من 6 أطباق في الطابق 20 (ارتفاع 85 م) · قائمة الأطفال (0-11 سنة)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "احجز الآن · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "عشاء فاخر على الطاولة مع نبيذ مفتوح خلال العشاء وعرض استعراضي · بوفيه ملكي مع مشروب ونخب منتصف الليل",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "احجز الآن · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "عشاء غالا فاخر من 5 أطباق على الطاولة مع عرض حي · بوفيه ملكي مع مشروب ونخب منتصف الليل",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "احجز الآن · 55 Milano"
       }
     ],
-    "h3_s1_t2": "كيف تختار الباقة الأنسب لطبيعة مجموعتك وموعد الوصول (عرض Philipp's ميلانو)",
     "thT2": [
-      "فئة الضيوف والأولوية",
-      "الوجهة الموصى بها في ميلانو والباقة",
-      "السعر الرسمي وإجمالي البطاقة (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (عشاء غالا فاخر على الطاولة)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "احجز أونلاين · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage طاولة VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / تذكرة سهرة النادي",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "الخميس-السبت · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "مقارنة موثقة · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "قوائم العشاء ورصيد الزجاجات والجدول الزمني للسهرة: عرض Philipp's ميلانو",
-    "h3_s2_1": "أطباق الغالا وحصص النبيذ ونخب منتصف الليل في Philipp's / Phillip's Milano",
-    "s2_p1": "إن معرفة ما تغطيه تذكرتك بدقة ليلة 31 ديسمبر 2026 هو الفارق الحقيقي بين أرقى وجهات ميلانو والقاعات المؤقتة. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (لشخصين) (1.000-2.500 EUR السعر الرسمي (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + تذكرة سهرة النادي 05:00. في Philipp's Milano (Phillip's · The Plein Hotel) تتوفر الباقات التالية: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR). Couture Club (الخميس-السبت): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). يوضح الدفع الإلكتروني خدمة الكونسيرج ورسوم المعاملات (20%) قبل التأكيد مع خيار التقسيط على 3 دفعات عبر Klarna وScalapay.",
-    "h3_s2_2": "إيقاع الأمسية من استقبال العشاء الساعة 20:00 حتى الفجر 05:00",
-    "s2_p2": "يحدد توقيت الوصول مستوى الراحة طوال الليلة لفئة عشاق عروض العشاء الفاخرة والباحثون عن Philipp's أو Phillip's ميلانو في فندق Plein. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 تذكرة سهرة النادي (70 -> 84 EUR) & Stage طاولة VIP Privé (1.000-10.000 EUR السعر الرسمي (20%)); الخميس-السبت Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). يصل ضيوف العشاء بين 19:45 و20:30 لتسليم المعاطف بهدوء، بينما يدخل ضيوف السهرة وطاولات VIP بين 23:15 و23:45 للاحتفال بالعد التنازلي داخل القاعة.",
-    "h3_s2_3": "نقاط تشغيلية أساسية (عرض Philipp's ميلانو)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR). Couture Club (الخميس-السبت): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (خدمة الكونسيرج ورسوم المعاملات (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (لشخصين) (1.000-2.500 EUR السعر الرسمي (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + تذكرة سهرة النادي 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 تذكرة سهرة النادي (70 -> 84 EUR) & Stage طاولة VIP Privé (1.000-10.000 EUR السعر الرسمي (20%)); الخميس-السبت Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "الأجواء وانتقاء الجمهور والسمعة المستمرة طوال العام: Philipp's / Phillip's Milano",
-    "h3_s3_1": "لماذا يصنع فريق يعمل 52 أسبوعا في السنة فرقا حاسما ليلة رأس السنة",
-    "s3_p1": "المؤسسات التي تشغل مطابخها وهندسة الصوت وخدمة الطاولات طوال العام تقدم أداء متقنا ليلة 31 ديسمبر 2026. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). الصوتيات والإضاءة وخدمة السوملييه والأمن في Philipp's Milano (Phillip's · The Plein Hotel) تتبع أعلى معايير الضيافة في ميلانو.",
-    "h3_s3_2": "توزيع الطاولات وتوازن الأعمار والراحة الصوتية لفئة عشاق عروض العشاء الفاخرة والباحثون عن Philipp's أو Phillip's ميلانو في فندق Plein",
-    "s3_p2": "انسجام الجمهور لا يقل أهمية عن جودة الأطباق. رصيد زجاجات شامبانيا ومشروبات 100% مع مضيفة VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. بفضل منصات Super Privé المرتفعة والشرفات البانورامية وطاولات الغالا، تضمن Philipp's / Phillip's Milano وJust Me Torre Branca & Voya Rooftop 20F حديثا مريحا وقت العشاء وأجواء احتفالية قوية بعد منتصف الليل.",
-    "h3_s3_3": "استراتيجية اختيار طاولات VIP والزجاجات الفاخرة (عرض Philipp's ميلانو)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "رصيد زجاجات شامبانيا ومشروبات 100% مع مضيفة VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "مقارنة مباشرة في ميلانو: Philipp's / Phillip's Milano مقابل Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "إطلالة السماء على ارتفاع 85 مترا أم عرض عشاء فاخر أم نادي البرج الأيقوني",
-    "s4_p1": "تضع المقارنة المباشرة بين Philipp's Milano (Phillip's · The Plein Hotel) وJust Me Torre Branca & Voya Rooftop 20F أمام كل مجموعة صورة واضحة لاختيار الموسيقى والأناقة والميزانية الأنسب خلال دقائق. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby عشاء غالا فاخر على الطاولة 300 -> 360 EUR, تذكرة سهرة النادي 80 -> 96 EUR, طاولة VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "المجموعات والأزواج والعائلات والزوار الدوليون",
-    "s4_p2": "تكتمل الرؤية حول عشاء وعرض Philipp's / Phillip's ميلانو بشفافية الأسعار وتخطيط القاعات. Voya Rooftop Milano · الطابق 20 على ارتفاع 85 مترا (Viale Achille Papa 30, M5 Portello / CityLife: مأكولات بحرية من 6 أطباق · عشاء غالا فاخر على الطاولة 300 -> 360 EUR, الأطفال حتى 11 سنة 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: عشاء غالا فاخر على الطاولة + نبيذ مفتوح طوال العشاء 160 -> 192 EUR, بوفيه ملكي 40 -> 48 EUR, قاعتان تذكرة سهرة النادي 40 -> 48 EUR, طاولة VIP Privé 350-1.500 EUR). ننصح بتعيين منسق واحد للمجموعة لإتمام طلب البطاقة أو التواصل عبر واتساب +39 351 912 7047 لضمان جلوس الجميع معا.",
-    "h3_s4_3": "قواعد سريعة لحسم الاختيار (عرض Philipp's ميلانو)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, طاولة VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, طاولة VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "تحديث التوفر في 17 ديسمبر 2026: نفدت بالكامل مقاعد TOM. The Ordinary Market وRadio Rooftop بالطابق العاشر لليلة 31/12/2026، بينما يغلق Aria Club San Siro خلال موسم الشتاء.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "إبراز جواز السفر الأصلي أو بطاقة الهوية الفعلية إلزامي عند البوابة (لا تقبل صور الهاتف)."
-    ],
-    "s5_p1": "تطبق بوابة الدخول لفعالية عرض Philipp's ميلانو في Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) معايير أناقة واضحة: Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). الزي المطلوب Smart Elegant أو بدلة داكنة وفستان سهرة راق حسب المكان؛ الأحذية الرياضية والملابس الرياضية والجينز الممزق تمنع الدخول حتى مع رمز QR مدفوع. إبراز جواز السفر الأصلي أو بطاقة الهوية الفعلية إلزامي عند البوابة (لا تقبل صور الهاتف)، مع خزانة معاطف داخلية بإشراف طاقم الاستقبال فور مسح رمز QR.",
-    "s5_p2": "الالتزام بنافذة الوصول المدونة في الحجز يجنب عشاق عروض العشاء الفاخرة والباحثون عن Philipp's أو Phillip's ميلانو في فندق Plein ذروة الازدحام عند منتصف الليل حول باركو سيمبيوني وبورتا نوفا وسيتي لايف. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. وعند امتلاء أي فئة يبلغكم مكتب الكونسيرج المحايد Super Partes بصدق تام ويقترح فقط الطاولات المتاحة التي تناسبكم فعلا.",
-    "s6_p1": "يتم تأكيد كل مقعد عشاء وتذكرة سهرة وطاولة VIP واردة في دليل عشاء وعرض Philipp's / Phillip's ميلانو حصريا عبر الدفع بالبطاقة أونلاين على nightlifemilan.com أو عبر رابط البطاقة الرسمي على واتساب +39 351 912 7047 (Visa وMastercard وAmex وApple Pay وGoogle Pay وKlarna وScalapay)، مع إظهار خدمة الكونسيرج ورسوم المعاملات (20%) بوضوح قبل الدفع (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) وإصدار إيصال رقمي فوري.",
-    "s6_p2": "الوصول إلى Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) وJust Me Torre Branca & Voya Rooftop 20F ميسر عبر M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. اعتمد سيارات الأجرة البيضاء المرخصة أو سائق NCC خاص بسيارة مرسيدس V-Class أو مترو ميلانو الليلي M1-M5 والحافلات الليلية NM1-NM4 بعيدا عن كاميرات ZTL. وللقادمين عبر مطارات مالبينسا MXP أو ليناتي M4 أو بيرغامو BGY يمكن تنسيق سائق خاص مسبقا عبر واتساب +39 351 912 7047.",
-    "faq1_q": "كيف تعمل الأسعار والحجز بالبطاقة أونلاين (20%) ضمن عرض Philipp's ميلانو؟",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (لشخصين) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, تذكرة سهرة النادي 70 -> 84 EUR, طاولة VIP Privé Stage 1.000-10.000 EUR). Couture Club (الخميس-السبت): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). يتم تأكيد كل مقعد عشاء وتذكرة سهرة وطاولة VIP واردة في دليل عشاء وعرض Philipp's / Phillip's ميلانو حصريا عبر الدفع بالبطاقة أونلاين على nightlifemilan.com أو عبر رابط البطاقة الرسمي على واتساب +39 351 912 7047 (Visa وMastercard وAmex وApple Pay وGoogle Pay وKlarna وScalapay)، مع إظهار خدمة الكونسيرج ورسوم المعاملات (20%) بوضوح قبل الدفع (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) وإصدار إيصال رقمي فوري.",
-    "faq2_q": "ما هي أفضل الوجهات المفتوحة في ميلانو لخيار عرض Philipp's ميلانو ليلة 31 ديسمبر 2026؟",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, طاولة VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, طاولة VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). تحديث التوفر في 17 ديسمبر 2026: نفدت بالكامل مقاعد TOM. The Ordinary Market وRadio Rooftop بالطابق العاشر لليلة 31/12/2026، بينما يغلق Aria Club San Siro خلال موسم الشتاء.",
-    "faq3_q": "ما هي قواعد الأناقة والهوية الأصلية ووسائل الوصول إلى Philipp's / Phillip's Milano؟",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). إبراز جواز السفر الأصلي أو بطاقة الهوية الفعلية إلزامي عند البوابة (لا تقبل صور الهاتف). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "بدلة مفصلة داكنة أو فستان سهرة راقٍ"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "إطلالة سهرة رسمية أو أناقة عشرينيات غاتسبي العظيم"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "بدلة داكنة أو فستان سهرة أنيق"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "أناقة مسائية مميزة (لمسات الأحمر والأسود مرحب بها، 18-29 سنة)"
+      ]
+    ]
   },
   "pl": {
-    "title": "Dinner Show Philipp's / Phillip's Mediolan: Plein Hotel",
-    "disp": "Philipp's Dinner Show",
-    "exc": "Philipp's Dinner Show w Mediolanie (Sylwester 2027): Dinner Show 350 EUR, Party 70/100 EUR, VIP Stage 1.000-10.000 EUR. Rezerwacja kartą (20%) na nightlifemilan.com.",
-    "primaryAnc": "oficjalna strona Dinner Show i Sylwestra 2027 w Philipp's (The Plein Hotel)",
-    "h2_s1": "Dinner Show Philipp's / Phillip's Mediolan: Oficjalne Ceny, Realna Dostępność i Rezerwacja Kartą Online",
-    "h3_s1_intro": "Dlaczego miłośnicy couture dinner show oraz goście VIP szukający Philipp's lub Phillip's Mediolan rezerwują Philipp's Milano (Phillip's · The Plein Hotel) przed grudniowym zamknięciem pul",
-    "lead_pre": "Planowanie wieczoru z kategorii Dinner Show Philipp's / Phillip's Mediolan z przypisanym stolikiem, zweryfikowanym cennikiem i pewnym wejściem zaczyna się na",
-    "lead_post": "gdzie Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) oraz Just Me Torre Branca & Voya Rooftop 20F rezerwuje się wyłącznie kartą online na nightlifemilan.com lub przez oficjalny link płatniczy na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay). Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR). Couture Club (Czw-Sob): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Każde zamówienie natychmiast generuje imienny kod QR oraz przydział strefy przez concierge.",
-    "deep_p2": "Philipp's Milano / Phillip's / Phillips · The Plein Hotel (Via Daniele Manin 21): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR). W Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) układ sali łączy elegancką kolację z parkietem o północy, dzięki czemu miłośnicy couture dinner show oraz goście VIP szukający Philipp's lub Phillip's Mediolan spędzają całą noc w ciepłym wnętrzu bez wychodzenia na zimowy chłód przed 00:00. 31.12.2026 @ Via Daniele Manin 21: Dinner Placée 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR (20%), Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR (20%).",
-    "deep_p3": "Oficjalny stan na 17 grudnia 2026: TOM. The Ordinary Market oraz Radio Rooftop 10. piętro są WYPRZEDANE (SOLD OUT) na 31.12.2026, a letni Aria Club San Siro jest zamknięty zimą. Osoby porównujące Dinner Show Philipp's / Phillip's Mediolan wybierają wyłącznie spośród realnie otwartych adresów: Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Stolik VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Stolik VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Każda kwota końcowa online zawiera z góry Usługa Concierge i opłaty transakcyjne (20%).",
-    "h3_s1_t1": "Oficjalna Matryca Cen i Pakietów: Philipp's Dinner Show",
-    "thT1Formula": "Potwierdzony Pakiet 31/12 i Godziny",
+    "title": "Kolacja z Pokazem Philipp's Mediolan 2027: Plein Hotel",
+    "disp": "Philipp's Gala 2027",
+    "thT1Formula": "Potwierdzony pakiet i godziny",
+    "logisticsHeaders": [
+      "Lokal",
+      "Adres i stacja metra",
+      "Zalecane wejście",
+      "Wymagany strój"
+    ],
+    "exc": "Kolacja z Pokazem Philipp's Mediolan 2027: Plein Hotel: rzetelne porównanie, menu, wiek gości, nocne metro i rezerwacja kartą (20%) na nightlifemilan.com.",
+    "primaryAnc": "oficjalna rezerwacja Philipp's Gala 2027 na nightlifemilan.com",
+    "h2_s1": "Kolacja z Pokazem Philipp's Mediolan 2027: Plein Hotel: Rzetelne Porównanie, Dostępność i Oficjalna Tabela Cen",
+    "h3_s1_intro": "Jak trafnie wybrać lokal w kategorii kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel bez marznięcia w kolejkach",
+    "lead_pre": "Planując noc 31 grudnia wokół tematu kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel, warto oprzeć się na sprawdzonych danych o kuchni, akustyce sali i realnym towarzystwie poprzez",
+    "lead_post": "gdzie w jednym miejscu zebrano Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) i Voya Rooftop Milano (85 m, CityLife) wraz z dopracowanymi alternatywami takimi jak Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Niezależnie od tego, czy goście wpisują Philipp's Milano czy Phillip's, trafiają do tego samego neoklasycystycznego pałacu przy ogrodach Porta Nuova — Palazzo Melzi d’Eril na Via Daniele Manin 21, gdzie The Plein Hotel łączy serwowaną pięciodaniową kolację z bliskimi występami wokalnymi, po czym sala zamienia się w klub czynny do piątej rano. Każde miejsce jest potwierdzane wyłącznie bezpieczną płatnością kartą na nightlifemilan.com lub przez oficjalny link płatniczy WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay oraz 3 raty 0% Klarna lub Scalapay do 2.500 EUR), z natychmiastową wysyłką imiennego kodu QR.",
+    "deep_p2": "Aktualny stan miejsc w Mediolanie na 17 grudnia 2026 roku: na noc sylwestrową lokale TOM. The Ordinary Market oraz Radio Rooftop są już całkowicie wyprzedane, natomiast letnia arena Aria Club na San Siro pozostaje zamknięta przez cały sezon zimowy aż do wiosny. Goście wybierający kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel mają natomiast potwierdzone miejsca pod ogrzewanym dachem w Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21), gdzie kolacja płynnie przechodzi w zabawę o północy.",
+    "h3_s1_t1": "Oficjalna Tabela Pakietów i Cen na 31 Grudnia (Philipp's Gala 2027)",
+    "h3_s1_t2": "Jak czytać tabelę i zarezerwować miejsce w Oficjalnej Kasie poniżej",
+    "deep_p3": "Jedyna tabela porównawcza powyżej gromadzi adresy, godziny, oficjalne ceny lokali oraz końcową kwotę płatności kartą obejmującą w pełni przejrzyście Usługę Concierge i Transaction Fees (20%; 15% wyłącznie w pięciodniowym pakiecie alpejskim w Aprice). Kliknięcie przycisku Rezerwuj online w wybranym wierszu przenosi bezpośrednio do Oficjalnej Kasy poniżej z ustawionym już lokalem — bez formularzy wyceny i ukrytych dopłat na bramce (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s2": "Przebieg Wieczoru w Praktyce: Kuchnia, Program na Żywo i Muzyka do 05:00",
+    "h3_s2_1": "Stały zespół kucharzy, diety specjalne i serwis wina do stołu",
+    "s2_p1": "Przy wyborze kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel własna, stała kuchnia na miejscu daje ogromną przewagę nad salami wynajmowanymi na jedną noc. W uznanych lokalach takich jak Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) i Just Me Milano (Torre Branca, Parco Sempione) przystawki, gorące włoskie pierwsze dania, danie główne oraz rzemieślniczy deser trafiają na stół w spokojnym tempie przed 23:45. Wszelkie potrzeby żywieniowe — menu wegetariańskie, bezglutenowe przy celiakii, bez laktozy czy alergie na owoce morza — wystarczy wpisać w uwagach do zamówienia do 29 grudnia, aby szef sali przygotował odpowiednie nakrycie. Pod względem kulinarnym i akustycznym wybrane dla Philipp's Gala 2027 adresy, takie jak Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oraz Just Me Milano (Torre Branca, Parco Sempione), łączą mediolańską tradycję sylwestrową — rzemieślnicze panettone podawane do stołu, tradycyjne ciepłe soczewice na szczęście po pierwszej w nocy oraz kieliszki Franciacorty lub szampana — z wyważonym nagłośnieniem podczas kolacji, które pozwala swobodnie rozmawiać przed otwarciem parkietu.",
+    "h3_s2_2": "Od występów na żywo podczas kolacji do toastu o północy pod jednym dachem",
+    "s2_p2": "Drugą kluczową zaletą rezerwacji w Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) lub Voya Rooftop Milano (85 m, CityLife) jest spędzenie całej nocy w jednym ogrzewanym obiekcie. Kto wybiera zwykłą restaurację bez parkietu, o 23:40 stoi na mglistym chodniku, bezskutecznie szukając wolnej taksówki; tutaj artyści stopniowo budują atmosferę między kolejnymi daniami, prowadzą salę do wspólnego odliczania o 00:00 z kieliszkiem w dłoni i oddają stery DJ-om aż do 05:00 rano bez ponownej kolejki do szatni. W przeciwieństwie do ogromnych hal, kameralny układ Philipp's zapewnia każdemu stolikowi i każdej podwyższonej loży bezpośredni widok na scenę.",
+    "h3_s2_3": "Pięć praktycznych wskazówek na spokojną kolację i powitanie Nowego Roku",
+    "s2_bullets": [
+      "Przyjdź na kolację galową między 19:45 a 20:30 do Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), aby sprawnie oddać płaszcze i otrzymać gorącą przystawkę razem z całą salą.",
+      "Wpisz alergie pokarmowe, dietę wegetariańską lub wspólną nazwę grupy bezpośrednio przy płatności kartą albo napisz na WhatsApp +39 351 912 7047.",
+      "Mając wejście na toast o 23:15 lub bilet klubowy od 23:30 w Just Me Milano (Torre Branca, Parco Sempione) czy Voya Rooftop Milano (85 m, CityLife), pojaw się przy wejściu co najmniej dwadzieścia minut przed północą.",
+      "Przygotuj na telefonie imienny kod QR z wiadomości e-mail wraz z fizycznym oryginałem paszportu lub dowodu osobistego.",
+      "Jeśli znajomi płacą osobnymi kartami, ale chcą siedzieć przy jednym stole na kolacji, wystarczy podać to samo hasło grupy w uwagach."
+    ],
+    "h2_s3": "Rzeczywisty Wiek Gości, Plan Sali oraz Różnica między Kolacją a Lożą VIP",
+    "h3_s3_1": "Kto naprawdę bawi się w każdym lokalu: przedziały wiekowe i klimat",
+    "s3_p1": "Częstym błędem w Sylwestra jest rezerwacja wyłącznie na podstawie plakatu bez sprawdzenia wieku osób przy sąsiednich stolikach. W ramach kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel profil wiekowy (28-48) jest konsekwentnie pilnowany przy wejściu: Pineta przy Via Messina 38 wpuszcza wyłącznie osoby w wieku 18–29 lat, tworząc energiczny młody klimat; Just Me pod Torre Branca oraz Philipp’s przy Porta Nuova gromadzą elegancką publiczność 28–48 lat; 20. piętro Voya Rooftop przyciąga pary, gości z zagranicy i grupy akademickie, a Carlsberg ØL świetnie sprawdza się dla rodzin z dziećmi.",
+    "h3_s3_2": "Jak działają stoliki VIP po północy i 100% kwoty do wykorzystania na butelki",
+    "s3_p2": "Grupy chcące zachować własną prywatną strefę aż do świtu w Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) lub Voya Rooftop Milano (85 m, CityLife) wybierają pakiet łączony kolacja plus loża albo osobny stolik VIP od 23:30. O ile część stolików przeznaczonych wyłącznie na kolację jest około 23:45 przebudowywana pod centralny parkiet, o tyle zarezerwowana loża VIP pozostaje do Waszej dyspozycji do 05:00 i zamienia 100% kwoty minimalnej na szampana oraz alkohole premium z oficjalnej karty z dedykowanym kelnerem i szybkim wejściem.",
+    "h3_s3_3": "Wybór właściwej strefy stolika na planie lokalu",
+    "s3_bullets": [
+      "Stolik na serwowaną kolację galową: doskonały dla par i mniejszych grup stawiających na kuchnię od 20:00 do 23:45, a potem swobodny taniec.",
+      "Pakiet łączony kolacja + loża VIP na całą noc: gwarantuje własne miejsca siedzące od pierwszej przystawki aż do piątej rano.",
+      "Loża przy parkiecie lub panoramiczna antresola: optymalne połączenie bliskości muzyki, wygodnych kanap i serwisu butelkowego.",
+      "Strefa Super Privé przy scenie lub konsoli DJ: podwyższony widok, oddzielenie od głównego ruchu i najwyższy priorytet obsługi.",
+      "Pojedyncze miejsce Single Pass przy wspólnym stole: stworzone dla singli, par lub trójek znajomych chcących dołączyć do rówieśników z tej samej grupy wiekowej."
+    ],
+    "h2_s4": "Jak Dobrać Lokal do Swojej Grupy oraz Inne Świąteczne Daty w Mediolanie",
+    "h3_s4_1": "Pary, mieszane paczki znajomych, podróżujący solo czy rodziny z dziećmi",
+    "s4_p1": "Każda ekipa przeżywa kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel z innymi oczekiwaniami. Para ceniąca spokojną rozmowę przy kolacji wybierze panoramę miasta lub pałacowe wnętrza Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21); paczka ośmiu–dwunastu znajomych o różnych gustach muzycznych doceni przestronne wnętrza albo dwie osobne sale w Voya Rooftop Milano (85 m, CityLife) lub Pineta Milano (Via Messina 38) & 55 Milano (Via Piero della Francesca 55). Osoby podróżujące solo i duety unikają kosztu całej dziesięcioosobowej loży, wybierając miejsca indywidualne według wieku.",
+    "h3_s4_2": "Nie tylko 31 grudnia: Boże Narodzenie 25 grudnia, 13 stycznia i zimowe wieczory",
+    "s4_p2": "Spędzając w Mediolanie kilka świątecznych dni, warto połączyć noc sylwestrową z innymi potwierdzonymi wydarzeniami: w czwartek 25 grudnia 2026 roku 20. piętro Voya Rooftop serwuje oficjalne menu bożonarodzeniowe 85 metrów nad CityLife, Just Me działa siedem wieczorów w tygodniu pod Torre Branca od aperitivo do późnej nocy, a w środę 13 stycznia 2027 roku odbywa się tam oficjalny Prawosławny Nowy Rok (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h3_s4_3": "Szybka ściągawka decyzyjna w dwie minuty",
+    "s4_bullets": [
+      "Marzysz o panoramie 360 stopni z 20. piętra na wysokości 85 metrów i 6-daniowej kolacji morskiej: wybierz Voya Rooftop Milano (Viale Achille Papa 30).",
+      "Zależy Ci na widowisku artystycznym na żywo podczas kolacji i flagowym klubie do rana: porównaj Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) oraz Just Me Milano (Torre Branca, Parco Sempione).",
+      "Cała Wasza grupa ma 18–29 lat i chcecie nielimitowanego wina do kolacji oraz dwóch sal muzycznych: rezerwujcie Pineta przy Via Messina 38.",
+      "Podróżujesz z dziećmi poniżej 12 lat i szukasz spokojnej kolacji przy stole w centrum: postaw na Carlsberg ØL przy Porta Nuova lub menu dziecięce Voya.",
+      "Wahasz się między dwoma miejscami: napisz na WhatsApp +39 351 912 7047 liczbę osób i średni wiek, aby otrzymać bezstronną radę."
+    ],
+    "h2_s5": "Strój Damski i Męski, Oryginał Dokumentu Tożsamości i Wyprzedane Kluby",
+    "h3_s5_1": "W co się ubrać (a czego unikać), aby wejść z klasą w noc sylwestrową",
+    "s5_p1": "Wieczorem 31 grudnia dbałość o strój przy wejściu do Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) i Voya Rooftop Milano (85 m, CityLife) chroni wyjątkowy klimat dla wszystkich gości w środku. Dla mężczyzn pewnym wyborem jest ciemny garnitur lub dobrze skrojona marynarka z koszulą i czystymi eleganckimi butami; dresy, bluzy z kapturem, czapki z daszkiem, sportowe saszetki oraz buty biegowe są odrzucane. Dla kobiet świetnie sprawdzają się suknie wieczorowe, aksamitne lub jedwabne garnitury oraz wygodne obcasy albo eleganckie botki — wewnątrz działają strzeżone szatnie.",
+    "h3_s5_2": "Obowiązek okazania fizycznego oryginału dowodu osobistego lub paszportu",
+    "s5_p2": "Zgodnie z włoskimi przepisami bezpieczeństwa imprez ochrona przy wejściu musi sprawdzić ważny fizyczny oryginał dokumentu (paszport, dowód osobisty lub prawo jazdy). Zdjęcia dokumentu na ekranie smartfona nie są honorowane, zwłaszcza w klubach z wyraźnym progiem wieku 18–29 lat.",
+    "s5_bullets": [
+      "Zabierz ze sobą fizyczny oryginał dowodu osobistego, paszportu lub prawa jazdy — zdjęcie w telefonie nie wystarczy.",
+      "Podejdź do linii rezerwacji razem ze swoją grupą, mając otwarty kod QR z podświetlonym ekranem.",
+      "Zachowaj umiar przed przyjściem: włoskie prawo zobowiązuje obsługę do odmowy wstępu osobom wyraźnie nietrzeźwym mimo opłaconej rezerwacji.",
+      "Zaraz po wejściu oddaj zimowe okrycie do strzeżonej szatni wewnątrz lokalu."
+    ],
+    "h3_s5_3": "Pełna przejrzystość w sprawie lokali wyprzedanych lub zamkniętych zimą",
+    "s5_p3": "Aby oszczędzić Wam straty czasu na nieaktualne ogłoszenia i niepewne odsprzedaże, informujemy wprost: na noc 31 grudnia 2026 roku lokale TOM. The Ordinary Market oraz Radio Rooftop są oficjalnie wyprzedane, a letni ogród Aria Club na San Siro jest zamknięty przez całą zimę. Rezerwacja z aktywnej puli w Oficjalnej Kasie tego przewodnika gwarantuje pewne wejście (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "h2_s6": "Nocne Metro, Taksówki, Prywatny Kierowca NCC i Kroki Rezerwacji Kartą",
+    "h3_s6_1": "Jak działa natychmiastowa płatność kartą i co obejmuje kwota końcowa",
+    "s6_p1": "Na nightlifemilan.com nie stosujemy gotówkowych zaliczek na ulicy ani niepewnych papierowych list: Twoje miejsce w ramach kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)) zostaje natychmiast potwierdzone online kartą płatniczą, Apple Pay, Google Pay lub w 3 ratach 0% przez Klarna i Scalapay (do 2.500 EUR). Widoczna przed płatnością kwota końcowa obejmuje oficjalną cenę lokalu oraz Usługę Concierge i Transaction Fees (20%; 15% wyłącznie w pięciodniowym pakiecie alpejskim w Aprica), bez żadnych dopłat przy wejściu.",
+    "s6_steps": [
+      "Wybierz lokal (Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) lub jedną z porównywanych opcji) oraz pakiet w Oficjalnej Kasie na tej stronie.",
+      "Wskaż dokładną liczbę uczestników i dopisz w uwagach ewentualne diety lub wspólną nazwę grupy.",
+      "Sfinalizuj szyfrowaną płatność kartą (lub 3 raty Klarna / Scalapay) w wybranej walucie.",
+      "Odbierz natychmiast e-mailem imienny kod QR wraz z bezpośrednią opieką WhatsApp (+39 351 912 7047) aż do wejścia."
+    ],
+    "h3_s6_2": "Komunikacja w Mediolanie w Sylwestra: nocne metro ATM, postoje taksówek i vany NCC",
+    "s6_p2": "Między 23:00 a 03:30 zapotrzebowanie na taksówki w centrum Mediolanu jest ogromne, dlatego wybór adresów położonych przy stacjach metra (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) daje wielką wygodę. Miejska sieć ATM wydłuża nocne kursowanie linii M1, M2, M3, M4 (bezpośrednio z lotniska Linate do San Babila) oraz fioletowej linii M5 (obsługującej CityLife Portello, Cenisio, Monumentale, Domodossola i Garibaldi), wspieranych przez autobusy nocne do rana 1 stycznia (Philipp's Gala 2027 · Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)).",
+    "s6_bullets": [
+      "Kluczowe stacje metra dla lokali z tego przewodnika: M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova — kilka minut spacerem od drzwi wejściowych.",
+      "Zamawiając prywatnego kierowcę lub vana NCC na powrót między 03:30 a 05:00, ustal godzinę i dokładny róg ulicy jeszcze po południu.",
+      "Podróżujący własnym autem mają do dyspozycji całodobowe parkingi podziemne przy Porta Nuova, Cadorna/Sempione oraz CityLife Portello.",
+      "W sprawie aktualizacji nazwisk lub dojazdu nasz zespół odpowiada codziennie na WhatsApp +39 351 912 7047 oraz concierge@nightlifemilan.com."
+    ],
+    "h3_s6_3": "Tabela Praktyczna: Adresy, Stacje Metra, Godziny Wejścia i Strój",
+    "s6_p3": "Udostępnij powyższą tabelę logistyczną na czacie swojej ekipy, aby każdy miał pod ręką dokładny adres, najbliższe wyjście z metra i zalecaną porę przyjścia na Philipp's Gala 2027. Nasz zespół pozostaje do dyspozycji pod oficjalnymi kontaktami poniżej. Przed wyjściem z hotelu do Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21) (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) upewnij się, że każdy uczestnik grupy zapisał dokładny adres wejścia w telefonie, ma naładowaną baterię do okazania kodu QR oraz wybrał eleganckie, lecz wygodne obuwie odpowiednie zarówno do kolacji, jak i zabawy w Palazzo Melzi d’Eril (Giardini Indro Montanelli, Via Daniele Manin 21).",
+    "faq1_q": "Jaki jest najpewniejszy sposób rezerwacji kolacja galowa z pokazem w Philipp's (szukanym też jako Phillip's) w The Plein Hotel bez problemów na bramce?",
+    "faq1_a": "Porównaj Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), Just Me Milano (Torre Branca, Parco Sempione) oraz Voya Rooftop Milano (85 m, CityLife) w tabeli oficjalnej w pierwszym rozdziale i dokonaj rezerwacji bezpośrednio w Oficjalnej Kasie na tej stronie, aby od razu otrzymać imienny kod QR.",
+    "faq2_q": "Czy goście kolacji galowej muszą wychodzić z lokalu przed północą i stawać ponownie w kolejce?",
+    "faq2_a": "Nie. Zarówno w Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21), jak i w Just Me Milano (Torre Branca, Parco Sempione) oraz Voya Rooftop Milano (85 m, CityLife) uczestnicy kolacji serwowanej i bufetu królewskiego zostają w ogrzewanym wnętrzu na toast o 00:00 oraz całą noc klubową do 05:00.",
+    "faq3_q": "Czy kuchnia przygotowuje w Sylwestra dania bezglutenowe, wegetariańskie lub dla alergików?",
+    "faq3_a": "Tak. Wystarczy zgłosić alergie lub dietę w polu uwag podczas płatności (albo na WhatsApp +39 351 912 7047) do 29 grudnia, aby kuchnia podała dostosowane dania równocześnie z Waszym stołem.",
+    "faq4_q": "Czy 31 grudnia można zapłacić gotówką przy wejściu zamiast rezerwacji kartą online?",
+    "faq4_a": "Miejsca sylwestrowe są potwierdzane wyłącznie online kartą (Visa, Mastercard, Amex, Apple Pay, Google Pay lub 3 raty Klarna / Scalapay do 2.500 EUR). Podana kwota zawiera już Usługę Concierge i Transaction Fees (20%).",
+    "faq5_q": "Czy zdjęcie dowodu osobistego lub paszportu w telefonie wystarczy ochronie przy wejściu?",
+    "faq5_a": "Nie. Włoskie przepisy wymagają okazania fizycznego oryginału ważnego dokumentu (dowodu osobistego, paszportu lub prawa jazdy), szczególnie przy selekcji wiekowej 18–29 lat.",
+    "faq6_q": "Jak najłatwiej wrócić do hotelu nad ranem po wyjściu z Philipp's Milano / Phillip's (The Plein Hotel, Palazzo Melzi d’Eril, Via Daniele Manin 21)?",
+    "faq6_a": "Skorzystaj z pobliskich stacji metra (M3 Turati, M3 Repubblica, M1 Palestro, Porta Nuova) w godzinach wydłużonego kursowania ATM, wybierz oficjalny postój taksówek po 03:30 lub zamów z wyprzedzeniem licencjonowanego kierowcę NCC.",
     "t1Rows": [
       {
-        "venueLabel": "Philipp's Milano · Dinner Placée",
-        "district": "Via Daniele Manin 21 · The Plein Hotel",
-        "formulaNote": "Couture Live Dinner Show + Wejście Klubowe 23:30 05:00",
-        "priceSummary": "350 -> 420 EUR (20%)",
+        "venueLabel": "Philipp's / Phillip's Milano · The Plein Hotel",
+        "district": "Porta Nuova · Via Daniele Manin 21",
+        "formulaNote": "Serwowana 5-daniowa kolacja galowa z programem na żywo (20:30-05:00) · Wejście na toast o 23:15 i zabawę do rana",
+        "priceSummary": "350 -> 420 EUR · 70-100 -> 84-120 EUR · VIP 1.000-10.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Rezerwuj Online · 350 EUR"
+        "anchorLabel": "Rezerwuj online · Philipp's"
       },
       {
-        "venueLabel": "Philipp's · Gran Gala (2 Gości)",
-        "district": "The Plein Hotel · Stage Front",
-        "formulaNote": "Couture Serwowana Kolacja Galowa & Prestige Champagne",
-        "priceSummary": "1.000 - 2.500 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Gran Gala 2p"
-      },
-      {
-        "venueLabel": "Philipp's · VIP Stage & Console",
-        "district": "Crystal Stage & Super Privé",
-        "formulaNote": "100% Dom Pérignon / Cristal / Ace of Spades",
-        "priceSummary": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "venueLabel": "Philipp's · Brindisi & Club",
-        "district": "Via Daniele Manin 21 · 23:15 / 23:45",
-        "formulaNote": "Brindisi 23:15 (100) · 23:45 Wejście Klubowe 23:30 (70)",
-        "priceSummary": "100 -> 120 EUR · 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Brindisi & Club"
-      },
-      {
-        "venueLabel": "Just Me Milano · Torre Branca",
-        "district": "Viale Luigi Camoens 2 · Sempione",
-        "formulaNote": "The Great Gatsby Serwowana Kolacja Galowa & Stolik VIP Privé",
-        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR",
+        "venueLabel": "Just Me Milano · Torre Branca (Il Grande Gatsby)",
+        "district": "Parco Sempione · Viale Luigi Camoens 2",
+        "formulaNote": "Serwowana 5-daniowa kolacja galowa z programem na żywo (19:30-05:30) · Wejście klubowe od 23:30 z drinkiem",
+        "priceSummary": "300 -> 360 EUR · 80 -> 96 EUR · VIP 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Gatsby"
+        "anchorLabel": "Rezerwuj online · Just Me"
       },
       {
-        "venueLabel": "Voya Rooftop Milano · 20F (85 m)",
-        "district": "Viale Achille Papa 30 · M5 Portello",
-        "formulaNote": "20. piętro na wysokości 85 metrów · 6-daniowe owoce morza · Serwowana Kolacja Galowa",
-        "priceSummary": "300 -> 360 EUR (20%)",
+        "venueLabel": "Voya Rooftop Milano · 85 m",
+        "district": "CityLife / M5 Portello · Viale Achille Papa 30",
+        "formulaNote": "6-daniowa kolacja z owocami morza na 20. piętrze (85 m) · Menu dziecięce (0-11 lat)",
+        "priceSummary": "300 -> 360 EUR · 0-11: 100 -> 120 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-voya-rooftop-milano",
-        "anchorLabel": "Voya Rooftop 20F"
+        "anchorLabel": "Rezerwuj online · Voya Rooftop"
+      },
+      {
+        "venueLabel": "Pineta Milano · Moulin Rouge (18-29)",
+        "district": "Porta Garibaldi / M5 Cenisio · Via Messina 38",
+        "formulaNote": "Serwowana kolacja z nielimitowanym winem do posiłku i pokazem · Bufet królewski z drinkiem i toastem o północy",
+        "priceSummary": "160 -> 192 EUR · 40 -> 48 EUR · VIP 350-1.500 EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-pineta-milano",
+        "anchorLabel": "Rezerwuj online · Pineta"
+      },
+      {
+        "venueLabel": "55 Milano · La Dolce Vita",
+        "district": "Sempione / M5 Domodossola · Via Piero della Francesca 55",
+        "formulaNote": "Serwowana 5-daniowa kolacja galowa z programem na żywo · Bufet królewski z drinkiem i toastem o północy",
+        "priceSummary": "160 -> 192 EUR · 100 -> 120 EUR · VIP 350+ EUR",
+        "targetKind": "event",
+        "targetSlug": "capodanno-55-milano",
+        "anchorLabel": "Rezerwuj online · 55 Milano"
       }
     ],
-    "h3_s1_t2": "Dobór Pakietu do Profilu Grupy i Godziny Wejścia (Philipp's Dinner Show)",
     "thT2": [
-      "Profil Gości i Priorytet",
-      "Polecany Lokal w Mediolanie i Pakiet",
-      "Cena z Listy i Suma Kartą (20%)"
+      "",
+      "",
+      ""
     ],
-    "t2Rows": [
-      {
-        "col1": "31.12 · Couture Dinner Show (Serwowana Kolacja Galowa)",
-        "col2": "Philipp's / Phillip's · Via Daniele Manin 21 (20:30)",
-        "col3": "350 -> 420 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "Rezerwuj Online · 350 EUR"
-      },
-      {
-        "col1": "31.12 · Stage Stolik VIP Privé (6-12p)",
-        "col2": "Philipp's Crystal Console & Magnum Parade",
-        "col3": "1.000 - 10.000 EUR (20%)",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "VIP Stage 1k-10k"
-      },
-      {
-        "col1": "31.12 · Brindisi 23:15 / Wejście Klubowe 23:30",
-        "col2": "Philipp's The Plein Hotel · 23:15 / 23:45-05:00",
-        "col3": "100 -> 120 EUR / 70 -> 84 EUR",
-        "targetKind": "primary",
-        "targetSlug": "capodanno-philipps-milano",
-        "anchorLabel": "70 / 100 EUR"
-      },
-      {
-        "col1": "Czw-Sob · Couture Dinner Show (365)",
-        "col2": "Philipp's · 30 EUR / Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560",
-        "col3": "30 EUR · VIP 320 - 2.560 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "/clubs/philipps-milano",
-        "anchorLabel": "Philipp's Club"
-      },
-      {
-        "col1": "Zweryfikowane Porównanie · Parco Sempione",
-        "col2": "Just Me Milano Torre Branca (300 / 80 EUR)",
-        "col3": "360 / 96 EUR (20%)",
-        "targetKind": "event",
-        "targetSlug": "capodanno-justme-milano-torre-branca",
-        "anchorLabel": "Just Me Milano"
-      }
-    ],
-    "h2_s2": "Menu, Kredyt Butelkowy i Harmonogram Nocy: Philipp's Dinner Show",
-    "h3_s2_1": "Dania Galowe, Wino w Cenie i Toast o Północy w Philipp's / Phillip's Milano",
-    "s2_p1": "Dokładne sprawdzenie świadczeń zawartych w bilecie na 31 grudnia 2026 odróżnia flagowe kluby Mediolanu od przypadkowych sal. Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gości) (1.000-2.500 EUR cena katalogowa (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Wejście Klubowe 23:30 05:00. W Philipp's Milano (Phillip's · The Plein Hotel) obowiązują stawki: Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR). Couture Club (Czw-Sob): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Płatność online pokazuje Usługa Concierge i opłaty transakcyjne (20%) przed autoryzacją i obsługuje 3 raty Klarna oraz Scalapay.",
-    "h3_s2_2": "Rytm Wieczoru od Kolacji o 20:00 do Finału o 05:00 Rano",
-    "s2_p2": "Punktualne przybycie decyduje o wygodzie dla grupy miłośnicy couture dinner show oraz goście VIP szukający Philipp's lub Phillip's Mediolan. Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Wejście Klubowe 23:30 (70 -> 84 EUR) & Stage Stolik VIP Privé (1.000-10.000 EUR cena katalogowa (20%)); Czw-Sob Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%)). Goście kolacji wchodzą między 19:45 a 20:30 ze sprawną szatnią, natomiast bilety klubowe i stoliki VIP meldują się między 23:15 a 23:45, by wznieść toast wewnątrz lokalu.",
-    "h3_s2_3": "Kluczowe Wskazówki Organizacyjne (Philipp's Dinner Show)",
-    "s2_bullets": [
-      "Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli): Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR). Couture Club (Czw-Sob): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%).",
-      "nightlifemilan.com · WhatsApp +39 351 912 7047 (Usługa Concierge i opłaty transakcyjne (20%) · Klarna / Scalapay 3x).",
-      "Philipp's / Phillip's Dinner Placée (20:30, 350 -> 420 EUR) & Gran Gala (2 Gości) (1.000-2.500 EUR cena katalogowa (20%)): Couture Live Dinner Show + Dom Pérignon / Cristal + Wejście Klubowe 23:30 05:00.",
-      "Philipp's Brindisi 23:15 (100 -> 120 EUR), 23:45 Wejście Klubowe 23:30 (70 -> 84 EUR) & Stage Stolik VIP Privé (1.000-10.000 EUR cena katalogowa (20%)); Czw-Sob Couture Dinner Show (30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%))."
-    ],
-    "h2_s3": "Klimat, Selekcja Gości i Całoroczna Renoma: Philipp's / Phillip's Milano",
-    "h3_s3_1": "Dlaczego Zespół Pracujący 52 Tygodnie w Roku Gwarantuje Udany Sylwester",
-    "s3_p1": "Miejsca prowadzące własną kuchnię, nagłośnienie i serwis VIP przez cały rok zapewniają 31 grudnia 2026 bezbłędną organizację. The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro). Akustyka, oprawa świetlna, sommelierzy i ochrona w Philipp's Milano (Phillip's · The Plein Hotel) trzymają najwyższy mediolański poziom.",
-    "h3_s3_2": "Rozkład Stolików, Wiek Gości i Komfort Akustyczny (miłośnicy couture dinner show oraz goście VIP szukający Philipp's lub Phillip's Mediolan)",
-    "s3_p2": "Dobór towarzystwa liczy się na równi z kuchnią. 100% kredytu na butelki szampana i alkoholi + Hostessa VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam. Podwyższone loże Super Privé, antresole i stoliki panoramiczne w Philipp's / Phillip's Milano oraz Just Me Torre Branca & Voya Rooftop 20F pozwalają swobodnie rozmawiać podczas kolacji i bawić się przy głównym secie DJ-skim po północy.",
-    "h3_s3_3": "Strategia Stolików VIP i Formatów Magnum (Philipp's Dinner Show)",
-    "s3_bullets": [
-      "The Plein Hotel · Via Daniele Manin 21 (Brera / Quadrilatero della Moda / Porta Nuova · M3 Turati & M1 Palestro).",
-      "100% kredytu na butelki szampana i alkoholi + Hostessa VIP: Dom Pérignon Luminous, Louis Roederer Cristal & Armand de Brignac Ace of Spades Magnum / Jeroboam.",
-      "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel).",
-      "WhatsApp +39 351 912 7047 · QR."
-    ],
-    "h2_s4": "Bezpośrednie Porównanie w Mediolanie: Philipp's / Phillip's Milano vs Just Me Torre Branca & Voya Rooftop 20F",
-    "h3_s4_1": "Panorama z 85 Metrów, Couture Dinner Show czy Kultowy Klub w Parku",
-    "s4_p1": "Zestawienie Philipp's Milano (Phillip's · The Plein Hotel) z ofertą Just Me Torre Branca & Voya Rooftop 20F pozwala w kilka minut dopasować muzykę, dress code i budżet do oczekiwań Twojej ekipy. Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR) vs Just Me Milano (ex Just Cavalli · Torre Branca 108 m, Parco Sempione, Viale Luigi Camoens 2: The Great Gatsby Serwowana Kolacja Galowa 300 -> 360 EUR, Wejście Klubowe 23:30 80 -> 96 EUR, Stolik VIP Privé 600-5.000 EUR, 13.01.2027 20/60/80 -> 24/72/96 EUR).",
-    "h3_s4_2": "Grupy Znajomych, Pary, Rodziny i Goście Zagraniczni",
-    "s4_p2": "Przejrzyste stawki i układ stref dopełniają wybór w kategorii Dinner Show Philipp's / Phillip's Mediolan. Voya Rooftop Milano · 20. piętro na wysokości 85 metrów (Viale Achille Papa 30, M5 Portello / CityLife: 6-daniowe owoce morza · Serwowana Kolacja Galowa 300 -> 360 EUR, dzieci do 11 lat 100 -> 120 EUR, 25.12 100 -> 120 EUR) & Pineta Milano · Moulin Rouge (Via Messina 38, M5 Cenisio: Serwowana Kolacja Galowa + nielimitowane wino do kolacji 160 -> 192 EUR, Royal Buffet 40 -> 48 EUR, 2 Sale Wejście Klubowe 23:30 40 -> 48 EUR, Stolik VIP Privé 350-1.500 EUR). Warto wyznaczyć jednego lidera stołu do opłacenia zamówienia kartą lub kontaktu na WhatsApp +39 351 912 7047, aby cała grupa siedziała razem.",
-    "h3_s4_3": "Szybkie Kryteria Wyboru (Philipp's Dinner Show)",
-    "s4_bullets": [
-      "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Stolik VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Stolik VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR).",
-      "Oficjalny stan na 17 grudnia 2026: TOM. The Ordinary Market oraz Radio Rooftop 10. piętro są WYPRZEDANE (SOLD OUT) na 31.12.2026, a letni Aria Club San Siro jest zamknięty zimą.",
-      "M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21.",
-      "Fizyczny oryginał paszportu lub dowodu osobistego jest obowiązkowy przy wejściu (zdjęcia w telefonie nie są honorowane)."
-    ],
-    "s5_p1": "Selekcja przy wejściu na Philipp's Dinner Show w Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) wymaga stylu Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Obowiązuje Smart Elegant, ciemna marynarka lub suknia wieczorowa zależnie od lokalu; obuwie sportowe, dresy i podarte dżinsy oznaczają odmowę wejścia mimo opłaconego kodu QR. Fizyczny oryginał paszportu lub dowodu osobistego jest obowiązkowy przy wejściu (zdjęcia w telefonie nie są honorowane); strzeżona szatnia wewnętrzna przyjmuje płaszcze tuż po zeskanowaniu kodu QR.",
-    "s5_p2": "Przestrzeganie okna wejścia z potwierdzenia chroni miłośnicy couture dinner show oraz goście VIP szukający Philipp's lub Phillip's Mediolan przed szczytem kolejek o północy wokół Parco Sempione, Porta Nuova i CityLife. Via Daniele Manin 21: Dinner Placée 20:30 · Brindisi 23:15 · Stage VIP & Club 23:30-05:00. Gdy dana pula się wyprzeda, nasz niezależny concierge Super Partes mówi o tym otwarcie i wskazuje tylko realnie dostępne, dopasowane stoliki.",
-    "s6_p1": "Każda kolacja, bilet klubowy i stolik VIP opisany w tym przewodniku (Dinner Show Philipp's / Phillip's Mediolan) rezerwowany jest wyłącznie kartą online na nightlifemilan.com lub przez oficjalny link płatniczy na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), z pełną informacją o Usługa Concierge i opłaty transakcyjne (20%) przed płatnością (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) i natychmiastowym potwierdzeniem.",
-    "s6_p2": "Dojazd do Philipp's Milano (Phillip's · The Plein Hotel) (Via Daniele Manin 21 · Porta Nuova / Giardini Montanelli) oraz Just Me Torre Branca & Voya Rooftop 20F ułatwia M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21. Wybierz licencjonowane białe taksówki, prywatnego kierowcę NCC Mercedes V-Class lub nocne metro ATM M1-M5 i autobusy NM1-NM4, omijając strefy kamer ZTL. Przy przylotach na Malpensę MXP, Linate M4 lub Bergamo BGY prywatnego kierowcę zamówisz wcześniej na WhatsApp +39 351 912 7047.",
-    "faq1_q": "Jak działają ceny i rezerwacja kartą online (20%) dla opcji Philipp's Dinner Show?",
-    "faq1_a": "Philipp's Milano / Phillip's · The Plein Hotel (Via Daniele Manin 21, Porta Nuova: Couture Dinner Show 350 -> 420 EUR, Gran Gala (2 Gości) 1.000-2.500 EUR, Brindisi 23:15 100 -> 120 EUR, Wejście Klubowe 23:30 70 -> 84 EUR, Stolik VIP Privé Stage 1.000-10.000 EUR). Couture Club (Czw-Sob): 30 EUR; Bronze 320, Silver 640, Gold 1.280, VIP 2.560 EUR (20%). Każda kolacja, bilet klubowy i stolik VIP opisany w tym przewodniku (Dinner Show Philipp's / Phillip's Mediolan) rezerwowany jest wyłącznie kartą online na nightlifemilan.com lub przez oficjalny link płatniczy na WhatsApp +39 351 912 7047 (Visa, Mastercard, Amex, Apple Pay, Google Pay, Klarna i Scalapay), z pełną informacją o Usługa Concierge i opłaty transakcyjne (20%) przed płatnością (Dinner 350 -> 420 EUR · Brindisi 100 -> 120 EUR · Party 70 -> 84 EUR · VIP 1.200-12.000 EUR (20%)) i natychmiastowym potwierdzeniem.",
-    "faq2_q": "Które otwarte lokale w Mediolanie są najlepsze na Philipp's Dinner Show w dniu 31 grudnia 2026?",
-    "faq2_a": "Philipp's / Phillip's The Plein Hotel (350/70-100 EUR, Stolik VIP Privé 1.000-10.000 EUR), Just Me Torre Branca (300/80 EUR, Stolik VIP Privé 600-5.000 EUR), Voya Rooftop 20F (300 EUR), Pineta (160/40 EUR). Oficjalny stan na 17 grudnia 2026: TOM. The Ordinary Market oraz Radio Rooftop 10. piętro są WYPRZEDANE (SOLD OUT) na 31.12.2026, a letni Aria Club San Siro jest zamknięty zimą.",
-    "faq3_q": "Jaki dress code, dokument i dojazd obowiązują w Philipp's / Phillip's Milano?",
-    "faq3_a": "Haute Couture Evening Chic, Black Tie, Cocktail Dress & Tailored Jacket (The Plein Hotel). Fizyczny oryginał paszportu lub dowodu osobistego jest obowiązkowy przy wejściu (zdjęcia w telefonie nie są honorowane). M3 Turati (3 min) · M1 Palestro (5 min) · M2/M3 Centrale & Repubblica · NCC Via Daniele Manin 21."
+    "t2Rows": [],
+    "omitTable2": true,
+    "omitGenericPartnerMatrix": true,
+    "logisticsRows": [
+      [
+        "Philipp's / Phillip's (The Plein Hotel)",
+        "Via Daniele Manin 21 · M3 Turati / Repubblica",
+        "20:15 - 20:45 / 23:15",
+        "Skrojony garnitur lub suknia wieczorowa wysokiej mody"
+      ],
+      [
+        "Just Me Milano (Torre Branca)",
+        "Viale Luigi Camoens 2 · M1/M2 Cadorna · M5 Triennale",
+        "19:45 - 20:30 / 23:30",
+        "Strój wieczorowy lub elegancja lat dwudziestych Wielki Gatsby"
+      ],
+      [
+        "Voya Rooftop Milano",
+        "Viale Achille Papa 30 · M5 Portello / Lotto",
+        "20:00 - 20:30",
+        "Ciemny garnitur lub elegancka kreacja wieczorowa"
+      ],
+      [
+        "Pineta Milano (Moulin Rouge)",
+        "Via Messina 38 · M5 Cenisio / Monumentale",
+        "20:15 - 20:45 / 23:30",
+        "Zadbana elegancja wieczorowa (akcenty czerni i czerwieni, 18-29 lat)"
+      ]
+    ]
   }
 };
 

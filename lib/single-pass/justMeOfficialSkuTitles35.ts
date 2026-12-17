@@ -6,7 +6,7 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Standard official entry ticket for The Great Gatsby party beneath Torre Branca, open to solo guests, couples, and friend groups (without placement into shared Single Pass groups)."
     },
     "it": {
-      "title": "JustMe Milano · Ingresso Club Dopocena + 1 Drink (dalle 23:30)",
+      "title": "JustMe Milano · Ingresso Club Dopocena + 1 Consumazione (dalle 23:30)",
       "description": "Biglietto ufficiale standard per il party The Great Gatsby sotto la Torre Branca, aperto a singoli, coppie e gruppi di amici (senza inserimento nei tavoli condivisi Single Pass)."
     },
     "es": {
@@ -18,7 +18,7 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Billet officiel standard pour la soirée The Great Gatsby sous la Torre Branca, ouvert aux visiteurs individuels, couples et groupes d’amis (hors tables partagées Single Pass)."
     },
     "de": {
-      "title": "JustMe Milano · Club-Eintritt Silvesterparty + 1 Drink (ab 23:30 Uhr)",
+      "title": "JustMe Milano · Club-Eintritt Silvesterparty + 1 Getränk (ab 23:30 Uhr)",
       "description": "Offizielles Standardticket für die The-Great-Gatsby-Party unter der Torre Branca für Einzelgäste, Paare und Freundesgruppen (ohne Zuordnung zu geteilten Single-Pass-Tischen)."
     },
     "pt": {
@@ -26,7 +26,7 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Bilhete oficial padrão para a festa The Great Gatsby sob a Torre Branca, aberto a visitantes individuais, casais e grupos de amigos (sem integração nas mesas partilhadas Single Pass)."
     },
     "nl": {
-      "title": "JustMe Milano · Clubtoegang After-Dinner + 1 Drink (vanaf 23:30)",
+      "title": "JustMe Milano · Clubtoegang + 1 Drankje (vanaf 23:30)",
       "description": "Standaard officieel toegangsticket voor het The Great Gatsby-feest onder de Torre Branca, geschikt voor individuele bezoekers, koppels en vriendengroepen (zonder indeling in gedeelde Single Pass-groepen)."
     },
     "ru": {
@@ -54,11 +54,11 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Standardna službena ulaznica za party The Great Gatsby ispod Torre Brance za pojedince, parove i društva (bez uključivanja u dijeljene Single Pass stolove)."
     },
     "cs": {
-      "title": "JustMe Milano · Večerní vstup do klubu + 1 drink (od 23:30)",
+      "title": "JustMe Milano · Večerní vstup do klubu + 1 nápoj (od 23:30)",
       "description": "Standardní oficiální vstupenka na party The Great Gatsby pod Torre Branca pro jednotlivce, páry i skupiny přátel (bez zařazení do sdílených stolů Single Pass)."
     },
     "da": {
-      "title": "JustMe Milano · Natklub-entré + 1 drink (fra 23:30)",
+      "title": "JustMe Milano · Natklub-entré + 1 genstand (fra 23:30)",
       "description": "Officiel standardbillet til The Great Gatsby-festen under Torre Branca for individuelle gæster, par og vennegrupper (uden placering ved delte Single Pass-borde)."
     },
     "et": {
@@ -66,7 +66,7 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Ametlik tavapilet The Great Gatsby peole Torre Branca all üksikkülalistele, paaridele ja sõpruskondadele (ilma paigutuseta jagatud Single Passi laudadesse)."
     },
     "fi": {
-      "title": "JustMe Milano · Illallisen jälkeinen klubisisäänpääsy + 1 drinkki (klo 23:30 alkaen)",
+      "title": "JustMe Milano · Illallisen jälkeinen klubisisäänpääsy + 1 juomaki (klo 23:30 alkaen)",
       "description": "Virallinen peruslippu The Great Gatsby -juhlaan Torre Brancan alla yksittäisille vieraille, pareille ja kaveriporukoille (ei sisällä paikkaa jaetuissa Single Pass -pöydissä)."
     },
     "el": {
@@ -90,19 +90,19 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Oficialus standartinis bilietas į The Great Gatsby vakarėlį po Torre Branca pavieniams svečiams, poroms ir draugų kompanijoms (be priskyrimo bendriems Single Pass stalams)."
     },
     "mt": {
-      "title": "JustMe Milano · Dħul fil-Klabb Wara l-Ikla + 1 Drink (minn 23:30)",
+      "title": "JustMe Milano · Dħul fil-Klabb Wara l-Ikla + 1 xarba (minn 23:30)",
       "description": "Biljett uffiċjali standard għall-festa The Great Gatsby taħt Torre Branca għal individwi, koppji u gruppi ta’ ħbieb (mingħajr tqegħid fl-imwejjed maqsuma Single Pass)."
     },
     "pl": {
-      "title": "JustMe Milano · Wejście do klubu po kolacji + 1 drink (od 23:30)",
+      "title": "JustMe Milano · Wejście do klubu po kolacji + 1 napój (od 23:30)",
       "description": "Oficjalny bilet standardowy na imprezę The Great Gatsby pod Torre Branca dla singli, par i grup znajomych (bez przypisania do wspólnych stolików Single Pass)."
     },
     "ro": {
-      "title": "JustMe Milano · Intrare Club După Cină + 1 Drink (de la 23:30)",
+      "title": "JustMe Milano · Intrare Club După Cină + 1 băutură (de la 23:30)",
       "description": "Bilet oficial standard la petrecerea The Great Gatsby sub Torre Branca pentru persoane singure, cupluri și grupuri de prieteni (fără includere la mesele partajate Single Pass)."
     },
     "sk": {
-      "title": "JustMe Milano · Nočný vstup do klubu + 1 drink (od 23:30)",
+      "title": "JustMe Milano · Nočný vstup do klubu + 1 nápoj (od 23:30)",
       "description": "Štandardná oficiálna vstupenka na párty The Great Gatsby pod Torre Branca pre jednotlivcov, páry a skupiny priateľov (bez zaradenia k zdieľaným stolom Single Pass)."
     },
     "sl": {
@@ -110,11 +110,11 @@ const JUSTME_OFFICIAL_SKU_TITLES_35: Record<string, Record<string, { title: stri
       "description": "Standardna uradna vstopnica za zabavo The Great Gatsby pod Torre Branco za posameznike, pare in družbe (brez vključitve za deljene mize Single Pass)."
     },
     "sv": {
-      "title": "JustMe Milano · Nattklubbsentré efter middagen + 1 drink (från 23:30)",
+      "title": "JustMe Milano · Nattklubbsentré efter middagen + 1 dryck (från 23:30)",
       "description": "Officiell standardbiljett till The Great Gatsby-festen under Torre Branca för sologäster, par och kompisgäng (utan placering vid delade Single Pass-bord)."
     },
     "no": {
-      "title": "JustMe Milano · Nattklubbinngang etter middag + 1 drink (fra 23:30)",
+      "title": "JustMe Milano · Nattklubbinngang etter middag + 1 drikke (fra 23:30)",
       "description": "Offisiell standardbillett til The Great Gatsby-festen under Torre Branca for enkeltpersoner, par og vennegjenger (uten plassering ved delte Single Pass-bord)."
     },
     "is": {
