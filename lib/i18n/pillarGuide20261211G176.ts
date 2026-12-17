@@ -29,7 +29,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Target 18-29/32: Buffet/Club 40 EUR list, Gran Cenone Moulin Rouge 160 EUR list, shared VIP table quotas",
+        "formulaNote": "Target 18-29: Buffet/Club 40 EUR list, Gran Cenone Moulin Rouge 160 EUR list, shared VIP table quotas",
         "priceSummary": "48 EUR / 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -202,7 +202,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Target 18-29/32: Buffet/Club 40 EUR listino, Gran Cenone Moulin Rouge 160 EUR listino, quote tavolo VIP condiviso",
+        "formulaNote": "Target 18-29: Buffet/Club 40 EUR listino, Gran Cenone Moulin Rouge 160 EUR listino, quote tavolo VIP condiviso",
         "priceSummary": "48 EUR / 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -309,7 +309,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s2_p2": "Prenotare un intero tavolo VIP da soli ha senso solo per una grande festa privata, e anche allora il conto pesa. A REPVBLIC i tavoli costano 600 e 1.200 EUR, a 55 Milano il VIP è 350 EUR e a Just Me Milano il Gran Cenone arriva a 360 EUR online a persona. Il Single Pass abbatte questa barriera: paghi solo la tua parte, mantieni l'atmosfera VIP e arrivi con delle persone invece che con un conto. Scegli il locale prima per fascia d'età, poi per musica e budget, e solo alla fine per formula. Se una formula è esaurita lo diciamo con onestà e proponiamo l'alternativa più vicina.",
     "h3_s2_3": "Cosa ricordare prima di pagare",
     "s2_bullets": [
-      "Scegli il locale prima per fascia d'età: Pineta per 18-32, REPVBLIC per 23-38, Just Me per 25-50, Bobino per 30-50.",
+      "Scegli il locale prima per fascia d'età: Pineta per 18-29, REPVBLIC per 23-38, Just Me per 25-50, Bobino per 30-50.",
       "Decidi tra un posto al Social Table, al Royal Buffet Social o una quota VIP condivisa prima di aprire la pagina di checkout.",
       "Confronta prezzo di listino e prezzo online nella scheda di ogni locale, per esempio Pineta Buffet/Club a 40 EUR listino e 48 EUR online.",
       "Prenota presto, perché i tavoli condivisi si compongono per età e lingua e i posti migliori vicino al palco finiscono per primi."
@@ -375,7 +375,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Público 18-29/32: Buffet/Club 40 EUR lista, Gran Cenone Moulin Rouge 160 EUR lista, cuotas de mesa VIP compartida",
+        "formulaNote": "Público 18-29: Buffet/Club 40 EUR lista, Gran Cenone Moulin Rouge 160 EUR lista, cuotas de mesa VIP compartida",
         "priceSummary": "48 EUR / 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -482,7 +482,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s2_p2": "Reservar una mesa VIP entera estando solo solo tiene sentido para una gran fiesta privada, e incluso entonces la cuenta pesa. En REPVBLIC las mesas cuestan 600 y 1.200 EUR, en 55 Milano el VIP son 350 EUR y en Just Me Milano el Gran Cenone llega a 360 EUR online por persona. El Single Pass elimina esa barrera: pagas solo tu parte, conservas el ambiente VIP y llegas con gente en lugar de con una factura. Elige primero el local por franja de edad, después por música y presupuesto, y solo al final por fórmula. Si una fórmula está agotada lo decimos con honestidad y proponemos la alternativa más cercana.",
     "h3_s2_3": "Qué recordar antes de pagar",
     "s2_bullets": [
-      "Elige el local primero por franja de edad: Pineta para 18-32, REPVBLIC para 23-38, Just Me para 25-50, Bobino para 30-50.",
+      "Elige el local primero por franja de edad: Pineta para 18-29, REPVBLIC para 23-38, Just Me para 25-50, Bobino para 30-50.",
       "Decide entre un asiento Social Table, un puesto Royal Buffet Social o una cuota VIP compartida antes de abrir la página de pago.",
       "Compara precio de lista y precio online en la ficha de cada local, por ejemplo Pineta Buffet/Club a 40 EUR de lista y 48 EUR online.",
       "Reserva pronto, porque las mesas compartidas se componen por edad e idioma y los mejores asientos cerca del escenario se agotan primero."
@@ -531,7 +531,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "h3_s1_intro": "Le problème de la table VIP en solo",
     "lead_pre": "Réserver seul un carré VIP pour la Saint-Sylvestre n'a aucun sens, c'est pourquoi Nightlife Milan a conçu le",
     "lead_post": ": une quote individuelle payée par carte sur nightlifemilan.com, sans acheter une table entière à 600 ou 1.500 EUR. Vous choisissez le lieu, indiquez votre tranche d'âge et votre langue, puis le 20 décembre 2026 vous entrez dans un mini-groupe WhatsApp vérifié avec vos voisins de table. Pineta Milano coûte 48 EUR en ligne, 55 Milano 120 EUR, Bobino 144 EUR. Paiement par carte uniquement, avec Service de Conciergerie et frais de transaction (20%).",
-    "deep_p2": "Pineta Milano, Via Messina 38, vise les 18-29/32 ans : le Buffet Club passe de 40 EUR en caisse à 48 EUR en ligne, le Gran Cenone Moulin Rouge de 160 EUR à 192 EUR, avec des quotes de table VIP partagée pour ceux qui veulent une banquette sans la payer seuls. REPVBLIC Milano, Piazza della Repubblica 12, accueille un public international de 23 à 38 ans : l'entrée de la soirée coûte 45 EUR en liste, 54 EUR en ligne, et les tables VIP à 600 ou 1.200 EUR se divisent entre inconnus grâce au Single Pass. Le prix en ligne comprend déjà le service, aucune surprise à la porte le 31 décembre.",
+    "deep_p2": "Pineta Milano, Via Messina 38, vise les 18-29 ans : le Buffet Club passe de 40 EUR en caisse à 48 EUR en ligne, le Gran Cenone Moulin Rouge de 160 EUR à 192 EUR, avec des quotes de table VIP partagée pour ceux qui veulent une banquette sans la payer seuls. REPVBLIC Milano, Piazza della Repubblica 12, accueille un public international de 23 à 38 ans : l'entrée de la soirée coûte 45 EUR en liste, 54 EUR en ligne, et les tables VIP à 600 ou 1.200 EUR se divisent entre inconnus grâce au Single Pass. Le prix en ligne comprend déjà le service, aucune surprise à la porte le 31 décembre.",
     "deep_p3": "55 Milano, Via Piero della Francesca 55, cible les 28-50 ans : Buffet à 100 EUR en liste, 120 EUR en ligne, Cenone à 160 EUR puis 192 EUR, table VIP à 350 EUR. Just Me Milano, à la Torre Branca, mise sur un public international de 25 à 50 ans : Dopocena de 80 à 96 EUR, Gran Cenone de 300 à 360 EUR. Bobino, sur les Navigli, vise les 30-50 ans avec un Cenone de 120 à 144 EUR et un Party de 35-50 à 42-60 EUR. Réservez tôt : les places en table sociale partent d'abord, et un mini-groupe se forme seulement une fois les quotes réglées par carte.",
     "h3_s1_t1": "Où réserver votre quote individuelle",
     "thT1Formula": "Formule individuelle",
@@ -548,7 +548,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Cible 18-29/32 ans, Buffet Club et Gran Cenone Moulin Rouge, quotes de table VIP partagée disponibles",
+        "formulaNote": "Cible 18-29 ans, Buffet Club et Gran Cenone Moulin Rouge, quotes de table VIP partagée disponibles",
         "priceSummary": "Buffet 40 à 48 EUR, Cenone 160 à 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -721,7 +721,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Zielgruppe 18-29/32 Jahre, Buffet Club und Gran Cenone Moulin Rouge, geteilte VIP-Tischquoten für Alleinreisende",
+        "formulaNote": "Zielgruppe 18-29 Jahre, Buffet Club und Gran Cenone Moulin Rouge, geteilte VIP-Tischquoten für Alleinreisende",
         "priceSummary": "Buffet 40 auf 48 EUR, Cenone 160 auf 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -894,7 +894,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Público de 18-29/32 anos, Buffet Club e Gran Cenone Moulin Rouge, cotas de mesa VIP compartilhada disponíveis",
+        "formulaNote": "Público de 18-29 anos, Buffet Club e Gran Cenone Moulin Rouge, cotas de mesa VIP compartilhada disponíveis",
         "priceSummary": "Buffet 40 a 48 EUR, Cenone 160 a 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1067,7 +1067,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Doelgroep 18-29/32 jaar, Buffet of Club, Gran Cenone Moulin Rouge en quota in een gedeelde vip-tafel",
+        "formulaNote": "Doelgroep 18-29 jaar, Buffet of Club, Gran Cenone Moulin Rouge en quota in een gedeelde vip-tafel",
         "priceSummary": "Buffet/Club 40 EUR, online 48 EUR; Cenone 160 EUR, online 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1240,7 +1240,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Гости 18-29/32 года, буфет или клуб, Gran Cenone Moulin Rouge и доля в общем VIP-столе",
+        "formulaNote": "Гости 18-29 лет, буфет или клуб, Gran Cenone Moulin Rouge и доля в общем VIP-столе",
         "priceSummary": "Буфет/клуб 40 EUR, онлайн 48 EUR; Cenone 160 EUR, онлайн 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1361,7 +1361,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s3_bullets": [
       "Возраст и язык вместе определяют ваш стол, поэтому указывайте оба параметра честно и не меняйте их после старта мини-группы.",
       "Выбрав русский или любой другой из десяти языков, вы будете читать мини-группу именно на этом языке.",
-      "Pineta рассчитан на 18-29 или 32 года, 55 Milano на 28-50 лет, а Bobino на 30-50 лет.",
+      "Pineta рассчитан на 18-29 лет, 55 Milano на 28-50 лет, а Bobino на 30-50 лет.",
       "Если сочетание заполнено, вы заранее получите альтернативу, а не платёж за несуществующее место."
     ],
     "h2_s4": "Шаг 3: мини-группа WhatsApp с 20 декабря 2026",
@@ -1376,7 +1376,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       "Держите под рукой подтверждение оплаты и действующий документ, удостоверяющий личность, потому что вход проверяет оба.",
       "Сообщите заранее, если не сможете прийти, чтобы группа и стол могли перестроиться без лишних неудобств."
     ],
-    "s5_p1": "Одевайтесь на новогоднюю ночь аккуратно и по случаю: нарядный образ, без спортивной одежды и в обуви, в которой можно часами стоять и танцевать. Аудитория различается по адресам. Pineta Milano рассчитан на 18-29 или 32 года, REPVBLIC Milano на 23-38, 55 Milano на 28-50, Just Me Milano на 25-50, а Bobino Milano на 30-50 лет. Приходите вовремя, потому что у входа большого заведения 31 декабря всегда людно, и держите подтверждение с документом наготове, чтобы вся группа вошла вместе без ожидания.",
+    "s5_p1": "Одевайтесь на новогоднюю ночь аккуратно и по случаю: нарядный образ, без спортивной одежды и в обуви, в которой можно часами стоять и танцевать. Аудитория различается по адресам. Pineta Milano рассчитан на 18-29 лет, REPVBLIC Milano на 23-38, 55 Milano на 28-50, Just Me Milano на 25-50, а Bobino Milano на 30-50 лет. Приходите вовремя, потому что у входа большого заведения 31 декабря всегда людно, и держите подтверждение с документом наготове, чтобы вся группа вошла вместе без ожидания.",
     "s5_p2": "Бронируйте как можно раньше в декабре, даже если вы приходите один. Индивидуальная квота рассчитана на одного человека, но стол, к которому вы присоединяетесь, заполняется по мере приближения вечера. Если хотите прийти с другом или подругой, возьмите две квоты и укажите одинаковые возраст и язык. Мы честно говорим о проданных форматах: если адрес заполнен, это указано заранее в описании формата, и мы предлагаем другой адрес, подходящий по возрасту и языку. Так вы никогда не заплатите за место, которого 31 декабря не окажется.",
     "s6_p1": "Бронирование принимается только картой на nightlifemilan.com или по официальной ссылке для оплаты картой, которую мы присылаем в WhatsApp на номер +39 351 912 7047. К каждой брони добавляется Консьерж-сервис и комиссия за транзакции (20%), и эту сумму вы видите до оплаты. Klarna, Scalapay, Affirm, Afterpay, Apple Pay и Google Pay подключены, поэтому квоту можно оплатить и частями, если так удобнее. Других способов оплаты нет, поэтому если кто-то просит у вас деньги помимо оплаты картой, это не мы. После оплаты вы получите подтверждение и дату открытия мини-группы.",
     "s6_p2": "Продумайте ночной транспорт заранее. 31 декабря такси около полуночи найти трудно, поэтому закажите машину заранее или договоритесь в мини-группе о совместной поездке. Метро, ночные автобусы и трамваи работают по особому расписанию в новогоднюю ночь, и график нужно проверить на сайте ATM до выхода. До REPVBLIC Milano удобно добираться на метро до Piazza della Repubblica, Bobino находится на Навильи, Just Me Milano у Torre Branca в парке Sempione, а MIB у Piazza Affari. Парковаться в центре в новогоднюю ночь сложно, поэтому оставьте машину дома и поезжайте вместе с соседями по столу.",
@@ -1413,7 +1413,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "18-29/32 yaş hedef kitle, Büfe veya Kulüp, Gran Cenone Moulin Rouge ve ortak VIP masada pay",
+        "formulaNote": "18-29 yaş hedef kitle, Büfe veya Kulüp, Gran Cenone Moulin Rouge ve ortak VIP masada pay",
         "priceSummary": "Büfe/Kulüp 40 EUR, online 48 EUR; Cenone 160 EUR, online 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1534,7 +1534,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s3_bullets": [
       "Yaş ve dil birlikte masanızı belirler, bu yüzden ikisini de doğru girin ve mini grup başladıktan sonra değiştirmeyin.",
       "Türkçe konuşsanız bile on dilden uygun olanı seçerseniz mini grubu gerçekten o dilde okursunuz.",
-      "Pineta 18-29 veya 32 yaşı, 55 Milano 28-50 yaşı, Bobino ise 30-50 yaşı hedefler.",
+      "Pineta 18-29 yaşı, 55 Milano 28-50 yaşı, Bobino ise 30-50 yaşı hedefler.",
       "Kombinasyon doluysa, olmayan bir yer için ödeme yerine önceden bir alternatif önerisi alırsınız."
     ],
     "h2_s4": "3. adım: 20 Aralık 2026'dan itibaren WhatsApp mini grubu",
@@ -1549,7 +1549,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       "Ödeme onayınızı ve geçerli bir kimlik belgesini yanınızda tutun, çünkü giriş görevlisi ikisini de kontrol eder.",
       "Gelemeyecekseniz erken haber verin, böylece grup ve masa gereksiz sıkıntı olmadan yeniden düzenlenebilir."
     ],
-    "s5_p1": "Yılbaşı için özenli ve geceye uygun giyinin: şık bir kombin, spor kıyafet olmasın ve saatlerce ayakta durup dans edebileceğiniz ayakkabılar giyin. Hedef kitle adrese göre değişir. Pineta Milano 18-29 veya 32 yaşı, REPVBLIC Milano 23-38 yaşı, 55 Milano 28-50 yaşı, Just Me Milano 25-50 yaşı, Bobino Milano ise 30-50 yaşı hedefler. Zamanında gelin, çünkü büyük bir mekanın girişi 31 Aralık'ta her zaman kalabalıktır ve onayınızı ile kimliğinizi hazır tutun ki grubunuz bekleme yaşamadan birlikte içeri girebilsin.",
+    "s5_p1": "Yılbaşı için özenli ve geceye uygun giyinin: şık bir kombin, spor kıyafet olmasın ve saatlerce ayakta durup dans edebileceğiniz ayakkabılar giyin. Hedef kitle adrese göre değişir. Pineta Milano 18-29 yaşı, REPVBLIC Milano 23-38 yaşı, 55 Milano 28-50 yaşı, Just Me Milano 25-50 yaşı, Bobino Milano ise 30-50 yaşı hedefler. Zamanında gelin, çünkü büyük bir mekanın girişi 31 Aralık'ta her zaman kalabalıktır ve onayınızı ile kimliğinizi hazır tutun ki grubunuz bekleme yaşamadan birlikte içeri girebilsin.",
     "s5_p2": "Tek başınıza gelseniz bile aralık ayında olabildiğince erken rezervasyon yapın. Bireysel pay tek kişi içindir ama katıldığınız masa gece yaklaştıkça dolar. Bir arkadaşınızla gelmek isterseniz iki pay alın ve aynı yaş grubunu ve dili girin. Tükenen formüller konusunda dürüstüz: bir adres dolduysa bu formülde önceden belirtilir ve yaşınıza ve dilinize uygun başka bir adres öneririz. Böylece 31 Aralık'ta var olmayan bir yer için asla ödeme yapmazsınız.",
     "s6_p1": "Rezervasyon yalnızca nightlifemilan.com üzerinden kartla ya da WhatsApp'tan +39 351 912 7047 numarasıyla gönderdiğimiz resmi kartlı ödeme bağlantısıyla yapılır. Her rezervasyona Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir ve bu tutarı ödemeden önce görürsünüz. Klarna, Scalapay, Affirm, Afterpay, Apple Pay ve Google Pay etkindir, bu yüzden payı daha uygunsa taksitle de ödeyebilirsiniz. Başka bir ödeme yolu yoktur, dolayısıyla biri sizden kartlı ödeme dışında para isterse bu bizden değildir. Ödemeden sonra onayınızı ve mini grubun açılış tarihini alırsınız.",
     "s6_p2": "Gece ulaşımınızı önceden planlayın. 31 Aralık'ta gece yarısına doğru taksi bulmak zordur, bu yüzden önceden bir araç çağırın ya da mini grupta ortak bir yolculuk ayarlayın. Metro, gece otobüsleri ve tramvay yılbaşı gecesi özel saatlerle çalışır ve çıkmadan önce ATM sitesinden sefer saatlerini kontrol etmelisiniz. REPVBLIC Milano'ya Piazza della Repubblica'ya giden metroyla kolayca ulaşılır, Bobino Navigli'dedir, Just Me Milano Sempione Parkı'ndaki Torre Branca yakınındadır, MIB ise Piazza Affari'dedir. Yılbaşı gecesi merkezde park yeri bulmak zordur, bu yüzden arabayı evde bırakın ve masa arkadaşlarınızla birlikte gidin.",
@@ -1866,7 +1866,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s2_p2": "لنأخذ مثالاً واضحاً. تبلغ كلفة طاولة VIP في REPVBLIC Milano 600 أو 1.200 EUR، وهو رقم يصعب على شخص واحد تحمله. في نظام Single Pass تدفع حصتك الفردية فقط، ويكمل بقية المقاعد ضيوف آخرون من الفئة العمرية نفسها. وإن أردت إنفاقاً أقل، يعرض Pineta Milano تذكرة Buffet/Club بسعر 48 EUR عبر الموقع، ويعرض 55 Milano صيغة Buffet بسعر 120 EUR عبر الموقع. تذكر أن رسوم Concierge Service & Transaction Fees (20%) تظهر في سلة الدفع قبل الدفع بالبطاقة، فلا مفاجآت في نهاية العملية.",
     "h3_s2_3": "أهم ما تحتاج إلى تذكره من الخطوة الأولى",
     "s2_bullets": [
-      "اختر أولاً الفئة العمرية للمكان، فـ Pineta يستهدف 18-29/32 عاماً وREPVBLIC من 23 إلى 38 و55 Milano من 28 إلى 50 وBobino من 30 إلى 50.",
+      "اختر أولاً الفئة العمرية للمكان، فـ Pineta يستهدف 18-29 عاماً وREPVBLIC من 23 إلى 38 و55 Milano من 28 إلى 50 وBobino من 30 إلى 50.",
       "قارن سعر القائمة بسعر الدفع عبر الموقع قبل القرار، مثل 160 EUR مقابل 192 EUR في Gran Cenone Moulin Rouge داخل Pineta Milano.",
       "إذا كانت ميزانيتك محدودة فابدأ بتذكرة Buffet/Club بسعر 48 EUR عبر الموقع أو بـ Party في Bobino بين 42 و60 EUR.",
       "لا تحجز طاولة كاملة بين 600 و1.500 EUR وحدك، فالحصة الفردية في Single Pass تتيح لك مقعداً VIP مع غرباء سيصبحون رفاقاً."
@@ -1915,7 +1915,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "h3_s1_intro": "Problem: stolik za 600-1.500 EUR i nikt do podziału",
     "lead_pre": "Kto szuka hasła sylwester single Mediolan, zwykle trafia na ofertę, w której sam musi opłacić cały stolik, a rozwiązaniem jest",
     "lead_post": ", czyli jedna indywidualna kwota zamiast całego stolika. Płacisz wyłącznie kartą na nightlifemilan.com, razem z opłatą Concierge Service & Transaction Fees (20%), a potem wybierasz wiek i język rozmowy. Od 20 grudnia 2026 trafiasz do zweryfikowanej grupy WhatsApp ze współgośćmi swojego stołu, więc 31 grudnia nie wchodzisz sam, tylko z ludźmi, których już znasz. Ceny w tym przewodniku zestawiają cenę katalogową z ceną online, na przykład Pineta Milano z biletem Buffet/Club za 40 EUR, który online kosztuje 48 EUR.",
-    "deep_p2": "Pineta Milano przy Via Messina 38 celuje w gości w wieku 18-29/32 lat: Buffet/Club kosztuje 40 EUR w cenie katalogowej i 48 EUR online, Gran Cenone Moulin Rouge 160 EUR, a online 192 EUR, do tego dochodzą udziały we wspólnym stoliku VIP. REPVBLIC Milano, Piazza della Repubblica 12, przyjmuje publiczność międzynarodową w wieku 23-38 lat: wejście na wieczór 45 EUR, online 54 EUR, stoliki VIP 600 oraz 1.200 EUR, które w Single Pass dzielisz z innymi singlami. 55 Milano, Via Piero della Francesca 55, jest dla gości 28-50 lat: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR. Wszystkie ceny pokazujemy przed płatnością.",
+    "deep_p2": "Pineta Milano przy Via Messina 38 celuje w gości w wieku 18-29 lat: Buffet/Club kosztuje 40 EUR w cenie katalogowej i 48 EUR online, Gran Cenone Moulin Rouge 160 EUR, a online 192 EUR, do tego dochodzą udziały we wspólnym stoliku VIP. REPVBLIC Milano, Piazza della Repubblica 12, przyjmuje publiczność międzynarodową w wieku 23-38 lat: wejście na wieczór 45 EUR, online 54 EUR, stoliki VIP 600 oraz 1.200 EUR, które w Single Pass dzielisz z innymi singlami. 55 Milano, Via Piero della Francesca 55, jest dla gości 28-50 lat: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR. Wszystkie ceny pokazujemy przed płatnością.",
     "deep_p3": "Just Me Milano przy Torre Branca, dla gości 25-50 lat z międzynarodowym towarzystwem, oferuje Dopocena za 80 EUR, online 96 EUR, oraz Gran Cenone za 300 EUR, online 360 EUR. Bobino Milano na Navigli, dla gości 30-50 lat, sprzedaje Cenone za 120 EUR, online 144 EUR, a Party w widełkach 35-50 EUR, online 42-60 EUR. Jest też TOM. The Ordinary Market przy Via Molino delle Armi 16, a w finansowym centrum miasta MIB Piazza Affari z progami 160, 70 oraz 40-50 EUR. Rezerwuj wcześnie, bo mini-grupy otwierają się 20 grudnia 2026, a o dostępności informujemy otwarcie.",
     "h3_s1_t1": "Porównanie lokali według wieku i ceny",
     "thT1Formula": "Formuła i cena: katalogowa / online",
@@ -1932,7 +1932,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet/Club albo Gran Cenone Moulin Rouge z udziałem we wspólnym stoliku VIP dla gości 18-29/32 lat",
+        "formulaNote": "Buffet/Club albo Gran Cenone Moulin Rouge z udziałem we wspólnym stoliku VIP dla gości 18-29 lat",
         "priceSummary": "Buffet/Club 40 EUR, online 48 EUR; Gran Cenone 160 EUR, online 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -2039,7 +2039,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s2_p2": "Weźmy konkretny przykład. Stolik VIP w REPVBLIC Milano kosztuje 600 lub 1.200 EUR, co dla jednej osoby jest barierą nie do przeskoczenia. W modelu Single Pass płacisz tylko swoją indywidualną kwotę, a resztę miejsc dopełniają inni uczestnicy tej samej grupy wiekowej. Jeśli wolisz mniejszy wydatek, Pineta Milano proponuje Buffet/Club za 48 EUR online, a 55 Milano oferuje Buffet za 120 EUR online. Pamiętaj, że do ceny dolicza się opłata Concierge Service & Transaction Fees (20%), widoczna w koszyku przed płatnością kartą, więc nic nie zaskoczy Cię na końcu procesu.",
     "h3_s2_3": "Najważniejsze wnioski z kroku pierwszego",
     "s2_bullets": [
-      "Wybierz najpierw przedział wiekowy lokalu, bo Pineta celuje w 18-29/32 lat, REPVBLIC w 23-38, 55 Milano w 28-50, a Bobino w 30-50 lat.",
+      "Wybierz najpierw przedział wiekowy lokalu, bo Pineta celuje w 18-29 lat, REPVBLIC w 23-38, 55 Milano w 28-50, a Bobino w 30-50 lat.",
       "Porównaj cenę katalogową z ceną online przed decyzją, na przykład 160 EUR kontra 192 EUR przy Gran Cenone Moulin Rouge w Pineta Milano.",
       "Jeśli budżet jest ograniczony, zacznij od Buffet/Club za 48 EUR online albo od Party w Bobino w widełkach 42-60 EUR online.",
       "Nie rezerwuj całego stolika za 600-1.500 EUR samotnie: indywidualna kwota Single Pass pozwala usiąść przy VIP razem z nieznajomymi, którzy wkrótce przestaną nimi być."
@@ -2051,7 +2051,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "s3_p2": "Skład stołu nie jest losowy. Gości łączymy według lokalu, przedziału wiekowego i języka, tak aby przy jednym stole usiadły osoby w zbliżonej fazie życia i z podobnym tempem wieczoru. W REPVBLIC Milano, gdzie publiczność jest międzynarodowa i ma od 23 do 38 lat, ważniejszy bywa język niż dokładny rocznik. W Bobino Milano i 55 Milano, które przyciągają gości od 28 do 50 lat, wiek rozstrzyga o sąsiedztwie przy stole. Jeśli osób w danym przedziale jest mało, staramy się poszerzyć grupę o sąsiedni przedział, a Ciebie uprzedzamy o tym wiadomością jeszcze przed wieczorem.",
     "h3_s3_3": "Co zyskujesz dzięki dopasowaniu",
     "s3_bullets": [
-      "Wiek wybierasz z przedziałów dopasowanych do lokalu, więc w Pineta Milano trafisz do osób w wieku 18-29/32 lat, a nie do przypadkowej publiczności.",
+      "Wiek wybierasz z przedziałów dopasowanych do lokalu, więc w Pineta Milano trafisz do osób w wieku 18-29 lat, a nie do przypadkowej publiczności.",
       "Język rozmowy wskazujesz spośród dziesięciu: włoski, angielski, hiszpański, francuski, niemiecki, portugalski, niderlandzki, rosyjski, arabski, chiński.",
       "Stoły łączą osoby z tego samego lokalu i formuły, co ułatwia rozmowę, bo wszyscy mają ten sam plan wieczoru i godzinę wejścia.",
       "Dla gości 40+ i 50+ osobny przewodnik pomaga wybrać Bobino albo 55 Milano bez zgadywania i bez straty czasu."

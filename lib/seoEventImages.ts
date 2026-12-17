@@ -1341,7 +1341,11 @@ export function buildSeoEventImagePack(params: {
     dressCode: params.dressCode,
     isHalloween: params.isHalloween,
   });
-  const targetLabel = pack.targets[target];
+  // Pineta: biglietti e tavoli sono 18-29 (17 dic 2026, segnalazione di un cliente di 18 anni).
+  const isPineta = `${params.eventSlug} ${params.venueName}`.toLowerCase().includes('pineta');
+  const targetLabel = isPineta
+    ? pack.targets[target].replace(/\d{2}\s?[–-]\s?\d{2}/, '18–29')
+    : pack.targets[target];
   const outfitLabel = pack.outfits[outfit];
   const phone = SITE_CONTACT.whatsapp.number;
 

@@ -27,7 +27,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet u Club jew Gran Cenone Moulin Rouge, b'kwota fil-mejda VIP kondiviża għal 18-29/32 sena",
+        "formulaNote": "Buffet u Club jew Gran Cenone Moulin Rouge, b'kwota fil-mejda VIP kondiviża għal 18-29 sena",
         "priceSummary": "40 EUR lista, 48 EUR online; 160 EUR lista, 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -146,7 +146,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "s3_p2": "Is-Single Pass jappoġġja għaxar lingwi: it-Taljan, l-Ingliż, l-Ispanjol, il-Franċiż, il-Ġermaniż, il-Portugiż, l-Olandiż, ir-Russu, l-Għarbi u ċ-Ċiniż. Meta tindika l-lingwa tiegħek, is-sistema tfittex li tiġbor nies li jistgħu jitkellmu b'mod naturali bejniethom, u dan huwa partikolarment utli għal vjaġġaturi minn barra li jaslu waħedhom f'Milan. Il-grupp WhatsApp jinkiteb ukoll skont il-lingwa magħżula, biex ħadd ma jħossu mitluf fi chat li ma jifhimx. Il-kompożizzjoni finali tal-mejda tiddependi mill-post, mill-formula u mill-għadd ta' reġistrazzjonijiet.",
     "h3_s3_3": "Kif tinbena mejda ekwilibrata",
     "s3_bullets": [
-      "Il-fascia ta' età tiddetermina l-post xieraq: Pineta għal 18-29/32, REPVBLIC għal 23-38, 55 Milano għal 28-50 u Bobino għal 30-50.",
+      "Il-fascia ta' età tiddetermina l-post xieraq: Pineta għal 18-29, REPVBLIC għal 23-38, 55 Milano għal 28-50 u Bobino għal 30-50.",
       "Il-lingwa magħżula tiddetermina l-grupp WhatsApp u l-persuni li jaqsmu mal-mejda tiegħek, b'għażla minn għaxar lingwi disponibbli.",
       "Mejda tipikament tiġbor ħabrieka ta' nies ta' età viċina, u hekk il-konverżazzjoni tibda b'mod naturali u mingħajr sforz.",
       "Jekk trid tkun fl-istess mejda ma' ħabib jew ħabiba, tista' tgħidilna waqt ir-reġistrazzjoni u nippruvaw nżommukom flimkien."
@@ -200,7 +200,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet a Club alebo Gran Cenone Moulin Rouge s podielom vo zdieľanom VIP stole pre vek 18-29/32 rokov",
+        "formulaNote": "Buffet a Club alebo Gran Cenone Moulin Rouge s podielom vo zdieľanom VIP stole pre vek 18-29 rokov",
         "priceSummary": "40 EUR cenník, 48 EUR online; 160 EUR cenník, 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -319,7 +319,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "s3_p2": "Single Pass podporuje desať jazykov: taliančinu, angličtinu, španielčinu, francúzštinu, nemčinu, portugalčinu, holandčinu, ruštinu, arabčinu a čínštinu. Keď uvediete svoj jazyk, systém sa snaží spojiť ľudí, ktorí sa spolu môžu prirodzene dorozumieť, čo je zvlášť užitočné pre zahraničných cestovateľov prichádzajúcich do Milána sami. Aj WhatsApp skupina sa zakladá podľa zvoleného jazyka, aby sa nikto necítil stratený v rozhovore, ktorému nerozumie. Konečné zloženie stola závisí od podniku, formuly a počtu prihlásených hostí.",
     "h3_s3_3": "Ako vzniká vyvážený stôl",
     "s3_bullets": [
-      "Vekové pásmo určuje vhodný podnik: Pineta pre 18-29/32, REPVBLIC pre 23-38, 55 Milano pre 28-50 a Bobino pre 30-50 rokov.",
+      "Vekové pásmo určuje vhodný podnik: Pineta pre 18-29, REPVBLIC pre 23-38, 55 Milano pre 28-50 a Bobino pre 30-50 rokov.",
       "Zvolený jazyk určuje WhatsApp skupinu a ľudí, ktorí s vami zdieľajú stôl, s výberom z desiatich dostupných jazykov.",
       "Stôl zvyčajne zhromažďuje ľudí podobného veku, takže rozhovor začína prirodzene a bez námahy hneď po príchode.",
       "Ak chcete sedieť pri jednom stole s priateľom alebo priateľkou, uveďte to pri registrácii a pokúsime sa vás udržať spolu."
@@ -373,7 +373,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet in Club ali Gran Cenone Moulin Rouge z deležem pri skupni VIP mizi za starost 18-29/32 let",
+        "formulaNote": "Buffet in Club ali Gran Cenone Moulin Rouge z deležem pri skupni VIP mizi za starost 18-29 let",
         "priceSummary": "40 EUR cenik, 48 EUR splet; 160 EUR cenik, 192 EUR splet",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -492,7 +492,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "s3_p2": "Single Pass podpira deset jezikov: italijanščino, angleščino, španščino, francoščino, nemščino, portugalščino, nizozemščino, ruščino, arabščino in kitajščino. Ko navedete svoj jezik, sistem skuša povezati ljudi, ki se lahko med seboj naravno sporazumevajo, kar je še posebej koristno za tuje popotnike, ki v Milano pridejo sami. Tudi skupina WhatsApp se oblikuje glede na izbrani jezik, da se nihče ne počuti izgubljenega v pogovoru, ki ga ne razume. Končna sestava mize je odvisna od lokala, formule in števila prijavljenih gostov.",
     "h3_s3_3": "Kako nastane uravnotežena miza",
     "s3_bullets": [
-      "Starostna skupina določa primeren lokal: Pineta za 18-29/32, REPVBLIC za 23-38, 55 Milano za 28-50 in Bobino za 30-50 let.",
+      "Starostna skupina določa primeren lokal: Pineta za 18-29, REPVBLIC za 23-38, 55 Milano za 28-50 in Bobino za 30-50 let.",
       "Izbrani jezik določa skupino WhatsApp in ljudi, ki z vami delijo mizo, z izbiro med desetimi razpoložljivimi jeziki.",
       "Miza običajno zbere ljudi podobne starosti, zato se pogovor začne naravno in brez napora takoj po prihodu v lokal.",
       "Če želite sedeti za isto mizo s prijateljem ali prijateljico, to navedite ob registraciji in poskusili vas bomo ohraniti skupaj."
@@ -546,7 +546,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Gäster 18-29 eller 32 år, Buffet och Club eller Gran Cenone Moulin Rouge, kvot i delat VIP-bord",
+        "formulaNote": "Gäster 18-29 år, Buffet och Club eller Gran Cenone Moulin Rouge, kvot i delat VIP-bord",
         "priceSummary": "Buffet och Club 40 EUR, 48 EUR online; Gran Cenone 160 EUR, 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -719,7 +719,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Gjester 18-29 eller 32 år, Buffet og Club eller Gran Cenone Moulin Rouge, kvote i delt VIP-bord",
+        "formulaNote": "Gjester 18-29 år, Buffet og Club eller Gran Cenone Moulin Rouge, kvote i delt VIP-bord",
         "priceSummary": "Buffet og Club 40 EUR, 48 EUR online; Gran Cenone 160 EUR, 192 EUR online",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -892,7 +892,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Gestir 18-29 eða 32 ára, Buffet og Club eða Gran Cenone Moulin Rouge, hlutur í sameiginlegu VIP-borði",
+        "formulaNote": "Gestir 18-29 ára, Buffet og Club eða Gran Cenone Moulin Rouge, hlutur í sameiginlegu VIP-borði",
         "priceSummary": "Buffet og Club 40 EUR, 48 EUR á netinu; Gran Cenone 160 EUR, 192 EUR á netinu",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1065,7 +1065,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet/Club і Gran Cenone Moulin Rouge для молодої публіки 18-29/32, частки спільного VIP-столу",
+        "formulaNote": "Buffet/Club і Gran Cenone Moulin Rouge для молодої публіки 18-29, частки спільного VIP-столу",
         "priceSummary": "40 EUR, онлайн 48 EUR; 160 EUR, онлайн 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1173,7 +1173,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h3_s2_3": "Що запам'ятати перед вибором",
     "s2_bullets": [
       "Індивідуальна квота означає, що ви платите лише за своє місце, а не за стіл із шістьма чи вісьмома гостями, які ще не знайомі між собою.",
-      "Перед оплатою звірте вікову орієнтацію клубу, бо Pineta працює на 18-29/32, REPVBLIC на 23-38, 55 Milano на 28-50, Bobino на 30-50.",
+      "Перед оплатою звірте вікову орієнтацію клубу, бо Pineta працює на 18-29, REPVBLIC на 23-38, 55 Milano на 28-50, Bobino на 30-50.",
       "Ціна онлайн вже містить Concierge Service & Transaction Fees (20%), тому остаточна сума на сторінці оплати зрозуміла до підтвердження.",
       "Якщо вагаєтесь між двома клубами, напишіть у WhatsApp +39 351 912 7047, і команда підкаже, де на вашу дату ще лишаються вільні місця."
     ],
@@ -1238,7 +1238,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet/Club dhe Gran Cenone Moulin Rouge për publikun e ri 18-29/32, kuota të tavolinës VIP të përbashkët",
+        "formulaNote": "Buffet/Club dhe Gran Cenone Moulin Rouge për publikun e ri 18-29, kuota të tavolinës VIP të përbashkët",
         "priceSummary": "40 EUR, online 48 EUR; 160 EUR, online 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1346,7 +1346,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h3_s2_3": "Çfarë të mbani mend para zgjedhjes",
     "s2_bullets": [
       "Kuota individuale do të thotë se paguani vetëm vendin tuaj, jo një tavolinë me gjashtë ose tetë mysafirë që ende nuk njihen mes tyre.",
-      "Para pagesës krahasoni orientimin moshor të klubit, sepse Pineta synon 18-29/32, REPVBLIC 23-38, 55 Milano 28-50, Bobino 30-50.",
+      "Para pagesës krahasoni orientimin moshor të klubit, sepse Pineta synon 18-29, REPVBLIC 23-38, 55 Milano 28-50, Bobino 30-50.",
       "Çmimi online përfshin tashmë Concierge Service & Transaction Fees (20%), kështu që shuma përfundimtare në faqen e pagesës duket qartë para konfirmimit.",
       "Nëse hezitoni mes dy klubeve, shkruani në WhatsApp +39 351 912 7047 dhe ekipi do t'ju tregojë ku ka ende vende të lira për datën tuaj."
     ],
@@ -1411,7 +1411,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Pineta Milano",
         "district": "Via Messina 38",
-        "formulaNote": "Buffet/Club i Gran Cenone Moulin Rouge za mladu publiku 18-29/32, kvote zajedničkog VIP stola",
+        "formulaNote": "Buffet/Club i Gran Cenone Moulin Rouge za mladu publiku 18-29, kvote zajedničkog VIP stola",
         "priceSummary": "40 EUR, online 48 EUR; 160 EUR, online 192 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-pineta-milano",
@@ -1519,7 +1519,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h3_s2_3": "Šta zapamtiti pre izbora",
     "s2_bullets": [
       "Individualna kvota znači da plaćate samo svoje mesto, a ne sto sa šest ili osam gostiju koji se još međusobno ne poznaju.",
-      "Pre plaćanja uporedite starosnu orijentaciju kluba, jer Pineta cilja 18-29/32, REPVBLIC 23-38, 55 Milano 28-50, a Bobino 30-50.",
+      "Pre plaćanja uporedite starosnu orijentaciju kluba, jer Pineta cilja 18-29, REPVBLIC 23-38, 55 Milano 28-50, a Bobino 30-50.",
       "Cena online već sadrži Concierge Service & Transaction Fees (20%), tako da je konačan iznos na stranici plaćanja jasan pre potvrde.",
       "Ako se kolebate između dva kluba, pišite na WhatsApp +39 351 912 7047 i tim će vam reći gde na vaš datum još ima slobodnih mesta."
     ],
