@@ -1,5 +1,7 @@
 'use client';
 
+import { isAnalyticsAllowed } from './analyticsBotGuard';
+
 /**
  * Tracking eventi lato client per Nightlife Milan:
  * 1. Google Analytics 4 (G-89JEXSWX80): per eventi contatti (whatsapp_click,
@@ -26,6 +28,8 @@ let gtagScriptInjected = false;
 
 export function ensureGoogleAnalyticsLoaded(): void {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
+  // Bot e host di anteprima non caricano GA4 (vedi analyticsBotGuard).
+  if (!isAnalyticsAllowed()) return;
   if (!window.gtag) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function gtag() {
