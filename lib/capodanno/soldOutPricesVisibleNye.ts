@@ -28,6 +28,9 @@
  * disponibilità per noi sono terminate. Oltre a QC Terme Bormio (già qui dal 9 dic): Residence Le Orchidee
  * (5 notti, venue Single Pass spento) e la baita in motoslitta dello Chalet dei Rododendri. La fiaccolata dei
  * maestri di sci (Livigno, Bormio, Ponte di Legno) è un evento in piazza gratuito e non si vende: resta com'è.
+ *
+ * Tempio del Futuro Perduto (Via Luigi Nono 9) sold out dal 17 dicembre 2026. Luigi: «dai sold out il tempio».
+ * Il venue Single Pass contiene solo il 31/12, quindi si spegne tutto. Alternativa: Amnesia, techno internazionale.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -44,6 +47,7 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-tom-the-ordinary-market-milano',
   'capodanno-bormio-residence-le-orchidee',
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
+  'capodanno-tempio-del-futuro-perduto',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -56,6 +60,7 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'radio-rooftop',
   'tom-milano',
   'bormio-orchidee',
+  'tempio-futuro-perduto',
 ]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
@@ -74,6 +79,7 @@ const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, strin
   'capodanno-tom-the-ordinary-market-milano': 'capodanno-bobino-milano',
   'capodanno-bormio-residence-le-orchidee': 'capodanno-world-winter-week-aprica',
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'capodanno-tempio-del-futuro-perduto': 'capodanno-amnesia-milano',
 };
 
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {
