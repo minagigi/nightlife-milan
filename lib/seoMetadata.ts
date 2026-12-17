@@ -168,6 +168,20 @@ export function seoTitle(value: string, maxLength = 62): string {
   return truncateSeoText(clean, maxLength);
 }
 
+/**
+ * Current month name in the page locale (Europe/Rome), for titles that answer
+ * "what's on now" searches. Pages using it revalidate at least daily, so the
+ * month rolls over without a manual edit.
+ */
+export function seoMonthName(locale: string, now: Date = new Date()): string {
+  return new Intl.DateTimeFormat(localeTag(locale), { month: 'long', timeZone: 'Europe/Rome' }).format(now);
+}
+
+/** Replaces the `{month}` token in a metadata template with the current month name. */
+export function fillSeoMonth(template: string, locale: string, now: Date = new Date()): string {
+  return template.includes('{month}') ? template.replace(/\{month\}/g, seoMonthName(locale, now)) : template;
+}
+
 function localeTag(locale: string): string {
   return getLocaleDef(locale)?.hreflang || 'en';
 }

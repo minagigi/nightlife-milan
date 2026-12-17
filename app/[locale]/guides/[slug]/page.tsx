@@ -13,6 +13,7 @@ import { getGuideBySlug, getVenues, mockGuides, mockVenues } from '@/lib/data';
 import { getLocalizedText } from '@/lib/seo';
 import { imageRightsFields } from '@/lib/imageLicense';
 import { seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { getGuideCtrMeta } from '@/lib/guideCtrMeta20261217';
 import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
 import { getCapodannoEventForClub } from '@/lib/capodannoEvents';
 import { capodannoCategoryPath, capodannoEventPath } from '@/lib/capodanno/routes';
@@ -260,14 +261,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const primaryVenue = resolvePrimaryVenueForGuide(guide.id);
   const rawTitle = getLocalizedText(guide.title, loc).replace(/\u2014/g, ' - ');
-  const title = buildDeCannibalizedGuideMetaTitle(
-    rawTitle,
+  const ctrMeta = getGuideCtrMeta(loc, guide.id);
+  const title = ctrMeta
+    ? seoTitle(ctrMeta.title)
+    : buildDeCannibalizedGuideMetaTitle(
+        rawTitle,
+        loc,
+        // g-32 is a route from Piazza Duomo: its title cannot be mistaken for the venue page.
+        guide.id === 'g-32' ? undefined : primaryVenue,
+        NYE_VERTICAL_GUIDE_IDS.has(guide.id),
+      );
+  const description = withWhatsApp(
+    ctrMeta ? ctrMeta.description : getLocalizedText(guide.excerpt, loc).replace(/\u2014/g, ' - '),
     loc,
-    // g-32 is a route from Piazza Duomo: its title cannot be mistaken for the venue page.
-    guide.id === 'g-32' ? undefined : primaryVenue,
-    NYE_VERTICAL_GUIDE_IDS.has(guide.id),
   );
-  const description = withWhatsApp(getLocalizedText(guide.excerpt, loc).replace(/\u2014/g, ' - '), loc);
 
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

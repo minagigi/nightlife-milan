@@ -9,6 +9,7 @@ import {
 } from '@/lib/i18n/localeRegistry';
 import { getLocalizedSeoPagePath35, getLocalizedVenueSlug35, SLUG_TOKENS_35 } from '@/lib/i18n/localizedSlugs35';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
+import { withWhatsApp } from '@/lib/seoMetadata';
 import type { BergamoBresciaVenueId } from './clubsSeed';
 
 export interface BergamoBresciaActiveNightSeed {
@@ -1425,11 +1426,35 @@ export function getBergamoBresciaNightLocalized(
   const highway = isIt ? seed.highwayExitIt : seed.highwayExitEn;
   const fullAddr = `${seed.streetAddress}, ${seed.postalCode} ${seed.city} (${seed.province})`;
 
-  const metaTitle =
-    h1.length <= 60 ? h1 : `${seed.venueName} (${seed.city}) · ${dayDisplay} VIP`;
-  const metaDescription = isIt
-    ? `${seed.venueName} (${fullAddr}, ${seed.hoursLabel}): ${formatSummary}. Dress code ${dress}. Tavoli VIP e liste su WhatsApp +39 351 912 7047.`.slice(0, 160)
-    : `${seed.venueName} (${fullAddr}, ${seed.hoursLabel}): ${formatSummary}. VIP tables & guest list via WhatsApp +39 351 912 7047.`.slice(0, 160);
+  // 17 Dec 2026: it/en titles lead with the venue name and city people search
+  // («capogiro bergamo», «capogiro curno») and say what happens that night.
+  const ctrFormatIt = seed.hasDinner ? 'cena cantata e club' : 'serata e tavoli';
+  const ctrFormatEn = seed.hasDinner ? 'Dinner Show & Club' : 'Club Night & Tables';
+  const ctrDayIt = { wednesday: 'mercoledì', friday: 'venerdì', saturday: 'sabato' } as const;
+  const ctrDayEn = { wednesday: 'Wednesday', friday: 'Friday', saturday: 'Saturday' } as const;
+  // Hand-written SERP descriptions where the generic one would be cut mid-sentence.
+  const CTR_DESC_BY_SEED: Record<string, string> = {
+    'capogiro-bergamo-friday:it': 'Ogni venerdì dalle 21:00 alle 04:00 a Curno, Via Trento 14: cena spettacolo cantata, Voice Bar e club 25+.',
+    'capogiro-bergamo-friday:en': 'Every Friday 21:00-04:00 in Curno, Via Trento 14: singing dinner show, live Voice Bar and a 25+ club.',
+  };
+  // Short brand people type into Google (GSC: «capogiro bergamo»).
+  const serpName = ({ 'Capogiro Joyclub Bergamo': 'Capogiro Bergamo' } as Record<string, string>)[seed.venueName] || seed.venueName;
+  const ctrTitle = seed.kind !== 'weekly' || !seed.dayKey
+    ? ''
+    : loc === 'it'
+      ? `${serpName} (${seed.city}): ${ctrDayIt[seed.dayKey]} ${ctrFormatIt}`
+      : loc === 'en'
+        ? `${serpName} (${seed.city}): ${ctrDayEn[seed.dayKey]} ${ctrFormatEn}`
+        : '';
+  const metaTitle = ctrTitle && ctrTitle.length <= 62
+    ? ctrTitle
+    : h1.length <= 60 ? h1 : `${seed.venueName} (${seed.city}) · ${dayDisplay} VIP`;
+  const metaDescription = loc === 'it' || loc === 'en'
+    ? withWhatsApp(CTR_DESC_BY_SEED[`${seed.id}:${loc}`]
+      || `${serpName}, ${seed.streetAddress}, ${seed.city} (${seed.province}), ${seed.hoursLabel}: ${formatSummary}.`, loc, 158)
+    : isIt
+      ? `${seed.venueName} (${fullAddr}, ${seed.hoursLabel}): ${formatSummary}. Dress code ${dress}. Tavoli VIP e liste su WhatsApp +39 351 912 7047.`.slice(0, 160)
+      : `${seed.venueName} (${fullAddr}, ${seed.hoursLabel}): ${formatSummary}. VIP tables & guest list via WhatsApp +39 351 912 7047.`.slice(0, 160);
 
   const quickAnswer = isIt
     ? `${seed.titleIt} si svolge presso ${seed.venueName} in ${fullAddr} (${dayDisplay}, orari ${seed.hoursLabel}). ${formatSummary}. Età consigliata: ${seed.minAge}. Dress code: ${dress}. Raggiungibile in circa ${seed.driveMinutesFromMilan} minuti da Milano lungo l’autostrada A4 (${highway}). Prenotazioni ufficiali tavoli VIP Privé, cene e liste su WhatsApp +39 351 912 7047.`

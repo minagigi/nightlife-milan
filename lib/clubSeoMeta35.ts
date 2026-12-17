@@ -1,6 +1,6 @@
 import type { LocaleCode } from './i18n/locales';
 import type { Venue } from './types';
-import { seoTitle, withWhatsApp } from './seoMetadata';
+import { fillSeoMonth, seoTitle, withWhatsApp } from './seoMetadata';
 import { getVenueCityMeta, isOutOfMilanVenueId } from './outOfMilanVenues';
 
 export interface ClubSerpPack {
@@ -549,20 +549,20 @@ const CONFIRMED_MIN_VIP_EUR: Readonly<Record<string, number>> = {
 
 export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: string }>> = {
   'v-justme': {
-    en: 'Just Me Milan (ex Just Cavalli): Tables, Dress Code & 7/7',
+    en: 'Just Me Milan (ex Just Cavalli): Club Nights & Table Prices',
     it: 'Just Me Milano (ex Just Cavalli): Prezzi, Tavoli VIP e 7/7',
   },
   'v-voya': {
     en: 'Voya Rooftop Milan: 20th Floor Skyline, Menu & VIP Tables',
-    it: 'Voya Rooftop Milano: 20° Piano, Menù, Aperitivo e Tavoli',
+    it: 'Voya Rooftop Milano: menù, prezzi e aperitivo al 20° piano',
   },
   'v-pineta': {
     en: 'Pineta Milan: Singing Dinner, Aperitivo, Events & VIP Tables',
-    it: 'Pineta Milano: Cena Cantata, Aperitivo, Serate e Tavoli VIP',
+    it: 'Pineta Milano, discoteca in Via Messina: serate e prezzi',
   },
   'v-aria': {
     en: 'Aria Club Milan: 150m San Siro Afterparty & VIP Tables',
-    it: 'Aria Club Milano: 150m San Siro Dopo-Partita e Tavoli VIP',
+    it: 'Aria Club Milano a San Siro: Capodanno 2027 e tavoli VIP',
   },
   'v-playclub': {
     en: 'Play Club Milan: Hip-Hop, Afrobeats & VIP Tables Corso Como',
@@ -582,11 +582,11 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-church81': {
     en: 'Church 81 Milan: Navigli Club, Bottle Prices & Guestlist',
-    it: 'Church 81 Milano: Club Navigli, Prezzi Bottiglie e Lista',
+    it: 'Church 81 Milano: discoteca ai Navigli, dinner show e prezzi',
   },
   'v-mibmilano': {
     en: 'MIB Milan Piazza Affari: Dinner Show, Events & VIP Tables',
-    it: 'MIB Milano Piazza Affari: Cena Cantata, Serate e Tavoli VIP',
+    it: 'MIB Milano, Via Gaetano Negri 10: cena cantata e prezzi',
   },
   'v-gattopardo': {
     en: 'Il Gattopardo Milan: Entry Prices, Dress Code & VIP Tables',
@@ -598,14 +598,14 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-magazzini': {
     en: 'Magazzini Generali Milan: Techno, Live Shows & VIP Balcony',
-    it: 'Magazzini Generali Milano: Techno, Concerti e Balconata VIP',
+    it: 'Magazzini Generali Milano: serate di {month} e prezzi',
   },
   'v-armani-prive': {
     en: 'Armani Privé Milan: Dress Code, VIP Tables & Hours 2026/27',
-    it: 'Armani Privé Milano: Prezzi Tavoli VIP, Selezione e Orari',
+    it: 'Armani Privé Milano: discoteca, prezzi tavoli e ingresso',
   },
   'v-volt': {
-    en: 'Volt Club Milan: Melodic Techno, Lineup & VIP Tables',
+    en: 'Volt Club Milan: Techno Nights, Lineup, Entry & Table Prices',
     it: 'Volt Club Milano: Melodic Techno, Lineup e Tavoli VIP',
   },
   'v-hollywood': {
@@ -630,22 +630,22 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-tocqueville': {
     en: 'Tocqueville 13 Milan: Corso Como Dinner Show & VIP Tables',
-    it: 'Tocqueville 13 Milano: Dinner Show Corso Como e Tavoli VIP',
+    it: 'Tocqueville 13 Milano: prezzi, tavoli e serate di {month}',
   },
   'v-alcatraz': {
-    en: 'Alcatraz Milan: 3-Room Club, Concerts & VIP Balcony Tables',
-    it: 'Alcatraz Milano: 3 Piste, Concerti e Tavoli Balconata VIP',
+    en: 'Alcatraz Milan: Club & Concerts, 3,000 Capacity, VIP Tables',
+    it: 'Alcatraz Milano: discoteca e concerti in Via Valtellina',
   },
   'v-fabrique': {
-    en: 'Fabrique Milan: Electronic Festivals, Concerts & VIP Ring',
-    it: 'Fabrique Milano: Festival Elettronici, Concerti e Ring VIP',
+    en: 'Fabrique Milan: Concerts & Club Nights, 3,000 Capacity',
+    it: 'Fabrique Milano: capienza 3.000 posti, serate di {month}',
   },
   'v-amnesia': {
     en: 'Amnesia Milan: Tech-House & Techno Club, Tickets & Privé',
-    it: 'Amnesia Milano: Club Tech-House e Techno, Biglietti e Privé',
+    it: 'Amnesia Milano: discoteca techno a Forlanini, prezzi e serate',
   },
   'v-bobino': {
-    en: 'Bobino Milan: Navigli Aperitivo Garden, DJ Sets & Tables',
+    en: 'Bobino Milan (Navigli): Club Nights, Aperitivo & Tables',
     it: 'Bobino Milano: Aperitivo Navigli, Giardino, DJ Set e Tavoli',
   },
   'v-dock22': {
@@ -662,7 +662,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-radio-rooftop-bar-milano': {
     en: 'Radio Rooftop Bar Milan: 10th Floor Aperitivo & Skyline',
-    it: 'Radio Rooftop Bar Milano: 10° Piano Aperitivo e Skyline',
+    it: 'Radio Rooftop Bar Milano, Via Marco Polo 18: prezzi',
   },
   'v-the-roof-milano': {
     en: 'The Roof Milan: Missori Panoramic Terrace, Dinner & Drinks',
@@ -670,7 +670,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-terrazza-aperol-milano': {
     en: 'Terrazza Aperol Milan: Duomo Balcony Spritz, Hours & Guide',
-    it: 'Terrazza Aperol Milano: Terrazza Vista Duomo, Orari e Guida',
+    it: 'Terrazza Aperol Milano: prezzi, prenotazione, vista Duomo',
   },
   'v-terrazza-gallia-milano': {
     en: 'Terrazza Gallia Milan: 7th Floor Luxury Bar & Restaurant',
@@ -727,7 +727,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-blue-note-milano': {
     en: 'Blue Note Milano: Jazz Club and Dinner Concerts in Isola | Nightlife Milan',
-    it: 'Blue Note Milano: jazz club e cena concerto all’Isola | Nightlife Milan',
+    it: "Blue Note Milano all'Isola: concerti jazz e prenotazioni",
   },
   'v-bobadilla-dalmine': {
     en: 'Bobadilla Dalmine: Restaurant and Club near Bergamo | Nightlife Milan',
@@ -803,7 +803,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-juliette-cremona': {
     en: 'Juliette Cremona: Club and Restaurant in Via Mantova | Nightlife Milan',
-    it: 'Juliette Cremona: club e ristorante in Via Mantova | Nightlife Milan',
+    it: 'Juliette Cremona: discoteca e ristorante, serate',
   },
   'v-live-club-trezzo': {
     en: 'Live Music Club Trezzo sull’Adda: Concerts and Parties | Nightlife Milan',
@@ -836,7 +836,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-teatro-manzoni-milano': {
     en: 'Teatro Manzoni Milan: Comedy Theatre in Via Manzoni 42',
-    it: 'Teatro Manzoni Milano: Commedia e Prosa in Via Manzoni 42',
+    it: 'Teatro Manzoni Milano, Via Manzoni 42: prezzi e posti',
   },
   'v-teatro-carcano-milano': {
     en: 'Teatro Carcano Milan: Historic Theatre in Porta Romana',
@@ -844,7 +844,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-zelig-cabaret-milano': {
     en: 'Area Zelig Milan: the Cabaret Where Zelig Was Born',
-    it: 'Area Zelig Milano: il Cabaret dove è Nato Zelig',
+    it: 'Zelig Milano (Area Zelig): cabaret e spettacoli',
   },
   'v-qc-terme-milano': {
     en: 'QC Terme Milan: City Spa by the Spanish Walls',
@@ -888,7 +888,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-super-g-cortina': {
     en: 'Super G Cortina: Faloria Mountain Club in the Dolomites',
-    it: 'Super G Cortina: Mountain Club sul Faloria fra le Dolomiti',
+    it: 'Super G Cortina: come arrivare (funivia Faloria) e Capodanno',
   },
   'v-super-g-campiglio': {
     en: 'Super G Campiglio: Après-Ski Arena in the Piana di Nambino',
@@ -924,7 +924,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-zoo-club-cinisello-balsamo': {
     en: 'Zoo Club Cinisello Balsamo: Latin Dance Club',
-    it: 'Zoo Club Cinisello Balsamo: Discoteca di Balli Latini',
+    it: 'Zoo Club Cinisello Balsamo: discoteca latina, serate e prezzi',
   },
   'v-piazza-duomo-milano': {
     en: 'Piazza del Duomo, Milan: the Square on New Year’s Eve',
@@ -992,7 +992,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-mascara-mantova': {
     en: 'Mascara Mantova: Multi-Room Club with Restaurant',
-    it: 'Mascara Mantova: Discoteca Multisala con Ristorante',
+    it: 'Mascara Mantova: discoteca stasera, orari e Capodanno 2027',
   },
   'v-molto-club-carate-brianza': {
     en: 'Molto Club Carate Brianza: Summer Club and Restaurant',
@@ -1008,7 +1008,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-noir-club-lissone': {
     en: 'Noir Club Lissone: Club and Restaurant in Brianza',
-    it: 'Noir Club Lissone: Discoteca e Ristorante in Brianza',
+    it: 'Noir Club Lissone: discoteca e ristorante, dove si trova',
   },
   'v-old-fashion-milano': {
     en: 'Old Fashion Milan: Historic Club of Parco Sempione',
@@ -1064,7 +1064,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-sali-milano': {
     en: 'Attico Tobago Milan (ex SALI): Rooftop at Radisson Santa Sofia',
-    it: 'Attico Tobago Milano (ex SALI): Rooftop al Radisson Santa Sofia',
+    it: 'Attico Tobago Milano: rooftop al 7° piano, foto e serate',
   },
   'v-sio-cafe-milano': {
     en: 'Sio Cafe Milan: Latin, House and Hip-Hop in Bicocca',
@@ -1095,7 +1095,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'I Bischeri Milano: Cena Cantata Toscana e Tavoli Navigli',
   },
   'v-gate': {
-    en: 'Gate Milan: Techno, Reggaeton, Tickets & VIP Tables Isola',
+    en: 'Gate Milano (Isola): Techno & Reggaeton Nights, Tickets',
     it: 'Gate Milano: Techno, Reggaeton, Prevendite e Tavoli VIP',
   },
   'v-pelledoca': {
@@ -1104,7 +1104,7 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
   'v-justme-garda': {
     en: 'JustMe Garda Lake (Lonato): Dinner Show, Club & VIP Tables',
-    it: 'JustMe Garda Lake (Lago di Garda): Cena Show e Tavoli VIP',
+    it: 'JustMe Garda Lake a Lonato (Desenzano): cena show e discoteca',
   },
   'v-setai-bergamo': {
     en: 'Setai Club Bergamo (Orio al Serio): Nights, NYE & VIP Tables',
@@ -1140,14 +1140,124 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   },
 };
 
+
+/**
+ * Venue descriptions rewritten on 17 Dec 2026 from Search Console queries (28 days):
+ * each answers the venue-name search with verified address, format and prices.
+ * The WhatsApp CTA is appended by withWhatsApp().
+ */
+const CTR_DESCRIPTIONS_EN_IT: Readonly<Record<string, { en?: string; it?: string }>> = {
+  'v-fabrique': {
+    en: 'Via Gaudenzio Fantoli 9: a 3,000-capacity warehouse for concerts and electronic festivals. Upcoming nights and tables.',
+    it: 'Via Gaudenzio Fantoli 9: capannone da 3.000 persone per concerti e festival elettronici. Serate in calendario e tavoli.',
+  },
+  'v-tocqueville': {
+    it: 'Tocqueville 13, Corso Como: dinner show 50-70€, tavolo pista 350-500€, privé 700-1.200€. Serate urban e house.',
+  },
+  'v-pineta': {
+    it: 'Pineta, Via Messina 38: aperitivo 20-25€, cena cantata da 50€, tavoli pista da 250€. Ven, sab e prefestivi.',
+  },
+  'v-armani-prive': {
+    it: 'Armani Privé, Via Pisoni 1 sotto Nobu: club nel Quadrilatero, ingresso su selezione e dress code elegante.',
+  },
+  'v-magazzini': {
+    it: 'Magazzini Generali, Via Pietrasanta 16: club e concerti dal 1995. Ingressi da 15€ e tavoli in balconata.',
+  },
+  'v-mascara-mantova': {
+    it: 'Mascara, Viale della Favorita 17: più sale con DJ, orari e serate in calendario. Capodanno 2027: cenone e show 95€.',
+  },
+  'v-super-g-cortina': {
+    it: 'Si sale con la funivia Faloria da Cortina. Capodanno 2027: cena e party 300€ con funivia andata e ritorno.',
+  },
+  'v-mibmilano': {
+    it: 'MIB in Piazza Affari, a 300 metri dal Duomo: cena cantata Billions, giovedì urban, tavoli da 250€.',
+  },
+  'v-voya': {
+    it: 'Voya, Viale Achille Papa 30: aperitivo 20-30€, cena panoramica da 60-70€, tavoli da 250€. Da martedì a domenica.',
+  },
+  'v-noir-club-lissone': {
+    it: 'Noir Club & Restaurant, Via Davide Guarenti 17 a Lissone: Urbanice il venerdì, Flirt il sabato.',
+  },
+  'v-sali-milano': {
+    it: 'Attico Tobago (ex SALI), rooftop al 7° piano del Radisson Santa Sofia: DJ il venerdì e il sabato, foto e tavoli.',
+  },
+  'v-radio-rooftop-bar-milano': {
+    it: 'Radio Rooftop, 10° piano del ME Milan Il Duca: aperitivo e cocktail con vista su Torre Unicredit e Bosco Verticale.',
+  },
+  'v-juliette-cremona': {
+    it: 'Juliette, Via Mantova a Cremona: club e ristorante in una cascina con travi a vista. Serate Trend e Utopia.',
+  },
+  'v-teatro-manzoni-milano': {
+    it: 'Teatro Manzoni, Via Manzoni 42: circa 850 posti, commedia e prosa. Capodanno con Vincenzo Salemme, da 40€.',
+  },
+  'v-aria': {
+    it: "A 150 metri dallo stadio di San Siro: d'inverno apre per eventi speciali come il Capodanno 2027. Tavoli da 200€.",
+  },
+  'v-church81': {
+    it: "Via Enrico Pestalozzi 10, Navigli: dinner show e club. Aperitivo 15-20€, lista entro l'1, tavoli da 200€.",
+  },
+  'v-justme-garda': {
+    it: 'Via Lavagnone 13, Lonato del Garda: cena spettacolo e club 50-90€, tavoli VIP da 300€, Capodanno 2027.',
+  },
+  'v-terrazza-aperol-milano': {
+    it: 'Sulla Galleria Vittorio Emanuele II, davanti al Duomo: Aperol Spritz e cicchetti 18-30€ a persona.',
+  },
+  'v-zelig-cabaret-milano': {
+    it: 'Area Zelig, Viale Monza 140: il cabaret aperto nel 1986 da cui è nato Zelig. Capodanno con spettacolo alle 22:15.',
+  },
+  'v-blue-note-milano': {
+    it: "Via Borsieri, Isola: oltre 350 concerti l'anno tra jazz, gospel e soul. Capodanno Harlem Gospel Choir 115€.",
+  },
+  'v-amnesia': {
+    it: 'Via Alfonso Gatto, angolo Viale Forlanini: tech-house e techno da oltre 20 anni con impianto L-Acoustics.',
+  },
+  'v-zoo-club-cinisello-balsamo': {
+    it: 'Via Panfilo Castaldi 8, Cinisello Balsamo: 3.500 m² con musica latina in sala principale e commerciale in seconda sala.',
+  },
+  'v-alcatraz': {
+    en: 'Via Valtellina 25: a 3,000+ capacity live arena and 3-room weekend club. Balcony VIP tables €300-€450.',
+    it: 'Via Valtellina 25: arena da oltre 3.000 persone, concerti e club a 3 piste. Tavoli in balconata 250-350€.',
+  },
+  'v-justme': {
+    en: 'Under Torre Branca in Parco Sempione, open 7 nights a week. Dancefloor tables €320-€600, Privé €800-€1,200.',
+  },
+  'v-bobino': {
+    en: 'Piazzale Stazione Genova 4 on the Naviglio Grande: aperitivo buffet €15-€20 from 19:00, DJ nights, tables from €200.',
+  },
+  'v-gate': {
+    en: 'Via Valtellina 21, next to Alcatraz: Latin and techno nights, Xceed tickets €15-€25, VIP tables €250-€350.',
+  },
+  'v-volt': {
+    en: 'Via Molino delle Armi 16 by the Colonne di San Lorenzo: electronic club, entry €20-€35, tables €400-€600.',
+  },
+};
+
+/** Venue ids whose it/en snippets were rewritten on 17 Dec 2026 (see CTR_DESCRIPTIONS_EN_IT). */
+export const CTR_REWRITTEN_VENUE_IDS_20261217: readonly string[] = Object.keys(CTR_DESCRIPTIONS_EN_IT);
+
 export function buildClubHighCtrTitle(venue: Venue, locale: string, localizedVenueName: string): string {
   const loc = (CLUB_SERP_35[locale as LocaleCode] ? locale : 'en') as LocaleCode;
   if ((loc === 'en' || loc === 'it') && FLAGSHIP_TITLES_EN_IT[venue.id]) {
-    return seoTitle(FLAGSHIP_TITLES_EN_IT[venue.id][loc], 62);
+    return seoTitle(fillSeoMonth(FLAGSHIP_TITLES_EN_IT[venue.id][loc], loc), 62);
   }
   const pack = CLUB_SERP_35[loc];
   const minVip = CONFIRMED_MIN_VIP_EUR[venue.id];
   const canonicalBrand = OFFICIAL_SERP_NAME_BY_ID[venue.id] || localizedVenueName;
+  if (loc === 'en' || loc === 'it') {
+    // 17 Dec 2026 rule for it/en venue pages without a hand-written title: answer the
+    // venue-name search ("what's on, how much") instead of a generic "VIP tables 2026/2027".
+    // Table wording only with a confirmed minimum spend; never guest-list wording here.
+    const outOfMilan = isOutOfMilanVenueId(venue.id) || venue.id === 'v-justme-garda';
+    const lowerBrand = canonicalBrand.toLowerCase();
+    const brandHasCity = lowerBrand.includes('milan') || lowerBrand.includes(pack.city.toLowerCase());
+    const brandHead = outOfMilan || brandHasCity ? canonicalBrand : `${canonicalBrand} ${pack.city}`;
+    const tail = loc === 'it'
+      ? minVip ? `serate di {month} e tavoli da ${minVip}€` : 'serate di {month}, orari e prezzi'
+      : minVip ? `{month} Nights & Tables from €${minVip}` : '{month} Nights, Hours & Prices';
+    const candidate = fillSeoMonth(`${brandHead}: ${tail}`, loc);
+    if (candidate.length <= 62) return seoTitle(candidate, 62);
+    return seoTitle(fillSeoMonth(`${brandHead}: ${loc === 'it' ? 'serate di {month}' : '{month} Nights'}`, loc), 62);
+  }
   if (venue.id === 'v-justme-garda') {
     if (minVip) {
       const gardaCandidate = `JustMe Garda Lake: ${pack.vipFrom(minVip)} · ${pack.titlePricesVip}`;
@@ -1181,6 +1291,10 @@ export function buildClubHighCtrDescription(
   const street = venue.address.streetAddress;
   const minVip = CONFIRMED_MIN_VIP_EUR[venue.id];
   const brand = OFFICIAL_SERP_NAME_BY_ID[venue.id] || localizedVenueName;
+  const ctrDescription = (loc === 'en' || loc === 'it') ? CTR_DESCRIPTIONS_EN_IT[venue.id]?.[loc] : undefined;
+  if (ctrDescription) {
+    return withWhatsApp(ctrDescription, loc, 158);
+  }
   const isGarda = venue.id === 'v-justme-garda';
   const bgBsMeta = getVenueCityMeta(venue.id);
   const cityLabel = bgBsMeta
@@ -1217,7 +1331,7 @@ export function buildClubHighCtrDescription(
       return 'Terrazza Duomo 21 Milano (Piazza del Duomo 21): aperitivo vista guglie, cena Chef Braschi, 5° piano MA.RE e DJ set. Prenota WA +39 351 912 7047.';
     }
     if (venue.id === 'v-mibmilano') {
-      return 'MIB Milano (Via Gaetano Negri 10, Piazza Affari): Cena Cantata Love Affair & Billions, Justice, Open Wine e Tavoli VIP. WhatsApp +39 351 912 7047.';
+      return 'MIB Milano (Via Gaetano Negri 10, Piazza Affari): Cena Cantata Love Affair & Billions, Justice e Tavoli VIP. WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-theclub') {
       return 'The Club Milano (Corso Garibaldi 97, Brera): One Two, Atlanta, First Class, Girls Republic, Superbe e Tavoli VIP da 400€. WhatsApp +39 351 912 7047.';
@@ -1269,7 +1383,7 @@ export function buildClubHighCtrDescription(
       return 'Terrazza Duomo 21 Milan (Piazza del Duomo 21): Cathedral-view aperitivo, Chef Braschi dining, 5F MA.RE & DJ sets. Book via WA +39 351 912 7047.';
     }
     if (venue.id === 'v-mibmilano') {
-      return 'MIB Milan (Via Gaetano Negri 10, Piazza Affari): Love Affair & Billions Dinner Show, Justice, Open Wine & VIP tables. WhatsApp +39 351 912 7047.';
+      return 'MIB Milan (Via Gaetano Negri 10, Piazza Affari): Love Affair & Billions Dinner Show, Justice & VIP tables. WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-theclub') {
       return 'The Club Milan (Corso Garibaldi 97, Brera): One Two, Atlanta, First Class, Girls Republic, Superbe & VIP tables from €400. WA +39 351 912 7047.';

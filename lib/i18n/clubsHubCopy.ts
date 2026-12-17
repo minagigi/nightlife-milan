@@ -25,11 +25,16 @@ export type ClubsHubCopy = {
   ctaTitle: string;
   ctaSub: string;
   ctaButton: string;
+  /** SERP-only title/description (17 Dec 2026, from Search Console queries); the H1 stays heroTitle. `{month}` = current month. */
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 const CLUBS_HUB_COPY: Record<LocaleCode, ClubsHubCopy> = {
   en: {
     heroTitle: 'Best Clubs & Rooftops in Milan',
+    metaTitle: 'Best Clubs in Milan 2026/27: Prices, Guest Lists & Nights',
+    metaDescription: 'The best nightclubs in Milan by district: Just Me, Pineta, Armani Privé, Alcatraz. Prices and guest lists vary by event.',
     heroLead: 'From Parco Sempione and Corso Como to 20th-floor skyline lounges: explore Milan’s verified clubs, live schedules, dress codes, and official VIP table reservations.',
     heroImgAlt: 'Milan clubbing scene: luxury nightclubs and VIP dancefloors',
     filterTechno: 'Techno',
@@ -56,6 +61,8 @@ const CLUBS_HUB_COPY: Record<LocaleCode, ClubsHubCopy> = {
   },
   it: {
     heroTitle: 'Migliori Club e Discoteche di Milano',
+    metaTitle: 'Discoteche Milano: le migliori, serate di {month} e prezzi',
+    metaDescription: 'Le discoteche di Milano zona per zona: Just Me, Pineta, Armani Privé, Alcatraz. Serate della settimana, prezzi e tavoli.',
     heroLead: 'Da Parco Sempione e Corso Como agli sky lounge al 20° piano: scopri i club verificati di Milano, le serate della settimana, il dress code e le prenotazioni ufficiali Tavoli VIP.',
     heroImgAlt: 'Vita notturna a Milano: club esclusivi, rooftop e tavoli VIP',
     filterTechno: 'Techno',
@@ -82,6 +89,8 @@ const CLUBS_HUB_COPY: Record<LocaleCode, ClubsHubCopy> = {
   },
   es: {
     heroTitle: 'Mejores Clubes y Discotecas de Milán',
+    metaTitle: 'Discotecas en Milán 2026/27: los mejores clubes y precios',
+    metaDescription: 'Las discotecas de Milán por barrio: Just Me, Pineta, Armani Privé, Alcatraz. Noches de la semana, precios y mesas VIP.',
     heroLead: 'Desde Parco Sempione y Corso Como hasta rooftops en la planta 20: explora los clubes verificados de Milán, horarios, dress code y reservas de mesas VIP.',
     heroImgAlt: 'Clubes exclusivos y mesas VIP en Milán',
     filterTechno: 'Techno', filterGlamour: 'Luxury & VIP', filterUnderground: 'Underground',
@@ -118,6 +127,8 @@ const CLUBS_HUB_COPY: Record<LocaleCode, ClubsHubCopy> = {
   },
   de: {
     heroTitle: 'Beste Clubs & Rooftops in Mailand',
+    metaTitle: 'Clubs in Mailand 2026/27: die besten Nachtclubs und Preise',
+    metaDescription: 'Die besten Clubs in Mailand nach Viertel: Just Me, Pineta, Armani Privé, Alcatraz. Partys der Woche und Preise.',
     heroLead: 'Vom Parco Sempione und Corso Como bis zur 20. Etage: entdecken Sie Mailands verifizierte Clubs, Events, Dresscodes und offizielle VIP-Tischreservierungen.',
     heroImgAlt: 'Exklusive Nachtclubs und VIP-Tische in Mailand',
     filterTechno: 'Techno', filterGlamour: 'Luxury & VIP', filterUnderground: 'Underground',

@@ -10,7 +10,7 @@ import Image from 'next/image';
 import VenueMapToggle from '@/components/VenueMapToggle';
 import { getVenues } from '@/lib/data';
 import { weeklyEvents } from '@/lib/eventsConfig';
-import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { fillSeoMonth, seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { PrioritySixShowcase, WeeklyNightlifeNavigator, VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PageContextualToc from '@/components/PageContextualToc';
@@ -32,8 +32,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const rawTitle = hubCopy.heroTitle.length < 44
     ? `${hubCopy.heroTitle} 2026/2027 | Nightlife Milan`
     : hubCopy.heroTitle;
-  const title = seoTitle(rawTitle);
-  const description = withWhatsApp(hubCopy.heroLead, code);
+  const title = seoTitle(hubCopy.metaTitle ? fillSeoMonth(hubCopy.metaTitle, code) : rawTitle);
+  const description = withWhatsApp(hubCopy.metaDescription || hubCopy.heroLead, code);
 
   return {
     title,

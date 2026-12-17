@@ -17,7 +17,7 @@ import Image from 'next/image';
 import { MusicGenre } from '@/lib/types';
 import DiscoveryGrid from '@/components/DiscoveryGrid';
 import { Music, ArrowLeft, Calendar, MessageCircle } from 'lucide-react';
-import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { fillSeoMonth, seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { generateEventListSchema, jsonLdString } from '@/lib/seo';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
 import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
@@ -358,7 +358,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!genre) return notFound();
 
   const gLoc = getGenreLocalized35(canonicalGenreSlug, loc);
-  const title = seoTitle(gLoc.seoTitle);
+  const title = seoTitle(fillSeoMonth(gLoc.seoTitle, loc));
   const description = withWhatsApp(gLoc.seoDescription, loc);
 
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';

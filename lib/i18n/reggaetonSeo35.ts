@@ -103,8 +103,8 @@ const MAKE = (
 
 export const REGGAETON_35_PACKS: Record<LocaleCode, RegPack> = {
   it: {
-    seoTitle: 'Discoteche Reggaeton Milano 2026/2027: Locali, Date & Tavoli',
-    seoDescription: 'Migliori serate reggaeton e dembow a Milano: PERREO XL @ Gate (20-50€ Capodanno), Pineta, Aria, Tocqueville 13, Hollywood e Repvblic. WhatsApp +39 351 912 7047.',
+    seoTitle: 'Serate reggaeton Milano: locali e date di {month}',
+    seoDescription: 'Serate reggaeton e dembow a Milano: PERREO XL al Gate, Pineta, Tocqueville 13, Hollywood e Repvblic, con date e tavoli. WhatsApp +39 351 912 7047.',
     nyeFaqQ: 'Dove ballare Reggaeton a Capodanno 2027 a Milano?',
     nyeFaqA: 'L’appuntamento di riferimento è PERREO XL @ Gate Milano (Via Valtellina 21, 23:00–05:00) con prevendite 20–50€ e tavoli Pista/Privé 500–600€ (max 10 pax), oltre alle sale urban e latin dei locali partner Pineta, Aria, Tocqueville 13, Hollywood, The Club e Just Me.',
     boxEyebrow: 'LOCALI PARTNER REGGAETON & CAPODANNO 2027',

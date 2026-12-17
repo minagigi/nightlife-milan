@@ -128,8 +128,8 @@ export const CENA_CANTATA_35_PACKS: Record<LocaleCode, CenaCantataPack> = {
     "clubCta": "Venue Sheet"
   },
   "it": {
-    "seoTitle": "Cena Cantata Milano 2026/2027: Migliori Locali, Prezzi e VIP",
-    "seoDescription": "Migliori locali Cena Cantata e Dinner Show Milano 2026/2027: Pineta, 55 Milano, Carlsberg Øl (75€/40€ bimbi), Just Me, MIB e Philipp's. WA +39 351 912 7047.",
+    "seoTitle": "Cena cantata Milano: locali con dinner show e prezzi",
+    "seoDescription": "Cena cantata e dinner show a Milano: Pineta, 55 Milano, Carlsberg Øl, Just Me, MIB e Philipp's, con prezzi e serate del weekend. WhatsApp +39 351 912 7047.",
     "h1Override": "Cena Cantata e Dinner Show a Milano: Locali, Prezzi e Tavoli",
     "shortDisplayTitle": "Cena Cantata Milano",
     "nyeFaqQ": "Dove fare la migliore Cena Cantata e Dinner Show a Milano nel weekend e a Capodanno 2027?",
