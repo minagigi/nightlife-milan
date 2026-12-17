@@ -17,6 +17,7 @@ import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
 import { getCapodannoEventForClub } from '@/lib/capodannoEvents';
 import { capodannoCategoryPath, capodannoEventPath } from '@/lib/capodanno/routes';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
+import { getCapodannoPillarLink } from '@/lib/capodanno/pillarMilano2027';
 import { cleanCapodannoSeoTitle, getCapodannoUiCopy } from '@/lib/capodanno/i18n';
 import { getGuideUiLabels35 } from '@/lib/i18n/flagshipGuides35';
 import type { LocaleCode } from '@/lib/i18n/locales';
@@ -433,6 +434,31 @@ export default async function GuidePage({ params }: Props) {
       primaryHref: capodannoCategoryPath('capodanno-2027', loc),
       primaryAnchor: masterSeo.footerAnchor,
     };
+  }
+
+  // Ogni guida rimanda alla pilastro «Capodanno Milano 2027» con un'ancora variata per guida (17 dic 2026).
+  {
+    const pillarHref = capodannoCategoryPath('capodanno-2027', loc);
+    const pillar = getCapodannoPillarLink(loc, guide.id);
+    const pillarMasterSeo = getCapodannoMasterSeo35(loc);
+    if (!canonicalHubBanner) {
+      canonicalHubBanner = {
+        eyebrow: loc === 'it' ? '31 dicembre 2026' : pillarMasterSeo.footerAnchor,
+        description: pillar.lead || pillarMasterSeo.cityGuideTitle,
+        primaryHref: pillarHref,
+        primaryAnchor: pillar.anchor,
+      };
+    } else if (canonicalHubBanner.primaryHref === pillarHref) {
+      canonicalHubBanner = { ...canonicalHubBanner, primaryAnchor: pillar.anchor };
+    } else if (canonicalHubBanner.secondaryHref === pillarHref) {
+      canonicalHubBanner = { ...canonicalHubBanner, secondaryAnchor: pillar.anchor };
+    } else if (canonicalHubBanner.tertiaryHref === pillarHref) {
+      canonicalHubBanner = { ...canonicalHubBanner, tertiaryAnchor: pillar.anchor };
+    } else if (!canonicalHubBanner.secondaryHref) {
+      canonicalHubBanner = { ...canonicalHubBanner, secondaryHref: pillarHref, secondaryAnchor: pillar.anchor };
+    } else if (!canonicalHubBanner.tertiaryHref) {
+      canonicalHubBanner = { ...canonicalHubBanner, tertiaryHref: pillarHref, tertiaryAnchor: pillar.anchor };
+    }
   }
 
   // Generate Article JSON-LD Schema with E-E-A-T ContactPoint & 0-hop NightClub mentions

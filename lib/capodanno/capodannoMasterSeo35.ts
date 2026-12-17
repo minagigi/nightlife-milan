@@ -37,10 +37,10 @@ export interface CapodannoMasterLocaleSeo {
 export const CAPODANNO_MASTER_SEO_35: Readonly<Record<LocaleCode, CapodannoMasterLocaleSeo>> = {
   it: {
     primaryKeyword: "Capodanno Milano",
-    metaTitle: "Capodanno Milano 2026/2027: Discoteche, Cenone e Rooftop",
-    metaDescription: "Capodanno Milano 2026/2027 (31/12): 108 eventi (0€-380€) tra Piazza Duomo, Just Me, Pineta, Voya, REPVBLIC e 55. Prenota su WhatsApp +39 351 912 7047.",
-    h1: "Capodanno Milano 2026/2027: Discoteche, Cenoni del 31 Dicembre, Rooftop e Tavoli VIP",
-    footerAnchor: "Capodanno Milano 2026/2027",
+    metaTitle: "Capodanno Milano 2027: cenoni, discoteche e feste del 31",
+    metaDescription: "Capodanno Milano 2027: cenoni, discoteche, rooftop e piazze del 31 dicembre a confronto, con prezzi e posti liberi. Prenota su WhatsApp +39 351 912 7047.",
+    h1: "Capodanno Milano 2027: tutte le feste del 31 dicembre, dal cenone alla discoteca",
+    footerAnchor: "Capodanno Milano 2027",
     homeBreadcrumb: "Home",
     tariffComparisonEyebrow: "CONFRONTO UFFICIALE TARIFFE 31 DICEMBRE",
     tocPhotos: "Foto",

@@ -28,6 +28,7 @@ import {
   isGateNyeSlug,
 } from '@/lib/capodanno/gate35';
 import Image from 'next/image';
+import CapodannoPillarContextLink from '@/components/capodanno/CapodannoPillarContextLink';
 import Link from '@/components/LocalizedLink';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -1157,6 +1158,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
 
               <div className="space-y-3 pt-1">
                 <p className="max-w-[68ch] text-base leading-relaxed text-[#24201B]">{description}</p>
+                <CapodannoPillarContextLink locale={locale} seed={event.slug} tone="light" className="max-w-[68ch]" />
                 <p className="border-t border-[#050505]/15 pt-3 text-sm leading-relaxed text-[#3D3830]">
                   <strong className="text-[#050505]">{ui.musicLabel}:</strong> {music} ·{' '}
                   <strong className="text-[#050505]">{ui.dressCodeLabel}:</strong> {dress}

@@ -17,7 +17,9 @@ import {
   CAPODANNO_REMAINING_PARTNER_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
   getCapodannoEventBySlug,
+  OPEN_CAPODANNO_EVENTS_COUNT,
 } from '@/lib/capodannoEvents';
+import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import {
   formatCapodannoPriceBadge35,
   getCapodannoLocalizedEventContent,
@@ -590,6 +592,35 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             allEvents: homeCopy.seeAll,
           }}
         />
+
+        {/* Pilastro «Capodanno Milano 2027» in primo piano, subito sotto l'hero (17 dic 2026) */}
+        {(() => {
+          const pillarSeo = getCapodannoMasterSeo35(locale);
+          const isItHome = locale === 'it';
+          return (
+            <section
+              id="capodanno-milano-2027-home"
+              data-capodanno-pillar-home="true"
+              className="w-full border-y border-[#25D366]/40 bg-[#0B0A09]"
+            >
+              <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+                <p className="text-sm leading-relaxed text-[#D8CFC0] sm:text-base">
+                  <span className="mr-2 font-mono text-xs font-bold uppercase tracking-wider text-[#25D366]">31.12.2026</span>
+                  {isItHome
+                    ? `Capodanno Milano 2027: ${OPEN_CAPODANNO_EVENTS_COUNT} eventi tra cenoni, discoteche, rooftop e piazze, con prezzi e formule a confronto.`
+                    : pillarSeo.h1}
+                </p>
+                <Link
+                  href={capodannoPath(locale)}
+                  prefetch={false}
+                  className="nlm-pressable inline-flex min-h-[46px] shrink-0 items-center justify-center bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472] sm:text-sm"
+                >
+                  {isItHome ? 'Scegli il tuo Capodanno a Milano' : pillarSeo.footerAnchor} ↗
+                </Link>
+              </div>
+            </section>
+          );
+        })()}
 
         <PageContextualToc
           locale={locale}

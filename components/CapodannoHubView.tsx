@@ -50,6 +50,9 @@ import {
   CAPODANNO_END_TIME_UNKNOWN_SLUGS,
 } from '@/lib/capodannoEvents';
 import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
+import CapodannoPillarGuideIt, { getCapodannoPillarFaqsIt } from '@/components/capodanno/CapodannoPillarGuideIt';
+import CapodannoPillarContextLink from '@/components/capodanno/CapodannoPillarContextLink';
+import { buildCapodannoPillarStats } from '@/lib/capodanno/pillarMilano2027';
 
 type Props = {
   locale: string;
@@ -125,7 +128,8 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
     pageDef.shortLabelEn,
   );
 
-  const faqs = getCapodannoHubFaqs35({
+  const isItPillar = isMasterHub && isIt;
+  const baseFaqs = getCapodannoHubFaqs35({
     pageDef,
     locale,
     eventsCount: events.length,
@@ -133,6 +137,13 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
     quickAnswer,
     paymentSteps: paymentTerms.steps,
   });
+  const faqs = isItPillar
+    ? [
+        ...getCapodannoPillarFaqsIt(buildCapodannoPillarStats(events)),
+        // La FAQ base con le fasce di prezzo fisse contraddirebbe i prezzi calcolati sopra.
+        ...baseFaqs.filter((f) => !f.q.startsWith('Quali sono le differenze tra Ingresso Dopocena')),
+      ]
+    : baseFaqs;
 
   const itemListId = `${SITE_URL}${canonicalPath}#itemlist`;
   const jsonLd = {
@@ -147,7 +158,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
               name: title,
               description: masterSeo.metaDescription,
               inLanguage: locale,
-              dateModified: '2026-11-27',
+              dateModified: '2026-12-17',
               mainEntity: { '@id': itemListId },
               mentions: OFFICIAL_21_PARTNER_VENUES.map((p) => {
                 const clubUrl = `${SITE_URL}${prefix}/${clubsDir}/${getLocalizedVenueSlug35(p.venueId, locCode)}`;
@@ -309,6 +320,9 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
           <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[#C2B9AA] sm:text-lg">
             {subtitle}
           </p>
+          {!isMasterHub && (
+            <CapodannoPillarContextLink locale={locale} seed={pageDef.slug} className="mt-2 max-w-4xl" />
+          )}
 
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <a
@@ -367,6 +381,16 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                   {ui.tocCatalog}
                 </a>
               </li>
+              {isItPillar && (
+                <li className="shrink-0">
+                  <a
+                    href="#guida-capodanno-milano-2027"
+                    className="inline-flex min-h-[36px] items-center border border-[#25D366]/60 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]"
+                  >
+                    Come scegliere
+                  </a>
+                </li>
+              )}
               {isMasterHub && (
                 <>
                   <li className="shrink-0">
@@ -558,6 +582,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
         {isPriority4NyeSegment(pageDef.slug) && (
           <CapodannoPriorityEditorialGuide slug={pageDef.slug} locale={locale} />
         )}
+        {isItPillar && <CapodannoPillarGuideIt events={events} />}
         {isMasterHub && <CapodannoMasterPrioritySpotlight locale={locale} />}
 
         {/* Vetrina Dedicata ai 21 Locali Partner Ufficiali (doppio link: Scheda Capodanno 2027 + Scheda Locale) */}

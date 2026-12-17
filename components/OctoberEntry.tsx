@@ -307,7 +307,7 @@ export function HomeHalloweenAndCapodannoSections({
                 prefetch={false}
                 className="nlm-pressable inline-flex min-h-[48px] items-center justify-center bg-[#F6F1E7] px-6 py-3.5 text-[13px] font-bold text-[#050505] hover:bg-[#EAE3D5] transition-colors"
               >
-                {isIt ? `Tutti i ${OPEN_CAPODANNO_EVENTS_COUNT} Eventi di Capodanno ↗` : `All ${OPEN_CAPODANNO_EVENTS_COUNT} NYE 2027 Events ↗`}
+                {isIt ? `Capodanno Milano 2027: tutti i ${OPEN_CAPODANNO_EVENTS_COUNT} eventi ↗` : `All ${OPEN_CAPODANNO_EVENTS_COUNT} NYE 2027 Events ↗`}
               </Link>
               <Link
                 href={capodannoCategoryPath('capodanno-rooftop-milano', locale)}
