@@ -89,8 +89,8 @@ test('Gattopardo (v-gattopardo) is temporarily hidden across venues, present/fut
     OCTOBER_EVENTS_INVENTORY.events.filter((e) => e.venue.id === 'v-gattopardo').length,
     9,
   );
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 193);
-  assert.equal(mockGuides.length, 193 - getTemporarilyHiddenGuideIds().size);
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 202);
+  assert.equal(mockGuides.length, 202 - getTemporarilyHiddenGuideIds().size);
 
   // 2. Public exports exclude Gattopardo & all its events
   assert.equal(mockVenues.some((v) => v.id === 'v-gattopardo'), false);

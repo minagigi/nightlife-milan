@@ -113,7 +113,7 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
 });
 
 test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  const expectedActiveGuides = 193 - getTemporarilyHiddenGuideIds().size;
+  const expectedActiveGuides = 202 - getTemporarilyHiddenGuideIds().size;
   assert.equal(mockGuides.length, expectedActiveGuides, `Expected ${expectedActiveGuides} total active guides, got ${mockGuides.length}`);
 
   for (const id of ([
@@ -224,6 +224,15 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-191',
     'g-192',
     'g-193',
+    'g-194',
+    'g-195',
+    'g-196',
+    'g-197',
+    'g-198',
+    'g-199',
+    'g-200',
+    'g-201',
+    'g-202',
     'g-186',
   ] as const).filter((id) => !isTemporarilyHiddenGuideId(id))) {
     const guide = mockGuides.find((g) => g.id === id);
@@ -395,7 +404,7 @@ test('PILLAR_HEADLINE_35 & buildTasteExplorerData preserve SEO headlines, honest
     }
   }
 
-  const expectedPartnerExplorerCount = isTemporarilyHiddenVenueId('v-gattopardo') ? 18 : 19;
+  const expectedPartnerExplorerCount = isTemporarilyHiddenVenueId('v-gattopardo') ? 19 : 20;
   for (const loc of ALL_35_LOCALES) {
     const clubExp = buildTasteExplorerData('clubbing', loc, `https://nightlifemilan.com/${loc}/guides/test`);
     assert.equal(clubExp.items.length, expectedPartnerExplorerCount, `Expected ${expectedPartnerExplorerCount} partner clubs for ${loc}`);
@@ -538,6 +547,15 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-191',
     'g-192',
     'g-193',
+    'g-194',
+    'g-195',
+    'g-196',
+    'g-197',
+    'g-198',
+    'g-199',
+    'g-200',
+    'g-201',
+    'g-202',
   ] as const) {
     const hero = GUIDE_HERO_IMAGES_114[gid];
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];
@@ -550,8 +568,8 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     }
   }
 
-  // All 28 Explorer items (9 Terme + 19 Partner Clubs) have valid curated photos on disk
-  assert.equal(Object.keys(EXPLORER_VENUE_PHOTOS).length, 28);
+  // All 29 Explorer items (9 Terme + 20 Partner Clubs incl. Philipp's) have valid curated photos on disk
+  assert.equal(Object.keys(EXPLORER_VENUE_PHOTOS).length, 29);
   for (const mode of ['terme', 'clubbing'] as const) {
     const exp = buildTasteExplorerData(mode, 'it', 'https://nightlifemilan.com/it/guides/test');
     for (const item of exp.items) {
@@ -765,7 +783,7 @@ test('Strategia Carbon Capodanno 3x (2026-12-08-s1): g-159, g-160, g-161, g-162 
       ['g-159', orthodoxNyeJustMePath(loc)],
       ['g-160', capodannoCategoryPath('capodanno-locali-cenone-milano', loc)],
       ['g-161', capodannoCategoryPath('capodanno-discoteche-milano', loc)],
-      ['g-162', capodannoCategoryPath('capodanno-economico-low-cost-milano', loc)],
+      ['g-162', capodannoEventPath('capodanno-voya-rooftop-milano', loc)],
       ['g-120', capodannoEventPath('capodanno-stopesce-agrate-brianza', loc)],
     ];
     const pCounts = new Map<string, number>();

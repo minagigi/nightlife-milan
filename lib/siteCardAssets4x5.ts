@@ -676,10 +676,14 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
   'g-191': 'v-blue-note-milano',
   'g-192': 'v-vita-prive-brescia',
   'g-193': 'v-super-club-milano',
+  'g-195': 'v-philipps',
+  'g-196': 'v-justme',
+  'g-197': 'v-pineta',
   'g-157': 'v-justme',
 };
 
 const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
+  'g-162': '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
   'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
   'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
   'g-189': '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
@@ -687,6 +691,15 @@ const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
   'g-191': '/images/seo-events/master/blue-note-milano.webp',
   'g-192': '/images/seo-events/master/vitaprive-01.webp',
   'g-193': '/images/seo-events/master/super-club-milano-01.webp',
+  'g-194': '/images/guides-editorial/just-me-vip-table.webp',
+  'g-195': '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+  'g-196': '/images/seo-events/master/capodanno-justme-milano-torre-branca.webp',
+  'g-197': '/images/guides-editorial/pineta-dancefloor.webp',
+  'g-198': '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+  'g-199': '/images/pillars/intent-international-02.webp',
+  'g-200': '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  'g-201': '/images/pillars/concierge-hero.webp',
+  'g-202': '/images/pillars/intent-21plus-02.webp',
 };
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [

@@ -181,8 +181,8 @@ export default async function RooftopsPage({
         ? 'Serve la prenotazione per l’aperitivo in terrazza a Milano?'
         : 'Do I need a reservation for a rooftop aperitivo in Milan?',
       a: isIt
-        ? 'Sì, la prenotazione anticipata è obbligatoria per garantire il tavolo fronte vista al tramonto (18:30–20:00). Scrivi su WhatsApp al +39 351 912 7047 per bloccare il tuo tavolo senza costi di agenzia.'
-        : 'Yes, advance booking is mandatory to secure a front-row sunset table (18:30–20:00). Message our WhatsApp Concierge at +39 351 912 7047 to lock in your table with zero agency fees.',
+        ? 'Sì, la prenotazione anticipata è obbligatoria per garantire il tavolo fronte vista al tramonto (18:30-20:00), a cena o per il Gran Cenone di Capodanno 2027 al Voya Rooftop (300 EUR listino, 360 EUR online con Servizio di Conciergerie & Transaction Fees (20%)). Scrivi su WhatsApp al +39 351 912 7047 per bloccare il tuo tavolo panoramico.'
+        : 'Yes, advance booking is mandatory to secure a front-row sunset table (18:30-20:00), dinner seating, or the Voya Rooftop NYE 2027 6-Course Skyline Gala (300 EUR list, 360 EUR online with Concierge Service & Transaction Fees (20%)). Message our WhatsApp Concierge at +39 351 912 7047 to lock in your panoramic table.',
     },
   ];
 
@@ -287,6 +287,53 @@ export default async function RooftopsPage({
                 ? '1. Voya Rooftop (20th floor, 85m, 360° CityLife & Alps view, aperitivo + DJ set until 02:30). 2. Ceresio 7 (rooftop pools in Porta Volta, fine dining & mixology). 3. Just Me & Torre Branca (Italo Rota garden + 108m view in Parco Sempione). Direct booking: WhatsApp +39 351 912 7047.'
                 : '1. Voya Rooftop (20th floor, 85m, 360° CityLife & Alps view, aperitivo + DJ set until 02:30). 2. Ceresio 7 (rooftop pools in Porta Volta, fine dining & mixology). 3. Terrazza Duomo 21 (direct view of the Duomo spires). 4. Just Me & Torre Branca (Italo Rota garden + 108m view in Parco Sempione). Direct booking: WhatsApp +39 351 912 7047.'}
           </p>
+        </div>
+        <div className="max-w-3xl p-6 rounded-2xl border border-champagne/40 bg-gradient-to-br from-champagne/[0.11] via-champagne/[0.04] to-transparent mb-8">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span className="font-mono text-[10px] tracking-[0.28em] uppercase text-champagne font-semibold">
+              {tr(locale, '#1 Flagship Skyline Pick · 20th Floor (85m)', '#1 Scelta Skyline Milano · 20° Piano (85 m)')}
+            </span>
+            <span className="px-2.5 py-0.5 rounded-full bg-champagne text-black font-mono text-[10px] font-bold uppercase tracking-wider">
+              {tr(locale, 'NYE 2027 Open · Radio Rooftop Sold Out', 'Capodanno 2027 Aperto · Radio Rooftop Esaurito')}
+            </span>
+          </div>
+          <h2 className="font-serif text-2xl sm:text-3xl text-white font-bold mb-2">
+            {tr(
+              locale,
+              'Voya Rooftop Milano: Panoramic 20th-Floor Gala, Sunset Aperitivo & Skyline Clubbing',
+              'Voya Rooftop Milano: Gran Cenone Panoramico al 20° Piano, Aperitivo & DJ Set Skyline',
+            )}
+          </h2>
+          <p className="text-sm text-white/80 leading-relaxed mb-5">
+            {tr(
+              locale,
+              'Heated 360° glass sky lounge at 85 meters (Viale Achille Papa 30, M5 Portello / CityLife). Official 6-course New Year’s Eve 2027 Gala Dinner + DJ set until 05:00 at 300 EUR list (360 EUR online card checkout with Concierge Service & Transaction Fees (20%), kids up to 11 at 100 EUR -> 120 EUR; 3x Klarna / Scalapay available), plus Christmas Dec 25 Lunch/Dinner (100 EUR -> 120 EUR) and weekly sunset tables.',
+              'Sky lounge interamente vetrata e riscaldata a 85 metri d’altezza con vista 360° su Milano e fuochi d’artificio (Viale Achille Papa 30, M5 Portello / CityLife). Gran Cenone ufficiale di Capodanno 2027 a 6 portate + DJ set fino alle 05:00 a 300 EUR di listino (360 EUR al checkout online con carta e Servizio di Conciergerie & Transaction Fees (20%), bambini fino a 11 anni 100 EUR -> 120 EUR; disponibile 3 rate Klarna / Scalapay), Pranzo di Natale 25/12 (100 EUR -> 120 EUR) e tavoli settimanali.',
+            )}
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href={capodannoEventPath('capodanno-voya-rooftop-milano', locale)}
+              className="inline-flex min-h-11 items-center justify-center rounded-xl bg-champagne px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] hover:bg-white transition-colors"
+            >
+              {tr(locale, 'Book Voya NYE 2027 (300 EUR + 20%)', 'Prenota Capodanno Voya 2027 (300 EUR + 20%)')}
+            </Link>
+            <Link
+              href={christmasVoyaPath(locale)}
+              className="inline-flex min-h-11 items-center justify-center rounded-xl border border-champagne/45 bg-black/50 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-champagne hover:border-champagne transition-colors"
+            >
+              {tr(locale, 'Christmas Dec 25 @ Voya', 'Natale 25 Dicembre @ Voya')}
+            </Link>
+            <a
+              href={getConciergeBookingUrl(locale, 'Voya Rooftop Milano 20th Floor Table', rooftopUrl)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] hover:opacity-95 transition-opacity"
+            >
+              <MessageCircle className="w-4 h-4 text-current" />
+              <span>WhatsApp +39 351 912 7047</span>
+            </a>
+          </div>
         </div>
         <div className="max-w-3xl">
           <GuideToc sections={rooftopToc} title={getTocHeading35(locale)} />

@@ -44,8 +44,8 @@ function stripHtml(html: string): string {
 }
 
 test('Catalog reaches 193 guides and g-190..g-193 + g-117 satisfy 35-locale parity, >=2000 words, 6 H2, >=18 H3, 6 FAQs, 4:5 Hero cards, and zero forbidden/bonifico tokens', () => {
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 193);
-  assert.equal(mockGuides.length, 193);
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 202);
+  assert.equal(mockGuides.length, 202);
 
   const byId = new Map(mockGuides.map((g) => [g.id, g]));
   for (const id of BATCH_5_GUIDE_IDS) {
@@ -247,7 +247,7 @@ test('16 December 2026 Sold Out alignment holds in g-117, g-190..g-193 partner m
         'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
         'capodanno-vita-prive-brescia',
         'capodanno-number-one-brescia',
-        'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
+        'capodanno-philipps-milano',
       ]) {
         const openHref = capodannoEventPath(openSlug, loc);
         assert.ok(

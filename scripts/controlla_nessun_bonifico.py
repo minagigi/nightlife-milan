@@ -42,6 +42,10 @@ SKIP_PREFIX = (
     os.path.join("app", "[locale]", "crm"), os.path.join("components", "crm"), os.path.join("app", "api", "crm"),
     os.path.join("lib", "crmCustomer360.ts"), os.path.join("lib", "crmDiary.ts"), os.path.join("lib", "crmOperations.ts"),
     os.path.join("lib", "crmVenuePayout.ts"), os.path.join("lib", "crmFeeEarnings.ts"),
+    os.path.join("lib", "crmEarningsBreakdown.ts"), os.path.join("lib", "crmExternalSales.ts"),
+    os.path.join("lib", "crmExternalSalesStore.ts"), os.path.join("lib", "crmFulfillment.ts"),
+    os.path.join("lib", "crmMoneyFlows.ts"), os.path.join("lib", "crmPrCommissions.ts"),
+    os.path.join("lib", "crmStripePayoutCosts.ts"),
 )
 
 

@@ -35,6 +35,7 @@ import { applyGscGuidesBatch20261211Wave3Prov } from '@/lib/guidesGscBatch202612
 import { applyPrivateConciergeLuisGuide20261213 } from '@/lib/guidePrivateConciergeLuis20261213';
 import { applyVoyaCapodannoDietaryGuides20261213 } from '@/lib/guidesVoyaCapodannoDietary20261213';
 import { applyGscGuidesBatch20261216 } from '@/lib/guidesGscBatch20261216';
+import { applyCommercialBoostGuides20261217 } from '@/lib/guidesCommercialBoost20261217';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
@@ -2957,6 +2958,7 @@ applyGscGuidesBatch20261211Wave2Dest(mockGuides);
 applyGscGuidesBatch20261211Wave3Prov(mockGuides);
 applyPrivateConciergeLuisGuide20261213(mockGuides);
 applyGscGuidesBatch20261216(mockGuides);
+applyCommercialBoostGuides20261217(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {

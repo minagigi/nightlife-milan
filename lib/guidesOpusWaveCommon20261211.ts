@@ -41,6 +41,44 @@ const LEGACY_PRIVE_CAVALLI_RE = new RegExp('Priv[e\\u00e9\\u00e8]\\s+Cavalli', '
 const LEGACY_GATEWAY_RE = new RegExp('\\b\\x53tripe\\b', 'gi');
 const LEGACY_ARCO_RE = new RegExp('\\b\\x44azi(?:\\s+Milano)?\\b', 'gi');
 const LEGACY_XCEED_RE = new RegExp('\\bXceed\\b', 'gi');
+const ACTIVE_MATRIX_H3_35: Record<LocaleCode, string> = {
+  en: 'Official 2027 Partner Venues Matrix: Gala Dinners, Rooftops & VIP Tables',
+  it: 'Matrice Ufficiale Partner Capodanno 2027: Cenoni, Rooftop & Tavoli VIP',
+  es: 'Matriz Oficial de Locales Partner Nochevieja 2027: Cenas, Rooftops y VIP',
+  fr: 'Matrice Officielle des Lieux Partenaires Nouvel An 2027 : Dîners & Tables VIP',
+  de: 'Offizielle Partner-Matrix Silvester 2027: Galadinner, Rooftops & VIP-Tische',
+  pt: 'Matriz Oficial de Locais Parceiros Réveillon 2027: Ceias, Rooftops e VIP',
+  nl: 'Officiële Partnerlocaties Oud & Nieuw 2027: Galadiners, Rooftops & VIP',
+  ru: 'Официальная таблица клубов-партнёров 2027: гала-ужины, руфтопы и VIP-столы',
+  tr: '2027 Yılbaşı Resmi Partner Mekanlar Tablosu: Gala Yemekleri, Rooftop ve VIP',
+  zh: '2027跨年官方合作场地总表：晚宴、高空露台与VIP卡座',
+  ar: 'جدول الشركاء الرسميين لرأس السنة 2027: عشاء غالا، روفتوب وطاولات VIP',
+  bg: 'Официална таблица на партньорските клубове за Нова година 2027: вечери и VIP',
+  hr: 'Službena tablica partnerskih klubova za Doček 2027: svečane večere i VIP',
+  cs: 'Oficiální přehled partnerských klubů na Silvestr 2027: večeře, rooftopy a VIP',
+  da: 'Officiel partneroversigt Nytårsaften 2027: gallamiddage, rooftops & VIP-borde',
+  et: 'Ametlik partnerklubide tabel Aastavahetus 2027: õhtusöögid, katused ja VIP',
+  fi: 'Virallinen kumppanitaulukko Uusivuosi 2027: gaalaillalliset, kattobaarit ja VIP',
+  el: 'Επίσημος Πίνακας Συνεργαζόμενων Χώρων Πρωτοχρονιάς 2027: Ρεβεγιόν & VIP',
+  hu: 'Hivatalos Szilveszter 2027 partnerhelyszínek táblázata: gálavacsorák és VIP',
+  ga: 'Tábla Oifigiúil na nIonad Comhpháirtíochta Oíche Chinn Bliana 2027 & Táblaí VIP',
+  lv: 'Oficiālā Vecgada vakara 2027 partnerklubu tabula: vakariņas, jumta bāri un VIP',
+  lt: 'Oficiali Naujųjų metų 2027 partnerių lentelė: vakarienės, stogo terasos ir VIP',
+  mt: 'Tabella Uffiċjali tal-Postijiet Imsieħba Ewwel tas-Sena 2027: Ikliet u VIP',
+  pl: 'Oficjalna tabela klubów partnerskich Sylwester 2027: kolacje, rooftopy i VIP',
+  ro: 'Tabelul oficial al cluburilor partenere Revelion 2027: cine festive și VIP',
+  sk: 'Oficiálny prehľad partnerských klubov Silvester 2027: večere, rooftopy a VIP',
+  sl: 'Uradna tabela partnerskih klubov Silvestrovanje 2027: večerje, terase in VIP',
+  sv: 'Officiell partneröversikt Nyårsafton 2027: galamiddagar, takbarer & VIP-bord',
+  no: 'Offisiell partneroversikt Nyttårsaften 2027: gallamiddager, takbarer & VIP',
+  is: 'Opinber samstarfsstaðatafla Gamlárskvöld 2027: hátíðarkvöldverðir og VIP-borð',
+  uk: 'Офіційна таблиця клубів-партнерів Новий рік 2027: гала-вечері, руфтопи та VIP',
+  sq: 'Tabela Zyrtare e Klubeve Partnere Viti i Ri 2027: Darka Gala, Rooftop & VIP',
+  sr: 'Zvanična tabela partnerskih klubova za Doček 2027: svečane večere i VIP stolovi',
+  bs: 'Zvanična tabela partnerskih klubova za Novu godinu 2027: večere i VIP stolovi',
+  mk: 'Официјална табела на партнерски клубови за Нова година 2027: вечери и VIP маси',
+};
+const LEGACY_TERME_RE = /\b(?:terme|termale|termali|thermal|aquaria|sirmione|bagni\s+vecchi|bagni\s+nuovi)\b/i;
 
 export function sanitizeOpusText(raw: string, locale?: LocaleCode): string {
   const ui = (locale && GSC_BATCH_20261206_S3_UI_35[locale]) || GSC_BATCH_20261206_S3_UI_35.en;
@@ -192,27 +230,27 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const [autoGala, autoToast, autoParty] = getAutodromoPricesEur();
   const rows: string[][] = [
-    ['55 Milano (La Dolce Vita)', 'Sempione · Via Piero della Francesca 55', ui.loftDolceVita, `160 -> 192 EUR ${ui.gala} · 100 -> 120 EUR ${ui.buffet} (${ui.online}) · ${ui.vip} 350 EUR`, opusLinkTag(capodannoEventPath('capodanno-55-milano', locale), tl.statusConfirmed, locale)],
     ['Just Me Milano (Torre Branca)', 'Parco Sempione · Viale Luigi Camoens 2', `House, Commercial & ${ui.gala} (19:30-05:30)`, `300 -> 360 EUR ${ui.gala} · 80 -> 96 EUR ${ui.club} (${ui.online}) · ${ui.vip} 600-5.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-justme-milano-torre-branca', locale), tl.statusConfirmed, locale)],
     ['Pineta Milano (Moulin Rouge)', 'Porta Garibaldi / Cenisio · Via Messina 38', 'House, Dinner Show & Urban', `40 -> 48 EUR ${ui.buffet}/${ui.club} · 160 -> 192 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 300-1.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-pineta-milano', locale), tl.statusConfirmed, locale)],
-    ['Voya Rooftop Milano (20F · 85 m)', 'Portello / CityLife · Viale Achille Papa 30', ui.seafood6Course, `300 -> 360 EUR (${ui.online})`, opusLinkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), tl.statusConfirmed, locale)],
+    ['Voya Rooftop Milano (20F · 85 m)', 'Portello / CityLife · Viale Achille Papa 30', ui.seafood6Course, `300 -> 360 EUR · ${ui.kidsU12.replace('12', '11')} 100 -> 120 EUR (${ui.online})`, opusLinkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), tl.statusConfirmed, locale)],
+    ["Philipp's Milano · The Plein Hotel", 'Porta Nuova / Brera · Via Daniele Manin 21', `${ui.gala}, Dinner Show & Couture ${ui.club}`, `350 -> 420 EUR ${ui.gala} · 70-100 -> 84-120 EUR ${ui.club} · ${ui.vip} 1.000-10.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-philipps-milano', locale), tl.statusConfirmed, locale)],
+    ['Carlsberg ØL Milano (Families & Groups)', 'Porta Nuova / Corso Como · Bastioni di Porta Nuova 9', `${ui.gala}, Singing Dinner & ${ui.familyWelcome}`, `75 -> 90 EUR ${ui.adults} · 40 -> 48 EUR ${ui.kidsU12} (${ui.online})`, opusLinkTag(capodannoEventPath('capodanno-carlsberg-ol-milano', locale), tl.statusConfirmed, locale)],
     ['REPVBLIC Milano', 'Repubblica · Piazza della Repubblica 12', 'House, Hip-Hop & International', `45 -> 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`, opusLinkTag(capodannoEventPath('capodanno-repvblic-milano', locale), tl.statusConfirmed, locale)],
+    ['55 Milano (La Dolce Vita)', 'Sempione · Via Piero della Francesca 55', ui.loftDolceVita, `160 -> 192 EUR ${ui.gala} · 100 -> 120 EUR ${ui.buffet} (${ui.online}) · ${ui.vip} 350 EUR`, opusLinkTag(capodannoEventPath('capodanno-55-milano', locale), tl.statusConfirmed, locale)],
     ['Bobino Milano (Legends)', 'Navigli / Porta Genova · Piazzale Stazione Genova 4', 'Bobino Legends Dinner & Revival', `120 -> 144 EUR ${ui.gala} · 35-50 -> 42-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 200-250 EUR`, opusLinkTag(capodannoEventPath('capodanno-bobino-milano', locale), tl.statusConfirmed, locale)],
     ['MIB Milano (Piazza Affari)', 'Duomo / Cordusio · Via Gaetano Negri 10', `${ui.gala}, ${ui.buffet} & ${ui.club}`, `160 -> 192 EUR ${ui.gala} · 70 -> 84 EUR ${ui.buffet} · 40-50 -> 48-60 EUR ${ui.club}`, opusLinkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale)],
     ['I Bischeri Milano', 'Darsena / Navigli · Viale Gorizia 8', `${ui.gala} & After-Dinner (20:30-05:00)`, `140 -> 168 EUR ${ui.gala} · 40 -> 48 EUR ${ui.club} (${ui.online})`, opusLinkTag(capodannoEventPath('capodanno-bischeri-milano', locale), tl.statusConfirmed, locale)],
     ['Gate Milano (PERREO XL)', 'Isola / Scalo Farini · Via Valtellina 21', 'Reggaeton, Dembow & Urban Festival', `20-50 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 500-600 EUR`, opusLinkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale)],
-    ["Philipp's Milano · The Plein Hotel", 'Porta Nuova / Brera · Via Daniele Manin 21', `${ui.gala} & Couture ${ui.club}`, `350 -> 420 EUR ${ui.gala} · 70-100 -> 84-120 EUR ${ui.club} · ${ui.vip} 1.000-2.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-philipps-milano', locale), tl.statusConfirmed, locale)],
     ['JustMe Garda Lake (Just Me in Rouge)', 'Lonato del Garda / Desenzano (BS) · Via Lavagnone 13', `${ui.gala}, ${ui.buffet} & ${ui.vip}`, `130 / 70 / 20 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 440-2.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale)],
-    ['Terme di Sirmione · Thermal SPA', 'Lago di Garda · Piazza Don A. Piatti 1, Sirmione', 'SPA New Year 19:00-03:00', `198 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-terme-di-sirmione-aquaria-lago-di-garda', locale), tl.statusConfirmed, locale)],
     ['Orsa Maggiore Lecco & Lungolago Lario', 'Lecco & Valsassina · Via Lungo Lario Piave 5', `${ui.gala}, ${ui.club} & ${ui.vip} (19:00-05:00)`, `100-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-lecco-orsa-maggiore-villa-lario-valsassina', locale), tl.statusConfirmed, locale)],
     ['World Winter Week Aprica (5 Giorni)', 'Valtellina / Alpi · Aprica (SO)', '4 Notti + Charlie Disco Club & Piste', `399-419 EUR (${ui.listPriceLabel}) · (15%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-world-winter-week-aprica', locale), tl.statusConfirmed, locale)],
     ['Agriturismo Dolce Luna & Cascina Corten', 'Milano Ovest · Via Airaghi 131 & Via Pasolini 3', `${ui.gala} & ${ui.familyWelcome}`, `118 / 90 EUR ${ui.adults} · 40 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-agriturismo-dolce-luna-milano', locale), tl.statusConfirmed, locale)],
     ['VITA Privé Brescia, Bobadilla Dalmine & Bolgia Bergamo', 'Piazzale Arnaldo 21 (BS), Dalmine & Osio Sopra (BG)', `${ui.gala}, Dinner Show & ${ui.club}`, `120-160 EUR / 100 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-vita-prive-brescia', locale), tl.statusConfirmed, locale)],
     ['Autodromo Nazionale Monza · Gran Gala', 'Parco di Monza · Via S. Maria delle Selve 17, Biassono', `${ui.gala} & 2-Stage ${ui.club} (19:30-04:30)`, `${autoGala} / ${autoToast} / ${autoParty} EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-autodromo-monza', locale), tl.statusConfirmed, locale)],
-    ['Carlsberg ØL & StoPesce Gluten-Free', 'Porta Nuova & Agrate Brianza (MB)', `${ui.gala} & ${ui.familyWelcome}`, `75 / 99 EUR ${ui.adults} · 40 / 45 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-carlsberg-ol-milano', locale), tl.statusConfirmed, locale)],
+    ['StoPesce Gluten-Free Agrate Brianza', 'Agrate Brianza (MB) · Via Guglielmo Marconi', `${ui.gala} 100% Gluten-Free & ${ui.familyWelcome}`, `99 EUR ${ui.adults} · 45 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-stopesce-agrate-brianza', locale), tl.statusConfirmed, locale)],
     ['Nepentha Club Piazza Diaz & Apollo Club Navigli', 'Piazza Armando Diaz 1 & Via Giosuè Borsi 9, Milano', `${ui.gala}, Piano Bar & ${ui.club}`, `90-150 / 30-50 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 600-1.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-nepentha-milano-duomo', locale), tl.statusConfirmed, locale)],
     ['Magazzini Generali, Superclub & Rocket Navigli', 'Via Pietrasanta 16, Via Tortona 27 & Alzaia Naviglio Grande 98', `We Love 2000, House & Urban ${ui.club}`, `30-80 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 300-900 EUR`, opusLinkTag(capodannoEventPath('capodanno-magazzini-generali-milano', locale), tl.statusConfirmed, locale)],
-    ['The Club Brera, Hollywood, Tocqueville 13 & Aria', 'Corso Garibaldi 97, Corso Como 15 & San Siro M5', 'Hip-Hop, Reggaeton, House & VIP Bottle Service', `35-120 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-the-club-milano', locale), tl.statusConfirmed, locale)],
+    ['The Club Brera, Hollywood & Tocqueville 13', 'Corso Garibaldi 97 & Corso Como 15, Milano', 'Hip-Hop, Reggaeton, House & VIP Bottle Service', `35-120 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-the-club-milano', locale), tl.statusConfirmed, locale)],
     ['Livigno (Stalet, Kosmo, Mottolino), Valmalenco & Super G Alpi', 'Alta Valtellina, Madonna di Campiglio, Cortina & Courmayeur', `Après-Ski, ${ui.gala} & Alpine ${ui.vip}`, `70-350 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 2.000-3.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-livigno-valtellina-stalet-kosmo-mottolino', locale), tl.statusConfirmed, locale)],
     ['Le Rotonde Garlasco, Number One Corte Franca & Oltrepò', 'Garlasco (PV), Corte Franca (BS), Cremona & Lodi', `Multi-Room ${ui.club}, ${ui.gala} & ${ui.vip}`, `15-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-pavia-le-rotonde-di-garlasco-oltrepo', locale), tl.statusConfirmed, locale)],
     ['Number One Brescia, Qi Clubbing & Shed Club Busto Arsizio', 'Corte Franca (BS), Erbusco (BS) & Busto Arsizio (VA)', `${ui.gala}, ${ui.club} & ${ui.vip}`, `40-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-number-one-brescia', locale), tl.statusConfirmed, locale)],
@@ -349,14 +387,14 @@ ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeOpusHtml(st, locale)}</l
 <h3>${escapeOpusHtml(cp.h3[16], locale)}</h3>
 <p>${escapeOpusHtml(lx.s6_p2, locale)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeOpusHtml(h, locale)}</li>`).join('\n')}
+${cp.overview.highlights.filter((h) => !LEGACY_TERME_RE.test(h)).map((h) => `<li>${escapeOpusHtml(h, locale)}</li>`).join('\n')}
 </ul>
-<h3>${escapeOpusHtml(cp.h3[17], locale)}</h3>
+<h3>${escapeOpusHtml(ACTIVE_MATRIX_H3_35[locale] || ACTIVE_MATRIX_H3_35.en, locale)}</h3>
 ${buildActivePartnerMatrixHtml(locale)}
 ${footerCta}`;
 
   const baseFaqs = cp.faqs
-    .filter(([q, a]) => !LEGACY_SEMPIONE_RE.test(`${q} ${a}`) && !LEGACY_SKYLINE_RE.test(`${q} ${a}`))
+    .filter(([q, a]) => !LEGACY_SEMPIONE_RE.test(`${q} ${a}`) && !LEGACY_SKYLINE_RE.test(`${q} ${a}`) && !LEGACY_TERME_RE.test(`${q} ${a}`))
     .map(([q, a]): [string, string] => [q, a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`)]);
   const mergedFaqs: Array<[string, string]> = [
     [lx.faq1_q, lx.faq1_a],

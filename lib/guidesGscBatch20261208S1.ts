@@ -266,11 +266,18 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-pineta-milano', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Voya Rooftop Milano (85 m)',
+      'Voya Rooftop Milano (20F · 85 m)',
       'Portello / CityLife · Viale Achille Papa 30',
       ui.seafood6Course,
       `300 → 360 EUR · ${lx.kidsU11} 100 → 120 EUR (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), tl.statusConfirmed, locale),
+    ],
+    [
+      "Philipp's Milano · The Plein Hotel",
+      'Porta Nuova / Brera · Via Daniele Manin 21',
+      `${ui.gala}, Dinner Show & Couture ${ui.club}`,
+      `350 → 420 EUR ${ui.gala} · 70-100 → 84-120 EUR ${ui.club} (${ui.online}) · ${ui.vip} 1.000-10.000 EUR`,
+      linkTag(capodannoEventPath('capodanno-philipps-milano', locale), tl.statusConfirmed, locale),
     ],
     [
       'REPVBLIC Milano',
@@ -322,13 +329,6 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusBenchmark, locale),
     ],
     [
-      'TOM. The Ordinary Market',
-      'Colonne / Darsena · Via Molino delle Armi 16',
-      'House, Nu-Disco & Bistro',
-      `${tl.statusTba} · WhatsApp +39 351 912 7047`,
-      linkTag(capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale), tl.statusTba, locale),
-    ],
-    [
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
@@ -339,7 +339,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Gate Milano (PERREO XL)',
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
-      `20-50 EUR (0% Xceed) · 24-60 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
+      `20-50 EUR (${ui.listPriceLabel}) · 24-60 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
       linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -487,19 +487,19 @@ function renderOrthodoxNye2027Guide(locale: LocaleCode): RenderedGuide {
       [
         'Just Me Milano · Gold Seafood Gala (13/01/2027)',
         lx.rowOrtGold,
-        `80 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 96 EUR (${ui.online} (20%))`,
+        `80 EUR (${ui.listPriceLabel}) · 96 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, lx.ort_anc, locale),
       ],
       [
         'Just Me Milano · Silver Gala Dinner (13/01/2027)',
         lx.rowOrtSilver,
-        `60 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 72 EUR (${ui.online} (20%))`,
+        `60 EUR (${ui.listPriceLabel}) · 72 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, tl.statusConfirmed, locale),
       ],
       [
         'Just Me Milano · Club Entry (13/01/2027)',
         lx.rowOrtClub,
-        `20 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 24 EUR (${ui.online} (20%))`,
+        `20 EUR (${ui.listPriceLabel}) · 24 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -777,7 +777,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
         'Just Me Milano (Torre Branca)',
         'Viale Luigi Camoens 2 · Parco Sempione',
         lx.rowBalJm,
-        `80 EUR (0% Xceed) · 96 EUR (${ui.online})`,
+        `80 EUR (${ui.listPriceLabel}) · 96 EUR (${ui.online})`,
         linkTag(jmUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -900,6 +900,9 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
+  const voyaUrl = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
+  const voyaClubUrl = `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('voya-rooftop-milan', locale)}`;
+  const rooftopCat = capodannoCategoryPath('capodanno-rooftop-milano', locale);
   const lowCat = capodannoCategoryPath('capodanno-economico-low-cost-milano', locale);
   const piazzaCat = capodannoCategoryPath('capodanno-in-piazza', locale);
   const discoCat = capodannoCategoryPath('capodanno-discoteche-milano', locale);
@@ -909,25 +912,39 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
   const ffUrl = capodannoEventPath('capodanno-55-milano', locale);
   const tocqUrl = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const pinUrl = capodannoEventPath('capodanno-pineta-milano', locale);
+  const justUrl = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const repUrl = capodannoEventPath('capodanno-repvblic-milano', locale);
-  const pipUrl = capodannoEventPath('capodanno-piperita-milano', locale);
 
   const universityErasmusParties2027Table = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       [
-        `${lx.uni_disp} · ${lx.nye}`,
-        'Bocconi · Politecnico · Cattolica · Statale · IULM · Bicocca',
-        `${ui.fee20}`,
-        '0 EUR - 60 EUR',
-        linkTag(lowCat, lx.uni_anc, locale),
+        'Voya Rooftop Milano · 20F (85 m)',
+        'Viale Achille Papa 30 · M5 Portello (Bocconi · Cattolica · Politecnico · Bicocca · IULM · NABA · Erasmus)',
+        `${ui.seafood6Course} · 360° Skyline & DJ Set`,
+        `300 → 360 EUR (${ui.online}) · Klarna / Scalapay 3x`,
+        linkTag(voyaUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'Pineta Milano · Moulin Rouge (Under 30)',
+        'Via Messina 38 · M5 Cenisio (18-29)',
+        lx.rowUniPinMib,
+        `40 → 48 EUR ${ui.buffet}/${ui.club} · 160 → 192 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 300-1.500 EUR`,
+        linkTag(pinUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'Just Me Milano · Torre Branca (21+ / Master)',
+        'Viale Luigi Camoens 2 · Parco Sempione',
+        `The Great Gatsby ${ui.gala} & ${ui.club}`,
+        `80 → 96 EUR ${ui.club} · 300 → 360 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 600-5.000 EUR`,
+        linkTag(justUrl, tl.statusConfirmed, locale),
       ],
       [
         'Gate Milano · PERREO XL',
         'Via Valtellina 21 · Isola / Scalo Farini',
         lx.rowUniGate,
-        `20-50 EUR (0% Xceed) · 24-60 EUR (${ui.online})`,
+        `20-50 EUR (${ui.listPriceLabel}) · 24-60 EUR (${ui.online})`,
         linkTag(gateUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -948,29 +965,15 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
         '55 Milano (Sempione)',
         'Via Piero della Francesca 55 · Politecnico Bovisa',
         lx.rowUni55,
-        `30-50 → 36-60 EUR ${ui.club} · 100 EUR ${ui.buffet}`,
+        `30-50 → 36-60 EUR ${ui.club} · 100 → 120 EUR ${ui.buffet}`,
         linkTag(ffUrl, tl.statusConfirmed, locale),
       ],
       [
-        'Tocqueville 13 Milano',
-        'Corso Como · Bicocca / Garibaldi M2-M5',
+        'Tocqueville 13 & MIB Milano',
+        'Corso Como M2-M5 · Piazza Affari M1',
         lx.rowUniTocq,
-        `35-45 → 42-54 EUR ${ui.club} · 60 EUR ${ui.buffet}`,
-        linkTag(tocqUrl, tl.statusBenchmark, locale),
-      ],
-      [
-        'Pineta · MIB Milano',
-        'Cenisio M5 · Piazza Affari',
-        lx.rowUniPinMib,
-        `40-50 EUR (48-60 EUR ${ui.online}) · ${ui.vip} 250-350 EUR`,
+        `35-50 → 42-60 EUR ${ui.club} (${ui.online})`,
         linkTag(mibUrl, tl.statusConfirmed, locale),
-      ],
-      [
-        'REPVBLIC Milano & 4 Free Squares',
-        'Repubblica M3 (PoliMi) · Duomo / Castello / Darsena',
-        lx.rowUniRepSq,
-        `REPVBLIC 45 EUR (${lx.waOnly}) · 0 EUR`,
-        linkTag(piazzaCat, tl.statusConfirmed, locale),
       ],
     ],
     locale,
@@ -981,34 +984,34 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
     [lx.thCampus, lx.thGroupSplit, lx.thPriceChannel, tl.thStatus],
     [
       [
-        `${lx.city} · ${lx.uni_disp}`,
-        'Klarna · Scalapay · Affirm · Clearpay (20%) · 0% Xceed',
-        '20 - 60 EUR',
-        linkTag(lowCat, lx.uni_anc, locale),
+        `Voya Rooftop 20F · ${lx.uni_disp}`,
+        `Klarna · Scalapay · Affirm · Clearpay (${ui.fee20})`,
+        `300 → 360 EUR (${ui.online})`,
+        linkTag(voyaUrl, tl.statusConfirmed, locale),
       ],
       [
-        'Bocconi & IED',
-        lx.rowCampBocconi,
-        '30 - 50 EUR / 30 - 45 EUR VIP',
-        linkTag(magUrl, tl.statusConfirmed, locale),
+        'Bocconi, IED & Marangoni',
+        `Voya Rooftop 20F Skyline Gala & DJ Set · ${lx.rowCampBocconi}`,
+        `Voya 300 → 360 EUR · Club 30-80 EUR (${ui.online})`,
+        linkTag(voyaUrl, tl.statusConfirmed, locale),
       ],
       [
         'Politecnico (Città Studi & Bovisa)',
-        lx.rowCampPoli,
-        `20 - 45 EUR / 50 - 60 EUR VIP x10`,
-        linkTag(repUrl, tl.statusConfirmed, locale),
-      ],
-      [
-        'Cattolica & Statale',
-        lx.rowCampCatt,
-        '30 - 50 EUR · Piperita 40 EUR',
-        linkTag(mibUrl, tl.statusConfirmed, locale),
-      ],
-      [
-        'Bicocca, IULM & NABA',
-        lx.rowCampBic,
-        '30 - 45 EUR · ID 18+ / 20+',
+        `Voya Rooftop M5 Portello & Pineta M5 Cenisio · ${lx.rowCampPoli}`,
+        `Voya 300 → 360 EUR · Pineta 40-160 EUR (${ui.online})`,
         linkTag(pinUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'Cattolica & Statale (UniMi)',
+        `Voya Rooftop 20F (M1-M5 Lotto/Portello) · ${lx.rowCampCatt}`,
+        `Voya 300 → 360 EUR · Just Me 80 → 96 EUR (${ui.online})`,
+        linkTag(justUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'Bicocca, IULM & NABA (M5)',
+        `M5 Bicocca -> Portello (Voya Rooftop 20F) & Cenisio (Pineta) · ${lx.rowCampBic}`,
+        `Voya 300 → 360 EUR · Pineta 40 → 48 EUR (${ui.online})`,
+        linkTag(voyaClubUrl, tl.statusConfirmed, locale),
       ],
     ],
     locale,
@@ -1016,16 +1019,16 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
   );
 
   const s1 = `<h3>${escapeHtml(lx.uni_h3, locale)}</h3>
-<p>${escapeHtml(lx.uni_lead_pre, locale)} ${linkTag(lowCat, lx.uni_anc, locale)} ${escapeHtml(lx.uni_lead_post, locale)}</p>
+<p>${escapeHtml(lx.uni_lead_pre, locale)} ${linkTag(voyaUrl, 'Voya Rooftop Milano (20F · 85 m)', locale)} (${linkTag(rooftopCat, lx.uni_anc, locale)}) ${escapeHtml(lx.uni_lead_post, locale)}</p>
 <p>${escapeHtml(lx.uni_deep, locale)}</p>
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${universityErasmusParties2027Table}
 <h3>${escapeHtml(lx.uni_h3_t2, locale)}</h3>
 ${campusToClubTransitAndGroupSplitTable}
-<p>${linkTag(lowCat, lx.uni_anc, locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(piazzaCat, ui.ancPiazzeNye, locale)} · ${linkTag(gateUrl, ui.ancGate20, locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)}.</p>`;
+<p>${linkTag(voyaUrl, 'Voya Rooftop 20F · 300 -> 360 EUR', locale)} · ${linkTag(voyaClubUrl, 'Voya Rooftop Milano', locale)} · ${linkTag(pinUrl, 'Pineta Milano Moulin Rouge', locale)} · ${linkTag(justUrl, 'Just Me Torre Branca', locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(lowCat, lx.ancLowCostNye, locale)} · ${linkTag(repUrl, ui.ancRep45, locale)}.</p>`;
 
-  const zoneLinks = `<p>${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(genreUrl('reggaeton', locale), genreLabel('reggaeton', 'Reggaeton', locale), locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
-  const footerCta = buildFooterCta(lowCat, lx.uni_anc, capodannoPath(locale), lx.nye, locale);
+  const zoneLinks = `<p>${linkTag(zoneUrl('citylife-portello', locale), zoneLabel('citylife-portello', 'CityLife & Portello', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(hubUrl('/rooftops', locale), 'Voya Rooftop 20F', locale)}.</p>`;
+  const footerCta = buildFooterCta(voyaUrl, 'Voya Rooftop Milano 2027', capodannoPath(locale), lx.nye, locale);
   const [s2, s3, s4, s5, s6] = buildContextualSharedSections('uni162', locale, zoneLinks, footerCta);
 
   const out: RenderedGuide = {
@@ -1105,8 +1108,8 @@ export function applyGscGuidesBatch20261208S1(guidesList: Guide[]): void {
     {
       id: 'g-162',
       renderer: renderUniversityErasmus2027Guide,
-      genres: [MusicGenre.REGGAETON, MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
-      hero: '/images/guides-editorial/apollo-navigli.webp',
+      genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.REGGAETON],
+      hero: '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
     },
   ];
 

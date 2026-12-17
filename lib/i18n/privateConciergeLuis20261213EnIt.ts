@@ -11,14 +11,14 @@ export const PRIVATE_CONCIERGE_LUIS_EN_IT: Record<'en' | 'it', PrivateConciergeG
     badgeLabel: 'Head of Concierge Luis · Private Paid Desk · Sold-Out Access & Chauffeurs',
     conciergeHubAnchor: 'Milan Private Concierge Desk',
     vipTablesAnchor: 'Milan VIP Tables & Minimum Spend',
-    clubsHubAnchor: 'Verified Partner Clubs in Milan',
+    clubsHubAnchor: 'Top Milan Clubs, Rooftops & Dinner Shows',
     closingCtaLead:
-      'Write directly to the private desk of Head of Concierge Luis for tailored dining, VIP tables, sold-out dates and advance chauffeur logistics:',
+      'Write directly to the super partes private desk of Head of Concierge Luis for objective venue matching, VIP tables, sold-out dates and advance chauffeur logistics:',
     sections: [
       {
-        h2: 'What a Private Event Concierge Actually Is and What They Handle in Milan',
-        h3_1: 'Beyond Public Booking Portals and Single-Venue Promoters',
-        p1: 'A private event and nightlife concierge in Milan is neither an automated table widget nor a street promoter tied to a single nightclub. Automated portals only display remnant inventory that a restaurant or lounge could not fill through regulars, while a single-club promoter pushes whichever dancefloor pays their nightly quota regardless of your group profile. A dedicated private concierge acts as your single point of command across the entire city: fine dining rooms, high-energy dinner shows, raised Privé tables, fashion week parties, corporate hospitality and private celebrations.',
+        h2: 'What a Super Partes Private Event Concierge Is and Why Client-First Independence Matters',
+        h3_1: 'Super Partes Advisory: Incentivized to Make You Happy, Never to Push a Partner Quota',
+        p1: 'A true private event and nightlife concierge in Milan is neither an automated table widget nor a street promoter tied to a single nightclub. Automated portals only display remnant inventory, while a single-club promoter pushes whichever dancefloor pays their nightly headcount quota even when the crowd age or music would ruin your evening. Because Nightlife Milan operates under a transparent client mandate (Concierge Service & Transaction Fees (20%)), our private desk is 100% super partes: our sole economic and reputational incentive is your complete satisfaction, whether the right match for your night is Philipp\'s at The Plein Hotel, Just Me under Torre Branca, the 20th floor of Voya Rooftop, Pineta Milano, or Carlsberg Øl for a family celebration.',
         p2: 'Working from inside Milan hospitality, the concierge reads the real calendar behind the public flyers. The same room under Torre Branca at Just Me Milano, on the glazed twentieth floor of Voya Rooftop, inside the crystal chandelier dining hall of Pineta Milano, at 55 Milano on Via Piero della Francesca or in the international lounge of REPVBLIC Milano shifts crowd age, music format and door selection completely between Thursday, Friday and Saturday. Your dedicated desk matches your exact group age, occasion, musical taste and spending power to the right room on the right night.',
         h3_2: 'Direct Answers to Specific Questions Without Days of Wasted Waiting',
         p3: 'Anyone who has tried organizing an important dinner and after-dinner Privé table in Milan on their own knows the routine: five unanswered phone calls, three web forms that promise a callback within forty-eight hours, vague floorplans sent piecemeal and contradictory minimum spend numbers. In most cases people spend two or three days chasing fragments of information and end up booking nothing because availability vanishes while they wait for a clear reply.',
@@ -287,14 +287,14 @@ export const PRIVATE_CONCIERGE_LUIS_EN_IT: Record<'en' | 'it', PrivateConciergeG
     badgeLabel: 'Head of Concierge Luis · Servizio Privato · Accesso Sold Out & Autisti NCC',
     conciergeHubAnchor: 'Desk Concierge Privato Milano',
     vipTablesAnchor: 'Tavoli VIP e Minimum Spend Milano',
-    clubsHubAnchor: 'Club Partner Ufficiali a Milano',
+    clubsHubAnchor: 'Top Club, Rooftop e Dinner Show a Milano',
     closingCtaLead:
-      'Scrivi direttamente al desk privato dell’Head of Concierge Luis per ristoranti, tavoli Privé, date sold out e autisti privati su prenotazione:',
+      'Scrivi direttamente al desk privato super partes dell’Head of Concierge Luis per consulenza oggettiva sul locale, tavoli Privé, date sold out e autisti privati su prenotazione:',
     sections: [
       {
-        h2: 'Che Cos’è un Concierge per Eventi e di Cosa si Occupa Davvero a Milano',
-        h3_1: 'Oltre i Portali Automatici e il Singolo PR Legato a un Solo Locale',
-        p1: 'Un concierge per eventi e vita notturna a Milano non è un modulo automatico di prenotazione online e non va confuso con il singolo PR legato a una sola discoteca. I portali pubblici mostrano soltanto la disponibilità residua che un ristorante o un club non ha già riservato ai propri contatti fidati, mentre il singolo PR spinge inevitabilmente l’unico locale per cui lavora anche quando quella serata non c’entra nulla con la tua età o con i tuoi ospiti. Un concierge privato lavora invece come referente unico su tutta la città: ristoranti ricercati, dinner show cantati, tavoli Privé nei club, feste della Fashion Week, ospitalità aziendale ed eventi riservati.',
+        h2: 'Che Cos’è una Conciergerie Privata Super Partes e Perché Non Spinge un Locale Partner',
+        h3_1: 'Consulenza Super Partes: Stimolata a Far Star Bene il Cliente, Mai a Riempire un Partner',
+        p1: "Una vera conciergerie privata per eventi e vita notturna a Milano non è un modulo automatico di prenotazione online e non va confusa con il singolo PR legato a una sola discoteca. I portali pubblici mostrano soltanto la disponibilità residua, mentre il singolo PR spinge inevitabilmente il locale partner per cui ha una quota da riempire anche quando quella serata non c’entra nulla con la tua età o con i tuoi ospiti. Poiché Nightlife Milan opera su mandato diretto e trasparente del cliente (Servizio di Conciergerie & Transaction Fees (20%)), la nostra conciergerie è totalmente super partes: il nostro unico incentivo economico e reputazionale è farti vivere una serata perfetta, consigliandoti con oggettività Philipp's al The Plein Hotel, Just Me sotto la Torre Branca, il ventesimo piano del Voya Rooftop, Pineta Milano o Carlsberg Øl per le famiglie.",
         p2: 'Vivendo i locali dall’interno ogni settimana, il concierge conosce il calendario reale dietro le locandine. La stessa sala sotto la Torre Branca al Just Me Milano, la lounge vetrata al ventesimo piano del Voya Rooftop, il salone coi lampadari di cristallo del Pineta Milano, il loft storico del 55 Milano in Via Piero della Francesca o il club internazionale REPVBLIC Milano cambiano completamente pubblico, età media, selezione alla porta e taglio musicale tra giovedì, venerdì e sabato. Il compito del concierge è cucire la serata esatta addosso al tuo gruppo.',
         h3_2: 'Risposte Immediate a Domande Specifiche Senza Giorni Buttati a Vuoto',
         p3: 'Chiunque abbia provato a organizzare da solo una cena importante seguita da un tavolo in discoteca conosce bene la trafila: cinque chiamate senza risposta, messaggi rimbalzati da un numero all’altro, piantine inviate a metà e cifre contraddittorie. Nella maggior parte dei casi si perdono due o tre giorni a inseguire informazioni frammentarie per poi non procedere nemmeno alla prenotazione, perché nel frattempo i tavoli migliori sono spariti o è passata la voglia di rincorrere i locali.',

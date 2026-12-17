@@ -180,7 +180,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-159': '/images/guides-editorial/just-me-exterior.webp',
   'g-160': '/images/guides-editorial/fiftyfive-loft.webp',
   'g-161': '/images/guides-editorial/the-club-dancefloor.webp',
-  'g-162': '/images/guides-editorial/apollo-navigli.webp',
+  'g-162': '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
   'g-163': '/images/guides-editorial/the-club-vip-bottles.webp',
   'g-164': '/images/guides-editorial/just-me-pavilion.webp',
   'g-165': '/images/guides-editorial/philipps-plein-chandeliers.webp',
@@ -212,6 +212,15 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-191': '/images/seo-events/master/blue-note-milano.webp',
   'g-192': '/images/seo-events/master/vitaprive-01.webp',
   'g-193': '/images/seo-events/master/super-club-milano-01.webp',
+  'g-194': '/images/guides-editorial/just-me-vip-table.webp',
+  'g-195': '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+  'g-196': '/images/seo-events/master/capodanno-justme-milano-torre-branca.webp',
+  'g-197': '/images/guides-editorial/pineta-dancefloor.webp',
+  'g-198': '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+  'g-199': '/images/pillars/intent-international-02.webp',
+  'g-200': '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  'g-201': '/images/pillars/concierge-hero.webp',
+  'g-202': '/images/pillars/intent-21plus-02.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -407,10 +416,10 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/the-club-lights.webp',
   ],
   'g-162': [
-    '/images/seo-events/master/magazzini-generali-interior-01.webp',
-    '/images/guides-editorial/gate-neon.webp',
-    '/images/guides-editorial/loolapaloosa-corso-como.webp',
-    '/images/seo-events/master/bobino-milano-party-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/pineta-dancefloor.webp',
   ],
   'g-163': [
     '/images/guides-editorial/just-me-vip-table.webp',
@@ -597,6 +606,60 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/seo-events/master/super-club-milano-03.webp',
     '/images/seo-events/master/super-club-milano-04.webp',
     '/images/seo-events/master/tunnel-1.webp',
+  ],
+  'g-194': [
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    '/images/guides-editorial/pineta-dancefloor.webp',
+    '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  ],
+  'g-195': [
+    '/images/guides-editorial/philipps-plein-chandeliers.webp',
+    '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+    '/images/guides-editorial/philipps-plein-mezzanine.webp',
+    '/images/guides-editorial/philipps-plein-terrace-statue.webp',
+  ],
+  'g-196': [
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/just-me-vip-table.webp',
+    '/images/guides-editorial/just-me-dancefloor.webp',
+    '/images/guides-editorial/just-me-exterior.webp',
+  ],
+  'g-197': [
+    '/images/guides-editorial/pineta-vip.webp',
+    '/images/seo-events/master/pineta-milano-aperitivo-01.webp',
+    '/images/seo-events/master/pineta-milano-interior-03.webp',
+    '/images/seo-events/master/pineta-s06-door-policy-dress.webp',
+  ],
+  'g-198': [
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+  ],
+  'g-199': [
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    '/images/guides-editorial/pineta-dancefloor.webp',
+  ],
+  'g-200': [
+    '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+    '/images/guides-editorial/just-me-vip-table.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+    '/images/guides-editorial/pineta-vip.webp',
+  ],
+  'g-201': [
+    '/images/pillars/concierge-01.webp',
+    '/images/pillars/concierge-03.webp',
+    '/images/pillars/concierge-04.webp',
+    '/images/pillars/concierge-05.webp',
+  ],
+  'g-202': [
+    '/images/guides-editorial/just-me-vip-table.webp',
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
   ],
 };
 

@@ -31,6 +31,7 @@ import { getGsc20261211Wave3ProvDisplayHeadline } from './guidesGscBatch20261211
 import { getVoyaDietaryDisplayHeadline } from './guidesVoyaCapodannoDietary20261213';
 import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
 import { getGsc20261216DisplayHeadline } from './guidesGscBatch20261216';
+import { getCommercialBoost20261217DisplayHeadline } from './guidesCommercialBoost20261217';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -104,6 +105,10 @@ export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: strin
   voya: {
     src: '/images/guides-editorial/voya-rooftop-20f.webp',
     caption: 'Voya Rooftop · 20° Piano Portello',
+  },
+  philipps: {
+    src: '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    caption: "Philipp's Milano · The Plein Hotel",
   },
   garda: {
     src: '/images/guides-editorial/palace-como-fireworks.webp',
@@ -324,6 +329,10 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const commercial20261217 = getCommercialBoost20261217DisplayHeadline(guideId, locale);
+  if (commercial20261217) {
+    return clampConciseHeadline(commercial20261217);
+  }
   const gsc20261216 = getGsc20261216DisplayHeadline(guideId, locale);
   if (gsc20261216) {
     return clampConciseHeadline(gsc20261216);
@@ -1587,6 +1596,14 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/seo-events/master/super-club-milano-03.webp': { caption: 'Superclub Milano · Dancefloor & Underground Sound', district: 'Tortona / Porta Genova · M2' },
   '/images/seo-events/master/super-club-milano-04.webp': { caption: 'Superclub Milano · VIP Booth & Late-Night Set', district: 'Via Tortona 27 · Milano' },
   '/images/seo-events/master/tunnel-1.webp': { caption: 'Tunnel Club Milano · Historic Stone Vaults & Techno', district: 'Via Giovanni Battista Sammartini 30 · Centrale' },
+  '/images/seo-events/master/capodanno-justme-milano-torre-branca.webp': { caption: 'Just Me Milano · The Great Gatsby NYE Gala & Torre Branca', district: 'Viale Luigi Camoens 2 · Parco Sempione' },
+  '/images/pillars/intent-international-02.webp': { caption: 'International Guests & VIP Nightlife Milan', district: 'Sempione · CityLife · Porta Nuova' },
+  '/images/pillars/intent-21plus-02.webp': { caption: "Serate & Capodanno 30enni · Just Me & Philipp's", district: 'Parco Sempione · Via Daniele Manin 21' },
+  '/images/pillars/concierge-hero.webp': { caption: 'Conciergerie Privata Super Partes · Nightlife Milan', district: 'Consulenza Imparziale Orientata al Cliente' },
+  '/images/pillars/concierge-01.webp': { caption: 'Private Advisory Desk & Piantine Tavoli VIP', district: 'Selezione Super Partes su 40+ Locali' },
+  '/images/pillars/concierge-03.webp': { caption: 'Accoglienza Dedicata & Fast-Track Ingresso Riservato', district: 'Nightlife Milan Private Concierge' },
+  '/images/pillars/concierge-04.webp': { caption: 'Coordinamento Cene di Gala, Rooftop & Privé', district: 'Milano · CityLife · Porta Nuova · Sempione' },
+  '/images/pillars/concierge-05.webp': { caption: 'Logistica NCC, Sicurezza & Ospitalità Internazionale', district: 'Milano Centro · Linate M4 · Malpensa' },
 };
 
 function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
@@ -1628,11 +1645,11 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
 }
 
 const ROOFTOP_IDS = new Set([
-  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172', 'g-187', 'g-188', 'g-189',
+  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172', 'g-187', 'g-188', 'g-189', 'g-162', 'g-198',
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189', 'g-190', 'g-191', 'g-192',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189', 'g-190', 'g-191', 'g-192', 'g-194', 'g-195', 'g-196', 'g-197', 'g-200', 'g-201', 'g-202',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148', 'g-193',
@@ -2074,16 +2091,17 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   },
   'g-162': {
     candidates: [
-      '/images/seo-events/master/magazzini-generali-interior-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/guides-editorial/pineta-vip.webp',
       '/images/guides-editorial/gate-neon.webp',
-      '/images/guides-editorial/loolapaloosa-corso-como.webp',
       '/images/seo-events/master/bobino-milano-party-01.webp',
       '/images/guides-editorial/fiftyfive-loft.webp',
-      '/images/guides-editorial/pineta-dancefloor.webp',
-      '/images/guides-editorial/repvblic-club.webp',
-      '/images/guides-editorial/the-club-brera.webp',
-      '/images/guides-editorial/hollywood-corso-como.webp',
-      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/guides-editorial/loolapaloosa-corso-como.webp',
     ],
     allowFaqPlate: true,
   },
@@ -2586,6 +2604,150 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     ],
     allowFaqPlate: true,
   },
+  'g-194': {
+    candidates: [
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-195': {
+    candidates: [
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/guides-editorial/philipps-plein-mezzanine.webp',
+      '/images/guides-editorial/philipps-plein-terrace-statue.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-196': {
+    candidates: [
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-torre-branca-saturday-night.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-aperitivo-buffet-saturday.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-dancefloor-saturday-night.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-lounge-saturday-night.webp',
+      '/images/seo-events/master/just-me-milano-lounge-01.webp',
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-197': {
+    candidates: [
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/seo-events/master/pineta-milano-aperitivo-01.webp',
+      '/images/seo-events/master/pineta-milano-interior-03.webp',
+      '/images/seo-events/master/pineta-s06-door-policy-dress.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-198': {
+    candidates: [
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/seo-events/master/carlsberg-ol-01.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/guides-editorial/radio-skyline-dusk.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-199': {
+    candidates: [
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/ceresio-pool-dusk.webp',
+      '/images/guides-editorial/radio-skyline-dusk.webp',
+      '/images/seo-events/master/blue-note-milano.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/seo-events/master/bobino-milano-live-01.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-200': {
+    candidates: [
+      '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/the-club-vip-bottles.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-201': {
+    candidates: [
+      '/images/pillars/concierge-01.webp',
+      '/images/pillars/concierge-03.webp',
+      '/images/pillars/concierge-04.webp',
+      '/images/pillars/concierge-05.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/seo-events/master/carlsberg-ol-01.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-202': {
+    candidates: [
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/ceresio-pool-dusk.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
 };
 
 const THEME_CANDIDATES = {
@@ -2743,6 +2905,7 @@ const EXPLORER_ITEM_VENUE_POOL_MAP: Record<string, string[]> = {
   'pineta-milano': VENUE_PHOTO_CANDIDATES['pineta-club-milano'],
   voya: VENUE_PHOTO_CANDIDATES['voya-rooftop-milan'],
   'voya-milano': VENUE_PHOTO_CANDIDATES['voya-rooftop-milan'],
+  philipps: VENUE_PHOTO_CANDIDATES['philipps-milano'],
   repvblic: VENUE_PHOTO_CANDIDATES['repvblic-milano'],
   aria: VENUE_PHOTO_CANDIDATES['aria-club-milano'],
   '55-milano': VENUE_PHOTO_CANDIDATES['55-milano'],

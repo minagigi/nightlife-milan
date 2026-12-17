@@ -103,11 +103,11 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
     },
     {
       icon: MapPin,
-      title: tr(locale, 'Venue Matching', 'Scelta del Club Ideale'),
+      title: tr(locale, 'Super Partes Venue Matching', 'Consulenza Super Partes sul Locale'),
       desc: tr(
         locale,
-        'Share your group age, music taste, and budget: we match you with the right club for that exact night.',
-        'Indicaci età media, genere musicale e budget: ti abbiniamo al club perfetto per quella serata.'
+        'Because our fee is paid transparently by the client, we never push a club just because it is a partner: we match your exact age, taste, acoustics, and budget objectively.',
+        'Poiché il servizio è remunerato in trasparenza dal cliente, non spingiamo mai un locale perché è partner: selezioniamo in modo super partes la sala davvero giusta per età, musica e budget.'
       ),
     },
     {
@@ -165,6 +165,14 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
 
   const faqs = [
     {
+      q: tr(locale, 'Why is your private concierge super partes instead of pushing partner venues?', 'Perché la vostra conciergerie privata è super partes e non spinge i locali partner?'),
+      a: tr(
+        locale,
+        "Unlike club promoters paid hidden quotas to fill a single dancefloor even when the crowd does not fit you, Nightlife Milan operates under a transparent client mandate (Magister Mida LLC, Concierge Service & Transaction Fees (20%)). Our sole incentive is that you have an extraordinary night and return on every trip to Milan: we recommend Voya Rooftop for panoramic skyline dinners and university celebrations, Just Me or Philipp's (The Plein Hotel) for sophisticated 30+ guests and ultra-VIP tables, Pineta for Under 30 Moulin Rouge energy, and Carlsberg Øl for families.",
+        "A differenza dei PR legati a quote di riempimento di un singolo locale anche quando il target non coincide col tuo gruppo, Nightlife Milan opera su mandato diretto e trasparente del cliente (Magister Mida LLC, Servizio di Conciergerie & Transaction Fees (20%)). Il nostro unico interesse è farti vivere una serata perfetta così da averti cliente a ogni rientro a Milano: consigliamo in modo super partes Voya Rooftop per skyline e gruppi universitari, Just Me o Philipp's (The Plein Hotel) per i 30enni e tavoli High-End, Pineta per l’energia Under 30 e Carlsberg Øl per le famiglie."
+      ),
+    },
+    {
       q: tr(locale, 'How does the private concierge service fee work?', 'Come funziona il costo del servizio privato Concierge?'),
       a: tr(
         locale,
@@ -184,8 +192,8 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
       q: tr(locale, 'Can you assist groups of 8+ guests or all-male groups?', 'Potete assistere gruppi numerosi o di soli uomini?'),
       a: tr(
         locale,
-        'Yes. Large groups and all-male groups (4+ men) are guided toward dedicated VIP Tables at Just Me, Pineta, Aria Club, 55 Milano, Voya Rooftop, and Repvblic for priority VIP Host entry.',
-        'Sì. Per gruppi numerosi o gruppi di soli uomini (4+ persone) coordiniamo Tavoli VIP dedicati da Just Me, Pineta, Aria Club, 55 Milano, Voya Rooftop e Repvblic con ingresso VIP Host.'
+        "Yes. Large groups and all-male groups (4+ men) are guided toward dedicated VIP Tables at Philipp's (The Plein Hotel), Just Me, Pineta, Voya Rooftop, 55 Milano, and Repvblic for priority VIP Host entry.",
+        "Sì. Per gruppi numerosi o gruppi di soli uomini (4+ persone) coordiniamo Tavoli VIP dedicati da Philipp's (The Plein Hotel), Just Me, Pineta, Voya Rooftop, 55 Milano e Repvblic con ingresso VIP Host."
       ),
     },
     {

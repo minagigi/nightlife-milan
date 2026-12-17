@@ -72,33 +72,80 @@ const PRIMARY_VENUE_SLUG_TO_SP_IDS: Readonly<Record<string, readonly SinglePassV
 };
 
 const PERSONA_GUIDE_SP_OVERRIDES: Readonly<Record<string, readonly SinglePassVenueId[]>> = {
+  // 1. Rooftop -> VOYA Rooftop #1
+  'g-rooftops-milan': ['voya', 'voya-christmas', 'justme'],
+  'g-8': ['voya', 'voya-christmas', 'justme'],
+  'g-18': ['voya', 'voya-christmas'],
+  'g-32': ['voya', 'voya-christmas', 'justme'],
+  'g-87': ['voya', 'voya-christmas', 'justme'],
+  'g-155': ['voya', 'voya-christmas', 'justme'],
+  'g-156': ['voya', 'voya-christmas'],
+  // 2. Capodanno a Tema -> Just Me (Gatsby), Philipp's (Couture Gala), Pineta (Moulin Rouge)
+  'g-194': ['justme', 'philipps-milano', 'pineta'],
+  // 3 & 4. Philipp's / Phillip's & Dinner Show -> Philipp's #1
+  'g-126': ['philipps-milano'],
+  'g-154': ['philipps-milano'],
+  'g-195': ['philipps-milano', 'justme', 'pineta'],
+  'g-60': ['philipps-milano', 'justme', 'pineta', 'voya', 'carlsberg-ol'],
+  'g-88': ['philipps-milano', 'justme', 'pineta', 'voya', 'carlsberg-ol'],
+  // 5, 8 & 9. Stranieri & Turisti in Italia durante le Feste
+  'g-136': ['justme', 'voya', 'philipps-milano', 'pineta', 'carlsberg-ol'],
+  'g-143': ['voya', 'justme', 'philipps-milano', 'pineta', 'carlsberg-ol'],
+  'g-198': ['voya', 'justme', 'philipps-milano', 'pineta', 'carlsberg-ol'],
+  'g-199': ['voya', 'justme', 'philipps-milano', 'pineta', 'voya-christmas', 'justme-orthodox'],
+  // 6 & 7. Capodanno del Just Me & Capodanno del Pineta
+  'g-15': ['justme', 'justme-orthodox'],
+  'g-157': ['justme', 'justme-garda', 'justme-orthodox'],
+  'g-159': ['justme-orthodox', 'justme'],
+  'g-196': ['justme', 'justme-orthodox'],
+  'g-16': ['pineta'],
+  'g-197': ['pineta'],
+  // 10. Capodanno VIP & High-End (1.000 - 10.000 EUR)
+  'g-vip-tables': ['philipps-milano', 'justme', 'voya', 'pineta', 'mib-milano'],
+  'g-144': ['philipps-milano', 'justme', 'voya', 'pineta', 'mib-milano'],
+  'g-163': ['philipps-milano', 'justme', 'voya', 'pineta', 'mib-milano', 'super-g-cortina'],
+  'g-200': ['philipps-milano', 'justme', 'voya', 'pineta', 'mib-milano', 'super-g-cortina'],
+  // 11. Conciergerie Privata Super Partes (orientata al benessere del cliente)
+  'g-186': ['philipps-milano', 'justme', 'voya', 'pineta', 'carlsberg-ol', 'super-g-cortina'],
+  'g-201': ['philipps-milano', 'justme', 'voya', 'pineta', 'carlsberg-ol'],
+  // 12. Capodanno Studenti Universitari -> VOYA Rooftop #1
+  'g-162': ['voya', 'pineta', 'justme'],
+  'g-41': ['voya', 'pineta', 'justme'],
+  'g-42': ['voya', 'pineta', 'justme'],
+  'g-43': ['voya', 'pineta', 'justme'],
+  'g-44': ['voya', 'pineta', 'justme'],
+  'g-45': ['voya', 'pineta', 'justme'],
+  'g-46': ['voya', 'pineta', 'justme'],
+  // 13. Capodanno Famiglie -> Carlsberg ØL #1
+  'g-125': ['carlsberg-ol'],
   'g-170': ['carlsberg-ol', 'voya', 'justme-garda', 'bischeri', 'bobino'],
+  // 14. Capodanno 30enni (Over 30) -> Just Me & Philipp's #1-2
+  'g-49': ['justme', 'philipps-milano', 'voya', '55-milano'],
+  'g-181': ['justme', 'philipps-milano', 'voya', '55-milano', 'bobino'],
+  'g-202': ['justme', 'philipps-milano', 'voya', '55-milano'],
+  // Existing cluster overrides
   'g-171': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya', 'gate', 'bischeri'],
-  'g-172': ['voya', 'justme', '55-milano', 'terme-sirmione', 'justme-garda'],
+  'g-172': ['voya', 'justme', 'philipps-milano', '55-milano', 'justme-garda'],
   'g-173': ['autodromo-monza', 'noir-lissone', 'stopesce-agrate', 'justme', '55-milano'],
-  'g-174': ['55-milano', 'justme', 'voya', 'bobino', 'bischeri', 'justme-garda'],
-  'g-175': ['justme-garda', 'terme-sirmione', 'coco-beach', 'voya', '55-milano'],
+  'g-174': ['justme', 'philipps-milano', 'voya', '55-milano', 'bobino', 'bischeri'],
+  'g-175': ['justme-garda', 'coco-beach', 'voya', '55-milano'],
   'g-176': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya', 'gate', 'bischeri'],
   'g-177': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya'],
-  'g-178': ['justme-garda', 'terme-sirmione', 'coco-beach', 'voya'],
+  'g-178': ['justme-garda', 'coco-beach', 'voya'],
   'g-179': ['orsa-maggiore', 'voya', 'justme-garda', '55-milano'],
   'g-180': ['livigno-kosmo-stalet', 'aprica-world-winter-week', 'bormio-orchidee', 'chiesa-baita-campanacci', 'super-g-cortina'],
-  'g-181': ['55-milano', 'bobino', 'bischeri', 'justme', 'voya'],
   'g-182': ['le-rotonde', 'mascara-mantova', 'bobadilla', '55-milano'],
   'g-183': ['dolce-luna-milano', 'cascina-corten', 'carlsberg-ol', 'voya'],
-  'g-184': ['bobino', 'bischeri', 'tom-milano', 'magazzini-generali'],
+  'g-184': ['bobino', 'bischeri', 'magazzini-generali'],
   'g-185': ['gate', 'pineta', 'repvblic', 'the-club', 'mib-milano'],
   'g-190': ['bischeri', 'bobino', '55-milano', 'voya'],
   'g-191': ['blue-note', 'bobino', '55-milano', 'justme'],
   'g-192': ['vita-prive-brescia', 'number-one-brescia', 'bolgia-bergamo', 'justme-garda'],
   'g-193': ['gate', 'repvblic', 'magazzini-generali', '55-milano'],
   'g-158': ['super-g-cortina', 'super-g-campiglio', 'zangola-campiglio', 'super-g-cervinia', 'the-box-courmayeur'],
-  'g-159': ['justme-orthodox', 'justme'],
-  'g-157': ['justme', 'justme-garda', 'justme-orthodox'],
-  'g-156': ['voya', 'voya-christmas'],
-  'g-117': ['terme-sirmione', 'voya', 'justme-garda', '55-milano'],
-  'g-120': ['terme-sirmione', 'voya', 'justme-garda', '55-milano'],
-  'g-122': ['terme-sirmione', 'voya', 'justme-garda', '55-milano'],
+  'g-117': ['voya', 'justme-garda', '55-milano'],
+  'g-120': ['voya', 'justme-garda', '55-milano'],
+  'g-122': ['voya', 'justme-garda', '55-milano'],
 };
 
 const TOP_PARTNER_FALLBACK_SP_IDS: readonly SinglePassVenueId[] = [
@@ -248,13 +295,37 @@ export function buildWhatsAppHrefFromText(message: string): string {
   return `https://wa.me/${digits}?text=${encodeURIComponent(cleanMsg)}`;
 }
 
+const YEAR_ROUND_AND_HOLIDAY_OVERRIDE_GUIDE_IDS: ReadonlySet<string> = new Set([
+  'g-rooftops-milan',
+  'g-vip-tables',
+  'g-8',
+  'g-15',
+  'g-16',
+  'g-18',
+  'g-32',
+  'g-41',
+  'g-42',
+  'g-43',
+  'g-44',
+  'g-45',
+  'g-46',
+  'g-49',
+  'g-60',
+  'g-126',
+  'g-144',
+  'g-177',
+  'g-186',
+  'g-199',
+]);
+
 function detectIsNyeGuide(
   guide: Guide,
   isNyeVerticalGuide: boolean,
   isExclusiveSingleVenue: boolean,
 ): boolean {
   if (isNyeVerticalGuide || isExclusiveSingleVenue) return true;
-  if (guide.id in PERSONA_GUIDE_SP_OVERRIDES && guide.id !== 'g-177') return true;
+  if (YEAR_ROUND_AND_HOLIDAY_OVERRIDE_GUIDE_IDS.has(guide.id)) return false;
+  if (guide.id in PERSONA_GUIDE_SP_OVERRIDES) return true;
   const hay = `${guide.slugs.en || ''} ${guide.slugs.it || ''}`;
   return /(?:capodanno|new-year|nye-|silvester|nochevieja|reveillon|san-silvestro|ortodosso|2027)/i.test(
     hay,
