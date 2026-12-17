@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle klube Madison Milano: urban ir reggaeton vakarėlis, gruodžio 26 d., šeštadienis",
+    "shortDescription": "Naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, nuo 00:00 iki 05:00 klubas Madison adresu Via Giovanni da Udine 28 vėl atveria duris su Aston × Circle: reggaeton, dembow ir urban su Willy El Coyote ir Racca, specialusis organizatorius Tonino Glory. Merginoms įėjimas nemokamas su gėrimu, vaikinams 15 € su gėrimu, staliukai nuo 250 € iki 10 000 €. Rezervuojama ir patvirtinama tik per WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle yra Madison Milano (Via Giovanni da Udine 28) urban ir reggaeton vakarėlis naktį iš 2026 m. gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, nuo 00:00 iki 05:00. Prie pulto Willy El Coyote ir Racca, specialusis organizatorius Tonino Glory. Įėjimas merginoms nemokamas su vienu gėrimu, vaikinams 15 € su vienu gėrimu. Staliukai: Pista 250 € (5 asmenys), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tony Montana 10 000 € (15). Kiekviena rezervacija galioja tik po patvirtinimo per WhatsApp +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Naktį po Kalėdų Madison pakeičia veidą",
+    "intro_p1": "Madison adresu Via Giovanni da Udine 28 yra legendinė šokių salė šiaurės vakarų Milane, su dviem didelėmis salėmis, kaltinės geležies balkonu ir apšviestu fontanu. Naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, ją perima Aston, latin ir urban formatas, kartu su Circle bendruomene. Šokiai nuo 00:00 iki 05:00: reggaeton, dembow, trap ir urban nuo pirmos dainos iki paskutinės.",
+    "intro_p2": "Vienai nakčiai Madison virsta Vice City klubu, tarsi išėjusiu iš GTA VI: rožinis ir turkio neonas, palmės, veidrodžiai ir auksas, fontanas, perdarytas Tony Montana stiliumi, ir staliukai butelių atkimšimui aplink visą šokių aikštelę. Vakaro specialusis organizatorius yra influenceris Tonino Glory.",
+    "h2_lineup": "Kas groja ir kas organizuoja",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaeton ir dembow, kurie pripildo šokių aikštelę.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop ir itališkas trap.",
+    "lineup_tonino": "Tonino Glory, specialusis organizatorius: atsiveda savo bendruomenę ir Super Privé svečius.",
+    "lineup_note": "Į Super Privé atvyks trap scenos atlikėjai ir svečiai, influenceriai, šokėjos ir go-go merginos. Vardus paskelbsime, kai tik jie bus patvirtinti.",
+    "h2_prices": "Vakaro kainos",
+    "th_formula": "Pasiūlymas",
+    "th_people": "Asmenys",
+    "th_price": "Kaina",
+    "row_donna": "Įėjimas merginoms, su vienu gėrimu",
+    "row_uomo": "Įėjimas vaikinams, su vienu gėrimu",
+    "row_pista": "Staliukas Pista",
+    "row_prive": "Staliukas Privé",
+    "row_superprive": "Staliukas Super Privé, kartu su vakaro svečiais",
+    "row_elite": "Staliukas Elite",
+    "row_tony": "Staliukas Tony Montana, toks tik vienas",
+    "people_one": "1 asmuo",
+    "people_n": "{n} asmenys",
+    "free": "Nemokamai",
+    "prices_note": "Tai vakaro kainoraščio kainos. Rezervuojant per mūsų konsjeržą WhatsApp, pridedama Konsjeržo paslauga ir sandorio mokesčiai (20%). Staliukas skirtas visiems nurodytiems asmenims, o butelius renkatės iš klubo kainoraščio.",
+    "h2_whatsapp": "Kaip rezervuoti: patvirtinimas ateina tik per WhatsApp",
+    "wa_p": "Šiam vakarui svetainėje nėra automatinio pirkimo: kiekvienas įėjimas ir kiekvienas staliukas galioja tik tada, kai jį per WhatsApp patvirtina mūsų konsjeržas. Taip žinome, kiek jūsų yra, kokia pavarde įrašyti į sąrašą ir kur jus pasodinti.",
+    "wa_steps": [
+      "Parašykite per WhatsApp numeriu +39 351 912 7047: „Aston × Circle klube Madison, gruodžio 26 d.“.",
+      "Nurodykite vardą, kiek jūsų merginų ir kiek vaikinų, ir jei norite staliuko, kurio.",
+      "Gaukite patvirtinimą su suvestine ir nuoroda saugiam apmokėjimui.",
+      "Vakare prie Madison durų parodykite patvirtinimą ir galiojantį asmens dokumentą."
+    ],
+    "wa_cta": "Patvirtinti per WhatsApp",
+    "wa_warning": "Be patvirtinimo per WhatsApp rezervacija negalioja.",
+    "h2_bottles": "Madison butelių kainoraštis šiam vakarui",
+    "bottles_p": "Kainos už butelį, renkantis staliukui:",
+    "bottles_groups": {
+      "champagne": "Šampanas",
+      "tequila": "Tekila",
+      "vodka": "Degtinė",
+      "gin": "Džinas",
+      "rum_whisky": "Romas ir viskis"
+    },
+    "h2_night": "Kas vyksta naktį",
+    "night_bullets": [
+      "Dvi atviros salės su reggaeton, dembow ir urban iki 05:00.",
+      "Šou su šokėjomis ir hostesėmis ant podiumų ir scenoje.",
+      "GTA VI ir Scarface stiliaus foto kampelis nuotraukai a la Tony Montana, merginoms ir vaikinams.",
+      "Super Privé aplink Madison fontaną, perdarytą auksu, kartu su vakaro svečiais.",
+      "Staliukai su buteliais ir fejerverkų žvakutėmis aplink visą šokių aikštelę."
+    ],
+    "h2_info": "Ką žinoti prieš išeinant",
+    "info_bullets": [
+      "Tik pilnamečiams, su asmens dokumentu.",
+      "Dress code: dress to impress, tvarkingas ir madingas įvaizdis.",
+      "Su beisbolo kepuraitėmis ir rankinukais ant juosmens neįleidžiama.",
+      "Adresas: Madison Milano, Via Giovanni da Udine 28, 20156 Milanas (Villapizzone, viale Certosa rajonas).",
+      "Po pirkimo pinigai negrąžinami. Jei vakaras atšaukiamas, pinigų grąžinimas garantuotas."
+    ],
+    "h2_gallery": "Koks bus Madison gruodžio 26-osios naktį",
+    "gallery_note": "Nuotraukose matyti vakaro dekoracijos.",
+    "img_alt": [
+      "Oficialus Aston × Circle plakatas klube Madison Milano, gruodžio 26 d., šeštadienis nuo 00:00, guest DJ Willy El Coyote ir Racca",
+      "Madison privé aplink auksu perdarytą fontaną, su staliukais, šampanu ir degančiomis fejerverkų žvakutėmis",
+      "Šokėjos Madison scenoje prieš Aston logotipą ant ledwall, publika jas filmuoja telefonais",
+      "GTA VI ir Scarface stiliaus foto kampelis klube Madison, vaikinai ir merginos pozuoja prie ledwall su palmėmis",
+      "DJ prie pulto klube Madison su milžinišku Aston logotipu ir pilna šokių aikštele iškeltomis rankomis"
+    ],
+    "h2_venue": "Klubas: Madison Milano",
+    "venue_p": "Dvi salės, balkonas virš pagrindinės šokių aikštelės, privé su raudonomis kolonomis ir kelių aukštų fontanas: Madison puslapyje rasite, koks yra klubas ir kaip ten nuvykti.",
+    "venue_cta": "Madison Milano puslapis",
+    "guide_cta_reggaeton": "Milano reggaeton vakarėlių gidas",
+    "guide_cta_urban": "Milano urban vakarėlių gidas",
+    "faq": [
+      [
+        "Kada prasideda ir baigiasi Aston × Circle klube Madison?",
+        "Įleidžiama nuo 00:00 naktį iš 2026 m. gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, o šokama iki 05:00."
+      ],
+      [
+        "Kiek kainuoja įėjimas?",
+        "Merginoms įėjimas nemokamas su vienu gėrimu, vaikinams kainuoja 15 € su vienu gėrimu. Bet kuriuo atveju jį reikia patvirtinti per WhatsApp +39 351 912 7047."
+      ],
+      [
+        "Kiek kainuoja staliukai ir kiek žmonių prie jų telpa?",
+        "Pista 250 € 5 asmenims, Privé 600 € 6 asmenims, Super Privé 900 € 6 asmenims, Elite 3000 € 10 asmenų, Tony Montana 10 000 € 15 asmenų. Prie kainos pridedama Konsjeržo paslauga ir sandorio mokesčiai (20%)."
+      ],
+      [
+        "Ar galiu rezervuoti tiesiai svetainėje?",
+        "Ne. Šiam vakarui rezervacija galioja tik po mūsų konsjeržo patvirtinimo per WhatsApp +39 351 912 7047."
+      ],
+      [
+        "Kas groja?",
+        "Prie pulto Willy El Coyote, guest DJ, ir Racca. Specialusis organizatorius yra Tonino Glory. Muzika: reggaeton, dembow, trap ir urban."
+      ],
+      [
+        "Ar yra dress code?",
+        "Taip: dress to impress, tvarkingas ir madingas įvaizdis. Su beisbolo kepuraitėmis ir rankinukais ant juosmens neįleidžiama, o dokumentas būtinas, nes įleidžiami tik pilnamečiai."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano yra didelė šokių salė adresu Via Giovanni da Udine 28, Villapizzone rajone, šiaurės vakarinėje miesto dalyje. Joje yra dvi salės su scena, blizganti šokių aikštelė po apšvietimo santvaromis ir veidrodiniu rutuliu, balkonas su kaltinės geležies turėklais ir raudonais krėslais, privé su raudonomis kolonomis ir apšviestas kelių aukštų fontanas. Nuo 2026 m. gruodžio 26 d. jis atveria duris ir Aston × Circle urban bei reggaeton naktims.",
+    "dressCode": "Dress to impress: tvarkingas ir madingas įvaizdis. Jokių beisbolo kepuraičių ir rankinukų ant juosmens.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: pagrindinė salė su šokių aikštele, apšvietimo santvaromis ir veidrodiniu rutuliu",
+    "insiderTip": "05:00 metro jau uždarytas: išsikvieskite taksi dar prieš išeidami iš klubo arba susitarkite dėl kelionės namo automobiliu. M1 Lampugnano stotis yra maždaug už 1,2 km.",
+    "seoTitle": "Madison Milano: dvi salės, privé, staliukai, urban",
+    "seoDesc": "Madison Milano, Via Giovanni da Udine 28: dvi salės, balkonas, fontanas ir privé. Urban ir reggaeton vakarėliai, staliukai, rezervacijos per WhatsApp.",
+    "h2": "Koks yra Madison",
+    "lead": "Madison yra viena iš tų vietų, kurias Milane žino daugelis, nors niekada nebuvo viduje: ilgas, žemas pastatas Via Giovanni da Udine gatvėje, fasadą dengia šviesų užuolaida, virš įėjimo mėlyna markizė. Daug metų tai buvo vieta šokių vakarams su orkestru ir komerciniams DJ setams. Viduje jis daug didesnis, nei atrodo iš lauko.",
+    "h3_rooms": "Dvi salės",
+    "rooms_p1": "Pagrindinėje salėje yra plati, blizganti šokių aikštelė, auksinės kolonos, apšvietimo santvaros ir veidrodinis rutulys centre. Gale stovi scena. Viena puse driekiasi balkonas su kaltinės geležies turėklais ir raudonais krėslais: iš ten visa aikštelė matyti iš viršaus, ir tai geriausia vieta tiems, kas nori sėdėti ir nieko nepraleisti.",
+    "rooms_p2": "Antroji salė jaukesnė, su savo scena, santvaromis ir šviesų bokštais bei rožiniais LED apšviestu baru. Kai dirba abi salės, iš vienos muzikos į kitą pereinate per kelis žingsnius, neišeidami iš klubo.",
+    "h3_fountain": "Fontanas",
+    "fountain_p": "Tai, ką fotografuoja visi, yra fontanas: skaidrus kelių aukštų bokštas, apšviestas iš apačios, raudono kilimo viduryje. Aston × Circle naktį jis tampa Super Privé širdimi, perdarytas auksu Tony Montana stiliumi.",
+    "h3_prive": "Privé ir staliukai",
+    "prive_p": "Privé yra žemų sofų eilės ir balti staliukai tarp raudonų kolonų, taip pat zona su turėklais ir aukštais staliukais. Yra ir podiumas su turėklais šou programai. Vakarais su staliukais buteliai atnešami prie staliuko, o vietos skiriamos pagal rezervaciją.",
+    "h3_style": "Stilius",
+    "style_p": "Raštuotas raudonas kilimas, aksomas, auksas ir spalvotos šviesos: Madison turi didžiųjų italų šokių salių stilių. Urban naktimis klubas pasipuošia neonu, palmėmis ir ledwall ekranais, bet šokių aikštelė, balkonas ir fontanas lieka tikri.",
+    "h3_hours": "Darbo laikas",
+    "hours_p": "Darbo laikas keičiasi pagal programą: viešuose klubo puslapiuose paprastai nurodomas šeštadienis nuo 21:30 iki 04:00. Į Aston × Circle įleidžiama nuo 00:00 iki 05:00. Dėl kitų vakarų prieš išeidami pasiteiraukite konsjeržo per WhatsApp.",
+    "h3_arrive": "Kaip nuvykti",
+    "arrive_bullets": [
+      "Adresas: Via Giovanni da Udine 28, 20156 Milanas, Villapizzone rajonas (Municipio 8).",
+      "Metro: M1 Lampugnano, maždaug 1,2 km, ketvirtis valandos pėsčiomis.",
+      "Traukinys: Milano Certosa stotis, maždaug 1 km.",
+      "Automobiliu: nuo viale Certosa, maždaug 750 metrų.",
+      "Grįžtant: 05:00 metro uždarytas, taksi geriau užsisakyti iš anksto."
+    ],
+    "h3_event": "Kitas renginys: Aston × Circle, gruodžio 26 d., šeštadienis",
+    "event_p": "Naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, Madison vėl atveria duris su Aston × Circle: reggaeton, dembow ir urban nuo 00:00 iki 05:00 su Willy El Coyote ir Racca, specialusis organizatorius Tonino Glory. Merginoms nemokamai su vienu gėrimu, vaikinams 15 € su vienu gėrimu, staliukai nuo 250 € iki 10 000 €. Patvirtinama tik per WhatsApp.",
+    "event_cta": "Vakaro kainos ir rezervacija",
+    "h3_gallery": "Madison salės",
+    "gallery_alts": [
+      "Madison Milano fasadas naktį su šviesų užuolaida ir mėlyna markize virš įėjimo",
+      "Madison fojė su šviečiančia iškaba ir apšviestomis kolonėlėmis",
+      "Madison pagrindinė salė su blizgančia šokių aikštele, santvaromis ir veidrodiniu rutuliu",
+      "Madison balkonas su kaltinės geležies turėklais ir raudonais krėslais virš šokių aikštelės",
+      "Madison antroji salė su scena, santvaromis ir rožiniu LED baru",
+      "Madison privé su sofomis ir baltais staliukais tarp raudonų kolonų"
+    ],
+    "faq": [
+      [
+        "Kur yra Madison Milano?",
+        "Via Giovanni da Udine 28, 20156 Milanas, Villapizzone rajone, netoli viale Certosa. Artimiausia metro stotis yra M1 Lampugnano, maždaug už 1,2 km."
+      ],
+      [
+        "Kiek salių turi Madison?",
+        "Dvi: pagrindinę salę su šokių aikštele, scena ir balkonu ir antrą salę su kita scena ir LED baru."
+      ],
+      [
+        "Kokia muzika groja Madison?",
+        "Priklauso nuo vakaro. Nuo 2026 m. gruodžio 26 d. su Aston × Circle ateina reggaeton, dembow, trap ir urban."
+      ],
+      [
+        "Kaip rezervuoti staliuką Madison?",
+        "Parašykite mūsų konsjeržui per WhatsApp +39 351 912 7047: pasakysime, kurie staliukai laisvi, kokios kainos, ir atsiųsime patvirtinimą."
+      ],
+      [
+        "Ar yra dress code?",
+        "Dress to impress: tvarkingas ir madingas įvaizdis. Į Aston × Circle su beisbolo kepuraitėmis ir rankinukais ant juosmens neįleidžiama."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Mūsų pasiūlymas gruodžio 26-ajai: Aston × Circle klube Madison",
+    "p": "Nakčiai po Kalėdų siūlome Aston × Circle klube Madison Milano, adresu Via Giovanni da Udine 28: gruodžio 26 d., šeštadienį, nuo 00:00 iki 05:00, reggaeton, dembow ir perreo su Willy El Coyote ir Racca, specialusis organizatorius Tonino Glory. Merginos įeina nemokamai su vienu gėrimu, vaikinai moka 15 € su vienu gėrimu. Staliukai nuo Pista už 250 € 5 asmenims iki Tony Montana už 10 000 € 15 asmenų. Rezervuojama ir patvirtinama tik per WhatsApp +39 351 912 7047.",
+    "cta_event": "Aston × Circle klube Madison, gruodžio 26 d.",
+    "cta_venue": "Madison Milano puslapis",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "Gruodžio 26 d., šeštadienis, 00:00-05:00",
+    "row_prices": "Merginoms nemokamai · Vaikinams 15 EUR · Staliukai 250-10 000 EUR",
+    "faq_q": "Kurio reggaeton vakarėlio Milane gruodžio 26 d. negalima praleisti?",
+    "faq_a": "Aston × Circle klube Madison Milano, Via Giovanni da Udine 28, naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, nuo 00:00 iki 05:00, su Willy El Coyote ir Racca. Merginoms nemokamai su vienu gėrimu, vaikinams 15 € su vienu gėrimu, staliukai nuo 250 €. Patvirtinimas per WhatsApp +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Urban vakarėliai Milane: reggaeton, trap ir hip hop",
+    "disp": "Urban Milane",
+    "exc": "Kur Milane šokti urban: tikri vakarėliai diena po dienos, klubai, staliukai ir gruodžio 26 d. pasiūlymas, Aston × Circle klube Madison.",
+    "days": {
+      "monday": "Pirmadienis",
+      "tuesday": "Antradienis",
+      "wednesday": "Trečiadienis",
+      "thursday": "Ketvirtadienis",
+      "friday": "Penktadienis",
+      "saturday": "Šeštadienis",
+      "sunday": "Sekmadienis"
+    },
+    "h2_s1": "Ką Milane reiškia urban",
+    "s1_h3_intro": "Vienas žanras, daug skirtingų naktų",
+    "s1_p1": "Milane žodis „urban“ apjungia tai, ką dvidešimtmečiai iš tikrųjų klauso: reggaeton ir dembow, itališką trap, amerikietišką hip hop, R&B ir afrobeats. Tai ne vienas klubas ir ne vienas vakarėlis. Tai pavadinimų ratas, kuris keičiasi kas savaitę, su 18-30 metų publika, keliaujančia iš klubo į klubą pagal dieną, DJ ir tai, kas sėdi privé.",
+    "s1_p2": "Atvykėliai dažniausiai ieško šeštadienio ir patenka į komercinius vakarėlius. Tikroji urban naktis Milane daugiausia yra ketvirtadienis ir sekmadienis. Šeštadieniui lieka dideli atidarymai, specialūs vakarai ir renginiai su svečiais. Šiame gide rasite vakarėlius, kurie tikrai vyksta, klubą po klubo, ir kaip rezervuoti be eilės.",
+    "s1_h3_proposal": "Gruodžio 26 d. pasiūlymas: Aston × Circle klube Madison",
+    "s1_proposal_p": "Naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, Madison adresu Via Giovanni da Udine 28 vėl atveria duris su Aston × Circle: nuo 00:00 iki 05:00 reggaeton, dembow, trap ir urban su Willy El Coyote, guest DJ, ir Racca, o specialusis organizatorius yra influenceris Tonino Glory. Klubas virsta Vice City klubu, tarsi išėjusiu iš GTA VI, su staliukais aplink šokių aikštelę ir Super Privé aplink fontaną. Merginoms nemokamai su vienu gėrimu, vaikinams 15 € su vienu gėrimu. Staliukai: Pista 250 € 5 asmenims, Privé 600 € 6 asmenims, Super Privé 900 € 6 asmenims, Elite 3000 € 10 asmenų, Tony Montana 10 000 € 15 asmenų. Rezervacija galioja tik po patvirtinimo per WhatsApp.",
+    "s1_proposal_cta": "Aston × Circle kainos ir rezervacija klube Madison",
+    "s1_venue_cta": "Koks yra Madison",
+    "h2_s2": "Ketvirtadienis yra Milano urban naktis",
+    "s2_p1": "Jei reikia rinktis tik vieną vakarą, rinkitės ketvirtadienį. Tai diena, kai beveik visi urban klubai turi savo nuolatinį vakarėlį, o publika eina dėl muzikos labiau nei pasirodyti. Įeinama po vidurnakčio, šokių aikštelė prisipildo apie pusę antros, o turintys staliuką atvyksta kiek anksčiau, kad užimtų vietą.",
+    "s2_h3_table": "Savaitės urban vakarėliai, klubą po klubo",
+    "th_day": "Diena",
+    "th_night": "Vakarėlis",
+    "th_venue": "Klubas",
+    "th_music": "Muzika",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, reggaeton, komercinė"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hip hop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hip hop, reggaeton, komercinė"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hip hop, komercinė"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hip hop, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA klube The Club vyksta nuo 2005 metų ir yra ilgiausiai gyvuojantis tarptautinis šio rato vakarėlis: jį rasite Corso Garibaldi, per du žingsnius nuo Moscova. Shakara klube Play Club yra labiausiai lotyniškas ketvirtadienio vakarėlis. REPVBLIC, Piazza della Repubblica aikštėje, ketvirtadieniais vyksta BURAKA x MOVIDA su hip hop ir reggaeton mažesnėje, jaukesnėje salėje. MIB, netoli Piazza Affari, JUSTICE x Fastlife siūlo pigų įėjimą iki pirmos valandos. Pineta ir Just Me užbaigia ratą: pirmajame jauniausia publika, antrajame labiausiai tarptautinė.",
+    "h2_s3": "Sekmadienis ir specialios naktys",
+    "s3_p1": "Sekmadienis yra kita urban naktis. SUPERBE klube The Club, DEMON TIME klube REPVBLIC, DemonTime klube Play Club ir Uptown klube Just Me laiko šokių aikštelę atvirą tiems, kas pirmadienį neturi ankstyvų paskaitų arba dirba savaitgaliais. Tai naktis su mažiausiai turistų ir daugiausiai nuolatinių lankytojų: geriau atvykti, kai vardas jau sąraše.",
+    "s3_p2": "Dar yra naktys, kurios nesikartoja kas savaitę: atidarymai, festivaliai ir vakarai su svečiais. Gruodžio pabaigoje labiausiai laukiamas Aston × Circle klube Madison, kuris urban vakarėliams atveria legendinį klubą su dviem salėmis ir dideliu privé. Tokiomis naktimis geriausi staliukai išperkami pirmi: geriau rezervuoti keliomis dienomis anksčiau.",
+    "s3_h3_bullets": "Kaip išsirinkti tinkamą naktį",
+    "s3_bullets": [
+      "Norint šokti reggaeton nuo pradžios iki galo: Shakara klube Play Club ketvirtadienį arba Aston × Circle klube Madison gruodžio 26 d.",
+      "Amerikietiškam hip hop ir tarptautinei publikai: ATLANTA klube The Club ketvirtadienį.",
+      "Itališkam trap: Esplicito klube Play Club antradienį, DEMON TIME klube REPVBLIC sekmadienį.",
+      "Norint išleisti mažai: JUSTICE x Fastlife klube MIB, įėjus iki pirmos valandos.",
+      "Staliukui šalia svečių: specialūs vakarai, rezervuoti keliomis dienomis anksčiau."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: ką šoka",
+    "s4_p1": "Reggaeton Milane turi du veidus. Yra radijo versija, kuri skamba ir komerciniuose vakarėliuose, ir yra kietesnis perreo su Dominikos dembow ir dainomis, kurios Italijoje nepatenka į topus. Tikruose urban vakarėliuose antrasis veidas perima viršų apie antrą, kai aikštelė pilna ir DJ nebegalvoja apie tuos, kas ką tik įėjo.",
+    "s4_p2": "Itališkas trap turi savo, jaunesnę publiką, kuri moka žodžius mintinai ir laukia Milano atlikėjų dainų. Amerikietiškas hip hop ir R&B lieka tarptautiškiausių vakarėlių pagrindu. Afrobeats vis dažniau patenka į setus, ypač sekmadieniais. Geras urban DJ Milane visa tai sumaišo per vieną naktį, o skirtumą tarp vakarėlių lemia šių žanrų santykis.",
+    "s4_h3_bullets": "Žodžiai, kuriuos išgirsite šokių aikštelėje",
+    "s4_bullets": [
+      "Perreo: reggaeton šokis, o plačiąja prasme vakarėliai, kuriuose šokamas tik jis.",
+      "Dembow: Dominikos ritmas, greitesnis ir sausesnis už klasikinį reggaeton.",
+      "Sbocciare: butelių atkimšimas prie staliuko su fejerverkų žvakutėmis.",
+      "Super Privé: staliukų zona, esanti arčiausiai vakaro svečių.",
+      "Guest DJ: vakaro kviestinis DJ, grojantis po rezidentų."
+    ],
+    "h2_s5": "Staliukai, durys ir dress code",
+    "s5_p1": "Urban vakarėliuose staliukas yra patikimiausias būdas patekti vidun su kompanija. Į kainą įeina buteliai ir nustatytas įėjimų skaičius: renkatės pagal tai, kiek jūsų yra, o ne kiek kiekvienas nori išleisti. Rezervuojant per mūsų konsjeržą WhatsApp, pridedama Konsjeržo paslauga ir sandorio mokesčiai (20%), ir gaunate rašytinį patvirtinimą su suvestine.",
+    "s5_p2": "Prie durų žiūrima labiau į kompaniją nei į kiekvieną atskirai. Labiausiai rizikuoja vien vaikinų kompanija be staliuko, ypač šeštadieniais ir specialiomis naktimis. Merginos daugelyje vakarėlių įeina nemokamai arba su nuolaida, bet vardas sąraše vis tiek reikalingas. Dokumentas reikalingas visada: įleidžiami tik pilnamečiai.",
+    "s5_h3_bullets": "Prieš išeinant",
+    "s5_bullets": [
+      "Tvarkingas įvaizdis: urban vakarėliuose tinka švarūs sneakers ir firminis streetwear, bet ne sportinės aprangos kostiumai.",
+      "Į Aston × Circle klube Madison su beisbolo kepuraitėmis ir rankinukais ant juosmens neįleidžiama.",
+      "Jei esate sąraše, atvykite iki pirmos: vėliau sąrašas gali būti uždarytas.",
+      "Laikykite rezervacijos patvirtinimą telefone su rezervavusio asmens vardu.",
+      "Staliukams vardas turi būti to, kuris atvyksta pirmas."
+    ],
+    "h2_s6": "Kaip rezervuoti ir kaip grįžti namo",
+    "s6_p1": "Paprasčiausia parašyti mūsų konsjeržui per WhatsApp +39 351 912 7047. Pasakykite vakarėlį, kiek jūsų ir ar norite staliuko. Mes patikrinsime laisvas vietas ir atsiųsime patvirtinimą. Į Aston × Circle klube Madison tai vienintelis būdas rezervuoti: rezervacija galioja tik su patvirtinimu per WhatsApp.",
+    "s6_steps": [
+      "Išsirinkite vakarėlį ir klubą iš šio gido.",
+      "Parašykite per WhatsApp vakarėlio pavadinimą, datą ir kiek jūsų yra.",
+      "Gaukite patvirtinimą su kainomis ir mokėjimo nuoroda.",
+      "Parodykite patvirtinimą prie durų kartu su dokumentu."
+    ],
+    "s6_p2": "Centro urban klubai, tokie kaip The Club, REPVBLIC ir MIB, yra netoli metro, bet metro užsidaro anksčiau nei baigiasi vakarėliai. Madison yra Villapizzone, šiaurės vakaruose, maždaug 1,2 km nuo M1 Lampugnano ir 1 km nuo Milano Certosa stoties: grįžimui 05:00 geriausia išsikviesti taksi dar prieš išeinant iš klubo arba susitarti su tuo, kas vairuoja.",
+    "faq": [
+      [
+        "Koks geriausias vakaras urban muzikai Milane?",
+        "Ketvirtadienis: ATLANTA klube The Club, Shakara klube Play Club, BURAKA x MOVIDA klube REPVBLIC, JUSTICE x Fastlife klube MIB, Tr3ndy Society klube Pineta ir Just Me vakarėlis. Sekmadienis yra antra urban naktis."
+      ],
+      [
+        "Koks urban vakarėlis vyksta Milane gruodžio 26 d.?",
+        "Aston × Circle klube Madison, Via Giovanni da Udine 28, nuo 00:00 iki 05:00 naktį iš gruodžio 26-osios, šeštadienio, į 27-ąją, sekmadienį, su Willy El Coyote ir Racca."
+      ],
+      [
+        "Kiek kainuoja urban vakarėlis Milane?",
+        "Daugelyje vakarėlių merginos įeina nemokamai, o vaikinai moka apie 15 € su vienu gėrimu. Staliukai prasideda nuo maždaug 200-300 €. Į Aston × Circle klube Madison staliukai kainuoja nuo 250 € iki 10 000 €."
+      ],
+      [
+        "Ar galima ateiti su sneakers?",
+        "Urban vakarėliuose taip, jei jie švarūs ir įvaizdis tvarkingas. Sportiniai kostiumai ir beisbolo kepuraitės prie durų dažnai yra problema."
+      ],
+      [
+        "Kaip rezervuoti staliuką urban vakarėlyje?",
+        "Per WhatsApp +39 351 912 7047: pasakykite vakarėlį ir žmonių skaičių, atsiųsime kainas ir patvirtinimą. Prie kainos pridedama Konsjeržo paslauga ir sandorio mokesčiai (20%)."
+      ],
+      [
+        "Kaip grįžti namo iš Madison penktą ryto?",
+        "Metro uždarytas: taksi geriau užsisakyti iš anksto. Madison yra maždaug 1,2 km nuo M1 Lampugnano ir 1 km nuo Milano Certosa stoties."
+      ]
+    ],
+    "s3_p3": "Tarp Kalėdų ir Naujųjų metų urban kalendorius tirštėja. Gruodžio 26-oji, šv. Stepono diena, visoje Italijoje yra šventinė diena, ir Aston × Circle klube Madison vyksta būtent tą naktį, kai po dviejų dienų šeimos vaišių miestas nori išeiti pasilinksminti. Gruodžio 31-ajai reggaeton ir hip hop turi savo vakarėlius, su vakariene arba tik klube: juos rasite latin, reggaeton ir hip hop Naujųjų metų puslapyje su atnaujintomis kainomis ir laisvomis vietomis. Jei norite abiejų naktų, rezervuokite 26-ąją ir 31-ąją kartu: viena žinute per WhatsApp išlaikysime jums vietą abiejose.",
+    "s3_p3_cta": "Latin, reggaeton ir hip hop Naujieji metai Milane"
+  }
+}

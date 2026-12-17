@@ -7596,6 +7596,11 @@
       "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
       "locale_key": "bgbs-hype-club-saturday",
       "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
+    },
+    "aston-madison-2026/aston-circle-madison-milano-26-dicembre-locandina.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "organizzatore_aston_circle:POST CIRCLE MADISON.jpg",
+      "sha256": "2eece23eda4f3a87d958abeefa258aaab36b712a1fe69540ce4fa498a880608f"
     }
   }
 }

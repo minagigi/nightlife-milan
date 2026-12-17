@@ -700,6 +700,7 @@ const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
   'g-200': '/images/guides-editorial/philipps-plein-chandeliers.webp',
   'g-201': '/images/pillars/concierge-hero.webp',
   'g-202': '/images/pillars/intent-21plus-02.webp',
+  'g-203': '/images/guides-editorial/urban-milano-madison-consolle-dj.webp',
 };
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [

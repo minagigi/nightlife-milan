@@ -15,6 +15,8 @@ import { getClosedNyeVenueNote35 } from '@/lib/capodanno/t031Venues35';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import { getCapodannoLocalizedEventContent, getCapodannoLocalizedEventTitle } from '@/lib/capodanno/i18n';
 import Image from 'next/image';
+import MadisonVenueSection from '@/components/MadisonVenueSection';
+import { getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import Link from '@/components/LocalizedLink';
 import { MapPin, Clock, Shirt, MessageCircle, Star, Calendar, ArrowLeft, Music, Wine, Utensils, ShieldCheck, Check, CreditCard, Sparkles, Train, Users, HelpCircle } from 'lucide-react';
 import { getDictionary } from '../../../../dictionaries/get-dictionary';
@@ -2028,6 +2030,11 @@ export default async function ClubPage({ params }: Props) {
               {futureGalleryCopy.tocLabel}
             </a>
           )}
+          {venue.id === 'v-madison' && (
+            <a href="#madison-locale" className="px-4 py-2 bg-[#050505] text-[#25D366] hover:bg-[#1F1C18] transition-colors">
+              {getAstonMadisonCopy(locale).venue.h2}
+            </a>
+          )}
           {venue.id === 'v-philipps' && (
             <a href="#menu-ristorante-philipps" className="px-4 py-2 bg-[#050505] text-[#D4AF6A] hover:bg-[#1F1C18] transition-colors">
               {getPhilippsMenuUi35(locale).tocLabel}
@@ -2192,6 +2199,8 @@ export default async function ClubPage({ params }: Props) {
               </section>
             );
           })()}
+
+          {venue.id === 'v-madison' && <MadisonVenueSection locale={locCode} />}
 
           {venue.id === 'v-philipps' && (
             <PhilippsRestaurantMenuSection

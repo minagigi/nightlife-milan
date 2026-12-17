@@ -5,6 +5,7 @@ import { capodannoLocationVenueBatchB } from './venueCapodannoLocationBatchB';
 import { bergamoBresciaVenueBatch } from './bergamo-brescia/clubsSeed';
 import { isTemporarilyHiddenVenueId } from './temporarilyHiddenVenues';
 import { Venue, MilanZone, VenueCategory } from './types';
+import { astonMadisonLocalizedField } from './astonMadison/content';
 
 const ALL_RAW_VENUES_DATA: Venue[] = [
   {
@@ -1142,6 +1143,37 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     ageRange: "23-45",
     priceRange: "$$",
     tags: ["Music Restaurant", "Cena Cantata", "Clubbing"]
+  },
+  {
+    id: "v-madison",
+    slugs: { en: "madison-milano", it: "madison-milano-tavoli-vip" },
+    address: {
+      streetAddress: "Via Giovanni da Udine, 28",
+      addressLocality: "Milano",
+      postalCode: "20156",
+      addressCountry: "IT"
+    },
+    coordinates: { latitude: 45.49768, longitude: 9.13769 },
+    category: VenueCategory.CLUB,
+    zone: MilanZone.CITY_LIFE,
+    sameAs: [],
+    localizedContent: {
+      name: { en: "Madison Milano", it: "Madison Milano" },
+      description: astonMadisonLocalizedField((c) => c.venue.description),
+      dressCode: astonMadisonLocalizedField((c) => c.venue.dressCode),
+      altTextImg: astonMadisonLocalizedField((c) => c.event.img_alt[4]),
+      insiderTip: astonMadisonLocalizedField((c) => c.venue.insiderTip)
+    },
+    image: "/images/venues/madison-milano/madison-milano-consolle-pista-sala-principale.webp",
+    gallery: [
+    ],
+    isManaged: false,
+    isPriority: false,
+    isFeatured: false,
+    priorityScore: 79,
+    ageRange: "18-30",
+    priceRange: "$$",
+    tags: ["Reggaeton & Urban", "Two Rooms", "Aston × Circle"]
   },
   {
     id: "v-justme-garda",

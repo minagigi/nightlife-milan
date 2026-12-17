@@ -107,6 +107,8 @@ import { getLocalizedEventSlug35, localizeInternalHref } from '@/lib/i18n/locali
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
+import AstonMadisonEventSection from '@/components/AstonMadisonEventSection';
+import { ASTON_MADISON_EVENT_ID, getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import { getEventBySlug, getVenueById, getPerformerById } from '@/lib/data';
 import { getWeeklyEventBySlug } from '@/lib/eventsConfig';
 import { getLocalizedText, generateEventSchema, generateBreadcrumbSchema } from '@/lib/seo';
@@ -627,7 +629,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const localizedContent = getLocalizedEventContent(event.localizedContent.slug.en, locale);
   const localizedTitle = localizedContent?.title || getLocalizedText(event.localizedContent.title, locale);
   const venueName = getLocalizedText(venue.localizedContent.name, locale);
-  const title = localizedContent?.metaTitle
+  const title = event.id === ASTON_MADISON_EVENT_ID
+    ? seoTitle('Aston × Circle · Madison Milano · 26.12 | Urban & Reggaeton')
+    : localizedContent?.metaTitle
     ? seoTitle(localizedContent.metaTitle)
     : buildEventSeoTitle({ locale, eventName: localizedTitle, venueName, dateISO: event.dateISO });
   const description = localizedContent?.metaDescription
@@ -636,7 +640,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         locale,
         venueName,
         dateISO: event.dateISO,
-        summary: localizedContent?.seoSummary || getLocalizedText(event.localizedContent.shortDescription, locale),
+        summary: event.id === ASTON_MADISON_EVENT_ID
+          ? getAstonMadisonCopy(locale).event.seoSummary
+          : localizedContent?.seoSummary || getLocalizedText(event.localizedContent.shortDescription, locale),
       });
 
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
@@ -1644,6 +1650,8 @@ export default async function EventPage({ params }: Props) {
             </aside>
           </div>
         </section>
+
+        {event.id === ASTON_MADISON_EVENT_ID && <AstonMadisonEventSection locale={locale as LocaleCode} />}
 
         {/* CAPITOLO 03 — NOTTE #050505: Approfondimento Evento, Galleria Swipe & Contenuti Editoriali */}
         <section id="dettagli-evento" className="scroll-mt-24 mx-auto w-full max-w-5xl px-4 py-12 sm:px-6 md:px-12">

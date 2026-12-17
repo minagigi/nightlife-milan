@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle Madison Milanossa: urbania ja reggaetonia, lauantaina 26.12.",
+    "shortDescription": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00 Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi drinkin kanssa, miehet 15 € drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
+    "seoSummary": "Aston × Circle on Madison Milanon (Via Giovanni da Udine 28) urban- ja reggaetonbileet lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä klo 00:00-05:00. Dj-kopissa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naisille sisäänpääsy ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa; pöydät Pista 250 € (5 henkeä), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tony Montana 10 000 € (15). Jokainen varaus on voimassa vasta, kun se on vahvistettu WhatsAppissa +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Joulun jälkeisenä yönä Madison vaihtaa nahkaa",
+    "intro_p1": "Madison osoitteessa Via Giovanni da Udine 28 on Milanon luoteisosan legendaarinen tanssipaikka: kaksi isoa salia, takorautainen parveke ja valaistu suihkulähde. Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä sen ottaa haltuun Aston, latin- ja urbankonsepti, yhdessä Circle-yhteisön kanssa. Tanssitaan klo 00:00-05:00: reggaetonia, dembow'ta, trapia ja urbania ensimmäisestä biisistä viimeiseen.",
+    "intro_p2": "Yhdeksi yöksi Madison muuttuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä: pinkkiä ja turkoosia neonia, palmuja, peilejä ja kultaa, Tony Montana -tyyliin uusittu suihkulähde ja pullopöydät koko tanssilattian ympärillä. Illan erikoisjärjestäjä on vaikuttaja Tonino Glory.",
+    "h2_lineup": "Kuka soittaa ja kuka järjestää",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaetonia ja dembow'ta täydelle tanssilattialle.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urbania, hiphopia ja italialaista trapia.",
+    "lineup_tonino": "Tonino Glory, erikoisjärjestäjä: tuo mukanaan oman yhteisönsä ja Super Privén vieraat.",
+    "lineup_note": "Super Privéhen saapuu trap-skenen artisteja ja vieraita, vaikuttajia, tanssijoita ja go go -tyttöjä. Julkaisemme nimet heti, kun ne on vahvistettu.",
+    "h2_prices": "Illan hinnat",
+    "th_formula": "Paketti",
+    "th_people": "Henkeä",
+    "th_price": "Hinta",
+    "row_donna": "Naisten sisäänpääsy, yksi drinkki",
+    "row_uomo": "Miesten sisäänpääsy, yksi drinkki",
+    "row_pista": "Pöytä Pista",
+    "row_prive": "Pöytä Privé",
+    "row_superprive": "Pöytä Super Privé, illan vieraiden luona",
+    "row_elite": "Pöytä Elite",
+    "row_tony": "Pöytä Tony Montana, niitä on vain yksi",
+    "people_one": "1 henkilö",
+    "people_n": "{n} henkeä",
+    "free": "Ilmainen",
+    "prices_note": "Hinnat ovat illan hinnastosta. Kun varaat concierge-palvelumme kautta WhatsAppissa, hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%). Pöytä koskee kaikkia ilmoitettuja henkilöitä, ja pullot valitaan klubin hinnastosta.",
+    "h2_whatsapp": "Näin varaat: vahvistus tulee vain WhatsAppissa",
+    "wa_p": "Tähän iltaan sivustolla ei ole automaattista ostoa: jokainen sisäänpääsy ja jokainen pöytä on voimassa vasta, kun concierge-palvelumme on vahvistanut sen WhatsAppissa. Näin tiedämme, montako teitä on, kenen nimellä teidät laitetaan listalle ja mihin teidät istutetaan.",
+    "wa_steps": [
+      "Kirjoita WhatsAppissa numeroon +39 351 912 7047: ”Aston × Circle Madisonissa, 26. joulukuuta”.",
+      "Kerro nimi, montako tyttöä ja montako poikaa teitä on ja mikä pöytä, jos haluatte pöydän.",
+      "Saat vahvistuksen, jossa on yhteenveto ja linkki turvalliseen maksuun.",
+      "Illalla näytät vahvistuksen Madisonin ovella voimassa olevan henkilöllisyystodistuksen kanssa."
+    ],
+    "wa_cta": "Vahvista WhatsAppissa",
+    "wa_warning": "Ilman WhatsApp-vahvistusta varaus ei ole voimassa.",
+    "h2_bottles": "Madisonin pullohinnasto illalle",
+    "bottles_p": "Hinnat per pullo, pöytään oman valinnan mukaan:",
+    "bottles_groups": {
+      "champagne": "Samppanja",
+      "tequila": "Tequila",
+      "vodka": "Vodka",
+      "gin": "Gini",
+      "rum_whisky": "Rommi ja viski"
+    },
+    "h2_night": "Mitä yön aikana tapahtuu",
+    "night_bullets": [
+      "Kaksi salia auki, reggaetonia, dembow'ta ja urbania klo 05:00 asti.",
+      "Show, jossa tanssijat ja hostessit esiintyvät korokkeilla ja lavalla.",
+      "GTA VI- ja Scarface-henkinen photo booth Tony Montana -kuvaa varten, tytöille ja pojille.",
+      "Super Privé Madisonin kullaksi muutetun suihkulähteen ympärillä, illan vieraiden kanssa.",
+      "Pöydät pulloineen ja tähtisädetikkuineen koko tanssilattian ympärillä."
+    ],
+    "h2_info": "Tiedä nämä ennen kuin lähdet",
+    "info_bullets": [
+      "Vain täysi-ikäisille, henkilöllisyystodistuksen kanssa.",
+      "Pukeutuminen: dress to impress, huoliteltu ja muodikas tyyli.",
+      "Lippiksen ja vyölaukun kanssa ei pääse sisään.",
+      "Osoite: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosan lähellä).",
+      "Ostoksen jälkeen rahoja ei palauteta. Jos ilta perutaan, rahat palautetaan taatusti."
+    ],
+    "h2_gallery": "Tältä Madison näyttää 26. päivän yönä",
+    "gallery_note": "Kuvat näyttävät illan sisustuksen.",
+    "img_alt": [
+      "Aston × Circlen virallinen juliste, Madison Milano, lauantai 26. joulukuuta klo 00:00 alkaen, guest DJ Willy El Coyote ja Racca",
+      "Madisonin privé kullaksi muutetun suihkulähteen ympärillä, pöytiä, samppanjaa ja palavia tähtisädetikkuja",
+      "Tanssijat Madisonin lavalla Astonin logon edessä LED-seinällä, yleisö kuvaa heitä puhelimilla",
+      "GTA VI- ja Scarface-henkinen photo booth Madisonissa, pojat ja tytöt poseeraavat palmujen koristaman LED-seinän edessä",
+      "DJ Madisonin dj-kopissa jättimäisen Aston-logon edessä, täysi tanssilattia kädet ilmassa"
+    ],
+    "h2_venue": "Paikka: Madison Milano",
+    "venue_p": "Kaksi salia, parveke päätanssilattian yllä, punapylväinen privé ja monikerroksinen suihkulähde: Madisonin sivulta näet, millainen paikka on ja miten sinne pääsee.",
+    "venue_cta": "Madison Milanon sivu",
+    "guide_cta_reggaeton": "Opas Milanon reggaetonbileisiin",
+    "guide_cta_urban": "Opas Milanon urbanbileisiin",
+    "faq": [
+      [
+        "Milloin Aston × Circle Madisonissa alkaa ja loppuu?",
+        "Sisään pääsee klo 00:00 lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä, ja tanssitaan klo 05:00 asti."
+      ],
+      [
+        "Paljonko sisäänpääsy maksaa?",
+        "Naisille sisäänpääsy on ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa. Se pitää joka tapauksessa vahvistaa WhatsAppissa +39 351 912 7047."
+      ],
+      [
+        "Paljonko pöydät maksavat ja montako niihin mahtuu?",
+        "Pista 250 € 5 hengelle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tony Montana 10 000 € 15:lle. Hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%)."
+      ],
+      [
+        "Voinko varata suoraan sivustolta?",
+        "Et. Tähän iltaan varaus on voimassa vasta, kun concierge-palvelumme on vahvistanut sen WhatsAppissa +39 351 912 7047."
+      ],
+      [
+        "Kuka soittaa?",
+        "Dj-kopissa ovat Willy El Coyote, guest DJ, ja Racca. Erikoisjärjestäjä on Tonino Glory. Musiikkina reggaeton, dembow, trap ja urban."
+      ],
+      [
+        "Onko pukeutumiskoodi?",
+        "On: dress to impress, huoliteltu ja muodikas tyyli. Lippiksen ja vyölaukun kanssa ei pääse sisään, ja henkilöllisyystodistus tarvitaan, koska sisään pääsevät vain täysi-ikäiset."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano on iso tanssiklubi osoitteessa Via Giovanni da Udine 28, Villapizzonen kaupunginosassa kaupungin luoteisosassa. Siellä on kaksi salia lavoineen, kiiltävä tanssilattia valotrussien ja peilipallon alla, takorautainen parveke punaisine nojatuoleineen, punapylväinen privé ja valaistu monikerroksinen suihkulähde. Joulukuun 26. päivästä 2026 alkaen se avautuu myös Aston × Circlen urban- ja reggaetonöille.",
+    "dressCode": "Dress to impress: huoliteltu ja muodikas tyyli. Ei lippiksiä eikä vyölaukkuja.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: pääsali tanssilattioineen, valotrusseineen ja peilipalloineen",
+    "insiderTip": "Klo 05:00 metro on kiinni: tilaa taksi ennen kuin lähdet klubilta, tai järjestä kotimatka autolla. M1 Lampugnano on noin 1,2 km:n päässä.",
+    "seoTitle": "Madison Milano: kaksi salia, privé, pöydät ja urbanbileet",
+    "seoDesc": "Madison Milano, Via Giovanni da Udine 28: kaksi salia, parveke, suihkulähde ja privé. Urban- ja reggaetonbileet, pöydät ja varaukset WhatsAppissa.",
+    "h2": "Millainen Madison on",
+    "lead": "Madison on niitä paikkoja, jotka moni Milanossa tuntee käymättä koskaan sisällä: pitkä ja matala halli Via Giovanni da Udinella, julkisivua peittää valoverho ja sisäänkäynnin yllä on sininen markiisi. Vuosia se oli orkesteritanssien ja kaupallisten dj-settien paikka. Sisältä se on paljon isompi kuin ulkoa näyttää.",
+    "h3_rooms": "Kaksi salia",
+    "rooms_p1": "Pääsalissa on leveä kiiltävä tanssilattia, kultaiset pylväät, valotrussit ja keskellä peilipallo. Perällä on lava. Toisella sivulla kulkee parveke, jossa on takorautakaide ja punaiset nojatuolit: sieltä näkee koko tanssilattian ylhäältä, ja se on paras paikka, jos haluaa istua ja silti nähdä kaiken.",
+    "rooms_p2": "Toinen sali on intiimimpi: siinä on toinen lava, omat trussit ja valotornit sekä pinkeillä LED-valoilla valaistu baaritiski. Kun salit ovat auki yhtä aikaa, musiikista toiseen siirtyy muutamalla askeleella lähtemättä klubilta.",
+    "h3_fountain": "Suihkulähde",
+    "fountain_p": "Se, mitä kaikki kuvaavat, on suihkulähde: läpinäkyvä monikerroksinen torni, alhaalta valaistu, keskellä punaista kokolattiamattoa. Aston × Circlen yönä siitä tulee Super Privén sydän, kullaksi muutettuna Tony Montana -tyyliin.",
+    "h3_prive": "Privé ja pöydät",
+    "prive_p": "Privéssä on punaisten pylväiden välissä rivejä matalia sohvia ja valkoisia pikkupöytiä sekä kaiteellinen alue korkeine pöytineen. Siellä on myös kaiteellinen koroke showta varten. Pöytäilloissa pullot tuodaan pöytään ja paikat jaetaan varausten mukaan.",
+    "h3_style": "Tyyli",
+    "style_p": "Kuvioitu punainen kokolattiamatto, samettia, kultaa ja värivaloja: Madisonissa on suurten italialaisten tanssisalien tyyli. Urbanöiksi klubi pukeutuu neoniin, palmuihin ja LED-seiniin, mutta tanssilattia, parveke ja suihkulähde pysyvät aitoina.",
+    "h3_hours": "Aukioloajat",
+    "hours_p": "Aukioloajat vaihtelevat ohjelman mukaan: klubin julkisissa profiileissa mainitaan yleensä lauantai klo 21:30-04:00. Aston × Circleen pääsee sisään klo 00:00-05:00. Muista illoista kysy concierge-palvelultamme WhatsAppissa ennen kuin lähdet.",
+    "h3_arrive": "Näin pääset perille",
+    "arrive_bullets": [
+      "Osoite: Via Giovanni da Udine 28, 20156 Milano, Villapizzonen kaupunginosa (Municipio 8).",
+      "Metro: M1 Lampugnano, noin 1,2 km, vartin kävely.",
+      "Juna: Milano Certosan asema, noin 1 km.",
+      "Autolla: tullaan viale Certosan suunnasta, noin 750 metriä.",
+      "Kotimatka: klo 05:00 metro on kiinni, joten taksi kannattaa tilata etukäteen."
+    ],
+    "h3_event": "Seuraava tapahtuma: Aston × Circle, lauantai 26. joulukuuta",
+    "event_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania klo 00:00-05:00, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Vahvistus vain WhatsAppissa.",
+    "event_cta": "Illan hinnat ja varaus",
+    "h3_gallery": "Madisonin salit",
+    "gallery_alts": [
+      "Madison Milanon julkisivu yöllä, valoverho ja sininen markiisi sisäänkäynnin yllä",
+      "Madisonin aula valokylttineen ja valaistuine pikkupylväineen",
+      "Madisonin pääsali kiiltävine tanssilattioineen, valotrusseineen ja peilipalloineen",
+      "Madisonin parveke takorautakaiteineen ja punaisine nojatuoleineen tanssilattian yllä",
+      "Madisonin toinen sali lavoineen, valotrusseineen ja pinkillä LED-valolla valaistuine baaritiskeineen",
+      "Madisonin privé sohvineen ja valkoisine pikkupöytineen punaisten pylväiden välissä"
+    ],
+    "faq": [
+      [
+        "Missä Madison Milano sijaitsee?",
+        "Osoitteessa Via Giovanni da Udine 28, 20156 Milano, Villapizzonen kaupunginosassa, lähellä viale Certosaa. Lähin metroasema on M1 Lampugnano, noin 1,2 km:n päässä."
+      ],
+      [
+        "Montako salia Madisonissa on?",
+        "Kaksi: pääsali tanssilattioineen, lavoineen ja parvekkeineen sekä toinen sali, jossa on toinen lava ja LED-baari."
+      ],
+      [
+        "Millaista musiikkia Madisonissa tanssitaan?",
+        "Se riippuu illasta. Joulukuun 26. päivästä 2026 alkaen Aston × Circle tuo reggaetonia, dembow'ta, trapia ja urbania."
+      ],
+      [
+        "Miten Madisoniin varataan pöytä?",
+        "Kirjoittamalla concierge-palvelullemme WhatsAppissa +39 351 912 7047: kerromme vapaat pöydät ja hinnat ja lähetämme vahvistuksen."
+      ],
+      [
+        "Onko pukeutumiskoodi?",
+        "Dress to impress: huoliteltu ja muodikas tyyli. Aston × Circleen ei pääse sisään lippiksen ja vyölaukun kanssa."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
+    "p": "Joulun jälkeiseksi yöksi vinkkimme on Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28: lauantaina 26. joulukuuta klo 00:00-05:00 reggaetonia, dembow'ta ja perreota, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Tytöt pääsevät sisään ilmaiseksi yhden drinkin kanssa, pojat maksavat 15 € yhden drinkin kanssa; pöydät alkavat 250 euron Pistasta 5 hengelle ja ulottuvat 10 000 euron Tony Montanaan 15 hengelle. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
+    "cta_event": "Aston × Circle Madisonissa, 26. joulukuuta",
+    "cta_venue": "Madison Milanon sivu",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, dembow, urban",
+    "row_weekly": "Lauantai 26. joulukuuta, 00:00-05:00",
+    "row_prices": "Naiset ilmaiseksi · Miehet 15 EUR · Pöydät 250-10 000 EUR",
+    "faq_q": "Mitkä reggaetonbileet Milanossa 26. joulukuuta kannattaa ehdottomasti kokea?",
+    "faq_a": "Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28, lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00, soittamassa Willy El Coyote ja Racca. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät alkaen 250 €. Vahvistus WhatsAppissa +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Urbanbileet Milanossa: reggaeton, trap ja hiphop",
+    "disp": "Urban Milanossa",
+    "exc": "Missä Milanossa tanssitaan urbania: oikeat bileet päivä päivältä, klubit, pöydät ja vinkkimme 26. joulukuuta, Aston × Circle Madisonissa.",
+    "days": {
+      "monday": "Maanantai",
+      "tuesday": "Tiistai",
+      "wednesday": "Keskiviikko",
+      "thursday": "Torstai",
+      "friday": "Perjantai",
+      "saturday": "Lauantai",
+      "sunday": "Sunnuntai"
+    },
+    "h2_s1": "Mitä urban tarkoittaa Milanossa",
+    "s1_h3_intro": "Yksi genre, monta erilaista yötä",
+    "s1_p1": "Milanossa ”urban” on sana, joka kokoaa yhteen sen, mitä parikymppiset oikeasti kuuntelevat: reggaetonin ja dembow'n, italialaisen trapin, amerikkalaisen hiphopin, R&B:n ja afrobeatsin. Se ei ole yksi klubi eikä yhdet bileet. Se on nimien kierros, joka vaihtuu viikosta toiseen, ja 18-30-vuotias yleisö siirtyy klubilta toiselle päivän, DJ:n ja sen mukaan, kuka istuu privéssä.",
+    "s1_p2": "Muualta tuleva etsii usein lauantaita ja päätyy kaupallisiin bileisiin. Oikea urbanyö on Milanossa ennen kaikkea torstaina ja sunnuntaina. Lauantaisin on isoja avajaisia, erikoisiltoja ja tapahtumia vieraineen. Tästä oppaasta löydät bileet, jotka oikeasti ovat olemassa, klubi kerrallaan, ja tiedät, miten varata jonottamatta.",
+    "s1_h3_proposal": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
+    "s1_proposal_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: klo 00:00-05:00 reggaetonia, dembow'ta, trapia ja urbania, soittamassa Willy El Coyote, guest DJ, ja Racca, ja erikoisjärjestäjänä vaikuttaja Tonino Glory. Klubi pukeutuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä, pöydät koko tanssilattian ympärillä ja Super Privé suihkulähteen ympärillä. Tytöt ilmaiseksi yhden drinkin kanssa, pojat 15 € yhden drinkin kanssa. Pöydät Pista 250 € 5:lle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tony Montana 10 000 € 15:lle. Varaus on voimassa vasta WhatsApp-vahvistuksen jälkeen.",
+    "s1_proposal_cta": "Aston × Circle Madisonissa: hinnat ja varaus",
+    "s1_venue_cta": "Millainen Madison on",
+    "h2_s2": "Torstai on Milanon urbanyö",
+    "s2_p1": "Jos saat valita vain yhden illan, valitse torstai. Silloin lähes kaikilla urbanklubeilla on omat vakiobileensä, ja yleisö lähtee liikkeelle musiikin takia eikä näyttäytyäkseen. Sisään mennään puolenyön jälkeen, tanssilattia täyttyy puoli kahden aikaan, ja pöydän varanneet tulevat vähän aiemmin varmistamaan paikkansa.",
+    "s2_h3_table": "Viikon urbanbileet klubeittain",
+    "th_day": "Päivä",
+    "th_night": "Bileet",
+    "th_venue": "Klubi",
+    "th_music": "Musiikki",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, reggaeton, kaupallinen"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hiphop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hiphop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hiphop, reggaeton, kaupallinen"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hiphop, kaupallinen"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hiphop, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA The Clubissa on pyörinyt vuodesta 2005, ja se on piirien pitkäikäisin kansainvälinen bilesarja: löydät sen Corso Garibaldilta, kivenheiton päästä Moscovasta. Shakara Play Clubissa on torstain latinalaisimmat bileet. REPVBLICissa, Piazza della Repubblicalla, torstaisin on BURAKA x MOVIDA, hiphopia ja reggaetonia pienemmässä ja viimeistellymmässä salissa. MIBissä, lähellä Piazza Affaria, JUSTICE x Fastlifen sisäänpääsy on halpa ennen yhtä. Pineta ja Just Me sulkevat ympyrän: ensimmäisessä on nuorin yleisö, jälkimmäisessä kansainvälisin.",
+    "h2_s3": "Sunnuntai ja erikoisyöt",
+    "s3_p1": "Sunnuntai on toinen urbanyö. SUPERBE The Clubissa, DEMON TIME REPVBLICissa, DemonTime Play Clubissa ja Uptown Just Messä pitävät tanssilattian auki niille, joilla ei ole maanantaina aamuluentoa tai jotka tekevät töitä viikonloppuisin. Silloin turisteja on vähiten ja vakiokasvoja eniten: kannattaa tulla nimi valmiiksi listalla.",
+    "s3_p2": "Sitten ovat yöt, jotka eivät toistu joka viikko: avajaiset, festivaalit ja bileet vieraineen. Joulukuun lopussa odotetuin on Aston × Circle Madisonissa, joka avaa urbanilloille legendaarisen klubin, jossa on kaksi salia ja iso privé. Sellaisina öinä parhaat pöydät menevät ensimmäisinä: kannattaa varata pari päivää etukäteen.",
+    "s3_h3_bullets": "Näin valitset oikean yön",
+    "s3_bullets": [
+      "Reggaetonia alusta loppuun: Shakara Play Clubissa torstaina tai Aston × Circle Madisonissa 26. joulukuuta.",
+      "Amerikkalaista hiphopia ja kansainvälistä yleisöä: ATLANTA The Clubissa torstaina.",
+      "Italialaista trapia: Esplicito Play Clubissa tiistaina, DEMON TIME REPVBLICissa sunnuntaina.",
+      "Edullisesti: JUSTICE x Fastlife MIBissä, kun menet sisään ennen yhtä.",
+      "Pöytä vieraiden lähellä: erikoisillat, varattuna pari päivää etukäteen."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: mitä tanssitaan",
+    "s4_p1": "Milanon reggaetonilla on kaksi puolta. On radioystävällinen, jota soitetaan myös kaupallisissa bileissä, ja on rajumpi perreo, jossa on dominikaanista dembow'ta ja biisejä, jotka eivät Italiassa nouse listoille. Oikeissa urbanbileissä jälkimmäinen ottaa vallan kahden maissa, kun tanssilattia on täynnä ja DJ:t lakkaavat miettimästä juuri sisään tulleita.",
+    "s4_p2": "Italialaisella trapilla on oma, nuorempi yleisönsä, joka osaa sanat ulkoa ja odottaa milanolaisartistien biisejä. Amerikkalainen hiphop ja R&B ovat yhä kansainvälisempien bileiden pohja. Afrobeats näkyy seteissä yhä enemmän, varsinkin sunnuntaisin. Hyvä urban-DJ Milanossa sekoittaa kaiken tämän yhteen yöhön, ja bileet erottaa toisistaan näiden genrejen suhde.",
+    "s4_h3_bullets": "Sanat, jotka kuulet tanssilattialla",
+    "s4_bullets": [
+      "Perreo: reggaetonin tanssi, ja laajemmin bileet, joissa tanssitaan vain sitä.",
+      "Dembow: dominikaaninen rytmi, nopeampi ja kuivempi kuin klassinen reggaeton.",
+      "Sbocciare: pullojen avaaminen pöydässä, tähtisädetikkujen ja sparklereiden kera.",
+      "Super Privé: pöytäalue, joka on lähimpänä illan vieraita.",
+      "Guest DJ: illan vieraileva DJ, joka soittaa residenttien jälkeen."
+    ],
+    "h2_s5": "Pöydät, ovi ja pukeutuminen",
+    "s5_p1": "Urbanbileissä pöytä on varmin tapa päästä sisään porukalla. Hintaan kuuluvat pullot ja kiinteä määrä sisäänpääsyjä: pöytä valitaan sen mukaan, montako teitä on, ei sen mukaan, paljonko haluatte käyttää per henkilö. Kun varaat concierge-palvelumme kautta WhatsAppissa, hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%), ja saat kirjallisen vahvistuksen yhteenvetoineen.",
+    "s5_p2": "Ovella katsotaan enemmän porukkaa kuin yksittäistä ihmistä. Pelkkien poikien porukka ilman pöytää on suurimmassa vaarassa jäädä ulos, varsinkin lauantaisin ja erikoisöinä. Monissa bileissä tytöt pääsevät sisään ilmaiseksi tai alennettuun hintaan, mutta nimen pitää silti olla listalla. Henkilöllisyystodistus tarvitaan aina: sisään pääsevät vain täysi-ikäiset.",
+    "s5_h3_bullets": "Ennen kuin lähdet",
+    "s5_bullets": [
+      "Huoliteltu tyyli: urbanbileisiin kelpaavat puhtaat lenkkarit ja merkkistreetwear, eivät salitreenivaatteet.",
+      "Madisonin Aston × Circleen ei pääse sisään lippiksen ja vyölaukun kanssa.",
+      "Tule viimeistään yhdeltä, jos olet listalla: sen jälkeen lista voi sulkeutua.",
+      "Pidä varausvahvistus puhelimessa, varaajan nimellä.",
+      "Pöytävarauksissa nimen pitää olla sen, joka tulee ensimmäisenä."
+    ],
+    "h2_s6": "Näin varaat ja näin pääset kotiin",
+    "s6_p1": "Helpointa on kirjoittaa concierge-palvelullemme WhatsAppissa +39 351 912 7047. Kerrot meille bileet, montako teitä on ja haluatteko pöydän; me tarkistamme vapaat paikat ja lähetämme vahvistuksen. Aston × Circleen Madisonissa tämä on ainoa tapa varata: varaus on voimassa vain WhatsApp-vahvistuksella.",
+    "s6_steps": [
+      "Valitse bileet ja klubi tästä oppaasta.",
+      "Kirjoita WhatsAppissa bileiden nimi, päivämäärä ja montako teitä on.",
+      "Saat vahvistuksen, jossa on hinnat ja maksulinkki.",
+      "Näytä vahvistus ovella henkilöllisyystodistuksen kanssa."
+    ],
+    "s6_p2": "Keskustan urbanklubit, kuten The Club, REPVBLIC ja MIB, ovat lähellä metroa, mutta metro sulkeutuu ennen kuin bileet loppuvat. Madison on Villapizzonessa, luoteessa, noin 1,2 km:n päässä M1 Lampugnanosta ja 1 km:n päässä Milano Certosan asemalta: klo 05:00 kotimatkaa varten taksi kannattaa tilata ennen klubilta lähtöä, tai sopia kyydistä jonkun ajavan kanssa.",
+    "faq": [
+      [
+        "Mikä on Milanon paras ilta urbanille?",
+        "Torstai: ATLANTA The Clubissa, Shakara Play Clubissa, BURAKA x MOVIDA REPVBLICissa, JUSTICE x Fastlife MIBissä, Tr3ndy Society Pinetassa ja Just Men bileet. Sunnuntai on toinen urbanyö."
+      ],
+      [
+        "Mitkä urbanbileet Milanossa on 26. joulukuuta?",
+        "Aston × Circle Madisonissa, osoitteessa Via Giovanni da Udine 28, klo 00:00-05:00 lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä, soittamassa Willy El Coyote ja Racca."
+      ],
+      [
+        "Paljonko urbanbileet Milanossa maksavat?",
+        "Monissa bileissä tytöt pääsevät sisään ilmaiseksi ja pojat maksavat noin 15 € yhden drinkin kanssa. Pöydät alkavat noin 200-300 eurosta. Aston × Circlessä Madisonissa pöydät maksavat 250 eurosta 10 000 euroon."
+      ],
+      [
+        "Pääseekö lenkkareissa sisään?",
+        "Urbanbileisiin pääsee, jos ne ovat puhtaat ja tyyli on huoliteltu. Salitreenivaatteet ja lippikset ovat ovella usein ongelma."
+      ],
+      [
+        "Miten urbanbileisiin varataan pöytä?",
+        "WhatsAppissa +39 351 912 7047: kerrot bileet ja henkilömäärän, lähetämme hinnat ja vahvistuksen. Hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%)."
+      ],
+      [
+        "Miten Madisonista pääsee kotiin viideltä?",
+        "Metro on kiinni: taksi kannattaa tilata etukäteen. Madison on noin 1,2 km:n päässä M1 Lampugnanosta ja 1 km:n päässä Milano Certosan asemalta."
+      ]
+    ],
+    "s3_p3": "Joulun ja uudenvuoden välissä urbankalenteri tiivistyy. Joulukuun 26. päivä, Santo Stefano, on pyhäpäivä koko Italiassa, ja Aston × Circle Madisonissa osuu juuri sille yölle, kun kaupunki haluaa kahden päivän sukulounaiden jälkeen lähteä ulos. Uudenvuodenaatoksi reggaetonilla ja hiphopilla on omat juhlansa, illallisen kanssa tai pelkkä klubi: löydät ne latin-, reggaeton- ja hiphop-uudenvuoden sivulta, ajantasaisine hintoineen ja saatavuuksineen. Jos haluat molemmat yöt, varaa 26. ja 31. päivä yhdessä: yhdellä WhatsApp-viestillä pidämme sinulle paikan kumpanakin yönä.",
+    "s3_p3_cta": "Latin-, reggaeton- ja hiphop-uusivuosi Milanossa"
+  }
+}

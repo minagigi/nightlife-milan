@@ -723,6 +723,14 @@ const GUIDE_META: Record<
     badgeEn: 'Client-Wellbeing First · Never Pushes Partners · Honest Fit',
     badgeIt: 'Benessere Cliente al 1° Posto · Scelta Imparziale Super Partes',
   },
+  'g-203': {
+    categoryEn: 'Urban Nights in Milan · Reggaeton, Trap & Hip-Hop',
+    categoryIt: 'Serate urban a Milano · Reggaeton, trap e hip hop',
+    readTimeEn: '11 min read',
+    readTimeIt: '11 min di lettura',
+    badgeEn: 'Thursday & Sunday urban nights · Aston × Circle at Madison 26 Dec',
+    badgeIt: 'Giovedì e domenica urban · Aston × Circle al Madison il 26/12',
+  },
   'g-202': {
     categoryEn: '30s & Thirty-Somethings NYE Milan 2027 · Just Me & Philipp’s',
     categoryIt: 'Capodanno per 30enni a Milano 2027 · Just Me & Philipp’s',
@@ -876,6 +884,7 @@ export default async function GuidesPage({
   const guideUi = getGuideUiLabels35(loc);
 
   const orderedIds = [
+    'g-203',
     'g-200',
     'g-201',
     'g-194',

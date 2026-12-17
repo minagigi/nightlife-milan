@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle f'Madison Milano: lejla urban u reggaeton, is-Sibt 26 ta' Diċembru",
+    "shortDescription": "Il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru, minn 00:00 sa 05:00, Madison f'Via Giovanni da Udine 28 jerġa' jiftaħ b'Aston × Circle: reggaeton, dembow u urban ma' Willy El Coyote u Racca, b'Tonino Glory bħala organizzatur speċjali. In-nisa jidħlu b'xejn b'xarba, l-irġiel €15 b'xarba, imwejjed minn €250 sa €10,000. Tibbukkja u tikkonferma biss fuq WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle hija l-lejla urban u reggaeton ta' Madison Milano (Via Giovanni da Udine 28) il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru 2026, minn 00:00 sa 05:00. Fuq id-decks Willy El Coyote u Racca, b'Tonino Glory bħala organizzatur speċjali. Dħul għan-nisa b'xejn b'xarba waħda, għall-irġiel €15 b'xarba waħda. Imwejjed: Pista €250 (5 persuni), Privé €600 (6), Super Privé €900 (6), Elite €3,000 (10), Tony Montana €10,000 (15). Kull booking ikun validu biss wara l-konferma fuq WhatsApp +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Il-lejl ta' wara l-Milied, Madison jibdel wiċċu",
+    "intro_p1": "Madison f'Via Giovanni da Udine 28 hija sala taż-żfin storika fil-majjistral ta' Milan, b'żewġ swali kbar, gallarija b'kanċell tal-ħadid maħdum u l-funtana mixgħula tagħha. Il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru jieħdu f'idejh Aston, il-format latin u urban, flimkien mal-komunità ta' Circle. Żfin minn 00:00 sa 05:00: reggaeton, dembow, trap u urban, mill-ewwel kanzunetta sal-aħħar waħda.",
+    "intro_p2": "Għal lejl wieħed Madison isir club ta' Vice City, qisu ħiereġ minn GTA VI: neon roża u turkważ, siġar tal-palm, mirja u deheb, il-funtana mibnija mill-ġdid fl-istil ta' Tony Montana u mwejjed għall-fliexken madwar il-pista kollha. L-organizzatur speċjali tal-lejla huwa l-influencer Tonino Glory.",
+    "h2_lineup": "Min idoqq u min jorganizza",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaeton u dembow li jimlew il-pista.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop u trap Taljan.",
+    "lineup_tonino": "Tonino Glory, organizzatur speċjali: iġib il-komunità tiegħu u l-mistednin tas-Super Privé.",
+    "lineup_note": "Fis-Super Privé jaslu artisti u mistednin mix-xena trap, influencers, żeffiena u go-go girls. L-ismijiet inħabbruhom hekk kif jiġu kkonfermati.",
+    "h2_prices": "Il-prezzijiet tal-lejla",
+    "th_formula": "Għażla",
+    "th_people": "Persuni",
+    "th_price": "Prezz",
+    "row_donna": "Dħul għan-nisa, b'xarba waħda",
+    "row_uomo": "Dħul għall-irġiel, b'xarba waħda",
+    "row_pista": "Mejda Pista",
+    "row_prive": "Mejda Privé",
+    "row_superprive": "Mejda Super Privé, mal-mistednin tal-lejla",
+    "row_elite": "Mejda Elite",
+    "row_tony": "Mejda Tony Montana, hemm waħda biss",
+    "people_one": "Persuna 1",
+    "people_n": "{n} persuni",
+    "free": "B'xejn",
+    "prices_note": "Dawn huma l-prezzijiet uffiċjali tal-lejla. Jekk tibbukkja mal-concierge tagħna fuq WhatsApp, jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%). Mejda tgħodd għall-persuni kollha indikati, u l-fliexken tagħżilhom mil-lista tal-club.",
+    "h2_whatsapp": "Kif tibbukkja: il-konferma tasal biss fuq WhatsApp",
+    "wa_p": "Għal din il-lejla m'hemmx xiri awtomatiku fuq is-sit: kull dħul u kull mejda jsiru validi biss meta jikkonfermahom il-concierge tagħna fuq WhatsApp. Hekk inkunu nafu kemm intom, f'liema isem għandna ndaħħlukom fil-lista u fejn għandna npoġġukom.",
+    "wa_steps": [
+      "Ikteb fuq WhatsApp lil +39 351 912 7047: “Aston × Circle f'Madison, 26 ta' Diċembru”.",
+      "Għidilna ismek, kemm intom bniet u kemm subien, u jekk tridu mejda, liema waħda.",
+      "Tirċievi l-konferma bis-sommarju u l-link biex tħallas b'mod sigur.",
+      "Fil-lejl uri l-konferma fil-bieb ta' Madison flimkien ma' dokument tal-identità validu."
+    ],
+    "wa_cta": "Ikkonferma fuq WhatsApp",
+    "wa_warning": "Mingħajr il-konferma fuq WhatsApp il-booking mhux validu.",
+    "h2_bottles": "Il-lista tal-fliexken ta' Madison għal-lejla",
+    "bottles_p": "Prezzijiet għal kull flixkun, biex tagħżel għall-mejda:",
+    "bottles_groups": {
+      "champagne": "Champagne",
+      "tequila": "Tequila",
+      "vodka": "Vodka",
+      "gin": "Gin",
+      "rum_whisky": "Rum u whisky"
+    },
+    "h2_night": "X'jiġri matul il-lejl",
+    "night_bullets": [
+      "Żewġ swali miftuħa, b'reggaeton, dembow u urban sa 05:00.",
+      "Show b'żeffiena u hostesses fuq il-podiums u fuq il-palk.",
+      "Photo booth fl-istil ta' GTA VI u Scarface għar-ritratt à la Tony Montana, għall-bniet u għas-subien.",
+      "Super Privé madwar il-funtana ta' Madison, miksija bid-deheb, mal-mistednin tal-lejla.",
+      "Imwejjed bil-fliexken u sparklers madwar il-pista kollha."
+    ],
+    "h2_info": "X'għandek tkun taf qabel toħroġ",
+    "info_bullets": [
+      "Għall-adulti biss, b'dokument tal-identità.",
+      "Dress code: dress to impress, dehra kurata u moda.",
+      "Ma tidħolx b'kappelli tal-baseball u bum bags.",
+      "Indirizz: Madison Milano, Via Giovanni da Udine 28, 20156 Milan (Villapizzone, żona ta' viale Certosa).",
+      "Wara x-xiri ma jsirux rifużjonijiet. Jekk il-lejla titħassar, ir-rifużjoni hija garantita."
+    ],
+    "h2_gallery": "Kif se jkun Madison il-lejl tas-26",
+    "gallery_note": "L-istampi juru t-tiżjin tal-lejla.",
+    "img_alt": [
+      "Il-poster uffiċjali ta' Aston × Circle f'Madison Milano, is-Sibt 26 ta' Diċembru minn 00:00, guest DJ Willy El Coyote u Racca",
+      "Il-privé ta' Madison madwar il-funtana miksija bid-deheb, b'imwejjed, champagne u sparklers mixgħula",
+      "Żeffiena fuq il-palk ta' Madison quddiem il-logo ta' Aston fuq il-ledwall, bil-pista tiffilmjahom bit-telefon",
+      "Photo booth fl-istil ta' GTA VI u Scarface f'Madison, subien u bniet jippożaw quddiem il-ledwall bis-siġar tal-palm",
+      "DJ fuq id-decks f'Madison bil-logo kbir ta' Aston u l-pista mimlija nies b'idejhom fl-arja"
+    ],
+    "h2_venue": "Il-post: Madison Milano",
+    "venue_p": "Żewġ swali, il-gallarija fuq il-pista ewlenija, il-privé bil-kolonni ħomor u l-funtana b'diversi sulari: fil-paġna ta' Madison issib kif inhu l-post u kif tasal hemm.",
+    "venue_cta": "Il-paġna ta' Madison Milano",
+    "guide_cta_reggaeton": "Gwida għal-lejliet reggaeton f'Milan",
+    "guide_cta_urban": "Gwida għal-lejliet urban f'Milan",
+    "faq": [
+      [
+        "X'ħin tibda u tispiċċa Aston × Circle f'Madison?",
+        "Tidħol minn 00:00 il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru 2026 u tiżfen sa 05:00."
+      ],
+      [
+        "Kemm jiswa d-dħul?",
+        "Għan-nisa d-dħul huwa b'xejn b'xarba waħda, għall-irġiel jiswa €15 b'xarba waħda. Xorta jrid jiġi kkonfermat fuq WhatsApp +39 351 912 7047."
+      ],
+      [
+        "Kemm jiswew l-imwejjed u kemm persuni joqogħdu fihom?",
+        "Pista €250 għal 5 persuni, Privé €600 għal 6, Super Privé €900 għal 6, Elite €3,000 għal 10, Tony Montana €10,000 għal 15. Mal-prezz jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%)."
+      ],
+      [
+        "Nista' nibbukkja direttament fuq is-sit?",
+        "Le. Għal din il-lejla l-booking ikun validu biss wara l-konferma tal-concierge tagħna fuq WhatsApp +39 351 912 7047."
+      ],
+      [
+        "Min idoqq?",
+        "Fuq id-decks hemm Willy El Coyote, guest DJ, u Racca. L-organizzatur speċjali huwa Tonino Glory. Mużika reggaeton, dembow, trap u urban."
+      ],
+      [
+        "Hemm dress code?",
+        "Iva: dress to impress, dehra kurata u moda. Ma tidħolx b'kappelli tal-baseball u bum bags, u trid dokument għax jidħlu biss l-adulti."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano hija sala taż-żfin kbira f'Via Giovanni da Udine 28, f'Villapizzone, fil-majjistral tal-belt. Għandha żewġ swali b'palk, pista tleqq taħt it-trusses tad-dwal u l-boċċa tal-mirja, gallarija b'kanċell tal-ħadid maħdum u pultruni ħomor, privé bil-kolonni ħomor u funtana mixgħula b'diversi sulari. Mis-26 ta' Diċembru 2026 tiftaħ ukoll għal-lejliet urban u reggaeton ta' Aston × Circle.",
+    "dressCode": "Dress to impress: dehra kurata u moda. Xejn kappelli tal-baseball u bum bags.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: is-sala ewlenija bil-pista, it-trusses u l-boċċa tal-mirja",
+    "insiderTip": "Fil-05:00 il-metro jkun magħluq: ibbukkja t-taxi qabel ma toħroġ mill-club, jew organizza r-ritorn bil-karozza. L-M1 Lampugnano hija madwar 1.2 km 'il bogħod.",
+    "seoTitle": "Madison Milano: żewġ swali, privé, imwejjed, lejliet urban",
+    "seoDesc": "Madison Milano f'Via Giovanni da Udine 28: żewġ swali, gallarija, funtana u privé. Lejliet urban u reggaeton, imwejjed u bookings fuq WhatsApp.",
+    "h2": "Kif inhu Madison",
+    "lead": "Madison huwa wieħed minn dawk il-postijiet li f'Milan ħafna jafuhom mingħajr qatt ma daħlu: binja twila u baxxa f'Via Giovanni da Udine, bil-faċċata mgħottija b'purtiera tad-dwal u tinda blu fuq id-daħla. Għal snin kien il-post tal-lejliet taż-żfin bl-orkestra u tad-DJ sets kummerċjali. Ġewwa huwa ħafna akbar milli jidher minn barra.",
+    "h3_rooms": "Iż-żewġ swali",
+    "rooms_p1": "Is-sala ewlenija għandha pista wiesgħa li tleqq, kolonni tad-deheb, trusses bid-dwal u l-boċċa tal-mirja fin-nofs. Fit-tarf hemm il-palk. Fuq naħa waħda tgħaddi gallarija b'kanċell tal-ħadid maħdum u pultruni ħomor: minn hemm tara l-pista kollha minn fuq, u huwa l-aħjar post għal min irid joqgħod bilqiegħda mingħajr ma jitlef xejn.",
+    "rooms_p2": "It-tieni sala hija iżgħar u aktar intima, b'palk ieħor, it-trusses u t-torrijiet tad-dwal tagħha, u bar mixgħul b'LED roża. Meta ż-żewġ swali jaħdmu flimkien, tgħaddi minn mużika għal oħra f'ftit passi mingħajr ma toħroġ mill-club.",
+    "h3_fountain": "Il-funtana",
+    "fountain_p": "Il-biċċa li kulħadd jieħu ritratt tagħha hija l-funtana: torri trasparenti b'diversi sulari, mixgħul minn isfel, f'nofs it-tapit aħmar. Fil-lejl ta' Aston × Circle issir il-qalb tas-Super Privé, miksija bid-deheb fl-istil ta' Tony Montana.",
+    "h3_prive": "Il-privé u l-imwejjed",
+    "prive_p": "Il-privé għandu ringieli ta' sufan baxxi u mwejjed żgħar bojod bejn il-kolonni ħomor, u żona b'kanċell u mwejjed għoljin. Hemm ukoll podium b'kanċell għall-show. Fil-lejliet bl-imwejjed, il-fliexken jaslu fuq il-mejda u l-postijiet jiġu assenjati skont il-booking.",
+    "h3_style": "L-istil",
+    "style_p": "Tapit aħmar bid-disinji, bellus, deheb u dwal ikkuluriti: Madison għandu l-istil tas-swali taż-żfin il-kbar Taljani. Għal-lejliet urban il-club jilbes neon, siġar tal-palm u ledwall, imma l-pista, il-gallarija u l-funtana jibqgħu dawk veri.",
+    "h3_hours": "Ħinijiet",
+    "hours_p": "Il-ħinijiet jinbidlu skont il-programm: il-paġni pubbliċi tal-club normalment juru s-Sibt minn 21:30 sa 04:00. Għal Aston × Circle tidħol minn 00:00 sa 05:00. Għal-lejliet l-oħra staqsi lill-concierge fuq WhatsApp qabel toħroġ.",
+    "h3_arrive": "Kif tasal",
+    "arrive_bullets": [
+      "Indirizz: Via Giovanni da Udine 28, 20156 Milan, distrett ta' Villapizzone (Municipio 8).",
+      "Metro: M1 Lampugnano, madwar 1.2 km, kwart ta' siegħa bil-mixi.",
+      "Ferrovija: stazzjon Milano Certosa, madwar 1 km.",
+      "Bil-karozza: tasal minn viale Certosa, madwar 750 metru.",
+      "Fir-ritorn: fil-05:00 il-metro jkun magħluq, aħjar tibbukkja t-taxi minn qabel."
+    ],
+    "h3_event": "L-avveniment li jmiss: Aston × Circle, is-Sibt 26 ta' Diċembru",
+    "event_p": "Il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru Madison jerġa' jiftaħ b'Aston × Circle: reggaeton, dembow u urban minn 00:00 sa 05:00 ma' Willy El Coyote u Racca, b'Tonino Glory bħala organizzatur speċjali. In-nisa b'xejn b'xarba waħda, l-irġiel €15 b'xarba waħda, imwejjed minn €250 sa €10,000. Tikkonferma biss fuq WhatsApp.",
+    "event_cta": "Prezzijiet u booking għal-lejla",
+    "h3_gallery": "Is-swali ta' Madison",
+    "gallery_alts": [
+      "Il-faċċata ta' Madison Milano bil-lejl, bil-purtiera tad-dwal u t-tinda blu fuq id-daħla",
+      "Il-foyer ta' Madison bis-sinjal mixgħul u l-kolonni żgħar mixgħula",
+      "Is-sala ewlenija ta' Madison bil-pista li tleqq, it-trusses u l-boċċa tal-mirja",
+      "Il-gallarija ta' Madison bil-kanċell tal-ħadid maħdum u l-pultruni ħomor fuq il-pista",
+      "It-tieni sala ta' Madison bil-palk, it-trusses u l-bar b'LED roża",
+      "Il-privé ta' Madison bis-sufan u l-imwejjed żgħar bojod bejn il-kolonni ħomor"
+    ],
+    "faq": [
+      [
+        "Fejn jinsab Madison Milano?",
+        "F'Via Giovanni da Udine 28, 20156 Milan, fid-distrett ta' Villapizzone, qrib viale Certosa. L-eqreb stazzjon tal-metro huwa M1 Lampugnano, madwar 1.2 km 'il bogħod."
+      ],
+      [
+        "Kemm għandu swali Madison?",
+        "Tnejn: is-sala ewlenija bil-pista, il-palk u l-gallarija, u t-tieni sala b'palk ieħor u l-bar bl-LED."
+      ],
+      [
+        "X'mużika tiżfen f'Madison?",
+        "Jiddependi mil-lejla. Mis-26 ta' Diċembru 2026, ma' Aston × Circle jaslu r-reggaeton, id-dembow, it-trap u l-urban."
+      ],
+      [
+        "Kif nibbukkja mejda f'Madison?",
+        "Billi tikteb lill-concierge tagħna fuq WhatsApp +39 351 912 7047: ngħidulek liema mwejjed huma liberi, il-prezzijiet, u nibagħtulek il-konferma."
+      ],
+      [
+        "Hemm dress code?",
+        "Dress to impress: dehra kurata u moda. Għal Aston × Circle ma tidħolx b'kappelli tal-baseball u bum bags."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Il-proposta tagħna għas-26 ta' Diċembru: Aston × Circle f'Madison",
+    "p": "Għal-lejl ta' wara l-Milied nipproponu Aston × Circle f'Madison Milano, f'Via Giovanni da Udine 28: is-Sibt 26 ta' Diċembru minn 00:00 sa 05:00, reggaeton, dembow u perreo ma' Willy El Coyote u Racca, b'Tonino Glory bħala organizzatur speċjali. Il-bniet jidħlu b'xejn b'xarba waħda, is-subien iħallsu €15 b'xarba waħda. L-imwejjed imorru mill-Pista ta' €250 għal 5 persuni sat-Tony Montana ta' €10,000 għal 15. Tibbukkja u tikkonferma biss fuq WhatsApp +39 351 912 7047.",
+    "cta_event": "Aston × Circle f'Madison, 26 ta' Diċembru",
+    "cta_venue": "Il-paġna ta' Madison Milano",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "Is-Sibt 26 ta' Diċembru, 00:00-05:00",
+    "row_prices": "Nisa b'xejn · Irġiel 15 EUR · Imwejjed 250-10,000 EUR",
+    "faq_q": "Liema lejla reggaeton m'għandekx titlef fis-26 ta' Diċembru f'Milan?",
+    "faq_a": "Aston × Circle f'Madison Milano, f'Via Giovanni da Udine 28, il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru minn 00:00 sa 05:00, ma' Willy El Coyote u Racca. In-nisa b'xejn b'xarba waħda, l-irġiel €15 b'xarba waħda, imwejjed minn €250. Tikkonferma fuq WhatsApp +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Lejliet urban f'Milan: reggaeton, trap u hip hop",
+    "disp": "Urban f'Milan",
+    "exc": "Fejn tiżfen urban f'Milan: il-lejliet veri jum b'jum, il-clubs, l-imwejjed u l-proposta tas-26 ta' Diċembru, Aston × Circle f'Madison.",
+    "days": {
+      "monday": "It-Tnejn",
+      "tuesday": "It-Tlieta",
+      "wednesday": "L-Erbgħa",
+      "thursday": "Il-Ħamis",
+      "friday": "Il-Ġimgħa",
+      "saturday": "Is-Sibt",
+      "sunday": "Il-Ħadd"
+    },
+    "h2_s1": "Xi tfisser urban f'Milan",
+    "s1_h3_intro": "Ġeneru wieħed, ħafna lejliet differenti",
+    "s1_p1": "F'Milan il-kelma “urban” tiġbor dak li ż-żgħażagħ ta' għoxrin sena jisimgħu tassew: reggaeton u dembow, trap Taljan, hip hop Amerikan, R&B u afrobeats. Mhux club wieħed u mhux lejla waħda. Huwa ċirku ta' ismijiet li jinbidlu minn ġimgħa għal oħra, b'pubbliku bejn 18 u 30 sena li jiċċaqlaq minn club għal ieħor skont il-jum, id-DJ u min hemm fil-privé.",
+    "s1_p2": "Min jiġi minn barra ħafna drabi jfittex is-Sibt u jsib lejliet kummerċjali. Il-lejl urban veru f'Milan huwa l-aktar il-Ħamis u l-Ħadd. Is-Sibt jibqgħu l-ftuħ il-kbar, il-lejliet speċjali u l-avvenimenti bil-mistednin. F'din il-gwida ssib il-lejliet li jeżistu tassew, club b'club, u kif tibbukkja mingħajr kju.",
+    "s1_h3_proposal": "Il-proposta tas-26 ta' Diċembru: Aston × Circle f'Madison",
+    "s1_proposal_p": "Il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru Madison f'Via Giovanni da Udine 28 jerġa' jiftaħ b'Aston × Circle: minn 00:00 sa 05:00 reggaeton, dembow, trap u urban ma' Willy El Coyote, guest DJ, u Racca, bl-influencer Tonino Glory bħala organizzatur speċjali. Il-post jilbes ta' club ta' Vice City, qisu ħiereġ minn GTA VI, bl-imwejjed madwar il-pista kollha u s-Super Privé madwar il-funtana. Il-bniet b'xejn b'xarba waħda, is-subien €15 b'xarba waħda. Imwejjed: Pista €250 għal 5, Privé €600 għal 6, Super Privé €900 għal 6, Elite €3,000 għal 10, Tony Montana €10,000 għal 15. Il-booking ikun validu biss wara l-konferma fuq WhatsApp.",
+    "s1_proposal_cta": "Prezzijiet u booking għal Aston × Circle f'Madison",
+    "s1_venue_cta": "Kif inhu Madison",
+    "h2_s2": "Il-Ħamis huwa l-lejl urban ta' Milan",
+    "s2_p1": "Jekk trid tagħżel lejla waħda biss, agħżel il-Ħamis. Huwa l-jum meta kważi l-clubs urban kollha għandhom il-lejla fissa tagħhom, u n-nies joħorġu għall-mużika aktar milli biex jidhru. Tidħol wara nofsillejl, il-pista timtela għall-ħabta tas-siegħa u nofs, u min għandu mejda jasal ftit qabel biex jieħu postu.",
+    "s2_h3_table": "Il-lejliet urban tal-ġimgħa, club b'club",
+    "th_day": "Jum",
+    "th_night": "Lejla",
+    "th_venue": "Club",
+    "th_music": "Mużika",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, reggaeton, kummerċjali"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hip hop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hip hop, reggaeton, kummerċjali"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hip hop, kummerċjali"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hip hop, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA f'The Club ilha għaddejja mill-2005 u hija l-eqdem lejla internazzjonali taċ-ċirku: issibha f'Corso Garibaldi, żewġ passi 'l bogħod minn Moscova. Shakara f'Play Club hija l-aktar lejla latina tal-Ħamis. F'REPVBLIC, fi Piazza della Repubblica, il-Ħamis hemm BURAKA x MOVIDA, b'hip hop u reggaeton f'sala iżgħar u aktar kurata. F'MIB, qrib Piazza Affari, JUSTICE x Fastlife għandha dħul irħis qabel is-siegħa. Pineta u Just Me jagħlqu ċ-ċirku: l-ewwel wieħed bl-iżgħar pubbliku u t-tieni bl-aktar wieħed internazzjonali.",
+    "h2_s3": "Il-Ħadd u l-lejliet speċjali",
+    "s3_p1": "Il-Ħadd huwa l-lejl urban l-ieħor. SUPERBE f'The Club, DEMON TIME f'REPVBLIC, DemonTime f'Play Club u Uptown f'Just Me iżommu l-pista miftuħa għal min m'għandux lezzjoni kmieni t-Tnejn jew jaħdem fil-weekend. Huwa l-lejl bl-inqas turisti u l-aktar regulars: aħjar tasal b'ismek diġà fil-lista.",
+    "s3_p2": "Imbagħad hemm il-lejliet li ma jerġgħux kull ġimgħa: ftuħ, festivals u lejliet bil-mistednin. Fl-aħħar ta' Diċembru l-aktar waħda mistennija hija Aston × Circle f'Madison, li tiftaħ għal-lejliet urban post storiku b'żewġ swali u privé kbir. F'dawn il-lejliet l-aqwa mwejjed imorru l-ewwel: aħjar tibbukkja ftit jiem qabel.",
+    "s3_h3_bullets": "Kif tagħżel il-lejla t-tajba",
+    "s3_bullets": [
+      "Biex tiżfen reggaeton mill-bidu sal-aħħar: Shakara f'Play Club il-Ħamis jew Aston × Circle f'Madison fis-26 ta' Diċembru.",
+      "Għall-hip hop Amerikan u pubbliku internazzjonali: ATLANTA f'The Club il-Ħamis.",
+      "Għat-trap Taljan: Esplicito f'Play Club it-Tlieta, DEMON TIME f'REPVBLIC il-Ħadd.",
+      "Biex tonfoq ftit: JUSTICE x Fastlife f'MIB, jekk tidħol qabel is-siegħa.",
+      "Għal mejda ħdejn il-mistednin: il-lejliet speċjali, ibbukkjati ftit jiem qabel."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: x'jinżifen",
+    "s4_p1": "Ir-reggaeton f'Milan għandu żewġ uċuħ. Hemm dak tar-radju, li jindaqq ukoll fil-lejliet kummerċjali, u hemm il-perreo l-aktar iebes, bid-dembow Dominikan u kanzunetti li fl-Italja ma jidħlux fil-charts. Fil-lejliet urban veri t-tieni wiċċ jieħu f'idejh għall-ħabta tas-sagħtejn, meta l-pista tkun mimlija u d-DJs ma jibqgħux jaħsbu f'min għadu kif daħal.",
+    "s4_p2": "It-trap Taljan għandu l-pubbliku tiegħu, iżgħar, li jaf il-lirika bl-amment u jistenna l-kanzunetti tal-artisti ta' Milan. Il-hip hop Amerikan u l-R&B jibqgħu l-bażi tal-lejliet l-aktar internazzjonali. L-afrobeats qed jidħol dejjem aktar fis-sets, speċjalment il-Ħadd. DJ urban tajjeb f'Milan iħallat dan kollu f'lejl wieħed, u d-differenza bejn lejla u oħra tagħmilha l-proporzjon bejn dawn il-ġeneri.",
+    "s4_h3_bullets": "Il-kliem li tisma' fuq il-pista",
+    "s4_bullets": [
+      "Perreo: iż-żfin tar-reggaeton, u b'estensjoni l-lejliet fejn jiżfnu dak biss.",
+      "Dembow: ir-ritmu Dominikan, aktar mgħaġġel u aktar niexef mir-reggaeton klassiku.",
+      "Sbocciare: tiftaħ il-fliexken fuq il-mejda, bis-sparklers.",
+      "Super Privé: iż-żona tal-imwejjed l-eqreb lejn il-mistednin tal-lejla.",
+      "Guest DJ: id-DJ mistieden tal-lejla, li jdoqq wara r-residents."
+    ],
+    "h2_s5": "Imwejjed, bieb u dress code",
+    "s5_p1": "Fil-lejliet urban il-mejda hija l-aktar mod żgur biex tidħol bħala grupp. Il-prezz jinkludi l-fliexken u numru fiss ta' dħul: tagħżel skont kemm intom, mhux skont kemm trid tonfoq kull wieħed. Meta tibbukkja mal-concierge tagħna fuq WhatsApp jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%), u tirċievi konferma bil-miktub bis-sommarju.",
+    "s5_p2": "Fil-bieb iħarsu lejn il-grupp aktar milli lejn kull persuna. Grupp ta' subien biss mingħajr mejda huwa dak li jirriskja l-aktar, speċjalment is-Sibt u fil-lejliet speċjali. Il-bniet f'ħafna lejliet jidħlu b'xejn jew bi prezz imnaqqas, imma xorta jridu isimhom fil-lista. Id-dokument dejjem meħtieġ: jidħlu biss l-adulti.",
+    "s5_h3_bullets": "Qabel toħroġ",
+    "s5_bullets": [
+      "Dehra kurata: fil-lejliet urban jgħaddu sneakers nodfa u streetwear tal-marka, mhux il-ħwejjeġ tal-ġinnasju.",
+      "F'Madison għal Aston × Circle ma tidħolx b'kappelli tal-baseball u bum bags.",
+      "Asal sas-siegħa jekk int fil-lista: wara, il-lista tista' tingħalaq.",
+      "Żomm il-konferma tal-booking fuq it-telefon, bl-isem ta' min ibbukkja.",
+      "Għall-imwejjed l-isem irid ikun ta' min jasal l-ewwel."
+    ],
+    "h2_s6": "Kif tibbukkja u kif tmur lura d-dar",
+    "s6_p1": "L-aktar mod sempliċi huwa li tikteb lill-concierge tagħna fuq WhatsApp +39 351 912 7047. Għidilna l-lejla, kemm intom u jekk tridu mejda; aħna niċċekkjaw il-postijiet liberi u nibagħtulek il-konferma. Għal Aston × Circle f'Madison huwa l-uniku mod biex tibbukkja: il-booking ikun validu biss bil-konferma fuq WhatsApp.",
+    "s6_steps": [
+      "Agħżel il-lejla u l-club minn din il-gwida.",
+      "Ikteb fuq WhatsApp bl-isem tal-lejla, id-data u kemm intom.",
+      "Tirċievi l-konferma bil-prezzijiet u l-link biex tħallas.",
+      "Uri l-konferma fil-bieb flimkien ma' dokument."
+    ],
+    "s6_p2": "Il-clubs urban taċ-ċentru, bħal The Club, REPVBLIC u MIB, huma qrib il-metro, imma l-metro jagħlaq qabel ma jispiċċaw il-lejliet. Madison jinsab f'Villapizzone, fil-majjistral, madwar 1.2 km mill-M1 Lampugnano u 1 km mill-istazzjon Milano Certosa: għar-ritorn fil-05:00 aħjar tibbukkja t-taxi qabel ma toħroġ mill-club, jew torganizza ma' xi ħadd li jsuq.",
+    "faq": [
+      [
+        "Liema hija l-aħjar lejla għall-urban f'Milan?",
+        "Il-Ħamis: ATLANTA f'The Club, Shakara f'Play Club, BURAKA x MOVIDA f'REPVBLIC, JUSTICE x Fastlife f'MIB, Tr3ndy Society f'Pineta u l-lejla ta' Just Me. Il-Ħadd huwa t-tieni lejl urban."
+      ],
+      [
+        "Liema lejla urban hemm fis-26 ta' Diċembru f'Milan?",
+        "Aston × Circle f'Madison, f'Via Giovanni da Udine 28, minn 00:00 sa 05:00 il-lejl bejn is-Sibt 26 u l-Ħadd 27 ta' Diċembru, ma' Willy El Coyote u Racca."
+      ],
+      [
+        "Kemm tiswa lejla urban f'Milan?",
+        "F'ħafna lejliet il-bniet jidħlu b'xejn u s-subien iħallsu madwar €15 b'xarba waħda. L-imwejjed jibdew minn madwar €200-300. Għal Aston × Circle f'Madison l-imwejjed imorru minn €250 sa €10,000."
+      ],
+      [
+        "Nista' nidħol bl-isneakers?",
+        "Fil-lejliet urban iva, jekk ikunu nodfa u d-dehra kurata. Il-ħwejjeġ tal-ġinnasju u l-kappelli tal-baseball spiss ikunu problema fil-bieb."
+      ],
+      [
+        "Kif nibbukkja mejda f'lejla urban?",
+        "Fuq WhatsApp +39 351 912 7047: għidilna l-lejla u kemm persuni, nibagħtulek il-prezzijiet u l-konferma. Mal-prezz jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%)."
+      ],
+      [
+        "Kif immur lura d-dar minn Madison fil-5?",
+        "Il-metro jkun magħluq: aħjar tibbukkja t-taxi minn qabel. Madison jinsab madwar 1.2 km mill-M1 Lampugnano u 1 km mill-istazzjon Milano Certosa."
+      ]
+    ],
+    "s3_p3": "Bejn il-Milied u l-Ewwel tas-Sena l-kalendarju urban jissikka. Is-26 ta' Diċembru, Santu Stiefnu, hija festa fl-Italja kollha, u Aston × Circle f'Madison taħbat preċiż dak il-lejl, meta wara jumejn ta' ikliet mal-familja l-belt ikollha aptit toħroġ. Għall-31 ta' Diċembru r-reggaeton u l-hip hop għandhom il-festi tagħhom, b'ikla jew club biss: issibhom fil-paġna tal-Ewwel tas-Sena latin, reggaeton u hip hop, bi prezzijiet u disponibbiltà aġġornati. Jekk trid iż-żewġ iljieli, ibbukkja s-26 u l-31 flimkien: b'messaġġ wieħed fuq WhatsApp inżommulek post fit-tnejn.",
+    "s3_p3_cta": "L-Ewwel tas-Sena latin, reggaeton u hip hop f'Milan"
+  }
+}

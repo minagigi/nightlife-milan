@@ -64,9 +64,9 @@ function countWords35(text: string, locale: string): number {
   return text.split(/\s+/).filter(Boolean).length;
 }
 
-test('Catalog reaches 202 guides and g-194..g-202 + upgraded g-162 satisfy 35-locale parity, >=2000 words (g-200 >=2400), 6 H2, 18 H3, 6 FAQs, 4:5 Hero cards, zero Terme [R139], and zero bonifico/takedown tokens', () => {
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 202);
-  assert.equal(mockGuides.length, 202);
+test('Catalog reaches 203 guides and g-194..g-202 + upgraded g-162 satisfy 35-locale parity, >=2000 words (g-200 >=2400), 6 H2, 18 H3, 6 FAQs, 4:5 Hero cards, zero Terme [R139], and zero bonifico/takedown tokens', () => {
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 203);
+  assert.equal(mockGuides.length, 203);
 
   const byId = new Map(mockGuides.map((g) => [g.id, g]));
   for (const id of [...NEW_9_GUIDE_IDS, 'g-162'] as const) {
@@ -157,7 +157,7 @@ test('Catalog reaches 202 guides and g-194..g-202 + upgraded g-162 satisfy 35-lo
   }
 });
 
-test('Gate 16c (<p> >= 320 chars & >= 50 words): zero collisions involving g-194..g-202 or g-162 against all 202 guides across all 35 locales', () => {
+test('Gate 16c (<p> >= 320 chars & >= 50 words): zero collisions involving g-194..g-202 or g-162 against all 203 guides across all 35 locales', () => {
   const targetSet = new Set<string>([...NEW_9_GUIDE_IDS, 'g-162']);
   for (const loc of enabledLocaleCodes) {
     const ownerMap = new Map<string, string[]>();

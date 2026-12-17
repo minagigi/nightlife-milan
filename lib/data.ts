@@ -36,6 +36,8 @@ import { applyPrivateConciergeLuisGuide20261213 } from '@/lib/guidePrivateConcie
 import { applyVoyaCapodannoDietaryGuides20261213 } from '@/lib/guidesVoyaCapodannoDietary20261213';
 import { applyGscGuidesBatch20261216 } from '@/lib/guidesGscBatch20261216';
 import { applyCommercialBoostGuides20261217 } from '@/lib/guidesCommercialBoost20261217';
+import { applyUrbanGuide20261217 } from '@/lib/guidesUrbanMilano20261217';
+import { astonMadisonLocalizedField, ASTON_MADISON_IMAGES } from '@/lib/astonMadison/content';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
@@ -1700,6 +1702,26 @@ const RAW_MOCK_EVENTS: Event[] = [
     image: "/images/events/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp",
     isSpecial: true,
     isTrending: true
+  },
+  {
+    // Aston × Circle al Madison (Luigi 17/12/2026): prenotazione valida solo con conferma su WhatsApp.
+    id: "e-aston-madison-2026-12-26",
+    venueId: "v-madison",
+    genre: [MusicGenre.REGGAETON, MusicGenre.HIP_HOP],
+    dateISO: "2026-12-26T23:59:00+01:00",
+    endDateISO: "2026-12-27T05:00:00+01:00",
+    pricing: { entry: 15, currency: "EUR", tableMinSpend: 250 },
+    localizedContent: {
+      title: astonMadisonLocalizedField((c) => c.event.title) as { en: string; it: string },
+      shortDescription: astonMadisonLocalizedField((c) => c.event.shortDescription) as { en: string; it: string },
+      slug: {
+        en: "aston-circle-madison-urban-reggaeton-26-12-2026",
+        it: "aston-circle-madison-milano-urban-reggaeton-26-12-2026"
+      }
+    },
+    image: ASTON_MADISON_IMAGES.poster,
+    isSpecial: true,
+    isTrending: true
   }
 ];
 
@@ -2959,6 +2981,7 @@ applyGscGuidesBatch20261211Wave3Prov(mockGuides);
 applyPrivateConciergeLuisGuide20261213(mockGuides);
 applyGscGuidesBatch20261216(mockGuides);
 applyCommercialBoostGuides20261217(mockGuides);
+applyUrbanGuide20261217(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {

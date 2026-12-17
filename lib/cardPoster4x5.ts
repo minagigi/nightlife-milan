@@ -1,5 +1,6 @@
 // Auto-generated V4 4:5 (1080x1350) Couture Noir card poster map (zero cross-venue fallbacks).
 const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
+  "/images/events/aston-madison-2026/aston-circle-madison-milano-26-dicembre-locandina.webp": "/images/events/cards-4x5/aston-madison-2026/aston-circle-madison-milano-26-dicembre-locandina.webp",
   "/images/events/october-2026/252759-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252759-partner-xceed.webp",
   "/images/events/october-2026/252760-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252760-partner-xceed.webp",
   "/images/events/october-2026/252761-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252761-partner-xceed.webp",

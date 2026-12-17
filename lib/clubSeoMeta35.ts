@@ -384,6 +384,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-bischeri': 'I Bischeri Milano',
   'v-gate': 'Gate Milano',
   'v-pelledoca': 'Pelledoca Milano',
+  'v-madison': 'Madison Milano',
   'v-aria': 'Aria Club Milano',
   'v-hollywood': 'Hollywood Milano',
   'v-11clubroom': '11Clubroom',
@@ -544,6 +545,7 @@ const CONFIRMED_MIN_VIP_EUR: Readonly<Record<string, number>> = {
   'v-bischeri': 250,
   'v-gate': 250,
   'v-pelledoca': 200,
+  'v-madison': 250,
   'v-justme-garda': 300,
 };
 
@@ -1098,6 +1100,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Gate Milano (Isola): Techno & Reggaeton Nights, Tickets',
     it: 'Gate Milano: Techno, Reggaeton, Prevendite e Tavoli VIP',
   },
+  'v-madison': {
+    en: 'Madison Milano: Two Rooms, Privé, Tables & Urban Nights',
+    it: 'Madison Milano: due sale, privé, tavoli e serate urban',
+  },
   'v-pelledoca': {
     en: 'Pelledoca Milan: Singing Dinner, Music Restaurant & Club',
     it: 'Pelledoca Milano: Cena Cantata, Music Restaurant e Tavoli',
@@ -1147,6 +1153,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
  * The WhatsApp CTA is appended by withWhatsApp().
  */
 const CTR_DESCRIPTIONS_EN_IT: Readonly<Record<string, { en?: string; it?: string }>> = {
+  'v-madison': {
+    en: 'Via Giovanni da Udine 28: two rooms, a balcony over the dancefloor, a lit fountain and a privé. Aston × Circle on 26 Dec, tables from €250.',
+    it: 'Via Giovanni da Udine 28: due sale, balconata, fontana e privé. Aston × Circle il 26 dicembre, donne gratis, tavoli da 250 €.',
+  },
   'v-fabrique': {
     en: 'Via Gaudenzio Fantoli 9: a 3,000-capacity warehouse for concerts and electronic festivals. Upcoming nights and tables.',
     it: 'Via Gaudenzio Fantoli 9: capannone da 3.000 persone per concerti e festival elettronici. Serate in calendario e tavoli.',

@@ -14,6 +14,8 @@ import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261206_S3_UI_35 } from './i18n/pillarGuides20261206S3';
 import { GSC_BATCH_20261208_S1_POTENZIA_LEX } from './i18n/pillarGuides20261208S1Potenzia';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
+import { getAstonMadisonCopy } from './astonMadison/content';
+import { astonMadisonEventPath, madisonClubPath } from './astonMadison/paths';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
 
 function createLazyLocalizedString(getter: (locale: LocaleCode) => string): LocalizedString {
@@ -318,9 +320,14 @@ function renderReggaetonGuide(locale: LocaleCode): RenderedGuide {
   const clubGuide = guideUrl('g-118', locale);
   const calGuide = guideUrl('g-weekly-calendar', locale);
 
+  // Proposta del 26 dicembre 2026 (Luigi, 17/12): Aston × Circle al Madison, prima riga e primo blocco.
+  const am = getAstonMadisonCopy(locale).g119;
+  const astonHref = astonMadisonEventPath(locale);
+  const madisonHref = madisonClubPath(locale);
   const mainTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
+      ['Aston × Circle @ Madison Milano', am.row_district, am.row_music, `${am.row_weekly} · ${am.row_prices}`, '-', linkTag(astonHref, am.cta_event)],
       ['PERREO XL @ Gate Milano', 'Via Valtellina 21 (Isola / Farini)', 'Reggaeton, Dembow, Latin Tech', '20-30 EUR · VIP 300-500 EUR', '20-50 EUR · VIP 500-600 EUR', linkTag(gateNye, tl.statusConfirmed)],
       ['Pineta Milano · Noche de Perreo', 'Via Messina 38 (Cenisio M5)', 'Reggaeton, Urban, Singing Dinner', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaClub, tl.statusConfirmed)],
       ['The Club Milano', 'Corso Garibaldi 97 (Moscova M2)', 'Hip-Hop, Reggaeton, Urban Hits', tl.theClubRates, '50 EUR · VIP 500-1.800 EUR', linkTag(theClubUrl, tl.statusConfirmed)],
@@ -341,7 +348,10 @@ function renderReggaetonGuide(locale: LocaleCode): RenderedGuide {
   const winterNote = lx.winter_aria || cp.reggaetonNavigliSanSiro.gateAriaDetail;
   const repNote = lx.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail;
 
-  const s1 = `<h3>${escapeHtml( rp.boxTitle )}</h3>
+  const s1 = `<h3>${escapeHtml(am.h3)}</h3>
+<p>${escapeHtml(am.p)}</p>
+<p>${linkTag(astonHref, am.cta_event)} · ${linkTag(madisonHref, am.cta_venue)}.</p>
+<h3>${escapeHtml( rp.boxTitle )}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(rp.nyeFaqA)}</p>
 <p>${escapeHtml(cp.intro[0])} ${escapeHtml(cp.intro[1])}</p>
 <h3>${escapeHtml(cp.h3[0])}</h3>
@@ -407,8 +417,9 @@ ${buildPartner18MatrixHtml(locale)}
 <p>${linkTag(regHub, rp.clubCta)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const faqs = [
+    { question: sanitizeText(am.faq_q), answer: sanitizeText(am.faq_a) },
     { question: sanitizeText(rp.nyeFaqQ), answer: sanitizeText(rp.nyeFaqA) },
-    ...cp.faqs.slice(0, 5).map(([q, a]) => ({ question: sanitizeText(q), answer: sanitizeText(a) })),
+    ...cp.faqs.slice(0, 4).map(([q, a]) => ({ question: sanitizeText(q), answer: sanitizeText(a) })),
   ];
 
   const out: RenderedGuide = {

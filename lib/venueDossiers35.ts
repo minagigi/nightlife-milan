@@ -148,6 +148,8 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/seo-events/master/vitaprive-03.webp',
       '/images/seo-events/master/vitaprive-04.webp',
     ],
+    // Madison: le foto vere stanno nella sezione MadisonVenueSection (#madison-galleria), qui niente doppioni.
+    'v-madison': [],
     'v-hype-club-bergamo': [
       '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
       '/images/seo-events/master/hypeclub-01.webp',

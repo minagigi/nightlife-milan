@@ -221,6 +221,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-200': '/images/guides-editorial/philipps-plein-chandeliers.webp',
   'g-201': '/images/pillars/concierge-hero.webp',
   'g-202': '/images/pillars/intent-21plus-02.webp',
+  'g-203': '/images/guides-editorial/urban-milano-madison-consolle-dj.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -654,6 +655,12 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/pillars/concierge-03.webp',
     '/images/pillars/concierge-04.webp',
     '/images/pillars/concierge-05.webp',
+  ],
+  'g-203': [
+    '/images/guides-editorial/urban-milano-madison-tavolo-brindisi.webp',
+    '/images/guides-editorial/urban-milano-madison-prive-fontana.webp',
+    '/images/guides-editorial/urban-milano-madison-ballerine-ledwall.webp',
+    '/images/guides-editorial/urban-milano-madison-photo-booth.webp',
   ],
   'g-202': [
     '/images/guides-editorial/just-me-vip-table.webp',

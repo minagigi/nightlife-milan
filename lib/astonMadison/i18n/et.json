@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle Madison Milanos: urban ja reggaeton, laupäev, 26. detsember",
+    "shortDescription": "Laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl kl 00:00 kuni 05:00 avab Madison aadressil Via Giovanni da Udine 28 taas uksed koos Aston × Circle'iga: reggaeton, dembow ja urban, mängivad Willy El Coyote ja Racca, eriorganisaator Tonino Glory. Naised tasuta koos joogiga, mehed 15 € koos joogiga, lauad 250 € kuni 10 000 €. Broneering ja kinnitus ainult WhatsAppis +39 351 912 7047.",
+    "seoSummary": "Aston × Circle on Madison Milano (Via Giovanni da Udine 28) urban- ja reggaetonipidu laupäeva, 26. ja pühapäeva, 27. detsembri 2026 vahelisel ööl, kl 00:00 kuni 05:00. Puldis on Willy El Coyote ja Racca, eriorganisaator Tonino Glory. Naistele sissepääs tasuta koos ühe joogiga, meestele 15 € koos ühe joogiga; lauad Pista 250 € (5 inimest), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tony Montana 10 000 € (15). Iga broneering kehtib alles pärast kinnitust WhatsAppis +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Jõulujärgsel ööl vahetab Madison nahka",
+    "intro_p1": "Madison aadressil Via Giovanni da Udine 28 on legendaarne tantsukoht Milano loodeosas: kaks suurt saali, sepistatud rõdu ja valgustatud purskkaev. Laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl võtavad selle üle latin- ja urbanformaat Aston ning Circle'i kogukond. Tantsitakse kl 00:00 kuni 05:00: reggaeton, dembow, trap ja urban esimesest loost viimaseni.",
+    "intro_p2": "Üheks ööks muutub Madison Vice City klubiks, nagu otse GTA VI-st: roosa ja türkiissinine neoon, palmid, peeglid ja kuld, Tony Montana stiilis ümber tehtud purskkaev ja pudelilauad kogu tantsupõranda ümber. Õhtu eriorganisaator on influencer Tonino Glory.",
+    "h2_lineup": "Kes mängib ja kes korraldab",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaeton ja dembow täis tantsupõrandale.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hiphop ja Itaalia trap.",
+    "lineup_tonino": "Tonino Glory, eriorganisaator: toob kaasa oma kogukonna ja Super Privé külalised.",
+    "lineup_note": "Super Privésse tulevad trapiskeene artistid ja külalised, influencerid, tantsijad ja go-go-tüdrukud. Nimed teatame kohe, kui need on kinnitatud.",
+    "h2_prices": "Õhtu hinnad",
+    "th_formula": "Pakett",
+    "th_people": "Inimesi",
+    "th_price": "Hind",
+    "row_donna": "Naiste sissepääs, ühe joogiga",
+    "row_uomo": "Meeste sissepääs, ühe joogiga",
+    "row_pista": "Laud Pista",
+    "row_prive": "Laud Privé",
+    "row_superprive": "Laud Super Privé, õhtu külaliste juures",
+    "row_elite": "Laud Elite",
+    "row_tony": "Laud Tony Montana, neid on ainult üks",
+    "people_one": "1 inimene",
+    "people_n": "{n} inimest",
+    "free": "Tasuta",
+    "prices_note": "Need on õhtu hinnakirja hinnad. Kui broneerid meie concierge'i kaudu WhatsAppis, lisandub Concierge-teenus ja tehingutasud (20%). Laud kehtib kõigile märgitud inimestele ning pudelid valitakse klubi hinnakirjast.",
+    "h2_whatsapp": "Kuidas broneerida: kinnitus tuleb ainult WhatsAppis",
+    "wa_p": "Selleks õhtuks ei saa kodulehel automaatselt osta: iga pilet ja iga laud kehtib alles siis, kui meie concierge on selle WhatsAppis kinnitanud. Nii teame, mitu teid on, mis nimega teid nimekirja panna ja kuhu teid istuma panna.",
+    "wa_steps": [
+      "Kirjuta WhatsAppis numbrile +39 351 912 7047: „Aston × Circle Madisonis, 26. detsember“.",
+      "Lisa nimi, mitu tüdrukut ja mitu poissi teid on ning millist lauda soovite, kui soovite.",
+      "Saad kinnituse koos kokkuvõtte ja turvalise makselingiga.",
+      "Õhtul näitad kinnitust Madisoni uksel koos kehtiva isikut tõendava dokumendiga."
+    ],
+    "wa_cta": "Kinnita WhatsAppis",
+    "wa_warning": "Ilma WhatsAppi kinnituseta broneering ei kehti.",
+    "h2_bottles": "Madisoni pudelite hinnakiri sel õhtul",
+    "bottles_p": "Hinnad pudeli kohta, lauda vabal valikul:",
+    "bottles_groups": {
+      "champagne": "Šampanja",
+      "tequila": "Tequila",
+      "vodka": "Viin",
+      "gin": "Džinn",
+      "rum_whisky": "Rumm ja viski"
+    },
+    "h2_night": "Mis öö jooksul toimub",
+    "night_bullets": [
+      "Kaks avatud saali, reggaeton, dembow ja urban kuni 05:00.",
+      "Show tantsijate ja hostessidega kuubikutel ja laval.",
+      "GTA VI ja Scarface stiilis photo booth Tony Montana pildi jaoks, nii tüdrukutele kui poistele.",
+      "Super Privé Madisoni kuldseks tehtud purskkaevu ümber, koos õhtu külalistega.",
+      "Pudelite ja säraküünaldega lauad kogu tantsupõranda ümber."
+    ],
+    "h2_info": "Mida teada enne väljaminekut",
+    "info_bullets": [
+      "Ainult täisealistele, isikut tõendava dokumendiga.",
+      "Riietus: dress to impress, hoolitsetud ja moodne välimus.",
+      "Nokkmütsi ja vöökotiga sisse ei pääse.",
+      "Aadress: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosa lähedal).",
+      "Pärast ostu raha ei tagastata. Kui õhtu jääb ära, on raha tagastamine garanteeritud."
+    ],
+    "h2_gallery": "Milline on Madison 26. detsembri ööl",
+    "gallery_note": "Pildid näitavad õhtu kujundust.",
+    "img_alt": [
+      "Aston × Circle ametlik plakat, Madison Milano, laupäev, 26. detsember alates 00:00, guest DJ Willy El Coyote ja Racca",
+      "Madisoni privé kuldseks tehtud purskkaevu ümber, laudade, šampanja ja põlevate säraküünaldega",
+      "Tantsijad Madisoni laval Astoni logo ees LED-seinal, publik filmib neid telefoniga",
+      "GTA VI ja Scarface stiilis photo booth Madisonis, poisid ja tüdrukud poseerivad palmidega LED-seina ees",
+      "DJ puldis Madisonis hiiglasliku Astoni logo ees, täis tantsupõrand, käed üleval"
+    ],
+    "h2_venue": "Koht: Madison Milano",
+    "venue_p": "Kaks saali, rõdu peamise tantsupõranda kohal, punaste sammastega privé ja mitmekorruseline purskkaev: Madisoni lehelt leiad, milline koht on ja kuidas sinna jõuda.",
+    "venue_cta": "Madison Milano leht",
+    "guide_cta_reggaeton": "Milano reggaetonipidude teejuht",
+    "guide_cta_urban": "Milano urbanipidude teejuht",
+    "faq": [
+      [
+        "Millal Aston × Circle Madisonis algab ja lõpeb?",
+        "Sisse saab kl 00:00 laupäeva, 26. ja pühapäeva, 27. detsembri 2026 vahelisel ööl ja tantsitakse kuni 05:00."
+      ],
+      [
+        "Kui palju sissepääs maksab?",
+        "Naistele on sissepääs tasuta koos ühe joogiga, meestele 15 € koos ühe joogiga. Igal juhul tuleb see kinnitada WhatsAppis +39 351 912 7047."
+      ],
+      [
+        "Kui palju lauad maksavad ja mitmele inimesele?",
+        "Pista 250 € 5 inimesele, Privé 600 € 6-le, Super Privé 900 € 6-le, Elite 3 000 € 10-le, Tony Montana 10 000 € 15-le. Hinnale lisandub Concierge-teenus ja tehingutasud (20%)."
+      ],
+      [
+        "Kas saan broneerida otse kodulehel?",
+        "Ei. Sel õhtul kehtib broneering alles pärast meie concierge'i kinnitust WhatsAppis +39 351 912 7047."
+      ],
+      [
+        "Kes mängib?",
+        "Puldis on Willy El Coyote, guest DJ, ja Racca. Eriorganisaator on Tonino Glory. Muusika: reggaeton, dembow, trap ja urban."
+      ],
+      [
+        "Kas on riietumisnõue?",
+        "Jah: dress to impress, hoolitsetud ja moodne välimus. Nokkmütsi ja vöökotiga sisse ei pääse ning dokument on vajalik, sest sisse pääsevad ainult täisealised."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano on suur tantsuklubi aadressil Via Giovanni da Udine 28, Villapizzone linnaosas linna loodeosas. Seal on kaks lavaga saali, läikiv tantsupõrand valgustustrusside ja peeglikera all, punaste tugitoolidega sepistatud rõdu, punaste sammastega privé ja valgustatud mitmekorruseline purskkaev. Alates 26. detsembrist 2026 avab see uksed ka Aston × Circle'i urbani- ja reggaetoniöödele.",
+    "dressCode": "Dress to impress: hoolitsetud ja moodne välimus. Ei nokkmütse ega vöökotte.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: peasaal tantsupõranda, valgustustrusside ja peeglikeraga",
+    "insiderTip": "Kell 05:00 on metroo kinni: telli takso enne klubist lahkumist või korralda kojusõit autoga. M1 Lampugnano on umbes 1,2 km kaugusel.",
+    "seoTitle": "Madison Milano: kaks saali, privé, lauad ja urbanipeod",
+    "seoDesc": "Madison Milano, Via Giovanni da Udine 28: kaks saali, rõdu, purskkaev ja privé. Urbani- ja reggaetonipeod, lauad ja broneering WhatsAppis.",
+    "h2": "Milline on Madison",
+    "lead": "Madison on üks neist kohtadest, mida Milanos teavad paljud, kuigi pole kunagi sees käinud: pikk ja madal hall Via Giovanni da Udine'il, fassaadi katab tulede eesriie ja sissepääsu kohal on sinine varikatus. Aastaid oli see orkestriga tantsuõhtute ja kommertslike DJ-setide koht. Seest on see palju suurem, kui väljast paistab.",
+    "h3_rooms": "Kaks saali",
+    "rooms_p1": "Peasaalis on lai läikiv tantsupõrand, kuldsed sambad, valgustustrussid ja keskel peeglikera. Tagaseinas on lava. Ühel küljel kulgeb sepistatud piirdega ja punaste tugitoolidega rõdu: sealt näeb kogu tantsupõrandat ülevalt ja see on parim koht neile, kes tahavad istuda, ilma et midagi kahe silma vahele jääks.",
+    "rooms_p2": "Teine saal on hubasem, oma lava, trusside ja valgustornide ning roosade LED-tuledega valgustatud baarileti. Kui saalid töötavad korraga, liigud ühelt muusikalt teisele mõne sammuga, klubist välja minemata.",
+    "h3_fountain": "Purskkaev",
+    "fountain_p": "Asi, mida kõik pildistavad, on purskkaev: läbipaistev mitmekorruseline torn, altpoolt valgustatud, keset punast vaipa. Aston × Circle'i ööl saab sellest Super Privé süda, Tony Montana stiilis kuldseks tehtud.",
+    "h3_prive": "Privé ja lauad",
+    "prive_p": "Privés on punaste sammaste vahel read madalaid diivaneid ja valgeid laudu, lisaks piirdega ala kõrgete laudadega. Showde jaoks on ka piirdega kuubik. Laudadega õhtutel tuuakse pudelid lauda ja kohad jagatakse broneeringu järgi.",
+    "h3_style": "Stiil",
+    "style_p": "Mustriline punane vaip, samet, kuld ja värvilised tuled: Madisonil on suurte Itaalia tantsusaalide stiil. Urbaniöödeks riietub klubi neooni, palmidesse ja LED-seintesse, aga tantsupõrand, rõdu ja purskkaev jäävad ehtsaks.",
+    "h3_hours": "Lahtiolekuajad",
+    "hours_p": "Lahtiolekuajad sõltuvad programmist: klubi avalikud profiilid märgivad tavaliselt laupäeva kl 21:30 kuni 04:00. Aston × Circle'ile pääseb kl 00:00 kuni 05:00. Teiste õhtute kohta küsi enne väljaminekut WhatsAppis meie concierge'ilt.",
+    "h3_arrive": "Kuidas kohale jõuda",
+    "arrive_bullets": [
+      "Aadress: Via Giovanni da Udine 28, 20156 Milano, Villapizzone linnaosa (Municipio 8).",
+      "Metroo: M1 Lampugnano, umbes 1,2 km, veerand tundi jalgsi.",
+      "Rong: Milano Certosa jaam, umbes 1 km.",
+      "Autoga: tullakse viale Certosa poolt, umbes 750 meetrit.",
+      "Tagasi: kell 05:00 on metroo kinni, takso tasub ette tellida."
+    ],
+    "h3_event": "Järgmine üritus: Aston × Circle, laupäev, 26. detsember",
+    "event_p": "Laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl avab Madison taas uksed koos Aston × Circle'iga: reggaeton, dembow ja urban kl 00:00 kuni 05:00, mängivad Willy El Coyote ja Racca, eriorganisaator Tonino Glory. Naised tasuta koos ühe joogiga, mehed 15 € koos ühe joogiga, lauad 250 € kuni 10 000 €. Kinnitus ainult WhatsAppis.",
+    "event_cta": "Õhtu hinnad ja broneerimine",
+    "h3_gallery": "Madisoni saalid",
+    "gallery_alts": [
+      "Madison Milano fassaad öösel, tulede eesriie ja sinine varikatus sissepääsu kohal",
+      "Madisoni fuajee helendava sildi ja valgustatud postidega",
+      "Madisoni peasaal läikiva tantsupõranda, valgustustrusside ja peeglikeraga",
+      "Madisoni rõdu sepistatud piirde ja punaste tugitoolidega tantsupõranda kohal",
+      "Madisoni teine saal lava, valgustustrusside ja roosade LED-tuledega baariletiga",
+      "Madisoni privé diivanite ja valgete laudadega punaste sammaste vahel"
+    ],
+    "faq": [
+      [
+        "Kus asub Madison Milano?",
+        "Aadressil Via Giovanni da Udine 28, 20156 Milano, Villapizzone linnaosas, viale Certosa lähedal. Lähim metroo on M1 Lampugnano, umbes 1,2 km kaugusel."
+      ],
+      [
+        "Mitu saali Madisonis on?",
+        "Kaks: peasaal tantsupõranda, lava ja rõduga ning teine saal teise lava ja LED-baariga."
+      ],
+      [
+        "Millise muusika järgi Madisonis tantsitakse?",
+        "Oleneb õhtust. Alates 26. detsembrist 2026 toob Aston × Circle reggaetoni, dembow, trapi ja urbani."
+      ],
+      [
+        "Kuidas Madisonis lauda broneerida?",
+        "Kirjuta meie concierge'ile WhatsAppis +39 351 912 7047: ütleme, millised lauad on vabad ja mis need maksavad, ning saadame kinnituse."
+      ],
+      [
+        "Kas on riietumisnõue?",
+        "Dress to impress: hoolitsetud ja moodne välimus. Aston × Circle'ile nokkmütsi ja vöökotiga sisse ei pääse."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Meie soovitus 26. detsembriks: Aston × Circle Madisonis",
+    "p": "Jõulujärgseks ööks soovitame Aston × Circle'it Madison Milanos, aadressil Via Giovanni da Udine 28: laupäeval, 26. detsembril kl 00:00 kuni 05:00, reggaeton, dembow ja perreo, mängivad Willy El Coyote ja Racca, eriorganisaator Tonino Glory. Tüdrukud pääsevad tasuta sisse koos ühe joogiga, poisid maksavad 15 € koos ühe joogiga; lauad algavad Pistast 250 € eest 5 inimesele ja ulatuvad Tony Montanani 10 000 € eest 15-le. Broneering ja kinnitus ainult WhatsAppis +39 351 912 7047.",
+    "cta_event": "Aston × Circle Madisonis, 26. detsember",
+    "cta_venue": "Madison Milano leht",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, dembow, urban",
+    "row_weekly": "Laupäev, 26. detsember, 00:00-05:00",
+    "row_prices": "Naised tasuta · Mehed 15 EUR · Lauad 250-10 000 EUR",
+    "faq_q": "Milline reggaetonipidu ei tohi Milanos 26. detsembril vahele jääda?",
+    "faq_a": "Aston × Circle Madison Milanos, aadressil Via Giovanni da Udine 28, laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl, kl 00:00 kuni 05:00, mängivad Willy El Coyote ja Racca. Naised tasuta koos ühe joogiga, mehed 15 € koos ühe joogiga, lauad alates 250 €. Kinnitus WhatsAppis +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Urbanipeod Milanos: reggaeton, trap ja hiphop",
+    "disp": "Urban Milanos",
+    "exc": "Kus Milanos urbanit tantsida: päris peod päevade kaupa, klubid, lauad ja meie soovitus 26. detsembriks, Aston × Circle Madisonis.",
+    "days": {
+      "monday": "Esmaspäev",
+      "tuesday": "Teisipäev",
+      "wednesday": "Kolmapäev",
+      "thursday": "Neljapäev",
+      "friday": "Reede",
+      "saturday": "Laupäev",
+      "sunday": "Pühapäev"
+    },
+    "h2_s1": "Mida tähendab urban Milanos",
+    "s1_h3_intro": "Üks žanr, palju eri öid",
+    "s1_p1": "Milanos on „urban“ sõna, mis koondab selle, mida kahekümnesed päriselt kuulavad: reggaeton ja dembow, Itaalia trap, Ameerika hiphop, R&B ja afrobeats. See pole üks klubi ega üks pidu. See on nimede ring, mis vahetub nädalast nädalasse, ja 18-30-aastane publik liigub klubist klubisse olenevalt päevast, DJ-st ja sellest, kes privés istub.",
+    "s1_p2": "Kes tuleb mujalt, otsib sageli laupäeva ja satub kommertspidudele. Päris urbaniöö on Milanos eelkõige neljapäeval ja pühapäeval. Laupäeviti on suured avamised, eriõhtud ja külalistega üritused. Sellest teejuhist leiad peod, mis päriselt olemas on, klubi kaupa, ja kuidas broneerida ilma järjekorras seismata.",
+    "s1_h3_proposal": "Meie soovitus 26. detsembriks: Aston × Circle Madisonis",
+    "s1_proposal_p": "Laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl avab Madison aadressil Via Giovanni da Udine 28 taas uksed koos Aston × Circle'iga: kl 00:00 kuni 05:00 reggaeton, dembow, trap ja urban, mängivad Willy El Coyote, guest DJ, ja Racca, eriorganisaator on influencer Tonino Glory. Klubi riietub Vice City klubiks, nagu otse GTA VI-st, lauad kogu tantsupõranda ümber ja Super Privé purskkaevu ümber. Tüdrukud tasuta koos ühe joogiga, poisid 15 € koos ühe joogiga. Lauad Pista 250 € 5-le, Privé 600 € 6-le, Super Privé 900 € 6-le, Elite 3 000 € 10-le, Tony Montana 10 000 € 15-le. Broneering kehtib alles pärast kinnitust WhatsAppis.",
+    "s1_proposal_cta": "Aston × Circle Madisonis: hinnad ja broneerimine",
+    "s1_venue_cta": "Milline on Madison",
+    "h2_s2": "Neljapäev on Milano urbaniöö",
+    "s2_p1": "Kui pead valima ainult ühe õhtu, vali neljapäev. See on päev, mil peaaegu kõigil urbaniklubidel on oma püsipidu ja publik käib väljas muusika pärast, mitte selleks, et end näidata. Sisse minnakse pärast keskööd, tantsupõrand täitub poole kahe paiku ja lauaga seltskonnad tulevad natuke varem, et koht ära võtta.",
+    "s2_h3_table": "Nädala urbanipeod klubi kaupa",
+    "th_day": "Päev",
+    "th_night": "Pidu",
+    "th_venue": "Klubi",
+    "th_music": "Muusika",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, reggaeton, kommerts"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hiphop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hiphop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hiphop, reggaeton, kommerts"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hiphop, kommerts"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hiphop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hiphop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hiphop, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA The Clubis käib alates 2005. aastast ja on selle ringi kõige pikaealisem rahvusvaheline pidu: leiad selle Corso Garibaldil, kiviviske kaugusel Moscovast. Shakara Play Clubis on neljapäeva kõige ladinlikum pidu. REPVBLICis, Piazza della Repubblical, on neljapäeviti BURAKA x MOVIDA, hiphopi ja reggaetoniga väiksemas ja viimistletumas saalis. MIBis, Piazza Affari lähedal, on JUSTICE x Fastlife'il enne kella üht odav sissepääs. Pineta ja Just Me sulgevad ringi: esimene noorima publikuga, teine kõige rahvusvahelisemaga.",
+    "h2_s3": "Pühapäev ja eriööd",
+    "s3_p1": "Pühapäev on teine urbaniöö. SUPERBE The Clubis, DEMON TIME REPVBLICis, DemonTime Play Clubis ja Uptown Just Me's hoiavad tantsupõrandat lahti neile, kellel esmaspäeval varajast loengut pole või kes töötavad nädalavahetusel. See on öö, kus on kõige vähem turiste ja kõige rohkem püsikülastajaid: tasub tulla, nimi juba nimekirjas.",
+    "s3_p2": "Siis on ööd, mis iga nädal ei kordu: avamised, festivalid ja külalistega peod. Detsembri lõpus on kõige oodatum Aston × Circle Madisonis, mis avab urbaniõhtutele legendaarse kahe saali ja suure privéga klubi. Sellistel öödel lähevad parimad lauad esimesena: tasub broneerida paar päeva ette.",
+    "s3_h3_bullets": "Kuidas valida õige öö",
+    "s3_bullets": [
+      "Reggaetoni jaoks algusest lõpuni: Shakara Play Clubis neljapäeval või Aston × Circle Madisonis 26. detsembril.",
+      "Ameerika hiphopi ja rahvusvahelise publiku jaoks: ATLANTA The Clubis neljapäeval.",
+      "Itaalia trapi jaoks: Esplicito Play Clubis teisipäeval, DEMON TIME REPVBLICis pühapäeval.",
+      "Odavalt: JUSTICE x Fastlife MIBis, kui lähed sisse enne kella üht.",
+      "Laua jaoks külaliste lähedal: eriõhtud, broneeritud paar päeva ette."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: mida tantsitakse",
+    "s4_p1": "Milano reggaetonil on kaks palet. On raadiosõbralik, mis kõlab ka kommertspidudel, ja on karmim perreo, Dominikaani dembow ja lugudega, mis Itaalias edetabelitesse ei jõua. Päris urbanipidudel võtab teine pale võimust kella kahe paiku, kui tantsupõrand on täis ja DJ-d lõpetavad mõtlemise neile, kes just sisse astusid.",
+    "s4_p2": "Itaalia trapil on oma, noorem publik, kes teab sõnu peast ja ootab Milano artistide lugusid. Ameerika hiphop ja R&B jäävad rahvusvahelisemate pidude aluseks. Afrobeats jõuab setidesse aina rohkem, eriti pühapäeviti. Hea urban-DJ Milanos segab selle kõik ühte öösse ning peod erinevad üksteisest just nende žanrite vahekorra poolest.",
+    "s4_h3_bullets": "Sõnad, mida tantsupõrandal kuuled",
+    "s4_bullets": [
+      "Perreo: reggaetoni tants ja laiemalt peod, kus tantsitakse ainult seda.",
+      "Dembow: Dominikaani rütm, klassikalisest reggaetonist kiirem ja kuivem.",
+      "Sbocciare: pudelite avamine laua juures, säraküünalde ja sparkleritega.",
+      "Super Privé: lauaala, mis on õhtu külalistele kõige lähemal.",
+      "Guest DJ: õhtu külalis-DJ, kes mängib pärast residente."
+    ],
+    "h2_s5": "Lauad, uks ja riietus",
+    "s5_p1": "Urbanipidudel on laud kõige kindlam viis seltskonnaga sisse saada. Hind sisaldab pudeleid ja kindlat arvu sissepääse: valid selle järgi, mitu teid on, mitte selle järgi, kui palju tahate inimese kohta kulutada. Kui broneerid meie concierge'i kaudu WhatsAppis, lisandub Concierge-teenus ja tehingutasud (20%) ning saad kirjaliku kinnituse koos kokkuvõttega.",
+    "s5_p2": "Uksel vaadatakse rohkem seltskonda kui üksikut inimest. Kõige rohkem riskib ainult poistest koosnev seltskond ilma lauata, eriti laupäeviti ja eriöödel. Paljudel pidudel pääsevad tüdrukud sisse tasuta või soodsamalt, aga nimi peab ikka nimekirjas olema. Dokument on alati vajalik: sisse pääsevad ainult täisealised.",
+    "s5_h3_bullets": "Enne väljaminekut",
+    "s5_bullets": [
+      "Hoolitsetud välimus: urbanipeod lubavad puhtaid tosse ja brändi streetweari, aga mitte trennidresse.",
+      "Madisoni Aston × Circle'ile nokkmütsi ja vöökotiga sisse ei pääse.",
+      "Kui oled nimekirjas, tule kella üheks: hiljem võib nimekiri sulguda.",
+      "Hoia broneeringu kinnitus telefonis, koos broneerija nimega.",
+      "Laudade puhul peab nimi olema sellel, kes tuleb esimesena."
+    ],
+    "h2_s6": "Kuidas broneerida ja kuidas koju saada",
+    "s6_p1": "Kõige lihtsam on kirjutada meie concierge'ile WhatsAppis +39 351 912 7047. Ütled meile peo, mitu teid on ja kas soovite lauda; meie kontrollime vabu kohti ja saadame sulle kinnituse. Aston × Circle'ile Madisonis on see ainus viis broneerida: broneering kehtib ainult WhatsAppi kinnitusega.",
+    "s6_steps": [
+      "Vali sellest teejuhist pidu ja klubi.",
+      "Kirjuta WhatsAppis peo nimi, kuupäev ja mitu teid on.",
+      "Saad kinnituse hindade ja makselingiga.",
+      "Näita kinnitust uksel koos dokumendiga."
+    ],
+    "s6_p2": "Kesklinna urbaniklubid, nagu The Club, REPVBLIC ja MIB, on metroo lähedal, aga metroo suleb enne pidude lõppu. Madison asub Villapizzones, loodes, umbes 1,2 km kaugusel M1 Lampugnanost ja 1 km kaugusel Milano Certosa jaamast: kell 05:00 kojusõiduks tasub takso tellida enne klubist lahkumist või leppida kokku kellegagi, kes sõidab.",
+    "faq": [
+      [
+        "Milline õhtu on Milanos urbani jaoks parim?",
+        "Neljapäev: ATLANTA The Clubis, Shakara Play Clubis, BURAKA x MOVIDA REPVBLICis, JUSTICE x Fastlife MIBis, Tr3ndy Society Pinetas ja Just Me pidu. Pühapäev on teine urbaniöö."
+      ],
+      [
+        "Milline urbanipidu on Milanos 26. detsembril?",
+        "Aston × Circle Madisonis, aadressil Via Giovanni da Udine 28, kl 00:00 kuni 05:00 laupäeva, 26. ja pühapäeva, 27. detsembri vahelisel ööl, mängivad Willy El Coyote ja Racca."
+      ],
+      [
+        "Kui palju urbanipidu Milanos maksab?",
+        "Paljudel pidudel pääsevad tüdrukud tasuta sisse ja poisid maksavad umbes 15 € koos ühe joogiga. Lauad algavad umbes 200-300 eurost. Aston × Circle'il Madisonis maksavad lauad 250 € kuni 10 000 €."
+      ],
+      [
+        "Kas tossudega pääseb sisse?",
+        "Urbanipidudel jah, kui need on puhtad ja välimus hoolitsetud. Trennidressid ja nokkmütsid on uksel sageli probleem."
+      ],
+      [
+        "Kuidas urbanipeol lauda broneerida?",
+        "WhatsAppis +39 351 912 7047: ütled meile peo ja inimeste arvu, saadame hinnad ja kinnituse. Hinnale lisandub Concierge-teenus ja tehingutasud (20%)."
+      ],
+      [
+        "Kuidas Madisonist kell 5 koju saada?",
+        "Metroo on kinni: tasub takso ette tellida. Madison on umbes 1,2 km kaugusel M1 Lampugnanost ja 1 km kaugusel Milano Certosa jaamast."
+      ]
+    ],
+    "s3_p3": "Jõulude ja aastavahetuse vahel läheb urbanikalender tihedaks. 26. detsember, Santo Stefano, on pühadepäev kogu Itaalias ja Aston × Circle Madisonis langeb just sellele ööle, kui linn tahab pärast kahte päeva perelõunaid välja minna. 31. detsembriks on reggaetonil ja hiphopil oma aastavahetuspeod, õhtusöögiga või ainult klubi: leiad need ladina-, reggaetoni- ja hiphopi-aastavahetuse lehelt koos värskete hindade ja vabade kohtadega. Kui tahad mõlemat ööd, broneeri 26. ja 31. korraga: ühe WhatsAppi sõnumiga hoiame sulle koha mõlemaks ööks.",
+    "s3_p3_cta": "Ladina, reggaetoni ja hiphopi aastavahetus Milanos"
+  }
+}

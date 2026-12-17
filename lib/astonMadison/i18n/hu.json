@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle a Madison Milanóban: urban és reggaeton buli, december 26., szombat",
+    "shortDescription": "December 26-án, szombatról vasárnapra virradó éjjel 00:00-tól 05:00-ig a Via Giovanni da Udine 28. alatti Madison újra nyit az Aston × Circle bulival: reggaeton, dembow és urban Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. Lányoknak ingyenes belépő itallal, fiúknak 15 € itallal, asztalok 250 €-tól 10 000 €-ig. Foglalni és visszaigazolást kérni csak WhatsAppon lehet: +39 351 912 7047.",
+    "seoSummary": "Az Aston × Circle a Madison Milano (Via Giovanni da Udine 28) urban és reggaeton bulija 2026. december 26-án, szombatról vasárnapra virradó éjjel, 00:00-tól 05:00-ig. A pultnál Willy El Coyote és Racca, a különleges szervező Tonino Glory. Női belépő ingyenes egy itallal, férfi belépő 15 € egy itallal. Asztalok: Pista 250 € (5 fő), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tony Montana 10 000 € (15). Minden foglalás csak a WhatsAppos visszaigazolás után érvényes: +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Karácsony után a Madison új arcát mutatja",
+    "intro_p1": "A Via Giovanni da Udine 28. alatti Madison Milánó északnyugati részének régi, legendás táncterme: két nagy terem, kovácsoltvas korlátos galéria és a kivilágított szökőkút. December 26-án, szombatról vasárnapra virradó éjjel az Aston, a latin és urban formátum veszi át a Circle közösségével együtt. 00:00-tól 05:00-ig tánc: reggaeton, dembow, trap és urban, az első számtól az utolsóig.",
+    "intro_p2": "Egy éjszakára a Madison Vice City-i klubbá válik, mintha a GTA VI-ból lépett volna elő: rózsaszín és türkiz neon, pálmafák, tükrök és arany, Tony Montana-stílusban újragondolt szökőkút, és asztalok pezsgőbontáshoz a táncparkett körül. Az este különleges szervezője az influenszer Tonino Glory.",
+    "h2_lineup": "Ki zenél és ki szervez",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaeton és dembow, amitől megtelik a parkett.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop és olasz trap.",
+    "lineup_tonino": "Tonino Glory, különleges szervező: hozza a saját közösségét és a Super Privé vendégeit.",
+    "lineup_note": "A Super Privébe a trapszcéna előadói és vendégei, influenszerek, táncosok és go-go lányok érkeznek. A neveket bejelentjük, amint megerősítették őket.",
+    "h2_prices": "Az este árai",
+    "th_formula": "Csomag",
+    "th_people": "Fő",
+    "th_price": "Ár",
+    "row_donna": "Női belépő egy itallal",
+    "row_uomo": "Férfi belépő egy itallal",
+    "row_pista": "Pista asztal",
+    "row_prive": "Privé asztal",
+    "row_superprive": "Super Privé asztal, az este vendégeivel",
+    "row_elite": "Elite asztal",
+    "row_tony": "Tony Montana asztal, csak egy van belőle",
+    "people_one": "1 fő",
+    "people_n": "{n} fő",
+    "free": "Ingyenes",
+    "prices_note": "Ezek az este hivatalos árai. Ha WhatsAppon a concierge-ünkön keresztül foglalsz, hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%). Egy asztal az összes feltüntetett főre szól, az üvegeket a klub itallapjáról választod.",
+    "h2_whatsapp": "Így foglalj: a visszaigazolás csak WhatsAppon jön",
+    "wa_p": "Erre az estére nincs automatikus vásárlás az oldalon: minden belépő és minden asztal csak akkor érvényes, ha a concierge-ünk WhatsAppon visszaigazolja. Így tudjuk, hányan vagytok, milyen névre írjunk fel a listára, és hova ültessünk.",
+    "wa_steps": [
+      "Írj WhatsAppon a +39 351 912 7047 számra: „Aston × Circle a Madisonban, december 26.”",
+      "Add meg a neved, hány lány és hány fiú vagytok, és ha asztalt kértek, melyiket.",
+      "Megkapod a visszaigazolást az összesítővel és a biztonságos fizetési linkkel.",
+      "Este a Madison ajtajánál mutasd fel a visszaigazolást egy érvényes igazolvánnyal."
+    ],
+    "wa_cta": "Visszaigazolás WhatsAppon",
+    "wa_warning": "WhatsAppos visszaigazolás nélkül a foglalás nem érvényes.",
+    "h2_bottles": "A Madison üveges itallapja erre az estére",
+    "bottles_p": "Üvegenkénti árak, az asztalhoz választhatók:",
+    "bottles_groups": {
+      "champagne": "Pezsgő",
+      "tequila": "Tequila",
+      "vodka": "Vodka",
+      "gin": "Gin",
+      "rum_whisky": "Rum és whisky"
+    },
+    "h2_night": "Mi történik az éjszaka",
+    "night_bullets": [
+      "Két nyitott terem, reggaetonnal, dembow-val és urbannal 05:00-ig.",
+      "Show táncosokkal és hostesslányokkal a podesteken és a színpadon.",
+      "GTA VI- és Scarface-stílusú photo booth a Tony Montana-fotóhoz, lányoknak és fiúknak.",
+      "Super Privé a Madison aranyba öltöztetett szökőkútja körül, az este vendégeivel.",
+      "Asztalok üvegekkel és tűzijáték-gyertyákkal körös-körül a parkett mellett."
+    ],
+    "h2_info": "Amit indulás előtt tudni kell",
+    "info_bullets": [
+      "Csak nagykorúaknak, személyi igazolvánnyal.",
+      "Dress code: dress to impress, igényes és divatos szett.",
+      "Baseballsapkában és övtáskával nem lehet bemenni.",
+      "Cím: Madison Milano, Via Giovanni da Udine 28, 20156 Milánó (Villapizzone, a viale Certosa környéke).",
+      "Vásárlás után nincs visszatérítés. Ha az est elmarad, a visszatérítés garantált."
+    ],
+    "h2_gallery": "Ilyen lesz a Madison december 26-án éjjel",
+    "gallery_note": "A képek az est dekorációját mutatják.",
+    "img_alt": [
+      "Az Aston × Circle hivatalos plakátja a Madison Milanóban, december 26., szombat 00:00-tól, guest DJ Willy El Coyote és Racca",
+      "A Madison privéja az aranyba öltöztetett szökőkút körül, asztalokkal, pezsgővel és égő tűzijáték-gyertyákkal",
+      "Táncosok a Madison színpadán a ledfalon látható Aston-logó előtt, a közönség telefonnal veszi őket",
+      "GTA VI- és Scarface-stílusú photo booth a Madisonban, fiúk és lányok pózolnak a pálmafás ledfal előtt",
+      "DJ a pultnál a Madisonban óriási Aston-logóval és tele parkettel, feltartott kezekkel"
+    ],
+    "h2_venue": "A hely: Madison Milano",
+    "venue_p": "Két terem, galéria a nagy parkett fölött, privé vörös oszlopokkal és többszintes szökőkút: a Madison adatlapján megnézheted, milyen a hely, és hogyan jutsz el oda.",
+    "venue_cta": "A Madison Milano adatlapja",
+    "guide_cta_reggaeton": "Útmutató Milánó reggaeton buliihoz",
+    "guide_cta_urban": "Útmutató Milánó urban buliihoz",
+    "faq": [
+      [
+        "Mikor kezdődik és mikor ér véget az Aston × Circle a Madisonban?",
+        "A beengedés 2026. december 26-án, szombatról vasárnapra virradó éjjel 00:00-kor kezdődik, és 05:00-ig tart a tánc."
+      ],
+      [
+        "Mennyibe kerül a belépő?",
+        "Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal. Mindenképp vissza kell igazolni WhatsAppon: +39 351 912 7047."
+      ],
+      [
+        "Mennyibe kerülnek az asztalok, és hány fő fér el?",
+        "Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tony Montana 10 000 € 15 főre. Az árhoz hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%)."
+      ],
+      [
+        "Foglalhatok közvetlenül az oldalon?",
+        "Nem. Erre az estére a foglalás csak a concierge-ünk WhatsAppos visszaigazolása után érvényes: +39 351 912 7047."
+      ],
+      [
+        "Ki zenél?",
+        "A pultnál Willy El Coyote, guest DJ, és Racca. A különleges szervező Tonino Glory. Zene: reggaeton, dembow, trap és urban."
+      ],
+      [
+        "Van dress code?",
+        "Igen: dress to impress, igényes és divatos szett. Baseballsapkában és övtáskával nem lehet bemenni, és igazolvány kell, mert csak nagykorúakat engednek be."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "A Madison Milano nagy táncterem a Via Giovanni da Udine 28. alatt, Villapizzonéban, a város északnyugati részén. Két színpados terme van, fényes parkett a fénytraverzek és a tükörgömb alatt, kovácsoltvas korlátos galéria vörös fotelekkel, vörös oszlopos privé és kivilágított, többszintes szökőkút. 2026. december 26-tól az Aston × Circle urban és reggaeton éjszakáinak is otthont ad.",
+    "dressCode": "Dress to impress: igényes és divatos szett. Baseballsapka és övtáska nem.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: nagyterem parkettel, fénytraverzekkel és tükörgömbbel",
+    "insiderTip": "05:00-kor már nem jár a metró: indulás előtt rendelj taxit, vagy szervezd meg a hazautat autóval. Az M1 Lampugnano megálló kb. 1,2 km-re van.",
+    "seoTitle": "Madison Milano: két terem, privé, asztalok, urban bulik",
+    "seoDesc": "Madison Milano, Via Giovanni da Udine 28: két terem, galéria, szökőkút és privé. Urban és reggaeton bulik, asztalok, foglalás WhatsAppon.",
+    "h2": "Milyen a Madison",
+    "lead": "A Madison azon helyek egyike, amelyeket Milánóban sokan ismernek, pedig sosem jártak bent: hosszú, alacsony csarnok a Via Giovanni da Udinén, a homlokzatát fényfüggöny borítja, a bejárat fölött kék napellenző. Évekig az élőzenekaros táncestek és a kommersz DJ-szettek helye volt. Belül sokkal nagyobb, mint amilyennek kívülről látszik.",
+    "h3_rooms": "A két terem",
+    "rooms_p1": "A nagyteremben széles, fényes parkett, aranyszínű oszlopok, fénytraverzek és középen tükörgömb van. A végében a színpad. Az egyik oldalon kovácsoltvas korlátos galéria fut vörös fotelekkel: onnan felülről látod az egész parkettet, ez a legjobb hely annak, aki ülni szeretne úgy, hogy semmiről ne maradjon le.",
+    "rooms_p2": "A második terem meghittebb, saját színpaddal, traverzekkel és fénytornyokkal, meg egy rózsaszín LED-del megvilágított bárpulttal. Amikor mindkét terem megy, pár lépéssel átjutsz egyik zenéből a másikba, ki sem kell menni a klubból.",
+    "h3_fountain": "A szökőkút",
+    "fountain_p": "Amit mindenki lefotóz, az a szökőkút: átlátszó, többszintes torony, alulról megvilágítva, a vörös padlószőnyeg közepén. Az Aston × Circle éjszakáján ez lesz a Super Privé szíve, aranyba öltöztetve, Tony Montana-stílusban.",
+    "h3_prive": "A privé és az asztalok",
+    "prive_p": "A privében alacsony kanapék és fehér asztalkák sorakoznak a vörös oszlopok között, és van egy korlátos rész magas asztalokkal. Van egy korlátos podeszt is a show-hoz. Az asztalos estéken az üvegeket az asztalhoz viszik, a helyeket a foglalás szerint osztják ki.",
+    "h3_style": "A stílus",
+    "style_p": "Mintás vörös padlószőnyeg, bársony, arany és színes fények: a Madisonnak a nagy olasz tánctermek stílusa van. Az urban éjszakákra neonba, pálmafákba és ledfalakba öltözik, de a parkett, a galéria és a szökőkút az eredeti marad.",
+    "h3_hours": "Nyitvatartás",
+    "hours_p": "A nyitvatartás a programtól függ: a hely nyilvános adatlapjai általában szombat 21:30-tól 04:00-ig jelzik. Az Aston × Circle estéjén 00:00-tól 05:00-ig lehet bemenni. A többi estéről indulás előtt kérdezd meg a concierge-t WhatsAppon.",
+    "h3_arrive": "Hogyan jutsz el oda",
+    "arrive_bullets": [
+      "Cím: Via Giovanni da Udine 28, 20156 Milánó, Villapizzone negyed (Municipio 8).",
+      "Metró: M1 Lampugnano, kb. 1,2 km, negyedóra gyalog.",
+      "Vonat: Milano Certosa állomás, kb. 1 km.",
+      "Autóval: a viale Certosa felől, kb. 750 méter.",
+      "Hazafelé: 05:00-kor már nem jár a metró, érdemes előre taxit foglalni."
+    ],
+    "h3_event": "A következő esemény: Aston × Circle, december 26., szombat",
+    "event_p": "December 26-án, szombatról vasárnapra virradó éjjel a Madison újra nyit az Aston × Circle bulival: reggaeton, dembow és urban 00:00-tól 05:00-ig Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal, asztalok 250 €-tól 10 000 €-ig. Visszaigazolás csak WhatsAppon.",
+    "event_cta": "Az est árai és foglalás",
+    "h3_gallery": "A Madison termei",
+    "gallery_alts": [
+      "A Madison Milano homlokzata éjjel, fényfüggönnyel és kék napellenzővel a bejárat fölött",
+      "A Madison előtere a világító felirattal és a kivilágított kis oszlopokkal",
+      "A Madison nagyterme a fényes parkettel, a traverzekkel és a tükörgömbbel",
+      "A Madison galériája kovácsoltvas korláttal és vörös fotelekkel a parkett fölött",
+      "A Madison második terme a színpaddal, a traverzekkel és a rózsaszín LED-es bárpulttal",
+      "A Madison privéja kanapékkal és fehér asztalkákkal a vörös oszlopok között"
+    ],
+    "faq": [
+      [
+        "Hol van a Madison Milano?",
+        "A Via Giovanni da Udine 28. alatt, 20156 Milánó, Villapizzone negyedben, a viale Certosa közelében. A legközelebbi metrómegálló az M1 Lampugnano, kb. 1,2 km-re."
+      ],
+      [
+        "Hány terme van a Madisonnak?",
+        "Kettő: a nagyterem a parkettel, a színpaddal és a galériával, meg egy második terem saját színpaddal és LED-es bárpulttal."
+      ],
+      [
+        "Milyen zenére táncolnak a Madisonban?",
+        "Az estétől függ. 2026. december 26-tól az Aston × Circle-lel jön a reggaeton, a dembow, a trap és az urban."
+      ],
+      [
+        "Hogyan lehet asztalt foglalni a Madisonban?",
+        "Írj a concierge-ünknek WhatsAppon a +39 351 912 7047 számra: megmondjuk, melyik asztal szabad, mennyibe kerül, és elküldjük a visszaigazolást."
+      ],
+      [
+        "Van dress code?",
+        "Dress to impress: igényes és divatos szett. Az Aston × Circle estéjén baseballsapkában és övtáskával nem lehet bemenni."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "December 26-i ajánlatunk: Aston × Circle a Madisonban",
+    "p": "Karácsony utáni éjszakára az Aston × Circle-t ajánljuk a Madison Milanóban, a Via Giovanni da Udine 28. alatt: december 26., szombat, 00:00-tól 05:00-ig, reggaeton, dembow és perreo Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. A lányok ingyen jönnek be egy itallal, a fiúk 15 €-t fizetnek egy itallal. Az asztalok az 5 fős, 250 €-s Pistától a 15 fős, 10 000 €-s Tony Montanáig terjednek. Foglalni és visszaigazolást kérni csak WhatsAppon lehet: +39 351 912 7047.",
+    "cta_event": "Aston × Circle a Madisonban, december 26.",
+    "cta_venue": "A Madison Milano adatlapja",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "December 26., szombat, 00:00-05:00",
+    "row_prices": "Lányok ingyen · Fiúk 15 EUR · Asztalok 250-10 000 EUR",
+    "faq_q": "Melyik reggaeton bulit nem érdemes kihagyni december 26-án Milánóban?",
+    "faq_a": "Az Aston × Circle-t a Madison Milanóban, a Via Giovanni da Udine 28. alatt, december 26-án, szombatról vasárnapra virradó éjjel 00:00-tól 05:00-ig, Willy El Coyote-val és Raccával. Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal, asztalok 250 €-tól. Visszaigazolás WhatsAppon: +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Urban bulik Milánóban: reggaeton, trap és hip hop",
+    "disp": "Urban Milánóban",
+    "exc": "Hol bulizz urbanre Milánóban: a valódi estek napról napra, a klubok, az asztalok és a december 26-i ajánlat, az Aston × Circle a Madisonban.",
+    "days": {
+      "monday": "Hétfő",
+      "tuesday": "Kedd",
+      "wednesday": "Szerda",
+      "thursday": "Csütörtök",
+      "friday": "Péntek",
+      "saturday": "Szombat",
+      "sunday": "Vasárnap"
+    },
+    "h2_s1": "Mit jelent az urban Milánóban",
+    "s1_h3_intro": "Egy műfaj, sokféle éjszaka",
+    "s1_p1": "Milánóban az „urban” szó fogja össze azt, amit a huszonévesek tényleg hallgatnak: reggaeton és dembow, olasz trap, amerikai hip hop, R&B és afrobeats. Nem egy klub és nem egyetlen buli. Hétről hétre változó nevek köre, 18 és 30 év közötti közönséggel, amely napról napra, DJ-ről DJ-re és aszerint vándorol klubról klubra, hogy ki ül a privében.",
+    "s1_p2": "Aki kívülről érkezik, általában szombatra keres, és kommersz bulikba fut bele. Az igazi urban éjszaka Milánóban főleg csütörtökön és vasárnap van. Szombatra a nagy nyitóbulik, a különleges estek és a vendégfellépős események maradnak. Ebben az útmutatóban a ténylegesen létező bulikat találod klubonként, és azt, hogyan foglalj sorban állás nélkül.",
+    "s1_h3_proposal": "A december 26-i ajánlat: Aston × Circle a Madisonban",
+    "s1_proposal_p": "December 26-án, szombatról vasárnapra virradó éjjel a Via Giovanni da Udine 28. alatti Madison újra nyit az Aston × Circle bulival: 00:00-tól 05:00-ig reggaeton, dembow, trap és urban Willy El Coyote guest DJ-vel és Raccával, a különleges szervező az influenszer Tonino Glory. A hely Vice City-i klubbá alakul, mintha a GTA VI-ból lépett volna elő, az asztalok a parkett körül, a Super Privé a szökőkút körül. Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal. Asztalok: Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tony Montana 10 000 € 15 főre. A foglalás csak a WhatsAppos visszaigazolás után érvényes.",
+    "s1_proposal_cta": "Az Aston × Circle árai és foglalás a Madisonban",
+    "s1_venue_cta": "Milyen a Madison",
+    "h2_s2": "A csütörtök Milánó urban éjszakája",
+    "s2_p1": "Ha csak egy estét választhatsz, válaszd a csütörtököt. Ilyenkor szinte minden urban klubnak megvan az állandó bulija, és a közönség inkább a zenéért jön, mint hogy lássák. Éjfél után mész be, fél kettő körül telik meg a parkett, és akinek asztala van, kicsit korábban érkezik, hogy elfoglalja a helyét.",
+    "s2_h3_table": "A hét urban bulijai klubonként",
+    "th_day": "Nap",
+    "th_night": "Buli",
+    "th_venue": "Klub",
+    "th_music": "Zene",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, reggaeton, kommersz"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hip hop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hip hop, reggaeton, kommersz"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hip hop, kommersz"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hip hop, R&B, trap"
+      }
+    ],
+    "s2_p2": "Az ATLANTA a The Clubban 2005 óta megy, és a kör legrégebbi nemzetközi bulija: a Corso Garibaldin találod, egy ugrásra a Moscovától. A Play Club Shakarája a csütörtök leglatinosabb bulija. A REPVBLIC-ben, a Piazza della Repubblicán csütörtökön a BURAKA x MOVIDA megy, hip hoppal és reggaetonnal egy kisebb, igényesebb teremben. A MIB-ben, a Piazza Affari közelében a JUSTICE x Fastlife olcsó belépőt ad egy óra előtt. A Pineta és a Just Me zárja a kört: az előbbi a legfiatalabb, az utóbbi a legnemzetközibb közönséggel.",
+    "h2_s3": "A vasárnap és a különleges éjszakák",
+    "s3_p1": "A vasárnap a másik urban éjszaka. A The Club SUPERBE-je, a REPVBLIC DEMON TIME-ja, a Play Club DemonTime-ja és a Just Me Uptownja nyitva tartja a parkettet azoknak, akiknek hétfőn nincs korán órája, vagy hétvégén dolgoznak. Ez az az éjszaka, amikor a legkevesebb a turista és a legtöbb a törzsvendég: érdemes úgy menni, hogy a neved már a listán van.",
+    "s3_p2": "Aztán ott vannak azok az éjszakák, amelyek nem jönnek vissza minden héten: nyitóbulik, fesztiválok és vendégfellépős estek. December végén a legjobban várt az Aston × Circle a Madisonban, amely az urban bulik előtt nyit meg egy két termes, nagy privés, régi táncházat. Ilyenkor a legjobb asztalok kelnek el először: érdemes pár nappal előre foglalni.",
+    "s3_h3_bullets": "Hogyan válaszd ki a megfelelő estét",
+    "s3_bullets": [
+      "Ha elejétől végéig reggaetonra táncolnál: Shakara a Play Clubban csütörtökön vagy Aston × Circle a Madisonban december 26-án.",
+      "Amerikai hip hophoz és nemzetközi közönséghez: ATLANTA a The Clubban csütörtökön.",
+      "Olasz traphez: Esplicito a Play Clubban kedden, DEMON TIME a REPVBLIC-ben vasárnap.",
+      "Ha keveset költenél: JUSTICE x Fastlife a MIB-ben, egy óra előtt bemenve.",
+      "Asztalhoz a vendégek mellett: a különleges estek, pár nappal előre lefoglalva."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: mire táncolnak",
+    "s4_p1": "A reggaetonnak Milánóban két arca van. Ott a rádiós, ami a kommersz bulikon is szól, és ott a keményebb perreo, a dominikai dembow-val és olyan számokkal, amelyek Olaszországban nem kerülnek fel a slágerlistákra. Az igazi urban bulikon kettő körül a második arc veszi át az uralmat, amikor tele a parkett, és a DJ-k már nem azzal foglalkoznak, ki jött be épp.",
+    "s4_p2": "Az olasz trapnek saját, fiatalabb közönsége van, amely kívülről tudja a szövegeket, és várja a milánói előadók számait. Az amerikai hip hop és az R&B marad a nemzetközibb bulik alapja. Az afrobeats egyre többször kerül be a szettekbe, főleg vasárnap. Egy jó milánói urban DJ egyetlen éjszaka alatt mindezt összekeveri, és az estek közti különbséget ezeknek a műfajoknak az aránya adja.",
+    "s4_h3_bullets": "Szavak, amiket a parketten hallasz",
+    "s4_bullets": [
+      "Perreo: a reggaeton tánca, és tágabban azok a bulik, ahol csak erre táncolnak.",
+      "Dembow: a dominikai ritmus, gyorsabb és szárazabb a klasszikus reggaetonnál.",
+      "Sbocciare: üvegbontás az asztalnál, tűzijáték-gyertyákkal.",
+      "Super Privé: az asztalos zóna, amely a legközelebb van az este vendégeihez.",
+      "Guest DJ: az este vendég DJ-je, aki a rezidensek után játszik."
+    ],
+    "h2_s5": "Asztalok, ajtó és dress code",
+    "s5_p1": "Az urban bulikon az asztal a legbiztosabb módja annak, hogy társasággal bejuss. Az ár tartalmazza az üvegeket és meghatározott számú belépőt: aszerint választasz, hányan vagytok, nem aszerint, mennyit költenétek fejenként. Ha a concierge-ünkön keresztül foglalsz WhatsAppon, hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%), és írásos visszaigazolást kapsz az összesítővel.",
+    "s5_p2": "Az ajtóban inkább a társaságot nézik, mint az egyes embereket. A csak fiúkból álló, asztal nélküli társaság kockáztat a legtöbbet, főleg szombaton és a különleges estéken. A lányok sok bulin ingyen vagy kedvezményes áron jutnak be, de a listás név ilyenkor is kell. Igazolvány mindig kell: csak nagykorúakat engednek be.",
+    "s5_h3_bullets": "Indulás előtt",
+    "s5_bullets": [
+      "Igényes szett: az urban bulikon a tiszta sneakers és a márkás streetwear rendben van, az edzőruha nem.",
+      "A Madisonban az Aston × Circle estéjén baseballsapkában és övtáskával nem lehet bemenni.",
+      "Ha listán vagy, egyig érkezz meg: utána a lista lezárulhat.",
+      "Legyen a telefonodon a foglalás visszaigazolása, a foglaló nevével.",
+      "Asztalnál annak a nevén legyen a foglalás, aki elsőként érkezik."
+    ],
+    "h2_s6": "Hogyan foglalj és hogyan juss haza",
+    "s6_p1": "A legegyszerűbb, ha írsz a concierge-ünknek WhatsAppon a +39 351 912 7047 számra. Megírod, melyik bulira mennétek, hányan vagytok, és kértek-e asztalt; mi megnézzük a szabad helyeket, és elküldjük a visszaigazolást. Az Aston × Circle-re a Madisonban csak így lehet foglalni: a foglalás kizárólag WhatsAppos visszaigazolással érvényes.",
+    "s6_steps": [
+      "Válaszd ki a bulit és a klubot ebből az útmutatóból.",
+      "Írj WhatsAppon a buli nevével, a dátummal és azzal, hányan vagytok.",
+      "Megkapod a visszaigazolást az árakkal és a fizetési linkkel.",
+      "Az ajtónál mutasd fel a visszaigazolást egy igazolvánnyal."
+    ],
+    "s6_p2": "A belvárosi urban klubok, mint a The Club, a REPVBLIC és a MIB, közel vannak a metróhoz, de a metró a bulik vége előtt leáll. A Madison Villapizzonéban van, északnyugaton, kb. 1,2 km-re az M1 Lampugnanótól és 1 km-re a Milano Certosa állomástól: a 05:00-s hazaúthoz érdemes még a klubban taxit rendelni, vagy megbeszélni valakivel, aki vezet.",
+    "faq": [
+      [
+        "Melyik a legjobb este urbanre Milánóban?",
+        "A csütörtök: ATLANTA a The Clubban, Shakara a Play Clubban, BURAKA x MOVIDA a REPVBLIC-ben, JUSTICE x Fastlife a MIB-ben, Tr3ndy Society a Pinetában és a Just Me bulija. A vasárnap a második urban éjszaka."
+      ],
+      [
+        "Milyen urban buli lesz december 26-án Milánóban?",
+        "Az Aston × Circle a Madisonban, a Via Giovanni da Udine 28. alatt, december 26-án, szombatról vasárnapra virradó éjjel 00:00-tól 05:00-ig, Willy El Coyote-val és Raccával."
+      ],
+      [
+        "Mennyibe kerül egy urban buli Milánóban?",
+        "Sok bulin a lányok ingyen jutnak be, a fiúk 15 € körül fizetnek egy itallal. Az asztalok nagyjából 200-300 €-tól indulnak. Az Aston × Circle-en a Madisonban az asztalok 250 €-tól 10 000 €-ig terjednek."
+      ],
+      [
+        "Be lehet menni sneakersben?",
+        "Urban bulikon igen, ha tiszta és a szett igényes. Az edzőruha és a baseballsapka gyakran gond az ajtónál."
+      ],
+      [
+        "Hogyan foglalj asztalt egy urban bulira?",
+        "WhatsAppon a +39 351 912 7047 számon: megírod a bulit és a létszámot, mi elküldjük az árakat és a visszaigazolást. Az árhoz hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%)."
+      ],
+      [
+        "Hogyan jutok haza a Madisonból hajnali 5-kor?",
+        "A metró nem jár: érdemes előre taxit foglalni. A Madison kb. 1,2 km-re van az M1 Lampugnanótól és 1 km-re a Milano Certosa állomástól."
+      ]
+    ],
+    "s3_p3": "Karácsony és szilveszter között sűrűsödik az urban naptár. December 26., Szent István napja, Olaszország-szerte ünnepnap, és az Aston × Circle a Madisonban pont erre az éjszakára esik, amikor két nap családi ebéd után a város ki akar mozdulni. December 31-re a reggaetonnak és a hip hopnak saját bulijai vannak, vacsorával vagy csak klubbal: a latin, reggaeton és hip hop szilveszteri oldalon találod őket, friss árakkal és szabad helyekkel. Ha mindkét éjszakát vinnéd, foglald le a 26-át és a 31-ét egyszerre: egyetlen WhatsApp-üzenettel mindkettőre tartjuk a helyed.",
+    "s3_p3_cta": "Latin, reggaeton és hip hop szilveszter Milánóban"
+  }
+}

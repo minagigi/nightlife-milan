@@ -45,7 +45,7 @@ test('20th Capodanno category capodanno-single-over-40-50-milano is wired across
 });
 
 test('All 12 new guides (g-174..g-185) render 35 native locales with 6 sections, 18 H3s, 3 tables, 6 FAQs, zero bonifico/takedowns, and zero Gate 16c <p> >= 320 collisions', () => {
-  assert.equal(mockGuides.length, 202);
+  assert.equal(mockGuides.length, 203);
   const byId = new Map(mockGuides.map((g) => [g.id, g]));
   for (const id of NEW_12_IDS) {
     assert.ok(byId.has(id), `Missing guide ${id}`);

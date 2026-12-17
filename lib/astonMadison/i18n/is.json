@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle á Madison Milano: urban- og reggaetonkvöld, laugardaginn 26. desember",
+    "shortDescription": "Aðfaranótt sunnudagsins 27. desember, frá 00:00 til 05:00, opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: reggaeton, dembow og urban með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Bókað og staðfest eingöngu á WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle er urban- og reggaetonkvöldið á Madison Milano (Via Giovanni da Udine 28) aðfaranótt sunnudagsins 27. desember 2026, frá 00:00 til 05:00. Við plötuspilarana eru Willy El Coyote og Racca, sérstakur skipuleggjandi er Tonino Glory. Aðgangur fyrir konur frír með drykk, fyrir karla 15 € með drykk; borð Pista 250 € (5 manns), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tony Montana 10.000 € (15). Hver bókun gildir aðeins eftir staðfestingu á WhatsApp +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Nóttina eftir jól skiptir Madison um ham",
+    "intro_p1": "Madison við Via Giovanni da Udine 28 er rótgróinn dansstaður í norðvesturhluta Mílanó, með tvo stóra sali, svalir úr smíðajárni og upplýstan gosbrunn. Aðfaranótt sunnudagsins 27. desember tekur Aston, latin- og urbankvöldin, staðinn yfir ásamt Circle-hópnum. Dansað er frá 00:00 til 05:00: reggaeton, dembow, trap og urban frá fyrsta lagi til þess síðasta.",
+    "intro_p2": "Í eina nótt verður Madison klúbbur í Vice City, eins og beint úr GTA VI: bleik og túrkísblá neonljós, pálmar, speglar og gull, gosbrunnurinn endurgerður í Tony Montana-stíl og borð til að poppa kampavín allt í kringum dansgólfið. Sérstakur skipuleggjandi kvöldsins er áhrifavaldurinn Tonino Glory.",
+    "h2_lineup": "Hver spilar og hver skipuleggur",
+    "lineup_willy": "Willy El Coyote, guest DJ: reggaeton og dembow sem fyllir dansgólfið.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hipphopp og ítalskt trap.",
+    "lineup_tonino": "Tonino Glory, sérstakur skipuleggjandi: kemur með sinn hóp og gestina í Super Privé.",
+    "lineup_note": "Í Super Privé mæta listamenn og gestir úr trap-senunni, áhrifavaldar, dansarar og go go-dansarar. Nöfnin birtum við um leið og þau eru staðfest.",
+    "h2_prices": "Verð kvöldsins",
+    "th_formula": "Tilboð",
+    "th_people": "Fjöldi",
+    "th_price": "Verð",
+    "row_donna": "Aðgangur fyrir konur, með drykk",
+    "row_uomo": "Aðgangur fyrir karla, með drykk",
+    "row_pista": "Borð Pista",
+    "row_prive": "Borð Privé",
+    "row_superprive": "Borð Super Privé, með gestum kvöldsins",
+    "row_elite": "Borð Elite",
+    "row_tony": "Borð Tony Montana, það er aðeins eitt",
+    "people_one": "1 manneskja",
+    "people_n": "{n} manns",
+    "free": "Frítt",
+    "prices_note": "Þetta eru verð kvöldsins samkvæmt verðlista. Ef þú bókar hjá móttökuþjóninum okkar á WhatsApp bætist við Concierge-þjónusta og færslugjöld (20%). Borð gildir fyrir alla sem tilgreindir eru og flöskurnar eru valdar af verðlista staðarins.",
+    "h2_whatsapp": "Svona bókar þú: staðfestingin kemur eingöngu á WhatsApp",
+    "wa_p": "Fyrir þetta kvöld er ekki hægt að kaupa beint á vefnum: hver aðgangur og hvert borð gildir aðeins þegar móttökuþjónninn okkar hefur staðfest það á WhatsApp. Þannig vitum við hve mörg þið eruð, á hvaða nafn listinn á að vera og hvar þið eigið að sitja.",
+    "wa_steps": [
+      "Skrifaðu á WhatsApp í +39 351 912 7047: «Aston × Circle á Madison, 26. desember».",
+      "Gefðu upp nafn, hve margar stelpur og strákar þið eruð og hvaða borð þið viljið, ef þið viljið borð.",
+      "Þú færð staðfestingu með yfirliti og hlekk til að greiða á öruggan hátt.",
+      "Um kvöldið sýnirðu staðfestinguna við dyrnar á Madison ásamt gildum skilríkjum."
+    ],
+    "wa_cta": "Staðfesta á WhatsApp",
+    "wa_warning": "Án staðfestingar á WhatsApp er bókunin ekki gild.",
+    "h2_bottles": "Flöskuseðill Madison fyrir kvöldið",
+    "bottles_p": "Verð á flösku, til að velja á borðið:",
+    "bottles_groups": {
+      "champagne": "Kampavín",
+      "tequila": "Tekíla",
+      "vodka": "Vodka",
+      "gin": "Gin",
+      "rum_whisky": "Romm og viskí"
+    },
+    "h2_night": "Hvað gerist um nóttina",
+    "night_bullets": [
+      "Tveir salir opnir, með reggaeton, dembow og urban til 05:00.",
+      "Sýning með dönsurum og dansstúlkum á pöllunum og sviðinu.",
+      "Myndakassi í GTA VI- og Scarface-stíl fyrir Tony Montana-mynd, fyrir stelpur og stráka.",
+      "Super Privé í kringum gosbrunn Madison, endurgerðan í gulli, með gestum kvöldsins.",
+      "Borð með flöskum og stjörnuljósum allt í kringum dansgólfið."
+    ],
+    "h2_info": "Gott að vita áður en þú ferð út",
+    "info_bullets": [
+      "Aðeins fyrir lögráða, með skilríki.",
+      "Klæðaburður: dress to impress, snyrtilegt og smart.",
+      "Derhúfur og axlartöskur eru ekki leyfðar.",
+      "Heimilisfang: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, við viale Certosa).",
+      "Engin endurgreiðsla eftir kaup. Ef kvöldinu er aflýst er endurgreiðsla tryggð."
+    ],
+    "h2_gallery": "Svona verður Madison nóttina 26. desember",
+    "gallery_note": "Myndirnar sýna skreytingar kvöldsins.",
+    "img_alt": [
+      "Opinbert plakat Aston × Circle á Madison Milano, laugardaginn 26. desember frá 00:00, guest DJ Willy El Coyote og Racca",
+      "Privé á Madison í kringum gosbrunninn endurgerðan í gulli, með borðum, kampavíni og logandi stjörnuljósum",
+      "Dansarar á sviðinu á Madison fyrir framan Aston-merkið á LED-veggnum, gestir taka þær upp á símann",
+      "Myndakassi í GTA VI- og Scarface-stíl á Madison, strákar og stelpur stilla sér upp við LED-vegg með pálmum",
+      "Plötusnúður við spilarana á Madison með risastóru Aston-merki og fullu dansgólfi með hendur á lofti"
+    ],
+    "h2_venue": "Staðurinn: Madison Milano",
+    "venue_p": "Tveir salir, svalirnar yfir aðaldansgólfinu, privé með rauðu súlunum og gosbrunnurinn á mörgum hæðum: á síðu Madison sérðu hvernig staðurinn lítur út og hvernig þú kemst þangað.",
+    "venue_cta": "Um Madison Milano",
+    "guide_cta_reggaeton": "Leiðarvísir um reggaetonkvöld í Mílanó",
+    "guide_cta_urban": "Leiðarvísir um urbankvöld í Mílanó",
+    "faq": [
+      [
+        "Hvenær byrjar og endar Aston × Circle á Madison?",
+        "Opnað er kl. 00:00 aðfaranótt sunnudagsins 27. desember 2026 og dansað til 05:00."
+      ],
+      [
+        "Hvað kostar inn?",
+        "Fyrir konur er frítt inn með drykk, fyrir karla kostar 15 € með drykk. Það þarf samt að staðfesta á WhatsApp í +39 351 912 7047."
+      ],
+      [
+        "Hvað kosta borðin og fyrir hve marga eru þau?",
+        "Pista 250 € fyrir 5 manns, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tony Montana 10.000 € fyrir 15. Við verðið bætist Concierge-þjónusta og færslugjöld (20%)."
+      ],
+      [
+        "Get ég bókað beint á vefnum?",
+        "Nei. Fyrir þetta kvöld gildir bókunin aðeins eftir staðfestingu móttökuþjónsins okkar á WhatsApp í +39 351 912 7047."
+      ],
+      [
+        "Hver spilar?",
+        "Við plötuspilarana eru Willy El Coyote, guest DJ, og Racca. Sérstakur skipuleggjandi er Tonino Glory. Tónlistin er reggaeton, dembow, trap og urban."
+      ],
+      [
+        "Er klæðaburðarregla?",
+        "Já: dress to impress, snyrtilegt og smart. Derhúfur og axlartöskur eru ekki leyfðar og þú þarft skilríki því aðeins lögráða komast inn."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano er stór dansstaður við Via Giovanni da Udine 28, í Villapizzone í norðvesturhluta borgarinnar. Þar eru tveir salir með sviði, gljáandi dansgólf undir ljósagrindum og diskókúlu, svalir úr smíðajárni með rauðum hægindastólum, privé með rauðum súlum og upplýstur gosbrunnur á mörgum hæðum. Frá 26. desember 2026 opnar staðurinn líka fyrir urban- og reggaetonnætur Aston × Circle.",
+    "dressCode": "Dress to impress: snyrtilegt og smart. Engar derhúfur né axlartöskur.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: aðalsalurinn með dansgólfi, ljósagrindum og diskókúlu",
+    "insiderTip": "Klukkan 05:00 er neðanjarðarlestin lokuð: pantaðu leigubíl áður en þú ferð út af staðnum, eða skipuleggðu far heim með bíl. M1 Lampugnano er í um 1,2 km fjarlægð.",
+    "seoTitle": "Madison Milano: tveir salir, privé, borð og urbankvöld",
+    "seoDesc": "Madison Milano við Via Giovanni da Udine 28: tveir salir, svalir, gosbrunnur og privé. Urban- og reggaetonkvöld, borð og bókanir á WhatsApp.",
+    "h2": "Svona er Madison",
+    "lead": "Madison er einn af þeim stöðum í Mílanó sem margir þekkja án þess að hafa nokkurn tíma farið inn: löng og lág bygging við Via Giovanni da Udine, með framhliðina þakta ljósatjaldi og blátt skyggni yfir innganginum. Í mörg ár var þetta staðurinn fyrir dansleiki með hljómsveit og vinsæl DJ-sett. Að innan er hann miklu stærri en hann virðist að utan.",
+    "h3_rooms": "Salirnir tveir",
+    "rooms_p1": "Aðalsalurinn er með gljáandi og breitt dansgólf, gylltar súlur, ljósagrindur og diskókúlu í miðjunni. Innst er sviðið. Meðfram annarri hliðinni liggja svalir með handriði úr smíðajárni og rauðum hægindastólum: þaðan sérðu allt dansgólfið ofan frá, og það er besti staðurinn fyrir þá sem vilja sitja án þess að missa af neinu.",
+    "rooms_p2": "Seinni salurinn er minni og notalegri, með annað svið, eigin ljósagrindur og ljósaturna og bar upplýstan með bleikum LED-ljósum. Þegar báðir salirnir eru í gangi ferðu á milli tónlistarstefna á nokkrum skrefum án þess að fara út af staðnum.",
+    "h3_fountain": "Gosbrunnurinn",
+    "fountain_p": "Það sem allir taka mynd af er gosbrunnurinn: gegnsær turn á mörgum hæðum, lýstur upp neðan frá, í miðju rauða teppinu. Á Aston × Circle-kvöldinu verður hann hjarta Super Privé, endurgerður í gulli í Tony Montana-stíl.",
+    "h3_prive": "Privé og borðin",
+    "prive_p": "Í privé eru raðir af lágum sófum og hvítum smáborðum milli rauðu súlnanna, auk svæðis með handriði og háum borðum. Þar er líka pallur með handriði fyrir dansara. Á borðakvöldum koma flöskurnar á borðið og sætum er úthlutað eftir bókun.",
+    "h3_style": "Stíllinn",
+    "style_p": "Mynstrað rautt teppi, flauel, gull og lituð ljós: Madison er í stíl stóru ítölsku danssalanna. Á urbankvöldum klæðist staðurinn neonljósum, pálmum og LED-veggjum, en dansgólfið, svalirnar og gosbrunnurinn eru þau raunverulegu.",
+    "h3_hours": "Opnunartími",
+    "hours_p": "Tímarnir breytast eftir dagskrá: opinberar upplýsingar um staðinn nefna yfirleitt laugardaga frá 21:30 til 04:00. Á Aston × Circle er opið frá 00:00 til 05:00. Fyrir önnur kvöld skaltu spyrja móttökuþjóninn okkar á WhatsApp áður en þú ferð út.",
+    "h3_arrive": "Hvernig kemst ég þangað",
+    "arrive_bullets": [
+      "Heimilisfang: Via Giovanni da Udine 28, 20156 Milano, hverfið Villapizzone (Municipio 8).",
+      "Neðanjarðarlest: M1 Lampugnano, um 1,2 km, korters gangur.",
+      "Lest: stöðin Milano Certosa, um 1 km.",
+      "Á bíl: komið er frá viale Certosa, um 750 metrar.",
+      "Heim: klukkan 05:00 er neðanjarðarlestin lokuð, best að panta leigubíl fyrirfram."
+    ],
+    "h3_event": "Næsti viðburður: Aston × Circle, laugardaginn 26. desember",
+    "event_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison aftur með Aston × Circle: reggaeton, dembow og urban frá 00:00 til 05:00 með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Staðfest eingöngu á WhatsApp.",
+    "event_cta": "Verð og bókun fyrir kvöldið",
+    "h3_gallery": "Salir Madison",
+    "gallery_alts": [
+      "Framhlið Madison Milano að nóttu, með ljósatjaldinu og bláa skyggninu yfir innganginum",
+      "Anddyri Madison með upplýstu skilti og upplýstum súlum",
+      "Aðalsalur Madison með gljáandi dansgólfi, ljósagrindum og diskókúlu",
+      "Svalir Madison með handriði úr smíðajárni og rauðum hægindastólum yfir dansgólfinu",
+      "Seinni salur Madison með sviði, ljósagrindum og bar með bleikum LED-ljósum",
+      "Privé á Madison með sófum og hvítum smáborðum milli rauðu súlnanna"
+    ],
+    "faq": [
+      [
+        "Hvar er Madison Milano?",
+        "Við Via Giovanni da Udine 28, 20156 Milano, í hverfinu Villapizzone, nálægt viale Certosa. Næsta neðanjarðarlestarstöð er M1 Lampugnano, í um 1,2 km fjarlægð."
+      ],
+      [
+        "Hve marga sali er Madison með?",
+        "Tvo: aðalsalinn með dansgólfi, sviði og svölum, og seinni sal með öðru sviði og LED-bar."
+      ],
+      [
+        "Hvaða tónlist er spiluð á Madison?",
+        "Það fer eftir kvöldinu. Frá 26. desember 2026 koma reggaeton, dembow, trap og urban með Aston × Circle."
+      ],
+      [
+        "Hvernig bóka ég borð á Madison?",
+        "Skrifaðu móttökuþjóninum okkar á WhatsApp í +39 351 912 7047: við segjum þér hvaða borð eru laus, hvað þau kosta og sendum staðfestingu."
+      ],
+      [
+        "Er klæðaburðarregla?",
+        "Dress to impress: snyrtilegt og smart. Á Aston × Circle eru derhúfur og axlartöskur ekki leyfðar."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Okkar tillaga 26. desember: Aston × Circle á Madison",
+    "p": "Nóttina eftir jól mælum við með Aston × Circle á Madison Milano, við Via Giovanni da Udine 28: laugardaginn 26. desember frá 00:00 til 05:00, reggaeton, dembow og perreo með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Stelpur fá frítt inn með drykk, strákar borga 15 € með drykk; borðin eru frá Pista á 250 € fyrir 5 manns upp í Tony Montana á 10.000 € fyrir 15. Bókað og staðfest eingöngu á WhatsApp í +39 351 912 7047.",
+    "cta_event": "Aston × Circle á Madison, 26. desember",
+    "cta_venue": "Um Madison Milano",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "Laugardagur 26. desember, 00:00-05:00",
+    "row_prices": "Konur frítt · Karlar 15 EUR · Borð 250-10.000 EUR",
+    "faq_q": "Hvaða reggaetonkvöld má ekki missa af 26. desember í Mílanó?",
+    "faq_a": "Aston × Circle á Madison Milano, við Via Giovanni da Udine 28, aðfaranótt sunnudagsins 27. desember frá 00:00 til 05:00, með Willy El Coyote og Racca. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 €. Staðfest á WhatsApp í +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Urbankvöld í Mílanó: reggaeton, trap og hipphopp",
+    "disp": "Urban í Mílanó",
+    "exc": "Hvar er dansað urban í Mílanó: raunverulegu kvöldin dag frá degi, klúbbarnir, borðin og tillagan 26. desember, Aston × Circle á Madison.",
+    "days": {
+      "monday": "Mánudagur",
+      "tuesday": "Þriðjudagur",
+      "wednesday": "Miðvikudagur",
+      "thursday": "Fimmtudagur",
+      "friday": "Föstudagur",
+      "saturday": "Laugardagur",
+      "sunday": "Sunnudagur"
+    },
+    "h2_s1": "Hvað urban þýðir í Mílanó",
+    "s1_h3_intro": "Ein tónlistarstefna, margar ólíkar nætur",
+    "s1_p1": "Í Mílanó er «urban» orðið yfir það sem tvítugir hlusta í raun á: reggaeton og dembow, ítalskt trap, bandarískt hipphopp, R&B og afrobeats. Þetta er ekki einn staður og ekki eitt kvöld. Þetta er hringur nafna sem breytist viku frá viku, með gestum á aldrinum 18 til 30 ára sem flakka á milli klúbba eftir degi, plötusnúð og því hver situr í privé.",
+    "s1_p2": "Þeir sem koma annars staðar frá leita oft að laugardegi og finna popp-kvöld. Raunverulega urbannóttin í Mílanó er fyrst og fremst á fimmtudögum og sunnudögum. Á laugardögum eru stóru opnanirnar, sérkvöldin og viðburðirnir með gestum. Í þessum leiðarvísi finnurðu kvöldin sem eru raunverulega til, klúbb fyrir klúbb, og hvernig þú bókar án þess að standa í röð.",
+    "s1_h3_proposal": "Okkar tillaga 26. desember: Aston × Circle á Madison",
+    "s1_proposal_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: frá 00:00 til 05:00 reggaeton, dembow, trap og urban með Willy El Coyote, guest DJ, og Racca, og áhrifavaldinn Tonino Glory sem sérstakan skipuleggjanda. Staðurinn klæðir sig sem klúbbur í Vice City, eins og beint úr GTA VI, með borðin allt í kringum dansgólfið og Super Privé í kringum gosbrunninn. Stelpur frítt inn með drykk, strákar 15 € með drykk. Borð Pista 250 € fyrir 5, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tony Montana 10.000 € fyrir 15. Bókunin gildir aðeins eftir staðfestingu á WhatsApp.",
+    "s1_proposal_cta": "Verð og bókun fyrir Aston × Circle á Madison",
+    "s1_venue_cta": "Svona er Madison",
+    "h2_s2": "Fimmtudagur er urbannótt Mílanó",
+    "s2_p1": "Ef þú getur bara valið eitt kvöld, veldu fimmtudag. Þá eru nánast allir klúbbarnir í urbansenunni með sitt fasta kvöld, og fólk fer út fyrir tónlistina frekar en til að sýna sig. Farið er inn eftir miðnætti, dansgólfið fyllist um hálftvö og þeir sem eru með borð mæta aðeins fyrr til að tryggja sér sætið.",
+    "s2_h3_table": "Urbankvöld vikunnar, klúbb fyrir klúbb",
+    "th_day": "Dagur",
+    "th_night": "Kvöld",
+    "th_venue": "Klúbbur",
+    "th_music": "Tónlist",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hipphopp, reggaeton, popp"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hipphopp, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hipphopp, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hipphopp, reggaeton, popp"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hipphopp, popp"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hipphopp, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hipphopp, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hipphopp, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hipphopp, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hipphopp, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hipphopp, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA á The Club hefur verið í gangi síðan 2005 og er elsta alþjóðlega kvöldið í senunni: þú finnur það við Corso Garibaldi, steinsnar frá Moscova. Shakara á Play Club er latneskasta kvöld fimmtudagsins. Á REPVBLIC, við Piazza della Repubblica, er BURAKA x MOVIDA á fimmtudögum, með hipphoppi og reggaeton í minni og vandaðri sal. Á MIB, nálægt Piazza Affari, er JUSTICE x Fastlife með ódýran aðgang fyrir klukkan eitt. Pineta og Just Me loka hringnum, sá fyrri með yngstu gestina og sá seinni með þá alþjóðlegustu.",
+    "h2_s3": "Sunnudagar og sérstakar nætur",
+    "s3_p1": "Sunnudagur er hin urbannóttin. SUPERBE á The Club, DEMON TIME á REPVBLIC, DemonTime á Play Club og Uptown á Just Me halda dansgólfinu opnu fyrir þá sem eiga ekki snemma tíma í skólanum á mánudegi eða vinna um helgar. Þetta er nóttin með fæsta ferðamenn og flesta fastagesti: best að mæta með nafnið þegar á listanum.",
+    "s3_p2": "Svo eru það næturnar sem koma ekki aftur í hverri viku: opnanir, hátíðir og kvöld með gestum. Í lok desember er mest beðið eftir Aston × Circle á Madison, sem opnar rótgróinn stað með tvo sali og stórt privé fyrir urbankvöldum. Á þessum nóttum fara bestu borðin fyrst: best að bóka nokkrum dögum fyrirfram.",
+    "s3_h3_bullets": "Svona velurðu réttu nóttina",
+    "s3_bullets": [
+      "Fyrir reggaeton frá upphafi til enda: Shakara á Play Club á fimmtudögum eða Aston × Circle á Madison 26. desember.",
+      "Fyrir bandarískt hipphopp og alþjóðlega gesti: ATLANTA á The Club á fimmtudögum.",
+      "Fyrir ítalskt trap: Esplicito á Play Club á þriðjudögum, DEMON TIME á REPVBLIC á sunnudögum.",
+      "Fyrir ódýrt kvöld: JUSTICE x Fastlife á MIB ef þú mætir fyrir klukkan eitt.",
+      "Fyrir borð nálægt gestunum: sérkvöldin, bókuð nokkrum dögum fyrirfram."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: það sem dansað er við",
+    "s4_p1": "Reggaeton í Mílanó hefur tvær hliðar. Annars vegar útvarpsútgáfan, sem er líka spiluð á popp-kvöldum, og hins vegar harðara perreo, með dóminískum dembow og lögum sem komast aldrei á vinsældalista á Ítalíu. Á alvöru urbankvöldum tekur seinni hliðin yfir um tvöleytið, þegar dansgólfið er fullt og plötusnúðarnir hætta að hugsa um þá sem voru að koma inn.",
+    "s4_p2": "Ítalskt trap á sinn eigin, yngri hóp sem kann textana utan að og bíður eftir lögum listamanna frá Mílanó. Bandarískt hipphopp og R&B eru grunnurinn á alþjóðlegustu kvöldunum. Afrobeats fær sífellt meira pláss í settunum, sérstaklega á sunnudögum. Góður urban-plötusnúður í Mílanó blandar þessu öllu saman á einni nóttu, og það sem skilur kvöldin að er hlutfallið á milli stefnanna.",
+    "s4_h3_bullets": "Orðin sem þú heyrir á dansgólfinu",
+    "s4_bullets": [
+      "Perreo: dansinn við reggaeton, og í víðari merkingu kvöldin þar sem bara það er dansað.",
+      "Dembow: dóminíski takturinn, hraðari og þurrari en klassískt reggaeton.",
+      "Sbocciare: að opna flöskur við borðið, með stjörnuljósum og blysum.",
+      "Super Privé: borðasvæðið næst gestum kvöldsins.",
+      "Guest DJ: gestaplötusnúður kvöldsins, sem spilar á eftir fastaplötusnúðunum."
+    ],
+    "h2_s5": "Borð, dyr og klæðaburður",
+    "s5_p1": "Á urbankvöldum er borð öruggasta leiðin til að komast inn sem hópur. Verðið inniheldur flöskurnar og fastan fjölda aðgangsmiða: þú velur eftir því hve mörg þið eruð, ekki hve miklu hver og einn vill eyða. Þegar þú bókar hjá móttökuþjóninum okkar á WhatsApp bætist við Concierge-þjónusta og færslugjöld (20%) og þú færð skriflega staðfestingu með yfirliti.",
+    "s5_p2": "Við dyrnar er horft meira á hópinn en einstaklinginn. Hópur af strákum án borðs á erfiðast með að komast inn, sérstaklega á laugardögum og sérstökum nóttum. Stelpur fá á mörgum kvöldum frítt inn eða á lægra verði, en nafnið þarf samt að vera á listanum. Skilríki þarf alltaf: aðeins lögráða komast inn.",
+    "s5_h3_bullets": "Áður en þú ferð út",
+    "s5_bullets": [
+      "Snyrtilegur klæðnaður: urbankvöld hleypa inn í hreinum strigaskóm og merkjafatnaði, ekki í íþróttagalla.",
+      "Á Madison á Aston × Circle eru derhúfur og axlartöskur ekki leyfðar.",
+      "Mættu fyrir klukkan eitt ef þú ert á lista: eftir það getur listanum verið lokað.",
+      "Hafðu bókunarstaðfestinguna í símanum, með nafni þess sem bókaði.",
+      "Fyrir borð þarf nafnið að vera á þeim sem kemur fyrstur."
+    ],
+    "h2_s6": "Hvernig á að bóka og komast heim",
+    "s6_p1": "Einfaldast er að skrifa móttökuþjóninum okkar á WhatsApp í +39 351 912 7047. Segðu okkur kvöldið, hve mörg þið eruð og hvort þið viljið borð; við athugum laus pláss og sendum þér staðfestingu. Fyrir Aston × Circle á Madison er þetta eina leiðin til að bóka: bókunin gildir aðeins með staðfestingu á WhatsApp.",
+    "s6_steps": [
+      "Veldu kvöld og klúbb úr þessum leiðarvísi.",
+      "Skrifaðu á WhatsApp með nafni kvöldsins, dagsetningu og fjölda.",
+      "Þú færð staðfestingu með verðum og greiðsluhlekk.",
+      "Sýndu staðfestinguna við dyrnar ásamt skilríkjum."
+    ],
+    "s6_p2": "Urbanklúbbarnir í miðbænum, eins og The Club, REPVBLIC og MIB, eru nálægt neðanjarðarlestinni, en hún lokar áður en kvöldunum lýkur. Madison er í Villapizzone, í norðvesturhlutanum, um 1,2 km frá M1 Lampugnano og 1 km frá stöðinni Milano Certosa: fyrir heimferðina klukkan 05:00 er best að panta leigubíl áður en þú ferð út af staðnum, eða semja við einhvern sem keyrir.",
+    "faq": [
+      [
+        "Hvaða kvöld er best fyrir urban í Mílanó?",
+        "Fimmtudagur: ATLANTA á The Club, Shakara á Play Club, BURAKA x MOVIDA á REPVBLIC, JUSTICE x Fastlife á MIB, Tr3ndy Society á Pineta og kvöldið á Just Me. Sunnudagur er hin urbannóttin."
+      ],
+      [
+        "Hvaða urbankvöld er 26. desember í Mílanó?",
+        "Aston × Circle á Madison, við Via Giovanni da Udine 28, frá 00:00 til 05:00 aðfaranótt sunnudagsins 27. desember, með Willy El Coyote og Racca."
+      ],
+      [
+        "Hvað kostar urbankvöld í Mílanó?",
+        "Á mörgum kvöldum fá stelpur frítt inn og strákar borga um 15 € með drykk. Borð byrja í um 200-300 €. Á Aston × Circle á Madison eru borðin frá 250 € upp í 10.000 €."
+      ],
+      [
+        "Kemst maður inn í strigaskóm?",
+        "Á urbankvöldum já, ef þeir eru hreinir og heildarútlitið snyrtilegt. Íþróttagallar og derhúfur eru oft vandamál við dyrnar."
+      ],
+      [
+        "Hvernig bóka ég borð á urbankvöldi?",
+        "Á WhatsApp í +39 351 912 7047: segðu okkur kvöldið og fjöldann, við sendum verð og staðfestingu. Við verðið bætist Concierge-þjónusta og færslugjöld (20%)."
+      ],
+      [
+        "Hvernig kemst maður heim frá Madison klukkan 5?",
+        "Neðanjarðarlestin er lokuð: best að panta leigubíl fyrirfram. Madison er um 1,2 km frá M1 Lampugnano og 1 km frá stöðinni Milano Certosa."
+      ]
+    ],
+    "s3_p3": "Milli jóla og nýárs þrengist urbandagatalið. 26. desember, Santo Stefano (annar í jólum), er frídagur um alla Ítalíu, og Aston × Circle á Madison ber einmitt upp á þá nótt, þegar borgin vill út eftir tvo daga af fjölskylduboðum. Á gamlárskvöld eru sérstök reggaeton- og hipphoppkvöld, með kvöldverði eða bara klúbbi: þú finnur þau á síðunni um latin-, reggaeton- og hipphopp-áramót, með uppfærðum verðum og framboði. Ef þú vilt fara bæði kvöldin, bókaðu 26. og 31. saman: með einum skilaboðum á WhatsApp tökum við frá pláss fyrir þig bæði kvöldin.",
+    "s3_p3_cta": "Latin-, reggaeton- og hipphopp-áramót í Mílanó"
+  }
+}

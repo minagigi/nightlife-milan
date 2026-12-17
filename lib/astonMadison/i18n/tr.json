@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle, Madison Milano'da: urban ve reggaeton gecesi, 26 Aralık Cumartesi",
+    "shortDescription": "26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece, 00:00'dan 05:00'e kadar, Via Giovanni da Udine 28'deki Madison, Aston × Circle ile yeniden açılıyor: Willy El Coyote ve Racca ile reggaeton, dembow ve urban, özel organizatör Tonino Glory. Kadınlara içkiyle birlikte giriş ücretsiz, erkeklere içkiyle birlikte 15 €, masalar 250 €'dan 10.000 €'ya kadar. Rezervasyon ve onay yalnızca WhatsApp'tan: +39 351 912 7047.",
+    "seoSummary": "Aston × Circle, Madison Milano'nun (Via Giovanni da Udine 28) urban ve reggaeton gecesi: 26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece, 2026, 00:00-05:00 arası. DJ kabininde Willy El Coyote ve Racca, özel organizatör Tonino Glory. Kadın girişi bir içkiyle ücretsiz, erkek girişi bir içkiyle 15 €; masalar Pista 250 € (5 kişi), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tony Montana 10.000 € (15). Her rezervasyon ancak WhatsApp'tan +39 351 912 7047 üzerinden onaylandıktan sonra geçerlidir.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Noel'den sonraki gece Madison kabuk değiştiriyor",
+    "intro_p1": "Via Giovanni da Udine 28'deki Madison, Milano'nun kuzeybatısında köklü bir dans mekânı: iki büyük salon, ferforje korkuluklu bir balkon ve ışıklı fıskiyesiyle bilinir. 26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece mekânı latin ve urban formatı Aston, Circle topluluğuyla birlikte devralıyor. 00:00'dan 05:00'e kadar dans var: ilk şarkıdan sonuncusuna reggaeton, dembow, trap ve urban.",
+    "intro_p2": "Bir geceliğine Madison, sanki GTA VI'dan çıkmış bir Vice City kulübüne dönüşüyor: pembe ve turkuaz neonlar, palmiyeler, aynalar ve altın, Tony Montana tarzında yenilenen fıskiye ve dans pistinin çevresine dizilmiş şişe açma masaları. Gecenin özel organizatörü influencer Tonino Glory.",
+    "h2_lineup": "Kim çalıyor, kim organize ediyor",
+    "lineup_willy": "Willy El Coyote, guest DJ: pisti dolduran reggaeton ve dembow.",
+    "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop ve İtalyan trap.",
+    "lineup_tonino": "Tonino Glory, özel organizatör: kendi topluluğunu ve Super Privé misafirlerini getiriyor.",
+    "lineup_note": "Super Privé'ye trap sahnesinden sanatçılar ve misafirler, influencer'lar, dansçılar ve go go girls geliyor. İsimleri kesinleşir kesinleşmez duyuracağız.",
+    "h2_prices": "Gecenin fiyatları",
+    "th_formula": "Seçenek",
+    "th_people": "Kişi",
+    "th_price": "Fiyat",
+    "row_donna": "Kadın girişi, bir içkiyle",
+    "row_uomo": "Erkek girişi, bir içkiyle",
+    "row_pista": "Pista masası",
+    "row_prive": "Privé masası",
+    "row_superprive": "Super Privé masası, gecenin misafirleriyle",
+    "row_elite": "Elite masası",
+    "row_tony": "Tony Montana masası, tek bir tane var",
+    "people_one": "1 kişi",
+    "people_n": "{n} kişi",
+    "free": "Ücretsiz",
+    "prices_note": "Bunlar gecenin fiyat listesi. WhatsApp'taki konsiyerjimiz üzerinden rezervasyon yaptığınızda Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir. Masa, belirtilen kişi sayısının tamamı için geçerlidir; şişeler mekânın menüsünden seçilir.",
+    "h2_whatsapp": "Nasıl rezervasyon yapılır: onay yalnızca WhatsApp'tan gelir",
+    "wa_p": "Bu gece için sitede otomatik satın alma yok: her giriş ve her masa, ancak konsiyerjimiz WhatsApp'tan onayladığında geçerli olur. Böylece kaç kişi olduğunuzu, listeye kimin adını yazacağımızı ve sizi nereye oturtacağımızı biliriz.",
+    "wa_steps": [
+      "WhatsApp'tan +39 351 912 7047'ye yaz: «Aston × Circle, Madison, 26 Aralık».",
+      "Adını, kaç kız ve kaç erkek olduğunuzu, masa istiyorsanız hangisini yaz.",
+      "Özetle birlikte onayı ve güvenli ödeme linkini al.",
+      "Gece Madison'ın kapısında onayı geçerli bir kimlikle birlikte göster."
+    ],
+    "wa_cta": "WhatsApp'tan onayla",
+    "wa_warning": "WhatsApp onayı olmadan rezervasyon geçerli değildir.",
+    "h2_bottles": "Madison'ın bu geceki şişe listesi",
+    "bottles_p": "Şişe fiyatları, masa için seçilir:",
+    "bottles_groups": {
+      "champagne": "Şampanya",
+      "tequila": "Tekila",
+      "vodka": "Votka",
+      "gin": "Cin",
+      "rum_whisky": "Rom ve viski"
+    },
+    "h2_night": "Gece boyunca neler oluyor",
+    "night_bullets": [
+      "İki salon açık, 05:00'e kadar reggaeton, dembow ve urban.",
+      "Küplerde ve sahnede dansçılar ve hostesler.",
+      "GTA VI ve Scarface tarzında photo booth: kızlar ve erkekler için Tony Montana pozu.",
+      "Madison'ın altınla yenilenen fıskiyesinin çevresinde, gecenin misafirleriyle Super Privé.",
+      "Dans pistinin çevresinde şişeli ve maytaplı masalar."
+    ],
+    "h2_info": "Çıkmadan önce bilmen gerekenler",
+    "info_bullets": [
+      "Yalnızca 18 yaş üstü, kimlikle.",
+      "Dress code: dress to impress, bakımlı ve şık bir görünüm.",
+      "Şapka ve bel çantasıyla girilmiyor.",
+      "Adres: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosa civarı).",
+      "Satın alma sonrası iade yok. Gece iptal edilirse iade garanti."
+    ],
+    "h2_gallery": "26'sı gecesi Madison nasıl olacak",
+    "gallery_note": "Görseller gecenin dekorunu gösteriyor.",
+    "img_alt": [
+      "Madison Milano'da Aston × Circle resmi afişi, 26 Aralık Cumartesi 00:00'dan itibaren, guest DJ Willy El Coyote ve Racca",
+      "Madison'ın altınla yenilenen fıskiyesinin çevresindeki privé alanı, masalar, şampanya ve yanan maytaplar",
+      "Madison sahnesinde ledwall'daki Aston logosunun önünde dansçılar, pist onları telefonla çekiyor",
+      "Madison'da GTA VI ve Scarface tarzı photo booth, palmiyeli ledwall önünde poz veren gençler",
+      "Madison'da dev Aston logosuyla DJ kabininde bir DJ ve elleri havada dolu pist"
+    ],
+    "h2_venue": "Mekân: Madison Milano",
+    "venue_p": "İki salon, ana pistin üzerindeki balkon, kırmızı sütunlu privé alanı ve katlı fıskiye: Madison sayfasında mekânın yapısını ve nasıl gidileceğini bulursun.",
+    "venue_cta": "Madison Milano sayfası",
+    "guide_cta_reggaeton": "Milano'da reggaeton geceleri rehberi",
+    "guide_cta_urban": "Milano'da urban geceler rehberi",
+    "faq": [
+      [
+        "Aston × Circle, Madison'da saat kaçta başlayıp bitiyor?",
+        "Giriş 26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece, 2026, saat 00:00'da başlıyor; dans 05:00'e kadar sürüyor."
+      ],
+      [
+        "Giriş ne kadar?",
+        "Kadınlar için giriş bir içkiyle ücretsiz, erkekler için bir içkiyle 15 €. Her durumda WhatsApp'tan +39 351 912 7047 üzerinden onay gerekiyor."
+      ],
+      [
+        "Masalar ne kadar ve kaç kişi alıyor?",
+        "Pista 5 kişi için 250 €, Privé 6 kişi için 600 €, Super Privé 6 kişi için 900 €, Elite 10 kişi için 3.000 €, Tony Montana 15 kişi için 10.000 €. Fiyata Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir."
+      ],
+      [
+        "Doğrudan siteden rezervasyon yapabilir miyim?",
+        "Hayır. Bu gece için rezervasyon ancak konsiyerjimiz WhatsApp'tan +39 351 912 7047 üzerinden onayladıktan sonra geçerli."
+      ],
+      [
+        "Kim çalıyor?",
+        "DJ kabininde guest DJ Willy El Coyote ve Racca var. Özel organizatör Tonino Glory. Müzik: reggaeton, dembow, trap ve urban."
+      ],
+      [
+        "Dress code var mı?",
+        "Evet: dress to impress, bakımlı ve şık bir görünüm. Şapka ve bel çantasıyla girilmiyor; yalnızca 18 yaş üstü girebildiği için kimlik şart."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Madison Milano, şehrin kuzeybatısında, Villapizzone'da, Via Giovanni da Udine 28'de büyük bir dans mekânı. Sahneli iki salonu, truss ışıklar ve disko topu altında parlak bir pisti, kırmızı koltuklu ferforje bir balkonu, kırmızı sütunlu bir privé alanı ve ışıklı, katlı bir fıskiyesi var. 26 Aralık 2026'dan itibaren Aston × Circle'ın urban ve reggaeton gecelerine de kapılarını açıyor.",
+    "dressCode": "Dress to impress: bakımlı ve şık bir görünüm. Şapka ve bel çantası yok.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28: pist, truss ışıklar ve disko topuyla ana salon",
+    "insiderTip": "Saat 05:00'te metro kapalı: taksiyi mekândan çıkmadan ayarla ya da dönüşü arabayla planla. M1 Lampugnano yaklaşık 1,2 km uzakta.",
+    "seoTitle": "Madison Milano: iki salon, privé, masalar ve urban geceler",
+    "seoDesc": "Via Giovanni da Udine 28'deki Madison Milano: iki salon, balkon, fıskiye ve privé. Urban ve reggaeton geceleri, masalar ve WhatsApp'tan rezervasyon.",
+    "h2": "Madison'ın içi nasıl",
+    "lead": "Madison, Milano'da pek çok kişinin hiç içine girmeden bildiği mekânlardan biri: Via Giovanni da Udine'de uzun ve alçak bir depo binası, cephesi ışık perdesiyle kaplı, girişin üstünde mavi bir tente. Yıllarca orkestralı dans gecelerinin ve ticari DJ setlerinin adresi oldu. İçerisi dışarıdan göründüğünden çok daha büyük.",
+    "h3_rooms": "İki salon",
+    "rooms_p1": "Ana salonda geniş ve parlak bir pist, altın sütunlar, ışıklı truss sistemleri ve ortada bir disko topu var. Arkada sahne. Bir yanda ferforje korkuluklu, kırmızı koltuklu bir balkon uzanıyor: oradan bütün pisti yukarıdan görürsün; oturup hiçbir şeyi kaçırmamak isteyenler için en iyi yer.",
+    "rooms_p2": "İkinci salon daha samimi: ayrı bir sahne, kendi truss ve ışık kuleleri, pembe LED'li ışıklı bir bar. İki salon birlikte çalıştığında mekândan çıkmadan birkaç adımda bir müzikten diğerine geçersin.",
+    "h3_fountain": "Fıskiye",
+    "fountain_p": "Herkesin fotoğrafını çektiği parça fıskiye: kırmızı halının ortasında, alttan aydınlatılan şeffaf, katlı bir kule. Aston × Circle gecesi Tony Montana tarzında altınla yenilenip Super Privé'nin kalbi oluyor.",
+    "h3_prive": "Privé ve masalar",
+    "prive_p": "Privé alanında kırmızı sütunların arasında alçak koltuk sıraları ve beyaz sehpalar var, bir de korkuluklu, yüksek masalı bir bölüm. Gösteriler için korkuluklu bir küp de bulunuyor. Masalı gecelerde şişeler masaya gelir, yerler rezervasyona göre verilir.",
+    "h3_style": "Tarz",
+    "style_p": "Desenli kırmızı halı, kadife, altın ve renkli ışıklar: Madison'da büyük İtalyan dans salonlarının havası var. Urban geceler için mekân neon, palmiye ve ledwall'la giyiniyor ama pist, balkon ve fıskiye gerçek haliyle kalıyor.",
+    "h3_hours": "Saatler",
+    "hours_p": "Saatler programa göre değişir: mekânın herkese açık sayfalarında genelde Cumartesi 21:30-04:00 yazar. Aston × Circle için giriş 00:00-05:00 arası. Diğer geceler için çıkmadan önce WhatsApp'tan konsiyerje sor.",
+    "h3_arrive": "Nasıl gidilir",
+    "arrive_bullets": [
+      "Adres: Via Giovanni da Udine 28, 20156 Milano, Villapizzone semti (Municipio 8).",
+      "Metro: M1 Lampugnano, yaklaşık 1,2 km, yürüyerek on beş dakika.",
+      "Tren: Milano Certosa istasyonu, yaklaşık 1 km.",
+      "Arabayla: viale Certosa'dan gelinir, yaklaşık 750 metre.",
+      "Dönüş: 05:00'te metro kapalı, taksiyi önceden ayarlamak iyi olur."
+    ],
+    "h3_event": "Sıradaki etkinlik: Aston × Circle, 26 Aralık Cumartesi",
+    "event_p": "26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece Madison, Aston × Circle ile yeniden açılıyor: 00:00-05:00 arası Willy El Coyote ve Racca ile reggaeton, dembow ve urban, özel organizatör Tonino Glory. Kadınlar bir içkiyle ücretsiz, erkekler bir içkiyle 15 €, masalar 250 €'dan 10.000 €'ya. Onay yalnızca WhatsApp'tan.",
+    "event_cta": "Gecenin fiyatları ve rezervasyon",
+    "h3_gallery": "Madison'ın salonları",
+    "gallery_alts": [
+      "Gece Madison Milano'nun cephesi, ışık perdesi ve girişin üstünde mavi tente",
+      "Madison'ın fuayesi, ışıklı tabela ve aydınlatılmış küçük sütunlar",
+      "Madison'ın ana salonu, parlak pist, truss ışıklar ve disko topu",
+      "Madison'ın balkonu, pistin üzerinde ferforje korkuluk ve kırmızı koltuklar",
+      "Madison'ın ikinci salonu, sahne, truss ışıklar ve pembe LED'li bar",
+      "Madison'ın privé alanı, kırmızı sütunlar arasında koltuklar ve beyaz sehpalar"
+    ],
+    "faq": [
+      [
+        "Madison Milano nerede?",
+        "Via Giovanni da Udine 28, 20156 Milano, Villapizzone semtinde, viale Certosa'ya yakın. En yakın metro M1 Lampugnano, yaklaşık 1,2 km."
+      ],
+      [
+        "Madison'da kaç salon var?",
+        "İki: pist, sahne ve balkonlu ana salon ve ayrı sahnesi ve LED'li barıyla ikinci salon."
+      ],
+      [
+        "Madison'da hangi müzikle dans ediliyor?",
+        "Geceye bağlı. 26 Aralık 2026'dan itibaren Aston × Circle ile reggaeton, dembow, trap ve urban geliyor."
+      ],
+      [
+        "Madison'da masa nasıl ayırtılır?",
+        "WhatsApp'tan +39 351 912 7047 üzerinden konsiyerjimize yaz: boş masaları ve fiyatları söyleyip onayı gönderiyoruz."
+      ],
+      [
+        "Dress code var mı?",
+        "Dress to impress: bakımlı ve şık bir görünüm. Aston × Circle'da şapka ve bel çantasıyla girilmiyor."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "26 Aralık önerimiz: Aston × Circle, Madison'da",
+    "p": "Noel'den sonraki gece için önerimiz Via Giovanni da Udine 28'deki Madison Milano'da Aston × Circle: 26 Aralık Cumartesi 00:00-05:00, Willy El Coyote ve Racca ile reggaeton, dembow ve perreo, özel organizatör Tonino Glory. Kızlar bir içkiyle ücretsiz giriyor, erkekler bir içkiyle 15 € ödüyor; masalar 5 kişilik 250 €'luk Pista'dan 15 kişilik 10.000 €'luk Tony Montana'ya kadar. Rezervasyon ve onay yalnızca WhatsApp'tan, +39 351 912 7047.",
+    "cta_event": "Aston × Circle, Madison'da, 26 Aralık",
+    "cta_venue": "Madison Milano sayfası",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "26 Aralık Cumartesi, 00:00-05:00",
+    "row_prices": "Kadın ücretsiz · Erkek 15 EUR · Masalar 250-10.000 EUR",
+    "faq_q": "26 Aralık'ta Milano'da kaçırılmayacak reggaeton gecesi hangisi?",
+    "faq_a": "Via Giovanni da Udine 28'deki Madison Milano'da Aston × Circle: 26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece 00:00-05:00 arası, Willy El Coyote ve Racca ile. Kadınlar bir içkiyle ücretsiz, erkekler bir içkiyle 15 €, masalar 250 €'dan başlıyor. Onay WhatsApp'tan, +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Milano'da urban geceler: reggaeton, trap ve hip hop",
+    "disp": "Milano'da urban",
+    "exc": "Milano'da urban nerede dans edilir: gün gün gerçek geceler, kulüpler, masalar ve 26 Aralık önerimiz, Madison'da Aston × Circle.",
+    "days": {
+      "monday": "Pazartesi",
+      "tuesday": "Salı",
+      "wednesday": "Çarşamba",
+      "thursday": "Perşembe",
+      "friday": "Cuma",
+      "saturday": "Cumartesi",
+      "sunday": "Pazar"
+    },
+    "h2_s1": "Milano'da urban ne demek",
+    "s1_h3_intro": "Tek tür, birbirinden farklı geceler",
+    "s1_p1": "Milano'da «urban», yirmili yaşlardakilerin gerçekten dinlediği her şeyi bir araya getiren kelime: reggaeton ve dembow, İtalyan trap, Amerikan hip hop, R&B ve afrobeats. Tek bir mekân da değil, tek bir gece de. Haftadan haftaya değişen isimlerden oluşan bir çevre; 18-30 yaş arası bir kalabalık güne, DJ'e ve privé'de kimin olduğuna göre kulüpten kulübe geçiyor.",
+    "s1_p2": "Dışarıdan gelenler genelde Cumartesi'yi arar ve ticari gecelere denk gelir. Milano'da gerçek urban gece özellikle Perşembe ve Pazar. Cumartesi'ye büyük açılışlar, özel geceler ve misafirli etkinlikler kalıyor. Bu rehberde gerçekten var olan geceleri mekân mekân ve sıra beklemeden nasıl rezervasyon yapacağını bulacaksın.",
+    "s1_h3_proposal": "26 Aralık önerimiz: Aston × Circle, Madison'da",
+    "s1_proposal_p": "26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece Via Giovanni da Udine 28'deki Madison, Aston × Circle ile yeniden açılıyor: 00:00-05:00 arası guest DJ Willy El Coyote ve Racca ile reggaeton, dembow, trap ve urban, özel organizatör olarak influencer Tonino Glory. Mekân, sanki GTA VI'dan çıkmış bir Vice City kulübüne bürünüyor; masalar pistin çevresinde, Super Privé fıskiyenin etrafında. Kızlar bir içkiyle ücretsiz, erkekler bir içkiyle 15 €. Masalar: Pista 5 kişi 250 €, Privé 6 kişi 600 €, Super Privé 6 kişi 900 €, Elite 10 kişi 3.000 €, Tony Montana 15 kişi 10.000 €. Rezervasyon ancak WhatsApp onayından sonra geçerli.",
+    "s1_proposal_cta": "Madison'da Aston × Circle fiyatları ve rezervasyon",
+    "s1_venue_cta": "Madison'ın içi nasıl",
+    "h2_s2": "Perşembe, Milano'nun urban gecesi",
+    "s2_p1": "Tek bir gece seçeceksen Perşembe'yi seç. Urban çevresindeki kulüplerin neredeyse hepsinin sabit gecesi o gün, ve kalabalık görünmek için değil müzik için çıkıyor. Gece yarısından sonra girilir, pist bir buçuğa doğru dolar; masası olanlar yerini almak için biraz erken gelir.",
+    "s2_h3_table": "Haftanın urban geceleri, mekân mekân",
+    "th_day": "Gün",
+    "th_night": "Gece",
+    "th_venue": "Mekân",
+    "th_music": "Müzik",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, reggaeton, ticari"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hip hop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hip hop, reggaeton, ticari"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hip hop, ticari"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hip hop, R&B, trap"
+      }
+    ],
+    "s2_p2": "The Club'daki ATLANTA 2005'ten beri sürüyor ve çevrenin en uzun soluklu uluslararası gecesi: Corso Garibaldi'de, Moscova'ya iki adım mesafede. Play Club'daki Shakara Perşembe'nin en latin gecesi. Piazza della Repubblica'daki REPVBLIC'te Perşembe günleri BURAKA x MOVIDA var: daha küçük ve özenli bir salonda hip hop ve reggaeton. Piazza Affari yakınındaki MIB'de JUSTICE x Fastlife'ın girişi saat birden önce ucuz. Pineta ve Just Me çemberi tamamlıyor: ilkinde daha genç, ikincisinde daha uluslararası bir kalabalık.",
+    "h2_s3": "Pazar ve özel geceler",
+    "s3_p1": "Pazar ikinci urban gecesi. The Club'da SUPERBE, REPVBLIC'te DEMON TIME, Play Club'da DemonTime ve Just Me'de Uptown, Pazartesi sabah erken dersi olmayanlar ya da hafta sonu çalışanlar için pisti açık tutuyor. Turistin en az, müdavimin en çok olduğu gece: adın listede olarak gitmek iyi olur.",
+    "s3_p2": "Bir de her hafta dönmeyen geceler var: açılışlar, festivaller ve misafirli geceler. Aralık sonunda en çok beklenen, iki salonlu ve büyük privé alanlı köklü bir mekânı urban gecelere açan Madison'daki Aston × Circle. Bu gecelerde en iyi masalar ilk gider: birkaç gün önceden rezervasyon yapmak iyi olur.",
+    "s3_h3_bullets": "Doğru geceyi nasıl seçersin",
+    "s3_bullets": [
+      "Baştan sona reggaeton için: Perşembe Play Club'da Shakara ya da 26 Aralık'ta Madison'da Aston × Circle.",
+      "Amerikan hip hop ve uluslararası kalabalık için: Perşembe The Club'da ATLANTA.",
+      "İtalyan trap için: Salı Play Club'da Esplicito, Pazar REPVBLIC'te DEMON TIME.",
+      "Az harcamak için: saat birden önce girerek MIB'de JUSTICE x Fastlife.",
+      "Misafirlere yakın bir masa için: birkaç gün önceden ayırtılan özel geceler."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro: ne dans ediliyor",
+    "s4_p1": "Milano'da reggaeton'un iki yüzü var. Ticari gecelerde de çalan radyo reggaeton'u var, bir de Dominik dembow'u ve İtalya'da listelere girmeyen parçalarıyla daha sert perreo var. Gerçek urban gecelerde ikinci yüz saat ikiye doğru öne geçer; pist dolmuştur ve DJ'ler yeni girenleri düşünmeyi bırakır.",
+    "s4_p2": "İtalyan trap'in kendine ait, daha genç bir kitlesi var: sözleri ezbere bilir ve Milanolu sanatçıların parçalarını bekler. Amerikan hip hop ve R&B en uluslararası gecelerin temeli olmaya devam ediyor. Afrobeats setlere giderek daha çok giriyor, özellikle Pazar. Milano'da iyi bir urban DJ bunların hepsini tek gecede karıştırır; bir geceyi diğerinden ayıran da bu türlerin oranı.",
+    "s4_h3_bullets": "Pistte duyacağın kelimeler",
+    "s4_bullets": [
+      "Perreo: reggaeton dansı, geniş anlamda yalnızca onun dans edildiği geceler.",
+      "Dembow: Dominik ritmi, klasik reggaeton'dan daha hızlı ve daha kuru.",
+      "Sbocciare: masada şişe açmak, maytap ve sparkler'larla.",
+      "Super Privé: gecenin misafirlerine en yakın masa alanı.",
+      "Guest DJ: gecenin konuk DJ'i, resident'lardan sonra çalar."
+    ],
+    "h2_s5": "Masalar, kapı ve dress code",
+    "s5_p1": "Urban gecelerde grupça girmenin en garanti yolu masa. Fiyata şişeler ve sabit sayıda giriş dahil: kişi başı ne kadar harcamak istediğinize göre değil, kaç kişi olduğunuza göre seçilir. WhatsApp'taki konsiyerjimizle rezervasyon yaptığında Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir ve özetli yazılı onay alırsın.",
+    "s5_p2": "Kapıda tek kişiden çok gruba bakılır. Masası olmayan, yalnızca erkeklerden oluşan grup en çok risk alan grup, özellikle Cumartesi ve özel gecelerde. Kızlar birçok gecede ücretsiz ya da indirimli girer ama yine de adın listede olması gerekir. Kimlik her zaman şart: yalnızca 18 yaş üstü girilir.",
+    "s5_h3_bullets": "Çıkmadan önce",
+    "s5_bullets": [
+      "Bakımlı görünüm: urban geceler temiz sneaker ve markalı streetwear'ı kabul eder, spor salonu eşofmanını değil.",
+      "Madison'da Aston × Circle için şapka ve bel çantasıyla girilmiyor.",
+      "Listedeysen en geç saat birde kapıda ol: sonrasında liste kapanabilir.",
+      "Rezervasyon onayını, rezervasyonu yapanın adıyla birlikte telefonunda tut.",
+      "Masalarda isim, ilk gelen kişinin adı olmalı."
+    ],
+    "h2_s6": "Nasıl rezervasyon yapılır, eve nasıl dönülür",
+    "s6_p1": "En kolayı WhatsApp'tan +39 351 912 7047 üzerinden konsiyerjimize yazmak. Geceyi, kaç kişi olduğunuzu ve masa isteyip istemediğinizi söyle; boş yerlere bakıp onayı gönderelim. Madison'da Aston × Circle için tek rezervasyon yolu bu: rezervasyon yalnızca WhatsApp onayıyla geçerli.",
+    "s6_steps": [
+      "Bu rehberden geceyi ve mekânı seç.",
+      "WhatsApp'tan gecenin adını, tarihi ve kaç kişi olduğunuzu yaz.",
+      "Fiyatlarla birlikte onayı ve ödeme linkini al.",
+      "Kapıda onayı kimlikle birlikte göster."
+    ],
+    "s6_p2": "The Club, REPVBLIC ve MIB gibi merkezdeki urban kulüpler metroya yakın ama metro geceler bitmeden kapanıyor. Madison kuzeybatıda, Villapizzone'da; M1 Lampugnano'ya yaklaşık 1,2 km, Milano Certosa istasyonuna 1 km: 05:00'te dönmek için taksiyi mekândan çıkmadan ayarla ya da arabayla gelen biriyle anlaş.",
+    "faq": [
+      [
+        "Milano'da urban için en iyi gece hangisi?",
+        "Perşembe: The Club'da ATLANTA, Play Club'da Shakara, REPVBLIC'te BURAKA x MOVIDA, MIB'de JUSTICE x Fastlife, Pineta'da Tr3ndy Society ve Just Me'nin gecesi. Pazar ikinci urban gecesi."
+      ],
+      [
+        "26 Aralık'ta Milano'da hangi urban gecesi var?",
+        "Via Giovanni da Udine 28'deki Madison'da Aston × Circle: 26 Aralık Cumartesi'yi 27 Aralık Pazar'a bağlayan gece 00:00-05:00, Willy El Coyote ve Racca ile."
+      ],
+      [
+        "Milano'da bir urban gecesi ne kadar tutar?",
+        "Birçok gecede kızlar ücretsiz girer, erkekler bir içkiyle 15 € civarı öder. Masalar yaklaşık 200-300 €'dan başlar. Madison'daki Aston × Circle'da masalar 250 €'dan 10.000 €'ya kadar."
+      ],
+      [
+        "Sneaker'la girilir mi?",
+        "Urban gecelerde evet, temizse ve görünüm bakımlıysa. Eşofman ve şapka kapıda sık sık sorun çıkarır."
+      ],
+      [
+        "Urban gecesinde masa nasıl ayırtılır?",
+        "WhatsApp'tan +39 351 912 7047: geceyi ve kişi sayısını söyle, fiyatları ve onayı gönderelim. Fiyata Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir."
+      ],
+      [
+        "Madison'dan saat 5'te eve nasıl dönülür?",
+        "Metro kapalı: taksiyi önceden ayarlamak iyi olur. Madison, M1 Lampugnano'ya yaklaşık 1,2 km, Milano Certosa istasyonuna 1 km uzaklıkta."
+      ]
+    ],
+    "s3_p3": "Noel ile yılbaşı arasında urban takvimi sıkışıyor. 26 Aralık, Santo Stefano, İtalya'nın her yerinde resmi tatil; Madison'daki Aston × Circle da tam o geceye denk geliyor, iki gün aile sofralarından sonra şehrin dışarı çıkmak istediği geceye. 31 Aralık için reggaeton ve hip hop'un kendi partileri var, yemekli ya da yalnızca kulüp: güncel fiyat ve müsaitlikle latin, reggaeton ve hip hop yılbaşı sayfasında bulursun. İki geceyi de yapmak istiyorsan 26'sını ve 31'ini birlikte ayırt: WhatsApp'tan tek mesajla ikisinde de yerini tutarız.",
+    "s3_p3_cta": "Milano'da latin, reggaeton ve hip hop yılbaşı"
+  }
+}

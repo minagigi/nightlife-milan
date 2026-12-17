@@ -861,6 +861,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'bischeri-milano', id: 'v-bischeri', brandSlug: 'bischeri', aliases: ['bischeri', 'i-bischeri', 'i-bischeri-milano', 'bischeri-navigli', 'i-bischeri-darsena'] },
   { canonicalSlug: 'gate-milano', id: 'v-gate', brandSlug: 'gate', aliases: ['gate', 'gate-club', 'gate-milan', 'gate-club-milano'] },
   { canonicalSlug: 'pelledoca-milano', id: 'v-pelledoca', brandSlug: 'pelledoca', aliases: ['pelledoca', 'pelledoca-music-and-food', 'pelledoca-forlanini', 'pelledoca-idroscalo'] },
+  { canonicalSlug: 'madison-milano', id: 'v-madison', brandSlug: 'madison', aliases: ['madison', 'madison-music-hall', 'music-hall-madison', 'new-madison-milano', 'madison-milano-music'] },
   {
     canonicalSlug: 'justme-garda-lake',
     id: 'v-justme-garda',
@@ -1758,6 +1759,7 @@ export function registerMockEventSlugs35(slugMap: Partial<Record<LocaleCode, str
 // and Node SSR share 100% identical slug maps (eliminating Edge-vs-Node canonical mismatch).
 const STATIC_MOCK_EVENT_SPECS: ReadonlyArray<readonly [string, string]> = [
   ['keinemusik-milan-25-september-2026', 'keinemusik-milan-25-september-2026'],
+  ['aston-circle-madison-urban-reggaeton-26-12-2026', 'aston-circle-madison-milano-urban-reggaeton-26-12-2026'],
   ['flower-power-ibiza-justme-12-06-2026', 'flower-power-ibiza-justme-12-06-2026'],
   ['fashion-week-night-justme-20-06-2026', 'fashion-week-justme-20-06-2026'],
   ['uncle-waffles-tyga-justme-25-06-2026', 'uncle-waffles-tyga-justme-25-06-2026'],
@@ -2603,6 +2605,7 @@ const ACTIVE_VENUE_EVENT_MATCHERS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?:^|-)(?:bischeri)(?:-|$)/i, 'bischeri-milano'],
   [/(?:^|-)(?:gate-milano|gate-club|gate)(?:-|$)/i, 'gate-milano'],
   [/(?:^|-)(?:pelledoca)(?:-|$)/i, 'pelledoca-milano'],
+  [/(?:^|-)(?:madison)(?:-|$)/i, 'madison-milano'],
   [/(?:^|-)(?:philipps|philipp-plein)(?:-|$)/i, 'philipps-milano'],
   [/(?:^|-)(?:armani-prive)(?:-|$)/i, 'armani-prive-milano'],
   [/(?:^|-)(?:volt-club|volt-milano|volt)(?:-|$)/i, 'volt-club-milano'],

@@ -1,0 +1,367 @@
+{
+  "event": {
+    "title": "Aston × Circle au Madison Milano : soirée urban et reggaeton, samedi 26 décembre",
+    "shortDescription": "Dans la nuit du samedi 26 au dimanche 27 décembre, de 00:00 à 05:00, le Madison de la Via Giovanni da Udine 28 rouvre avec Aston × Circle : reggaeton, dembow et urban avec Willy El Coyote et Racca, organisateur spécial Tonino Glory. Filles gratuit avec un verre, garçons 15 € avec un verre, tables de 250 € à 10 000 €. Réservation et confirmation uniquement sur WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle est la soirée urban et reggaeton du Madison Milano (Via Giovanni da Udine 28) dans la nuit du samedi 26 au dimanche 27 décembre 2026, de 00:00 à 05:00. Aux platines Willy El Coyote et Racca, organisateur spécial Tonino Glory. Entrée fille gratuite avec un verre, garçon 15 € avec un verre ; tables Pista 250 € (5 personnes), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tony Montana 10 000 € (15). Chaque réservation n'est valable qu'après confirmation sur WhatsApp +39 351 912 7047.",
+    "kicker": "New Opening · Madison Milano",
+    "h2_intro": "Le lendemain de Noël, le Madison change de peau",
+    "intro_p1": "Le Madison, Via Giovanni da Udine 28, est un dancing historique du nord-ouest de Milan, avec deux grandes salles, une galerie en fer forgé et sa fontaine illuminée. Dans la nuit du samedi 26 au dimanche 27 décembre, il passe aux mains d'Aston, le format latino et urban, avec la communauté de Circle. On danse de 00:00 à 05:00 : reggaeton, dembow, trap et urban, du premier au dernier morceau.",
+    "intro_p2": "Le temps d'une nuit, le Madison devient un club de Vice City, comme sorti de GTA VI : néons rose et turquoise, palmiers, miroirs et dorures, la fontaine refaite façon Tony Montana et les tables bouteilles tout autour de la piste. L'organisateur spécial de la soirée est l'influenceur Tonino Glory.",
+    "h2_lineup": "Qui mixe et qui organise",
+    "lineup_willy": "Willy El Coyote, guest DJ : reggaeton et dembow pour une piste pleine.",
+    "lineup_racca": "Racca (Gabriele Raccanello) : urban, hip hop et trap italienne.",
+    "lineup_tonino": "Tonino Glory, organisateur spécial : il amène sa communauté et les invités du Super Privé.",
+    "lineup_note": "Au Super Privé arrivent des artistes et des invités de la scène trap, des influenceurs, des danseuses et des gogo danseuses. On annonce les noms dès qu'ils sont confirmés.",
+    "h2_prices": "Tarifs de la soirée",
+    "th_formula": "Formule",
+    "th_people": "Personnes",
+    "th_price": "Prix",
+    "row_donna": "Entrée fille, avec un verre",
+    "row_uomo": "Entrée garçon, avec un verre",
+    "row_pista": "Table Pista",
+    "row_prive": "Table Privé",
+    "row_superprive": "Table Super Privé, avec les invités de la soirée",
+    "row_elite": "Table Elite",
+    "row_tony": "Table Tony Montana, il n'y en a qu'une",
+    "people_one": "1 personne",
+    "people_n": "{n} personnes",
+    "free": "Gratuit",
+    "prices_note": "Ce sont les tarifs de la carte de la soirée. En réservant avec notre concierge sur WhatsApp, s'ajoute le Service de Conciergerie et Frais de Transaction (20%). Une table vaut pour toutes les personnes indiquées, et les bouteilles se choisissent sur la carte du club.",
+    "h2_whatsapp": "Comment réserver : la confirmation arrive uniquement sur WhatsApp",
+    "wa_p": "Pour cette soirée, pas d'achat automatique sur le site : chaque entrée et chaque table n'est valable qu'une fois confirmée par notre concierge sur WhatsApp. Comme ça, on sait combien vous êtes, à quel nom mettre la liste et où vous installer.",
+    "wa_steps": [
+      "Écris sur WhatsApp au +39 351 912 7047 : « Aston × Circle au Madison, 26 décembre ».",
+      "Donne ton nom, combien de filles et combien de garçons vous êtes, et quelle table si vous en voulez une.",
+      "Reçois la confirmation avec le récapitulatif et le lien pour payer en toute sécurité.",
+      "Le soir, montre la confirmation à l'entrée du Madison avec une pièce d'identité valide."
+    ],
+    "wa_cta": "Confirmer sur WhatsApp",
+    "wa_warning": "Sans confirmation sur WhatsApp, la réservation n'est pas valable.",
+    "h2_bottles": "La carte des bouteilles du Madison pour la soirée",
+    "bottles_p": "Prix à la bouteille, à choisir pour la table :",
+    "bottles_groups": {
+      "champagne": "Champagne",
+      "tequila": "Tequila",
+      "vodka": "Vodka",
+      "gin": "Gin",
+      "rum_whisky": "Rhum et whisky"
+    },
+    "h2_night": "Ce qui se passe pendant la nuit",
+    "night_bullets": [
+      "Deux salles ouvertes, avec reggaeton, dembow et urban jusqu'à 05:00.",
+      "Animation avec danseuses et hôtesses sur les podiums et sur scène.",
+      "Photo booth façon GTA VI et Scarface pour la photo à la Tony Montana, pour filles et garçons.",
+      "Super Privé autour de la fontaine du Madison, refaite en or, avec les invités de la soirée.",
+      "Tables avec bouteilles et fontaines d'étincelles tout autour de la piste."
+    ],
+    "h2_info": "À savoir avant de sortir",
+    "info_bullets": [
+      "Réservé aux majeurs, avec une pièce d'identité.",
+      "Dress code : dress to impress, tenue soignée et tendance.",
+      "Casquettes et sacoches interdites.",
+      "Adresse : Madison Milano, Via Giovanni da Udine 28, 20156 Milan (Villapizzone, quartier viale Certosa).",
+      "Aucun remboursement après l'achat. Si la soirée est annulée, le remboursement est garanti."
+    ],
+    "h2_gallery": "À quoi ressemblera le Madison la nuit du 26",
+    "gallery_note": "Les images montrent la mise en scène de la soirée.",
+    "img_alt": [
+      "Affiche officielle d'Aston × Circle au Madison Milano, samedi 26 décembre dès 00:00, guest DJ Willy El Coyote et Racca",
+      "Le privé du Madison autour de la fontaine refaite en or, avec tables, champagne et fontaines d'étincelles allumées",
+      "Danseuses sur la scène du Madison devant le logo Aston sur l'écran LED, avec la piste qui les filme au téléphone",
+      "Photo booth façon GTA VI et Scarface au Madison, garçons et filles qui posent devant l'écran LED avec les palmiers",
+      "DJ aux platines au Madison avec le logo Aston géant et la piste pleine, les mains en l'air"
+    ],
+    "h2_venue": "Le club : Madison Milano",
+    "venue_p": "Deux salles, la galerie au-dessus de la piste principale, le privé aux colonnes rouges et la fontaine à étages : sur la fiche du Madison, tu vois comment est le lieu et comment y aller.",
+    "venue_cta": "Fiche du Madison Milano",
+    "guide_cta_reggaeton": "Guide des soirées reggaeton à Milan",
+    "guide_cta_urban": "Guide des soirées urban à Milan",
+    "faq": [
+      [
+        "À quelle heure commence et finit Aston × Circle au Madison ?",
+        "On entre dès 00:00 dans la nuit du samedi 26 au dimanche 27 décembre 2026 et on danse jusqu'à 05:00."
+      ],
+      [
+        "Combien coûte l'entrée ?",
+        "Pour les filles l'entrée est gratuite avec un verre, pour les garçons c'est 15 € avec un verre. Dans tous les cas, il faut confirmer sur WhatsApp au +39 351 912 7047."
+      ],
+      [
+        "Combien coûtent les tables et pour combien de personnes ?",
+        "Pista 250 € pour 5 personnes, Privé 600 € pour 6, Super Privé 900 € pour 6, Elite 3 000 € pour 10, Tony Montana 10 000 € pour 15. Au prix s'ajoute le Service de Conciergerie et Frais de Transaction (20%)."
+      ],
+      [
+        "Je peux réserver directement sur le site ?",
+        "Non. Pour cette soirée, la réservation n'est valable qu'après confirmation de notre concierge sur WhatsApp au +39 351 912 7047."
+      ],
+      [
+        "Qui mixe ?",
+        "Aux platines, Willy El Coyote, guest DJ, et Racca. L'organisateur spécial est Tonino Glory. Musique reggaeton, dembow, trap et urban."
+      ],
+      [
+        "Y a-t-il un dress code ?",
+        "Oui : dress to impress, tenue soignée et tendance. Casquettes et sacoches interdites, et il faut une pièce d'identité car l'entrée est réservée aux majeurs."
+      ]
+    ]
+  },
+  "venue": {
+    "description": "Le Madison Milano est un grand dancing Via Giovanni da Udine 28, à Villapizzone, dans le nord-ouest de la ville. Il a deux salles avec scène, une piste brillante sous les ponts lumière et la boule à facettes, une galerie en fer forgé avec des fauteuils rouges, un privé aux colonnes rouges et une fontaine à étages illuminée. Depuis le 26 décembre 2026, il accueille aussi les soirées urban et reggaeton d'Aston × Circle.",
+    "dressCode": "Dress to impress : tenue soignée et tendance. Ni casquettes ni sacoches.",
+    "altTextImg": "Madison Milano, Via Giovanni da Udine 28 : salle principale avec piste, ponts lumière et boule à facettes",
+    "insiderTip": "À 05:00 le métro est fermé : réserve ton taxi avant de quitter le club, ou prévois le retour en voiture. La M1 Lampugnano est à environ 1,2 km.",
+    "seoTitle": "Madison Milano : deux salles, privé, tables, soirées urban",
+    "seoDesc": "Madison Milano, Via Giovanni da Udine 28 : deux salles, galerie, fontaine et privé. Soirées urban et reggaeton, tables et réservation sur WhatsApp.",
+    "h2": "À quoi ressemble le Madison",
+    "lead": "Le Madison fait partie de ces lieux que beaucoup de Milanais connaissent sans y être jamais entrés : un long bâtiment bas Via Giovanni da Udine, la façade couverte d'un rideau de lumières et un auvent bleu au-dessus de l'entrée. Pendant des années, c'était l'adresse des bals avec orchestre et des DJ sets commerciaux. À l'intérieur, c'est bien plus grand qu'on ne le croit de l'extérieur.",
+    "h3_rooms": "Les deux salles",
+    "rooms_p1": "La salle principale a une piste large et brillante, des colonnes dorées, des ponts lumière et la boule à facettes au centre. Au fond, la scène. Sur un côté court une galerie avec une rambarde en fer forgé et des fauteuils rouges : de là-haut on voit toute la piste, et c'est le meilleur endroit pour rester assis sans rien rater.",
+    "rooms_p2": "La deuxième salle est plus intime, avec une autre scène, ses propres ponts et tours lumière, et un bar éclairé de LED roses. Quand les deux salles tournent ensemble, on passe d'une musique à l'autre en quelques pas sans sortir du club.",
+    "h3_fountain": "La fontaine",
+    "fountain_p": "Ce que tout le monde prend en photo, c'est la fontaine : une tour transparente à plusieurs étages, éclairée par le bas, au milieu de la moquette rouge. Pour la nuit d'Aston × Circle, elle devient le cœur du Super Privé, refaite en or façon Tony Montana.",
+    "h3_prive": "Le privé et les tables",
+    "prive_p": "Le privé aligne des canapés bas et des tables basses blanches entre les colonnes rouges, plus un espace avec rambarde et mange-debout. Il y a aussi un podium avec rambarde pour l'animation. Les soirs de tables, les bouteilles arrivent à table et les places sont attribuées à la réservation.",
+    "h3_style": "Le style",
+    "style_p": "Moquette rouge à motifs, velours, dorures et lumières colorées : le Madison a le style des grands dancings italiens. Pour les soirées urban, le club se pare de néons, de palmiers et d'écrans LED, mais la piste, la galerie et la fontaine restent les vraies.",
+    "h3_hours": "Horaires",
+    "hours_p": "Les horaires changent selon la programmation : les fiches publiques du club indiquent en général le samedi de 21:30 à 04:00. Pour Aston × Circle, on entre de 00:00 à 05:00. Pour les autres soirées, demande à notre concierge sur WhatsApp avant de sortir.",
+    "h3_arrive": "Comment y aller",
+    "arrive_bullets": [
+      "Adresse : Via Giovanni da Udine 28, 20156 Milan, quartier Villapizzone (Municipio 8).",
+      "Métro : M1 Lampugnano, à environ 1,2 km, un quart d'heure à pied.",
+      "Train : gare Milano Certosa, à environ 1 km.",
+      "En voiture : on arrive par le viale Certosa, à environ 750 mètres.",
+      "Pour rentrer : à 05:00 le métro est fermé, mieux vaut réserver le taxi à l'avance."
+    ],
+    "h3_event": "Le prochain événement : Aston × Circle, samedi 26 décembre",
+    "event_p": "Dans la nuit du samedi 26 au dimanche 27 décembre, le Madison rouvre avec Aston × Circle : reggaeton, dembow et urban de 00:00 à 05:00 avec Willy El Coyote et Racca, organisateur spécial Tonino Glory. Filles gratuit avec un verre, garçons 15 € avec un verre, tables de 250 € à 10 000 €. Confirmation uniquement sur WhatsApp.",
+    "event_cta": "Tarifs et réservation de la soirée",
+    "h3_gallery": "Les salles du Madison",
+    "gallery_alts": [
+      "Façade du Madison Milano de nuit, avec le rideau de lumières et l'auvent bleu au-dessus de l'entrée",
+      "Hall du Madison avec l'enseigne lumineuse et les potelets éclairés",
+      "Salle principale du Madison avec la piste brillante, les ponts lumière et la boule à facettes",
+      "Galerie du Madison avec la rambarde en fer forgé et les fauteuils rouges au-dessus de la piste",
+      "Deuxième salle du Madison avec la scène, les ponts lumière et le bar à LED roses",
+      "Privé du Madison avec les canapés et les tables basses blanches entre les colonnes rouges"
+    ],
+    "faq": [
+      [
+        "Où se trouve le Madison Milano ?",
+        "Via Giovanni da Udine 28, 20156 Milan, dans le quartier de Villapizzone, près du viale Certosa. Le métro le plus proche est la M1 Lampugnano, à environ 1,2 km."
+      ],
+      [
+        "Combien de salles a le Madison ?",
+        "Deux : la salle principale avec la piste, la scène et la galerie, et une deuxième salle avec une autre scène et le bar à LED."
+      ],
+      [
+        "Quelle musique passe au Madison ?",
+        "Ça dépend de la soirée. Depuis le 26 décembre 2026, Aston × Circle y amène reggaeton, dembow, trap et urban."
+      ],
+      [
+        "Comment réserver une table au Madison ?",
+        "En écrivant à notre concierge sur WhatsApp au +39 351 912 7047 : on te dit quelles tables sont libres, les prix, et on t'envoie la confirmation."
+      ],
+      [
+        "Y a-t-il un dress code ?",
+        "Dress to impress : tenue soignée et tendance. Pour Aston × Circle, casquettes et sacoches interdites."
+      ]
+    ]
+  },
+  "g119": {
+    "h3": "Notre choix pour le 26 décembre : Aston × Circle au Madison",
+    "p": "Pour le lendemain de Noël, notre choix est Aston × Circle au Madison Milano, Via Giovanni da Udine 28 : samedi 26 décembre de 00:00 à 05:00, reggaeton, dembow et perreo avec Willy El Coyote et Racca, organisateur spécial Tonino Glory. Les filles entrent gratuitement avec un verre, les garçons paient 15 € avec un verre ; les tables vont de la Pista à 250 € pour 5 personnes à la Tony Montana à 10 000 € pour 15. Réservation et confirmation uniquement sur WhatsApp au +39 351 912 7047.",
+    "cta_event": "Aston × Circle au Madison, 26 décembre",
+    "cta_venue": "Fiche du Madison Milano",
+    "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
+    "row_music": "Reggaeton, Dembow, Urban",
+    "row_weekly": "Samedi 26 décembre, 00:00-05:00",
+    "row_prices": "Filles gratuit · Garçons 15 EUR · Tables 250-10 000 EUR",
+    "faq_q": "Quelle est la soirée reggaeton à ne pas rater le 26 décembre à Milan ?",
+    "faq_a": "Aston × Circle au Madison Milano, Via Giovanni da Udine 28, dans la nuit du samedi 26 au dimanche 27 décembre de 00:00 à 05:00, avec Willy El Coyote et Racca. Filles gratuit avec un verre, garçons 15 € avec un verre, tables dès 250 €. Confirmation sur WhatsApp au +39 351 912 7047."
+  },
+  "guide": {
+    "title": "Soirées urban à Milan : reggaeton, trap et hip hop",
+    "disp": "Urban à Milan",
+    "exc": "Où danser urban à Milan : les vraies soirées jour par jour, les clubs, les tables et notre choix du 26 décembre, Aston × Circle au Madison.",
+    "days": {
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche"
+    },
+    "h2_s1": "Ce que veut dire urban à Milan",
+    "s1_h3_intro": "Un genre, plein de soirées différentes",
+    "s1_p1": "À Milan, « urban » est le mot qui regroupe ce que les vingtenaires écoutent vraiment : reggaeton et dembow, trap italienne, hip hop américain, R&B et afrobeats. Ce n'est pas un club ni une seule soirée. C'est un circuit de noms qui changent d'une semaine à l'autre, avec un public de 18 à 30 ans qui passe d'un club à l'autre selon le jour, le DJ et qui est dans le privé.",
+    "s1_p2": "Ceux qui viennent d'ailleurs cherchent souvent le samedi et tombent sur des soirées commerciales. La vraie nuit urban, à Milan, c'est surtout le jeudi et le dimanche. Le samedi, il reste les grandes ouvertures, les soirées spéciales et les événements avec invités. Dans ce guide, tu trouves les soirées qui existent vraiment, club par club, et comment réserver sans faire la queue.",
+    "s1_h3_proposal": "Notre choix pour le 26 décembre : Aston × Circle au Madison",
+    "s1_proposal_p": "Dans la nuit du samedi 26 au dimanche 27 décembre, le Madison de la Via Giovanni da Udine 28 rouvre avec Aston × Circle : de 00:00 à 05:00, reggaeton, dembow, trap et urban avec Willy El Coyote, guest DJ, et Racca, avec l'influenceur Tonino Glory en organisateur spécial. Le club prend des airs de club de Vice City, comme sorti de GTA VI, avec les tables tout autour de la piste et le Super Privé autour de la fontaine. Filles gratuit avec un verre, garçons 15 € avec un verre. Tables Pista 250 € pour 5, Privé 600 € pour 6, Super Privé 900 € pour 6, Elite 3 000 € pour 10, Tony Montana 10 000 € pour 15. La réservation n'est valable qu'après confirmation sur WhatsApp.",
+    "s1_proposal_cta": "Tarifs et réservation d'Aston × Circle au Madison",
+    "s1_venue_cta": "À quoi ressemble le Madison",
+    "h2_s2": "Le jeudi, c'est la nuit urban de Milan",
+    "s2_p1": "S'il ne faut choisir qu'un soir, choisis le jeudi. C'est le jour où presque tous les clubs du circuit urban ont leur soirée fixe, et le public sort pour la musique plus que pour se montrer. On entre après minuit, la piste se remplit vers une heure et demie, et ceux qui ont une table arrivent un peu plus tôt pour prendre leur place.",
+    "s2_h3_table": "Les soirées urban de la semaine, club par club",
+    "th_day": "Jour",
+    "th_night": "Soirée",
+    "th_venue": "Club",
+    "th_music": "Musique",
+    "rows": [
+      {
+        "day": "thursday",
+        "night": "ATLANTA",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, reggaeton, commercial"
+      },
+      {
+        "day": "thursday",
+        "night": "Shakara",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Reggaeton, urban"
+      },
+      {
+        "day": "thursday",
+        "night": "BURAKA x MOVIDA",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, reggaeton"
+      },
+      {
+        "day": "thursday",
+        "night": "JUSTICE x Fastlife",
+        "venue": "MIB Milano",
+        "slug": "mib-milano",
+        "music": "Hip hop, reggaeton, trap"
+      },
+      {
+        "day": "thursday",
+        "night": "Tr3ndy Society",
+        "venue": "Pineta Club Milano",
+        "slug": "pineta-club-milano",
+        "music": "Hip hop, reggaeton, commercial"
+      },
+      {
+        "day": "thursday",
+        "night": "Thursday Night",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Reggaeton, hip hop, commercial"
+      },
+      {
+        "day": "tuesday",
+        "night": "Esplicito",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "wednesday",
+        "night": "ONE TWO",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, R&B, urban"
+      },
+      {
+        "day": "sunday",
+        "night": "SUPERBE",
+        "venue": "The Club Milano",
+        "slug": "the-club-milano",
+        "music": "Hip hop, trap, reggaeton"
+      },
+      {
+        "day": "sunday",
+        "night": "DEMON TIME",
+        "venue": "REPVBLIC Milano",
+        "slug": "repvblic-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "DemonTime",
+        "venue": "Play Club Milano",
+        "slug": "play-club-milano",
+        "music": "Hip hop, trap"
+      },
+      {
+        "day": "sunday",
+        "night": "Uptown",
+        "venue": "Just Me Milano",
+        "slug": "just-me-milano",
+        "music": "Hip hop, R&B, trap"
+      }
+    ],
+    "s2_p2": "ATLANTA au The Club tourne depuis 2005 et c'est la soirée internationale la plus ancienne du circuit : elle se trouve Corso Garibaldi, à deux pas de Moscova. Shakara au Play Club est la plus latino du jeudi. Au REPVBLIC, Piazza della Repubblica, le jeudi c'est BURAKA x MOVIDA, avec hip hop et reggaeton dans une salle plus petite et plus soignée. Au MIB, près de Piazza Affari, JUSTICE x Fastlife propose une entrée pas chère avant une heure. Pineta et Just Me bouclent la boucle, le premier avec le public le plus jeune, le second avec le plus international.",
+    "h2_s3": "Le dimanche et les soirées spéciales",
+    "s3_p1": "Le dimanche, c'est l'autre nuit urban. SUPERBE au The Club, DEMON TIME au REPVBLIC, DemonTime au Play Club et Uptown au Just Me gardent la piste ouverte pour ceux qui n'ont pas cours tôt le lundi ou qui bossent le week-end. C'est la nuit avec le moins de touristes et le plus d'habitués : mieux vaut arriver avec son nom déjà sur la liste.",
+    "s3_p2": "Et puis il y a les soirées qui ne reviennent pas chaque semaine : les ouvertures, les festivals et les soirées avec invités. Fin décembre, la plus attendue est Aston × Circle au Madison, qui ouvre aux soirées urban un club historique avec deux salles et un grand privé. Ces soirs-là, les meilleures tables partent en premier : mieux vaut réserver quelques jours avant.",
+    "s3_h3_bullets": "Comment choisir la bonne soirée",
+    "s3_bullets": [
+      "Pour danser sur du reggaeton du début à la fin : Shakara au Play Club le jeudi ou Aston × Circle au Madison le 26 décembre.",
+      "Pour le hip hop américain et un public international : ATLANTA au The Club le jeudi.",
+      "Pour la trap italienne : Esplicito au Play Club le mardi, DEMON TIME au REPVBLIC le dimanche.",
+      "Pour dépenser peu : JUSTICE x Fastlife au MIB en entrant avant une heure.",
+      "Pour une table avec les invités : les soirées spéciales, réservées quelques jours avant."
+    ],
+    "h2_s4": "Reggaeton, dembow, trap, afro : ce qu'on danse",
+    "s4_p1": "Le reggaeton à Milan a deux visages. Il y a celui des radios, qui passe aussi dans les soirées commerciales, et il y a le perreo plus dur, avec le dembow dominicain et des morceaux qui n'arrivent jamais dans les classements italiens. Dans les vraies soirées urban, le second visage prend le dessus vers deux heures, quand la piste est pleine et que les DJ arrêtent de penser à ceux qui viennent d'arriver.",
+    "s4_p2": "La trap italienne a son propre public, plus jeune, qui connaît les paroles par cœur et attend les morceaux des artistes milanais. Le hip hop américain et le R&B restent la base des soirées les plus internationales. L'afrobeats entre de plus en plus dans les sets, surtout le dimanche. Un bon DJ urban à Milan mélange tout ça en une seule nuit, et ce qui distingue une soirée d'une autre, c'est le dosage entre ces genres.",
+    "s4_h3_bullets": "Les mots que tu entends sur la piste",
+    "s4_bullets": [
+      "Perreo : la danse du reggaeton et, par extension, les soirées où on ne danse que ça.",
+      "Dembow : le rythme dominicain, plus rapide et plus sec que le reggaeton classique.",
+      "Sbocciare : ouvrir les bouteilles à table, avec fontaines d'étincelles et sparklers.",
+      "Super Privé : la zone de tables la plus proche des invités de la soirée.",
+      "Guest DJ : le DJ invité de la soirée, qui joue après les résidents."
+    ],
+    "h2_s5": "Tables, entrée et dress code",
+    "s5_p1": "Dans les soirées urban, la table est le moyen le plus sûr d'entrer en groupe. Le prix comprend les bouteilles et un nombre fixe d'entrées : on choisit selon le nombre de personnes, pas selon ce qu'on veut dépenser par tête. Quand tu réserves avec notre concierge sur WhatsApp, s'ajoute le Service de Conciergerie et Frais de Transaction (20%), et tu reçois une confirmation écrite avec le récapitulatif.",
+    "s5_p2": "À l'entrée, on regarde le groupe plus que la personne. Un groupe de garçons sans table est celui qui risque le plus, surtout le samedi et les soirs spéciaux. Dans beaucoup de soirées, les filles entrent gratuitement ou à prix réduit, mais il faut quand même être sur la liste. La pièce d'identité est toujours obligatoire : l'entrée est réservée aux majeurs.",
+    "s5_h3_bullets": "Avant de sortir",
+    "s5_bullets": [
+      "Tenue soignée : les soirées urban acceptent les sneakers propres et le streetwear de marque, pas les joggings de salle de sport.",
+      "Au Madison pour Aston × Circle, casquettes et sacoches interdites.",
+      "Arrive avant une heure si tu es sur liste : après, la liste peut fermer.",
+      "Garde la confirmation de réservation sur ton téléphone, avec le nom de la personne qui a réservé.",
+      "Pour les tables, le nom doit être celui de la personne qui arrive en premier."
+    ],
+    "h2_s6": "Comment réserver et comment rentrer",
+    "s6_p1": "Le plus simple est d'écrire à notre concierge sur WhatsApp au +39 351 912 7047. Tu nous dis la soirée, combien vous êtes et si vous voulez une table ; on vérifie les places libres et on t'envoie la confirmation. Pour Aston × Circle au Madison, c'est le seul moyen de réserver : la réservation n'est valable qu'avec la confirmation sur WhatsApp.",
+    "s6_steps": [
+      "Choisis la soirée et le club dans ce guide.",
+      "Écris sur WhatsApp avec le nom de la soirée, la date et le nombre de personnes.",
+      "Reçois la confirmation avec les prix et le lien pour payer.",
+      "Montre la confirmation à l'entrée avec une pièce d'identité."
+    ],
+    "s6_p2": "Les clubs urban du centre, comme The Club, REPVBLIC et MIB, sont proches du métro, mais le métro ferme avant la fin des soirées. Le Madison est à Villapizzone, dans le nord-ouest, à environ 1,2 km de la M1 Lampugnano et à 1 km de la gare Milano Certosa : pour rentrer à 05:00, mieux vaut réserver le taxi avant de quitter le club, ou s'organiser avec celui qui conduit.",
+    "faq": [
+      [
+        "Quel est le meilleur soir pour l'urban à Milan ?",
+        "Le jeudi : ATLANTA au The Club, Shakara au Play Club, BURAKA x MOVIDA au REPVBLIC, JUSTICE x Fastlife au MIB, Tr3ndy Society au Pineta et la soirée du Just Me. Le dimanche est la deuxième nuit urban."
+      ],
+      [
+        "Quelle soirée urban y a-t-il le 26 décembre à Milan ?",
+        "Aston × Circle au Madison, Via Giovanni da Udine 28, de 00:00 à 05:00 dans la nuit du samedi 26 au dimanche 27 décembre, avec Willy El Coyote et Racca."
+      ],
+      [
+        "Combien coûte une soirée urban à Milan ?",
+        "Dans beaucoup de soirées, les filles entrent gratuitement et les garçons paient autour de 15 € avec un verre. Les tables commencent vers 200-300 €. Pour Aston × Circle au Madison, les tables vont de 250 € à 10 000 €."
+      ],
+      [
+        "Peut-on entrer en sneakers ?",
+        "Dans les soirées urban oui, si elles sont propres et la tenue soignée. Les joggings de sport et les casquettes posent souvent problème à l'entrée."
+      ],
+      [
+        "Comment réserver une table dans une soirée urban ?",
+        "Sur WhatsApp au +39 351 912 7047 : tu nous dis la soirée et le nombre de personnes, on t'envoie prix et confirmation. Au prix s'ajoute le Service de Conciergerie et Frais de Transaction (20%)."
+      ],
+      [
+        "Comment rentrer du Madison à 5 h ?",
+        "Le métro est fermé : mieux vaut réserver le taxi à l'avance. Le Madison est à environ 1,2 km de la M1 Lampugnano et à 1 km de la gare Milano Certosa."
+      ]
+    ],
+    "s3_p3": "Entre Noël et le Nouvel An, le calendrier urban se resserre. Le 26 décembre, la Saint-Étienne, est férié dans toute l'Italie, et Aston × Circle au Madison tombe pile cette nuit-là, quand après deux jours de repas en famille la ville a envie de sortir. Pour le 31 décembre, le reggaeton et le hip hop ont leurs propres fêtes, avec dîner ou club seul : tu les trouves sur la page du Nouvel An latino, reggaeton et hip hop, avec prix et disponibilités à jour. Si tu veux faire les deux nuits, réserve le 26 et le 31 ensemble : avec un seul message sur WhatsApp, on te garde ta place pour les deux.",
+    "s3_p3_cta": "Nouvel An latino, reggaeton et hip hop à Milan"
+  }
+}

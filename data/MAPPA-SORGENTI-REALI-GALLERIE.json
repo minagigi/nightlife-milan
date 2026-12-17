@@ -32188,5 +32188,101 @@
       0.45
     ],
     "arch_sim": 0.833
+  },
+  "madison-milano-consolle-pista-sala-principale": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\sala_principale_balconata.jpg",
+    "raw_sha256": "6f62294e7dc9739565ba5b9ce0c559dde290b93addb8081c7f0e52029c3d8b97",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-consolle-pista-sala-principale.webp": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\sala_principale_balconata.jpg",
+    "raw_sha256": "6f62294e7dc9739565ba5b9ce0c559dde290b93addb8081c7f0e52029c3d8b97",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-prive-fontana-oro": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\prive_divani.jpg",
+    "raw_sha256": "22caf0393ee885e92fbbe199d11231454543fe0f14a81946e2eb65aa746e5d83",
+    "raw_size": [
+      1600,
+      898
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-prive-fontana-oro.webp": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\prive_divani.jpg",
+    "raw_sha256": "22caf0393ee885e92fbbe199d11231454543fe0f14a81946e2eb65aa746e5d83",
+    "raw_size": [
+      1600,
+      898
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-palco-ballerine-ledwall": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\sala_secondaria_palco.jpg",
+    "raw_sha256": "1bd16aba947ffa5d51631afba25c9b105901f1ea5486f75678e548ac8dd31715",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-palco-ballerine-ledwall.webp": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\sala_secondaria_palco.jpg",
+    "raw_sha256": "1bd16aba947ffa5d51631afba25c9b105901f1ea5486f75678e548ac8dd31715",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-photo-booth-sala": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\fontana.jpg",
+    "raw_sha256": "3be83f6e5991a39142b8a08cede83a3184e9899a3eabcab446262840483d3d58",
+    "raw_size": [
+      1600,
+      2133
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "madison-milano-photo-booth-sala.webp": {
+    "club": "madison",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\EVENTBRITE\\nightlifemilan-staff\\2026-12-26-aston-madison\\riferimenti-madison\\fontana.jpg",
+    "raw_sha256": "3be83f6e5991a39142b8a08cede83a3184e9899a3eabcab446262840483d3d58",
+    "raw_size": [
+      1600,
+      2133
+    ],
+    "mode": "google_flow_from_real_venue_photo_event_dressing",
+    "event": "aston-circle-madison-2026-12-26",
+    "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
   }
 }

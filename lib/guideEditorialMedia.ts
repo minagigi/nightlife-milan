@@ -32,6 +32,7 @@ import { getVoyaDietaryDisplayHeadline } from './guidesVoyaCapodannoDietary20261
 import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
 import { getGsc20261216DisplayHeadline } from './guidesGscBatch20261216';
 import { getCommercialBoost20261217DisplayHeadline } from './guidesCommercialBoost20261217';
+import { getUrbanGuideDisplayHeadline } from './guidesUrbanMilano20261217';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -329,6 +330,10 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const urban20261217 = getUrbanGuideDisplayHeadline(guideId, locale);
+  if (urban20261217) {
+    return clampConciseHeadline(urban20261217);
+  }
   const commercial20261217 = getCommercialBoost20261217DisplayHeadline(guideId, locale);
   if (commercial20261217) {
     return clampConciseHeadline(commercial20261217);
@@ -485,6 +490,11 @@ export function getEditorialDisplayHeadline(
 }
 
 const IMAGE_DHASH_64: Record<string, string> = {
+  "/images/guides-editorial/urban-milano-madison-consolle-dj.webp": "4f8d2b27a62c2b3b",
+  "/images/guides-editorial/urban-milano-madison-tavolo-brindisi.webp": "cf070f973c3c381c",
+  "/images/guides-editorial/urban-milano-madison-prive-fontana.webp": "cbd9f08b4951cec1",
+  "/images/guides-editorial/urban-milano-madison-ballerine-ledwall.webp": "63531f27252d2636",
+  "/images/guides-editorial/urban-milano-madison-photo-booth.webp": "0cb6cd079f98b87c",
   "/images/seo-events/master/super-g-cortina-03.webp": "00dc0da52cc47508",
   "/images/seo-events/master/super-g-campiglio-01.webp": "63b9381a3f5bfbdc",
   "/images/seo-events/master/super-g-cervinia-01.webp": "8c266772523ccc1c",
@@ -2848,6 +2858,16 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/seo-events/master/carlsberg-ol-01.webp',
       '/images/guides-editorial/armani-prive-lounge.webp',
       '/images/guides-editorial/fiftyfive-loft.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-203': {
+    candidates: [
+      '/images/guides-editorial/urban-milano-madison-consolle-dj.webp',
+      '/images/guides-editorial/urban-milano-madison-tavolo-brindisi.webp',
+      '/images/guides-editorial/urban-milano-madison-prive-fontana.webp',
+      '/images/guides-editorial/urban-milano-madison-ballerine-ledwall.webp',
+      '/images/guides-editorial/urban-milano-madison-photo-booth.webp',
     ],
     allowFaqPlate: true,
   },
