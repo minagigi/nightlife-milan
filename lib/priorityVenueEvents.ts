@@ -17,7 +17,7 @@ export function isPriorityHalloweenFeaturedId(id: string): boolean {
   return isPriorityVenueId(HALLOWEEN_FEATURED_VENUES[id]);
 }
 
-export type VenueDatedEvent = DateSensitiveEvent & { venueId?: string | null; slug: string; title?: string; venueName?: string };
+export type VenueDatedEvent = DateSensitiveEvent & { venueId?: string | null; slug: string; title?: string; venueName?: string; isSpecial?: boolean };
 
 export function isPriorityVenueId(venueId: string | null | undefined): boolean {
   return Boolean(venueId && priorityVenueIds.has(venueId));
@@ -41,11 +41,15 @@ export function selectPriorityVenueEvents<T extends VenueDatedEvent>(
   const lastDay = options.nextRomeDays === undefined ? null : addRomeDays(today, options.nextRomeDays - 1);
   const seen = new Set<string>();
   const seenPhysical = new Set<string>();
-  return getDateSensitiveEvents(inventory, 'upcoming', now).filter(event => {
-    if (!isPriorityVenueId(event.venueId) || (options.venueId && event.venueId !== options.venueId)) return false;
+  // Le serate speciali (one-off, isSpecial) passano anche fuori dai 6 locali partner e stanno in testa.
+  const ordered = [...getDateSensitiveEvents(inventory, 'upcoming', now)]
+    .sort((a, b) => Number(Boolean(b.isSpecial)) - Number(Boolean(a.isSpecial)));
+  return ordered.filter(event => {
+    const special = Boolean(event.isSpecial) && !options.venueId;
+    if ((!special && !isPriorityVenueId(event.venueId)) || (options.venueId && event.venueId !== options.venueId)) return false;
     if (UNVERIFIED_PRIORITY_EVENT_IDS.has(event.id)) return false;
     if (event.id === options.excludeEventId || event.slug === options.excludeSlug || seen.has(event.id)) return false;
-    if (lastDay && romeDayKeyAt(new Date(event.dateISO)) > lastDay) return false;
+    if (!special && lastDay && romeDayKeyAt(new Date(event.dateISO)) > lastDay) return false;
     const physical = event.title
       ? physicalEventKey(event.venueId!, event.dateISO, event.title, event.venueName || '')
         .replace(/\b(?:at|the|al|alla|il|la|de|en)\b/gu, ' ').replace(/\s+/gu, ' ').trim()

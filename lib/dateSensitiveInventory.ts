@@ -22,6 +22,16 @@ import {
 import { christmasVoyaSlug, getChristmasVoyaContent } from './christmas/voya35';
 import { AXEL_GROUP_DATED_EVENTS, getAxelGroupEventLocalized } from './axel-group-events/events35';
 import { isCapodannoOnlyCardSaleISO } from './capodanno/noThirdPartyTickets';
+import {
+  ASTON_MADISON_END_ISO,
+  ASTON_MADISON_EVENT_ID,
+  ASTON_MADISON_EVENT_SLUG_EN,
+  ASTON_MADISON_IMAGES,
+  ASTON_MADISON_START_ISO,
+  MADISON_VENUE_ID,
+  getAstonMadisonCopy,
+} from './astonMadison/content';
+import { getLocalizedEventSlug35 } from './i18n/localizedSlugs35';
 
 export type DateSensitiveEventPresentation = {
   id: string;
@@ -37,6 +47,8 @@ export type DateSensitiveEventPresentation = {
   labels: EventPresentationLabels;
   verificationExpiresAt: string | null;
   affiliateUrl?: string | null;
+  /** Serata speciale one-off: sta sopra le serate regolari ed è contrassegnata in card. */
+  isSpecial?: boolean;
 };
 
 export type DateSensitiveCarouselPresentation = DateSensitiveEventPresentation & {
@@ -248,6 +260,27 @@ function getSpecialModulePresentations(locale: string, venueId?: string, include
     });
   }
 
+  // 1b. Aston × Circle al Madison (26/12/2026 · evento speciale, sopra le serate regolari)
+  if ((!venueId || normVenueId(venueId) === MADISON_VENUE_ID) && isCurrentOrUpcomingOccurrence(ASTON_MADISON_START_ISO, ASTON_MADISON_END_ISO)) {
+    const aston = getAstonMadisonCopy(locale);
+    out.push({
+      id: ASTON_MADISON_EVENT_ID,
+      venueId: MADISON_VENUE_ID,
+      dateISO: ASTON_MADISON_START_ISO,
+      endDateISO: ASTON_MADISON_END_ISO,
+      title: aston.event.title,
+      venueName: 'Madison Milano',
+      slug: getLocalizedEventSlug35(ASTON_MADISON_EVENT_SLUG_EN, locale),
+      image: ASTON_MADISON_IMAGES.poster,
+      price: 15,
+      currency: 'EUR',
+      labels: formatEventPresentationLabels({ dateISO: ASTON_MADISON_START_ISO, price: 15, currency: 'EUR', locale }),
+      verificationExpiresAt: null,
+      affiliateUrl: null,
+      isSpecial: true,
+    });
+  }
+
   // 2. Axel Group Dated Events (Check&Love @ Pineta Milano + Zangola Madonna di Campiglio winter calendar)
   for (const seed of AXEL_GROUP_DATED_EVENTS) {
     const isMilan = seed.venueType === 'pineta';
@@ -298,6 +331,7 @@ export async function getDateSensitiveInventory(locale: string, venueId?: string
       .filter((item) => isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, Date.now()))
       .sort(
         (left, right) =>
+          Number(Boolean(right.isSpecial)) - Number(Boolean(left.isSpecial)) ||
           getVenuePriorityRank(left.venueId || left.venueName) - getVenuePriorityRank(right.venueId || right.venueName) ||
           Date.parse(left.dateISO) - Date.parse(right.dateISO) ||
           left.id.localeCompare(right.id),
@@ -377,9 +411,25 @@ export async function getDateSensitiveCarouselInventory(
         venueFeatured: venue?.isFeatured ?? true,
       };
     });
-    return [...october, ...supplementalCarousel]
+    const specialCarousel: DateSensitiveCarouselPresentation[] = matchesOctober
+      ? []
+      : getSpecialModulePresentations(locale, undefined, false)
+          .filter((card) => card.isSpecial)
+          .map((card) => {
+            const venue = card.venueId ? getVenueById(card.venueId) : undefined;
+            return {
+              ...card,
+              genre: ['REGGAETON', 'HIP_HOP'],
+              venueAltText: card.title,
+              venueZone: venue ? venueLocationLabel(venue) : 'Milano',
+              venueZoneKey: venue?.zone ?? null,
+              venueFeatured: true,
+            };
+          });
+    return [...specialCarousel, ...october, ...supplementalCarousel]
       .sort(
         (left, right) =>
+          Number(Boolean(right.isSpecial)) - Number(Boolean(left.isSpecial)) ||
           getVenuePriorityRank(left.venueId || left.venueName) - getVenuePriorityRank(right.venueId || right.venueName) ||
           Date.parse(left.dateISO) - Date.parse(right.dateISO) ||
           left.id.localeCompare(right.id),

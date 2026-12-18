@@ -1,5 +1,6 @@
 'use client';
 
+import { getSpecialEventLabel35 } from '@/lib/specialEvents/label35';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
@@ -149,6 +150,14 @@ function DateSensitiveGalleryCard({
             />
           </span>
           <span className="block p-6 pb-4">
+            {event.isSpecial ? (
+              <span
+                className="mb-2.5 mr-2 inline-flex border border-[#D4AF37] bg-[#D4AF37] px-3 py-1 font-sans tabular-nums text-[13px] font-bold uppercase tracking-[0.04em] text-[#050505]"
+                data-special-event-badge
+              >
+                ★ {getSpecialEventLabel35(bookingLocale).badge}
+              </span>
+            ) : null}
             <span
               className="mb-2.5 inline-flex border border-white/35 bg-[#050505]/92 px-3 py-1 font-sans tabular-nums text-[13px] font-bold uppercase tracking-[0.04em] text-[#F6F1E7]"
               data-selling-fast-badge
@@ -270,6 +279,13 @@ export default function DateSensitiveCalendar({
     sr: 'Издвојене Вечери', bs: 'Izdvojene Večeri', mk: 'Издвоени Вечери',
   };
   const featuredSuffix = featuredLabelByLang[langKey] || featuredLabelByLang.en;
+  const specialVisible = visible
+    .filter(event => event.isSpecial)
+    .sort((a, b) => Date.parse(a.dateISO) - Date.parse(b.dateISO) || a.id.localeCompare(b.id));
+  const specialGroups: Array<{ key: string; label: string; isDay: boolean; events: DateSensitiveEventPresentation[] }> =
+    specialVisible.length > 0
+      ? [{ key: 'special-events', label: `★ ${getSpecialEventLabel35(langKey).group}`, isDay: false, events: specialVisible }]
+      : [];
   const priorityGroups: Array<{ key: string; label: string; isDay: boolean; events: DateSensitiveEventPresentation[] }> = [
     { venueId: 'v-justme', label: `1. Just Me Milano (Torre Branca) · ${featuredSuffix}` },
     { venueId: 'v-pineta', label: `2. Pineta Club Milano · ${featuredSuffix}` },
@@ -279,11 +295,13 @@ export default function DateSensitiveCalendar({
     { venueId: 'v-repvblic', label: `6. Repvblic Milano · ${featuredSuffix}` },
   ].flatMap(({ venueId, label }) => {
     const venueEvents = visible
+      .filter(event => !event.isSpecial)
       .filter(event => getVenuePriorityRank(event.venueId || event.venueName) === getVenuePriorityRank(venueId))
       .sort((a, b) => Date.parse(a.dateISO) - Date.parse(b.dateISO) || a.id.localeCompare(b.id));
     return venueEvents.length > 0 ? [{ key: `priority-${venueId}`, label, isDay: false, events: venueEvents }] : [];
   });
   const nonPriorityVisible = visible
+    .filter(event => !event.isSpecial)
     .filter(event => getVenuePriorityRank(event.venueId || event.venueName) > 5)
     .sort((a, b) => Date.parse(a.dateISO) - Date.parse(b.dateISO) || a.id.localeCompare(b.id));
   const consolidatedOtherGroups: Array<{ key: string; label: string; isDay: boolean; events: DateSensitiveEventPresentation[] }> = (() => {
@@ -316,7 +334,7 @@ export default function DateSensitiveCalendar({
     }
     return bands;
   })();
-  const groups = [...priorityGroups, ...consolidatedOtherGroups];
+  const groups = [...specialGroups, ...priorityGroups, ...consolidatedOtherGroups];
   const gallery = variant === 'gallery';
   const noPrefetch = false;
   const schema = useMemo(() => JSON.stringify({

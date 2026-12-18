@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Image from 'next/image';
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import { usePathname } from 'next/navigation';
@@ -13,6 +13,7 @@ import type { TableConciergeEvent } from '@/lib/tableConcierge';
 import { getV01SiteCopy, type V01CarouselCopy } from '@/lib/i18n/v01SiteCopy35';
 import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { getSpecialEventLabel35 } from '@/lib/specialEvents/label35';
 
 export type V01CapodannoSlide = {
   slug: string;
@@ -39,7 +40,7 @@ export type V01PartnerClubSlide = {
   waHref: string;
 };
 
-type DateCarouselItem = TableConciergeEvent & { href?: string };
+type DateCarouselItem = TableConciergeEvent & { href?: string; isSpecial?: boolean };
 
 type Props = {
   locale: string;
@@ -304,17 +305,27 @@ export default function V01HomeCarousels({
     });
   }, [dateSensitiveEvents, now]);
 
+  // Serate speciali (isSpecial): sempre in testa ai caroselli, prima delle serate regolari.
+  const specialEvents = useMemo(
+    () => getDateSensitiveEvents(seasonalEvents, 'upcoming', now).filter((ev) => ev.isSpecial),
+    [seasonalEvents, now],
+  );
+  const withSpecialsFirst = useCallback(
+    (list: readonly DateCarouselItem[]) => [...specialEvents, ...list.filter((ev) => !ev.isSpecial)],
+    [specialEvents],
+  );
+
   const tonightEvents = useMemo(() => {
     const liveTonight = getDateSensitiveEvents(seasonalEvents, 'tonight', now);
-    if (liveTonight.length > 0) return liveTonight;
-    return getDateSensitiveEvents(seasonalEvents, 'upcoming', now).slice(0, 8);
-  }, [seasonalEvents, now]);
+    if (liveTonight.length > 0) return withSpecialsFirst(liveTonight);
+    return withSpecialsFirst(getDateSensitiveEvents(seasonalEvents, 'upcoming', now).slice(0, 8));
+  }, [seasonalEvents, now, withSpecialsFirst]);
 
   const weekEvents = useMemo(() => {
     const liveWeek = getDateSensitiveEvents(seasonalEvents, 'calendar-week', now);
-    if (liveWeek.length > 0) return liveWeek;
-    return getDateSensitiveEvents(seasonalEvents, 'upcoming', now).slice(0, 12);
-  }, [seasonalEvents, now]);
+    if (liveWeek.length > 0) return withSpecialsFirst(liveWeek);
+    return withSpecialsFirst(getDateSensitiveEvents(seasonalEvents, 'upcoming', now).slice(0, 12));
+  }, [seasonalEvents, now, withSpecialsFirst]);
 
   const cardShellClass =
     'shrink-0 w-[292px] sm:w-[332px] lg:w-[356px] snap-start flex flex-col justify-between bg-[#141311] border border-[#F6F1E7]/14 hover:border-[#EAE3D5]/55 transition-colors';
@@ -354,6 +365,14 @@ export default function V01HomeCarousels({
             <span className="absolute right-3 top-3 bg-[#EAE3D5] px-2.5 py-1 font-mono text-[11px] font-bold text-[#050505]">
               {ev.labels.time}
             </span>
+            {ev.isSpecial ? (
+              <span
+                className="absolute bottom-3 left-3 bg-[#D4AF37] px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-[#050505]"
+                data-special-event-badge
+              >
+                ★ {getSpecialEventLabel35(locale).badge}
+              </span>
+            ) : null}
           </Link>
           <div className="p-5">
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#EAE3D5]">

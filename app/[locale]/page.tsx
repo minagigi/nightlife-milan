@@ -414,6 +414,7 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
     verificationExpiresAt: ev.verificationExpiresAt,
     labels: ev.labels,
     href: localizeInternalHref(`${lp}/events/${ev.slug}`, locale as LocaleCode),
+    isSpecial: ev.isSpecial ?? false,
   }));
 
   const capodannoCarouselSlugs = [
