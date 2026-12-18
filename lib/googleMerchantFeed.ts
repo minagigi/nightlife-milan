@@ -1,0 +1,228 @@
+/**
+ * Feed prodotti per Google Merchant Center (18 dic 2026, richiesta di Luigi:
+ * «realizzare il feed dei prodotti da dare al gmc con un link diretto che sia
+ * autoaggiornato», «fai il prezzo completo di fee»).
+ *
+ * Fonte unica: il catalogo Single Pass (`lib/single-pass/catalog.ts`) e gli
+ * eventi Capodanno (`lib/capodannoEvents.ts`). Nessun dato copiato: prezzi a
+ * data, fine vendita, locali nascosti, sold out e acquisto online spento si
+ * leggono dagli stessi elenchi che usa la scheda evento, quindi il feed cambia
+ * da solo a ogni modifica del listino.
+ *
+ * Prezzo = prezzo del pacchetto + fee del locale (come al checkout, canale
+ * «venue»), IVA inclusa, in EUR. Link e testi in italiano (paese di vendita IT).
+ */
+import { CAPODANNO_EVENTS, type CapodannoEventItem } from '@/lib/capodannoEvents';
+import { capodannoEventPath } from '@/lib/capodanno/routes';
+import {
+  isSoldOutPricesVisibleNye,
+  isSoldOutSinglePassVenue,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
+import {
+  DISABLED_DIRECT_CHECKOUT_VENUE_IDS,
+  VENUE_BY_ID,
+  computeSinglePassPrice,
+  getSkuFeeRate,
+  getSkusForVenue,
+  getVenueIdByEventSlug,
+} from '@/lib/single-pass/catalog';
+import type { SinglePassPackageCategory, SinglePassSku } from '@/lib/single-pass/types';
+import { isTemporarilyHiddenSinglePassVenueId } from '@/lib/temporarilyHiddenVenues';
+
+export type MerchantFeedItem = {
+  id: string;
+  title: string;
+  description: string;
+  link: string;
+  imageLink: string;
+  availability: 'in_stock' | 'out_of_stock';
+  priceCents: number;
+  expirationDate: string | null;
+  productType: string;
+  venueId: string;
+  category: SinglePassPackageCategory;
+  eventSlug: string;
+};
+
+const BRAND = 'Nightlife Milan';
+const GOOGLE_PRODUCT_CATEGORY = 'Arts & Entertainment > Event Tickets';
+
+const CATEGORY_LABEL_IT: Record<SinglePassPackageCategory, string> = {
+  'all-night-combo': 'Pacchetto serata completa',
+  'vip-table-share': 'Posto a tavolo VIP',
+  'gala-dinner': 'Cenone di gala',
+  'royal-buffet': 'Cena a buffet',
+  'club-entry': 'Ingresso',
+  'vip-table-full': 'Tavolo VIP',
+  'holiday-special': 'Speciale festività',
+};
+
+export function getMerchantFeedBaseUrl(): string {
+  return (process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
+}
+
+function absoluteUrl(baseUrl: string, src: string): string {
+  if (!src) return '';
+  if (/^https?:\/\//i.test(src)) return src;
+  return `${baseUrl}${src.startsWith('/') ? '' : '/'}${src}`;
+}
+
+function cleanText(value: string): string {
+  return value
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/[*_#`]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function clip(value: string, max: number): string {
+  if (value.length <= max) return value;
+  const cut = value.slice(0, max - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).trim()}…`;
+}
+
+function eventEndMs(ev: CapodannoEventItem): number {
+  const end = Date.parse(ev.endISO || '');
+  if (Number.isFinite(end)) return end;
+  const start = Date.parse(ev.startISO || '');
+  return Number.isFinite(start) ? start + 12 * 3600 * 1000 : Number.NaN;
+}
+
+function buildTitle(sku: SinglePassSku, ev: CapodannoEventItem): string {
+  // Prima cosa si compra e dove: «Capodanno 2027 · <locale> – <pacchetto>».
+  const venue = cleanText(ev.venueName);
+  const skuTitle = cleanText(sku.titleIt);
+  return clip(`Capodanno 2027 ${venue} – ${skuTitle}`, 150);
+}
+
+function buildDescription(sku: SinglePassSku, ev: CapodannoEventItem, feeRate: number): string {
+  const parts = [
+    cleanText(sku.descriptionIt),
+    `${cleanText(ev.titleIt)} – ${cleanText(ev.venueName)}, ${cleanText(ev.address)}. Orario: ${cleanText(ev.hours)}.`,
+    sku.arrivalTime ? `Arrivo: ${cleanText(sku.arrivalTime)}.` : '',
+    sku.guestsPerUnit > 1 ? `Il prezzo vale per ${sku.guestsPerUnit} persone.` : 'Il prezzo è a persona.',
+    `Prezzo comprensivo della fee di servizio Nightlife Milan (${Math.round(feeRate * 100)}%).`,
+    cleanText(ev.descriptionIt),
+  ].filter(Boolean);
+  return clip(parts.join(' '), 5000);
+}
+
+/**
+ * Prodotti in vendita online in questo momento. Una riga per pacchetto (SKU):
+ * uno SKU che compare in più schede evento esce una volta sola, con la prima scheda.
+ */
+export function buildMerchantFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
+  const baseUrl = getMerchantFeedBaseUrl();
+  const seen = new Set<string>();
+  const items: MerchantFeedItem[] = [];
+
+  for (const ev of CAPODANNO_EVENTS) {
+    if (ev.closedForNye || ev.soldOutForNye) continue;
+    const endMs = eventEndMs(ev);
+    if (Number.isFinite(endMs) && nowMs >= endMs) continue;
+
+    const venueId = getVenueIdByEventSlug(ev.slug);
+    if (!venueId) continue;
+    if (isTemporarilyHiddenSinglePassVenueId(venueId)) continue;
+    if (DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(venueId)) continue;
+
+    const soldOut = isSoldOutPricesVisibleNye(ev.slug) || isSoldOutSinglePassVenue(venueId);
+    const link = `${baseUrl}${capodannoEventPath(ev.slug, 'it')}`;
+    const imageLink = absoluteUrl(baseUrl, ev.image || VENUE_BY_ID[venueId]?.posterSrc || '');
+    if (!imageLink) continue;
+
+    for (const sku of getSkusForVenue(venueId, nowMs)) {
+      if (seen.has(sku.id)) continue;
+      const basePriceCents = sku.basePriceCents;
+      if (!Number.isFinite(basePriceCents) || basePriceCents <= 0) continue;
+      const feeRate = getSkuFeeRate(sku, 'venue');
+      const { unitTotalCents } = computeSinglePassPrice(basePriceCents, 1, feeRate);
+
+      const saleEndMs = sku.saleEndsISO ? Date.parse(sku.saleEndsISO) : Number.NaN;
+      const expiryMs = [saleEndMs, endMs].filter(Number.isFinite).reduce(
+        (min, v) => Math.min(min, v),
+        Number.POSITIVE_INFINITY,
+      );
+
+      seen.add(sku.id);
+      items.push({
+        id: clip(sku.id, 50),
+        title: buildTitle(sku, ev),
+        description: buildDescription(sku, ev, feeRate),
+        link,
+        imageLink,
+        availability: soldOut ? 'out_of_stock' : 'in_stock',
+        priceCents: unitTotalCents,
+        expirationDate: Number.isFinite(expiryMs) ? new Date(expiryMs).toISOString() : null,
+        productType: `Capodanno 2027 > ${cleanText(ev.city || 'Milano')} > ${CATEGORY_LABEL_IT[sku.category] || 'Pacchetto'}`,
+        venueId,
+        category: sku.category,
+        eventSlug: ev.slug,
+      });
+    }
+  }
+
+  return items;
+}
+
+function xmlEscape(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;')
+    // Caratteri di controllo non ammessi in XML 1.0.
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '');
+}
+
+function formatPrice(cents: number): string {
+  return `${(cents / 100).toFixed(2)} EUR`;
+}
+
+export function renderMerchantFeedXml(items: readonly MerchantFeedItem[], nowMs = Date.now()): string {
+  const baseUrl = getMerchantFeedBaseUrl();
+  const rows = items.map((item) => {
+    const fields: Array<[string, string]> = [
+      ['g:id', item.id],
+      ['g:title', item.title],
+      ['g:description', item.description],
+      ['g:link', item.link],
+      ['g:image_link', item.imageLink],
+      ['g:availability', item.availability],
+      ['g:price', formatPrice(item.priceCents)],
+      ['g:condition', 'new'],
+      ['g:brand', BRAND],
+      ['g:identifier_exists', 'no'],
+      ['g:google_product_category', GOOGLE_PRODUCT_CATEGORY],
+      ['g:product_type', item.productType],
+      ['g:custom_label_0', item.venueId],
+      ['g:custom_label_1', item.category],
+      ['g:custom_label_2', item.eventSlug],
+    ];
+    if (item.expirationDate) fields.push(['g:expiration_date', item.expirationDate]);
+    const body = fields.map(([tag, value]) => `      <${tag}>${xmlEscape(value)}</${tag}>`).join('\n');
+    const shipping = [
+      '      <g:shipping>',
+      '        <g:country>IT</g:country>',
+      '        <g:service>Invio digitale</g:service>',
+      '        <g:price>0.00 EUR</g:price>',
+      '      </g:shipping>',
+    ].join('\n');
+    return `    <item>\n${body}\n${shipping}\n    </item>`;
+  });
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">',
+    '  <channel>',
+    `    <title>${xmlEscape(`${BRAND} – Capodanno 2027`)}</title>`,
+    `    <link>${xmlEscape(baseUrl)}</link>`,
+    `    <description>${xmlEscape(`Feed prodotti ${BRAND} per Google Merchant Center, generato il ${new Date(nowMs).toISOString()}`)}</description>`,
+    ...rows,
+    '  </channel>',
+    '</rss>',
+    '',
+  ].join('\n');
+}
