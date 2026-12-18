@@ -109,6 +109,7 @@ import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import AstonMadisonEventSection from '@/components/AstonMadisonEventSection';
 import { ASTON_MADISON_EVENT_ID, getAstonMadisonCopy } from '@/lib/astonMadison/content';
+import { ASTON_MADISON_GALLERY_KEYS, astonMadisonGalleryAlt, astonMadisonSchemaPatch } from '@/lib/astonMadison/schema';
 import { getEventBySlug, getVenueById, getPerformerById } from '@/lib/data';
 import { getWeeklyEventBySlug } from '@/lib/eventsConfig';
 import { getLocalizedText, generateEventSchema, generateBreadcrumbSchema } from '@/lib/seo';
@@ -1300,7 +1301,8 @@ export default async function EventPage({ params }: Props) {
       }
     : event;
 
-  const standardSeoImages = buildSeoEventImagePack({
+  const isAstonMadison = event.id === ASTON_MADISON_EVENT_ID;
+  const standardSeoImagesRaw = buildSeoEventImagePack({
     locale,
     eventSlug: event.localizedContent.slug.en,
     venueName,
@@ -1308,11 +1310,28 @@ export default async function EventPage({ params }: Props) {
     h2List: [venueName],
     h3List: performer ? [performer.name] : [],
     posterSrc: eventHeroImage,
+    // Aston al Madison: solo le foto vere del Madison, mai il gruppo generico (18 dic 2026).
+    ...(isAstonMadison ? { customAssetKeys: ASTON_MADISON_GALLERY_KEYS } : {}),
   });
+  const standardSeoImages = isAstonMadison
+    ? (() => {
+        const gallery = standardSeoImagesRaw.gallery.map((g) => {
+          const alt = astonMadisonGalleryAlt(locale, g.assetKey) || g.alt;
+          return { ...g, alt, title: alt, description: alt };
+        });
+        const byUrl = new Map(gallery.map((g) => [`https://nightlifemilan.com${g.src}`, g.alt]));
+        const schemaImages = standardSeoImagesRaw.schemaImages.map((img) => {
+          const alt = byUrl.get(img.contentUrl);
+          return alt ? { ...img, name: alt, caption: alt, description: alt } : img;
+        });
+        return { ...standardSeoImagesRaw, gallery, schemaImages };
+      })()
+    : standardSeoImagesRaw;
 
   // Generate JSON-LD Schemas
   const rawEventSchema = generateEventSchema(eventForSchema, venue, performer || null, locale);
   rawEventSchema.image = standardSeoImages.schemaImages;
+  if (isAstonMadison) Object.assign(rawEventSchema, astonMadisonSchemaPatch(locale, rawEventSchema.url));
   if (localizedEventContent?.affiliateUrl && rawEventSchema.offers) {
     rawEventSchema.offers = {
       ...rawEventSchema.offers,

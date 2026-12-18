@@ -10,6 +10,12 @@ import {
   getAstonMadisonCopy,
 } from '@/lib/astonMadison/content';
 import { astonGuidePath, madisonClubPath } from '@/lib/astonMadison/paths';
+import EventVenueMap from '@/components/EventVenueMap';
+import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
+import { getGuideCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
+
+const MADISON_MAP_EMBED = (locale: string) =>
+  `https://maps.google.com/maps?q=45.49768,9.13769&hl=${encodeURIComponent(locale)}&z=16&output=embed`;
 
 const GROUP_ORDER = ['champagne', 'tequila', 'vodka', 'gin', 'rum_whisky'] as const;
 
@@ -24,6 +30,14 @@ export default function AstonMadisonEventSection({ locale }: { locale: LocaleCod
   const waHref = `https://wa.me/${ASTON_MADISON_WA_NUMBER}?text=${waText}`;
   const people = (n: number) => (n === 1 ? c.people_one : c.people_n.replace('{n}', String(n)));
   const gallery = [ASTON_MADISON_IMAGES.poster, ...ASTON_MADISON_IMAGES.gallery];
+  const v = getAstonMadisonCopy(locale).venue;
+  const mapCopy = getEventVenueCopy(locale);
+  const crossCards = [
+    { href: madisonClubPath(locale), img: '/images/venues/madison-milano/madison-milano-prive-fontana-oro.webp', label: c.venue_cta },
+    // g-119: foto di copertina della guida stessa (getGuideCardPhoto4x5 dava la foto generica del dress code).
+    { href: astonGuidePath('g-119', locale), img: '/images/guides-editorial/gate-neon.webp', label: c.guide_cta_reggaeton },
+    { href: astonGuidePath('g-203', locale), img: getGuideCardPhoto4x5('g-203'), label: c.guide_cta_urban },
+  ];
 
   return (
     <section
@@ -167,16 +181,46 @@ export default function AstonMadisonEventSection({ locale }: { locale: LocaleCod
         <div>
           <h2 className="font-display text-2xl font-bold text-[#EAE3D5]">{c.h2_venue}</h2>
           <p className="mt-3 text-base leading-relaxed text-[#DED8CC]">{c.venue_p}</p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <Link href={madisonClubPath(locale)} className="inline-flex min-h-[44px] items-center bg-[#EAE3D5] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#F6F1E7]">
-              {c.venue_cta}
-            </Link>
-            <Link href={astonGuidePath('g-119', locale)} className="inline-flex min-h-[44px] items-center border border-[#F6F1E7]/40 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] hover:border-[#F6F1E7]">
-              {c.guide_cta_reggaeton}
-            </Link>
-            <Link href={astonGuidePath('g-203', locale)} className="inline-flex min-h-[44px] items-center border border-[#F6F1E7]/40 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] hover:border-[#F6F1E7]">
-              {c.guide_cta_urban}
-            </Link>
+          <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3" data-no-lightbox="true" data-event-crosslink-cards="aston-madison">
+            {crossCards.map((card) => (
+              <Link
+                key={card.href}
+                href={card.href}
+                className="group block overflow-hidden border border-[#F6F1E7]/16 bg-[#141311] transition-colors hover:border-[#EAE3D5]"
+              >
+                <span className="relative block aspect-[4/5] w-full overflow-hidden bg-[#050505]">
+                  <Image
+                    src={card.img}
+                    alt={card.label}
+                    fill
+                    quality={92}
+                    sizes="(max-width: 640px) 100vw, 33vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </span>
+                <span className="block px-4 py-3 text-sm font-bold uppercase tracking-wider text-[#F6F1E7]">{card.label} →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div id="aston-madison-come-arrivare" className="scroll-mt-24">
+          <h2 className="font-display text-2xl font-bold text-[#EAE3D5]">{v.h3_arrive} · Madison Milano</h2>
+          <div className="mt-4 grid grid-cols-1 gap-6 lg:grid-cols-2">
+            <ul className="list-disc space-y-2 pl-6 text-[#DED8CC]">
+              {v.arrive_bullets.map((b) => (
+                <li key={b}>{b}</li>
+              ))}
+            </ul>
+            <EventVenueMap
+              id="aston-madison-map"
+              mapUrl={MADISON_MAP_EMBED(locale)}
+              labels={{
+                loadMap: mapCopy.loadMap,
+                mapTitle: mapCopy.mapTitle.replace('{venue}', 'Madison Milano'),
+                privacyLoadNotice: mapCopy.privacyLoadNotice,
+              }}
+            />
           </div>
         </div>
 

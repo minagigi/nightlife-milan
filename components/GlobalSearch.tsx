@@ -26,6 +26,7 @@ import Link from '@/components/LocalizedLink';
 import { usePathname, useRouter } from 'next/navigation';
 import { isInternalAdminPath } from '@/components/HidePublicSiteChrome';
 import { mockVenues, mockZones, mockGuides } from '@/lib/data';
+import { ASTON_MADISON_SEARCH_TITLES, astonMadisonSearchHref } from '@/lib/astonMadison/searchTitles';
 import { CONTACT } from '@/config/contact';
 import { localePrefix as urlLocalePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { isConsolidatedNyeMasterGuideId, localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
@@ -1815,7 +1816,31 @@ export default function GlobalSearch({
       };
     });
 
+    // Aston × Circle al Madison (26/27 dic 2026): evento del sito, cercabile anche per artisti e generi.
+    const astonTitle = ASTON_MADISON_SEARCH_TITLES[typedLocale] || ASTON_MADISON_SEARCH_TITLES.en;
+    const astonItems = romeDayKey('2026-12-27') >= todayKey
+      ? [{
+          id: 'e-aston-madison-2026-12-26',
+          title: astonTitle,
+          venueName: 'Madison Milano · Via Giovanni da Udine 28',
+          dateISO: '2026-12-26T23:59:00+01:00',
+          image: '/images/events/cards-4x5/aston-madison-2026/aston-circle-madison-milano-26-dicembre-locandina.webp',
+          priceLabel: '€0–€15 · VIP €250–€10.000',
+          genres: 'Reggaeton, Urban, Dembow, Perreo',
+          href: astonMadisonSearchHref(currentLocale as LocaleCode),
+          score: isBrowsingCategory
+            ? 97
+            : matchTokensScore(
+                `${astonTitle} Aston Circle Madison`,
+                'aston circle madison milano willy el coyote racca tonino glory reggaeton perreo dembow urban latino trap gta vi scarface tony montana 26 dicembre december 2026 via giovanni da udine villapizzone',
+                qTokens,
+                fullQuery,
+              ),
+        }]
+      : [];
+
     const scoredEvents = [
+      ...astonItems,
       ...(isJustSingingRainActive() ? [justSingingRainItem] : []),
       ...(romeDayKey('2026-11-26') >= todayKey ? [thanksgivingJustMeItem] : []),
       ...(romeDayKey('2026-11-27') >= todayKey ? [partenopeaJustMeItem] : []),
