@@ -39,11 +39,22 @@ const po = (id: string, amount: number, btx: string[], extra: Partial<StripePayo
   syncedAt: NOW.toISOString(), balanceTransactionIds: btx, chargeIds: [], chargesNetMinor: 0, otherTransactions: [], ...extra,
 });
 
-test('trattenuta sul bonifico: differenza tra netti degli ordini e importo arrivato', () => {
+test('trattenuta sul bonifico: solo le voci di costo scritte da Stripe', () => {
+  const orders = [stripeOrder('A1', 'txn_a', 10000), stripeOrder('B2', 'txn_b', 5000)];
+  const s = summarizeStripePayoutCosts(orders, snapshot([
+    po('po_1', 14700, ['txn_a', 'txn_b', 'txn_f'], {
+      otherTransactions: [{ id: 'txn_f', type: 'stripe_fee', netMinor: -300, feeMinor: 0, description: 'Multicurrency Settlement' }],
+    }),
+  ]));
+  assert.equal(s.totalCostEurCents, 300);
+  assert.equal(s.unexplainedEurCents, 0);
+});
+
+test('differenza senza voce Stripe: da verificare, mai tolta dal profitto (18 dic 2026)', () => {
   const orders = [stripeOrder('A1', 'txn_a', 10000), stripeOrder('B2', 'txn_b', 5000)];
   const s = summarizeStripePayoutCosts(orders, snapshot([po('po_1', 14700, ['txn_a', 'txn_b'])]));
-  assert.equal(s.totalCostEurCents, 300);
-  assert.equal(s.rows[0].items.at(-1)?.minor, 300);
+  assert.equal(s.totalCostEurCents, 0);
+  assert.equal(s.unexplainedEurCents, 300);
 });
 
 test('rimborsi nel bonifico non sono un costo, il costo istantaneo sì', () => {
@@ -63,7 +74,12 @@ test('rimborsi nel bonifico non sono un costo, il costo istantaneo sì', () => {
 
 test('bonifici in USD convertiti in euro col cambio degli ordini', () => {
   const orders = [stripeOrder('U1', 'txn_u', 11000, 'usd', 10000)];
-  const s = summarizeStripePayoutCosts(orders, snapshot([po('po_3', 10890, ['txn_u'], { currency: 'usd' })]));
+  const s = summarizeStripePayoutCosts(orders, snapshot([
+    po('po_3', 10890, ['txn_u', 'txn_f'], {
+      currency: 'usd',
+      otherTransactions: [{ id: 'txn_f', type: 'stripe_fee', netMinor: -110, feeMinor: 0 }],
+    }),
+  ]));
   assert.equal(s.byCurrency[0].costMinor, 110);
   assert.equal(s.totalCostEurCents, Math.round(110 * (10000 / 11300)));
 });
@@ -142,4 +158,32 @@ test('bonifico istantaneo senza ordini collegati: abbinato all incasso USD giust
   ]));
   assert.equal(s.payoutsWithoutDetail, 0);
   assert.equal(s.byCurrency[0].costMinor, 940 + 328);
+});
+
+test('caso reale 17 dic 2026: advance_funding = soldi già arrivati coi bonifici istantanei, non trattenute', () => {
+  // Bonifico USD da 1.458,27 $: incassi per 3.980,94 $, rimborso 16,45 $, 2.506,22 $ già girati da 4 bonifici istantanei.
+  const orders = [stripeOrder('U1', 'txn_u1', 250622, 'usd', 230000), stripeOrder('U2', 'txn_u2', 147472, 'usd', 135000)];
+  const adv = (id: string, amount: number) => [
+    { id: `txn_af_${id}`, type: 'advance_funding', netMinor: -amount, feeMinor: 0, description: `Deducting pending funds for ${id}` },
+    { id: `txn_ad_${id}`, type: 'advance', netMinor: amount, feeMinor: 0, description: `Adding available funds for ${id}` },
+  ];
+  const s = summarizeStripePayoutCosts(orders, snapshot([
+    po('po_usd', 145827, ['txn_u1', 'txn_u2'], {
+      currency: 'usd',
+      otherTransactions: [
+        ...adv('po_a', 15148), ...adv('po_b', 157666), ...adv('po_c', 22218), ...adv('po_d', 55590),
+        { id: 'txn_r', type: 'refund', netMinor: -1645, feeMinor: 0 },
+      ],
+    }),
+    // Bonifico EUR con incassi che non hanno ordine nel CRM: arriva di più, non è un guadagno né una trattenuta.
+    po('po_eur', 47322, [], {
+      otherTransactions: [{ id: 'txn_m', type: 'stripe_fee', netMinor: -250, feeMinor: 0, description: 'Multicurrency Settlement' }],
+    }),
+    // Bonifico istantaneo finanziato in anticipo, senza movimenti: conta solo il suo costo dichiarato.
+    { ...po('po_a', 15148, []), currency: 'usd', otherTransactions: undefined, chargesNetMinor: undefined, payoutFeeMinor: 0 },
+  ]));
+  const usd = s.rows.find((r) => r.payoutId === 'po_usd');
+  assert.equal(usd, undefined, 'nessuna trattenuta inventata sul bonifico USD');
+  assert.equal(s.totalCostEurCents, 250);
+  assert.equal(s.unexplainedEurCents, -47572);
 });

@@ -1,10 +1,15 @@
 // Trattenute di Stripe che non stanno sul singolo ordine (17 dic 2026, «tutto deve corrispondere nel crm»).
-// Per ogni bonifico già partito: (netti degli incassi + rimborsi contenuti) − importo arrivato sul conto.
-// La differenza è ciò che Stripe ha tenuto in più rispetto alle commissioni per ordine
-// (costo del bonifico istantaneo su carta, rettifiche, altri costi), così il profitto torna col conto.
+// 18 dic 2026 («non ho trattenute, sto ricevendo correttamente i soldi»): è trattenuta solo una voce
+// che Stripe scrive come costo (costi del mese, circuito, rettifiche, costo del bonifico istantaneo).
+// I movimenti «advance» / «advance_funding» sono soldi già arrivati con un bonifico istantaneo
+// precedente, non un costo; la differenza che resta senza voce Stripe si mostra da verificare
+// e non tocca il profitto. Per i bonifici istantanei senza movimenti il costo è la differenza
+// con l'incasso abbinato (sotto il 3%) oppure il costo che Stripe indica sul bonifico.
 import type { SinglePassOrder, StripePayoutsSnapshot } from '@/lib/single-pass/types';
 
 const REFUND_TYPES = new Set(['refund', 'payment_refund', 'payment_failure_refund']);
+/** Anticipo dei bonifici istantanei: «advance» (+) e «advance_funding» (−, soldi già girati con po_…). */
+const ADVANCE_TYPES = new Set(['advance', 'advance_funding']);
 
 export type PayoutCostItem = { label: string; minor: number };
 
@@ -16,9 +21,13 @@ export type PayoutCostRow = {
   payoutAmountMinor: number;
   ordersNetMinor: number;
   refundsNetMinor: number;
-  /** Trattenuto in più da Stripe su questo bonifico, valuta del bonifico (positivo = costo). */
+  /** Già arrivato prima con bonifici istantanei (voci advance_funding), valuta del bonifico. */
+  advancedMinor: number;
+  /** Trattenuto da Stripe su questo bonifico, solo voci di costo vere, valuta del bonifico (positivo = costo). */
   costMinor: number;
   costEurCents: number;
+  /** Differenza senza voce Stripe (es. incassi senza ordine nel CRM): da verificare, fuori dal profitto. */
+  unexplainedMinor: number;
   items: PayoutCostItem[];
 };
 
@@ -28,6 +37,8 @@ export type StripePayoutCostsSummary = {
   byCurrency: { currency: string; costMinor: number; costEurCents: number; payoutsCount: number }[];
   /** Bonifici partiti ma senza dettaglio dei movimenti (sincronizzazione da rifare). */
   payoutsWithoutDetail: number;
+  /** Somma in euro delle differenze senza voce Stripe: solo da verificare, non tolta dal profitto. */
+  unexplainedEurCents: number;
 };
 
 function typeLabel(type: string): string {
@@ -66,7 +77,7 @@ export function summarizeStripePayoutCosts(
   orders: SinglePassOrder[],
   snapshot?: StripePayoutsSnapshot | null,
 ): StripePayoutCostsSummary {
-  const empty: StripePayoutCostsSummary = { rows: [], totalCostEurCents: 0, byCurrency: [], payoutsWithoutDetail: 0 };
+  const empty: StripePayoutCostsSummary = { rows: [], totalCostEurCents: 0, byCurrency: [], payoutsWithoutDetail: 0, unexplainedEurCents: 0 };
   if (!snapshot?.payouts?.length) return empty;
   const netByBtx = new Map<string, number>();
   for (const o of orders) {
@@ -109,6 +120,24 @@ export function summarizeStripePayoutCosts(
     const hasDetail = Array.isArray(p.otherTransactions) && typeof p.chargesNetMinor === 'number';
     if (!hasDetail && !netByPayout.has(p.payoutId)) {
       payoutsWithoutDetail += 1;
+      // Bonifico istantaneo finanziato in anticipo: l'incasso sta in un bonifico successivo, qui resta solo il suo costo.
+      if (p.payoutFeeMinor && p.payoutFeeMinor > 0) {
+        const cur = p.currency.toLowerCase();
+        rows.push({
+          payoutId: p.payoutId,
+          currency: cur,
+          arrivalDate: p.arrivalDate,
+          destinationLabel: p.destinationLabel || null,
+          payoutAmountMinor: p.payoutAmountMinor,
+          ordersNetMinor: 0,
+          refundsNetMinor: 0,
+          advancedMinor: 0,
+          costMinor: p.payoutFeeMinor,
+          costEurCents: Math.round(p.payoutFeeMinor * (fx.get(cur) ?? 1)),
+          unexplainedMinor: 0,
+          items: [{ label: 'Costo del bonifico istantaneo', minor: p.payoutFeeMinor }],
+        });
+      }
       continue;
     }
     const others = p.otherTransactions ?? [];
@@ -116,26 +145,29 @@ export function summarizeStripePayoutCosts(
       ? p.balanceTransactionIds.reduce((sum, id) => sum + (netByBtx.get(id) ?? 0), 0)
       : (netByPayout.get(p.payoutId) ?? 0);
     const refundsNetMinor = others.filter((t) => REFUND_TYPES.has(t.type)).reduce((s, t) => s + t.netMinor, 0);
-    const costMinor = ordersNetMinor + refundsNetMinor - p.payoutAmountMinor;
-    if (costMinor === 0) continue;
+    // advance_funding ha netto negativo: la parte degli incassi già girata da un bonifico istantaneo precedente.
+    const advancedMinor = -others.filter((t) => t.type === 'advance_funding').reduce((s, t) => s + t.netMinor, 0);
     const items: PayoutCostItem[] = [];
     if (p.payoutFeeMinor) items.push({ label: 'Costo del bonifico istantaneo', minor: p.payoutFeeMinor });
     for (const t of others) {
-      if (REFUND_TYPES.has(t.type) || t.netMinor === 0) continue;
+      if (REFUND_TYPES.has(t.type) || ADVANCE_TYPES.has(t.type) || t.netMinor === 0) continue;
       items.push({ label: t.description ? `${typeLabel(t.type)} · ${t.description}` : typeLabel(t.type), minor: -t.netMinor });
     }
     const explained = items.reduce((s, i) => s + i.minor, 0);
-    if (costMinor - explained !== 0) {
-      const diff = costMinor - explained;
-      items.push({
-        label: !hasDetail
-          ? 'Costo del bonifico istantaneo su carta (trattenuto da Stripe)'
-          : diff > 0
-            ? 'Trattenuto da Stripe senza voce dedicata (cambio valuta, arrotondamenti)'
-            : 'Arrivato in più: incassi Stripe senza ordine nel CRM',
-        minor: diff,
-      });
+    // Quanto non torna dopo incassi, rimborsi, anticipi e costi Stripe dichiarati.
+    const residual = ordersNetMinor + refundsNetMinor - advancedMinor - p.payoutAmountMinor - explained;
+    let costMinor = explained;
+    let unexplainedMinor = 0;
+    if (residual !== 0) {
+      if (!hasDetail) {
+        // Bonifico istantaneo abbinato al suo incasso: la differenza è il costo del bonifico.
+        costMinor += residual;
+        items.push({ label: 'Costo del bonifico istantaneo su carta (trattenuto da Stripe)', minor: residual });
+      } else {
+        unexplainedMinor = residual;
+      }
     }
+    if (costMinor === 0 && unexplainedMinor === 0) continue;
     const cur = p.currency.toLowerCase();
     const rate = fx.get(cur) ?? 1;
     rows.push({
@@ -146,14 +178,17 @@ export function summarizeStripePayoutCosts(
       payoutAmountMinor: p.payoutAmountMinor,
       ordersNetMinor,
       refundsNetMinor,
+      advancedMinor,
       costMinor,
       costEurCents: Math.round(costMinor * rate),
+      unexplainedMinor,
       items,
     });
   }
   rows.sort((a, b) => a.arrivalDate.localeCompare(b.arrivalDate));
   const byCur = new Map<string, { currency: string; costMinor: number; costEurCents: number; payoutsCount: number }>();
   for (const r of rows) {
+    if (r.costMinor === 0) continue;
     const prev = byCur.get(r.currency) || { currency: r.currency, costMinor: 0, costEurCents: 0, payoutsCount: 0 };
     prev.costMinor += r.costMinor;
     prev.costEurCents += r.costEurCents;
@@ -165,5 +200,6 @@ export function summarizeStripePayoutCosts(
     totalCostEurCents: rows.reduce((s, r) => s + r.costEurCents, 0),
     byCurrency: [...byCur.values()],
     payoutsWithoutDetail,
+    unexplainedEurCents: rows.reduce((s, r) => s + Math.round(r.unexplainedMinor * (fx.get(r.currency) ?? 1)), 0),
   };
 }
