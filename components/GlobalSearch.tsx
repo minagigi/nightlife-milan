@@ -1491,6 +1491,7 @@ export default function GlobalSearch({
 
     if (qTokens.length === 0 && !isBrowsingCategory) {
       return {
+        eventsFirst: false,
         venues: [],
         capodannoCategories: [],
         capodannoEvents: [],
@@ -1519,7 +1520,8 @@ export default function GlobalSearch({
           v.localizedContent.dressCode[localeCode] ||
           v.localizedContent.dressCode[typedLocale] ||
           v.localizedContent.dressCode.en;
-        const zoneLabel = pQuick ? pQuick.zone[typedLocale] : v.zone.replace(/_/g, ' ');
+        // Madison sta a Villapizzone, quartiere che l'elenco zone del sito non ha (non City Life).
+        const zoneLabel = pQuick ? pQuick.zone[typedLocale] : v.id === 'v-madison' ? 'Villapizzone' : v.zone.replace(/_/g, ' ');
         const extra = pQuick?.searchTerms || '';
         const score = isBrowsingCategory
           ? 100 - (priorityRankMap[v.id] ?? 50)
@@ -1823,7 +1825,9 @@ export default function GlobalSearch({
           id: 'e-aston-madison-2026-12-26',
           title: astonTitle,
           venueName: 'Madison Milano · Via Giovanni da Udine 28',
+          // Serata di sabato 26, porte a mezzanotte: giorno 26, orario 00:00.
           dateISO: '2026-12-26T23:59:00+01:00',
+          timeLabel: '00:00',
           image: '/images/events/cards-4x5/aston-madison-2026/aston-circle-madison-milano-26-dicembre-locandina.webp',
           priceLabel: '€0–€15 · VIP €250–€10.000',
           genres: 'Reggaeton, Urban, Dembow, Perreo',
@@ -1909,7 +1913,17 @@ export default function GlobalSearch({
       (scoredGenres[0] && `${langPrefix}/genres/${scoredGenres[0].slug}`) ||
       null;
 
+    // Se la parola cercata è nel titolo di un evento e in nessun nome di locale
+    // (es. «aston»), l'evento va in cima e Invio apre l'evento.
+    const eventsFirst =
+      !isBrowsingCategory &&
+      fullQuery.length >= 3 &&
+      Boolean(scoredEvents[0]) &&
+      normalizeSearchText(scoredEvents[0].title).includes(fullQuery) &&
+      !scoredVenues.some((v) => normalizeSearchText(v.name).includes(fullQuery));
+
     return {
+      eventsFirst,
       venues: scoredVenues,
       capodannoCategories: scoredCapodannoCategories,
       capodannoEvents: scoredCapodannoEvents,
@@ -1918,7 +1932,7 @@ export default function GlobalSearch({
       guides: scoredGuides,
       genres: scoredGenres,
       zones: scoredZones,
-      topHref: firstHref,
+      topHref: eventsFirst ? scoredEvents[0].href : firstHref,
     };
   }, [query, activeTab, capodannoCatalog, octoberCatalog, localeCode, typedLocale, isIt, currentLocale, langPrefix, priorityRankMap, ui.card.fromPrice]);
 
@@ -2458,7 +2472,7 @@ export default function GlobalSearch({
                   </div>
                 </div>
               ) : (
-                <div className="space-y-10">
+                <div className="flex flex-col gap-10">
                   {/* Filtered Clubs & Rooftops */}
                   {showClubs && searchResults.venues.length > 0 && (
                     <section aria-label={ui.sections.clubs}>
@@ -2637,7 +2651,7 @@ export default function GlobalSearch({
 
                   {/* Filtered Upcoming Dated Events */}
                   {showEvents && searchResults.events.length > 0 && (
-                    <section aria-label={ui.sections.events}>
+                    <section aria-label={ui.sections.events} style={searchResults.eventsFirst ? { order: -1 } : undefined}>
                       <div className="flex items-center justify-between border-b border-[#F6F1E7]/14 pb-2 mb-4">
                         <h3 className="font-sans tabular-nums text-[13px] font-semibold tabular-nums tracking-[0.06em] text-[#F6F1E7] uppercase flex items-center gap-2">
                           <Calendar className="w-4 h-4" />
@@ -2664,6 +2678,8 @@ export default function GlobalSearch({
                             minute: '2-digit',
                             timeZone: 'Europe/Rome',
                           }).format(dateObj);
+                          const timeLabel = (event as { timeLabel?: string }).timeLabel;
+                          const shownDate = timeLabel ? formattedDate.replace(/\d{2}:\d{2}/, timeLabel) : formattedDate;
 
                           return (
                             <Link
@@ -2684,7 +2700,7 @@ export default function GlobalSearch({
                                 <div className="flex items-center justify-between gap-2">
                                   <span className="font-sans tabular-nums text-[13px] uppercase tabular-nums tracking-[0.06em] text-[#F6F1E7] flex items-center gap-1">
                                     <Clock className="w-3 h-3" />
-                                    {formattedDate}
+                                    {shownDate}
                                   </span>
                                   <span className="font-sans tabular-nums text-[13px] text-[#C2B9AA] truncate">
                                     {event.priceLabel}
