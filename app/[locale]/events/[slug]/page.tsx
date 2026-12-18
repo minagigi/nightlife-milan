@@ -107,7 +107,7 @@ import { getLocalizedEventSlug35, localizeInternalHref } from '@/lib/i18n/locali
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
-import AstonMadisonEventSection from '@/components/AstonMadisonEventSection';
+import AstonMadisonEventSection, { AstonMadisonQuickFacts } from '@/components/AstonMadisonEventSection';
 import { ASTON_MADISON_EVENT_ID, getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import { ASTON_MADISON_GALLERY_KEYS, astonMadisonGalleryAlt, astonMadisonSchemaPatch } from '@/lib/astonMadison/schema';
 import { getEventBySlug, getVenueById, getPerformerById } from '@/lib/data';
@@ -1542,6 +1542,19 @@ export default async function EventPage({ params }: Props) {
                 </div>
               )}
 
+              {isAstonMadison ? (
+                <AstonMadisonQuickFacts
+                  locale={locale as LocaleCode}
+                  labels={{
+                    summary: eventText(locale, 'Quick Answer', 'Sintesi serata & prezzi', 'Resposta rapida'),
+                    dress: eventText(locale, 'Dress Code', 'Dress Code', 'Código de vestimenta'),
+                    age: eventText(locale, 'Minimum Age', 'Età Minima', 'Idade mínima'),
+                    ageValue: `18+ ${eventText(locale, '(ID required)', '(documento richiesto)', '(documento obrigatório)')}`,
+                    address: eventText(locale, 'Location', 'Indirizzo', 'Localização'),
+                  }}
+                />
+              ) : (
+              <>
               {/* Sintesi Rapida aperta senza cassettone */}
               <div className="not-prose border-b border-[#050505]/20 pb-5 text-left text-[#050505]">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
@@ -1579,6 +1592,9 @@ export default async function EventPage({ params }: Props) {
                   </p>
                 </div>
               </div>
+
+              </>
+              )}
 
               {localizedEventContent?.bookingIntro && (
                 <section className="border border-[#050505] bg-[#FFFFFF] p-5 text-[#050505]" data-event-section="booking-intro">

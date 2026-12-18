@@ -19,6 +19,87 @@ const MADISON_MAP_EMBED = (locale: string) =>
 
 const GROUP_ORDER = ['champagne', 'tequila', 'vodka', 'gin', 'rum_whisky'] as const;
 
+const LINEUP = [
+  { name: 'Willy El Coyote', href: 'https://www.instagram.com/djwillyelcoyote/', key: 'lineup_willy' },
+  { name: 'Racca', href: 'https://www.instagram.com/raccadj/', key: 'lineup_racca' },
+  { name: 'Tonino Glory', href: 'https://www.instagram.com/tonino_glory/', key: 'lineup_tonino' },
+] as const;
+
+/**
+ * Colonna sinistra della «Sintesi serata & prezzi» per Aston × Circle: sintesi vera (00:00–05:00),
+ * listino completo, chi suona e scheda pratica con il dress code del Madison. Riempie la colonna
+ * accanto al modulo di prenotazione, come la scheda dei Capodanno (Just Me): niente vuoto bianco.
+ */
+export function AstonMadisonQuickFacts({ locale, labels }: {
+  locale: LocaleCode;
+  labels: { summary: string; dress: string; age: string; ageValue: string; address: string };
+}) {
+  const all = getAstonMadisonCopy(locale);
+  const c = all.event;
+  const nf = new Intl.NumberFormat(getIntlLocale(locale), { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' } as Intl.NumberFormatOptions);
+  const people = (n: number) => (n === 1 ? c.people_one : c.people_n.replace('{n}', String(n)));
+  return (
+    <div className="not-prose space-y-8 text-left text-[#050505]" data-aston-quick-facts>
+      <div className="border-b border-[#050505]/20 pb-5">
+        <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">{labels.summary}</p>
+        <p className="mt-2 font-sans text-sm leading-relaxed text-[#24201B] sm:text-base">{c.shortDescription}</p>
+      </div>
+
+      <div id="aston-madison-prezzi" className="scroll-mt-24">
+        <h2 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">{c.h2_prices}</h2>
+        <div className="mt-3 border-t border-[#050505]">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4 border-b border-[#050505]/20 py-2 font-mono text-[10px] font-bold uppercase tracking-wider text-[#4A453E]">
+            <span>{c.th_formula}</span>
+            <span className="text-right">{c.th_people}</span>
+            <span className="min-w-[5.5rem] text-right">{c.th_price}</span>
+          </div>
+          {ASTON_MADISON_PRICES.map((row) => (
+            <div key={row.key} className="grid grid-cols-[minmax(0,1fr)_auto_auto] items-baseline gap-x-4 border-b border-[#050505]/12 py-2.5 text-sm tabular-nums">
+              <span className="font-semibold leading-snug">{c[row.key]}</span>
+              <span className="whitespace-nowrap text-right text-[#4A453E]">{people(row.people)}</span>
+              <span className="min-w-[5.5rem] whitespace-nowrap text-right font-display text-base font-extrabold">{row.eur === 0 ? c.free : nf.format(row.eur)}</span>
+            </div>
+          ))}
+        </div>
+        <p className="mt-3 text-xs leading-relaxed text-[#4A453E] sm:text-sm">{c.prices_note}</p>
+      </div>
+
+      <div>
+        <h2 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">{c.h2_lineup}</h2>
+        <ul className="mt-3 divide-y divide-[#050505]/12 border-y border-[#050505]/20">
+          {LINEUP.map((p) => (
+            <li key={p.name} className="py-2.5 text-sm leading-snug text-[#24201B]">
+              {(() => {
+                // Il testo tradotto comincia già col nome: il nome diventa il link, niente doppione.
+                const text = c[p.key];
+                const at = text.indexOf(p.name);
+                const link = <a href={p.href} target="_blank" rel="noopener noreferrer" className="font-bold text-[#050505] underline decoration-current/40 underline-offset-4">{p.name}</a>;
+                return at >= 0 ? <>{text.slice(0, at)}{link}{text.slice(at + p.name.length)}</> : <>{link}{' · '}{text}</>;
+              })()}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-xs leading-relaxed text-[#4A453E] sm:text-sm">{c.lineup_note}</p>
+      </div>
+
+      <div className="grid grid-cols-1 divide-y divide-[#050505]/16 border-t border-[#050505]/20 md:grid-cols-3 md:gap-6 md:divide-y-0">
+        <div className="py-3">
+          <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">{labels.dress}</h2>
+          <p className="mt-1 text-sm font-semibold">{all.venue.dressCode}</p>
+        </div>
+        <div className="py-3">
+          <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">{labels.age}</h2>
+          <p className="mt-1 text-sm font-semibold">{labels.ageValue}</p>
+        </div>
+        <div className="py-3">
+          <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">{labels.address}</h2>
+          <p className="mt-1 text-sm font-semibold">Via Giovanni da Udine 28, 20156 Milano</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 /**
  * Aston × Circle al Madison (26/27 dicembre 2026): listino completo, conferma obbligatoria su
  * WhatsApp, line-up, bottle list, immagini della serata e FAQ, in tutte le 35 lingue.
@@ -28,7 +109,6 @@ export default function AstonMadisonEventSection({ locale }: { locale: LocaleCod
   const nf = new Intl.NumberFormat(getIntlLocale(locale), { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
   const waText = encodeURIComponent('Aston × Circle · Madison Milano · 26/12/2026');
   const waHref = `https://wa.me/${ASTON_MADISON_WA_NUMBER}?text=${waText}`;
-  const people = (n: number) => (n === 1 ? c.people_one : c.people_n.replace('{n}', String(n)));
   const gallery = [ASTON_MADISON_IMAGES.poster, ...ASTON_MADISON_IMAGES.gallery];
   const v = getAstonMadisonCopy(locale).venue;
   const mapCopy = getEventVenueCopy(locale);
@@ -53,31 +133,6 @@ export default function AstonMadisonEventSection({ locale }: { locale: LocaleCod
           <p className="mt-3 text-base leading-relaxed text-[#DED8CC] sm:text-lg">{c.intro_p2}</p>
         </div>
 
-        <div id="aston-madison-prezzi" className="scroll-mt-24">
-          <h2 className="font-display text-2xl font-bold text-[#EAE3D5]">{c.h2_prices}</h2>
-          <div className="taste-table-scroll mt-4">
-            <table className="taste-data-table w-full text-left text-sm tabular-nums">
-              <thead>
-                <tr>
-                  <th>{c.th_formula}</th>
-                  <th>{c.th_people}</th>
-                  <th>{c.th_price}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {ASTON_MADISON_PRICES.map((row) => (
-                  <tr key={row.key}>
-                    <td className="font-semibold">{c[row.key]}</td>
-                    <td>{people(row.people)}</td>
-                    <td className="font-semibold whitespace-nowrap">{row.eur === 0 ? c.free : nf.format(row.eur)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-3 text-sm leading-relaxed text-[#C2B9AA]">{c.prices_note}</p>
-        </div>
-
         <div id="aston-madison-whatsapp" className="scroll-mt-24 border border-[#25D366]/60 bg-[#050505] p-6">
           <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">{c.h2_whatsapp}</h2>
           <p className="mt-3 text-base leading-relaxed text-[#DED8CC]">{c.wa_p}</p>
@@ -96,28 +151,6 @@ export default function AstonMadisonEventSection({ locale }: { locale: LocaleCod
           >
             {c.wa_cta} · +39 351 912 7047
           </a>
-        </div>
-
-        <div>
-          <h2 className="font-display text-2xl font-bold text-[#EAE3D5]">{c.h2_lineup}</h2>
-          <ul className="mt-4 space-y-2 text-base text-[#DED8CC]">
-            <li>
-              <a href="https://www.instagram.com/djwillyelcoyote/" target="_blank" rel="noopener noreferrer" className="underline decoration-current/55 underline-offset-4">Willy El Coyote</a>
-              {' · '}
-              {c.lineup_willy}
-            </li>
-            <li>
-              <a href="https://www.instagram.com/raccadj/" target="_blank" rel="noopener noreferrer" className="underline decoration-current/55 underline-offset-4">Racca</a>
-              {' · '}
-              {c.lineup_racca}
-            </li>
-            <li>
-              <a href="https://www.instagram.com/tonino_glory/" target="_blank" rel="noopener noreferrer" className="underline decoration-current/55 underline-offset-4">Tonino Glory</a>
-              {' · '}
-              {c.lineup_tonino}
-            </li>
-          </ul>
-          <p className="mt-3 text-sm leading-relaxed text-[#C2B9AA]">{c.lineup_note}</p>
         </div>
 
         <div>
