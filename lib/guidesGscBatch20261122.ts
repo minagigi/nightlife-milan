@@ -238,10 +238,10 @@ function buildPartner18MatrixHtml(locale: LocaleCode): string {
     [
       `${linkTag(clubUrl('tocqueville-13-milan', locale), 'Tocqueville 13 Milano')} · ${linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), 'NYE 2027')}`,
       'Corso Como · Via Alessio di Tocqueville 13',
-      'Dinner Show, Hip-Hop, Reggaeton & Commercial',
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
       tl.dressSmartChic,
       tl.tocquevilleRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       linkTag(capodannoEventPath('capodanno-tom-milano', locale), 'TOM. The Ordinary Market'),
@@ -331,7 +331,7 @@ function renderReggaetonGuide(locale: LocaleCode): RenderedGuide {
       ['PERREO XL @ Gate Milano', 'Via Valtellina 21 (Isola / Farini)', 'Reggaeton, Dembow, Latin Tech', '20-30 EUR · VIP 300-500 EUR', '20-50 EUR · VIP 500-600 EUR', linkTag(gateNye, tl.statusConfirmed)],
       ['Pineta Milano · Noche de Perreo', 'Via Messina 38 (Cenisio M5)', 'Reggaeton, Urban, Singing Dinner', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaClub, tl.statusConfirmed)],
       ['The Club Milano', 'Corso Garibaldi 97 (Moscova M2)', 'Hip-Hop, Reggaeton, Urban Hits', tl.theClubRates, '50 EUR · VIP 500-1.800 EUR', linkTag(theClubUrl, tl.statusConfirmed)],
-      ['Tocqueville 13', 'Via Alessio di Tocqueville 13', 'Latin Urban, Perreo, Commercial', tl.tocquevilleRates, '50-150 EUR · VIP 500-1.500 EUR', linkTag(tocqUrl, tl.statusConfirmed)],
+      ['Tocqueville 13', 'Via Alessio di Tocqueville 13', 'Latin Urban, Perreo, Commercial', tl.tocquevilleRates, 'Lady 35 / Man 45 EUR · VIP 600-2.500 EUR', linkTag(tocqUrl, tl.statusConfirmed)],
       ['Hollywood Milano', 'Corso Como 15 (Garibaldi)', 'International Urban, Hip-Hop', tl.hollywoodRates, '50 EUR · VIP 400-1.200 EUR', linkTag(hollyUrl, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Sempione)', 'Open-Format, Urban & House 7/7', tl.justMeRates, '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(justMeUrl, tl.statusConfirmed)],
       ['55 Milano', 'Via Piero della Francesca 55', 'Dinner Show, Urban & Commercial', tl.fiftyFiveRates, '30-160 EUR · VIP 200-350 EUR', linkTag(fiftyFiveUrl, tl.statusConfirmed)],
@@ -553,10 +553,10 @@ function buildBormioPartnerMatrixHtml(locale: LocaleCode): string {
     [
       linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), 'Tocqueville 13 Milano', locale),
       'Corso Como · Via Alessio di Tocqueville 13',
-      'House, Hip-Hop & Reggaeton',
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
       tl.dressSmartChic,
       tl.tocquevilleRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       linkTag(capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale), 'TOM. The Ordinary Market', locale),
@@ -915,7 +915,7 @@ function renderLoolapaloosaGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Hollywood Milano', 'Corso Como 15 (10 m)', tl.hollywoodRates, '50 EUR · VIP 400-1.200 EUR', linkTag(hollyUrl, tl.statusConfirmed)],
-      ['Tocqueville 13', 'Via Tocqueville 13 (120 m)', tl.tocquevilleRates, '50-150 EUR · VIP 500-1.500 EUR', linkTag(tocqUrl, tl.statusConfirmed)],
+      ['Tocqueville 13', 'Via Tocqueville 13 (120 m)', tl.tocquevilleRates, 'Lady 35 / Man 45 EUR · VIP 600-2.500 EUR', linkTag(tocqUrl, tl.statusConfirmed)],
       ['11 Clubroom Milano', 'Via Tocqueville 11 (110 m)', '20-30 EUR · VIP 300-800 EUR', '50 EUR · VIP 500-1.200 EUR', linkTag(elevenUrl, tl.statusConfirmed)],
       ['The Club Milano', 'Corso Garibaldi 97 (450 m)', tl.theClubRates, '50 EUR · VIP 500-1.800 EUR', linkTag(theClubUrl, tl.statusConfirmed)],
       ['Pineta Milano', 'Via Messina 38 (M5 Cenisio)', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaUrl, tl.statusConfirmed)],

@@ -318,9 +318,9 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
     [
       'Tocqueville 13 Milano',
       'Corso Como · Via Alessio di Tocqueville 13',
-      'House, Hip-Hop & Reggaeton',
-      `35-45 EUR ${ui.club} · 60 EUR ${ui.buffet} · 110-120 EUR ${ui.gala} · ${ui.vip} 600-2.000 EUR`,
-      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusBenchmark, locale),
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
+      `Lady 35 EUR · Man 45 EUR ${ui.presale} · ${ui.vip} 600-2.500 EUR`,
+      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusConfirmed, locale),
     ],
     [
       'TOM. The Ordinary Market',
@@ -685,7 +685,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
       ['55 Milano (La Dolce Vita)', 'Via Piero della Francesca 55 · Sempione', 'Vocal House & Revival (00:10)', `30 / 40 / 50 → 36 / 48 / 60 EUR (${ui.online})`, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['Magazzini Generali (We Love 2000)', 'Via Pietrasanta 16 · Ripamonti', '2000s & Dance (23:00)', `30 EUR ${ui.club}`, linkTag(magNye, tl.statusConfirmed, locale)],
       ['Bischeri Milano & New York Lounge', 'Viale Gorizia 8 & Zona Sud', `${ui.club} (2 drinks)`, `Bischeri 40 → 48 EUR (${ui.online}) · NY Lounge 35 EUR`, linkTag(bisNye, tl.statusConfirmed, locale)],
-      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13 · Corso Como', 'Hip-Hop, Reggaeton & House', `35 - 45 EUR ${ui.presale}`, linkTag(tocNye, tl.statusBenchmark, locale)],
+      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13 · Corso Como', 'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse', `Lady 35 EUR · Man 45 EUR ${ui.presale}`, linkTag(tocNye, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 · M5 Cenisio', `20:30 ${ui.buffet} / 23:00 ${ui.club}`, `48 EUR (${ui.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
       ['REPVBLIC Milano', 'Piazza Repubblica 12 · M3 Repubblica', `${ui.club} & House`, `REPVBLIC 45 → 54 EUR (${ui.online})`, linkTag(repNye, tl.statusConfirmed, locale)],
     ],

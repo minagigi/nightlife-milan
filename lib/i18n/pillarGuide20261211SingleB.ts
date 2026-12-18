@@ -25,7 +25,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + drink', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 cocktailuri', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centro', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Buffet Regal', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Ghid complet pentru single', col2: 'Toate cluburile', col3: 'Rezervă acum', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Revelion pentru singuri la Milano' },
@@ -65,7 +65,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + напитка', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 коктейла', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Център', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Кралски Буфет', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Пълен наръчник за сингли', col2: 'Всички клубове', col3: 'Резервирай сега', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Нова година за сингли в Милано' },
@@ -105,7 +105,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + piće', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 koktela', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centar', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Kraljevski Buffet', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Potpuni vodič za samce', col2: 'Svi klubovi', col3: 'Rezerviraj odmah', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Nova godina za samce u Milanu' },
@@ -145,7 +145,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + nápoj', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 koktejly', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centrum', formulaNote: 'Brindisi 23:30 / Bufet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Královský Bufet', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Kompletní průvodce pro singles', col2: 'Všechny kluby', col3: 'Rezervovat hned', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Silvestr pro singles v Miláně' },
@@ -185,7 +185,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + drink', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 cocktails', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centro', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Kongelig Buffet', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Komplet guide for singler', col2: 'Alle klubber', col3: 'Reserver nu', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Nytår for singler i Milano' },
@@ -225,7 +225,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + jook', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 kokteili', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Kesklinn', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Kuninglik Buffet', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Täielik juhend singlitele', col2: 'Kõik klubid', col3: 'Broneeri kohe', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Uusaasta singlitele Milanos' },
@@ -265,7 +265,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + juoma', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 cocktailia', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Keskusta', formulaNote: 'Brindisi 23:30 / Buffet', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Kuninkaallinen Buffet', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Kattava opas sinkkuille', col2: 'Kaikki klubit', col3: 'Varaa nyt', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Uusivuosi sinkkuille Milanossa' },
@@ -305,7 +305,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + ποτό', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 κοκτέιλ', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Κέντρο', formulaNote: 'Brindisi 23:30 / Μπουφέ', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Βασιλικό Μπουφέ', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Πλήρης οδηγός για singles', col2: 'Όλα τα κλαμπ', col3: 'Κράτηση τώρα', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Πρωτοχρονιά για μονάχους στο Μιλάνο' },
@@ -345,7 +345,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + ital', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 koktél', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Belváros', formulaNote: 'Brindisi 23:30 / Büfé', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Királyi Büfé', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Teljes útmutató szingliknek', col2: 'Összes klub', col3: 'Foglalj most', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Szilveszter szingliknek Milánóban' },
@@ -385,7 +385,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + deoch', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 cocktél', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Lár na Cathrach', formulaNote: 'Brindisi 23:30 / Bufé', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Bufé Ríoga', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Treoir iomlán do singil', col2: 'Gach club', col3: 'Áirigh anois', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Oíche Chinn Bliana do singil i Milano' },
@@ -425,7 +425,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + dzēriens', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 kokteiļi', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centrs', formulaNote: 'Brindisi 23:30 / Bufets', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Karaliskais Bufets', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Pilns ceļvedis vientuļajiem', col2: 'Visi klubi', col3: 'Rezervē tagad', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Jaungads vientuļajiem Milānā' },
@@ -465,7 +465,7 @@ export const GSC_GUIDE_G171_SINGLE_LEX_B: Record<PersonaLocaleB, SinglePersonaGu
       { venueLabel: 'REPVBLIC Milano', district: 'Repubblica', formulaNote: 'Early Bird + gėrimas', priceSummary: '45 EUR', targetKind: 'event', targetSlug: 'capodanno-repvblic-milano' },
       { venueLabel: 'Bobino Navigli', district: 'Porta Genova', formulaNote: 'After Dinner 2 kokteiliai', priceSummary: '35-50 EUR', targetKind: 'event', targetSlug: 'capodanno-bobino-milano' },
       { venueLabel: 'MIB Piazza Affari', district: 'Centras', formulaNote: 'Brindisi 23:30 / Bufetas', priceSummary: '50-70 EUR', targetKind: 'event', targetSlug: 'capodanno-mib-milano-piazza-affari' },
-      { venueLabel: 'Tocqueville 13', district: 'Buenos Aires', formulaNote: 'Dopocena / Karališka Bufeta', priceSummary: '35-60 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
+      { venueLabel: 'Tocqueville 13', district: 'Corso Como', formulaNote: 'DomPerignon Party / hip hop, reggaeton, afrohouse', priceSummary: 'Lady 35 EUR / Man 45 EUR', targetKind: 'event', targetSlug: 'capodanno-tocqueville-13-milano' },
     ],
     t2Rows: [
       { col1: 'Išsamus gidas viengungams', col2: 'Visi klubai', col3: 'Rezervuok dabar', targetKind: 'primary', targetSlug: 'capodanno-single-milano', anchorLabel: 'Naujieji metai viengungams Milane' },

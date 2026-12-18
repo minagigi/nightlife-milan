@@ -66,7 +66,6 @@ test('Excluded, sold-out, hidden, TBA, piazza, Christmas and unconfirmed venues 
     'capodanno-franciacorta-number-one-villa-fenaroli',
     'capodanno-black-hole-milano',
     'capodanno-aria-club-milano',
-    'capodanno-tocqueville-13-milano',
     'capodanno-hollywood-milano',
     'capodanno-11clubroom-milano',
   ];
@@ -107,7 +106,6 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
 
   const unconfirmed = new Set([
     'capodanno-aria-club-milano',
-    'capodanno-tocqueville-13-milano',
     'capodanno-hollywood-milano',
     'capodanno-11clubroom-milano',
   ]);

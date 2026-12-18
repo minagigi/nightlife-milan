@@ -44,7 +44,6 @@ import {
 
 const UNCONFIRMED_PAST_EDITION_SLUGS = new Set<string>([
   'capodanno-aria-club-milano',
-  'capodanno-tocqueville-13-milano',
   'capodanno-hollywood-milano',
   'capodanno-11clubroom-milano',
 ]);

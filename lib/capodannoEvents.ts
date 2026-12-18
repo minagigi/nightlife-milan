@@ -656,28 +656,38 @@ const SEEDS: any[] = [
   ["capodanno-the-club-milano", "milano-club", "MI", "Milano", "The Club Milano", "Corso Garibaldi 97 (Brera / Moscova), 20121 Milano", "20:30 – 06:00", "/images/events/capodanno-2027-posters/capodanno-the-club-milano.webp", 50, "Donna 50€ · Uomo 70€ · Buffet + Serata 90€ · Privé 150€ · Tavoli 900–2.000€", "Lady €50 · Man €70 · Buffet + Party €90 · Privé €150 · Tables €900–€2,000", "Capodanno The Club Milano 2027 · Gran Galà in Corso Garibaldi 97", "The Club Milano NYE 2027 · Grand Gala in Corso Garibaldi 97", "Gran Galà NYE 2027 · DJs Ale Bucci & Melos · House, Hip-Hop & Commerciale fino alle 06:00", "NYE 2027 Grand Gala · DJs Ale Bucci & Melos · House, Hip-Hop & Commercial until 06:00", "Elegante / Fashion Club (selezione alla porta)", "Fashion Elegant / Club Attire (door selection)", [["Ingresso Serata Donna / Uomo (22:30 – 04:00)", "50€ / 70€", "Include 1 drink, flûte di brindisi e buffet dolci entro le 00:00"], ["Cena a Buffet + Serata (dalle 20:30)", "90€", "Buffet con 1 drink, flûte brindisi, vino e acqua free refill fino alle 23:00 (senza tavolo riservato)"], ["Ingresso Serata con Accesso Privé (20:30 – 04:00)", "150€", "Buffet + 2 drink + flûte brindisi con accesso area Privé (senza tavolo riservato)"], ["Tavoli VIP (max 10 ingressi)", "900€ / 1.200€ / 1.500€ / 2.000€", "Pista 900€, DJ Booth / Gold VIP 1.200€, White VIP 1.500€, Super Privé 2.000€ (+50€/pax buffet se dalle 20:30)"]], [["Party Admission Lady / Man (22:30 – 04:00)", "€50 / €70", "Includes 1 drink, midnight sparkling flûte & dessert buffet before 00:00"], ["Buffet Dinner + Party (from 20:30)", "€90", "Buffet with 1 drink, midnight flûte, free-refill wine & water until 23:00 (unseated)"], ["Privé Access Formula (20:30 – 04:00)", "€150", "Buffet + 2 drinks + midnight flûte with Privé area access (unseated)"], ["VIP Tables (up to 10 guests)", "€900 / €1,200 / €1,500 / €2,000", "Dancefloor €900, DJ Booth / Gold VIP €1,200, White VIP €1,500, Super Privé €2,000 (+€50/pax buffet if from 20:30)"]], "Capodanno 2027 al The Club Milano (Corso Garibaldi 97): Gran Galà ufficiale giovedì 31 dicembre 2026 dalle 20:30 alle 06:00 con DJs Ale Bucci & Melos. Listino ufficiale: Ingresso Donna 50€ / Uomo 70€, Buffet + Serata 90€, Privé 150€, Tavoli fino a 10 pax da 900€ a 2.000€. Acquista online su nightlifemilan.com o WhatsApp +39 351 912 7047.", "New Year’s Eve 2027 at The Club Milano (Corso Garibaldi 97): official Grand Gala on Dec 31, 2026 (20:30–06:00) with DJs Ale Bucci & Melos. Official rates: Lady €50 / Man €70, Buffet + Party €90, Privé €150, Tables up to 10 guests €900–€2,000. Book on nightlifemilan.com or WhatsApp +39 351 912 7047."],
   [
     'capodanno-tocqueville-13-milano', 'milano-club', 'MI', 'Milano', 'Tocqueville 13',
-    'Via Alessio di Tocqueville 13 (Corso Como), 20154 Milano', '20:30 – 05:30', '/images/events/capodanno-2027-posters/capodanno-tocqueville-13-milano.webp', 35,
-    'Dopocena 35–45€ · Royal Buffet 60€ · Cenone 110–120€ · Tavoli 600–2.000€',
-    'After-Dinner €35–€45 · Royal Buffet €60 · Dinner €110–€120 · Tables €600–€2,000',
-    'Capodanno Tocqueville 13 Milano 2027: Dinner Show & Club su 2 Livelli',
-    'Tocqueville 13 Milan NYE 2027: Two-Floor Dinner Show & Corso Como Club',
-    'Dinner Show Cantato + Tech-House, Urban & Commerciale su 2 Piani',
-    'Live Dinner Show + Two Floors of Tech-House, Urban & Commercial',
-    'Elegante / Glamour', 'Elegant / Glamour',
+    'Via Alessio di Tocqueville 13 (Corso Como), 20154 Milano', '23:30 – 06:00', '/images/events/capodanno-2027-posters/capodanno-tocqueville-13-milano.webp', 35,
+    'Prevendita Donna 35€ · Uomo 45€ (1 drink) · Tavoli 600–2.500€',
+    'Presale Lady €35 · Man €45 (1 drink) · Tables €600–€2,500',
+    'Capodanno Tocqueville 13 Milano 2027: DomPerignon Party in Corso Como',
+    'Tocqueville 13 Milan NYE 2027: DomPerignon Party in Corso Como',
+    'DomPerignon Party · Hip Hop, Reggaeton & Afrohouse · 23:30 – 06:00',
+    'DomPerignon Party · Hip Hop, Reggaeton & Afrohouse · 23:30 – 06:00',
+    'Abbigliamento curato · selezione all’ingresso · solo 18+', 'Smart, well-groomed attire · door selection · 18+ only',
     [
-      ['Ingresso Dopocena (dalle 23:30)', '35€ Donna / 45€ Uomo', 'Include 1 drink e accesso a entrambi i livelli del club'],
-      ['Royal Buffet (dalle 20:30)', '60€', 'Buffet + 1 drink + flûte di mezzanotte'],
-      ['Cenone Servito Dinner Show', '110€ – 120€', 'Menu completo servito con vini e spettacolo live'],
-      ['Tavolo VIP (10 pass)', '600€ – 2.000€', 'Bottiglie incluse in pista o nel privé rialzato']
+      ['Prevendita Donna (dalle 23:30)', '35€', 'Ingresso con un drink compreso'],
+      ['Prevendita Uomo (dalle 23:30)', '45€', 'Ingresso con un drink compreso'],
+      ['Ingresso senza prevendita (in cassa)', '70€ in cassa', 'Prezzo alla porta la sera del 31 dicembre, solo in cassa: con la prevendita si risparmia'],
+      ['Tavolo Pista (max 10 ingressi misti)', '600€', 'Due bottiglie premium comprese'],
+      ['Tavolo Palchetto Undergroundfloor (max 10 ingressi misti)', '900€', 'Tre bottiglie da listino comprese'],
+      ['Tavolo Groundfloor Privé (max 10 ingressi misti)', '1.200€', 'Bottiglie da listino comprese'],
+      ['Tavolo Groundfloor Super Privé (max 10 ingressi misti)', '2.000€', 'Bottiglie da listino comprese'],
+      ['Tavolo Underground Privé (max 10 ingressi misti)', '1.200€', 'Bottiglie da listino comprese'],
+      ['Tavolo Underground Super Privé (max 10 ingressi misti)', 'da 2.500€', 'Bottiglie da listino comprese'],
     ],
     [
-      ['After-Dinner Entry (from 23:30)', '€35 Ladies / €45 Gents', 'Includes 1 drink and access to both club floors'],
-      ['Royal Buffet (from 20:30)', '€60', 'Buffet + 1 drink + midnight toast'],
-      ['Served Dinner Show', '€110 – €120', 'Full served menu with wines and live show'],
-      ['VIP Table (up to 10 passes)', '€600 – €2,000', 'Bottles included on the main floor or elevated privé']
+      ['Presale Lady (from 23:30)', '€35', 'Entry with one drink included'],
+      ['Presale Man (from 23:30)', '€45', 'Entry with one drink included'],
+      ['Entry without presale (at the door)', '€70 at the door', 'Door price on the night of December 31, box office only: the presale costs less'],
+      ['Pista Table (up to 10 mixed guests)', '€600', 'Two premium bottles included'],
+      ['Undergroundfloor Palchetto Table (up to 10 mixed guests)', '€900', 'Three bottles from the price list included'],
+      ['Groundfloor Privé Table (up to 10 mixed guests)', '€1,200', 'Bottles from the price list included'],
+      ['Groundfloor Super Privé Table (up to 10 mixed guests)', '€2,000', 'Bottles from the price list included'],
+      ['Underground Privé Table (up to 10 mixed guests)', '€1,200', 'Bottles from the price list included'],
+      ['Underground Super Privé Table (up to 10 mixed guests)', 'from €2,500', 'Bottles from the price list included'],
     ],
-    'Storico locale su due piani nel distretto di Corso Como e Porta Nuova: piano superiore dedicato al dinner show pirotecnico e piano inferiore con impianto audio da grande club internazionale.',
-    'Iconic two-story venue in the Corso Como / Porta Nuova district featuring an upstairs pyrotechnic dinner show and a downstairs sound-system built for late-night clubbing.'
+    'Capodanno 2027 al Tocqueville 13 (Via Alessio di Tocqueville 13, Corso Como): DomPerignon Party giovedì 31 dicembre 2026 dalle 23:30 alle 06:00 con hip hop, reggaeton e afrohouse. Listino ufficiale: prevendita Donna 35€ e Uomo 45€ con un drink compreso (senza prevendita 70€ in cassa), tavoli fino a 10 ingressi misti da 600€ (Pista, due bottiglie premium) a 2.500€ (Underground Super Privé), con bottiglie comprese. Solo maggiorenni, selezione all’ingresso. Acquista online su nightlifemilan.com o scrivi su WhatsApp +39 351 912 7047.',
+    'New Year’s Eve 2027 at Tocqueville 13 (Via Alessio di Tocqueville 13, Corso Como): DomPerignon Party on Thursday, December 31, 2026, from 23:30 to 06:00 with hip hop, reggaeton and afrohouse. Official prices: presale Lady €35 and Man €45 with one drink included (€70 at the door without presale), tables for up to 10 mixed guests from €600 (Pista, two premium bottles) to €2,500 (Underground Super Privé), bottles included. Over-18s only, door selection. Book online on nightlifemilan.com or message WhatsApp +39 351 912 7047.'
   ],
   [
     'capodanno-11clubroom-milano', 'milano-club', 'MI', 'Milano', '11Clubroom Milano',
@@ -1444,7 +1454,9 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
     hours,
     startISO:
       CAM_2027_META[slug]?.startISO ||
-      (slug === 'capodanno-ortodosso-justme-milano'
+      (slug === 'capodanno-tocqueville-13-milano'
+        ? '2026-12-31T23:30:00+01:00'
+        : slug === 'capodanno-ortodosso-justme-milano'
         ? '2027-01-13T19:30:00+01:00'
         : slug === 'capodanno-bormio-residence-le-orchidee'
           ? '2026-12-28T15:00:00+01:00'
@@ -1488,7 +1500,9 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
                 : '2026-12-31T20:00:00+01:00'),
     endISO:
       CAM_2027_META[slug]?.endISO ||
-      (slug === 'capodanno-ortodosso-justme-milano'
+      (slug === 'capodanno-tocqueville-13-milano'
+        ? '2027-01-01T06:00:00+01:00'
+        : slug === 'capodanno-ortodosso-justme-milano'
         ? '2027-01-14T05:00:00+01:00'
         : slug === 'capodanno-bormio-residence-le-orchidee'
           ? '2027-01-02T10:00:00+01:00'

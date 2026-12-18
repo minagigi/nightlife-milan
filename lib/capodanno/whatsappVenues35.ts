@@ -124,7 +124,6 @@ export interface WaLocaleDict {
   gardaTables: string;
   ariaDesc: string;
   fiftyFiveDesc: string;
-  tocquevilleDesc: string;
   hollywoodDesc: string;
   elevenDesc: string;
   afterDinnerLabel: string;
@@ -287,7 +286,6 @@ const IT: WaLocaleDict = {
   gardaTables: 'Tavoli VIP (Terrace / Ploom / Armand / VIP)',
   ariaDesc: 'Capodanno ad Aria Club Milano (Piazzale dello Sport 14 · Ippodromo San Siro, dalle 20:00 · Smart Chic): doppia atmosfera cena, royal buffet e club Urban/Reggaeton. Riferimenti passata edizione: dopocena 45€–55€, buffet 65€, cena di gala 130€ e tavoli 300€–1.000€ (da confermare).',
   fiftyFiveDesc: 'Capodanno 2027 «La Dolce Vita» al loft di 1.000 mq di 55 Milano (Via Piero della Francesca 55, Sempione, 20:30–05:00): Dopocena dalle 00:10 a 30€/40€/50€, Buffet seduta apparecchiata garantita 100€, Cena di Gala Servita 160€, Tavoli 350€ e Mantenimento tavolo 200€.',
-  tocquevilleDesc: 'Capodanno su due livelli al Tocqueville 13 in Corso Como (Via Tocqueville 13, dalle 20:00): cena spettacolo al piano superiore e club al livello inferiore. Riferimenti passata edizione: dopocena 35€–45€, buffet 60€, cena 110€–120€ e tavoli 600€–2.000€ (da confermare).',
   hollywoodDesc: 'Il mito di Corso Como 15: Capodanno all’Hollywood Milano ("La Notte delle Stelle", 20:30–05:30). Riferimenti indicativi: ingresso dopocena da 40€ (1 drink), buffet da 60€, cenone da 130€ e tavoli pista/privé 300€–1.200€ (prezzi 2027 in attesa di conferma).',
   elevenDesc: 'Capodanno boutique nel salotto di velluto dell’11Clubroom (Via Alessio di Tocqueville 11, 21:00–05:00): atmosfere house e internazionali. Riferimenti indicativi passata edizione: dopocena dalle 23:30 da 40€ (1 drink), buffet da 65€ e tavoli privé 350€–1.000€ (da confermare).',
   afterDinnerLabel: 'Ingresso Dopocena + 1 Drink',
@@ -450,7 +448,6 @@ const EN: WaLocaleDict = {
   gardaTables: 'VIP Tables (Terrace / Ploom / Armand / VIP)',
   ariaDesc: 'New Year’s Eve at Aria Club Milano (Piazzale dello Sport 14, San Siro, from 20:00 · Smart Chic): Urban, Reggaeton & Dinner Show. Prior-edition benchmark rates: club €45–€55, buffet €65, gala dinner €130, tables €300–€1,000 (pending confirmation).',
   fiftyFiveDesc: 'New Year’s Eve "La Dolce Vita" inside 55 Milano’s 1,000 sqm Sempione loft (Via Piero della Francesca 55, 20:30–05:00): after-dinner from 00:10 at €30/€40/€50, laid-table Buffet €100, Seated Gala Dinner €160, Tables €350, Dinner Table Retention €200.',
-  tocquevilleDesc: 'Two-floor New Year’s Eve Dinner Show & Club at Tocqueville 13 (Corso Como, from 20:00): prior-edition benchmark rates: after-dinner €35–€45, buffet €60, served dinner €110–€120, VIP tables €600–€2,000 (pending venue confirmation).',
   hollywoodDesc: 'Corso Como’s star nightclub Hollywood Rythmoteque (Corso Como 15, 20:30–05:30): benchmark references from €40 club entry, from €60 buffet, from €130 gala dinner, tables €300–€1,200 (2027 rates pending confirmation).',
   elevenDesc: 'Intimate velvet boutique lounge NYE at 11Clubroom (Via Tocqueville 11, 21:00–05:00): benchmark references from €40 after-dinner (23:30), from €65 buffet, privé tables €350–€1,000 (pending confirmation).',
   afterDinnerLabel: 'After-Dinner Entry + 1 Drink',
@@ -665,7 +662,6 @@ function buildNativeDict(s: NativeLocaleSeed): WaLocaleDict {
     gardaTables: `${s.vipTablesWord} (440€ – 2.000€)`,
     ariaDesc: `${s.nyePrefix} · Aria Club ${s.milano} (San Siro): 45€–55€ / 65€ / 130€ / 300€–1.000€. ${s.benchmarkTag}.`,
     fiftyFiveDesc: `${s.nyePrefix} · 55 ${s.milano} (La Dolce Vita · 20:30–05:00): 30€–50€ / 100€ / 160€ / 350€ / 200€. ${s.confirmedTag}.`,
-    tocquevilleDesc: `${s.nyePrefix} · Tocqueville 13 ${s.milano}: 35€–45€ / 60€ / 110€–120€ / 600€–2.000€. ${s.benchmarkTag}.`,
     hollywoodDesc: `${s.nyePrefix} · Hollywood ${s.milano} (Corso Como 15): 40€ / 60€ / 130€ / 300€–1.200€. ${s.benchmarkTag}.`,
     elevenDesc: `${s.nyePrefix} · 11Clubroom ${s.milano} (Via Tocqueville 11): 40€ / 65€ / 350€–1.000€. ${s.benchmarkTag}.`,
     afterDinnerLabel: s.afterDinnerLabel,
@@ -1719,18 +1715,6 @@ const BENCHMARK_SPECS: Record<string, BenchmarkSpec> = {
     tablesPrice: '350€ (00:10+) · 200€ Mantenimento',
     offerPricesEur: [30, 40, 50, 100, 160, 200, 350],
     descKey: 'fiftyFiveDesc',
-  },
-  'capodanno-tocqueville-13-milano': {
-    venueName: 'Tocqueville 13',
-    address: 'Via Alessio di Tocqueville 13 (Corso Como)',
-    hours: '20:00 – 05:30',
-    dressKey: 'dressCodeElegant',
-    clubPrice: '35€ – 45€',
-    buffetPrice: '60€',
-    galaPrice: '110€ – 120€',
-    tablesPrice: '600€ – 2.000€',
-    offerPricesEur: [35, 60, 110, 600, 2000],
-    descKey: 'tocquevilleDesc',
   },
   'capodanno-hollywood-milano': {
     venueName: 'Hollywood Rythmoteque',

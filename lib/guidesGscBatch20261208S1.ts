@@ -323,9 +323,9 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
     [
       'Tocqueville 13 Milano',
       'Corso Como · Via Alessio di Tocqueville 13',
-      'House, Hip-Hop & Reggaeton',
-      `35-45 → 42-54 EUR ${ui.club} · 60 → 72 EUR ${ui.buffet} · 110-120 EUR ${ui.gala} (${ui.online})`,
-      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusBenchmark, locale),
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
+      `Lady 35 EUR · Man 45 EUR ${ui.presale} · ${ui.vip} 600-2.500 EUR`,
+      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusConfirmed, locale),
     ],
     [
       'MIB Milano (Piazza Affari)',
@@ -600,7 +600,6 @@ function renderRoyalBuffet2027Guide(locale: LocaleCode): RenderedGuide {
   const discoCat = capodannoCategoryPath('capodanno-discoteche-milano', locale);
   const pinUrl = capodannoEventPath('capodanno-pineta-milano', locale);
   const ffUrl = capodannoEventPath('capodanno-55-milano', locale);
-  const tocqUrl = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const magUrl = capodannoEventPath('capodanno-magazzini-generali-milano', locale);
   const clubUrl = capodannoEventPath('capodanno-the-club-milano', locale);
@@ -633,13 +632,6 @@ function renderRoyalBuffet2027Guide(locale: LocaleCode): RenderedGuide {
         lx.rowBuf55,
         `100 → 120 EUR ${ui.buffet} · 160 → 192 EUR ${ui.gala} (${ui.online})`,
         linkTag(ffUrl, tl.statusConfirmed, locale),
-      ],
-      [
-        'Tocqueville 13 Milano',
-        'Via Alessio di Tocqueville 13 · Corso Como',
-        lx.rowBufTocq,
-        `60 → 72 EUR ${ui.buffet} · 110-120 EUR ${ui.gala} (${ui.online})`,
-        linkTag(tocqUrl, tl.statusBenchmark, locale),
       ],
       [
         'MIB Milano (Piazza Affari)',
@@ -811,7 +803,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
         'Tocqueville 13 · MIB',
         'Corso Como · Piazza Affari',
         lx.rowBalTocqMib,
-        `35-50 EUR (42-60 EUR ${ui.online})`,
+        `Tocqueville 13 Lady 35 / Man 45 EUR · MIB 40-50 EUR (48-60 EUR ${ui.online})`,
         linkTag(mibUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -865,7 +857,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
 ${afterMidnightClubEntry2027Table}
 <h3>${escapeHtml(lx.bal_h3_t2, locale)}</h3>
 ${entryWaveTiming2027Table}
-<p>${linkTag(discoCat, lx.bal_anc, locale)} · ${linkTag(lowCat, lx.ancLowCostNye, locale)} · ${linkTag(ffUrl, ui.anc55From30, locale)} · ${linkTag(tocqUrl, 'Tocqueville 13 35-45 EUR', locale)} · ${linkTag(mibUrl, ui.ancMib40, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)}.</p>`;
+<p>${linkTag(discoCat, lx.bal_anc, locale)} · ${linkTag(lowCat, lx.ancLowCostNye, locale)} · ${linkTag(ffUrl, ui.anc55From30, locale)} · ${linkTag(tocqUrl, 'Tocqueville 13 Lady 35 / Man 45 EUR', locale)} · ${linkTag(mibUrl, ui.ancMib40, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(genreUrl('house', locale), genreLabel('house', 'House', locale), locale)} · ${linkTag(hubUrl('/vip-tables', locale), ui.ancVipTables, locale)}.</p>`;
   const footerCta = buildFooterCta(discoCat, lx.bal_anc, capodannoPath(locale), lx.nye, locale);
@@ -971,7 +963,7 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
         'Tocqueville 13 & MIB Milano',
         'Corso Como M2-M5 · Piazza Affari M1',
         lx.rowUniTocq,
-        `35-50 → 42-60 EUR ${ui.club} (${ui.online})`,
+        `Tocqueville 13 Lady 35 / Man 45 EUR · MIB 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
         linkTag(mibUrl, tl.statusConfirmed, locale),
       ],
     ],

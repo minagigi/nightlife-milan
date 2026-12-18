@@ -618,10 +618,10 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
     [
       `${linkTag(tocquevilleClubUrl, 'Tocqueville 13 Milano')} · ${linkTag(tocquevilleNyeUrl, 'NYE 2027')}`,
       'Corso Como · Via Alessio di Tocqueville 13',
-      'Dinner Show, Hip-Hop, Reggaeton & Commercial',
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
       tl.dressSmartChic,
       tl.tocquevilleRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       `${linkTag(tomNyeUrl, 'TOM. The Ordinary Market')}`,

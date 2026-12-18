@@ -38,7 +38,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     ],
     overview: {
       tableLead: 'Below is the verified master directory of all 18 official partner clubs active for the 2026/2027 Milan nightlife season and New Year’s Eve calendar, indicating weekly positioning, exact street address, dress standard and confirmed versus pending 2027 NYE rates.',
-      venueSpecsSummary: 'Distinguishing between confirmed 2027 NYE rates (such as JustMe Milano, Pineta, Voya, REPVBLIC, Bischeri, Gate, Pelledoca, Bobino, Magazzini Generali, The Club, Il Gattopardo, 55 Milano and JustMe Garda Lake), prior-edition reference benchmarks pending confirmation (Aria, Hollywood, 11 Clubroom, Tocqueville 13), and TBA upon-request venues (TOM.) ensures guests always know exactly what is locked before committing.',
+      venueSpecsSummary: 'Distinguishing between confirmed 2027 NYE rates (such as JustMe Milano, Pineta, Voya, REPVBLIC, Bischeri, Gate, Pelledoca, Bobino, Magazzini Generali, The Club, Il Gattopardo, 55 Milano, JustMe Garda Lake and Tocqueville 13), prior-edition reference benchmarks pending confirmation (Aria, Hollywood, 11 Clubroom), and TBA upon-request venues (TOM.) ensures guests always know exactly what is locked before committing.',
       highlights: [
         'All 18 partner clubs operate across Parco Sempione, Corso Como, Brera, Repubblica, Navigli, CityLife, San Siro, Via Forlanini and Lonato del Garda',
         'Weekly VIP bottle tables follow the 100% minimum-spend rule redeemable directly on the official bottle list at the club',
@@ -49,14 +49,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Located inside Parco Sempione at Viale Luigi Camoens 2 beneath Torre Branca (20121 Milan), Just Me Milano (ex Just Cavalli) remains Milan’s flagship 7-nights-a-week luxury supper club designed by Italo Rota. Weekly VIP tables start at 320–600 EUR on the dancefloor, 800–1,200 EUR in raised Privé zones and 1,500–5,000+ EUR in central stage booths. On December 31, the Great Gatsby x Dom Pérignon Gala spans 19:30 Red Carpet, 20:00 served dinner at 300 EUR (600 EUR per couple), 23:30 Club Entry at 80 EUR with 1 drink, VIP tables Bronze 600 EUR to Platinum 5,000 EUR, and Dinner-for-2 plus table combos at 1,000–1,200 EUR.',
       pinetaClubLead: 'At Via Messina 38 (Garibaldi / Cenisio), Pineta Milano pairs crystal-chandelier dining with high-energy Italian vocal house and hits: weekly dancefloor tables open around 320 EUR (600+ EUR Privé), while NYE 2027 offers accessible 40 EUR Royal Buffet, 40 EUR Club-Only (from 23:00), 160 EUR Gala Dinner and 300–1,500 EUR VIP tables. In Brera at Corso Garibaldi 97, The Club Milano hosts weekly international hip-hop/house nights and a December 31 Grand Gala with DJs Ale Bucci & Melos (50 EUR woman, 70 EUR man, 90 EUR buffet, 150 EUR Privé, 900–2,000 EUR VIP tables up to 10 guests).',
-      corsoComoLead: 'Along pedestrian Corso Como and Via Tocqueville, three classic fashion-district clubs complete the northern circuit, each maintaining prior-edition NYE benchmarks pending final 2027 rate-card release: Hollywood Milano (Corso Como 15, reference ~40 EUR club, 60 EUR buffet, 130 EUR dinner, 300–1,200 EUR tables), boutique velvet lounge 11 Clubroom (Via Tocqueville 11, reference ~40 EUR club, 65 EUR buffet, 350–1,000 EUR Privé), and two-floor Tocqueville 13 (Via Tocqueville 13, reference 35–45 EUR club, 60 EUR buffet, 110–120 EUR dinner, 600–2,000 EUR VIP).',
+      corsoComoLead: 'Along pedestrian Corso Como and Via Tocqueville, three classic fashion-district clubs complete the northern circuit. Hollywood Milano and 11 Clubroom keep prior-edition NYE benchmarks pending the final 2027 rate card: Hollywood Milano (Corso Como 15, reference ~40 EUR club, 60 EUR buffet, 130 EUR dinner, 300–1,200 EUR tables) and boutique velvet lounge 11 Clubroom (Via Tocqueville 11, reference ~40 EUR club, 65 EUR buffet, 350–1,000 EUR Privé). Tocqueville 13 (Via Tocqueville 13) has its confirmed NYE 2027 list: DomPerignon Party 23:30–06:00, presale Lady 35 EUR or Man 45 EUR with one drink, 70 EUR at the door, tables with bottles 600–2,500 EUR.',
       bullets: [
         'Just Me Milano (ex Just Cavalli): Open Monday to Sunday 19:30–05:30; Smart Chic collar dress code strictly verified at Torre Branca gate',
         'Pineta Milano: Crystal-lit supper club mixing singing dinner show (from 20:30) and commercial clubbing until 05:00',
         'The Club Milano (Brera): High-energy cosmopolitan dancefloor 100 meters from Metro M2 Moscova with 06:00 NYE closing',
         'Hollywood Milano (Corso Como 15): Historic celebrity fashion hangout with strict door selection on weekends',
         '11 Clubroom: Intimate velvet-toned lounge favored by 23–35 international fashion and finance guests',
-        'Tocqueville 13: Upper-level dinner entertainment seamlessly connected to the ground-floor main club room',
+        'Tocqueville 13: NYE 2027 DomPerignon Party with hip hop, reggaeton and afrohouse (23:30–06:00), presale Lady 35 EUR or Man 45 EUR with one drink, tables with bottles 600–2,500 EUR',
       ],
       ctas: {
         justMeClub: 'Just Me Milano Club & Dress Code',
@@ -170,7 +170,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Weekly 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Ref: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tables 300–1,200 EUR',
       elevenRates: 'NYE Ref: Club 40+ EUR, Buffet 65+ EUR, Privé Tables 350–1,000 EUR',
-      tocquevilleRates: 'NYE Ref: Club 35–45 EUR, Buffet 60 EUR, Dinner 110–120 EUR, VIP 600–2,000 EUR',
+      tocquevilleRates: 'NYE Confirmed: Presale Lady 35 EUR / Man 45 EUR (1 drink) · Door 70 EUR · Tables 600–2,500 EUR',
       tomRates: 'NYE 2027 TBA / Official prices confirmed directly on WhatsApp request',
       gattopardoRates: 'Weekly entry 20+ EUR / Tables 300–1,200 EUR · NYE: 600 EUR/pax min. spend (100% prepay)',
       gardaRates: 'NYE Confirmed: Club + Drink 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2,000 EUR',
@@ -226,7 +226,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     ],
     overview: {
       tableLead: 'Qui sotto trovi la panoramica completa di tutti i 18 locali partner tra Milano e Garda attivi nella stagione 2026/2027, con quartiere, indirizzo preciso, genere musicale, dress code richiesto alla porta e fasce di prezzo settimanali o di Capodanno.',
-      venueSpecsSummary: 'Distinguiamo in modo trasparente le tariffe già ufficialmente confermate per il Capodanno 2027 (JustMe Milano, Pineta, Voya, REPVBLIC, Bischeri, Gate, Pelledoca, Bobino, Magazzini Generali, The Club, Il Gattopardo, 55 Milano e JustMe Garda Lake), i riferimenti di passata edizione in attesa di ratifica (Aria, Hollywood, 11 Clubroom, Tocqueville 13) e gli indirizzi TBA su richiesta (TOM.), senza mai inventare cifre o pacchetti inesistenti.',
+      venueSpecsSummary: 'Distinguiamo in modo trasparente le tariffe già ufficialmente confermate per il Capodanno 2027 (JustMe Milano, Pineta, Voya, REPVBLIC, Bischeri, Gate, Pelledoca, Bobino, Magazzini Generali, The Club, Il Gattopardo, 55 Milano, JustMe Garda Lake e Tocqueville 13), i riferimenti di passata edizione in attesa di ratifica (Aria, Hollywood, 11 Clubroom) e gli indirizzi TBA su richiesta (TOM.), senza mai inventare cifre o pacchetti inesistenti.',
       highlights: [
         'Copertura totale delle 18 venue partner distribuite tra Parco Sempione, Corso Como, Brera, Repubblica, Navigli, CityLife, San Siro, Via Forlanini e Lonato del Garda',
         'Formula Minimum Spending al 100% sui tavoli VIP settimanali: l’intero importo si converte in bottiglie dal listino ufficiale del locale',
@@ -237,14 +237,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Immerso nel Parco Sempione in Viale Luigi Camoens 2 sotto la Torre Branca (20121 Milano), Just Me Milano (ex Just Cavalli) resta il supper club di lusso aperto 7 sere su 7 firmato Italo Rota. Nei weekend i tavoli VIP partono da 320–600 EUR in pista e 800–1.200 EUR in Privé fino ai super privé 1.500–5.000+ EUR. Per Capodanno 2027 va in scena The Great Gatsby x Dom Pérignon: Red Carpet dalle 19:30, Gran Cenone servito alle 20:00 a 300 EUR a persona (600 EUR a coppia), Club Party dalle 23:30 a 80 EUR con 1 drink, Tavoli VIP Bronze 600 EUR, Silver 800 EUR, Gold 3.000 EUR e Platinum 5.000 EUR, oltre ai pacchetti Cena per 2 + Tavolo Bronze 1.000 EUR / Silver 1.200 EUR.',
       pinetaClubLead: 'In Via Messina 38 (Garibaldi / Cenisio), Pineta Milano fonde lampadari di cristallo, cena cantata e club commerciale con tavoli settimanali da 320 EUR in pista e 600+ EUR in Privé; a Capodanno 2027 offre Royal Buffet a 40 EUR, Solo Club dalle 23:00 a 40 EUR, Cena di Gala a 160 EUR e Tavoli VIP da 300 a 1.500 EUR. Nel cuore di Brera in Corso Garibaldi 97, The Club Milano propone serate internazionali tutta la settimana e il Gran Galà del 31 dicembre con i DJ Ale Bucci & Melos (Donna 50 EUR, Uomo 70 EUR, Buffet 90 EUR, Accesso Privé 150 EUR, Tavoli VIP 900–2.000 EUR fino a 10 ospiti).',
-      corsoComoLead: 'Tra l’isola pedonale di Corso Como e Via Tocqueville completano l’asse nord tre locali storici i cui prezzi 2027 attendono conferma finale sui riferimenti dell’ultima edizione: Hollywood Milano (Corso Como 15, riferimenti dopocena da 40 EUR, buffet da 60 EUR, cenone da 130 EUR, tavoli 300–1.200 EUR), il salotto boutique 11 Clubroom (Via Alessio di Tocqueville 11, riferimenti dopocena da 40 EUR, buffet da 65 EUR, privé 350–1.000 EUR) e Tocqueville 13 su due livelli (riferimenti 35–45 EUR dopocena, 60 EUR buffet, 110–120 EUR cena, tavoli 600–2.000 EUR).',
+      corsoComoLead: 'Tra l’isola pedonale di Corso Como e Via Tocqueville completano l’asse nord tre locali storici. Per Hollywood Milano e 11 Clubroom i prezzi 2027 attendono conferma finale sui riferimenti dell’ultima edizione: Hollywood Milano (Corso Como 15, riferimenti dopocena da 40 EUR, buffet da 60 EUR, cenone da 130 EUR, tavoli 300–1.200 EUR) e il salotto boutique 11 Clubroom (Via Alessio di Tocqueville 11, riferimenti dopocena da 40 EUR, buffet da 65 EUR, privé 350–1.000 EUR). Tocqueville 13 ha invece il listino ufficiale del Capodanno 2027: DomPerignon Party dalle 23:30 alle 06:00, prevendita Lady 35 EUR e Man 45 EUR con un drink, 70 EUR all’ingresso, tavoli con bottiglie da 600 a 2.500 EUR.',
       bullets: [
         'Just Me Milano (ex Just Cavalli): aperto 7/7 Lun–Dom 19:30–05:30; dress code Smart Chic rigoroso con camicia e scarpe eleganti',
         'Pineta Milano: format ideale per compleanni e cene cantate dalle 20:30 fino al club delle 05:00 in zona Cenisio',
         'The Club Milano (Corso Garibaldi 97): pubblico cosmopolita, studenti internazionali ed evento di San Silvestro fino alle 06:00',
         'Hollywood Milano: storico riferimento moda tra modelle e vip fin dal dopocena',
         '11 Clubroom: ambiente raccolto con divani in velluto per un target adulto elegante 23–35 anni',
-        'Tocqueville 13: cena spettacolo al piano superiore collegata alla pista house e hip-hop al piano terra',
+        'Tocqueville 13: Capodanno 2027 DomPerignon Party con hip hop, reggaeton e afrohouse (23:30–06:00), prevendita Lady 35 EUR e Man 45 EUR con un drink, tavoli con bottiglie 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Scheda Club Just Me Milano',
@@ -358,7 +358,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Sett. 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Rif. NYE: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tavoli 300–1.200 EUR',
       elevenRates: 'Rif. NYE: Club 40+ EUR, Buffet 65+ EUR, Tavoli Privé 350–1.000 EUR',
-      tocquevilleRates: 'Rif. NYE: Club 35–45 EUR, Buffet 60 EUR, Cena 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Confermato: Prevendita Lady 35 EUR / Man 45 EUR (1 drink) · Ingresso 70 EUR · Tavoli 600–2.500 EUR',
       tomRates: 'Capodanno 2027 TBA / Tariffe confermate direttamente su richiesta WhatsApp',
       gattopardoRates: 'Sett. ingresso da 20 EUR / Tavoli 300–1.200 EUR · NYE: 600 EUR/persona min. spend (100% prepag.)',
       gardaRates: 'NYE Confermato: Club + Drink 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -425,14 +425,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'En Viale Luigi Camoens 2 junto a Torre Branca, Just Me Milano (ex Just Cavalli) abre los 7 días de la semana con mesas desde 320–600 EUR hasta super privé 5.000+ EUR; en Nochevieja 2027 celebra The Great Gatsby con Red Carpet 19:30, Gala 300 EUR, Club 80 EUR y mesas VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) ofrece tablas semanales desde 320 EUR y Nochevieja con Royal Buffet 40 EUR, Club 40 EUR y Gala 160 EUR; The Club Milano (Corso Garibaldi 97, Brera) celebra su Gala con Ale Bucci & Melos (50 EUR mujer, 70 EUR hombre, 90 EUR buffet, 150 EUR Privé, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Completan el eje norte tres iconos pendientes de tarifa final 2027: Hollywood Milano (Corso Como 15, ref. desde 40 EUR club), 11 Clubroom (Via Tocqueville 11, ref. desde 40 EUR) y Tocqueville 13 (ref. 35–45 EUR club, 110–120 EUR cena, 600–2.000 EUR VIP).',
+      corsoComoLead: 'Completan el eje norte Hollywood Milano (Corso Como 15, ref. desde 40 EUR club) y 11 Clubroom (Via Tocqueville 11, ref. desde 40 EUR), pendientes de tarifa final 2027, y Tocqueville 13 con precios confirmados: DomPerignon Party de 23:30 a 06:00, preventa chica 35 EUR y chico 45 EUR con una copa, mesas con botellas de 600 a 2.500 EUR.',
       bullets: [
         'Just Me Milano (ex Just Cavalli): abierto 7/7 Lun–Dom; camisa y calzado elegante obligatorios',
         'Pineta Milano: cena cantada desde las 20:30 y discoteca hasta las 05:00 en Cenisio',
         'The Club Milano (Brera): ambiente internacional junto al Metro M2 Moscova hasta las 06:00',
         'Hollywood Milano: clásico de moda en Corso Como con selección cuidada',
         '11 Clubroom: salón boutique con sofás de terciopelo para público cosmopolita 23–35 años',
-        'Tocqueville 13: dos plantas conectadas entre dinner show y pista principal',
+        'Tocqueville 13: Nochevieja 2027 DomPerignon Party con hip hop, reggaeton y afrohouse (23:30–06:00), preventa chica 35 EUR y chico 45 EUR con una copa, mesas con botellas 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Ficha Just Me Milano Club',
@@ -546,7 +546,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Sem. 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Ref. NYE: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Mesas 300–1.200 EUR',
       elevenRates: 'Ref. NYE: Club 40+ EUR, Buffet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'Ref. NYE: Club 35–45 EUR, Buffet 60 EUR, Cena 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Confirmado: Preventa Mujer 35 EUR / Hombre 45 EUR (1 copa) · Puerta 70 EUR · Mesas 600–2.500 EUR',
       tomRates: 'Nochevieja 2027 TBA / Precios verificados vía WhatsApp',
       gattopardoRates: 'Sem. desde 20 EUR / Mesas 300–1.200 EUR · NYE: 600 EUR/pax min. spend',
       gardaRates: 'NYE Confirmado: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -613,14 +613,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Viale Luigi Camoens 2 sous la Torre Branca, Just Me Milano (ex Just Cavalli) ouvre 7j/7 avec tables VIP dès 320–600 EUR jusqu’au super privé 5.000+ EUR ; le 31 décembre The Great Gatsby propose Red Carpet 19h30, Dîner Gala 300 EUR, Club 80 EUR dès 23h30 et tables VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) associe tables hebdo dès 320 EUR et Nouvel An Royal Buffet 40 EUR, Club 40 EUR et Gala 160 EUR ; The Club Milano (Corso Garibaldi 97) réunit DJs Ale Bucci & Melos (Femme 50 EUR, Homme 70 EUR, Buffet 90 EUR, Privé 150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Sur Corso Como et Via Tocqueville, Hollywood Milano (réf. dès 40 EUR), 11 Clubroom (réf. dès 40 EUR, Privé 350–1.000 EUR) et Tocqueville 13 (réf. 35–45 EUR, dîner 110–120 EUR, VIP 600–2.000 EUR) complètent le triangle mode.',
+      corsoComoLead: 'Sur Corso Como et Via Tocqueville, Hollywood Milano (réf. dès 40 EUR), 11 Clubroom (réf. dès 40 EUR, Privé 350–1.000 EUR) et Tocqueville 13 (tarifs confirmés : DomPerignon Party de 23h30 à 6h, prévente femme 35 EUR et homme 45 EUR avec une consommation, tables avec bouteilles de 600 à 2.500 EUR) complètent le triangle mode.',
       bullets: [
         'Just Me Milano (ex Just Cavalli) : ouvert 7j/7 ; chemise à col et chaussures habillées exigées',
         'Pineta Milano : dîner chantant dès 20h30 suivi d’une piste club jusqu’à 05h00',
         'The Club Milano (Brera) : clientèle internationale à deux pas du métro M2 Moscova jusqu’à 06h00',
         'Hollywood Milano : institution historique fréquentée par le milieu mode',
         '11 Clubroom : salon intimiste en velours prisé des 23–35 ans',
-        'Tocqueville 13 : deux niveaux reliant dîner-spectacle et discothèque',
+        'Tocqueville 13 : Nouvel An 2027 DomPerignon Party, hip hop, reggaeton et afrohouse (23h30–6h), prévente femme 35 EUR et homme 45 EUR avec une consommation, tables avec bouteilles 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Fiche Just Me Milano',
@@ -734,7 +734,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Hebdo 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Réf. NYE : Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tables 300–1.200 EUR',
       elevenRates: 'Réf. NYE : Club 40+ EUR, Buffet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'Réf. NYE : Club 35–45 EUR, Buffet 60 EUR, Dîner 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Confirmé : Prévente Femme 35 EUR / Homme 45 EUR (1 conso) · Porte 70 EUR · Tables 600–2.500 EUR',
       tomRates: 'Nouvel An 2027 TBA / Tarifs confirmés sur demande WhatsApp',
       gattopardoRates: 'Hebdo dès 20 EUR / Tables 300–1.200 EUR · NYE : 600 EUR/pers. min. spend',
       gardaRates: 'NYE Confirmé : Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -801,14 +801,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Am Viale Luigi Camoens 2 öffnet Just Me Milano (ex Just Cavalli) täglich 7/7 mit Wochentischen ab 320–5.000+ EUR; an Silvester läuft The Great Gatsby mit Gala 300 EUR, Club 80 EUR und VIP-Tischen 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) bietet wöchentliche Tische ab 320 EUR sowie an Silvester Royal Buffet 40 EUR, Club 40 EUR und Gala 160 EUR; The Club Milano (Brera) feiert mit DJs Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Im Viertel Corso Como ergänzen Hollywood Milano (Ref. ab 40 EUR), 11 Clubroom (Ref. ab 40 EUR) und Tocqueville 13 (Ref. 35–45 EUR, Dinner 110–120 EUR) das Nordprogramm.',
+      corsoComoLead: 'Im Viertel Corso Como ergänzen Hollywood Milano (Ref. ab 40 EUR), 11 Clubroom (Ref. ab 40 EUR) und Tocqueville 13 (bestätigt: DomPerignon Party 23:30–06:00 Uhr, Vorverkauf Damen 35 EUR und Herren 45 EUR inkl. einem Drink, Tische mit Flaschen 600–2.500 EUR) das Nordprogramm.',
       bullets: [
         'Just Me Milano (ex Just Cavalli): 7/7 geöffnet; Hemd und elegante Lederschuhe Pflicht',
         'Pineta Milano: Dinner-Show ab 20:30 nahtlos bis zur Clubnacht um 05:00',
         'The Club Milano: internationales Brera-Publikum nahe U-Bahn Moscova bis 06:00',
         'Hollywood Milano: Modetradition in Corso Como mit gepflegter Türkontrolle',
         '11 Clubroom: edle Samt-Lounge für internationales Publikum zwischen 23 und 35 Jahren',
-        'Tocqueville 13: zwei Ebenen mit Restaurant-Lounge oben und Club unten',
+        'Tocqueville 13: Silvester 2027 DomPerignon Party mit Hip-Hop, Reggaeton und Afrohouse (23:30–06:00 Uhr), Vorverkauf Damen 35 EUR und Herren 45 EUR inkl. einem Drink, Tische mit Flaschen 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Just Me Milano Profil',
@@ -922,7 +922,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Woche 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Ref. NYE: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tische 300–1.200 EUR',
       elevenRates: 'Ref. NYE: Club 40+ EUR, Buffet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'Ref. NYE: Club 35–45 EUR, Buffet 60 EUR, Dinner 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Bestätigt: Vorverkauf Damen 35 EUR / Herren 45 EUR (1 Drink) · Abendkasse 70 EUR · Tische 600–2.500 EUR',
       tomRates: 'Silvester 2027 TBA / Preise direkt per WhatsApp bestätigt',
       gattopardoRates: 'Woche ab 20 EUR / Tische 300–1.200 EUR · NYE: 600 EUR/Pers. Mindestverzehr',
       gardaRates: 'NYE Bestätigt: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -989,14 +989,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Na Viale Luigi Camoens 2 sob a Torre Branca, o Just Me Milano (ex Just Cavalli) abre todos os dias com mesas de 320–5.000+ EUR; no Réveillon 2027 celebra The Great Gatsby com Gala 300 EUR, Pista 80 EUR e VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) oferece mesas semanais desde 320 EUR e Réveillon com Buffet 40 EUR, Club 40 EUR e Gala 160 EUR; The Club Milano (Brera) traz Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Completam o eixo norte Hollywood Milano (ref. desde 40 EUR), 11 Clubroom (ref. desde 40 EUR) e Tocqueville 13 (ref. 35–45 EUR, jantar 110–120 EUR, VIP 600–2.000 EUR).',
+      corsoComoLead: 'Completam o eixo norte Hollywood Milano (ref. desde 40 EUR), 11 Clubroom (ref. desde 40 EUR) e Tocqueville 13 (preços confirmados: DomPerignon Party das 23:30 às 06:00, pré-venda mulher 35 EUR e homem 45 EUR com um drink, mesas com garrafas de 600 a 2.500 EUR).',
       bullets: [
         'Just Me Milano (ex Just Cavalli): aberto 7/7; camisa social e sapatos sociais obrigatórios',
         'Pineta Milano: jantar show animado às 20:30 conectado à pista até as 05:00',
         'The Club Milano: público internacional próximo ao Metrô M2 Moscova até 06:00',
         'Hollywood Milano: endereço tradicional do universo fashion em Corso Como',
         '11 Clubroom: lounge boutique em veludo voltado ao público 23–35 anos',
-        'Tocqueville 13: dois andares interligando jantar espetáculo e boate',
+        'Tocqueville 13: Réveillon 2027 DomPerignon Party com hip hop, reggaeton e afrohouse (23:30–06:00), pré-venda mulher 35 EUR e homem 45 EUR com um drink, mesas com garrafas 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Ficha Just Me Milano',
@@ -1110,7 +1110,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Sem. 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Ref. NYE: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Mesas 300–1.200 EUR',
       elevenRates: 'Ref. NYE: Club 40+ EUR, Buffet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'Ref. NYE: Club 35–45 EUR, Buffet 60 EUR, Jantar 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Confirmado: Pré-venda Mulher 35 EUR / Homem 45 EUR (1 drink) · Porta 70 EUR · Mesas 600–2.500 EUR',
       tomRates: 'Réveillon 2027 TBA / Valores confirmados via WhatsApp',
       gattopardoRates: 'Sem. desde 20 EUR / Mesas 300–1.200 EUR · NYE: 600 EUR/pax min. spend',
       gardaRates: 'NYE Confirmado: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -1177,14 +1177,14 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     sempioneBreraComo: {
       justMeLead: 'Aan Viale Luigi Camoens 2 onder Torre Branca is Just Me Milano (ex Just Cavalli) 7 avonden per week open met tafels vanaf 320–5.000+ EUR; op 31 december is The Great Gatsby bevestigd met Gala 300 EUR, Club 80 EUR en VIP-tafels 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) biedt tafels vanaf 320 EUR en op Oud & Nieuw Royal Buffet 40 EUR, Club 40 EUR en Gala 160 EUR; The Club Milano (Brera) presenteert Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Langs Corso Como sluiten Hollywood Milano (ref. 40+ EUR), 11 Clubroom (ref. 40+ EUR) en Tocqueville 13 (ref. 35–45 EUR, diner 110–120 EUR) de noordelijke zone af.',
+      corsoComoLead: 'Langs Corso Como sluiten Hollywood Milano (ref. 40+ EUR), 11 Clubroom (ref. 40+ EUR) en Tocqueville 13 (bevestigd: DomPerignon Party van 23:30 tot 06:00, voorverkoop dames 35 EUR en heren 45 EUR met één drankje, tafels met flessen 600–2.500 EUR) de noordelijke zone af.',
       bullets: [
         'Just Me Milano (ex Just Cavalli): 7/7 open; overhemd en nette leren schoenen vereist',
         'Pineta Milano: zingend galadiner om 20:30 gevolgd door dansvloer tot 05:00',
         'The Club Milano: internationaal publiek bij Metro M2 Moscova tot 06:00',
         'Hollywood Milano: beroemde modeclub met consequente deurselectie',
         '11 Clubroom: stijlvolle fluwelen boutique-lounge voor 23–35 jaar',
-        'Tocqueville 13: twee verdiepingen met dinerbovenverdieping en club beneden',
+        'Tocqueville 13: Oud & Nieuw 2027 DomPerignon Party met hiphop, reggaeton en afrohouse (23:30–06:00), voorverkoop dames 35 EUR en heren 45 EUR met één drankje, tafels met flessen 600–2.500 EUR',
       ],
       ctas: {
         justMeClub: 'Just Me Milano Clubprofiel',
@@ -1298,7 +1298,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       fiftyFiveRates: 'Week 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'Ref. NYE: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tafels 300–1.200 EUR',
       elevenRates: 'Ref. NYE: Club 40+ EUR, Buffet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'Ref. NYE: Club 35–45 EUR, Buffet 60 EUR, Diner 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE Bevestigd: Voorverkoop Dames 35 EUR / Heren 45 EUR (1 drankje) · Deur 70 EUR · Tafels 600–2.500 EUR',
       tomRates: 'Oud & Nieuw 2027 TBA / Prijzen direct via WhatsApp bevestigd',
       gattopardoRates: 'Week vanaf 20 EUR / Tafels 300–1.200 EUR · NYE: 600 EUR/p.p. minimum spend',
       gardaRates: 'NYE Bevestigd: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',

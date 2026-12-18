@@ -127,7 +127,7 @@ export function HomeHalloweenAndCapodannoSections({
     'capodanno-magazzini-generali-milano': '07 · CASINO NIGHT & WE LOVE 2000',
     'capodanno-bobino-milano': '08 · BOBINO LEGENDS · NAVIGLI',
     'capodanno-the-club-milano': '09 · GRAN GALÀ · CORSO GARIBALDI 97',
-    'capodanno-tocqueville-13-milano': '10 · DINNER SHOW & 2 PIANI · CORSO COMO',
+    'capodanno-tocqueville-13-milano': '10 · DOMPERIGNON PARTY · CORSO COMO',
     'capodanno-tom-the-ordinary-market-milano': '11 · THE MIDNIGHT BALL · COLONNE',
     'capodanno-mib-milano-piazza-affari': '12 · GRAN GALÀ · PIAZZA AFFARI',
   };
@@ -141,7 +141,7 @@ export function HomeHalloweenAndCapodannoSections({
     'capodanno-magazzini-generali-milano': '07 · CASINO NIGHT & WE LOVE 2000',
     'capodanno-bobino-milano': '08 · BOBINO LEGENDS · NAVIGLI',
     'capodanno-the-club-milano': '09 · GRAND GALA · CORSO GARIBALDI 97',
-    'capodanno-tocqueville-13-milano': '10 · TWO-FLOOR DINNER SHOW · CORSO COMO',
+    'capodanno-tocqueville-13-milano': '10 · DOMPERIGNON PARTY · CORSO COMO',
     'capodanno-tom-the-ordinary-market-milano': '11 · THE MIDNIGHT BALL · COLONNE',
     'capodanno-mib-milano-piazza-affari': '12 · GRAND GALA · PIAZZA AFFARI',
   };

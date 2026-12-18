@@ -229,10 +229,10 @@ export function buildPartner18MatrixHtml(locale: LocaleCode): string {
     [
       `${linkTag(clubUrl('tocqueville-13-milano', locale), 'Tocqueville 13 Milano')} · ${linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), 'NYE 2027')}`,
       'Corso Como · Via Alessio di Tocqueville 13',
-      'Dinner Show, Hip-Hop, Reggaeton & Commercial',
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
       tl.dressSmartChic,
       tl.tocquevilleRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       linkTag(capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale), 'TOM. The Ordinary Market'),
@@ -335,7 +335,7 @@ function renderAlcatrazGuide(locale: LocaleCode): RenderedGuide {
       ['Gate Milano · PERREO XL (50 m)', 'Via Valtellina 21 (Scalo Farini)', tl.gateRates, tl.gateRates, linkTag(gateNye, tl.statusConfirmed)],
       ['Pineta Milano', 'Via Messina 38 (Cenisio M5 · 3 min)', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaNye, tl.statusConfirmed)],
       ['Hollywood Milano (7/7)', 'Corso Como 15 (Garibaldi M2/M5)', tl.hollywoodRates, tl.hollywoodRates, linkTag(hollyClub, tl.statusBenchmark)],
-      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', tl.tocquevilleRates, tl.tocquevilleRates, linkTag(tocqClub, tl.statusBenchmark)],
+      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', tl.tocquevilleRates, tl.tocquevilleRates, linkTag(tocqClub, tl.statusConfirmed)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 (M2 Moscova)', tl.theClubRates, tl.theClubRates, linkTag(theClub, tl.statusConfirmed)],
       ['Magazzini Generali Milano', 'Via Pietrasanta 16 (Live + Club)', tl.magazziniRates, '35 / 80 EUR · VIP 400-750 EUR', linkTag(magClub, tl.statusConfirmed)],
     ],

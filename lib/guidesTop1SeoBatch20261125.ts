@@ -183,7 +183,7 @@ function renderTheClubGuide(locale: LocaleCode): RenderedGuide {
       ["Philipp's Milano (The Plein Hotel)", 'Via Daniele Manin 21 (Porta Nuova)', "Chefs Eduardo Moles & Alberto Perelli + Show", 'Upon Request · Couture VIP', linkTag(phGuide, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (M5 Cenisio 180 m)', '20-25 EUR · VIP 320-800 EUR', '40 / 40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinNye, tl.statusConfirmed, locale)],
       ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 (Duomo / Cordusio)', 'Billions & Love Affair 50 EUR · VIP 250+', 'Atlanta 06/12 & OneTwo 07/12 (15 EUR)', linkTag(mibGuide, tl.statusConfirmed, locale)],
-      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show & Club', tl.tocquevilleRates, linkTag(tocNye, tl.statusBenchmark, locale)],
+      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show & Club', tl.tocquevilleRates, linkTag(tocNye, tl.statusConfirmed, locale)],
       ['Hollywood Milano', 'Corso Como 15 (Porta Garibaldi)', '20-30 EUR · International Club', tl.hollywoodRates, linkTag(holNye, tl.statusBenchmark, locale)],
     ],
     locale,

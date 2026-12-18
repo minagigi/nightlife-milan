@@ -332,7 +332,7 @@ function renderPinetaGuide(locale: LocaleCode): RenderedGuide {
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (M5 Cenisio 180 m)', '20-25 EUR · VIP 320-800 EUR', '40 / 40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinNye, tl.statusConfirmed, locale)],
       ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (Corso Como)', 'Craft Brasserie & Live Dinner', '75 EUR Adults · 40 EUR Kids U12', linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 (M2 Moscova)', '20-25 EUR · VIP 300-1.200 EUR', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
-      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show', tl.tocquevilleRates, linkTag(tocNye, tl.statusBenchmark, locale)],
+      ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show', tl.tocquevilleRates, linkTag(tocNye, tl.statusConfirmed, locale)],
       ['Hollywood Milano', 'Corso Como 15 (Porta Garibaldi)', '20-30 EUR · Fashion Club', tl.hollywoodRates, linkTag(holNye, tl.statusBenchmark, locale)],
     ],
     locale,

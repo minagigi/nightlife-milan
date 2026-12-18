@@ -85,6 +85,7 @@ export type SinglePassVenueId =
   | 'capogiro-bergamo'
   | 'bolgia-bergamo'
   | 'number-one-brescia'
+  | 'tocqueville-13'
   | 'club-event';
 
 export type SinglePassPackageCategory =

@@ -559,7 +559,7 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
       ['4. REPVBLIC Milano (Piazza Repubblica 12)', 'Repubblica M3 · Porta Nuova District', 'VIP Bottle Tables 300 / 600 EUR (WhatsApp)', tl.dressEveningElegance, linkTag(repNye, 'WhatsApp', locale)],
       ['5. 55 Milano (1.000 sqm Sempione Loft)', 'Via Piero della Francesca 55 (M5)', '160 EUR Gala · 100 Buffet · 30-50 Party', tl.dressEveningElegance, linkTag(fifNye, 'WhatsApp', locale)],
       ['6. Carlsberg Øl Milano (Family NYE)', 'Bastioni di Porta Nuova 9 (M2 Moscova)', '75 EUR All-Inclusive DOCG Dinner + Party', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
-      ['7-12. Magazzini · Bobino · The Club · Tocqueville · TOM · MIB', 'Ripamonti · Navigli · Brera · Como · Affari', '30 - 160 EUR Entry/Gala · VIP 300-2.000 EUR', tl.dressEveningElegance, linkTag(tcNye, tl.statusConfirmed, locale)],
+      ['7-12. Magazzini · Bobino · The Club · Tocqueville · TOM · MIB', 'Ripamonti · Navigli · Brera · Como · Affari', '30 - 160 EUR Entry/Gala · VIP 300-2.500 EUR', tl.dressEveningElegance, linkTag(tcNye, tl.statusConfirmed, locale)],
       ['Lake & Finale: Orthodox NYE (Jan 13) & JustMe Garda Lake', 'Torre Branca (13/01) & Lonato / Sirmione (BS)', '20-198 EUR · Sirmione Spa 198 EUR Confirmed', tl.dressSmartChic, linkTag(gardaNye, tl.statusConfirmed, locale)],
     ],
     locale,

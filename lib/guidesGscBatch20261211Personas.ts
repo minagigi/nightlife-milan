@@ -423,7 +423,7 @@ function buildPersonaSharedSections(
     'g-171': [
       'Pineta 40 / 160 EUR · 55 Milano 100 / 160 EUR · REPVBLIC 45 EUR.',
       'Just Me Torre Branca 80 / 300 EUR · Bobino 35-50 / 120 EUR.',
-      'MIB Piazza Affari 40-160 EUR · Tocqueville 13 35-120 EUR.',
+      'MIB Piazza Affari 40-160 EUR · Tocqueville 13 Lady 35 / Man 45 EUR.',
       'Pineta 18-29 · 55 Milano 25-45 · REPVBLIC Solo Travelers.',
       'Social Tables & Single Entry QR · WhatsApp +39 351 912 7047 (20%).',
     ],

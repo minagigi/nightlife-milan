@@ -548,8 +548,8 @@ function renderPortaNuovaGaeAulenti2027Guide(locale: LocaleCode): RenderedGuide 
         'Tocqueville 13 & Corso Como',
         'Via Alessio di Tocqueville 13 (2 min Gae Aulenti)',
         lx.rowGaeTocq,
-        `35-45 → 42-54 / 60 → 72 / 110-120 EUR · ${ui.vip} 600-2.000`,
-        linkTag(tocqUrl, tl.statusBenchmark, locale),
+        `Lady 35 EUR · Man 45 EUR ${ui.presale} · ${ui.vip} 600-2.500 EUR`,
+        linkTag(tocqUrl, tl.statusConfirmed, locale),
       ],
       [
         'Piazza Gae Aulenti & Voya 20F (M5)',
@@ -667,8 +667,8 @@ function renderCorsoComoGaribaldiClubs2027Guide(locale: LocaleCode): RenderedGui
         'Tocqueville 13 Milano',
         'Via Alessio di Tocqueville 13 · Corso Como',
         lx.rowComTocq,
-        `35-45 → 42-54 ${ui.club} · 60 → 72 ${ui.buffet} · 110-120 ${ui.gala} · ${ui.vip} 600-2.000`,
-        linkTag(tocqUrl, tl.statusBenchmark, locale),
+        `Lady 35 EUR · Man 45 EUR ${ui.presale} · ${ui.vip} 600-2.500 EUR`,
+        linkTag(tocqUrl, tl.statusConfirmed, locale),
       ],
       [
         'Pineta Milano (Moulin Rouge · 18-29)',

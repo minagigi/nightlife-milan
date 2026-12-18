@@ -49,14 +49,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     sempioneBreraComo: {
       justMeLead: 'Pe Viale Luigi Camoens 2 în Parco Sempione, Just Me Milano (ex Just Cavalli) este deschis 7 seri pe săptămână cu mese de la 320–5.000+ EUR; de Revelion 2027 găzduiește The Great Gatsby cu Cină de Gală 300 EUR, acces club 80 EUR și VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) propune mese săptămânale de la 320 EUR și Revelion cu bufet 40 EUR, acces 40 EUR și gală 160 EUR; The Club Milano (Brera) continuă până la 06:00 cu Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Pe axa Corso Como completează circuitul Hollywood Milano (reper 40+ EUR), 11 Clubroom (reper 40+ EUR) și Tocqueville 13 (reper 35–45 EUR, cină 110–120 EUR).',
+      corsoComoLead: 'Pe axa Corso Como completează circuitul Hollywood Milano (reper 40+ EUR), 11 Clubroom (reper 40+ EUR) și Tocqueville 13 (Revelion: presale Lady 35 EUR · Man 45 EUR, mese 600–2.500 EUR).',
       bullets: [
         'Just Me Milano (ex Just Cavalli): deschis 7/7 Luni–Duminică; cămașă și pantofi din piele obligatorii',
         'Pineta Milano: cină muzicală de la 20:30 și ring de dans până la 05:00 dimineața',
         'The Club Milano: public internațional lângă stația Moscova până la ora 06:00',
         'Hollywood Milano: simbol al modei pe Corso Como cu selecție atentă la intrare',
         '11 Clubroom: salon intim de catifea dedicat publicului între 23 și 35 de ani',
-        'Tocqueville 13: două niveluri cu cină spectacol sus și ring principal jos',
+        'Tocqueville 13: DomPerignon Party de Revelion, hip hop, reggaeton și afrohouse, 23:30–06:00; presale Lady 35 EUR și Man 45 EUR cu o băutură inclusă, mese 600–2.500 EUR cu sticle',
       ],
       ctas: {
         justMeClub: 'Profil Just Me Milano',
@@ -170,7 +170,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       fiftyFiveRates: 'Săpt. 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Bufet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Reper: Club 40+ EUR, Bufet 60+ EUR, Gala 130+ EUR, Mese 300–1.200 EUR',
       elevenRates: 'NYE Reper: Club 40+ EUR, Bufet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'NYE Reper: Club 35–45 EUR, Bufet 60 EUR, Cină 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE: Presale Lady 35 EUR · Man 45 EUR (1 băutură) · La intrare 70 EUR · Mese 600–2.500 EUR',
       tomRates: 'Revelion 2027 TBA / Tarife oficiale la cerere pe WhatsApp',
       gattopardoRates: 'Săpt. de la 20 EUR / Mese 300–1.200 EUR · NYE: 600 EUR/pers. min. spend',
       gardaRates: 'NYE Conf.: Club 20 EUR, Bufet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -236,14 +236,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     sempioneBreraComo: {
       justMeLead: 'Na Viale Luigi Camoens 2 v parku Sempione funguje Just Me Milano (ex Just Cavalli) 7 večerov týždenne so stolmi od 320–5.000+ EUR; na Silvestra 2027 hostí tému The Great Gatsby s Galou za 300 EUR, vstupom 80 EUR a VIP od 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) ponúka týždenné stoly od 320 EUR a Silvester s bufetom 40 EUR, vstupom 40 EUR a galavečerou 160 EUR; The Club Milano (Brera) pokračuje do 06:00 s Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'V okolí Corso Como uzatvárajú ponuku Hollywood Milano (orientačne 40+ EUR), 11 Clubroom (40+ EUR) a Tocqueville 13 (35–45 EUR, večera 110–120 EUR).',
+      corsoComoLead: 'V okolí Corso Como uzatvárajú ponuku Hollywood Milano (orientačne 40+ EUR), 11 Clubroom (40+ EUR) a Tocqueville 13 (Silvester: predpredaj Lady 35 EUR · Man 45 EUR, stoly 600–2.500 EUR).',
       bullets: [
         'Just Me Milano (ex Just Cavalli): otvorené 7/7 Po–Ne; u pánov povinná košeľa a kožená obuv',
         'Pineta Milano: spievajúca galavečera od 20:30 a tanečný parket až do 05:00 ráno',
         'The Club Milano: medzinárodná klientela pri stanici metra Moscova do 06:00',
         'Hollywood Milano: módna legenda na Corso Como s dôsledným výberom na dverách',
         '11 Clubroom: komorný zamatový klub pre hostí vo veku 23 až 35 rokov',
-        'Tocqueville 13: dve podlažia so šou večerou hore a hlavným parketom dolu',
+        'Tocqueville 13: DomPerignon Party na Silvestra, hip hop, reggaeton a afrohouse, 23:30–06:00; predpredaj Lady 35 EUR a Man 45 EUR s jedným drinkom, stoly 600–2.500 EUR s fľašami',
       ],
       ctas: {
         justMeClub: 'Profil Just Me Milano',
@@ -357,7 +357,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       fiftyFiveRates: 'Týž. 200–350+ EUR · NYE La Dolce Vita: Klub 30/40/50 EUR (00:10), Bufet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Ref.: Klub 40+ EUR, Bufet 60+ EUR, Gala 130+ EUR, Stoly 300–1.200 EUR',
       elevenRates: 'NYE Ref.: Klub 40+ EUR, Bufet 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'NYE Ref.: Klub 35–45 EUR, Bufet 60 EUR, Večera 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE: Predpredaj Lady 35 EUR · Man 45 EUR (1 drink) · Pri vstupe 70 EUR · Stoly 600–2.500 EUR',
       tomRates: 'Silvester 2027 TBA / Oficiálne ceny na vyžiadanie cez WhatsApp',
       gattopardoRates: 'Týž. od 20 EUR / Stoly 300–1.200 EUR · NYE: 600 EUR/os. min. spend',
       gardaRates: 'NYE Potvr.: Klub 20 EUR, Bufet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -423,14 +423,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     sempioneBreraComo: {
       justMeLead: 'Na Viale Luigi Camoens 2 v parku Sempione Just Me Milano (ex Just Cavalli) obratuje 7 večerov na teden z mizami od 320–5.000+ EUR; za Silvestrovo 2027 pripravlja The Great Gatsby z Galo za 300 EUR, klubom 80 EUR in VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) ponuja tedenske mize od 320 EUR ter Silvestrovo z bifejem 40 EUR, vstopnino 40 EUR in galo 160 EUR; The Club Milano (Brera) vrti do 06:00 z Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Vzdolž Corso Como severni del mesta zaključujejo Hollywood Milano (ref. 40+ EUR), 11 Clubroom (ref. 40+ EUR) in Tocqueville 13 (ref. 35–45 EUR, večerja 110–120 EUR).',
+      corsoComoLead: 'Vzdolž Corso Como severni del mesta zaključujejo Hollywood Milano (ref. 40+ EUR), 11 Clubroom (ref. 40+ EUR) in Tocqueville 13 (silvestrovo: predprodaja Lady 35 EUR · Man 45 EUR, mize 600–2.500 EUR).',
       bullets: [
         'Just Me Milano (ex Just Cavalli): odprto 7/7 Pon–Ned; za moške obvezna srajca in usnjeni čevlji',
         'Pineta Milano: pojoča gala večerja od 20:30 in plesišče do 05:00 zjutraj',
         'The Club Milano: mednarodna družba pri postaji metroja Moscova vse do 06:00',
         'Hollywood Milano: modna ikona v Corso Como z natančnim izborom na vratih',
         '11 Clubroom: intimen žameten salon za občinstvo med 23. in 35. letom',
-        'Tocqueville 13: dve nadstropji s šov večerjo zgoraj in glavnim plesiščem spodaj',
+        'Tocqueville 13: DomPerignon Party za silvestrovo, hip hop, reggaeton in afrohouse, 23:30–06:00; predprodaja Lady 35 EUR in Man 45 EUR z eno pijačo, mize 600–2.500 EUR s steklenicami',
       ],
       ctas: {
         justMeClub: 'Profil Just Me Milano',
@@ -544,7 +544,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       fiftyFiveRates: 'Teden 200–350+ EUR · NYE La Dolce Vita: Klub 30/40/50 EUR (00:10), Bife 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Ref.: Klub 40+ EUR, Bife 60+ EUR, Gala 130+ EUR, Mize 300–1.200 EUR',
       elevenRates: 'NYE Ref.: Klub 40+ EUR, Bife 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'NYE Ref.: Klub 35–45 EUR, Bife 60 EUR, Večerja 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE: Predprodaja Lady 35 EUR · Man 45 EUR (1 pijača) · Na vratih 70 EUR · Mize 600–2.500 EUR',
       tomRates: 'Silvestrovo 2027 TBA / Uradne cene na povpraševanje po WhatsAppu',
       gattopardoRates: 'Teden od 20 EUR / Mize 300–1.200 EUR · NYE: 600 EUR/os. min. spend',
       gardaRates: 'NYE Potr.: Klub 20 EUR, Bife 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
@@ -610,14 +610,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     sempioneBreraComo: {
       justMeLead: 'На Viale Luigi Camoens 2 у Парку Семпіоне клуб Just Me Milano (ex Just Cavalli) працює 7 вечорів на тиждень зі столами від 320–5.000+ EUR; на Новий рік 2027 заявлена тема The Great Gatsby з Галою 300 EUR, входом 80 EUR і VIP 600–5.000 EUR.',
       pinetaClubLead: 'Pineta Milano (Via Messina 38) пропонує тижневі столи від 320 EUR і Новий рік з фуршетом 40 EUR, клубом 40 EUR і галою 160 EUR; The Club Milano (Брера) відкритий до 06:00 з Ale Bucci & Melos (50/70/90/150 EUR, VIP 900–2.000 EUR).',
-      corsoComoLead: 'Вздовж Корсо Комо північний кластер доповнюють Hollywood Milano (орієнтир 40+ EUR), 11 Clubroom (40+ EUR) та Tocqueville 13 (35–45 EUR, вечеря 110–120 EUR).',
+      corsoComoLead: 'Вздовж Корсо Комо північний кластер доповнюють Hollywood Milano (орієнтир 40+ EUR), 11 Clubroom (40+ EUR) та Tocqueville 13 (Новий рік: передпродаж Lady 35 EUR · Man 45 EUR, столи 600–2.500 EUR).',
       bullets: [
         'Just Me Milano (ex Just Cavalli): відкритий 7/7 Пн–Нд; сорочка та шкіряне взуття обов’язкові для чоловіків',
         'Pineta Milano: співоча гала-вечеря з 20:30 і танцпол до 05:00 ранку',
         'The Club Milano: міжнародна публіка біля метро Moscova до 06:00',
         'Hollywood Milano: культова локація моди на Корсо Комо з ретельним відбором на вході',
         '11 Clubroom: камерний оксамитовий салон для гостей віком 23–35 років',
-        'Tocqueville 13: два поверхи із шоу-вечерею нагорі та головним залом внизу',
+        'Tocqueville 13: DomPerignon Party у новорічну ніч, хіп-хоп, реґетон і афрохаус, 23:30–06:00; передпродаж Lady 35 EUR і Man 45 EUR з одним напоєм, столи 600–2.500 EUR з пляшками',
       ],
       ctas: {
         justMeClub: 'Профіль Just Me Milano',
@@ -731,7 +731,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       fiftyFiveRates: 'Тиж. 200–350+ EUR · NYE La Dolce Vita: Клуб 30/40/50 EUR (00:10), Фуршет 100 EUR, Гала 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Орієнт.: Клуб 40+ EUR, Фуршет 60+ EUR, Гала 130+ EUR, Столи 300–1.200 EUR',
       elevenRates: 'NYE Орієнт.: Клуб 40+ EUR, Фуршет 65+ EUR, Privé 350–1.000 EUR',
-      tocquevilleRates: 'NYE Орієнт.: Клуб 35–45 EUR, Фуршет 60 EUR, Вечеря 110–120 EUR, VIP 600–2.000 EUR',
+      tocquevilleRates: 'NYE: Передпродаж Lady 35 EUR · Man 45 EUR (1 напій) · На вході 70 EUR · Столи 600–2.500 EUR',
       tomRates: 'Новий рік 2027 TBA / Офіційні тарифи за запитом у WhatsApp',
       gattopardoRates: 'Тиж. від 20 EUR / Столи 300–1.200 EUR · NYE: 600 EUR/ос. min. spend',
       gardaRates: 'NYE Підтв.: Клуб 20 EUR, Фуршет 70 EUR, Гала 130 EUR, VIP 440–2.000 EUR',

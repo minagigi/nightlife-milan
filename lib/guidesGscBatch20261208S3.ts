@@ -315,9 +315,9 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
     [
       'Tocqueville 13 Milano',
       'Corso Como · Via Alessio di Tocqueville 13',
-      'House, Hip-Hop & Reggaeton',
-      `35-45 → 42-54 EUR ${ui.club} · 60 → 72 EUR ${ui.buffet} · 110-120 EUR ${ui.gala} (${ui.online})`,
-      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusBenchmark, locale),
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
+      `Lady 35 EUR · Man 45 EUR ${ui.presale} · ${ui.vip} 600-2.500 EUR`,
+      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusConfirmed, locale),
     ],
     [
       'TOM. The Ordinary Market',

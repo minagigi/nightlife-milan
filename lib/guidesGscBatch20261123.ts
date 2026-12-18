@@ -268,10 +268,10 @@ function buildPartner18MatrixHtml(locale: LocaleCode): string {
     [
       `${linkTag(clubUrl('tocqueville-13-milan', locale), 'Tocqueville 13 Milano')} · ${linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), 'NYE 2027')}`,
       'Corso Como · Via Alessio di Tocqueville 13',
-      'Dinner Show, Hip-Hop, Reggaeton & Commercial',
+      'DomPerignon Party · Hip-Hop, Reggaeton & Afrohouse',
       tl.dressSmartChic,
       tl.tocquevilleRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       linkTag(capodannoEventPath('capodanno-tom-milano', locale), 'TOM. The Ordinary Market'),

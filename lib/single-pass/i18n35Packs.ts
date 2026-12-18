@@ -3,6 +3,7 @@ import { getCarlsbergOlNyeContent } from '@/lib/capodanno/carlsbergOl35';
 import { getVoyaNyeContent } from '@/lib/capodanno/voya35';
 import { getApricaSkuLocalized35 } from '@/lib/capodanno/apricaWinterWeek35';
 import { getPhilippsSkuLocalized35 } from '@/lib/capodanno/philipps35';
+import { getTocquevilleNyeContent, TOCQUEVILLE_SKU_TIER_INDEX } from '@/lib/capodanno/tocqueville35';
 import { getJustMeOfficialSkuLocalized35 } from './justMeOfficialSkuTitles35';
 import type { SinglePassCopyPack } from './i18n35';
 import type { SinglePassPackageCategory, SinglePassSku, SinglePassVenueId, SinglePassVenueSpec } from './types';
@@ -134,6 +135,7 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
     'capogiro-bergamo': 'Capogiro Joyclub Bergamo',
     'bolgia-bergamo': 'Bolgia Osio Sopra Bergamo',
     'number-one-brescia': 'Number One Franciacorta',
+    'tocqueville-13': 'Tocqueville 13 Milano',
     'club-event': `${w.eventsBreadcrumb} · Nightlife Milan`,
   };
   const h1 = cfg.heroH1 || `Single Pass ${cfg.nye}: ${w.lblVenueType.replace(/^1\.\s*/, '')} & ${w.verifiedEventsLabel}`;
@@ -1031,6 +1033,13 @@ export function localizeSinglePassSku(
   if (sku.venueId === 'aprica-world-winter-week') {
     const ap = getApricaSkuLocalized35(sku.id, locale);
     if (ap) return ap;
+  }
+  if (sku.venueId === 'tocqueville-13') {
+    const idx = TOCQUEVILLE_SKU_TIER_INDEX[sku.id];
+    const tier = idx === undefined ? undefined : getTocquevilleNyeContent(locale).tiers[idx];
+    if (tier) {
+      return { title: `Tocqueville 13 · ${tier.label}`, description: tier.details };
+    }
   }
   if (sku.venueId === 'philipps-milano') {
     const ph = getPhilippsSkuLocalized35(sku.id, locale);
