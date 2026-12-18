@@ -284,7 +284,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Bischeri Milano',
       'Navigli / Darsena · Viale Gorizia 8',
       ui.tuscanGala,
-      `140 → 168 EUR ${ui.gala} · 40 → 48 EUR ${ui.club} (${ui.online})`,
+      `150 → 180 EUR ${ui.gala} · 40 → 48 EUR ${ui.club} (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-bischeri-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -522,7 +522,7 @@ function renderReveillonMilao2027Guide(locale: LocaleCode): RenderedGuide {
       ['#4 REPVBLIC Milano', 'Piazza della Repubblica 12 · M3', 'House, Hip-Hop & Commercial', `45 → 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`, linkTag(repNye, tl.statusConfirmed, locale)],
       ['#5 55 Milano (La Dolce Vita)', 'Via Piero della Francesca 55 · Sempione', ui.loftDolceVita, `160 → 192 EUR ${ui.gala} · 100 → 120 EUR ${ui.buffet} · 30-50 → 36-60 EUR ${ui.club} (${ui.online})`, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['#6 Carlsberg ØL Milano', 'Bastioni di Porta Nuova 9 · Corso Como', ui.familyWelcome, `75 → 90 EUR ${ui.adults} · 40 → 48 EUR ${ui.kidsU12} (${ui.online})`, linkTag(carlNye, tl.statusConfirmed, locale)],
-      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 140 → 168 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR (24-54 EUR ${ui.online})`, linkTag(bisNye, tl.statusConfirmed, locale)],
+      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 150 → 180 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR (24-54 EUR ${ui.online})`, linkTag(bisNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

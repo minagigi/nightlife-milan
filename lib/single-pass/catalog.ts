@@ -2598,7 +2598,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionEn:
       'From 20:30 in Navigli. 4-course gourmet land menu at our dedicated Over 50 social table with Extra-Dry Prosecco, wines, and DJ Gigi Zeus.',
     arrivalTime: '20:30',
-    basePriceCents: 14000,
+    basePriceCents: 15000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     requiresDietary: true,
@@ -2617,7 +2617,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionEn:
       'From 20:30 in Navigli. 4-course seafood gala dinner at our dedicated Over 50 social table with Extra-Dry Prosecco, wines, and DJ Gigi Zeus.',
     arrivalTime: '20:30',
-    basePriceCents: 14000,
+    basePriceCents: 15000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     requiresDietary: true,
@@ -6439,7 +6439,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionEn:
       'Private dining table reserved for your couple or group at Viale Gorizia 8 (Navigli): full served Meat Gala Menu, water every 2 guests, cover, midnight Extra-Dry Prosecco toast and live Music Dinner Show & DJ Gigi Zeus party until 05:00.',
     arrivalTime: '20:30',
-    basePriceCents: 14000,
+    basePriceCents: 15000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     dietaryPreset: 'terra',
@@ -6458,7 +6458,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionEn:
       'Private dining table reserved for your couple or group at Viale Gorizia 8 (Navigli): full served Seafood Gala Menu, water every 2 guests, cover, midnight Extra-Dry Prosecco toast and live Music Dinner Show & DJ Gigi Zeus party until 05:00.',
     arrivalTime: '20:30',
-    basePriceCents: 14000,
+    basePriceCents: 15000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     dietaryPreset: 'mare',

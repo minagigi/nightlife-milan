@@ -581,7 +581,7 @@ function renderCarlsbergGuide(locale: LocaleCode): RenderedGuide {
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (Garibaldi)', '2x Burlesque + Main & Urban Room', '40 EUR Buffet · 160 EUR Gala', linkTag(pinNye, tl.statusConfirmed, locale)],
       ['Church 81 Milano', 'Via della Chiesa Rossa 81 (Navigli Sud)', 'Singing Dinner Show & Clubbing', '90 EUR Meat / Seafood Menu + Wine', linkTag(chuNye, tl.statusConfirmed, locale)],
       ['Pelledoca Milano', 'Viale Enrico Forlanini 121 (Linate)', 'Gran Cenone + Club from 00:30', '120 EUR Full Menu + DOCG Wines', linkTag(pelNye, tl.statusConfirmed, locale)],
-      ['Bischeri Milano', 'Viale Gorizia 8 (Darsena / Navigli)', 'Gala Dinner Show + Disco', '140 EUR Gala · 40 EUR Club (2 Drinks)', linkTag(bisNye, tl.statusConfirmed, locale)],
+      ['Bischeri Milano', 'Viale Gorizia 8 (Darsena / Navigli)', 'Gala Dinner Show + Disco', '150 EUR Gala · 40 EUR Club (2 Drinks)', linkTag(bisNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

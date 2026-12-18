@@ -567,7 +567,7 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
         'Bischeri Milano (A7 / Navigli)',
         'Viale Gorizia 8, Milano',
         pt.varSqBischeriMusic,
-        `140 → 168 EUR ${ui.gala} · 40 → 48 EUR ${ui.club}`,
+        `150 → 180 EUR ${ui.gala} · 40 → 48 EUR ${ui.club}`,
         linkTag(bischeriNye, tl.statusConfirmed, locale, true),
       ],
     ],

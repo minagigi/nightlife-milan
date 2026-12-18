@@ -81,7 +81,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir na żywo, występ otwierający Pepe i Pancho Ragonese Duo o 21:00 oraz wielka loteria o 23:00",
     rowZeligManzoni: "Dwuaktowy kabaret na żywo o 22:15 z panettone i winem musującym oraz Vincenzo Salemme w Teatro Manzoni o 17:00 i 21:30",
     rowCaciara7Course: "Śpiewana siedmiodaniowa kolacja z występem na żywo i setem DJ-skim w klimacie La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Obie tury kolacji w zabytkowym tramwaju są w pełni zarezerwowane; alternatywy w centrum to Bischeri 140 EUR, Bobino 120 EUR i Blue Note 115 EUR",
+    rowAtmosferaSold: "Obie tury kolacji w zabytkowym tramwaju są w pełni zarezerwowane; alternatywy w centrum to Bischeri 150 EUR, Bobino 120 EUR i Blue Note 115 EUR",
   },
 
   ro: {
@@ -148,7 +148,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir live, deschidere cu Pepe și Pancho Ragonese Duo la 21:00 și marea tombolă la 23:00",
     rowZeligManzoni: "Cabaret live în două acte la 22:15 cu panettone și spumant, plus Vincenzo Salemme la Teatro Manzoni la 17:00 și 21:30",
     rowCaciara7Course: "Cină spectacol cântată cu șapte feluri, recital live și program DJ cu tema La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Ambele serii de cină din tramvaiul istoric sunt epuizate; alternative în centru sunt Bischeri 140 EUR, Bobino 120 EUR și Blue Note 115 EUR",
+    rowAtmosferaSold: "Ambele serii de cină din tramvaiul istoric sunt epuizate; alternative în centru sunt Bischeri 150 EUR, Bobino 120 EUR și Blue Note 115 EUR",
   },
 
   sk: {
@@ -215,7 +215,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir naživo, úvodné vystúpenie Pepe a Pancho Ragonese Duo o 21:00 a veľká tombola o 23:00",
     rowZeligManzoni: "Živý dvojdielny kabaret o 22:15 s panettone a sektom a Vincenzo Salemme v Teatro Manzoni o 17:00 a 21:30",
     rowCaciara7Course: "Spievaná sedemchodová večera so živým vystúpením a DJ setom na tému La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Oba časy večere v historickej električke sú obsadené; alternatívy v centre sú Bischeri 140 EUR, Bobino 120 EUR a Blue Note 115 EUR",
+    rowAtmosferaSold: "Oba časy večere v historickej električke sú obsadené; alternatívy v centre sú Bischeri 150 EUR, Bobino 120 EUR a Blue Note 115 EUR",
   },
 
   sl: {
@@ -282,7 +282,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir v živo, uvodni nastop dvojca Pepe in Pancho Ragonese ob 21:00 ter veliko žrebanje ob 23:00",
     rowZeligManzoni: "Kabaret v živo v dveh dejanjih ob 22:15 s panettonom in penino ter Vincenzo Salemme v Teatru Manzoni ob 17:00 in 21:30",
     rowCaciara7Course: "Peta sedemhodna večerja z nastopom v živo in DJ programom na temo La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Oba termina večerje na zgodovinskem tramvaju sta polno zasedena; možnosti v središču so Bischeri 140 EUR, Bobino 120 EUR in Blue Note 115 EUR",
+    rowAtmosferaSold: "Oba termina večerje na zgodovinskem tramvaju sta polno zasedena; možnosti v središču so Bischeri 150 EUR, Bobino 120 EUR in Blue Note 115 EUR",
   },
 
   sv: {
@@ -349,7 +349,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir live, förband Pepe och Pancho Ragonese Duo kl. 21:00 och stort lotteri kl. 23:00",
     rowZeligManzoni: "Livekabaré i två akter kl. 22:15 med panettone och mousserande skål samt Vincenzo Salemme på Teatro Manzoni kl. 17:00 och 21:30",
     rowCaciara7Course: "Sjungande sjurätters middagsshow med liveframträdande och DJ-set på temat La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Båda middagssittningarna på den historiska spårvagnen är fullbokade; alternativ i centrum är Bischeri 140 EUR, Bobino 120 EUR och Blue Note 115 EUR",
+    rowAtmosferaSold: "Båda middagssittningarna på den historiska spårvagnen är fullbokade; alternativ i centrum är Bischeri 150 EUR, Bobino 120 EUR och Blue Note 115 EUR",
   },
 
   no: {
@@ -416,7 +416,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir live, oppvarming med Pepe og Pancho Ragonese Duo kl. 21:00 og stort lotteri kl. 23:00",
     rowZeligManzoni: "Levende kabaret i to akter kl. 22:15 med panettone og musserende skål samt Vincenzo Salemme på Teatro Manzoni kl. 17:00 og 21:30",
     rowCaciara7Course: "Syngende sjuretters middagsshow med liveopptreden og DJ-sett under temaet La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Begge middagsrundene på den historiske trikken er fullbooket; alternativer i sentrum er Bischeri 140 EUR, Bobino 120 EUR og Blue Note 115 EUR",
+    rowAtmosferaSold: "Begge middagsrundene på den historiske trikken er fullbooket; alternativer i sentrum er Bischeri 150 EUR, Bobino 120 EUR og Blue Note 115 EUR",
   },
 
   is: {
@@ -483,7 +483,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir lifandi, upphitun með Pepe og Pancho Ragonese Duo kl. 21:00 og stórt happdrætti kl. 23:00",
     rowZeligManzoni: "Lifandi kabarett í tveimur þáttum kl. 22:15 með panettone og freyðivíni ásamt Vincenzo Salemme í Teatro Manzoni kl. 17:00 og 21:30",
     rowCaciara7Course: "Sungin sjö rétta kvöldverðarsýning með lifandi atriðum og plötusnúði í anda La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Báðar kvöldverðarferðirnar í sögulega sporvagninum eru fullbókaðar; valkostir í miðbænum eru Bischeri 140 EUR, Bobino 120 EUR og Blue Note 115 EUR",
+    rowAtmosferaSold: "Báðar kvöldverðarferðirnar í sögulega sporvagninum eru fullbókaðar; valkostir í miðbænum eru Bischeri 150 EUR, Bobino 120 EUR og Blue Note 115 EUR",
   },
 
   uk: {
@@ -550,7 +550,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir наживо, розігрів Pepe та Pancho Ragonese Duo о 21:00 і велика лотерея о 23:00",
     rowZeligManzoni: "Живе кабаре у двох діях о 22:15 із панетоне та ігристим вином, а також Вінченцо Салемме в Teatro Manzoni о 17:00 і 21:30",
     rowCaciara7Course: "Співоча вечеря-шоу із семи страв із живим виступом і DJ-сетом у темі La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Обидві зміни вечері в історичному трамваї повністю заброньовані; альтернативи в центрі - Bischeri 140 EUR, Bobino 120 EUR і Blue Note 115 EUR",
+    rowAtmosferaSold: "Обидві зміни вечері в історичному трамваї повністю заброньовані; альтернативи в центрі - Bischeri 150 EUR, Bobino 120 EUR і Blue Note 115 EUR",
   },
 
   sq: {
@@ -617,7 +617,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir live, hapja nga Pepe dhe Pancho Ragonese Duo në 21:00 dhe lotaria e madhe në 23:00",
     rowZeligManzoni: "Kabare live me dy akte në 22:15 me panettone dhe verë gazuese, si dhe Vincenzo Salemme në Teatro Manzoni në 17:00 dhe 21:30",
     rowCaciara7Course: "Darkë e kënduar me shtatë pjata, shfaqje live dhe DJ me temën La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Të dy turnet e darkës në tramvajin historik janë plot; alternativat në qendër janë Bischeri 140 EUR, Bobino 120 EUR dhe Blue Note 115 EUR",
+    rowAtmosferaSold: "Të dy turnet e darkës në tramvajin historik janë plot; alternativat në qendër janë Bischeri 150 EUR, Bobino 120 EUR dhe Blue Note 115 EUR",
   },
 
   sr: {
@@ -684,7 +684,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir uživo, uvodni nastup dua Pepe i Pančo Ragoneze u 21:00 i velika lutrija u 23:00",
     rowZeligManzoni: "Kabare uživo u dva čina u 22:15 uz panetone i penušavac, kao i Vinčenco Saleme u Teatru Manzoni u 17:00 i 21:30",
     rowCaciara7Course: "Pevana večera od sedam sledova sa nastupom uživo i DJ programom na temu La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Oba termina večere u istorijskom tramvaju su popunjena; opcije u centru su Bischeri 140 EUR, Bobino 120 EUR i Blue Note 115 EUR",
+    rowAtmosferaSold: "Oba termina večere u istorijskom tramvaju su popunjena; opcije u centru su Bischeri 150 EUR, Bobino 120 EUR i Blue Note 115 EUR",
   },
 
   bs: {
@@ -751,7 +751,7 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir uživo, uvodni nastup dua Pepe i Pancho Ragonese u 21:00 i velika tombola u 23:00",
     rowZeligManzoni: "Kabare uživo u dva čina u 22:15 uz panettone i pjenušac, te Vincenzo Salemme u Teatru Manzoni u 17:00 i 21:30",
     rowCaciara7Course: "Pjevana večera u sedam sljedova s nastupom uživo i DJ programom na temu La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Oba termina večere u historijskom tramvaju su popunjena; opcije u centru su Bischeri 140 EUR, Bobino 120 EUR i Blue Note 115 EUR",
+    rowAtmosferaSold: "Oba termina večere u historijskom tramvaju su popunjena; opcije u centru su Bischeri 150 EUR, Bobino 120 EUR i Blue Note 115 EUR",
   },
 
   mk: {
@@ -818,6 +818,6 @@ export const GSC_BATCH_20261207_S1_LEX_C: Record<S1TierBLocaleC, Gsc20261207S1Le
     rowBlueNoteGospel: "Harlem Gospel Choir во живо, воведен настап на дуото Pepe и Pancho Ragonese во 21:00 и голема лотарија во 23:00",
     rowZeligManzoni: "Кабаре во живо во два чина во 22:15 со панетоне и пенливо вино, како и Винченцо Салеме во Teatro Manzoni во 17:00 и 21:30",
     rowCaciara7Course: "Пеана вечера со седум јадења, настап во живо и DJ програма на тема La Dolce Vita (21:00 - 04:00)",
-    rowAtmosferaSold: "Двата термина за вечера во историскиот трамвај се пополнети; опции во центарот се Bischeri 140 EUR, Bobino 120 EUR и Blue Note 115 EUR",
+    rowAtmosferaSold: "Двата термина за вечера во историскиот трамвај се пополнети; опции во центарот се Bischeri 150 EUR, Bobino 120 EUR и Blue Note 115 EUR",
   },
 };

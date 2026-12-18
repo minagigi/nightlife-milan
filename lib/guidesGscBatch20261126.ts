@@ -197,7 +197,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     [
       ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
       ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '40 - 200 EUR + On Request'],
-      ['M2 · Navigli / Sud-Est', 'Bobino · Bischeri · Pelledoca', 'Porta Genova / Forlanini', '120 - 140 EUR All-Night'],
+      ['M2 · Navigli / Sud-Est', 'Bobino · Bischeri · Pelledoca', 'Porta Genova / Forlanini', '120 - 150 EUR All-Night'],
       ['A4 / A8 / A9 / SS36 · 12 Provinces', 'JustMe Garda · Villa Fenaroli · Barchetta Como · Mascara Mantova', 'Free Private Parking Outside ZTL', '50 - 240 EUR Confirmed'],
     ],
     locale,

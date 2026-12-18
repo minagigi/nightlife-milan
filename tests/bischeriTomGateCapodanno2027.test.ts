@@ -63,7 +63,7 @@ test('Capodanno 2027 catalog reconciled cleanly to 126 events (T-032 + WA Audit 
   }
 });
 
-test('capodanno-bischeri-milano has confirmed 140€ Terra/Mare menus, 40€ dopocena, DJ Gigi Zeus, and assets', () => {
+test('capodanno-bischeri-milano has confirmed 150€ Terra/Mare menus, 40€ dopocena, DJ Gigi Zeus, and assets', () => {
   const ev = getCapodannoEventBySlug('capodanno-bischeri-milano');
   assert.ok(ev, 'Missing capodanno-bischeri-milano');
   assert.equal(ev.venueName, 'Bischeri Milano');
@@ -79,8 +79,8 @@ test('capodanno-bischeri-milano has confirmed 140€ Terra/Mare menus, 40€ dop
   assert.ok(fs.statSync(posterPath).size <= 300 * 1024);
 
   for (const mFile of [
-    'public/images/events/capodanno-2027-menus/bischeri-nye-2027-menu-terra-140.webp',
-    'public/images/events/capodanno-2027-menus/bischeri-nye-2027-menu-mare-140.webp',
+    'public/images/events/capodanno-2027-menus/bischeri-nye-2027-menu-terra-150.webp',
+    'public/images/events/capodanno-2027-menus/bischeri-nye-2027-menu-mare-150.webp',
     'public/images/seo-events/master/bischeri-milano-01.webp',
     'public/images/seo-events/master/bischeri-milano-02.webp',
     'public/images/seo-events/master/bischeri-milano-03.webp',

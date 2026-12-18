@@ -457,7 +457,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Bischeri Milano',
       'Navigli / Darsena · Viale Gorizia 8',
       ui.tuscanGala,
-      `140 EUR (168 EUR) ${ui.gala} · 40 EUR (48 EUR) ${ui.club}`,
+      `150 EUR (180 EUR) ${ui.gala} · 40 EUR (48 EUR) ${ui.club}`,
       linkTag(capodannoEventPath('capodanno-bischeri-milano', locale), tl.statusConfirmed, locale),
     ],
     [

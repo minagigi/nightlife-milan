@@ -83,7 +83,7 @@ test('POST /api/single-pass/checkout accepts gala dinner order with empty option
           id: 'pi_test_ux_optional_notes_1',
           client_secret: 'pi_test_ux_optional_notes_1_secret_ok',
           status: 'requires_payment_method',
-          amount: 16800,
+          amount: 18000,
           currency: 'eur',
         }),
         { status: 200, headers: { 'Content-Type': 'application/json' } },

@@ -1051,12 +1051,12 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     pt: { name: 'Capodanno Agriturismo, Cascina & Hotel + Camera 2027', shortName: 'Capodanno Agriturismo, Casci', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
   },
   'g-184': {
-    en: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
-    it: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
-    es: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
-    fr: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
-    de: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
-    pt: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    en: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
+    it: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
+    es: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
+    fr: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
+    de: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
+    pt: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub' },
   },
   'g-185': {
     en: { name: 'Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs', shortName: 'Latin, Reggaeton & Hip-Hop N', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },

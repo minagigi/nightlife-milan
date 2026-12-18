@@ -760,8 +760,8 @@ const GUIDE_META: Record<
     categoryIt: "Capodanno Navigli, Darsena & Tortona Milano 2027",
     readTimeEn: '12 min read',
     readTimeIt: '12 min di lettura',
-    badgeEn: "Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub",
-    badgeIt: "Bobino 120/35 · Bischeri 140 · TOM · Magazzini · Rocket",
+    badgeEn: "Bobino 120/35 · Bischeri 150 · TOM · Magazzini · SuperClub",
+    badgeIt: "Bobino 120/35 · Bischeri 150 · TOM · Magazzini · Rocket",
   },
   'g-185': {
     categoryEn: "Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs",
@@ -800,8 +800,8 @@ const GUIDE_META: Record<
     categoryIt: "I Bischeri Milano Capodanno 2027 · Cena Cantata Navigli",
     readTimeEn: '12 min read',
     readTimeIt: '12 min di lettura',
-    badgeEn: "Viale Gorizia 8 · Gala 140 EUR · Party 40 EUR",
-    badgeIt: "Viale Gorizia 8 · Cenone 140 EUR · Dopocena 40 EUR",
+    badgeEn: "Viale Gorizia 8 · Gala 150 EUR · Party 40 EUR",
+    badgeIt: "Viale Gorizia 8 · Cenone 150 EUR · Dopocena 40 EUR",
   },
   'g-191': {
     categoryEn: "Blue Note Milan NYE 2027 · Harlem Gospel & Dinner Shows",

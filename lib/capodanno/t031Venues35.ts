@@ -1144,24 +1144,24 @@ export function getT031OverrideContent(
         ? 'Piazza Castello 2, 20121 Milano · Entrambi i turni del cenone (19:00 e 22:45) tutti esauriti · Alternative aperte: Bischeri, Bobino, Blue Note'
         : 'Piazza Castello 2, 20121 Milan · Both NYE dinner seatings (19:00 and 22:45) are sold out · Open alternatives: Bischeri, Bobino, Blue Note',
       description: isIt
-        ? 'Avviso di disponibilità Capodanno 2027: il cenone di San Silvestro a bordo dei tram storici ATMosfera 1 e 2 di ATM Milano è tutto esaurito. Il 1° turno delle 19:00 e il 2° turno di mezzanotte delle 22:45 del 31 dicembre 2026 sono al completo e non si accettano altre prenotazioni. Per un cenone in centro restano aperti Bischeri in Viale Gorizia (Gran Cenone Servito 140€), Bobino Legends in Piazzale Stazione Genova (Cena Servita 120€) e il Blue Note con l’Harlem Gospel Choir (115€ con cocktail e brindisi).'
-        : 'NYE 2027 availability notice: the New Year’s Eve dinner aboard ATM Milano’s historic ATMosfera 1 and 2 trams is sold out. Both the 19:00 first seating and the 22:45 midnight seating on December 31, 2026 are fully booked and no further reservations are accepted. Open alternatives for a NYE dinner in central Milan: Bischeri on Viale Gorizia (€140 served Gala Dinner), Bobino Legends at Piazzale Stazione Genova (€120 served dinner) and Blue Note with the Harlem Gospel Choir (€115 with cocktail and midnight toast).',
+        ? 'Avviso di disponibilità Capodanno 2027: il cenone di San Silvestro a bordo dei tram storici ATMosfera 1 e 2 di ATM Milano è tutto esaurito. Il 1° turno delle 19:00 e il 2° turno di mezzanotte delle 22:45 del 31 dicembre 2026 sono al completo e non si accettano altre prenotazioni. Per un cenone in centro restano aperti Bischeri in Viale Gorizia (Gran Cenone Servito 150€), Bobino Legends in Piazzale Stazione Genova (Cena Servita 120€) e il Blue Note con l’Harlem Gospel Choir (115€ con cocktail e brindisi).'
+        : 'NYE 2027 availability notice: the New Year’s Eve dinner aboard ATM Milano’s historic ATMosfera 1 and 2 trams is sold out. Both the 19:00 first seating and the 22:45 midnight seating on December 31, 2026 are fully booked and no further reservations are accepted. Open alternatives for a NYE dinner in central Milan: Bischeri on Viale Gorizia (€150 served Gala Dinner), Bobino Legends at Piazzale Stazione Genova (€120 served dinner) and Blue Note with the Harlem Gospel Choir (€115 with cocktail and midnight toast).',
       musicAndFormat: isIt ? 'Evento Esaurito · Alternative Aperte per il Cenone in Centro a Milano' : 'Sold Out · Open NYE Dinner Alternatives in Central Milan',
       dressCode: isIt ? 'Smart Chic / Elegante (Evento Sold Out)' : 'Smart Chic / Elegant (Sold Out)',
       priceSummary: isIt
-        ? 'Esaurito (Sold Out) · Alternative disponibili: Bischeri (140€), Bobino (120€) e Blue Note (115€)'
-        : 'Sold Out · Available alternatives: Bischeri (€140), Bobino (€120) & Blue Note (€115)',
+        ? 'Esaurito (Sold Out) · Alternative disponibili: Bischeri (150€), Bobino (120€) e Blue Note (115€)'
+        : 'Sold Out · Available alternatives: Bischeri (€150), Bobino (€120) & Blue Note (€115)',
       tiers: [],
       highlights: isIt
         ? [
             'Capodanno 2027 sul Tram Storico ATMosfera tutto esaurito (non acquistabile)',
-            'Alternativa 1: Bischeri Milano · Gran Cenone Servito 140€ con Prosecco di mezzanotte',
+            'Alternativa 1: Bischeri Milano · Gran Cenone Servito 150€ con Prosecco di mezzanotte',
             'Alternativa 2: Bobino Legends · Cena Servita 120€ e After Dinner Party',
             'Alternativa 3: Blue Note Milano · Harlem Gospel Choir 115€ con cocktail e brindisi',
           ]
         : [
             'ATMosfera Historic Tram NYE 2027 is sold out (not bookable)',
-            'Alternative 1: Bischeri Milano · €140 served Gala Dinner with midnight Prosecco',
+            'Alternative 1: Bischeri Milano · €150 served Gala Dinner with midnight Prosecco',
             'Alternative 2: Bobino Legends · €120 served dinner and After Dinner Party',
             'Alternative 3: Blue Note Milano · Harlem Gospel Choir €115 with cocktail and toast',
           ],
@@ -1173,8 +1173,8 @@ export function getT031OverrideContent(
         ? 'CAPODANNO 2027 ESAURITO (SOLD OUT) · TRAM STORICO ATMOSFERA'
         : 'NEW YEAR’S EVE 2027 SOLD OUT · ATMOSFERA HISTORIC TRAM',
       closureBannerBody: isIt
-        ? 'Il cenone di Capodanno sul Tram Storico ATMosfera è tutto esaurito, in entrambi i turni. Prenota qui sotto un cenone in centro con disponibilità confermata: Bischeri (140€), Bobino (120€) oppure Blue Note (115€).'
-        : 'The NYE dinner aboard the ATMosfera Historic Tram is sold out for both seatings. Book a confirmed NYE dinner in central Milan below: Bischeri (€140), Bobino (€120) or Blue Note (€115).',
+        ? 'Il cenone di Capodanno sul Tram Storico ATMosfera è tutto esaurito, in entrambi i turni. Prenota qui sotto un cenone in centro con disponibilità confermata: Bischeri (150€), Bobino (120€) oppure Blue Note (115€).'
+        : 'The NYE dinner aboard the ATMosfera Historic Tram is sold out for both seatings. Book a confirmed NYE dinner in central Milan below: Bischeri (€150), Bobino (€120) or Blue Note (€115).',
       alternativesHeading: isIt
         ? 'Cenoni di Capodanno 2027 Ancora Aperti in Centro a Milano'
         : 'NYE 2027 Dinners Still Open in Central Milan',

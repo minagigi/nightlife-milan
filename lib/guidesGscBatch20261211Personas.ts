@@ -430,7 +430,7 @@ function buildPersonaSharedSections(
     'g-172': [
       'Voya Rooftop 20F 300 EUR · Terme di Sirmione 198 EUR · QC Terme Milano TBA.',
       "Just Me Cupola 300 / 80 EUR · Philipp's 350 / 100 / 70 EUR · JustMe Garda 130 / 70 / 20 EUR.",
-      'ATMosfera Sold Out -> Bischeri 140 EUR · Bobino 120 EUR · Blue Note 115 EUR.',
+      'ATMosfera Sold Out -> Bischeri 150 EUR · Bobino 120 EUR · Blue Note 115 EUR.',
       'Voya 85m Skyline · Sirmione 19:00-03:00 · Bormio & Livigno Chalets.',
       'Couples Private Tables · WhatsApp +39 351 912 7047 (20%).',
     ],
@@ -710,7 +710,7 @@ function renderCouplesRomanticNye2027Guide(locale: LocaleCode): RenderedGuide {
   const bischeriUrl = capodannoEventPath('capodanno-bischeri-milano', locale);
   const blueNoteUrl = capodannoEventPath('capodanno-blue-note-milano-concerto-gospel-jazz', locale);
 
-  const crossLinks = `<p>${linkTag(primaryHref, lx.primaryAnc, locale)} · ${linkTag(voyaUrl, 'Voya Rooftop 20F 300 EUR', locale)} · ${linkTag(sirmioneUrl, 'Terme di Sirmione 198 EUR', locale)} · ${linkTag(qcUrl, 'QC Terme Milano (TBA)', locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)} · ${linkTag(bischeriUrl, 'Bischeri 140 EUR', locale)} · ${linkTag(blueNoteUrl, 'Blue Note 115 EUR', locale)} · ${linkTag(termeCat, 'SPA & Chalet 2027', locale)}.</p>`;
+  const crossLinks = `<p>${linkTag(primaryHref, lx.primaryAnc, locale)} · ${linkTag(voyaUrl, 'Voya Rooftop 20F 300 EUR', locale)} · ${linkTag(sirmioneUrl, 'Terme di Sirmione 198 EUR', locale)} · ${linkTag(qcUrl, 'QC Terme Milano (TBA)', locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)} · ${linkTag(bischeriUrl, 'Bischeri 150 EUR', locale)} · ${linkTag(blueNoteUrl, 'Blue Note 115 EUR', locale)} · ${linkTag(termeCat, 'SPA & Chalet 2027', locale)}.</p>`;
   const zoneLinks = `<p>${linkTag(zoneUrl('citylife', locale), zoneLabel('citylife', 'CityLife', locale), locale)} · ${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(genreUrl('commercial', locale), genreLabel('commercial', 'Commercial', locale), locale)} · ${linkTag(hubUrl('/rooftops', locale), 'Rooftops', locale)}.</p>`;
 
   return renderPersonaGuideCommon(

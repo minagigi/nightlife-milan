@@ -638,7 +638,7 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.equal(savedOrder.customer.dietaryNotes, 'No shellfish for 1 guest');
     }
 
-    // 5. T-029c / T-031 Single Pass channel checkout: Bischeri Dinner €140 × 1.20 = €168 (€140 base + €28 fee)
+    // 5. T-029c / T-031 Single Pass channel checkout: Bischeri Dinner €150 × 1.20 = €180 (€150 base + €30 fee)
     const spRes = await checkoutPost(
       mkPost({
         locale: 'it',
@@ -662,12 +662,12 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
       totalEurCents: number;
     };
     assert.equal(spOk.ok, true);
-    assert.equal(spOk.subtotalBaseCents, 14000);
+    assert.equal(spOk.subtotalBaseCents, 15000);
     assert.equal(spOk.feeRate, 0.2);
-    assert.equal(spOk.feeCents, 2800);
-    assert.equal(spOk.totalEurCents, 16800);
+    assert.equal(spOk.feeCents, 3000);
+    assert.equal(spOk.totalEurCents, 18000);
 
-    // 6. Regola 29 nov 2026 Partner venue direct checkout (channel: 'venue'): Bischeri Dinner €140 + 20% fee = €168
+    // 6. Regola 29 nov 2026 Partner venue direct checkout (channel: 'venue'): Bischeri Dinner €150 + 20% fee = €180
     const partnerRes = await checkoutPost(
       mkPost({
         locale: 'it',
@@ -691,10 +691,10 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
       totalEurCents: number;
     };
     assert.equal(partnerOk.ok, true);
-    assert.equal(partnerOk.subtotalBaseCents, 14000);
+    assert.equal(partnerOk.subtotalBaseCents, 15000);
     assert.equal(partnerOk.feeRate, 0.2);
-    assert.equal(partnerOk.feeCents, 2800);
-    assert.equal(partnerOk.totalEurCents, 16800);
+    assert.equal(partnerOk.feeCents, 3000);
+    assert.equal(partnerOk.totalEurCents, 18000);
 
     const partnerSavedOrder = await getOrderById(partnerOk.orderId);
     assert.ok(partnerSavedOrder);
@@ -739,12 +739,12 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
 
     if (td21Hidden) {
       assert.equal(capturedPaymentIntentBodies.length, 2);
-      assert.equal(capturedPaymentIntentBodies[0].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[0].get('amount'), '18000');
       assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[0].get('metadata[venue_net_eur_cents]'), '14000');
-      assert.equal(capturedPaymentIntentBodies[1].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[0].get('metadata[venue_net_eur_cents]'), '15000');
+      assert.equal(capturedPaymentIntentBodies[1].get('amount'), '18000');
       assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_eur_cents]'), '2800');
+      assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_eur_cents]'), '3000');
     } else {
       assert.equal(capturedPaymentIntentBodies.length, 5);
       assert.equal(capturedPaymentIntentBodies[0].get('amount'), '115200');
@@ -753,12 +753,12 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
       assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
       assert.equal(capturedPaymentIntentBodies[2].get('amount'), '216000');
       assert.equal(capturedPaymentIntentBodies[2].get('metadata[venue_net_eur_cents]'), '180000');
-      assert.equal(capturedPaymentIntentBodies[3].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[3].get('amount'), '18000');
       assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[3].get('metadata[venue_net_eur_cents]'), '14000');
-      assert.equal(capturedPaymentIntentBodies[4].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[3].get('metadata[venue_net_eur_cents]'), '15000');
+      assert.equal(capturedPaymentIntentBodies[4].get('amount'), '18000');
       assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '2800');
+      assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '3000');
     }
   } finally {
     globalThis.fetch = origFetch;

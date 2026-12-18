@@ -447,14 +447,14 @@ test('Order persistence, multi-currency PaymentIntent params (no receipt_email),
     await saveOrder(sampleOrder);
     const loadedOrder = await getOrderById(sampleOrder.id);
     assert.ok(loadedOrder);
-    // 2 × €140 = €280 base + 20% (€56) = €336 (33600 cents); USD @ 1.1 = 36960 minor
-    assert.equal(loadedOrder.totalCents, 33600);
+    // 2 × €150 = €300 base + 20% (€60) = €360 (36000 cents); USD @ 1.1 = 39600 minor
+    assert.equal(loadedOrder.totalCents, 36000);
     assert.equal(loadedOrder.presentmentCurrency, 'USD');
-    assert.equal(loadedOrder.presentmentTotalMinor, 36960);
+    assert.equal(loadedOrder.presentmentTotalMinor, 39600);
 
     const piParams = buildPaymentIntentParams(loadedOrder);
     assert.equal(piParams.get('currency'), 'usd');
-    assert.equal(piParams.get('amount'), '36960');
+    assert.equal(piParams.get('amount'), '39600');
     assert.equal(piParams.get('automatic_payment_methods[enabled]'), 'true');
     assert.equal(piParams.get('payment_method_types[0]'), null);
     assert.equal(piParams.get('receipt_email'), null);
