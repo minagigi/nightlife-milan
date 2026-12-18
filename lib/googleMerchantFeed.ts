@@ -91,9 +91,12 @@ function eventEndMs(ev: CapodannoEventItem): number {
 
 function buildTitle(sku: SinglePassSku, ev: CapodannoEventItem): string {
   // Prima cosa si compra e dove: «Capodanno 2027 · <locale> – <pacchetto>».
+  // Se il pacchetto porta già il nome del locale non lo si ripete.
   const venue = cleanText(ev.venueName);
   const skuTitle = cleanText(sku.titleIt);
-  return clip(`Capodanno 2027 ${venue} – ${skuTitle}`, 150);
+  const venueKey = venue.toLowerCase().split(/[(·,–-]/)[0].trim().split(/\s+/).slice(0, 2).join(' ');
+  const hasVenue = venueKey.length > 2 && skuTitle.toLowerCase().includes(venueKey);
+  return clip(hasVenue ? `Capodanno 2027 – ${skuTitle}` : `Capodanno 2027 ${venue} – ${skuTitle}`, 150);
 }
 
 function buildDescription(sku: SinglePassSku, ev: CapodannoEventItem, feeRate: number): string {
