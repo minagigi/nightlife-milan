@@ -1803,7 +1803,7 @@ export default async function EventPage({ params }: Props) {
           </section>
         )}
         <EventMoneyPillarsStrip locale={locale} />
-        <section id="club-consigliati" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-12">
+        <section id="club-consigliati" className="scroll-mt-24 w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-12">
           <VipQuoteCalculator locale={locale} />
           <PrioritySixShowcase locale={locale} />
         </section>

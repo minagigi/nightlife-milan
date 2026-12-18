@@ -1619,7 +1619,7 @@ export default async function ClubPage({ params }: Props) {
               {
                 zone: 'Ingresso / Aperitivo & Formule Serali',
                 price: authoritySpec.entryFormulaIt.split(' · ')[0] || authoritySpec.entryFormulaIt,
-                details: authoritySpec.entryFormulaIt,
+                details: authoritySpec.entryFormulaIt.split(' · ').slice(1).join(' · ') || 'Lista e disponibilità confermate su WhatsApp',
               },
               {
                 zone: 'Tavoli VIP & Privé (100% Credito Bottiglie)',
@@ -1649,7 +1649,7 @@ export default async function ClubPage({ params }: Props) {
               {
                 zone: 'Entry / Aperitivo & Evening Access',
                 price: authoritySpec.entryFormulaEn.split(' · ')[0] || authoritySpec.entryFormulaEn,
-                details: authoritySpec.entryFormulaEn,
+                details: authoritySpec.entryFormulaEn.split(' · ').slice(1).join(' · ') || 'List and availability confirmed on WhatsApp',
               },
               {
                 zone: 'VIP Tables & Privé (100% Bottle Credit)',
@@ -2231,7 +2231,7 @@ export default async function ClubPage({ params }: Props) {
                 ))}
               </ul>
 
-              <dl className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 m-0" data-taste-stagger>
+              <dl className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 pt-4 m-0" data-taste-stagger>
                 <div className="min-w-0">
                   <dt className="text-[#C2B9AA] text-sm font-semibold mb-1.5">
                     {tr(locale, 'Crowd Profile & Target', 'Target & Pubblico')}
@@ -2261,7 +2261,7 @@ export default async function ClubPage({ params }: Props) {
                     : `Official VIP Table, Privé & Entry Price List (${name})`}
                 </h3>
                 <div className="overflow-x-auto rounded-xl border border-white/10">
-                  <table className="w-full text-left border-collapse text-sm">
+                  <table className="w-full min-w-[560px] text-left border-collapse text-sm">
                     <thead>
                       <tr className="bg-white/[0.06] border-b border-white/10 text-champagne font-mono text-xs uppercase">
                         <th className="py-3 px-4">{tr(locale, 'Zone / Formula', 'Area / Formula')}</th>
@@ -2272,9 +2272,9 @@ export default async function ClubPage({ params }: Props) {
                     <tbody className="divide-y divide-white/10">
                       {editorial.pricingTable.map((row, idx) => (
                         <tr key={idx} className="hover:bg-white/[0.02]">
-                          <td className="py-3.5 px-4 font-semibold text-white">{row.zone}</td>
-                          <td className="py-3.5 px-4 font-mono text-champagne font-bold">{row.price}</td>
-                          <td className="py-3.5 px-4 text-white/70">{row.details}</td>
+                          <td className="py-3.5 px-4 font-semibold text-white min-w-[9rem] align-top">{row.zone}</td>
+                          <td className="py-3.5 px-4 text-champagne font-bold tabular-nums min-w-[10rem] align-top">{row.price}</td>
+                          <td className="py-3.5 px-4 text-white/70 align-top">{row.details}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -2495,28 +2495,28 @@ export default async function ClubPage({ params }: Props) {
                 </div>
                 <div className="p-6 space-y-5">
                   <div>
-                    <div className="flex justify-between items-end mb-1">
+                    <div className="flex flex-wrap justify-between items-end gap-x-3 gap-y-1 mb-1">
                       <span className="text-[#EAE3D5] font-medium">{c.pricing.dancefloor.title}</span>
-                      <span className="text-xl font-bold text-[#F6F1E7] tabular-nums">{c.pricing.dancefloor.price}</span>
+                      <span className="text-xl font-bold text-[#F6F1E7] tabular-nums max-w-full [overflow-wrap:anywhere]">{c.pricing.dancefloor.price}</span>
                     </div>
                     <p className="text-sm text-[#C2B9AA]">{c.pricing.dancefloor.desc}</p>
                   </div>
                   <div className="bg-[#141311] p-4">
-                    <div className="flex justify-between items-end mb-1">
+                    <div className="flex flex-wrap justify-between items-end gap-x-3 gap-y-1 mb-1">
                       <span className="text-[#25D366] font-semibold">
                         {c.pricing.priveGold.title}
                       </span>
-                      <span className="text-xl font-bold text-[#F6F1E7] tabular-nums">{c.pricing.priveGold.price}</span>
+                      <span className="text-xl font-bold text-[#F6F1E7] tabular-nums max-w-full [overflow-wrap:anywhere]">{c.pricing.priveGold.price}</span>
                     </div>
                     <p className="text-sm text-[#C2B9AA]">{c.pricing.priveGold.desc}</p>
                   </div>
                   <div>
-                    <div className="flex justify-between items-end mb-1">
+                    <div className="flex flex-wrap justify-between items-end gap-x-3 gap-y-1 mb-1">
                       <span className="text-[#F6F1E7] font-bold flex items-center gap-2">
                         <Star className="w-4 h-4 text-[#25D366]" />
                         {c.pricing.priveDiamond.title}
                       </span>
-                      <span className="text-xl font-bold text-[#25D366] tabular-nums">{c.pricing.priveDiamond.price}</span>
+                      <span className="text-xl font-bold text-[#25D366] tabular-nums max-w-full [overflow-wrap:anywhere]">{c.pricing.priveDiamond.price}</span>
                     </div>
                     <p className="text-sm text-[#C2B9AA]">{c.pricing.priveDiamond.desc}</p>
                   </div>
@@ -2544,9 +2544,9 @@ export default async function ClubPage({ params }: Props) {
                 <div className="p-6 space-y-5">
                   {editorial.pricingTable.map((tier, idx) => (
                     <div key={idx} className="pb-4 border-b border-white/10 last:border-0 last:pb-0">
-                      <div className="flex justify-between items-start gap-2 mb-1">
-                        <span className="text-[#F6F1E7] font-medium text-[15px]">{tier.zone}</span>
-                        <span className="text-base font-bold text-[#25D366] shrink-0 tabular-nums">{tier.price}</span>
+                      <div className="flex flex-wrap justify-between items-start gap-x-3 gap-y-1 mb-1">
+                        <span className="min-w-[8rem] flex-1 text-[#F6F1E7] font-medium text-[15px]">{tier.zone}</span>
+                        <span className="max-w-full min-w-0 text-base font-bold text-[#25D366] tabular-nums [overflow-wrap:anywhere]">{tier.price}</span>
                       </div>
                       <p className="text-sm text-[#C2B9AA]">{tier.details}</p>
                     </div>

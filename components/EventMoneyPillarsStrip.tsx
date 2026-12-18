@@ -85,7 +85,7 @@ export default function EventMoneyPillarsStrip({ locale }: Props) {
       aria-label={ui35.servicesTitle}
       data-event-money-pillars
       data-no-lightbox="true"
-      className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 border-t border-[#F6F1E7]/14"
+      className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6 lg:px-8 py-12 border-t border-[#F6F1E7]/14"
     >
       <h2 className="font-serif text-2xl font-bold text-[#F6F1E7] mb-6">{ui35.servicesTitle}</h2>
       <HumanEventCarousel locale={loc} ariaLabel={ui35.servicesTitle}>

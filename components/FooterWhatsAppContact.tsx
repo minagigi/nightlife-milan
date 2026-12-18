@@ -14,9 +14,9 @@ export default function FooterWhatsAppContact({ lang }: { lang: string }) {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`WhatsApp: ${SITE_CONTACT.whatsapp.number}`}
-        className="nlm-pressable inline-flex w-fit items-center px-3.5 py-2.5 bg-[#25D366] text-[#050505] hover:bg-[#2EE472] font-bold transition-colors text-[13px]"
+        className="nlm-pressable inline-flex w-fit flex-wrap items-center px-3.5 py-2.5 bg-[#25D366] text-[#050505] hover:bg-[#2EE472] font-bold transition-colors text-[13px]"
       >
-        WhatsApp: <bdi dir="ltr" className="ml-1.5 tabular-nums">{SITE_CONTACT.whatsapp.number}</bdi>
+        WhatsApp: <bdi dir="ltr" className="ml-1.5 whitespace-nowrap tabular-nums">{SITE_CONTACT.whatsapp.number}</bdi>
       </a>
       <a
         href="mailto:concierge@nightlifemilan.com"
