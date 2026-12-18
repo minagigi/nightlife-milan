@@ -162,9 +162,9 @@ export default function VenueAllFutureEventsGallery({
               </Link>
 
               <div className="p-4">
-                <div className="flex items-center justify-between gap-2 font-mono text-xs text-[#EAE3D5] font-medium mb-1.5 tabular-nums">
-                  <span className="truncate">{ev.dateLabel}</span>
-                  <span className="shrink-0">{ev.timeLabel}</span>
+                <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 font-mono text-xs text-[#EAE3D5] font-medium mb-1.5 tabular-nums">
+                  <span className="min-w-0 max-w-full truncate">{ev.dateLabel}</span>
+                  <span className="min-w-0 max-w-full">{ev.timeLabel}</span>
                 </div>
                 <h3 className="font-serif text-lg font-bold text-[#F6F1E7] leading-snug line-clamp-2 m-0">
                   <Link

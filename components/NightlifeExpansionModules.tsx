@@ -904,7 +904,7 @@ export function EntryFormulaMatrix({ locale }: { locale: string }) {
       </div>
 
       <div className="overflow-x-auto">
-        <table className="w-full text-left border-collapse min-w-[720px]">
+        <table className="w-full text-left border-collapse min-w-[880px]">
           <thead>
             <tr className="border-b border-[#050505]/25 font-mono text-[11px] font-bold uppercase tracking-wider text-[#050505]">
               <th className="py-3.5 pr-4">{isIt ? 'Formula' : 'Formula'}</th>
@@ -918,7 +918,7 @@ export function EntryFormulaMatrix({ locale }: { locale: string }) {
           <tbody className="divide-y divide-[#050505]/14 text-xs sm:text-sm text-[#1F1C18]">
             {formulas.map((f) => (
               <tr key={f.nameEn} className="hover:bg-[#EFE9DC]/70">
-                <td className="py-4 pr-4 font-serif font-semibold text-[#050505] text-base">
+                <td className="py-4 pr-4 font-serif font-semibold text-[#050505] text-base min-w-[12rem]">
                   {isIt ? f.nameIt : f.nameEn}
                 </td>
                 <td className="py-4 px-4 text-[#3D372E] font-mono text-xs whitespace-nowrap">{f.time}</td>
