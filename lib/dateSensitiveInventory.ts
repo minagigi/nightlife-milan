@@ -263,10 +263,14 @@ function getSpecialModulePresentations(locale: string, venueId?: string, include
   // 1b. Aston × Circle al Madison (26/12/2026 · evento speciale, sopra le serate regolari)
   if ((!venueId || normVenueId(venueId) === MADISON_VENUE_ID) && isCurrentOrUpcomingOccurrence(ASTON_MADISON_START_ISO, ASTON_MADISON_END_ISO)) {
     const aston = getAstonMadisonCopy(locale);
+    // La serata è «sabato 26» (porte a mezzanotte): card e filtro data la mettono sul 26, orario 00:00.
+    const astonCardISO = '2026-12-26T23:59:00+01:00';
+    const astonDayLabels = formatEventPresentationLabels({ dateISO: astonCardISO, price: 15, currency: 'EUR', locale });
+    const astonStartLabels = formatEventPresentationLabels({ dateISO: ASTON_MADISON_START_ISO, price: 15, currency: 'EUR', locale });
     out.push({
       id: ASTON_MADISON_EVENT_ID,
       venueId: MADISON_VENUE_ID,
-      dateISO: ASTON_MADISON_START_ISO,
+      dateISO: astonCardISO,
       endDateISO: ASTON_MADISON_END_ISO,
       title: aston.event.title,
       venueName: 'Madison Milano',
@@ -274,7 +278,11 @@ function getSpecialModulePresentations(locale: string, venueId?: string, include
       image: ASTON_MADISON_IMAGES.poster,
       price: 15,
       currency: 'EUR',
-      labels: formatEventPresentationLabels({ dateISO: ASTON_MADISON_START_ISO, price: 15, currency: 'EUR', locale }),
+      labels: {
+        ...astonDayLabels,
+        time: astonStartLabels.time,
+        dateTime: astonDayLabels.dateTime.split(astonDayLabels.time).join(astonStartLabels.time),
+      },
       verificationExpiresAt: null,
       affiliateUrl: null,
       isSpecial: true,
