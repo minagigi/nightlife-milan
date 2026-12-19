@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-18T05:06:41.000Z",
+  "sourceCheckedAt": "2026-12-19T05:04:12.000Z",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -42858,10 +42858,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-768/249142/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-768/249142 · owned affiliate HTML SHA-256 dfb24c09c930ce85afef06a037fe7830aab07bf316cc8406bc440cc5255f3bfe · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-768/249142 · owned affiliate HTML SHA-256 6da87531df7f3c9e33f4bca3286ec785c2ebfccad804dee799f038d3babe4cb2 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -42955,9 +42955,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 14d76012d933ead6407614c957199d5377f087bd626d17926a1549c4869436b6 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 f48e65c38690305700758a5d404d1857174ca3a6cf5a8b5f9e718ce30f6b5c1e · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -43086,10 +43086,10 @@
           "url": "https://xceed.me/en/milano/event/kickstart-saturday-6/256245/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/kickstart-saturday-6/256245 · owned affiliate HTML SHA-256 a2a048f23b9f7cb59612c2668ded150141ca95a95ffff4ada029866d20438009 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/kickstart-saturday-6/256245 · owned affiliate HTML SHA-256 11cc0ee8f16181c0e50cf3996964d1c5769721a93626278cadf3d6153f20bb69 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -43651,9 +43651,9 @@
           "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003 · owned affiliate HTML SHA-256 d08ed9515cfbcd79f141f0ec000a19aabf4fffddc69883a9ddd50dcfa43773cc · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003 · owned affiliate HTML SHA-256 6c1c82af9822104f6b4336dbbb34713462ef597aea3a5b2951d635d6e9673e0d · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "shortName": "Wonderfest Xmas"
     },
     {
@@ -43768,70 +43768,70 @@
           "name": "C4",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C5",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C6",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C7",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C8",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C9",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C10",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C11",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C12",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
           "name": "C13",
           "price": 300,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         },
         {
@@ -43886,9 +43886,9 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792 · public HTML SHA-256 5bf6464bee3dd93d4aff90fa02cf05a0c58a381b62a16ef344c9f2c7a476e662 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792 · public HTML SHA-256 43148b7e43e89942112ae62d74bb8776a6d2b8f01db48fab1338369beee00a03 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "shortName": "Perreo XL XXXXL"
     },
     {
@@ -43977,9 +43977,9 @@
           "url": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986 · public HTML SHA-256 85ff8af05293985b13f0e511e2b9784a7f5f70feb7eda3cdaf54e25b9754a607 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986 · public HTML SHA-256 68bd8062451924588b6777a185dbd0f198d046e6f1ef67062099e282a620a758 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "shortName": "Nameless Xmas"
     },
     {
@@ -44123,10 +44123,10 @@
           "url": "https://xceed.me/en/milano/event/aftermath-3/255926"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/aftermath-3/255926 · public HTML SHA-256 22572924c945b7a2837f65799c7e46a109e7bc31dfdc38cb5221e4b06a01da15 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/aftermath-3/255926 · public HTML SHA-256 4376fe6bec687703f629b53d4ddd83ce9e2536d4d839d7a384c95bcf345773f1 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z"
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
     },
     {
       "id": "amnesia-20261219-jamback",
@@ -44809,9 +44809,9 @@
           "url": "https://xceed.me/en/milano/event/sunday-night-215/251346/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-215/251346 · owned affiliate HTML SHA-256 00ba19098dd2909f70350bd9d359f050b61b11a96e3259b4090f774ae9df4e7e · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-215/251346 · owned affiliate HTML SHA-256 2322086e7f775d21c647e94f3d22a323dd84d728221ea3f25ecfd2fe7b51af4a · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45306,9 +45306,9 @@
           "url": "https://xceed.me/en/milano/event/monday-night-288/251350/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-288/251350 · owned affiliate HTML SHA-256 9ef77d3eb3ccc43e97a5b8e15e5ad676b22abbfa4587e0877c4e552c31a21540 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-288/251350 · owned affiliate HTML SHA-256 9ef77d3eb3ccc43e97a5b8e15e5ad676b22abbfa4587e0877c4e552c31a21540 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45442,10 +45442,10 @@
           "url": "https://xceed.me/en/milano/event/xmas-party-12/250374/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/xmas-party-12/250374 · owned affiliate HTML SHA-256 aa8839eb8aaee08a38217475d67d3163b0e195c265834055b1cc6dbac2c3382a · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/xmas-party-12/250374 · owned affiliate HTML SHA-256 5e2b2ed41a41869d26ff58c39009f3a6011a74fc8ece7bf59ec1e8eb1b0526fe · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45546,9 +45546,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-61/251352 · owned affiliate HTML SHA-256 9ae74ba34fc2d82814f2168c6fa89e8884a0e33cd2e54c8b24d508ca14fc48ca · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-61/251352 · owned affiliate HTML SHA-256 cfbcc6235568752a5e94182c8674fce1708a9576bcbe84beb955ed8e4d376f00 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z"
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
     },
     {
       "id": "fiftyfive-20261222",
@@ -45781,10 +45781,10 @@
           "url": "https://xceed.me/en/milano/event/aira/238459"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/aira/238459 · public HTML SHA-256 a4f5920d487a58f861374e6afce376ad46718b88ed24a9c43bfd1b5b4492c26f · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/aira/238459 · public HTML SHA-256 499cd1bd2cdf39bca1edb3c6a53bec72e358a95f90ba155c959171127f83d270 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z"
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
     },
     {
       "id": "hollywood-20261222",
@@ -46090,10 +46090,10 @@
           "url": "https://xceed.me/en/milano/event/christmas-school-party-2/249067/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/christmas-school-party-2/249067 · owned affiliate HTML SHA-256 897dd0c4342415c8d4034b647febbd4f44fdd04dca0d9408f7850a61bedd2a2b · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/christmas-school-party-2/249067 · owned affiliate HTML SHA-256 5b616179119923332e3d25d16f5bd3f81ed20e7480b26e4ea722d1e712eb2589 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -46184,9 +46184,9 @@
           "url": "https://xceed.me/en/milano/event/wednesday-night-233/251356/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-233/251356 · owned affiliate HTML SHA-256 26199baa5cef79ea2754c2ea13ebfc8b2cdd8355d73f7009ee1afd82180ed7fd · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-233/251356 · owned affiliate HTML SHA-256 26199baa5cef79ea2754c2ea13ebfc8b2cdd8355d73f7009ee1afd82180ed7fd · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -46807,9 +46807,9 @@
           "url": "https://xceed.me/en/milano/event/thursday-night-371/251360/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-371/251360 · owned affiliate HTML SHA-256 2b952f48d8e82226a1f84ebbcadfd7a2c3c6b989608e5017610b02d98ef03bf3 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-371/251360 · owned affiliate HTML SHA-256 2b952f48d8e82226a1f84ebbcadfd7a2c3c6b989608e5017610b02d98ef03bf3 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -47661,9 +47661,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-732/251344 · owned affiliate HTML SHA-256 362c5a1a8b0e97410c58b1ce0460033d701b672fa07346b3ae001f60fcd91099 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-732/251344 · owned affiliate HTML SHA-256 1203faffffe5a342a103279af999212162078e313dc6b943fb4964341bb1ed1e · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -48430,10 +48430,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-26/240992"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-26/240992 · public HTML SHA-256 4c58d39af83c9d2731a95a8e10e0334eb54d5fbfe6c703218363f46296075639 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-26/240992 · public HTML SHA-256 f0a6abebeb956cf2dbd622e1e414809545f67ffea82f6a0e372911b1f72d4a58 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z"
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
     },
     {
       "id": "255215",
@@ -48550,10 +48550,10 @@
           "url": "https://xceed.me/en/milano/event/afrorave-christmas-edition/255215"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/afrorave-christmas-edition/255215 · public HTML SHA-256 794e9edca46e16528aa3abd99ac75805f3911127627cd27c7b7061f18c0379b2 · checked 2026-12-18T05:06:41.000Z",
+      "provenance": "https://xceed.me/en/milano/event/afrorave-christmas-edition/255215 · public HTML SHA-256 99aadd0c39a8a98e51cfeaa55f307146113549137679d13bae2bf44d119f9e94 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-18T05:06:41.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "shortName": "AFRORAVE - CHRISTMAS EDITION"
     },
     {
@@ -49463,9 +49463,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 da8766197cddba30617493ff3e6b1f83c8a4f8e21136c917322c2da56d053788 · checked 2026-12-07T04:00:35.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 42ad0cedd33ac413d4a18a7ec662c2708928c3fce7b293fd9b10ab59ea9f5e05 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -50068,7 +50068,7 @@
           "name": "VIP BALCONY - B1",
           "price": 500,
           "category": "table",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         },
         {
@@ -50100,38 +50100,17 @@
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         },
         {
-          "name": "GA - First Release",
-          "price": 20,
-          "category": "ticket",
-          "availability": "sold_out",
-          "url": "https://xceed.me/en/milano/event/angerfist/248494"
-        },
-        {
-          "name": "GA - Second Release",
-          "price": 23,
-          "category": "ticket",
-          "availability": "sold_out",
-          "url": "https://xceed.me/en/milano/event/angerfist/248494"
-        },
-        {
-          "name": "GA - Third Release",
-          "price": 25,
-          "category": "ticket",
-          "availability": "sold_out",
-          "url": "https://xceed.me/en/milano/event/angerfist/248494"
-        },
-        {
           "name": "GA - Fifth Release",
           "price": 30,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         },
         {
-          "name": "BACKSTAGE - First Release",
-          "price": 30,
+          "name": "GA - Sixth Release",
+          "price": 35,
           "category": "ticket",
-          "availability": "sold_out",
+          "availability": "available",
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         },
         {
@@ -50145,7 +50124,7 @@
           "name": "BACKSTAGE - Third Release",
           "price": 40,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         },
         {
@@ -50159,14 +50138,62 @@
           "name": "GA - Fourth Release",
           "price": 28,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/angerfist/248494 · public HTML SHA-256 c0bd397b95e04cb6abae7a958ca762e043c559f6a402ac66e0b65893150b1eb4 · checked 2026-12-07T04:00:35.000Z",
+      "provenance": "https://xceed.me/en/milano/event/angerfist/248494 · public HTML SHA-256 11564d8192fb6bf420c8eba2e00b5e34006829904a4e25f418a90d6441d52ad5 · checked 2026-12-19T05:04:12.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-07T04:00:35.000Z"
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
+    },
+    {
+      "id": "255921",
+      "sourceUrl": "https://xceed.me/en/milano/event/krystal-404-1/255921",
+      "affiliateUrl": null,
+      "affiliateStatus": "unknown",
+      "officialName": "KRYSTAL 404",
+      "startISO": "2026-12-26T23:00:00+01:00",
+      "endISO": "2026-12-27T05:00:00+01:00",
+      "venue": {
+        "id": "v-gate",
+        "name": "Gate Milano",
+        "address": "Via Valtellina, 21, 20159 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Valtellina, 21",
+          "addressLocality": "Milano",
+          "addressCountry": "IT",
+          "postalCode": "20159"
+        },
+        "latitude": null,
+        "longitude": null
+      },
+      "image": {
+        "src": "/images/events/october-2026/249060-b09c1092099f.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 113248,
+        "sha256": "57537f2545d9ae61318dba1f6deb1787419401f1a6ba24f131a115441c78e11b"
+      },
+      "age": "18+",
+      "dressCode": "Smart casual",
+      "genres": [
+        "Hard Techno"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Sixth Release",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/krystal-404-1/255921"
+        }
+      ],
+      "provenance": "https://xceed.me/en/milano/event/krystal-404-1/255921 · public HTML SHA-256 91f6c5f8be2e397e41013e4e08405720575c5d2607edecafe555a0532ae13636 · checked 2026-12-19T05:04:12.000Z",
+      "halloween": false,
+      "startTimeKnown": true,
+      "commercialCheckedAt": "2026-12-19T05:04:12.000Z"
     },
     {
       "id": "alcatraz-20261226-party",

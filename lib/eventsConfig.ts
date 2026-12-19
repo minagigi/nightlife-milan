@@ -195,14 +195,14 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Kick off the weekend at Milan\'s most glamorous venue. Friday Night at Just Me regularly features international guest DJs, stunning performances, and the city\'s elite crowd. Booking a table in advance is highly recommended.',
       it: 'Dai il via al weekend nel locale più glamour di Milano. Il venerdì sera al Just Me ospita regolarmente DJ internazionali, performance mozzafiato e l\'élite della città. La prenotazione anticipata del tavolo è vivamente consigliata.'
     },
-    pricing: { aperitif: 'From €20', club: 'From €20', tables: 'From €320 to €3,200' },
+    pricing: { aperitif: 'From €15', club: 'From €20', tables: 'From €320 to €5,000' },
     dressCode: {
       en: 'Strictly Elegant. Dress to impress.',
       it: 'Strettamente Elegante. Vestiti per impressionare.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'House and Electronic'),
     image: '/images/events/october-2026/249246-friday-gallucci-04dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-731/251340/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/friday-night-732/251344/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -293,14 +293,14 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'The iconic Pineta experience arrives in Milan. Start your Friday with a sophisticated singing aperitivo, enjoying live music and great food, before the venue transforms into an elegant club for the night.',
       it: 'L\'iconica esperienza Pineta arriva a Milano. Inizia il tuo venerdì con un sofisticato aperitivo cantato, godendoti musica dal vivo e ottimo cibo, prima che il locale si trasformi in un club elegante per la notte.'
     },
-    pricing: { aperitif: 'From €15', club: 'From €15', tables: 'From €250 to €1,200' },
+    pricing: { aperitif: 'From €15', club: 'From €20', tables: 'From €300' },
     dressCode: {
       en: 'Elegant and Chic. Collared shirts for men.',
       it: 'Elegante e Chic. Camicia con colletto per gli uomini.'
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Elegant and Chic', 'Live Music and Commercial'),
     image: '/images/events/october-2026/249130-pineta-fri-dec.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-715/249135/channel/nightlifemilan-1',
+    xceedLink: 'https://nightlifemilan.com/clubs/pineta/channel/nightlifemilan-1',
     priority: 95
   },
   {
