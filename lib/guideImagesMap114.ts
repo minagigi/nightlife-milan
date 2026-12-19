@@ -131,7 +131,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-110': '/images/venues/editorial/05-milano-hinterland-monza-lombardia.webp',
   'g-111': '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
   'g-112': '/images/pillars/zone-06.webp',
-  'g-113': '/images/pillars/zone-12.webp',
+  'g-113': '/images/pillars/zone-11.webp',
   'g-114': '/images/pillars/events-hub-04.webp',
   'g-115': '/images/pillars/concierge-hero.webp',
   'g-116': '/images/pillars/zone-13.webp',
@@ -222,6 +222,12 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-201': '/images/pillars/concierge-hero.webp',
   'g-202': '/images/pillars/intent-21plus-02.webp',
   'g-203': '/images/guides-editorial/urban-milano-madison-consolle-dj.webp',
+  'g-204': '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+  'g-205': '/images/guides-editorial/philipps-plein-terrace-statue.webp',
+  'g-206': '/images/seo-events/master/capodanno-justme-gatsby-01.webp',
+  'g-207': '/images/seo-events/master/voya-rooftop-milan-20f-01.webp',
+  'g-208': '/images/seo-events/master/tocqueville-13-04.webp',
+  'g-209': '/images/seo-events/master/bobino-milano-cena-01.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -667,6 +673,42 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/philipps-plein-dinnershow.webp',
     '/images/guides-editorial/voya-rooftop-20f.webp',
     '/images/guides-editorial/fiftyfive-loft.webp',
+  ],
+  'g-204': [
+    '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-09.webp',
+    '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+  ],
+  'g-205': [
+    '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+    '/images/guides-editorial/philipps-plein-mezzanine.webp',
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  ],
+  'g-206': [
+    '/images/seo-events/master/capodanno-justme-gatsby-02.webp',
+    '/images/seo-events/master/capodanno-justme-gatsby-03.webp',
+    '/images/seo-events/master/justme-garda-01.webp',
+    '/images/seo-events/master/justme-garda-02.webp',
+  ],
+  'g-207': [
+    '/images/seo-events/master/capodanno-justme-gatsby-04.webp',
+    '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+    '/images/guides-editorial/pineta-vip.webp',
+    '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+  ],
+  'g-208': [
+    '/images/guides-editorial/repvblic-vip-lounge.webp',
+    '/images/guides-editorial/the-club-prive-console.webp',
+    '/images/guides-editorial/the-club-brera.webp',
+    '/images/guides-editorial/repvblic-club.webp',
+  ],
+  'g-209': [
+    '/images/guides-editorial/fiftyfive-loft.webp',
+    '/images/seo-events/master/mib-milano-interior-01.webp',
+    '/images/guides-editorial/bischeri-gala.webp',
+    '/images/guides-editorial/gate-neon.webp',
   ],
 };
 

@@ -33,6 +33,7 @@ import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeL
 import { getGsc20261216DisplayHeadline } from './guidesGscBatch20261216';
 import { getCommercialBoost20261217DisplayHeadline } from './guidesCommercialBoost20261217';
 import { getUrbanGuideDisplayHeadline } from './guidesUrbanMilano20261217';
+import { getPartnerAvailable20261219DisplayHeadline } from './guidesPartnerAvailable20261219';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -330,6 +331,10 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const partnerAvailable20261219 = getPartnerAvailable20261219DisplayHeadline(guideId, locale);
+  if (partnerAvailable20261219) {
+    return clampConciseHeadline(partnerAvailable20261219);
+  }
   const urban20261217 = getUrbanGuideDisplayHeadline(guideId, locale);
   if (urban20261217) {
     return clampConciseHeadline(urban20261217);
@@ -1117,6 +1122,10 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/super-club-milano-03.webp": "3e3c3534290d0e0f",
   "/images/seo-events/master/super-club-milano-04.webp": "0f0f0ece4f5774f1",
   "/images/seo-events/master/tunnel-1.webp": "2000808011557265",
+  "/images/seo-events/master/capodanno-justme-gatsby-01.webp": "0e1963e3191e1616",
+  "/images/seo-events/master/capodanno-justme-gatsby-02.webp": "84d8189bcf0e0e0f",
+  "/images/seo-events/master/capodanno-justme-gatsby-03.webp": "3a2f2c358999999e",
+  "/images/seo-events/master/capodanno-justme-gatsby-04.webp": "848c8c071726351a",
 };
 
 const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
@@ -1603,6 +1612,10 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/seo-events/master/super-club-milano-04.webp': { caption: 'Superclub Milano · VIP Booth & Late-Night Set', district: 'Via Tortona 27 · Milano' },
   '/images/seo-events/master/tunnel-1.webp': { caption: 'Tunnel Club Milano · Historic Stone Vaults & Techno', district: 'Via Giovanni Battista Sammartini 30 · Centrale' },
   '/images/seo-events/master/capodanno-justme-milano-torre-branca.webp': { caption: 'Just Me Milano · The Great Gatsby NYE Gala & Torre Branca', district: 'Viale Luigi Camoens 2 · Parco Sempione' },
+  '/images/seo-events/master/capodanno-justme-gatsby-01.webp': { caption: 'Just Me Milano · Cupola Italo Rota & Gran Cenone Gatsby', district: 'Viale Luigi Camoens 2 · Parco Sempione' },
+  '/images/seo-events/master/capodanno-justme-gatsby-02.webp': { caption: 'Just Me Milano · Tavoli VIP Privé & Bottle Service', district: 'Torre Branca · Parco Sempione' },
+  '/images/seo-events/master/capodanno-justme-gatsby-03.webp': { caption: 'Just Me Milano · Main Stage & Consolle', district: 'Viale Luigi Camoens 2 · Milano' },
+  '/images/seo-events/master/capodanno-justme-gatsby-04.webp': { caption: 'Just Me Milano · Gala Dinner Show & Brindisi Gala', district: 'Parco Sempione · Torre Branca' },
   '/images/pillars/intent-international-02.webp': { caption: 'International Guests & VIP Nightlife Milan', district: 'Sempione · CityLife · Porta Nuova' },
   '/images/pillars/intent-21plus-02.webp': { caption: "Serate & Capodanno 30enni · Just Me & Philipp's", district: 'Parco Sempione · Via Daniele Manin 21' },
   '/images/pillars/concierge-hero.webp': { caption: 'Conciergerie Privata Super Partes · Nightlife Milan', district: 'Consulenza Imparziale Orientata al Cliente' },
@@ -1770,11 +1783,11 @@ export function describeSrc(src: string, fallbackTitle: string, locale: LocaleCo
 }
 
 const ROOFTOP_IDS = new Set([
-  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172', 'g-187', 'g-188', 'g-189', 'g-162', 'g-198',
+  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172', 'g-187', 'g-188', 'g-189', 'g-162', 'g-198', 'g-204',
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189', 'g-190', 'g-191', 'g-192', 'g-194', 'g-195', 'g-196', 'g-197', 'g-200', 'g-201', 'g-202',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189', 'g-190', 'g-191', 'g-192', 'g-194', 'g-195', 'g-196', 'g-197', 'g-200', 'g-201', 'g-202', 'g-205', 'g-206', 'g-207', 'g-209',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148', 'g-193',
@@ -2878,6 +2891,102 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/ceresio-pool-dusk.webp',
       '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
       '/images/seo-events/master/mib-milano-interior-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-204': {
+    candidates: [
+      '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-09.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-205': {
+    candidates: [
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/guides-editorial/philipps-plein-mezzanine.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+      '/images/venues/philipps-milano/philipps-milano-01.webp',
+      '/images/venues/philipps-milano/philipps-milano-02.webp',
+      '/images/venues/philipps-milano/philipps-milano-03.webp',
+      '/images/venues/philipps-milano/philipps-milano-04.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-206': {
+    candidates: [
+      '/images/seo-events/master/capodanno-justme-gatsby-02.webp',
+      '/images/seo-events/master/capodanno-justme-gatsby-03.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
+      '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/capodanno-justme-gatsby-04.webp',
+      '/images/seo-events/master/justme-garda-03.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/seo-events/master/capodanno-justme-milano-torre-branca.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-207': {
+    candidates: [
+      '/images/seo-events/master/capodanno-justme-gatsby-04.webp',
+      '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/seo-events/master/tocqueville-13-04.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-208': {
+    candidates: [
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+      '/images/guides-editorial/the-club-prive-console.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/philipps-plein-monogram-bar.webp',
+      '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+      '/images/guides-editorial/the-club-vip-bottles.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-209': {
+    candidates: [
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/seo-events/master/bobino-milano-live-01.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/seo-events/master/bischeri-milano-02.webp',
+      '/images/seo-events/master/magazzini-generali-interior-01.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
     ],
     allowFaqPlate: true,
   },

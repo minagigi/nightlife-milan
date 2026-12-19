@@ -867,6 +867,54 @@ const GUIDE_META: Record<
     badgeEn: 'Aria 150m · Voya 20F · Just Me 7/7 · 01:30 Hold',
     badgeIt: 'Aria 150m · Voya 20F · Just Me 7/7 · Hold 01:30',
   },
+  'g-204': {
+    categoryEn: 'Voya Rooftop Milan NYE 2027 · 20th Floor Sky-Lounge',
+    categoryIt: 'Capodanno Voya Rooftop Milano 2027 · Sky-Lounge 20° Piano',
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: '20th Floor (85 m) · 6-Course Gala 300 EUR · Confirmed',
+    badgeIt: '20° Piano (85 m) · Cenone 6 Portate 300 EUR · Confermato',
+  },
+  'g-205': {
+    categoryEn: "Philipp Plein Milan NYE 2027 · The Plein Hotel & Philipp's",
+    categoryIt: "Capodanno Philipp Plein Milano 2027 · The Plein Hotel & Philipp's",
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: 'Via Manin 21 · Dinner 350 EUR · Club 70-100 EUR · VIP 1k-10k',
+    badgeIt: 'Via Manin 21 · Cenone 350 EUR · Club 70-100 EUR · VIP 1k-10k',
+  },
+  'g-206': {
+    categoryEn: 'Just Me NYE 2027 · Milan Torre Branca, Lake Garda & 13 Jan',
+    categoryIt: 'Just Me Capodanno 2027 · Milano Torre Branca, Garda & 13 Gen',
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: 'Torre Branca · Garda Lonato · Orthodox 13/01 · VIP Privé',
+    badgeIt: 'Torre Branca · Garda Lonato · Ortodosso 13/01 · Tavoli VIP',
+  },
+  'g-207': {
+    categoryEn: 'Available Partner NYE 2027 Milan · Confirmed Seats & Tables',
+    categoryIt: 'Capodanni Partner Disponibili Milano 2027 · Posti Confermati',
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: 'Just Me · Voya 20F · Philipp Plein · Pineta · Tocqueville 13',
+    badgeIt: 'Just Me · Voya 20F · Philipp Plein · Pineta · Tocqueville 13',
+  },
+  'g-208': {
+    categoryEn: 'Corso Como & Porta Nuova NYE 2027 · Tocqueville 13 & REPVBLIC',
+    categoryIt: 'Capodanno Corso Como & Porta Nuova 2027 · Tocqueville 13 & REPVBLIC',
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: 'Tocqueville 13 DomPerignon · Philipp Plein · REPVBLIC · The Club',
+    badgeIt: 'Tocqueville 13 DomPerignon · Philipp Plein · REPVBLIC · The Club',
+  },
+  'g-209': {
+    categoryEn: 'Sempione & Navigli NYE 2027 · 55 Milano, Bobino & MIB',
+    categoryIt: 'Capodanno Sempione & Navigli 2027 · 55 Milano, Bobino & MIB',
+    readTimeEn: '12 min read',
+    readTimeIt: '12 min di lettura',
+    badgeEn: '55 Milano · Bobino Legends · MIB · I Bischeri · Magazzini',
+    badgeIt: '55 Milano · Bobino Legends · MIB · I Bischeri · Magazzini',
+  },
 };
 
 export default async function GuidesPage({
@@ -884,6 +932,12 @@ export default async function GuidesPage({
   const guideUi = getGuideUiLabels35(loc);
 
   const orderedIds = [
+    'g-207',
+    'g-204',
+    'g-205',
+    'g-206',
+    'g-208',
+    'g-209',
     'g-203',
     'g-200',
     'g-201',

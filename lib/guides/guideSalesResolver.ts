@@ -124,12 +124,12 @@ const PERSONA_GUIDE_SP_OVERRIDES: Readonly<Record<string, readonly SinglePassVen
   'g-181': ['justme', 'philipps-milano', 'voya', '55-milano', 'bobino'],
   'g-202': ['justme', 'philipps-milano', 'voya', '55-milano'],
   // Existing cluster overrides
-  'g-171': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya', 'gate', 'bischeri'],
+  'g-171': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya'],
   'g-172': ['voya', 'justme', 'philipps-milano', '55-milano', 'justme-garda'],
   'g-173': ['autodromo-monza', 'noir-lissone', 'stopesce-agrate', 'justme', '55-milano'],
   'g-174': ['justme', 'philipps-milano', 'voya', '55-milano', 'bobino', 'bischeri'],
   'g-175': ['justme-garda', 'coco-beach', 'voya', '55-milano'],
-  'g-176': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya', 'gate', 'bischeri'],
+  'g-176': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya'],
   'g-177': ['55-milano', 'pineta', 'justme', 'repvblic', 'bobino', 'voya'],
   'g-178': ['justme-garda', 'coco-beach', 'voya'],
   'g-179': ['orsa-maggiore', 'voya', 'justme-garda', '55-milano'],
@@ -146,6 +146,23 @@ const PERSONA_GUIDE_SP_OVERRIDES: Readonly<Record<string, readonly SinglePassVen
   'g-117': ['voya', 'justme-garda', '55-milano'],
   'g-120': ['voya', 'justme-garda', '55-milano'],
   'g-122': ['voya', 'justme-garda', '55-milano'],
+  // 2026-12-19 Available Partner Capodanno 2027 Boost (Voya, Philipp Plein, Just Me 3x, Tocqueville 13, 55/Bobino/MIB)
+  'g-204': ['voya', 'justme', 'philipps-milano', 'voya-christmas'],
+  'g-205': ['philipps-milano'],
+  'g-206': ['justme', 'justme-garda', 'justme-orthodox', 'philipps-milano', 'voya'],
+  'g-207': ['justme', 'voya', 'philipps-milano', 'pineta', '55-milano', 'tocqueville-13'],
+  'g-208': ['tocqueville-13', 'philipps-milano', 'repvblic', 'the-club', 'carlsberg-ol'],
+  'g-209': ['55-milano', 'bobino', 'mib-milano', 'bischeri', 'magazzini-generali', 'gate'],
+  // Partner checkout reinforcement on existing club & Corso Como / Sempione / Navigli guides (<= 6 IDs)
+  'g-19': ['55-milano', 'justme', 'pineta'],
+  'g-20': ['repvblic', 'philipps-milano', 'tocqueville-13'],
+  'g-21': ['tocqueville-13', 'philipps-milano', 'the-club', 'repvblic'],
+  'g-28': ['the-club', 'tocqueville-13', 'philipps-milano'],
+  'g-31': ['mib-milano', 'justme', 'voya'],
+  'g-35': ['magazzini-generali', 'bobino', 'gate'],
+  'g-38': ['bobino', 'bischeri', '55-milano'],
+  'g-166': ['justme', 'voya', 'philipps-milano', 'pineta', 'tocqueville-13', '55-milano'],
+  'g-168': ['tocqueville-13', 'philipps-milano', 'the-club', 'carlsberg-ol'],
 };
 
 const TOP_PARTNER_FALLBACK_SP_IDS: readonly SinglePassVenueId[] = [

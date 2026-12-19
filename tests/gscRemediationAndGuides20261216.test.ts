@@ -44,8 +44,8 @@ function stripHtml(html: string): string {
 }
 
 test('Catalog reaches 193 guides and g-190..g-193 + g-117 satisfy 35-locale parity, >=2000 words, 6 H2, >=18 H3, 6 FAQs, 4:5 Hero cards, and zero forbidden/bonifico tokens', () => {
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 203);
-  assert.equal(mockGuides.length, 203);
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 209);
+  assert.equal(mockGuides.length, 209);
 
   const byId = new Map(mockGuides.map((g) => [g.id, g]));
   for (const id of BATCH_5_GUIDE_IDS) {

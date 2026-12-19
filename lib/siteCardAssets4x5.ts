@@ -656,6 +656,9 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
   'g-196': 'v-justme',
   'g-197': 'v-pineta',
   'g-157': 'v-justme',
+  'g-204': 'v-voya',
+  'g-205': 'v-philipps',
+  'g-206': 'v-justme',
 };
 
 const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
@@ -677,6 +680,12 @@ const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
   'g-201': '/images/pillars/concierge-hero.webp',
   'g-202': '/images/pillars/intent-21plus-02.webp',
   'g-203': '/images/guides-editorial/urban-milano-madison-consolle-dj.webp',
+  'g-204': '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+  'g-205': '/images/guides-editorial/philipps-plein-terrace-statue.webp',
+  'g-206': '/images/seo-events/master/capodanno-justme-gatsby-01.webp',
+  'g-207': '/images/seo-events/master/voya-rooftop-milan-20f-01.webp',
+  'g-208': '/images/seo-events/master/tocqueville-13-04.webp',
+  'g-209': '/images/seo-events/master/bobino-milano-cena-01.webp',
 };
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [

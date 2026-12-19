@@ -123,6 +123,7 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-195': 'philipps-milano',
   'g-196': 'just-me-milan',
   'g-197': 'pineta-milan',
+  'g-205': 'philipps-milano',
 };
 
 const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
@@ -177,6 +178,12 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-200',
   'g-201',
   'g-202',
+  'g-204',
+  'g-205',
+  'g-206',
+  'g-207',
+  'g-208',
+  'g-209',
 ]);
 
 const SUMMER_ARIA_DEDICATED_GUIDE_IDS: ReadonlySet<string> = new Set(['g-17', 'g-185']);

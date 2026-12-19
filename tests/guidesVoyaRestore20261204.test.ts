@@ -50,7 +50,7 @@ const guideText = (id: string, loc: (typeof enabledLocaleCodes)[number]): string
 };
 
 test('All 203 guides are public, g-32 included, with zero Terrazza traces in 35 locales', () => {
-  assert.equal(mockGuides.length, 203);
+  assert.equal(mockGuides.length, 209);
   for (const loc of enabledLocaleCodes) {
     for (const g of mockGuides) {
       assert.doesNotMatch(guideText(g.id, loc), MENTION_RE, `${g.id} (${loc})`);

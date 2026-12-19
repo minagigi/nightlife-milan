@@ -37,6 +37,7 @@ import { applyVoyaCapodannoDietaryGuides20261213 } from '@/lib/guidesVoyaCapodan
 import { applyGscGuidesBatch20261216 } from '@/lib/guidesGscBatch20261216';
 import { applyCommercialBoostGuides20261217 } from '@/lib/guidesCommercialBoost20261217';
 import { applyUrbanGuide20261217 } from '@/lib/guidesUrbanMilano20261217';
+import { applyPartnerAvailableGuides20261219 } from '@/lib/guidesPartnerAvailable20261219';
 import { astonMadisonLocalizedField, ASTON_MADISON_IMAGES } from '@/lib/astonMadison/content';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
@@ -2982,6 +2983,7 @@ applyPrivateConciergeLuisGuide20261213(mockGuides);
 applyGscGuidesBatch20261216(mockGuides);
 applyCommercialBoostGuides20261217(mockGuides);
 applyUrbanGuide20261217(mockGuides);
+applyPartnerAvailableGuides20261219(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {
