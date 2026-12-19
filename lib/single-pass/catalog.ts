@@ -1,3 +1,4 @@
+import { isSoldOutSinglePassVenue } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getCapodannoOfficialPosterSrc } from '@/lib/seoEventImages';
 import { OCTOBER_EVENTS_INVENTORY } from '@/lib/octoberEvents';
 import {
@@ -1946,7 +1947,7 @@ const MILAN_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
 
 export const STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = MILAN_STOREFRONT_ORDER
   .map((id) => SINGLE_PASS_VENUES.find((v) => v.id === id))
-  .filter((v): v is SinglePassVenueSpec => Boolean(v));
+  .filter((v): v is SinglePassVenueSpec => Boolean(v) && !isSoldOutSinglePassVenue(v!.id));
 
 const ALPINE_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
   'the-box-courmayeur',
@@ -1961,7 +1962,7 @@ const ALPINE_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
 
 export const ALPINE_STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = ALPINE_STOREFRONT_ORDER
   .map((id) => VENUE_BY_ID[id])
-  .filter((v): v is SinglePassVenueSpec => Boolean(v));
+  .filter((v): v is SinglePassVenueSpec => Boolean(v) && !isSoldOutSinglePassVenue(v!.id));
 
 const SPECIAL_HOLIDAY_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
   'voya-christmas',
@@ -1971,7 +1972,7 @@ const SPECIAL_HOLIDAY_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
 export const SPECIAL_HOLIDAY_STOREFRONT_VENUES: readonly SinglePassVenueSpec[] =
   SPECIAL_HOLIDAY_STOREFRONT_ORDER
     .map((id) => VENUE_BY_ID[id])
-    .filter((v): v is SinglePassVenueSpec => Boolean(v));
+    .filter((v): v is SinglePassVenueSpec => Boolean(v) && !isSoldOutSinglePassVenue(v!.id));
 
 export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
   // WORLD WINTER WEEK APRICA (30/12/2026 - 03/01/2027 · 5 GIORNI / 4 NOTTI · FEE 15%)
