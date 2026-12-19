@@ -31,6 +31,9 @@
  *
  * Tempio del Futuro Perduto (Via Luigi Nono 9) sold out dal 17 dicembre 2026. Luigi: «dai sold out il tempio».
  * Il venue Single Pass contiene solo il 31/12, quindi si spegne tutto. Alternativa: Amnesia, techno internazionale.
+ *
+ * Crociere di Capodanno sui Laghi di Como, Garda e Maggiore sold out dal 19 dicembre 2026. Luigi: «mettere sold out
+ * le crociere», «mettere sold out ovunque». Nessun venue Single Pass. Alternativa: Orsa Maggiore a Lecco, sul lago.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -48,6 +51,7 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-bormio-residence-le-orchidee',
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
   'capodanno-tempio-del-futuro-perduto',
+  'capodanno-crociera-lago-di-como-garda-maggiore',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -80,6 +84,7 @@ const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, strin
   'capodanno-bormio-residence-le-orchidee': 'capodanno-world-winter-week-aprica',
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
   'capodanno-tempio-del-futuro-perduto': 'capodanno-amnesia-milano',
+  'capodanno-crociera-lago-di-como-garda-maggiore': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
 };
 
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {
