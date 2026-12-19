@@ -34,6 +34,10 @@
  *
  * Crociere di Capodanno sui Laghi di Como, Garda e Maggiore sold out dal 19 dicembre 2026. Luigi: «mettere sold out
  * le crociere», «mettere sold out ovunque». Nessun venue Single Pass. Alternativa: Orsa Maggiore a Lecco, sul lago.
+ *
+ * Rotonda della Besana · Besana Bistrot (Via Enrico Besana 12) sold out dal 19 dicembre 2026. Luigi: «metti sold out
+ * rotonda della besana», «sold out su bot e tutto che propone altro». Venue Single Pass `rotonda-besana` spento. Alternativa: Voya
+ * Rooftop (alternativa predefinita), cenone elegante con tutta Milano e il Duomo dall'alto.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -52,6 +56,7 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
   'capodanno-tempio-del-futuro-perduto',
   'capodanno-crociera-lago-di-como-garda-maggiore',
+  'capodanno-rotonda-della-besana-milano',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -65,6 +70,7 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'tom-milano',
   'bormio-orchidee',
   'tempio-futuro-perduto',
+  'rotonda-besana',
 ]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */

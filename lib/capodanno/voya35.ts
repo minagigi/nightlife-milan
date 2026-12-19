@@ -37,6 +37,48 @@ interface VoyaBasePack {
   bannerCta: string;
 }
 
+/**
+ * Vista dal 20° piano: tutta Milano dall'alto, Duomo compreso.
+ * Luigi, 19 dic 2026: «modifica la pagina del voya, dicendo che si vede tutta milano dall'alto compreso il duomo».
+ */
+const VOYA_SKYLINE_VIEW_35: Record<LocaleCode, string> = {
+  it: 'Dal 20° piano si vede tutta Milano dall’alto, Duomo compreso.',
+  en: 'From the 20th floor you see all of Milan from above, the Duomo included.',
+  es: 'Desde la planta 20 se ve todo Milán desde lo alto, incluido el Duomo.',
+  fr: 'Depuis le 20e étage, on voit tout Milan d’en haut, Duomo compris.',
+  de: 'Vom 20. Stock aus sieht man ganz Mailand von oben, samt Dom.',
+  pt: 'Do 20º andar vê-se toda Milão do alto, incluindo o Duomo.',
+  nl: 'Vanaf de 20e verdieping zie je heel Milaan van bovenaf, de Dom inbegrepen.',
+  ru: 'С 20-го этажа виден весь Милан с высоты, включая Дуомо.',
+  tr: '20. kattan tüm Milano’yu yukarıdan görürsünüz, Duomo da dahil.',
+  zh: '从20层俯瞰整个米兰，连米兰大教堂也尽收眼底。',
+  ar: 'من الطابق العشرين ترى ميلانو كلها من الأعلى، بما فيها كاتدرائية الدومو.',
+  bg: 'От 20-ия етаж се вижда цял Милано отвисоко, включително Дуомо.',
+  hr: 'S 20. kata vidi se cijeli Milano odozgo, uključujući Duomo.',
+  cs: 'Z 20. patra je vidět celý Milán shora, včetně Dómu.',
+  da: 'Fra 20. etage ser du hele Milano oppefra, inklusive Duomo.',
+  et: '20. korruselt näed kogu Milanot ülevalt, ka Duomo’t.',
+  fi: '20. kerroksesta näet koko Milanon ylhäältä, myös Duomon.',
+  el: 'Από τον 20ό όροφο βλέπετε όλο το Μιλάνο από ψηλά, μαζί και τον Ντουόμο.',
+  hu: 'A 20. emeletről egész Milánót látod felülről, a Dómmal együtt.',
+  ga: 'Ón 20ú hurlár feiceann tú Milano ar fad ó thuas, an Duomo san áireamh.',
+  lv: 'No 20. stāva redzama visa Milāna no augšas, arī Duomo.',
+  lt: 'Iš 20 aukšto matyti visas Milanas iš viršaus, įskaitant Duomo katedrą.',
+  mt: 'Mill-20 sular tara Milan kollha minn fuq, inkluż id-Duomo.',
+  pl: 'Z 20. piętra widać cały Mediolan z góry, łącznie z Duomo.',
+  ro: 'De la etajul 20 vezi tot Milanul de sus, inclusiv Domul.',
+  sk: 'Z 20. poschodia vidno celé Miláno zhora, vrátane Dómu.',
+  sl: 'Z 20. nadstropja se vidi ves Milano od zgoraj, tudi stolnica Duomo.',
+  sv: 'Från våning 20 ser du hela Milano uppifrån, Duomo inräknad.',
+  no: 'Fra 20. etasje ser du hele Milano ovenfra, Duomo inkludert.',
+  is: 'Af 20. hæð sérðu alla Mílanó að ofan, dómkirkjuna Duomo meðtalda.',
+  uk: 'З 20-го поверху видно весь Мілан згори, разом із Дуомо.',
+  sq: 'Nga kati i 20-të shihet i gjithë Milano nga lart, përfshirë Duomon.',
+  sr: 'Sa 20. sprata vidi se ceo Milano odozgo, uključujući Duomo.',
+  bs: 'Sa 20. sprata vidi se cijeli Milano odozgo, uključujući Duomo.',
+  mk: 'Од 20-тиот кат се гледа цел Милано одозгора, вклучително и Дуомо.',
+};
+
 function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedEventContent {
   const menu: CapodannoMenuCard = {
     id: 'voya-nye-300',
@@ -67,7 +109,7 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
   return {
     title: p.title,
     subtitle: p.subtitle,
-    description: p.description,
+    description: `${p.description} ${VOYA_SKYLINE_VIEW_35[loc] || VOYA_SKYLINE_VIEW_35.en}`,
     musicAndFormat: p.musicAndFormat,
     dressCode: p.dressCode,
     priceSummary: `${p.priceSummary} · ${kids.label}: ${kids.price}`,
@@ -83,7 +125,7 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
         details: `${kids.details} ${kids.disclaimer}`,
       },
     ],
-    highlights: [...p.highlights, VOYA_DIETARY_NOTE_35[loc] || VOYA_DIETARY_NOTE_35.en, `${kids.label}: ${kids.price}`],
+    highlights: [p.highlights[0], VOYA_SKYLINE_VIEW_35[loc] || VOYA_SKYLINE_VIEW_35.en, ...p.highlights.slice(1), VOYA_DIETARY_NOTE_35[loc] || VOYA_DIETARY_NOTE_35.en, `${kids.label}: ${kids.price}`],
     sourceBasis: p.sourceBasis,
     menusHeading: p.menusHeading,
     menus: [menu, kidsMenu],
@@ -94,7 +136,7 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
 const VOYA_BASE_35: Record<LocaleCode, VoyaBasePack> = {
   it: {
     title: 'Capodanno 2027 Voya Rooftop Milano (20° Piano, 85m): Cenone & DJ Set 300€',
-    subtitle: `Voya Rooftop · 20° Piano (85m) · ${VOYA_ADDR} · Vista Fuochi a 360°`,
+    subtitle: `Voya Rooftop · 20° Piano (85m) · ${VOYA_ADDR} · Tutta Milano dall’alto, Duomo compreso`,
     description:
       'Festeggia il Capodanno 2027 al 20° piano (85 metri di altezza) del Voya Rooftop Milano in Viale Achille Papa 30: Restaurant & DJ Set con vista panoramica a 360 gradi sui fuochi d’artificio di tutta Milano, menu degustazione ufficiale 6 portate + Cotechino con lenticchie dopo la mezzanotte alla tariffa unica confermata di 300€ a persona.',
     musicAndFormat: 'Restaurant & DJ Set · Vista panoramica 360° su Milano e fuochi d’artificio (20:00 – 05:00)',
@@ -130,7 +172,7 @@ const VOYA_BASE_35: Record<LocaleCode, VoyaBasePack> = {
   },
   en: {
     title: 'New Year’s Eve 2027 Voya Rooftop Milan (20th Floor, 85m): Gala Dinner & DJ Set €300',
-    subtitle: `Voya Rooftop · 20th Floor (85m) · ${VOYA_ADDR} · 360° Skyline & Fireworks`,
+    subtitle: `Voya Rooftop · 20th Floor (85m) · ${VOYA_ADDR} · All of Milan from above, Duomo included`,
     description:
       'Celebrate New Year’s Eve 2027 at Voya Rooftop Milan on the 20th Floor (85m above the city) at Viale Achille Papa 30: Restaurant & DJ Set with 360-degree fireworks views across Milan, and the official 6-course NYE menu plus midnight Cotechino & Lentils at the single confirmed rate of €300 per person.',
     musicAndFormat: 'Restaurant & DJ Set · 360° panoramic Milan skyline & midnight fireworks view (20:00 – 05:00)',
