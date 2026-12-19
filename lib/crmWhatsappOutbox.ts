@@ -40,7 +40,11 @@ export const NUMERI_MAI = new Set(['38640776644']);
 
 export type WhatsappOutboxItem = {
   id: string;
-  kind: 'customer_message' | 'ops_alert' | 'abandoned_recovery';
+  /**
+   * 'call_followup' (19 dic 2026): trascrizione di una chiamata con Luis (sito o WhatsApp). Non parte al cliente così
+   * com'è: crm_sync.py la passa al risponditore, che manda il riepilogo e poi i solleciti.
+   */
+  kind: 'customer_message' | 'ops_alert' | 'abandoned_recovery' | 'call_followup';
   toDigits: string;
   /** 'secondo' = Concierge Nightlife +39 351 912 7047, 'personale' = numero del titolare. */
   device: 'secondo' | 'personale';
