@@ -47,6 +47,19 @@ export type MerchantFeedItem = {
 const BRAND = 'Nightlife Milan';
 const GOOGLE_PRODUCT_CATEGORY = 'Arts & Entertainment > Event Tickets';
 
+/** Lingue del feed: italiano per l'Italia, inglese per gli altri paesi europei (19 dic 2026). */
+export type MerchantFeedLang = 'it' | 'en';
+
+const CATEGORY_LABEL_EN: Record<SinglePassPackageCategory, string> = {
+  'all-night-combo': 'Full night package',
+  'vip-table-share': 'VIP table seat',
+  'gala-dinner': 'Gala dinner',
+  'royal-buffet': 'Buffet dinner',
+  'club-entry': 'Entry',
+  'vip-table-full': 'VIP table',
+  'holiday-special': 'Holiday special',
+};
+
 const CATEGORY_LABEL_IT: Record<SinglePassPackageCategory, string> = {
   'all-night-combo': 'Pacchetto serata completa',
   'vip-table-share': 'Posto a tavolo VIP',
@@ -89,23 +102,41 @@ function eventEndMs(ev: CapodannoEventItem): number {
   return Number.isFinite(start) ? start + 12 * 3600 * 1000 : Number.NaN;
 }
 
-function buildTitle(sku: SinglePassSku, ev: CapodannoEventItem): string {
+function buildTitle(sku: SinglePassSku, ev: CapodannoEventItem, lang: MerchantFeedLang): string {
   // Prima cosa si compra e dove: «Capodanno 2027 · <locale> – <pacchetto>».
   // Se il pacchetto porta già il nome del locale non lo si ripete.
   const venue = cleanText(ev.venueName);
-  const skuTitle = cleanText(sku.titleIt);
+  const skuTitle = cleanText(lang === 'en' ? sku.titleEn || sku.titleIt : sku.titleIt);
+  const nye = lang === 'en' ? "New Year's Eve 2027" : 'Capodanno 2027';
   const venueKey = venue.toLowerCase().split(/[(·,–-]/)[0].trim().split(/\s+/).slice(0, 2).join(' ');
   const hasVenue = venueKey.length > 2 && skuTitle.toLowerCase().includes(venueKey);
-  return clip(hasVenue ? `Capodanno 2027 – ${skuTitle}` : `Capodanno 2027 ${venue} – ${skuTitle}`, 150);
+  return clip(hasVenue ? `${nye} – ${skuTitle}` : `${nye} ${venue} – ${skuTitle}`, 150);
 }
 
-function buildDescription(sku: SinglePassSku, ev: CapodannoEventItem, feeRate: number): string {
+function buildDescription(
+  sku: SinglePassSku,
+  ev: CapodannoEventItem,
+  feeRate: number,
+  lang: MerchantFeedLang,
+): string {
+  const fee = Math.round(feeRate * 100);
+  if (lang === 'en') {
+    const en = [
+      cleanText(sku.descriptionEn || sku.descriptionIt),
+      `${cleanText(ev.titleEn || ev.titleIt)} – ${cleanText(ev.venueName)}, ${cleanText(ev.address)}. Hours: ${cleanText(ev.hours)}.`,
+      sku.arrivalTime ? `Arrival: ${cleanText(sku.arrivalTime)}.` : '',
+      sku.guestsPerUnit > 1 ? `Price covers ${sku.guestsPerUnit} guests.` : 'Price per person.',
+      `Price includes the Nightlife Milan service fee (${fee}%).`,
+      cleanText(ev.descriptionEn || ev.descriptionIt),
+    ].filter(Boolean);
+    return clip(en.join(' '), 5000);
+  }
   const parts = [
     cleanText(sku.descriptionIt),
     `${cleanText(ev.titleIt)} – ${cleanText(ev.venueName)}, ${cleanText(ev.address)}. Orario: ${cleanText(ev.hours)}.`,
     sku.arrivalTime ? `Arrivo: ${cleanText(sku.arrivalTime)}.` : '',
     sku.guestsPerUnit > 1 ? `Il prezzo vale per ${sku.guestsPerUnit} persone.` : 'Il prezzo è a persona.',
-    `Prezzo comprensivo della fee di servizio Nightlife Milan (${Math.round(feeRate * 100)}%).`,
+    `Prezzo comprensivo della fee di servizio Nightlife Milan (${fee}%).`,
     cleanText(ev.descriptionIt),
   ].filter(Boolean);
   return clip(parts.join(' '), 5000);
@@ -115,7 +146,7 @@ function buildDescription(sku: SinglePassSku, ev: CapodannoEventItem, feeRate: n
  * Prodotti in vendita online in questo momento. Una riga per pacchetto (SKU):
  * uno SKU che compare in più schede evento esce una volta sola, con la prima scheda.
  */
-export function buildMerchantFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
+export function buildMerchantFeedItems(nowMs = Date.now(), lang: MerchantFeedLang = 'it'): MerchantFeedItem[] {
   const baseUrl = getMerchantFeedBaseUrl();
   const seen = new Set<string>();
   const items: MerchantFeedItem[] = [];
@@ -131,7 +162,7 @@ export function buildMerchantFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
     if (DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(venueId)) continue;
 
     const soldOut = isSoldOutPricesVisibleNye(ev.slug) || isSoldOutSinglePassVenue(venueId);
-    const link = `${baseUrl}${capodannoEventPath(ev.slug, 'it')}`;
+    const link = `${baseUrl}${capodannoEventPath(ev.slug, lang)}`;
     const imageLink = absoluteUrl(baseUrl, ev.image || VENUE_BY_ID[venueId]?.posterSrc || '');
     if (!imageLink) continue;
 
@@ -151,14 +182,17 @@ export function buildMerchantFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
       seen.add(sku.id);
       items.push({
         id: clip(sku.id, 50),
-        title: buildTitle(sku, ev),
-        description: buildDescription(sku, ev, feeRate),
+        title: buildTitle(sku, ev, lang),
+        description: buildDescription(sku, ev, feeRate, lang),
         link,
         imageLink,
         availability: soldOut ? 'out_of_stock' : 'in_stock',
         priceCents: unitTotalCents,
         expirationDate: Number.isFinite(expiryMs) ? new Date(expiryMs).toISOString() : null,
-        productType: `Capodanno 2027 > ${cleanText(ev.city || 'Milano')} > ${CATEGORY_LABEL_IT[sku.category] || 'Pacchetto'}`,
+        productType:
+          lang === 'en'
+            ? `New Year's Eve 2027 > ${cleanText(ev.city || 'Milan')} > ${CATEGORY_LABEL_EN[sku.category] || 'Package'}`
+            : `Capodanno 2027 > ${cleanText(ev.city || 'Milano')} > ${CATEGORY_LABEL_IT[sku.category] || 'Pacchetto'}`,
         venueId,
         category: sku.category,
         eventSlug: ev.slug,
@@ -184,7 +218,11 @@ function formatPrice(cents: number): string {
   return `${(cents / 100).toFixed(2)} EUR`;
 }
 
-export function renderMerchantFeedXml(items: readonly MerchantFeedItem[], nowMs = Date.now()): string {
+export function renderMerchantFeedXml(
+  items: readonly MerchantFeedItem[],
+  nowMs = Date.now(),
+  lang: MerchantFeedLang = 'it',
+): string {
   const baseUrl = getMerchantFeedBaseUrl();
   const rows = items.map((item) => {
     const fields: Array<[string, string]> = [
@@ -208,8 +246,7 @@ export function renderMerchantFeedXml(items: readonly MerchantFeedItem[], nowMs 
     const body = fields.map(([tag, value]) => `      <${tag}>${xmlEscape(value)}</${tag}>`).join('\n');
     const shipping = [
       '      <g:shipping>',
-      '        <g:country>IT</g:country>',
-      '        <g:service>Invio digitale</g:service>',
+      '        <g:service>Digital delivery</g:service>',
       '        <g:price>0.00 EUR</g:price>',
       '      </g:shipping>',
     ].join('\n');
@@ -220,7 +257,7 @@ export function renderMerchantFeedXml(items: readonly MerchantFeedItem[], nowMs 
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">',
     '  <channel>',
-    `    <title>${xmlEscape(`${BRAND} – Capodanno 2027`)}</title>`,
+    `    <title>${xmlEscape(`${BRAND} – ${lang === 'en' ? "New Year's Eve 2027" : 'Capodanno 2027'}`)}</title>`,
     `    <link>${xmlEscape(baseUrl)}</link>`,
     `    <description>${xmlEscape(`Feed prodotti ${BRAND} per Google Merchant Center, generato il ${new Date(nowMs).toISOString()}`)}</description>`,
     ...rows,
