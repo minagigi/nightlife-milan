@@ -539,7 +539,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Tous les quartiers de Milan",
-        "formulaNote": "Quote individuelle, table sociale ou Privé partagé, mini-groupe WhatsApp vérifié dès le 20/12/2026, dans dix langues au choix",
+        "formulaNote": "Quote individuelle, table sociale ou Privé partagé, mini-groupe WhatsApp vérifié dès le 26/12/2026, dans dix langues au choix",
         "priceSummary": "À partir de 48 EUR en ligne par personne",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -673,7 +673,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       "Les plus de 40 ans consultent aussi notre guide dédié aux célibataires matures pour comparer les salles avant de réserver leur quote."
     ],
     "h2_s4": "Étape 3 : le mini-groupe WhatsApp du 26 décembre au toast",
-    "h3_s4_1": "Ouverture des mini-groupes le 20/12/2026",
+    "h3_s4_1": "Ouverture des mini-groupes le 26/12/2026",
     "s4_p1": "Le 26 décembre 2026 est la date officielle d'ouverture des mini-groupes. Ce jour-là, chaque participant dont la quote est payée reçoit une invitation à rejoindre un groupe WhatsApp vérifié, réunissant uniquement les personnes de sa table et de sa tranche d'âge. Un modérateur Nightlife Milan accueille tout le monde, rappelle les règles de courtoisie et partage les informations pratiques de la salle. L'objectif est simple : que le 31 décembre ne soit pas la première fois que vous voyez ces visages. Dix jours de messages légers suffisent à transformer des inconnus en convives qui se reconnaissent.",
     "h3_s4_2": "Briser la glace et arriver ensemble",
     "s4_p2": "Dans le groupe, commencez par une présentation courte : prénom, langue, ce que vous attendez de la soirée. Le modérateur propose ensuite un point de rencontre simple, par exemple un café proche de la salle une heure avant l'ouverture, pour que le groupe arrive ensemble à l'entrée et passe le contrôle sans attendre seul. Vous pouvez aussi convenir d'un plan de sortie, d'un taxi partagé ou d'un dernier verre après minuit. Rien n'est obligatoire : on peut rester discret, lire sans écrire, ou participer pleinement. Le groupe se ferme quelques jours après le Nouvel An, et chacun garde ce qu'il souhaite.",
@@ -885,7 +885,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Todos os bairros de Milão",
-        "formulaNote": "Cota individual, mesa social ou Privé compartilhado, mini-grupo de WhatsApp verificado desde 20/12/2026, idioma à escolha entre dez",
+        "formulaNote": "Cota individual, mesa social ou Privé compartilhado, mini-grupo de WhatsApp verificado desde 26/12/2026, idioma à escolha entre dez",
         "priceSummary": "A partir de 48 EUR online por pessoa",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1019,7 +1019,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       "Quem tem mais de 40 anos consulta também o nosso guia dedicado aos solteiros maduros para comparar as casas antes de reservar a cota."
     ],
     "h2_s4": "Passo 3: o mini-grupo de WhatsApp de 26 de dezembro ao brinde",
-    "h3_s4_1": "Abertura dos mini-grupos em 20/12/2026",
+    "h3_s4_1": "Abertura dos mini-grupos em 26/12/2026",
     "s4_p1": "O dia 26 de dezembro de 2026 é a data oficial de abertura dos mini-grupos. Nesse dia, cada participante com a cota paga recebe um convite para entrar num grupo de WhatsApp verificado, reunindo apenas as pessoas da sua mesa e da sua faixa etária. Um moderador da Nightlife Milan recebe todos, lembra as regras de convivência e compartilha as informações práticas do local. O objetivo é simples: que o dia 31 de dezembro não seja a primeira vez que você vê esses rostos. Dez dias de mensagens leves bastam para transformar desconhecidos em convidados que se reconhecem.",
     "h3_s4_2": "Quebrar o gelo e chegar juntos",
     "s4_p2": "No grupo, comece com uma apresentação curta: nome, idioma e o que você espera da noite. O moderador sugere então um ponto de encontro simples, por exemplo um café perto do local uma hora antes da abertura, para que o grupo chegue junto à entrada e passe pelo controle sem esperar sozinho. Vocês também podem combinar um plano de saída, um táxi compartilhado ou uma última bebida depois da meia-noite. Nada é obrigatório: dá para ficar discreto, apenas ler ou participar à vontade. O grupo se encerra alguns dias depois do Ano Novo, e cada um guarda o que quiser.",

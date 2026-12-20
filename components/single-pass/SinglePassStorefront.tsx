@@ -518,7 +518,7 @@ export default function SinglePassStorefront({
                   </a>
                 </li>
                 <li>
-                  <a href="#mini-gruppo-whatsapp-20-dicembre" className="text-[#050505] underline-offset-4 hover:underline">
+                  <a href="#mini-gruppo-whatsapp-26-dicembre" className="text-[#050505] underline-offset-4 hover:underline">
                     3. {extras.tocWhatsappLabel}
                   </a>
                 </li>
@@ -916,7 +916,7 @@ export default function SinglePassStorefront({
           </div>
 
           <div
-            id="mini-gruppo-whatsapp-20-dicembre"
+            id="mini-gruppo-whatsapp-26-dicembre"
             className="mt-8 border border-[#25D366]/45 bg-[#0B0A09] p-6 sm:p-8"
           >
             <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">

@@ -1229,7 +1229,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
       {
         "venueLabel": "Single Pass",
         "district": "Όλο το Μιλάνο",
-        "formulaNote": "Μία ατομική θέση με κάρτα, επιλογή ηλικίας και γλώσσας και ομάδα WhatsApp με τους συνδαιτυμόνες από 20/12/2026",
+        "formulaNote": "Μία ατομική θέση με κάρτα, επιλογή ηλικίας και γλώσσας και ομάδα WhatsApp με τους συνδαιτυμόνες από 26/12/2026",
         "priceSummary": "Θέση στην τιμή του χώρου, στο ταμείο (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1369,7 +1369,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "s4_p2": "Λίγες μέρες πριν από την παραμονή, η ομάδα ορίζει σημείο συνάντησης, για παράδειγμα μια πλατεία ή ένα καφέ κοντά στην είσοδο, και ώρα που θα βρεθούν όλοι πριν από την είσοδο. Έτσι φτάνετε μαζί στην πόρτα και η ουρά δεν φαίνεται μοναχική, αφού η παρέα είναι ήδη γνωστή. Αν κάποιος καθυστερεί, ενημερώνει την ομάδα αμέσως και οι υπόλοιποι περιμένουν ή μπαίνουν μέσα. Μετά τη βραδιά πολλοί συνεχίζουν να μιλούν, και η πρώτη πρόποση του νέου έτους γίνεται με πρόσωπα που ήδη αναγνωρίζετε. Θυμηθείτε ότι η ομάδα προορίζεται για την πρακτική οργάνωση της βραδιάς και όχι για διαφημίσεις.",
     "h3_s4_3": "Χρονοδιάγραμμα και λίστα ελέγχου",
     "s4_bullets": [
-      "20/12/2026: ανοίγουν οι μικρές ομάδες και λαμβάνετε πρόσκληση στο WhatsApp, εφόσον έχετε πληρώσει, δηλώσει ηλικία και γλώσσα και το τραπέζι σας έχει επιβεβαιωθεί.",
+      "26/12/2026: ανοίγουν οι μικρές ομάδες και λαμβάνετε πρόσκληση στο WhatsApp, εφόσον έχετε πληρώσει, δηλώσει ηλικία και γλώσσα και το τραπέζι σας έχει επιβεβαιωθεί.",
       "Συστηθείτε στην ομάδα από την πρώτη εβδομάδα, γράφοντας λίγα λόγια για το όνομα, τη χώρα και τη μουσική που προτιμάτε, ώστε να σας θυμούνται.",
       "Ορίστε σημείο συνάντησης και ώρα το αργότερο έως τις 29/12 και βεβαιωθείτε ότι ξέρετε τη διεύθυνση της εισόδου και τον κοντινότερο σταθμό μετρό.",
       "31/12: φτάστε μαζί στην πόρτα, δείξτε την επιβεβαίωση στο κινητό και σηκώστε το ποτήρι στο τραπέζι που έχετε ήδη προλάβει να γνωρίσετε."
@@ -1402,7 +1402,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
       {
         "venueLabel": "Single Pass",
         "district": "Egész Milánó",
-        "formulaNote": "Egy egyéni hely kártyával, korosztály és nyelv kiválasztva, WhatsApp minicsoport az asztaltársakkal 2026.12.20-tól",
+        "formulaNote": "Egy egyéni hely kártyával, korosztály és nyelv kiválasztva, WhatsApp minicsoport az asztaltársakkal 2026.12.26-tól",
         "priceSummary": "Hely a választott helyszín árán, a pénztárban (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1542,7 +1542,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "s4_p2": "Néhány nappal szilveszter előtt a csoportban megbeszélitek a találkozási pontot, például egy teret vagy kávézót a bejárat közelében, valamint az időpontot, amikor mindenki találkozik a belépés előtt. Így együtt érkeztek az ajtóhoz, és a sorban állás kevésbé tűnik magányosnak, mert már ismert társaság vesz körül. Ha valaki késik, azonnal jelzi a csoportban, és a többiek megvárják, vagy bemennek. Az este után sokan tovább beszélgetnek, és az első újévi koccintás éjfélkor ismerős arcokkal történik. Ne feledd, hogy a csoport az este gyakorlati szervezésére szolgál, nem reklámozásra.",
     "h3_s4_3": "Időrend és ellenőrzőlista",
     "s4_bullets": [
-      "2026.12.20.: megnyílnak a minicsoportok, és meghívót kapsz WhatsAppon, ha kifizetted a helyet, megadtad a korosztályt és a nyelvet, és az asztalod visszaigazolt.",
+      "2026.12.26.: megnyílnak a minicsoportok, és meghívót kapsz WhatsAppon, ha kifizetted a helyet, megadtad a korosztályt és a nyelvet, és az asztalod visszaigazolt.",
       "Mutatkozz be a csoportban már az első héten, írj röviden a nevedről, az országodról és a zenei kedvenceidről, hogy az asztaltársak emlékezzenek rád.",
       "Legkésőbb december 29-ig beszéljétek meg a találkozási pontot és az időpontot, és ellenőrizd a bejárat címét és a legközelebbi metrómegállót.",
       "December 31.: érkezzetek együtt az ajtóhoz, mutasd fel a visszaigazolást a telefonon, és emeld a poharat azzal az asztallal, amelyet már megismertél."
