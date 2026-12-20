@@ -15,6 +15,7 @@ export function VoiceCallButton({ locale, topic, backPath, className = '' }: Cta
   return (
     <a
       href={voiceCallHref(locale, topic, backPath)}
+      rel="nofollow"
       data-voice-call-cta
       className={`inline-flex min-h-[56px] w-full items-center justify-center gap-3 bg-[#F6F1E7] px-5 py-2.5 text-left text-[#050505] transition hover:bg-white md:w-auto ${className}`}
     >
@@ -39,6 +40,7 @@ export function VoiceCallMobileBar({ locale, topic, backPath, whatsappHref }: Ct
       >
         <a
           href={voiceCallHref(locale, topic, backPath)}
+          rel="nofollow"
           data-voice-call-cta="bar"
           className="flex min-h-[52px] flex-1 items-center justify-center gap-2 bg-[#F6F1E7] px-3 text-[#050505]"
         >

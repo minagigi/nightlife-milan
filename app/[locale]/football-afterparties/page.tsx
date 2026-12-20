@@ -474,32 +474,67 @@ export default async function FootballAfterpartiesPage({
             endIsoDate: '2027-05-30T23:00:00+02:00',
           },
         ];
-        return list.map((m, idx) => ({
-        '@type': 'SportsEvent',
-        '@id': `${canonicalUrl}#sportsevent-${idx + 1}`,
-        name: isIt ? m.matchIt : m.matchEn,
-        startDate: m.isoDate,
-        endDate: m.endIsoDate,
-        eventStatus: 'https://schema.org/EventScheduled',
-        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-        location: {
-          '@type': 'StadiumOrArena',
-          name: 'Stadio Giuseppe Meazza (San Siro)',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: 'Piazzale Angelo Moratti / Piazzale dello Sport',
-            addressLocality: 'Milano',
-            postalCode: '20151',
-            addressCountry: 'IT',
-          },
-        },
-        organizer: {
-          '@type': 'Organization',
-          name: 'Nightlife Milan Afterparty Desk',
-          telephone: '+39 351 912 7047',
-          email: 'concierge@nightlifemilan.com',
-        },
-      }));
+        return list.map((m, idx) => {
+          const matchName = isIt ? m.matchIt : m.matchEn;
+          const matchClubsSummary = 'bestClubsIt' in m && 'bestClubsEn' in m
+            ? (isIt ? m.bestClubsIt : m.bestClubsEn)
+            : (isIt ? 'Aria Club Milano a 150m da San Siro e Just Me Milano Parco Sempione' : 'Aria Club Milano 150m from San Siro and Just Me Milano Parco Sempione');
+          const hasInter = /\binter\b/i.test(matchName) || !/\bac milan\b/i.test(matchName);
+          const hasMilan = /\bac milan\b|\bmilan\b/i.test(matchName);
+          const performers = [
+            ...(hasInter ? [{ '@type': 'SportsTeam', name: 'FC Internazionale Milano' }] : []),
+            ...(hasMilan ? [{ '@type': 'SportsTeam', name: 'AC Milan' }] : []),
+          ];
+          return {
+            '@type': 'SportsEvent',
+            '@id': `${canonicalUrl}#sportsevent-${idx + 1}`,
+            url: `${canonicalUrl}#sportsevent-${idx + 1}`,
+            name: matchName,
+            description: isIt
+              ? `${matchName}: guida ufficiale dopo-partita, tavoli VIP e terzo tempo a San Siro (${matchClubsSummary}).`
+              : `${matchName}: official San Siro post-match hospitality, VIP tables and afterparty guide (${matchClubsSummary}).`,
+            startDate: m.isoDate,
+            endDate: m.endIsoDate,
+            image: [`${baseUrl}/images/pillars/football-afterparties-01.webp`],
+            eventStatus: 'https://schema.org/EventScheduled',
+            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+            location: {
+              '@type': 'StadiumOrArena',
+              name: 'Stadio Giuseppe Meazza (San Siro)',
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: 'Piazzale Angelo Moratti / Piazzale dello Sport',
+                addressLocality: 'Milano',
+                postalCode: '20151',
+                addressCountry: 'IT',
+              },
+            },
+            performer: performers.length > 0
+              ? performers
+              : [
+                  { '@type': 'SportsTeam', name: 'FC Internazionale Milano' },
+                  { '@type': 'SportsTeam', name: 'AC Milan' },
+                ],
+            offers: {
+              '@type': 'Offer',
+              name: isIt
+                ? 'Royal Aperitivo & Afterparty Post-Partita San Siro'
+                : 'San Siro Post-Match Royal Aperitivo & Afterparty',
+              url: canonicalUrl,
+              price: '15',
+              priceCurrency: 'EUR',
+              availability: 'https://schema.org/InStock',
+              validFrom: '2026-09-01T00:00:00+02:00',
+            },
+            organizer: {
+              '@type': 'Organization',
+              name: 'Nightlife Milan Afterparty Desk',
+              url: canonicalUrl,
+              telephone: '+39 351 912 7047',
+              email: 'concierge@nightlifemilan.com',
+            },
+          };
+        });
       })(),
       {
         '@type': 'FAQPage',

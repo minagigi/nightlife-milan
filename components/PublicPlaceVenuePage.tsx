@@ -9,6 +9,7 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { getPublicPlaceCopy35, isPlaceholderNyeText } from '@/lib/i18n/publicPlace35';
 import { getLocalizedText } from '@/lib/seo';
+import { imageRightsFields } from '@/lib/imageLicense';
 import { getCapodannoEventForClub } from '@/lib/capodannoEvents';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import { getVenueAuthoritySpec, buildCityQualifiedVenueH1, getRelatedNearbyVenues } from '@/lib/venueAuthority33';
@@ -50,6 +51,10 @@ export function getPublicPlaceNearbyVenues(venue: Venue, allVenues: readonly Ven
 export function buildPublicPlaceSchema(venue: Venue, locale: string, canonicalUrl: string, name: string, description: string, hasMapUrl: string) {
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
   const image = venue.image || venue.gallery?.[0];
+  const absImage = image ? (image.startsWith('http') ? image : `${baseUrl}${image}`) : null;
+  const fallbackRights = imageRightsFields(locale);
+  const creditAuthor = venue.credito?.autore?.trim() || '';
+  const creditLicense = venue.credito?.licenza?.trim() || '';
   return {
     '@context': 'https://schema.org',
     '@type': 'Place',
@@ -57,20 +62,29 @@ export function buildPublicPlaceSchema(venue: Venue, locale: string, canonicalUr
     name,
     description,
     url: canonicalUrl,
-    ...(image
+    ...(absImage
       ? {
-          image: venue.credito
+          image: venue.credito && creditAuthor
             ? {
                 '@type': 'ImageObject',
-                url: image.startsWith('http') ? image : `${baseUrl}${image}`,
-                license: venue.credito.licenzaUrl,
-                acquireLicensePage: venue.credito.fonteUrl,
-                creditText: `${venue.credito.autore}, ${venue.credito.licenza}, Wikimedia Commons`,
-                creator: { '@type': 'Person', name: venue.credito.autore },
+                url: absImage,
+                contentUrl: absImage,
+                license: venue.credito.licenzaUrl?.trim() || fallbackRights.license,
+                acquireLicensePage: venue.credito.fonteUrl?.trim() || fallbackRights.acquireLicensePage,
+                copyrightNotice: creditLicense
+                  ? `© ${creditAuthor} (${creditLicense})`
+                  : `© ${creditAuthor}`,
+                creditText: creditLicense
+                  ? `${creditAuthor}, ${creditLicense}, Wikimedia Commons`
+                  : `${creditAuthor}, Wikimedia Commons`,
+                creator: { '@type': 'Person', name: creditAuthor },
               }
-            : image.startsWith('http')
-              ? image
-              : `${baseUrl}${image}`,
+            : {
+                '@type': 'ImageObject',
+                url: absImage,
+                contentUrl: absImage,
+                ...fallbackRights,
+              },
         }
       : {}),
     address: {

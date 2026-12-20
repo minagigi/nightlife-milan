@@ -113,6 +113,15 @@ function safeDecodeSegment(seg: string): string {
   }
 }
 
+function toWireCleanPathname(candidatePath: string, baseReqUrl: string): string {
+  try {
+    const p = new URL(candidatePath, baseReqUrl).pathname;
+    return p !== '/' && p.endsWith('/') ? p.slice(0, -1) : p;
+  } catch {
+    return candidatePath !== '/' && candidatePath.endsWith('/') ? candidatePath.slice(0, -1) : candidatePath;
+  }
+}
+
 function resolveTemporarilyHiddenSubpathForLocale(
   subPath: string,
   targetLocale: LocaleCode,
@@ -497,7 +506,7 @@ export async function middleware(request: NextRequest) {
       }
     }
     const hiddenDestination = resolveTemporarilyHiddenSubpathForLocale(hiddenSubPath, hiddenLocale);
-    if (hiddenDestination && hiddenDestination !== cleanTopPathname) {
+    if (hiddenDestination && toWireCleanPathname(hiddenDestination, request.url) !== cleanTopPathname) {
       const hiddenUrl = new URL(hiddenDestination, request.url);
       const cleanedHiddenSearch = new URLSearchParams(request.nextUrl.searchParams);
       cleanedHiddenSearch.delete('q');
@@ -568,7 +577,7 @@ export async function middleware(request: NextRequest) {
         destination = localizeInternalHref(targetHref, mappedLocale);
       }
     }
-    if (destination && destination !== cleanTopPathname) {
+    if (destination && toWireCleanPathname(destination, request.url) !== cleanTopPathname) {
       const url = new URL(destination, request.url);
       url.search = request.nextUrl.search;
       return NextResponse.redirect(url, 308);
@@ -601,7 +610,7 @@ export async function middleware(request: NextRequest) {
   const legacyDestination = deferUnprefixedGuideToBrowserLocale
     ? null
     : resolveLegacySubpathForLocale(legacySubPath, legacyTargetLocale, hasLeadingActiveLocale);
-  if (legacyDestination && legacyDestination !== cleanTopPathname) {
+  if (legacyDestination && toWireCleanPathname(legacyDestination, request.url) !== cleanTopPathname) {
     const url = new URL(legacyDestination, request.url);
     url.search = request.nextUrl.search;
     const redirectRes = NextResponse.redirect(url, 308);
@@ -666,7 +675,7 @@ export async function middleware(request: NextRequest) {
         `/${firstSegment}${canonicalSeoPath || rawRestPath}`,
         firstSegment,
       );
-      if (expectedLocalizedFull && expectedLocalizedFull !== cleanPathname) {
+      if (expectedLocalizedFull && toWireCleanPathname(expectedLocalizedFull, request.url) !== cleanPathname) {
         const redirectUrl = new URL(expectedLocalizedFull, request.url);
         redirectUrl.search = request.nextUrl.search;
         const redirectRes = NextResponse.redirect(redirectUrl, 308);
@@ -757,7 +766,7 @@ export async function middleware(request: NextRequest) {
     const canonicalEnPath = resolveSeoHubPathToCanonical(cleanRootPath, 'en');
     if (canonicalEnPath) {
       const expectedEnPath = localizeInternalHref(canonicalEnPath, 'en');
-      if (expectedEnPath !== cleanRootPath) {
+      if (toWireCleanPathname(expectedEnPath, request.url) !== cleanRootPath) {
         const redirectUrl = new URL(expectedEnPath, request.url);
         redirectUrl.search = request.nextUrl.search;
         return NextResponse.redirect(redirectUrl, 308);

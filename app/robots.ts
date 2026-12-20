@@ -51,7 +51,7 @@ export default function robots(): MetadataRoute.Robots {
     '/*/thank-you/',
     '/*/thank-you?*',
   ];
-  const open = ['/', '/llms.txt', '/llms-full.txt'];
+  const open = ['/', '/llms.txt', '/llms-full.txt', '/api/event-poster/'];
 
   // Bot di ricerca e AI con gruppo esplicito (regola 6 dic 2026, controllo:
   // flotta-siti-vercel-gsc-ga4/scripts/controlla_accesso_crawler_ai.py).
@@ -97,6 +97,5 @@ export default function robots(): MetadataRoute.Robots {
       `${baseUrl}/sitemap-events.xml`,
       `${baseUrl}/sitemap-guides.xml`,
     ],
-    host: baseUrl,
   };
 }

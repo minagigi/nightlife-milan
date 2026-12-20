@@ -33,7 +33,9 @@ import { REMOVED_VENUE_CLUB_SLUGS, isRemovedVenueEventSlug } from '@/lib/removed
 import {
   isTemporarilyHiddenClubSlug,
   isTemporarilyHiddenEventSlug,
+  isTemporarilyHiddenGuideSlug,
 } from '@/lib/temporarilyHiddenVenues';
+import { resolveAxelGroupEventId } from '@/lib/axel-group-events/events35';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
 import routeSlugsJson from '@/lib/october-events/routeSlugs.json';
 import { CAPODANNO_LOCATION_B_HIDDEN_SLUGS } from '@/lib/capodannoLocationBHiddenSlugs';
@@ -1079,6 +1081,9 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'circolo-amelia', 'amelia-milano',
   'divina-milano', 'divina-club-milano', 'karma-milano', 'karma-borgo-milano',
   'fura-desenzano', 'sesto-senso-desenzano',
+  'brera-social-club', 'brera-social-club-milano',
+  'casa-fiori-chiari', 'casa-fiori-chiari-milano',
+  'lacerba', 'lacerba-milano',
   // 9 dic 2026: locale rimosso su diffida legale (lib/removedVenues.ts)
   ...REMOVED_VENUE_CLUB_SLUGS,
 ]);
@@ -1142,7 +1147,7 @@ const CANONICAL_ZONES: Array<{ canonicalSlug: string; id: string; aliases: strin
   { canonicalSlug: 'porta-romana', id: 'PORTA_ROMANA', aliases: ['porta-romana-bocconi', 'porta-romana-milano'] },
   { canonicalSlug: 'lambrate', id: 'LAMBRATE', aliases: ['lambrate-milano', 'lambrate-citta-studi'] },
   { canonicalSlug: 'parco-sempione', id: 'SEMPIONE', aliases: ['sempione', 'parco-sempione-torre-branca'] },
-  { canonicalSlug: 'duomo-san-babila', id: 'CENTRO_STORICO', aliases: ['centro-storico', 'duomo-milano', 'quadrilatero-moda', 'duomo-centro'] },
+  { canonicalSlug: 'duomo-san-babila', id: 'CENTRO_STORICO', aliases: ['centro-storico', 'duomo', 'duomo-milano', 'san-babila', 'quadrilatero-moda', 'duomo-centro'] },
   { canonicalSlug: 'citylife-portello', id: 'CITY_LIFE', aliases: ['city-life', 'citylife', 'portello', 'citylife-sempione'] },
   { canonicalSlug: 'san-siro', id: 'TORTONA', aliases: ['san-siro-ippodromo', 'tortona', 'san-siro-lotto'] },
 ];
@@ -1408,17 +1413,83 @@ const LEGACY_GUIDE_ALIAS_TO_ID: Readonly<Record<string, string>> = {
   'varese-pavia-lodi-novara-to-milan-clubs-vip-guide-vip-guide': 'g-114',
 };
 
+const ITALIAN_GUIDE_STEM_ENTRIES: ReadonlyArray<{ readonly stemRe: RegExp; readonly id: string }> = (() => {
+  const entries: Array<{ stem: string; stemRe: RegExp; id: string }> = [];
+  const seenStems = new Set<string>();
+  const stripTrailingVenueTokens = (value: string): string => {
+    let cur = value;
+    let prev = '';
+    while (cur && cur !== prev) {
+      prev = cur;
+      cur = cur.replace(
+        /-(?:tavoli-vip|dress-code|discoteche|locali|club|rooftop|giardini|estive|estivi|vip|milano|lombardia|202[67])$/,
+        '',
+      );
+    }
+    return cur;
+  };
+  for (const [gid, locMap] of Object.entries(GUIDE_100_SLUGS_MAP)) {
+    if (gid === 'g-30') continue; // hidden venue v-gattopardo
+    const rawIt = sanitizeAsciiSlug(locMap?.it || '');
+    if (!rawIt) continue;
+    const withoutPrefix = rawIt.replace(/^guida-/, '');
+    const strippedEnd = stripTrailingVenueTokens(withoutPrefix);
+    const collapsedMid = stripTrailingVenueTokens(
+      strippedEnd
+        .replace(/-(?:discoteche|club|rooftop|locali)-(?:discoteche|club|rooftop|locali)-/g, '-')
+        .replace(/-(?:discoteche|club|rooftop|locali)-/g, '-')
+        .replace(/-milano-/g, '-'),
+    );
+    const rawCandidates = new Set<string>([
+      strippedEnd,
+      collapsedMid,
+      strippedEnd.replace(/^(?:festa|quartiere)-/, ''),
+      collapsedMid.replace(/^(?:festa|quartiere)-/, ''),
+    ]);
+    if (strippedEnd.includes('-milano-')) {
+      const beforeMilano = stripTrailingVenueTokens(strippedEnd.split('-milano-')[0]);
+      if (beforeMilano && beforeMilano.length >= 12) {
+        rawCandidates.add(beforeMilano);
+        rawCandidates.add(beforeMilano.replace(/^(?:festa|quartiere)-/, ''));
+      }
+    }
+    for (const stem of rawCandidates) {
+      if (!stem || stem.length < 12 || seenStems.has(stem)) continue;
+      seenStems.add(stem);
+      const escaped = stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      entries.push({
+        stem,
+        stemRe: new RegExp(`(?:^|-)${escaped}(?:-|$)`),
+        id: gid,
+      });
+    }
+  }
+  entries.sort((a, b) => b.stem.length - a.stem.length);
+  return entries.map(({ stemRe, id }) => ({ stemRe, id }));
+})();
+
+function resolveItalianStemGuideId(cleanSlug: string): string | undefined {
+  if (!cleanSlug || isTemporarilyHiddenGuideSlug(cleanSlug)) return undefined;
+  for (const { stemRe, id } of ITALIAN_GUIDE_STEM_ENTRIES) {
+    if (stemRe.test(cleanSlug)) return id;
+  }
+  return undefined;
+}
+
 export function isLegacyHybridGuideSlug(slug: string): boolean {
   const clean = sanitizeAsciiSlug(slug);
-  return Boolean(LEGACY_GUIDE_ALIAS_TO_ID[clean] || LEGACY_GUIDE_ALIAS_TO_ID[slug]);
+  if (LEGACY_GUIDE_ALIAS_TO_ID[clean] || LEGACY_GUIDE_ALIAS_TO_ID[slug]) return true;
+  if (existingGuideSlugToId.has(clean) || existingGuideSlugToId.has(slug)) return false;
+  return Boolean(resolveItalianStemGuideId(clean));
 }
 
 export function resolveExistingGuideId(slugOrId: string): string | undefined {
   const clean = sanitizeAsciiSlug(slugOrId);
+  if (isTemporarilyHiddenGuideSlug(clean)) return undefined;
   if (LEGACY_GUIDE_ALIAS_TO_ID[clean]) {
     return LEGACY_GUIDE_ALIAS_TO_ID[clean];
   }
-  return existingGuideSlugToId.get(clean) || existingGuideSlugToId.get(slugOrId);
+  return existingGuideSlugToId.get(clean) || existingGuideSlugToId.get(slugOrId) || resolveItalianStemGuideId(clean);
 }
 
 export function getExistingGuideSlug35(guideIdOrSlug: string, locale: LocaleCode): string {
@@ -1697,6 +1768,23 @@ for (const def of WEEKLY_EVENT_DEFS) {
   }
 }
 
+// Legacy localized REPVBLIC weekly slugs (prior to format rename) -> canonical active REPVBLIC nights
+for (const [oldDay, oldParty, targetCanon] of [
+  ['monday', 'dirty-monday', 'repvblic-tuesday-home-club-apero'],
+  ['wednesday', 'home', 'repvblic-tuesday-home-club-apero'],
+  ['thursday', 'sbraake', 'repvblic-thursday-buraka-movida'],
+  ['friday', 'dirty-monday-edition', 'repvblic-friday-tech-house-friday'],
+] as const) {
+  for (const loc of ALL_35_LOCALES) {
+    const tk = SLUG_TOKENS_35[loc];
+    const dayToken = WEEKDAY_TOKENS_35[loc]?.[oldDay] || oldDay;
+    const legacyLocSlug = sanitizeAsciiSlug(`repvblic-${tk.milan}-${dayToken}-${oldParty}-${tk.party}`);
+    if (!weeklyEventSlugToCanonical.has(legacyLocSlug)) {
+      weeklyEventSlugToCanonical.set(legacyLocSlug, targetCanon);
+    }
+  }
+}
+
 const HALLOWEEN_SLUGS_35: Record<LocaleCode, string> = {
   en: 'halloween-milan-2026', it: 'halloween-milano-2026', es: 'halloween-milan-2026', fr: 'halloween-milan-2026',
   de: 'halloween-mailand-2026', pt: 'halloween-milao-2026', nl: 'halloween-milaan-2026', ru: 'hellouin-milan-2026',
@@ -1791,8 +1879,6 @@ const STATIC_MOCK_EVENT_SPECS: ReadonlyArray<readonly [string, string]> = [
   ['elite-playclub-19-07-2026', 'elite-playclub-19-07-2026'],
   ['dinner-show-friday-55-milano-03-07-2026', 'dinner-show-venerdi-55-milano-03-07-2026'],
   ['studio-55-saturday-04-07-2026', 'studio-55-sabato-04-07-2026'],
-  ['dirty-monday-repvblic-06-07-2026', 'dirty-monday-repvblic-06-07-2026'],
-  ['repvblic-saturday-04-07-2026', 'repvblic-sabato-04-07-2026'],
   ['11clubroom-saturday-04-07-2026', '11clubroom-sabato-04-07-2026'],
   ['11clubroom-saturday-18-07-2026', '11clubroom-sabato-18-07-2026'],
   ['church81-friday-dinner-show-03-07-2026', 'church81-dinner-show-venerdi-03-07-2026'],
@@ -2153,7 +2239,7 @@ const SEO_HUB_SPECS: Array<{
     itPath: '/concierge-vip-milano',
     build: (tk, dt) => `/${dt.concierge}-${tk.vipTables}-${tk.milan}`,
     legacyBuild: (tk) => `/concierge-${tk.vipTables}-${tk.milan}`,
-    aliases: ['/contact', '/booking', '/about'],
+    aliases: ['/contact', '/booking', '/about', '/vip-concierge'],
   },
   {
     canonicalPath: '/booking/success',
@@ -2663,6 +2749,47 @@ const LEGACY_NYE_2027_RE = new RegExp(`(?:^|-)(?:${LEGACY_NYE_TOKENS.join('|')})
 const LEGACY_NYE_PREFIX_START_RE = new RegExp(`^(?:${LEGACY_NYE_TOKENS.join('|')})-`, 'i');
 const HISTORICAL_PAST_EVENT_DATE_RE = /(?:^|-)(?:202[45]-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])|2026-0[1-9]-(?:0[1-9]|[12]\d|3[01])|(?:0[1-9]|[12]\d|3[01])-0[1-9]-2026|(?:0[1-9]|[12]\d|3[01])-(?:0[1-9]|1[0-2])-202[45]|(?:january|february|march|april|may|june|july|august|september|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre)-\d{1,2}-202[456]|\d{1,2}-(?:january|february|march|april|may|june|july|august|september|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre)-202[456])(?:$|-)/i;
 
+function getTodayRomeYmd(): string {
+  try {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Europe/Rome',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).format(new Date());
+  } catch {
+    return new Date().toISOString().slice(0, 10);
+  }
+}
+
+function isValidCalendarYmd(year: number, month: number, day: number): boolean {
+  if (year < 2024 || year > 2028 || month < 1 || month > 12 || day < 1 || day > 31) return false;
+  const dt = new Date(Date.UTC(year, month - 1, day));
+  return dt.getUTCFullYear() === year && dt.getUTCMonth() === month - 1 && dt.getUTCDate() === day;
+}
+
+function isPastDatedEventSlug(candidateSlug: string): boolean {
+  const isoMatch = candidateSlug.match(/(?:^|-)(202[4-7])-(\d{2})-(\d{2})(?:$|-)/);
+  if (isoMatch) {
+    const y = Number(isoMatch[1]);
+    const m = Number(isoMatch[2]);
+    const d = Number(isoMatch[3]);
+    if (!isValidCalendarYmd(y, m, d)) return false;
+    const ymd = `${isoMatch[1]}-${isoMatch[2]}-${isoMatch[3]}`;
+    return ymd < getTodayRomeYmd();
+  }
+  const dmyMatch = candidateSlug.match(/(?:^|-)(\d{2})-(\d{2})-(202[4-7])(?:$|-)/);
+  if (dmyMatch) {
+    const d = Number(dmyMatch[1]);
+    const m = Number(dmyMatch[2]);
+    const y = Number(dmyMatch[3]);
+    if (!isValidCalendarYmd(y, m, d)) return false;
+    const ymd = `${dmyMatch[3]}-${dmyMatch[2]}-${dmyMatch[1]}`;
+    return ymd < getTodayRomeYmd();
+  }
+  return false;
+}
+
 export function resolveTemporarilyHiddenEventRedirect(
   rawSlug: string,
   targetLocale: LocaleCode,
@@ -2833,8 +2960,15 @@ export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocal
     Boolean(resolveBergamoBresciaNightId(rawSlug)) ||
     Boolean(resolveBergamoBresciaNightId(slug)) ||
     Boolean(resolveBergamoBresciaNightId(stripped)) ||
+    Boolean(resolveAxelGroupEventId(rawSlug)) ||
+    Boolean(resolveAxelGroupEventId(slug)) ||
+    Boolean(resolveAxelGroupEventId(stripped)) ||
     Boolean(resolveCapodannoCategoryIdByLocalizedSlug(rawSlug, targetLocale)) ||
+    Boolean(resolveCapodannoCategoryIdByLocalizedSlug(slug, targetLocale)) ||
+    Boolean(resolveCapodannoCategoryIdByLocalizedSlug(stripped, targetLocale)) ||
     Boolean(resolveCapodannoEventBaseSlugByLocalizedSlug(rawSlug, targetLocale)) ||
+    Boolean(resolveCapodannoEventBaseSlugByLocalizedSlug(slug, targetLocale)) ||
+    Boolean(resolveCapodannoEventBaseSlugByLocalizedSlug(stripped, targetLocale)) ||
     capLegacy?.type === 'hub' ||
     capLegacy?.type === 'cat' ||
     weeklyEventSlugToCanonical.has(rawSlug) ||
@@ -2851,6 +2985,12 @@ export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocal
   }
 
   // 4b. Known GSC typo/renamed variants of live October & Keinemusik events
+  if (stripped === 'sunday-night-justme-milano-2026-12-13') {
+    const destHref = targetLocale === 'en'
+      ? '/events/mc-pao-showcase-justme-milano-2026-12-13'
+      : `/${targetLocale}/events/mc-pao-showcase-justme-milano-2026-12-13`;
+    return localizeInternalHref(destHref, targetLocale);
+  }
   if (/^manhattan-project-pineta-club-2026-10-02(?:-[a-z]{2})?$/i.test(stripped)) {
     const destHref = targetLocale === 'en'
       ? '/events/manhattan-project-pineta-milano-2026-10-02'
@@ -2887,10 +3027,10 @@ export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocal
     return capodannoCategoryPath('capodanno-2027', targetLocale);
   }
 
-  // 7. Historical dated events prior to October 2026 OR truncated legacy Eventbrite venue-prefixed imports
+  // 7. Historical dated events (expired calendar date not in active catalogs) OR truncated legacy Eventbrite venue-prefixed imports
   const isTruncatedLegacyVenueEvent =
     stripped.length >= 60 && /^(?:just-me-|55-milano-|pineta-|aria-club-|voya-)/i.test(stripped);
-  if (HISTORICAL_PAST_EVENT_DATE_RE.test(stripped) || isTruncatedLegacyVenueEvent) {
+  if (HISTORICAL_PAST_EVENT_DATE_RE.test(stripped) || isPastDatedEventSlug(stripped) || isTruncatedLegacyVenueEvent) {
     for (const [re, venueCanonicalSlug] of ACTIVE_VENUE_EVENT_MATCHERS) {
       if (re.test(stripped)) {
         const destHref = targetLocale === 'en' ? `/clubs/${venueCanonicalSlug}` : `/${targetLocale}/clubs/${venueCanonicalSlug}`;

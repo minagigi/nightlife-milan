@@ -43,9 +43,6 @@ const nextConfig: NextConfig = {
       ['dinner-show-venerdi-55-milano-05-06-2026', 'dinner-show-venerdi-55-milano-03-07-2026'],
       ['studio-55-saturday-06-06-2026', 'studio-55-saturday-04-07-2026'],
       ['studio-55-sabato-06-06-2026', 'studio-55-sabato-04-07-2026'],
-      ['dirty-monday-repvblic-01-06-2026', 'dirty-monday-repvblic-06-07-2026'],
-      ['repvblic-saturday-06-06-2026', 'repvblic-saturday-04-07-2026'],
-      ['repvblic-sabato-06-06-2026', 'repvblic-sabato-04-07-2026'],
       ['11clubroom-saturday-06-06-2026', '11clubroom-saturday-04-07-2026'],
       ['11clubroom-sabato-06-06-2026', '11clubroom-sabato-04-07-2026'],
       ['11clubroom-fashion-week-saturday-20-06-2026', '11clubroom-saturday-18-07-2026'],
@@ -137,6 +134,11 @@ const nextConfig: NextConfig = {
       ...eventRedirects.flatMap(([from, to]) => [
         { source: `/events/${from}`, destination: `/events/${to}`, permanent: true },
         { source: `/it/events/${from}`, destination: `/it/eventi/${to}`, permanent: true },
+      ]),
+      ...['dirty-monday-repvblic-01-06-2026', 'repvblic-saturday-06-06-2026', 'repvblic-sabato-06-06-2026'].flatMap((from) => [
+        { source: `/events/${from}`, destination: '/clubs/repvblic-milano', permanent: true },
+        { source: `/it/events/${from}`, destination: '/it/locali/repvblic-milano-tavoli-vip', permanent: true },
+        { source: `/it/eventi/${from}`, destination: '/it/locali/repvblic-milano-tavoli-vip', permanent: true },
       ]),
     ];
   },
