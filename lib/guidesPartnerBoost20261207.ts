@@ -990,7 +990,7 @@ function buildPhilippsAdditiveHtml(locale: LocaleCode): { p1Href: string; p1Html
       [
         'Philipp\'s Milano · Regular VIP Bottle Tiers',
         lx.ph_row_vip_tiers,
-        `Bronze 320 · Silver 640 · Gold 1.280 · VIP 2.560 EUR (${lx.fee20Label})`,
+        `Club 350 (5 pax) – 700 (10 pax) · Premium 1.500 · VIP 3.000 · Super VIP 7.000 EUR (${lx.fee20Label})`,
         linkTag(luxCat, '5-Star Hotels & Luxury NYE 2027', locale),
       ],
     ],
