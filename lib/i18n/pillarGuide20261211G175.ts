@@ -1563,7 +1563,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
   "zh": {
     "title": "2027米兰周边单身跨年：加尔达湖、阿尔卑斯山与温泉1至3晚游",
     "disp": "2027单身跨年出逃",
-    "exc": "想离开米兰跨年的独自出行单身旅人，可在加尔达湖、阿尔卑斯山与温泉之间选择1至3晚行程，JustMe Garda Lake 晚会20 EUR起，在官网刷卡即时预订，12月20日起可加入单身通行证WhatsApp小组。",
+    "exc": "想离开米兰跨年的独自出行单身旅人，可在加尔达湖、阿尔卑斯山与温泉之间选择1至3晚行程，JustMe Garda Lake 晚会20 EUR起，在官网刷卡即时预订，12月26日起可加入单身通行证WhatsApp小组。",
     "primaryAnc": "JustMe Garda Lake 加尔达湖之夜",
     "h2_s1": "单身旅人为什么选择12月31日离开米兰",
     "h3_s1_intro": "1至3晚的灵活出行，取代为期七晚的旅行社套餐",
@@ -1696,7 +1696,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "JustMe Garda Lake 是一晚的行程，距离米兰约一小时十五分钟，餐后入场从 20 EUR起，第二天轻松返回城市。",
       "Royal Buffet 70 EUR与Gran Cenone 130 EUR 提供两种不同的晚餐方式，VIP 餐桌从 440 EUR 起适合结伴同行者。",
       "Terme di Sirmione 票价 198 EUR，时间从 19:00到03:00，是目前唯一已经确认 2027年价格的温泉场所。",
-      "单身通行证 WhatsApp 小组从 2026年12月20日开放，让这趟旅程从认识的面孔开始，而不是从陌生的人群开始。"
+      "单身通行证 WhatsApp 小组从 2026年12月26日开放，让这趟旅程从认识的面孔开始，而不是从陌生的人群开始。"
     ],
     "h2_s3": "单身旅人的山地选择：Aprica、Livigno与Valtellina",
     "h3_s3_1": "World Winter Week Aprica，五天里的好同伴",
@@ -1719,15 +1719,15 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "s4_bullets": [
       "先按可以投入的夜数在湖、山与温泉之间做选择，从加尔达湖的一晚到 Aprica 的五天，范围十分清楚。",
       "在nightlifemilan.com 用银行卡预订，并确认 Servizio di Conciergerie & Transaction Fees为(20%)，Aprica 则是 (15%)。",
-      "从2026年12月20日起加入单身通行证 WhatsApp 小组，让同行者在出发之前就互相认识。",
+      "从2026年12月26日起加入单身通行证 WhatsApp 小组，让同行者在出发之前就互相认识。",
       "把返程安排在 1月1日：从加尔达湖大约一小时十五分钟，从山区则需要多留一些时间应对路况。"
     ],
     "s5_p1": "着装要看场地。JustMe Garda Lake的Dinner & Dance 之夜名为 rouge，可以选择带一点红色元素的正式服装；Terme di Sirmione 遵循温泉场所的规定，请按照前台说明准备泳衣、拖鞋和毛巾。在山里，保暖和舒适永远排在第一位：厚外套、防滑的鞋子，再加上几层衣物，尤其是乘雪地摩托或雪地车前往木屋晚宴的时候。目标客群是成年单身旅人和结伴出行的朋友，而科莫的场地我们明确说明面向成年人。请准时到达，因为入场和晚餐都有固定时间。",
     "s5_p2": "对独自出行的人来说，最合适的是预订单个席位，对小团体则是预订餐桌：JustMe Garda Lake的VIP 餐桌从 440 EUR到2.000 EUR。关于可订性我们坦诚相告：温泉类场所中，只有 Terme di Sirmione 已经确认 2027年价格；QC Terme Milano、Bormio和San Pellegrino 仍在候补名单，状态为 TBA；Palace Hotel Como 已经售罄。我们不承诺尚不存在的席位，也不假装一切都有空位，因为我们希望你今天选择的，是真正能够预订的方案。",
-    "s6_p1": "预订只能在 nightlifemilan.com 使用银行卡完成，或者通过 WhatsApp +39 351 912 7047 发送的官方银行卡支付链接完成。下单时会加收 Servizio di Conciergerie & Transaction Fees (20%)，World Winter Week Aprica 则为 (15%)。支持 Apple Pay、Google Pay、Klarna和Scalapay，因此既可以一键确认，也可以分期支付。单身通行证 WhatsApp 小组从 2026年12月20日开放，方便大家在出发之前商量好同行方式和集合时间。建议把付款确认保存好，入场时备用。",
+    "s6_p1": "预订只能在 nightlifemilan.com 使用银行卡完成，或者通过 WhatsApp +39 351 912 7047 发送的官方银行卡支付链接完成。下单时会加收 Servizio di Conciergerie & Transaction Fees (20%)，World Winter Week Aprica 则为 (15%)。支持 Apple Pay、Google Pay、Klarna和Scalapay，因此既可以一键确认，也可以分期支付。单身通行证 WhatsApp 小组从 2026年12月26日开放，方便大家在出发之前商量好同行方式和集合时间。建议把付款确认保存好，入场时备用。",
     "s6_p2": "从米兰前往 Lonato del Garda的JustMe Garda Lake，大约需要一小时十五分钟，可以走 A4 高速公路，也可以乘高铁，到Via Lavagnone 13 的最后一段，最方便的是自驾或提前约好的出租车。前往 Sirmione 请在傍晚之前安排好停车，因为午夜之后湖边道路往往车多。山区的夜晚结束得更早，请先确认谁来开车，饮酒之后绝不要驾驶。冬季请携带防滑链或使用冬季轮胎，返程最好安排在 1月1日下午。",
     "faq1_q": "我可以一个人去加尔达湖跨年吗？",
-    "faq1_a": "可以。JustMe Garda Lake与Terme di Sirmione 都很适合独自出行的人。餐后入场只要 20 EUR，温泉之夜为 198 EUR。单身通行证 WhatsApp 小组从 2026年12月20日开放，你可以在出发前认识其他参加者。付款只接受在 nightlifemilan.com 使用银行卡，下单时加收 (20%) 服务费。",
+    "faq1_a": "可以。JustMe Garda Lake与Terme di Sirmione 都很适合独自出行的人。餐后入场只要 20 EUR，温泉之夜为 198 EUR。单身通行证 WhatsApp 小组从 2026年12月26日开放，你可以在出发前认识其他参加者。付款只接受在 nightlifemilan.com 使用银行卡，下单时加收 (20%) 服务费。",
     "faq2_q": "哪些温泉场所已经确认了 2027年的价格？",
     "faq2_a": "目前只有 Terme di Sirmione - SPA & Thermal Garden，也就是以前的 Aquaria，价格 198 EUR，时间 19:00至03:00。QC Terme Milano、Bormio和San Pellegrino 仍在候补名单，状态为 TBA，暂时无法预订。一旦价格确认，会第一时间在 nightlifemilan.com 公布。",
     "faq3_q": "可以订单人房并乘火车前往吗？",
@@ -1869,7 +1869,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "JustMe Garda Lake ليلة واحدة على بعد ساعة وخمس عشرة دقيقة من ميلانو، والدخول بعد العشاء من 20 EUR، فالعودة في اليوم التالي سهلة.",
       "يقدم Royal Buffet بسعر 70 EUR وGran Cenone بسعر 130 EUR طريقتين مختلفتين للعشاء، وتناسب طاولات VIP من 440 EUR المجموعات الأكبر.",
       "تبلغ تذكرة Terme di Sirmione مبلغ 198 EUR من 19:00 إلى 03:00، وهي المنشأة الحرارية الوحيدة المؤكدة لعام 2027 حتى الآن.",
-      "تُفتح مجموعات WhatsApp الصغيرة Single Pass في 20 ديسمبر 2026، فتبدأ الرحلة بوجوه مألوفة بدلاً من حشد من الغرباء."
+      "تُفتح مجموعات WhatsApp الصغيرة Single Pass في 26 ديسمبر 2026، فتبدأ الرحلة بوجوه مألوفة بدلاً من حشد من الغرباء."
     ],
     "h2_s3": "الجبل للعزاب: أبريكا وليفينيو وفالتيلينا",
     "h3_s3_1": "World Winter Week Aprica، خمسة أيام بصحبة جيدة",
@@ -1892,15 +1892,15 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "s4_bullets": [
       "اختر البحيرة أو الجبل أو الينابيع الحارة بحسب عدد الليالي المتاحة لك، من ليلة واحدة على غاردا إلى خمسة أيام في أبريكا.",
       "احجز بالبطاقة على nightlifemilan.com وتأكد من أن رسوم Servizio di Conciergerie & Transaction Fees هي (20%)، وفي أبريكا (15%).",
-      "انضم إلى مجموعة WhatsApp الصغيرة Single Pass اعتباراً من 20 ديسمبر 2026 لتتعرف على رفاق الرحلة قبل الانطلاق.",
+      "انضم إلى مجموعة WhatsApp الصغيرة Single Pass اعتباراً من 26 ديسمبر 2026 لتتعرف على رفاق الرحلة قبل الانطلاق.",
       "خطط للعودة في 1 يناير: من غاردا خلال ساعة وخمس عشرة دقيقة، ومن الجبل مع هامش زمني كافٍ للطريق."
     ],
     "s5_p1": "يختلف الزي بحسب المكان. في JustMe Garda Lake تحمل الأمسية اسم rouge، فاختر ملابس أنيقة بلمسة حمراء، وفي Terme di Sirmione تسري قواعد المنشأة الحرارية، فأحضر ملابس السباحة والنعال والمنشفة وفق تعليمات الاستقبال. أما في الجبل فالراحة والدفء أولاً: سترة ثقيلة وحذاء جيد التثبيت وطبقات من الملابس، خاصة لعشاء الكوخ الذي تصل إليه بالدراجة الثلجية أو آلة تمهيد الثلج. الفئة المستهدفة هي العزاب البالغون والأصدقاء الذين يسافرون معاً، ونذكر صراحة أن أماكن كومو موجهة إلى جمهور بالغ. احرص على الحضور في الموعد لأن للدخول والعشاء أوقاتاً ثابتة.",
     "s5_p2": "بالنسبة إلى من يسافر وحده، الأفضل حجز مقعد فردي، وللمجموعات حجز طاولة: تبلغ طاولات VIP في JustMe Garda Lake من 440 إلى 2.000 EUR. ونحن صريحون بشأن التوافر. فمن بين المنشآت الحرارية وحدها Terme di Sirmione لديها تعرفة مؤكدة لعام 2027، أما QC Terme Milano وBormio وSan Pellegrino فهي في قائمة الانتظار بحالة TBA، وقد نفدت غرف Palace Hotel Como بالكامل. لا نَعِد بمقاعد غير موجودة ولا نوهم بأن كل شيء متاح، لأننا نريد أن يكون اختيارك اليوم قائماً على ما يمكن حجزه فعلاً.",
-    "s6_p1": "يتم الحجز بالبطاقة فقط على nightlifemilan.com أو عبر رابط الدفع الرسمي بالبطاقة المرسل على WhatsApp إلى الرقم +39 351 912 7047. تُضاف عند الطلب رسوم Servizio di Conciergerie & Transaction Fees (20%)، وفي World Winter Week Aprica (15%). تُدعم Apple Pay وGoogle Pay وKlarna وScalapay، فيمكنك تأكيد الدفع بلمسة واحدة أو تقسيمه. تُفتح مجموعات WhatsApp الصغيرة Single Pass في 20 ديسمبر 2026، وتتيح لكم الاتفاق على طريقة الوصول المشترك وموعد اللقاء قبل الانطلاق. يُنصح بالاحتفاظ بتأكيد الدفع لاستخدامه عند الدخول.",
+    "s6_p1": "يتم الحجز بالبطاقة فقط على nightlifemilan.com أو عبر رابط الدفع الرسمي بالبطاقة المرسل على WhatsApp إلى الرقم +39 351 912 7047. تُضاف عند الطلب رسوم Servizio di Conciergerie & Transaction Fees (20%)، وفي World Winter Week Aprica (15%). تُدعم Apple Pay وGoogle Pay وKlarna وScalapay، فيمكنك تأكيد الدفع بلمسة واحدة أو تقسيمه. تُفتح مجموعات WhatsApp الصغيرة Single Pass في 26 ديسمبر 2026، وتتيح لكم الاتفاق على طريقة الوصول المشترك وموعد اللقاء قبل الانطلاق. يُنصح بالاحتفاظ بتأكيد الدفع لاستخدامه عند الدخول.",
     "s6_p2": "تصل من ميلانو إلى JustMe Garda Lake في لوناتو ديل غاردا خلال نحو ساعة وخمس عشرة دقيقة، عبر الطريق السريع A4 أو بالقطار فائق السرعة، ويفضل قطع المرحلة الأخيرة إلى Via Lavagnone 13 بالسيارة أو بسيارة أجرة تُطلب مسبقاً. وفي سيرميوني رتّب موقف السيارة قبل المساء، لأن الطرق على البحيرة تزدحم عادة بعد منتصف الليل. وفي الجبل تنتهي الليلة أبكر، فحدّد من سيقود ولا تقد أبداً بعد شرب الكحول. في الشتاء احمل سلاسل العجلات أو استخدم إطارات شتوية، وخطط للعودة بعد ظهر 1 يناير.",
     "faq1_q": "هل يمكنني السفر وحدي لرأس السنة على بحيرة غاردا؟",
-    "faq1_a": "نعم. يناسب JustMe Garda Lake وTerme di Sirmione من يسافر وحده. الدخول بعد العشاء بسعر 20 EUR، وتبلغ سهرة الينابيع الحارة 198 EUR. تُفتح مجموعات WhatsApp الصغيرة Single Pass في 20 ديسمبر 2026 فتتعرف على المشاركين قبل السفر. الدفع بالبطاقة فقط على nightlifemilan.com مع رسوم (20%) عند الطلب.",
+    "faq1_a": "نعم. يناسب JustMe Garda Lake وTerme di Sirmione من يسافر وحده. الدخول بعد العشاء بسعر 20 EUR، وتبلغ سهرة الينابيع الحارة 198 EUR. تُفتح مجموعات WhatsApp الصغيرة Single Pass في 26 ديسمبر 2026 فتتعرف على المشاركين قبل السفر. الدفع بالبطاقة فقط على nightlifemilan.com مع رسوم (20%) عند الطلب.",
     "faq2_q": "أي منشآت حرارية أُكدت أسعارها لرأس السنة 2027؟",
     "faq2_a": "حتى الآن Terme di Sirmione - SPA & Thermal Garden فقط، المعروف سابقاً باسم Aquaria، بسعر 198 EUR ومن 19:00 إلى 03:00. أما QC Terme Milano وBormio وSan Pellegrino فهي في قائمة الانتظار بحالة TBA ولا يمكن حجزها بعد. وعندما تتأكد الأسعار ستظهر على nightlifemilan.com.",
     "faq3_q": "هل يمكنني حجز غرفة فردية والوصول بالقطار؟",
@@ -1909,7 +1909,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
   "pl": {
     "title": "Sylwester 2027 dla singli: Garda, góry i termy",
     "disp": "Single poza miastem",
-    "exc": "Sylwester dla singli poza Mediolanem: Garda, góry i termy na 1-3 noce, rezerwacja kartą online i mini-grupy Single Pass od 20.12.2026.",
+    "exc": "Sylwester dla singli poza Mediolanem: Garda, góry i termy na 1-3 noce, rezerwacja kartą online i mini-grupy Single Pass od 26.12.2026.",
     "primaryAnc": "JustMe Garda Lake nad jeziorem Garda",
     "h2_s1": "Dlaczego single wyjeżdżają z Mediolanu 31 grudnia",
     "h3_s1_intro": "Od jednej do trzech nocy zamiast tygodnia z biurem podróży",
@@ -2042,7 +2042,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "JustMe Garda Lake to jedna noc, godzina i piętnaście minut z Mediolanu, wejście po kolacji od 20 EUR, więc łatwo wrócić następnego dnia.",
       "Royal Buffet za 70 EUR i Gran Cenone za 130 EUR dają dwie różne formy kolacji, a stoliki VIP od 440 EUR są dla większych grup.",
       "Terme di Sirmione kosztują 198 EUR, trwają od 19:00 do 03:00 i są jedyną potwierdzoną dotąd taryfą termalną na 2027 rok.",
-      "Mini-grupy WhatsApp Single Pass otwierają się 20 grudnia 2026, dzięki czemu wyjazd zaczyna się od znajomych twarzy, a nie od tłumu obcych."
+      "Mini-grupy WhatsApp Single Pass otwierają się 26 grudnia 2026, dzięki czemu wyjazd zaczyna się od znajomych twarzy, a nie od tłumu obcych."
     ],
     "h2_s3": "Góry dla singli: Aprica, Livigno i Valtellina",
     "h3_s3_1": "World Winter Week Aprica, pięć dni w dobrym towarzystwie",
@@ -2065,15 +2065,15 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "s4_bullets": [
       "Wybierz jezioro, góry albo termy według liczby nocy, jaką możesz poświęcić, od jednej nocy na Gardzie do pięciu dni w Aprica.",
       "Zarezerwuj kartą na nightlifemilan.com i sprawdź opłatę Servizio di Conciergerie & Transaction Fees (20%), a dla Aprica (15%).",
-      "Dołącz do mini-grupy WhatsApp Single Pass od 20 grudnia 2026, aby poznać towarzyszy podróży jeszcze przed wyjazdem.",
+      "Dołącz do mini-grupy WhatsApp Single Pass od 26 grudnia 2026, aby poznać towarzyszy podróży jeszcze przed wyjazdem.",
       "Zaplanuj powrót na 1 stycznia: z Gardy w godzinę i piętnaście minut, z gór z zapasem czasu na drogę."
     ],
     "s5_p1": "Dress code zależy od miejsca. Na JustMe Garda Lake wieczór nosi nazwę rouge, więc warto wybrać strój elegancki z czerwonym akcentem, a na Terme di Sirmione obowiązują zasady obiektu termalnego, dlatego zabierz kostium, klapki i ręcznik zgodnie z instrukcją recepcji. W górach wygoda ma pierwszeństwo: ciepła kurtka, buty z dobrą przyczepnością i warstwy ubrań, zwłaszcza na kolację w chacie, do której dojeżdża się skuterem śnieżnym lub ratrakiem. Docelowa grupa to dorośli single i znajomi podróżujący razem, a w Como mówimy wprost o publiczności dorosłej. Przychodź punktualnie, bo wejścia i kolacje mają stałe godziny.",
     "s5_p2": "Dla osoby podróżującej samotnie najlepsza jest rezerwacja pojedynczego miejsca, a dla grup stolik: stoliki VIP w JustMe Garda Lake kosztują od 440 do 2.000 EUR. Bądźmy szczerzy co do dostępności. Z obiektów termalnych tylko Terme di Sirmione ma potwierdzoną taryfę 2027, a QC Terme Milano, Bormio i San Pellegrino są na liście oczekujących i mają status TBA. Palace Hotel Como jest wyprzedany. Nie obiecujemy miejsc, których jeszcze nie ma, i nie udajemy, że oferta jest pełna, bo wolimy, żeby wybór dotyczył tego, co naprawdę można dziś zarezerwować.",
-    "s6_p1": "Rezerwacja odbywa się wyłącznie kartą na nightlifemilan.com albo przez oficjalny link do płatności kartą wysłany na WhatsApp pod numer +39 351 912 7047. Przy zamówieniu doliczana jest opłata Servizio di Conciergerie & Transaction Fees (20%), a dla World Winter Week Aprica (15%). Obsługiwane są Apple Pay, Google Pay, Klarna i Scalapay, więc płatność można rozłożyć lub zatwierdzić jednym dotknięciem. Mini-grupy WhatsApp Single Pass otwierają się 20 grudnia 2026 i pozwalają ustalić wspólny dojazd oraz godzinę spotkania, zanim ruszycie w drogę. Zachowaj potwierdzenie płatności na wejście.",
+    "s6_p1": "Rezerwacja odbywa się wyłącznie kartą na nightlifemilan.com albo przez oficjalny link do płatności kartą wysłany na WhatsApp pod numer +39 351 912 7047. Przy zamówieniu doliczana jest opłata Servizio di Conciergerie & Transaction Fees (20%), a dla World Winter Week Aprica (15%). Obsługiwane są Apple Pay, Google Pay, Klarna i Scalapay, więc płatność można rozłożyć lub zatwierdzić jednym dotknięciem. Mini-grupy WhatsApp Single Pass otwierają się 26 grudnia 2026 i pozwalają ustalić wspólny dojazd oraz godzinę spotkania, zanim ruszycie w drogę. Zachowaj potwierdzenie płatności na wejście.",
     "s6_p2": "Do JustMe Garda Lake w Lonato del Garda dojedziesz z Mediolanu w około godzinę i piętnaście minut, autostradą A4 albo pociągiem szybkiej kolei, a ostatni odcinek do Via Lavagnone 13 najwygodniej pokonać samochodem lub taksówką zamówioną z wyprzedzeniem. Do Sirmione zaplanuj parking przed wieczorem, bo po północy ruch na drogach nad jeziorem bywa gęsty. W górach noc kończy się wcześniej, więc ustal, kto prowadzi, i nigdy nie wsiadaj za kierownicę po alkoholu. Zimą weź łańcuchy lub opony zimowe, a powrót zaplanuj na 1 stycznia po południu.",
     "faq1_q": "Czy mogę pojechać sam lub sama na Sylwestra nad Gardę?",
-    "faq1_a": "Tak. JustMe Garda Lake i Terme di Sirmione są dobrze dopasowane do osób podróżujących samotnie. Wejście po kolacji kosztuje 20 EUR, a wieczór w termach 198 EUR. Mini-grupy WhatsApp Single Pass otwierają się 20 grudnia 2026, więc możesz poznać innych uczestników przed wyjazdem. Płatność wyłącznie kartą na nightlifemilan.com, z opłatą (20%) przy zamówieniu.",
+    "faq1_a": "Tak. JustMe Garda Lake i Terme di Sirmione są dobrze dopasowane do osób podróżujących samotnie. Wejście po kolacji kosztuje 20 EUR, a wieczór w termach 198 EUR. Mini-grupy WhatsApp Single Pass otwierają się 26 grudnia 2026, więc możesz poznać innych uczestników przed wyjazdem. Płatność wyłącznie kartą na nightlifemilan.com, z opłatą (20%) przy zamówieniu.",
     "faq2_q": "Które termy mają potwierdzoną cenę na Sylwestra 2027?",
     "faq2_a": "Na dziś tylko Terme di Sirmione - SPA & Thermal Garden, dawniej Aquaria, z ceną 198 EUR i godzinami 19:00-03:00. QC Terme Milano, Bormio i San Pellegrino są na liście oczekujących ze statusem TBA, więc nie można ich jeszcze zarezerwować. Gdy cena zostanie potwierdzona, pojawi się na nightlifemilan.com.",
     "faq3_q": "Czy mogę zarezerwować pokój jednoosobowy i dojechać pociągiem?",

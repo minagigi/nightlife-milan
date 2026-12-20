@@ -32,7 +32,7 @@ export const TERRAZZA_DUOMO_FEE_RATE = 0.20 as const;
 export const NON_PARTNER_FEE_RATE = 0.20 as const;
 export const APRICA_FEE_RATE = 0.15 as const;
 
-export const WHATSAPP_MINI_GROUP_START_DATE_ISO = '2026-12-20';
+export const WHATSAPP_MINI_GROUP_START_DATE_ISO = '2026-12-26';
 
 export const SPOKEN_LANGUAGE_OPTIONS: readonly string[] = [
   'Italiano',
@@ -2136,9 +2136,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Single Pass Prevendita Anticipata (entro 00:00)',
     titleEn: 'Single Pass Early Bird (before 00:00)',
     descriptionIt:
-      'Ingresso singolo garantito entro mezzanotte con accesso al mini-gruppo WhatsApp dal 20 dicembre ed entrata unita in lista Nightlife Milan.',
+      'Ingresso singolo garantito entro mezzanotte con accesso al mini-gruppo WhatsApp dal 26 dicembre ed entrata unita in lista Nightlife Milan.',
     descriptionEn:
-      'Guaranteed pre-midnight admission with official Dec 20 WhatsApp mini-group matching and coordinated Nightlife Milan entry.',
+      'Guaranteed pre-midnight admission with official Dec 26 WhatsApp mini-group matching and coordinated Nightlife Milan entry.',
     arrivalTime: '23:00',
     basePriceCents: 2000,
     guestsPerUnit: 1,
@@ -2353,9 +2353,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Single Pass Prevendita Anticipata dalle 23:00 (Flûte + 1 Consumazione)',
     titleEn: 'Single Pass Early Bird from 23:00 (Flûte + 1 Drink)',
     descriptionIt:
-      'Ingresso dalle 23:00 con flûte per il countdown e 1 drink inclusi, abbinato al mini-gruppo internazionale dal 20 dicembre.',
+      'Ingresso dalle 23:00 con flûte per il countdown e 1 drink inclusi, abbinato al mini-gruppo internazionale dal 26 dicembre.',
     descriptionEn:
-      'Club admission from 23:00 including midnight sparkling flûte and 1 drink, matched in our Dec 20 international WhatsApp mini-group.',
+      'Club admission from 23:00 including midnight sparkling flûte and 1 drink, matched in our Dec 26 international WhatsApp mini-group.',
     arrivalTime: '23:00',
     basePriceCents: 4500,
     guestsPerUnit: 1,
@@ -2372,9 +2372,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Tutta la Notte: Gran Cenone 5 Portate + Quota Tavolo VIP Pista',
     titleEn: 'All-Night: 5-Course Gatsby Gala Dinner + Shared Dancefloor VIP Table',
     descriptionIt:
-      'La formula di punta 30–49 sotto la Torre Branca: cena gourmet servita alle 20:00 al tavolo social + quota tavolo VIP Pista per tutta la notte.',
+      'La formula di punta 30–49 sotto la Torre Branca: cena gourmet servita alle 20:00 al Tavolo Social (6–10 persone) + quota Tavolo VIP Pista con 1 bottiglia di champagne da condividere, per tutta la notte.',
     descriptionEn:
-      'Premier 30–49 package under Torre Branca: seated 5-course gourmet dinner at 20:00 plus a guaranteed seat at a shared VIP bottle table till 05:30.',
+      'Premier 30–49 package under Torre Branca: seated 5-course gourmet dinner at 20:00 at a Social Table of 6–10 guests plus a guaranteed seat at a shared VIP table with 1 bottle of champagne to share till 05:30.',
     arrivalTime: '20:00',
     basePriceCents: 40000,
     guestsPerUnit: 1,
@@ -2390,9 +2390,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Gran Cenone di Gala Servito 5 Portate al Tavolo Social',
     titleEn: '5-Course Served Gala Dinner at 30–49 Social Table',
     descriptionIt:
-      'Dalle 20:00. Menu 5 portate gourmet, vini selezionati inclusi, Dinner Show Il Grande Gatsby e accesso completo alla festa.',
+      'Dalle 20:00 al Tavolo Social (6–10 persone). Menu 5 portate gourmet, vini selezionati inclusi, Dinner Show Il Grande Gatsby e accesso completo alla festa.',
     descriptionEn:
-      'From 20:00. Five-course luxury gala dinner with curated wines, live Great Gatsby show, and full nightclub admission.',
+      'From 20:00 at a Social Table of 6–10 guests. Five-course luxury gala dinner with curated wines, live Great Gatsby show, and full nightclub admission.',
     arrivalTime: '20:00',
     basePriceCents: 30000,
     guestsPerUnit: 1,
@@ -2423,9 +2423,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Quota Tavolo VIP Pista Condiviso (600€ / 6 quote)',
     titleEn: 'Shared Dancefloor VIP Table Quota (€600 / 6 shares)',
     descriptionIt:
-      'Tavolo VIP Pista condiviso tra 6 ospiti singoli selezionati fascia 30–49, con salto fila e bottiglie.',
+      'Tavolo VIP Pista condiviso tra 6 ospiti singoli selezionati fascia 30–49, con salto fila e 1 bottiglia di champagne da condividere.',
     descriptionEn:
-      'Shared Dancefloor VIP table split among 6 verified 30–49 solo guests with priority entry and bottle service.',
+      'Shared Dancefloor VIP table split among 6 verified 30–49 solo guests with priority entry and 1 bottle of champagne to share.',
     arrivalTime: '23:30',
     basePriceCents: 10000,
     guestsPerUnit: 1,
@@ -2439,9 +2439,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Single Pass Dopocena Torre Branca (1 Drink Premium)',
     titleEn: 'Torre Branca After-Dinner Single Pass (1 Premium Drink)',
     descriptionIt:
-      'Ingresso dalle 23:30 con 1 drink premium e coordinamento nel mini-gruppo WhatsApp fascia 30–49 dal 20 dicembre.',
+      'Ingresso dalle 23:30 con 1 drink premium e coordinamento nel mini-gruppo WhatsApp fascia 30–49 dal 26 dicembre.',
     descriptionEn:
-      'Admission from 23:30 with 1 premium drink and matched Dec 20 WhatsApp mini-group coordination.',
+      'Admission from 23:30 with 1 premium drink and matched Dec 26 WhatsApp mini-group coordination.',
     arrivalTime: '23:30',
     basePriceCents: 8000,
     guestsPerUnit: 1,

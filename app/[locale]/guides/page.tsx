@@ -568,8 +568,8 @@ const GUIDE_META: Record<
     categoryIt: "Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp",
     readTimeEn: '12 min read',
     readTimeIt: '12 min di lettura',
-    badgeEn: "Single Pass · WhatsApp Groups Dec 20 · 10 Languages",
-    badgeIt: "Single Pass · Mini-Gruppi dal 20/12 · 10 Lingue",
+    badgeEn: "Single Pass · WhatsApp Groups Dec 26 · 10 Languages",
+    badgeIt: "Single Pass · Mini-Gruppi dal 26/12 · 10 Lingue",
   },
   'g-177': {
     categoryEn: "Milan Singles Bars, Clubs & Events · 2027 & NYE",

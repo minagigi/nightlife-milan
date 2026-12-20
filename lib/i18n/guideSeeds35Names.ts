@@ -979,12 +979,12 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     pt: { name: 'Capodanno Single Fuori Porta · Garda, Alpi & Terme', shortName: 'Capodanno Single Fuori Porta', zone: 'JustMe Garda 20/70/130 · Sirmione SPA 198 · Aprica' },
   },
   'g-176': {
-    en: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
-    it: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
-    es: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
-    fr: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
-    de: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
-    pt: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 20 · 10 Languages' },
+    en: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
+    it: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
+    es: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
+    fr: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
+    de: { name: 'Singles Shared Tables & WhatsApp Mini-Groups 2027', shortName: 'Singles Shared Tables & What', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
+    pt: { name: 'Cenone Single & Tavoli Condivisi · Mini-Gruppi WhatsApp', shortName: 'Cenone Single & Tavoli Condi', zone: 'Single Pass · WhatsApp Groups Dec 26 · 10 Languages' },
   },
   'g-177': {
     en: { name: 'Milan Singles Bars, Clubs & Events · 2027 & NYE', shortName: 'Milan Singles Bars, Clubs & ', zone: '365-Day Singles Guide + Dec 31 Social Tables' },

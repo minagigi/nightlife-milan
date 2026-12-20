@@ -894,7 +894,7 @@ export default function SinglePassStorefront({
         </div>
       </section>
 
-      {/* Dark Process Timeline + Dec 20 WhatsApp Mini-Group Section (#050505) */}
+      {/* Dark Process Timeline + Dec 26 WhatsApp Mini-Group Section (#050505) */}
       <section
         id="come-funziona-single-pass"
         className="border-b border-[#F6F1E7]/14 bg-[#050505] px-4 py-12 text-[#F6F1E7] sm:px-6 lg:px-8"

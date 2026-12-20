@@ -430,7 +430,7 @@ export function buildStaffActivationEmail(
       Nuovo ordine pagato #${escapeHtml(order.id)} · ${escapeHtml(venueNames)} (${headcount} pax)
     </h1>
     <p style="margin:0 0 18px;font-size:14px;line-height:1.5;color:#C2B9AA;">
-      Ordine online confermato e saldato. Registrare gli ospiti in lista / tavolo NIGHTLIFE MILAN presso ${escapeHtml(venueNames)}${hasSinglePassItems ? ' e gestire l’inserimento nel mini-gruppo WhatsApp Single Pass dal 20 dicembre 2026' : ''}.
+      Ordine online confermato e saldato. Registrare gli ospiti in lista / tavolo NIGHTLIFE MILAN presso ${escapeHtml(venueNames)}${hasSinglePassItems ? ' e gestire l’inserimento nel mini-gruppo WhatsApp Single Pass dal 26 dicembre 2026' : ''}.
     </p>
 
     <div style="background:#17130D;border:1px solid #D4AF37;padding:16px;margin-bottom:18px;font-size:14px;line-height:1.7;">

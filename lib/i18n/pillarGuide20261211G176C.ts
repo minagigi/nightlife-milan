@@ -182,7 +182,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h2_s1": "Silvester pre singles v Miláne: prečo sa nevypláca rezervovať VIP stôl sám",
     "h3_s1_intro": "Problém a odpoveď systému Single Pass",
     "lead_pre": "Kto chce osláviť silvestrovskú noc v Miláne bez spoločnosti, nemusí zostať bokom, a preto začína od",
-    "lead_post": ". VIP stôl v Miláne stojí od 600 do 1.500 EUR a nikto ho nechce platiť sám. Náš vlastný systém umožňuje zaplatiť jednu individuálnu vstupenku kartou na nightlifemilan.com bez kúpy celého stola. Pineta začína na 48 EUR online namiesto 40 EUR, REPVBLIC na 54 EUR namiesto 45 EUR a Cenone v 55 Milano stojí online 192 EUR namiesto 160 EUR. Platba prebieha iba kartou s poplatkom za concierge službu a transakčné poplatky (20%), dostupné sú Klarna, Scalapay, Affirm, Afterpay, Apple Pay a Google Pay. Od 20. decembra 2026 vstúpite do overenej WhatsApp skupiny.",
+    "lead_post": ". VIP stôl v Miláne stojí od 600 do 1.500 EUR a nikto ho nechce platiť sám. Náš vlastný systém umožňuje zaplatiť jednu individuálnu vstupenku kartou na nightlifemilan.com bez kúpy celého stola. Pineta začína na 48 EUR online namiesto 40 EUR, REPVBLIC na 54 EUR namiesto 45 EUR a Cenone v 55 Milano stojí online 192 EUR namiesto 160 EUR. Platba prebieha iba kartou s poplatkom za concierge službu a transakčné poplatky (20%), dostupné sú Klarna, Scalapay, Affirm, Afterpay, Apple Pay a Google Pay. Od 26. decembra 2026 vstúpite do overenej WhatsApp skupiny.",
     "deep_p2": "Pineta Milano na Via Messina 38 je prirodzenou voľbou pre ľudí od osemnástich do dvadsiatich deviatich rokov, v niektorých prípadoch až do tridsiatich dvoch. Buffet a Club stojí 40 EUR podľa cenníka a 48 EUR online, zatiaľ čo Gran Cenone Moulin Rouge stúpa zo 160 EUR na 192 EUR online. Kto nechce kupovať celý stôl, môže si vziať individuálny podiel vo zdieľanom VIP stole. REPVBLIC Milano na Piazza della Repubblica 12 priťahuje medzinárodné publikum vo veku od dvadsiatich troch do tridsiatich ôsmich rokov: vstup na večer stojí 45 EUR podľa cenníka a 54 EUR online, VIP stoly začínajú na 600 EUR a siahajú až do 1.200 EUR.",
     "deep_p3": "55 Milano na Via Piero della Francesca 55 cieli na ľudí od dvadsiatich ôsmich do päťdesiat rokov: Buffet stojí 100 EUR podľa cenníka a 120 EUR online, Cenone 160 EUR a online 192 EUR, VIP stôl 350 EUR. Just Me Milano pri Torre Branca ponúka Dopocena od 80 do 96 EUR a Gran Cenone od 300 do 360 EUR. Bobino na Navigli obsluhuje vekové pásmo tridsať až päťdesiat rokov, s Cenone od 120 do 144 EUR a Party od 35-50 do 42-60 EUR. Pridajte TOM. The Ordinary Market na Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 70 a 40-50 EUR. Rezervujte si miesto včas.",
     "h3_s1_t1": "Podniky systému Single Pass s overenými cenami",
@@ -191,7 +191,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Single Pass",
         "district": "celé Miláno",
-        "formulaNote": "Jedna individuálna vstupenka, zdieľaný stôl a overená WhatsApp skupina so spolustolovníkmi od 20. decembra",
+        "formulaNote": "Jedna individuálna vstupenka, zdieľaný stôl a overená WhatsApp skupina so spolustolovníkmi od 26. decembra",
         "priceSummary": "Podľa zvoleného podniku, platba iba kartou",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -324,7 +324,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Stôl zvyčajne zhromažďuje ľudí podobného veku, takže rozhovor začína prirodzene a bez námahy hneď po príchode.",
       "Ak chcete sedieť pri jednom stole s priateľom alebo priateľkou, uveďte to pri registrácii a pokúsime sa vás udržať spolu."
     ],
-    "h2_s4": "Krok 3: overená WhatsApp skupina od 20. decembra 2026",
+    "h2_s4": "Krok 3: overená WhatsApp skupina od 26. decembra 2026",
     "h3_s4_1": "Ako sa otvára mini-skupina",
     "s4_p1": "Dvadsiaty december 2026 je oficiálny dátum otvorenia mini-skupín. Od tohto dňa sa každý, kto zaplatil svoju vstupenku, pridá do overenej WhatsApp skupiny s ostatnými ľuďmi od rovnakého stola a z rovnakého vekového pásma. Čas, ktorý zostáva do 31. decembra, je určený na prelomenie ľadov: môžete sa predstaviť, vymeniť si hudbu a dohodnúť miesto stretnutia. Keď potom prídete pred vchod podniku, nestretnete cudzincov, ale ľudí, s ktorými ste sa už niekoľko dní predtým rozprávali.",
     "h3_s4_2": "Stretnutie a spoločný vstup",
@@ -332,7 +332,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h3_s4_3": "Kontrolný zoznam od platby po prípitok",
     "s4_bullets": [
       "Po platbe kartou dostanete potvrdenie a uvediete svoj vek a jazyk, aby ste boli pripravení na zostavenie stola.",
-      "Od 20. decembra 2026 vás pridáme do overenej mini-skupiny WhatsApp vášho stola s ľuďmi, ktorí s vami budú sedieť.",
+      "Od 26. decembra 2026 vás pridáme do overenej mini-skupiny WhatsApp vášho stola s ľuďmi, ktorí s vami budú sedieť.",
       "V posledných dňoch potvrdíte miesto stretnutia a čas príchodu s ostatnými členmi tejto skupiny pred vstupom.",
       "Dňa 31. decembra prídete spolu s nimi, vstúpite bez stresu a pripravíte sa na polnočný prípitok v novej spoločnosti."
     ],
@@ -341,7 +341,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "s6_p1": "Platba prebieha výhradne kartou na nightlifemilan.com alebo cez oficiálny odkaz na platbu kartou zaslaný cez WhatsApp +39 351 912 7047. Online cena zahŕňa poplatok za concierge službu a transakčné poplatky (20%), ktorý vidíte transparentne ešte pred potvrdením. K dispozícii sú Apple Pay, Google Pay, Klarna, Scalapay, Affirm a Afterpay, aby ste mohli rozdeliť výdavok na viac splátok tam, kde je to možné. Po platbe dostanete písomné potvrdenie a prejdete k zadaniu veku a jazyka. Iné spôsoby platby neprijímame.",
     "s6_p2": "Aby ste sa dostali na miesto a späť bez problémov, naplánujte dopravu vopred. V noci z 31. decembra premáva milánske metro a mestská doprava podľa osobitného režimu, preto si pred odchodom skontrolujte oznamy ATM. Pineta na Via Messina, REPVBLIC na Piazza della Repubblica a Just Me pri Torre Branca sú dobre dostupné metrom alebo taxíkom, kým Navigli, kde sídli Bobino, vyžadujú viac času pre davy. Taxíky a služby odvozu sú po polnoci veľmi vyťažené a parkovanie v centre je veľmi obmedzené. Počítajte s trpezlivosťou.",
     "faq1_q": "Ako funguje individuálna vstupenka Single Pass na silvestra?",
-    "faq1_a": "Vyberiete podnik a formulu, zaplatíte jednu vstupenku kartou na nightlifemilan.com a uvediete vek a jazyk. Nekupujete celý stôl za 600 alebo 1.500 EUR. Od 20. decembra 2026 vstúpite do overenej WhatsApp skupiny s ľuďmi, ktorí budú zdieľať váš stôl.",
+    "faq1_a": "Vyberiete podnik a formulu, zaplatíte jednu vstupenku kartou na nightlifemilan.com a uvediete vek a jazyk. Nekupujete celý stôl za 600 alebo 1.500 EUR. Od 26. decembra 2026 vstúpite do overenej WhatsApp skupiny s ľuďmi, ktorí budú zdieľať váš stôl.",
     "faq2_q": "Čo sa stane, ak niekto zo skupiny zruší účasť?",
     "faq2_a": "Stôl zostáva platný a ostatné miesta nie sú ovplyvnené. Systém sa snaží uvoľnené miesto znova obsadiť a vy si ponechávate svoju vstupenku. Pri akejkoľvek otázke o zrušení alebo zmene stola napíšte na WhatsApp +39 351 912 7047 a náš tím vám pomôže podľa konkrétneho prípadu.",
     "faq3_q": "Je moje telefónne číslo v skupine WhatsApp súkromné?",
@@ -355,7 +355,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h2_s1": "Silvestrovo za samske v Milanu: zakaj VIP mize ne rezervirati sam",
     "h3_s1_intro": "Težava in odgovor sistema Single Pass",
     "lead_pre": "Kdor želi silvestrsko noč v Milanu preživeti brez lastne družbe, ne mora ostati ob strani, zato začne pri",
-    "lead_post": ". VIP miza v Milanu stane od 600 do 1.500 EUR in je nihče noče plačati sam. Naš lastni sistem omogoča, da s kartico na nightlifemilan.com plačate eno individualno vstopnino, brez nakupa cele mize. Pineta se začne pri 48 EUR na spletu namesto 40 EUR, REPVBLIC pri 54 EUR namesto 45 EUR, Cenone v 55 Milano pa stane na spletu 192 EUR namesto 160 EUR. Plačilo poteka samo s kartico, s pristojbino za concierge storitev in transakcijskimi stroški (20%), na voljo so Klarna, Scalapay, Affirm, Afterpay, Apple Pay in Google Pay. Od 20. decembra 2026 vstopite v preverjeno skupino WhatsApp.",
+    "lead_post": ". VIP miza v Milanu stane od 600 do 1.500 EUR in je nihče noče plačati sam. Naš lastni sistem omogoča, da s kartico na nightlifemilan.com plačate eno individualno vstopnino, brez nakupa cele mize. Pineta se začne pri 48 EUR na spletu namesto 40 EUR, REPVBLIC pri 54 EUR namesto 45 EUR, Cenone v 55 Milano pa stane na spletu 192 EUR namesto 160 EUR. Plačilo poteka samo s kartico, s pristojbino za concierge storitev in transakcijskimi stroški (20%), na voljo so Klarna, Scalapay, Affirm, Afterpay, Apple Pay in Google Pay. Od 26. decembra 2026 vstopite v preverjeno skupino WhatsApp.",
     "deep_p2": "Pineta Milano na naslovu Via Messina 38 je naravna izbira za osebe med osemnajstim in devetindvajsetim letom, v nekaterih primerih do dvaintridesetega. Buffet in Club stane 40 EUR po ceniku in 48 EUR na spletu, Gran Cenone Moulin Rouge pa se z 160 EUR dvigne na 192 EUR na spletu. Kdor noče kupiti cele mize, lahko vzame individualni delež pri skupni VIP mizi. REPVBLIC Milano na Piazza della Repubblica 12 privablja mednarodno občinstvo med triindvajsetim in osemintridesetim letom: vstop za večer stane 45 EUR po ceniku in 54 EUR na spletu, VIP mize pa se začnejo pri 600 EUR in dosežejo 1.200 EUR.",
     "deep_p3": "55 Milano na naslovu Via Piero della Francesca 55 cilja na starost od osemindvajset do petdeset let: Buffet stane 100 EUR po ceniku in 120 EUR na spletu, Cenone 160 EUR oziroma 192 EUR na spletu, VIP miza pa 350 EUR. Just Me Milano ob Torre Branca ponuja Dopocena od 80 do 96 EUR in Gran Cenone od 300 do 360 EUR. Bobino ob Navigli streže starostni skupini od trideset do petdeset let, s Cenone od 120 do 144 EUR in Party od 35-50 do 42-60 EUR. Dodajte še TOM. The Ordinary Market na Via Molino delle Armi 16 in MIB Piazza Affari s cenami 160, 70 in 40-50 EUR. Mesto si zagotovite pravočasno.",
     "h3_s1_t1": "Lokali sistema Single Pass s preverjenimi cenami",
@@ -364,7 +364,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "Single Pass",
         "district": "vse Milano",
-        "formulaNote": "Ena individualna vstopnina, skupna miza in preverjena skupina WhatsApp s sosedi za mizo od 20. decembra",
+        "formulaNote": "Ena individualna vstopnina, skupna miza in preverjena skupina WhatsApp s sosedi za mizo od 26. decembra",
         "priceSummary": "Glede na izbran lokal, plačilo samo s kartico",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -497,7 +497,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Miza običajno zbere ljudi podobne starosti, zato se pogovor začne naravno in brez napora takoj po prihodu v lokal.",
       "Če želite sedeti za isto mizo s prijateljem ali prijateljico, to navedite ob registraciji in poskusili vas bomo ohraniti skupaj."
     ],
-    "h2_s4": "Korak 3: preverjena skupina WhatsApp od 20. decembra 2026",
+    "h2_s4": "Korak 3: preverjena skupina WhatsApp od 26. decembra 2026",
     "h3_s4_1": "Kako se odpre mini skupina",
     "s4_p1": "Dvajseti december 2026 je uradni datum odprtja mini skupin. Od tega dne naprej se vsak, ki je plačal svojo vstopnino, doda v preverjeno skupino WhatsApp z drugimi ljudmi od iste mize in iz iste starostne skupine. Čas, ki ostane do 31. decembra, je namenjen prebijanju ledu: lahko se predstavite, izmenjate glasbo in se dogovorite za mesto srečanja. Ko nato pridete pred vhod lokala, ne srečate neznancev, ampak ljudi, s katerimi ste se že več dni prej pogovarjali.",
     "h3_s4_2": "Srečanje in skupni vstop",
@@ -505,7 +505,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h3_s4_3": "Kontrolni seznam od plačila do nazdravljanja",
     "s4_bullets": [
       "Po plačilu s kartico prejmete potrditev in navedete svojo starost in jezik, da ste pripravljeni na sestavo mize.",
-      "Od 20. decembra 2026 vas dodamo v preverjeno mini skupino WhatsApp vaše mize z ljudmi, ki bodo sedeli z vami.",
+      "Od 26. decembra 2026 vas dodamo v preverjeno mini skupino WhatsApp vaše mize z ljudmi, ki bodo sedeli z vami.",
       "V zadnjih dneh z drugimi člani te skupine potrdite mesto srečanja in uro prihoda pred vstopom v lokal.",
       "Dne 31. decembra pridete skupaj z njimi, vstopite brez stresa in se pripravite na polnočno nazdravljanje v novi družbi."
     ],
@@ -514,7 +514,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "s6_p1": "Plačilo poteka izključno s kartico na nightlifemilan.com ali prek uradne povezave za plačilo s kartico, poslane po WhatsAppu na +39 351 912 7047. Spletna cena vključuje pristojbino za concierge storitev in transakcijske stroške (20%), ki ju pregledno vidite, preden potrdite. Na voljo so Apple Pay, Google Pay, Klarna, Scalapay, Affirm in Afterpay, da lahko strošek razdelite na več obrokov, kjer je to mogoče. Po plačilu prejmete pisno potrditev in nadaljujete z vnosom starosti in jezika. Drugih načinov plačila ne sprejemamo.",
     "s6_p2": "Da boste do lokala in nazaj prišli brez težav, prevoz načrtujte vnaprej. V noči na 31. december milanska podzemna železnica in mestni promet delujeta po posebnem urniku, zato pred odhodom preverite obvestila podjetja ATM. Pineta na Via Messina, REPVBLIC na Piazza della Repubblica in Just Me ob Torre Branca so dobro dostopni s podzemno železnico ali taksijem, medtem ko Navigli, kjer stoji Bobino, zaradi množic zahtevajo več časa. Taksiji in prevozne storitve so po polnoči zelo zasedeni, parkiranje v središču pa je zelo omejeno. Računajte s potrpežljivostjo.",
     "faq1_q": "Kako deluje individualna vstopnina Single Pass za silvestrovo?",
-    "faq1_a": "Izberete lokal in formulo, plačate eno vstopnino s kartico na nightlifemilan.com in navedete starost ter jezik. Ne kupujete cele mize za 600 ali 1.500 EUR. Od 20. decembra 2026 vstopite v preverjeno skupino WhatsApp z ljudmi, ki bodo delili vašo mizo.",
+    "faq1_a": "Izberete lokal in formulo, plačate eno vstopnino s kartico na nightlifemilan.com in navedete starost ter jezik. Ne kupujete cele mize za 600 ali 1.500 EUR. Od 26. decembra 2026 vstopite v preverjeno skupino WhatsApp z ljudmi, ki bodo delili vašo mizo.",
     "faq2_q": "Kaj se zgodi, če kdo iz skupine odpove?",
     "faq2_a": "Miza ostane veljavna in druga mesta niso prizadeta. Sistem skuša sprostjeno mesto znova zapolniti, vi pa obdržite svojo vstopnino. Pri kakršnem koli vprašanju o odpovedi ali zamenjavi mize pišite na WhatsApp +39 351 912 7047 in naša ekipa vam bo pomagala glede na vaš primer.",
     "faq3_q": "Je moja telefonska številka v skupini WhatsApp zasebna?",
@@ -528,16 +528,16 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h2_s1": "Nyårsmiddag och fester för singlar i Milano 2027",
     "h3_s1_intro": "Problemet med ett VIP-bord som ingen vill boka ensam",
     "lead_pre": "Nyår som singel i Milano behöver inte betyda ett dyrt bord för sex personer, eftersom du kan boka en enda plats genom",
-    "lead_post": ". Systemet fungerar så att du betalar en individuell kvot med kort, fyller i åldersgrupp och språk och från den 20 december 2026 hamnar i en verifierad WhatsApp-minigrupp med dina bordsgrannar. Priserna är verifierade: Pineta Milano Buffet och Club 40 EUR i listpris, 48 EUR i onlinekassan, Gran Cenone Moulin Rouge 160 EUR mot 192 EUR online, REPVBLIC 45 EUR mot 54 EUR och 55 Milano Cenone 160 EUR mot 192 EUR. Betalningen sker bara med kort på nightlifemilan.com, med conciergeavgift och transaktionsavgifter (20%).",
+    "lead_post": ". Systemet fungerar så att du betalar en individuell kvot med kort, fyller i åldersgrupp och språk och från den 26 december 2026 hamnar i en verifierad WhatsApp-minigrupp med dina bordsgrannar. Priserna är verifierade: Pineta Milano Buffet och Club 40 EUR i listpris, 48 EUR i onlinekassan, Gran Cenone Moulin Rouge 160 EUR mot 192 EUR online, REPVBLIC 45 EUR mot 54 EUR och 55 Milano Cenone 160 EUR mot 192 EUR. Betalningen sker bara med kort på nightlifemilan.com, med conciergeavgift och transaktionsavgifter (20%).",
     "deep_p2": "Pineta Milano på Via Messina 38 riktar sig till gäster mellan 18 och 29 eller 32 år och är den mest tillgängliga ingången: Buffet och Club kostar 40 EUR i listpris och 48 EUR i onlinekassan, medan Gran Cenone Moulin Rouge ligger på 160 EUR mot 192 EUR online, med möjlighet att köpa en kvot i ett delat VIP-bord. REPVBLIC Milano på Piazza della Repubblica 12 samlar en internationell publik mellan 23 och 38 år, med inträde för 45 EUR mot 54 EUR online och VIP-bord på 600 respektive 1.200 EUR. Dessa två adresser visar hur stor skillnaden är mellan en egen kvot och ett helt bord.",
-    "deep_p3": "55 Milano på Via Piero della Francesca 55 vänder sig till 28 till 50 år och erbjuder Buffet för 100 EUR mot 120 EUR, Cenone för 160 EUR mot 192 EUR och VIP för 350 EUR. Just Me Milano vid Torre Branca har en internationell publik mellan 25 och 50 år, med Dopocena för 80 EUR mot 96 EUR och Gran Cenone för 300 EUR mot 360 EUR. Bobino vid Navigli passar 30 till 50 år med Cenone för 120 EUR mot 144 EUR och Party för 35 till 50 EUR mot 42 till 60 EUR. Boka tidigt, eftersom de populäraste borden fylls först och minigrupperna öppnar den 20 december.",
+    "deep_p3": "55 Milano på Via Piero della Francesca 55 vänder sig till 28 till 50 år och erbjuder Buffet för 100 EUR mot 120 EUR, Cenone för 160 EUR mot 192 EUR och VIP för 350 EUR. Just Me Milano vid Torre Branca har en internationell publik mellan 25 och 50 år, med Dopocena för 80 EUR mot 96 EUR och Gran Cenone för 300 EUR mot 360 EUR. Bobino vid Navigli passar 30 till 50 år med Cenone för 120 EUR mot 144 EUR och Party för 35 till 50 EUR mot 42 till 60 EUR. Boka tidigt, eftersom de populäraste borden fylls först och minigrupperna öppnar den 26 december.",
     "h3_s1_t1": "Jämförelse av lokaler och individuella formler",
     "thT1Formula": "Individuell formel",
     "t1Rows": [
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Hela Milano",
-        "formulaNote": "En individuell kvot vid ett delat bord, med åldersgrupp, språk och WhatsApp-minigrupp från 20 december 2026",
+        "formulaNote": "En individuell kvot vid ett delat bord, med åldersgrupp, språk och WhatsApp-minigrupp från 26 december 2026",
         "priceSummary": "Från en kvot per person, kortbetalning med conciergeavgift (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -607,7 +607,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Singel som vill ha en enkel start",
-        "col2": "Välj en individuell kvot i Single Pass, fyll i ålder och språk och vänta på minigruppen den 20 december",
+        "col2": "Välj en individuell kvot i Single Pass, fyll i ålder och språk och vänta på minigruppen den 26 december",
         "col3": "Från 48 EUR online, kortbetalning med avgifter (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -660,24 +660,24 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     ],
     "h2_s3": "Steg 2: åldersgrupp och talat språk",
     "h3_s3_1": "Tio språk och en tydlig åldersgrupp",
-    "s3_p1": "När kvoten är vald fyller du i två uppgifter som styr hela upplevelsen: din åldersgrupp och det språk du talar. Systemet stöder tio språk, nämligen italienska, engelska, spanska, franska, tyska, portugisiska, nederländska, ryska, arabiska och kinesiska. Åldersgruppen gör att du hamnar bland människor i ungefär samma skede av livet, vilket i praktiken betyder att en gäst på 24 inte placeras bredvid någon på 52. Uppgifterna används bara för att sätta ihop borden, och du kan alltid ändra dem innan minigrupperna öppnar den 20 december 2026, om något har ändrats.",
+    "s3_p1": "När kvoten är vald fyller du i två uppgifter som styr hela upplevelsen: din åldersgrupp och det språk du talar. Systemet stöder tio språk, nämligen italienska, engelska, spanska, franska, tyska, portugisiska, nederländska, ryska, arabiska och kinesiska. Åldersgruppen gör att du hamnar bland människor i ungefär samma skede av livet, vilket i praktiken betyder att en gäst på 24 inte placeras bredvid någon på 52. Uppgifterna används bara för att sätta ihop borden, och du kan alltid ändra dem innan minigrupperna öppnar den 26 december 2026, om något har ändrats.",
     "h3_s3_2": "Hur borden sätts ihop",
     "s3_p2": "Borden komponeras efter målgrupp, språk och lokal. Pineta samlar främst unga mellan 18 och 29 eller 32 år, REPVBLIC en internationell publik mellan 23 och 38, 55 Milano gäster mellan 28 och 50, medan Just Me vid Torre Branca och Bobino vid Navigli tar emot lite äldre sällskap. Om fem gäster talar spanska och engelska kan de få samma bord, så att samtalet flyter redan från förrätten. Målet är inte att fylla stolar utan att skapa ett bord där alla har något gemensamt att prata om vid midnatt.",
     "h3_s3_3": "Vad som skiljer en bra bordsgrupp",
     "s3_bullets": [
       "Åldersgruppen ger dig bordsgrannar i samma livsskede, så att samtalen kommer igång utan krångel redan under första rätten.",
       "Språket du väljer avgör vilka gäster du delar bord med, och tio språk täcker de flesta resenärer som kommer till Milano över nyår.",
-      "Du kan justera uppgifterna fram till den 20 december 2026, när de verifierade minigrupperna öppnas för varje bord.",
+      "Du kan justera uppgifterna fram till den 26 december 2026, när de verifierade minigrupperna öppnas för varje bord.",
       "För mogna singlar finns en egen urvalsguide över 40 och 50 år, som kompletterar den här genomgången av hur systemet fungerar."
     ],
-    "h2_s4": "Steg 3: WhatsApp-minigruppen från 20 december",
+    "h2_s4": "Steg 3: WhatsApp-minigruppen från 26 december",
     "h3_s4_1": "Bryt isen innan den 31 december",
-    "s4_p1": "Från den 20 december 2026, den officiella öppningsdagen, läggs du till i en verifierad WhatsApp-minigrupp tillsammans med de andra som delar ditt bord och din åldersgrupp. Tanken är enkel: ingen ska behöva sätta sig vid ett bord fullt av främlingar klockan nio på nyårsafton. I gruppen kan ni presentera er, berätta vilket språk ni föredrar, prata om vad ni ska ha på er och bestämma var ni ses. Efter ett par veckor av vardagliga meddelanden är isen redan bruten när ni väl möts, och kvällen kan börja som en fest bland nyfunna vänner.",
+    "s4_p1": "Från den 26 december 2026, den officiella öppningsdagen, läggs du till i en verifierad WhatsApp-minigrupp tillsammans med de andra som delar ditt bord och din åldersgrupp. Tanken är enkel: ingen ska behöva sätta sig vid ett bord fullt av främlingar klockan nio på nyårsafton. I gruppen kan ni presentera er, berätta vilket språk ni föredrar, prata om vad ni ska ha på er och bestämma var ni ses. Efter ett par veckor av vardagliga meddelanden är isen redan bruten när ni väl möts, och kvällen kan börja som en fest bland nyfunna vänner.",
     "h3_s4_2": "Mötesplats och gemensam ankomst",
     "s4_p2": "Gruppen är också det praktiska verktyget för själva kvällen. Ni kommer överens om en mötesplats nära lokalen, till exempel vid Piazza della Repubblica om ni ska till REPVBLIC, eller vid Torre Branca för Just Me, och går sedan in tillsammans vid dörren den 31 december. Det minskar kön, gör ankomsten tryggare och betyder att ingen står ensam i garderobsköerna. Telefonnumren delas bara inom gruppen, och du kan lämna den när som helst, så att integriteten alltid ligger i dina händer.",
     "h3_s4_3": "Checklista inför nyårsafton",
     "s4_bullets": [
-      "Kontrollera att du fått inbjudan till minigruppen från och med den 20 december 2026 och presentera dig med namn och språk.",
+      "Kontrollera att du fått inbjudan till minigruppen från och med den 26 december 2026 och presentera dig med namn och språk.",
       "Bestäm en tydlig mötesplats och en tid, helst en halvtimme före dörröppning, så att hela bordet kan gå in samtidigt.",
       "Fråga i gruppen om klädkod, och ta med din bokningsbekräftelse i telefonen så att entrén går snabbt för alla.",
       "Planera hemresan tillsammans, för nattransport i Milano blir tung efter midnatt och det är tryggare att åka flera i samma bil."
@@ -689,9 +689,9 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Vad händer om någon i min minigrupp avbokar?",
     "faq1_a": "Gruppen fortsätter att fungera med de som är kvar, och ditt bord påverkas inte av att en bordsgranne avbokar. Din egen kvot är individuell och bekräftad, så du behöver inte betala för den andres plats. Vi kan föreslå att en ny gäst i samma åldersgrupp och språk fyller platsen, men ingen garanti ges. Avbokningsvillkoren för din plats står i bokningsbekräftelsen.",
     "faq2_q": "Är mitt telefonnummer skyddat i WhatsApp-gruppen?",
-    "faq2_a": "Numret syns bara för de gäster som sitter vid samma bord och i samma minigrupp, aldrig för andra besökare. Gruppen är verifierad och öppnar först den 20 december 2026, och du kan lämna den när du vill. Dela inte mer än du känner dig bekväm med, och rapportera olämpligt beteende via WhatsApp +39 351 912 7047 så agerar vi.",
+    "faq2_a": "Numret syns bara för de gäster som sitter vid samma bord och i samma minigrupp, aldrig för andra besökare. Gruppen är verifierad och öppnar först den 26 december 2026, och du kan lämna den när du vill. Dela inte mer än du känner dig bekväm med, och rapportera olämpligt beteende via WhatsApp +39 351 912 7047 så agerar vi.",
     "faq3_q": "Kan jag byta bord efter att jag har bokat?",
-    "faq3_a": "Du kan be om ett byte av bord eller åldersgrupp innan minigrupperna öppnar den 20 december 2026, genom att skriva till oss på WhatsApp +39 351 912 7047. Ett byte till en annan lokal beror på tillgång och prisskillnad, och betalas på samma sätt med kort på nightlifemilan.com med avgifter (20%). Vi bekräftar ändringen skriftligt innan något debiteras."
+    "faq3_a": "Du kan be om ett byte av bord eller åldersgrupp innan minigrupperna öppnar den 26 december 2026, genom att skriva till oss på WhatsApp +39 351 912 7047. Ett byte till en annan lokal beror på tillgång och prisskillnad, och betalas på samma sätt med kort på nightlifemilan.com med avgifter (20%). Vi bekräftar ändringen skriftligt innan något debiteras."
   },
   "no": {
     "title": "Nyttår for single i Milano 2027: Single Pass",
@@ -701,16 +701,16 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h2_s1": "Nyttårsmiddag og fester for single i Milano 2027",
     "h3_s1_intro": "Problemet med et VIP-bord ingen vil booke alene",
     "lead_pre": "Nyttår som single i Milano trenger ikke bety et dyrt bord for seks personer, fordi du kan booke én enkelt plass gjennom",
-    "lead_post": ". Systemet fungerer slik at du betaler én individuell kvote med kort, fyller inn aldersgruppe og språk, og fra 20. desember 2026 kommer du inn i en verifisert WhatsApp-minigruppe med bordnaboene dine. Prisene er verifiserte: Pineta Milano Buffet og Club 40 EUR i listepris og 48 EUR i nettkassen, Gran Cenone Moulin Rouge 160 EUR mot 192 EUR online, REPVBLIC 45 EUR mot 54 EUR og 55 Milano Cenone 160 EUR mot 192 EUR. Betalingen skjer bare med kort på nightlifemilan.com, med concierge-gebyr og transaksjonsgebyrer (20%).",
+    "lead_post": ". Systemet fungerer slik at du betaler én individuell kvote med kort, fyller inn aldersgruppe og språk, og fra 26. desember 2026 kommer du inn i en verifisert WhatsApp-minigruppe med bordnaboene dine. Prisene er verifiserte: Pineta Milano Buffet og Club 40 EUR i listepris og 48 EUR i nettkassen, Gran Cenone Moulin Rouge 160 EUR mot 192 EUR online, REPVBLIC 45 EUR mot 54 EUR og 55 Milano Cenone 160 EUR mot 192 EUR. Betalingen skjer bare med kort på nightlifemilan.com, med concierge-gebyr og transaksjonsgebyrer (20%).",
     "deep_p2": "Pineta Milano i Via Messina 38 henvender seg til gjester mellom 18 og 29 eller 32 år og er den mest tilgjengelige inngangen: Buffet og Club koster 40 EUR i listepris og 48 EUR i nettkassen, mens Gran Cenone Moulin Rouge ligger på 160 EUR mot 192 EUR online, med mulighet til å kjøpe en kvote i et delt VIP-bord. REPVBLIC Milano på Piazza della Repubblica 12 samler et internasjonalt publikum mellom 23 og 38 år, med inngang for 45 EUR mot 54 EUR online og VIP-bord på henholdsvis 600 og 1.200 EUR. Disse to adressene viser hvor stor forskjellen er mellom en egen kvote og et helt bord.",
-    "deep_p3": "55 Milano i Via Piero della Francesca 55 retter seg mot 28 til 50 år og tilbyr Buffet for 100 EUR mot 120 EUR, Cenone for 160 EUR mot 192 EUR og VIP for 350 EUR. Just Me Milano ved Torre Branca har et internasjonalt publikum mellom 25 og 50 år, med Dopocena for 80 EUR mot 96 EUR og Gran Cenone for 300 EUR mot 360 EUR. Bobino ved Navigli passer 30 til 50 år med Cenone for 120 EUR mot 144 EUR og Party for 35 til 50 EUR mot 42 til 60 EUR. Book tidlig, siden de mest populære bordene fylles først og minigruppene åpner 20. desember.",
+    "deep_p3": "55 Milano i Via Piero della Francesca 55 retter seg mot 28 til 50 år og tilbyr Buffet for 100 EUR mot 120 EUR, Cenone for 160 EUR mot 192 EUR og VIP for 350 EUR. Just Me Milano ved Torre Branca har et internasjonalt publikum mellom 25 og 50 år, med Dopocena for 80 EUR mot 96 EUR og Gran Cenone for 300 EUR mot 360 EUR. Bobino ved Navigli passer 30 til 50 år med Cenone for 120 EUR mot 144 EUR og Party for 35 til 50 EUR mot 42 til 60 EUR. Book tidlig, siden de mest populære bordene fylles først og minigruppene åpner 26. desember.",
     "h3_s1_t1": "Sammenligning av lokaler og individuelle formler",
     "thT1Formula": "Individuell formel",
     "t1Rows": [
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Hele Milano",
-        "formulaNote": "Én individuell kvote ved et delt bord, med aldersgruppe, språk og WhatsApp-minigruppe fra 20. desember 2026",
+        "formulaNote": "Én individuell kvote ved et delt bord, med aldersgruppe, språk og WhatsApp-minigruppe fra 26. desember 2026",
         "priceSummary": "Fra én kvote per person, kortbetaling med concierge-gebyr (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -780,7 +780,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Single som vil ha en enkel start",
-        "col2": "Velg en individuell kvote i Single Pass, fyll inn alder og språk og vent på minigruppen 20. desember",
+        "col2": "Velg en individuell kvote i Single Pass, fyll inn alder og språk og vent på minigruppen 26. desember",
         "col3": "Fra 48 EUR online, kortbetaling med gebyr (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -833,24 +833,24 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     ],
     "h2_s3": "Steg 2: aldersgruppe og talt språk",
     "h3_s3_1": "Ti språk og en tydelig aldersgruppe",
-    "s3_p1": "Når kvoten er valgt fyller du inn to opplysninger som styrer hele opplevelsen: aldersgruppen din og språket du snakker. Systemet støtter ti språk, nemlig italiensk, engelsk, spansk, fransk, tysk, portugisisk, nederlandsk, russisk, arabisk og kinesisk. Aldersgruppen gjør at du havner blant mennesker på omtrent samme livsfase, noe som i praksis betyr at en gjest på 24 ikke plasseres ved siden av noen på 52. Opplysningene brukes bare til å sette sammen bordene, og du kan alltid endre dem før minigruppene åpner 20. desember 2026, hvis noe har endret seg.",
+    "s3_p1": "Når kvoten er valgt fyller du inn to opplysninger som styrer hele opplevelsen: aldersgruppen din og språket du snakker. Systemet støtter ti språk, nemlig italiensk, engelsk, spansk, fransk, tysk, portugisisk, nederlandsk, russisk, arabisk og kinesisk. Aldersgruppen gjør at du havner blant mennesker på omtrent samme livsfase, noe som i praksis betyr at en gjest på 24 ikke plasseres ved siden av noen på 52. Opplysningene brukes bare til å sette sammen bordene, og du kan alltid endre dem før minigruppene åpner 26. desember 2026, hvis noe har endret seg.",
     "h3_s3_2": "Hvordan bordene settes sammen",
     "s3_p2": "Bordene settes sammen etter målgruppe, språk og lokale. Pineta samler hovedsakelig unge mellom 18 og 29 eller 32 år, REPVBLIC et internasjonalt publikum mellom 23 og 38, 55 Milano gjester mellom 28 og 50, mens Just Me ved Torre Branca og Bobino ved Navigli tar imot litt eldre selskap. Hvis fem gjester snakker spansk og engelsk, kan de få samme bord, slik at samtalen flyter allerede fra forretten. Målet er ikke å fylle stoler, men å skape et bord der alle har noe felles å snakke om ved midnatt.",
     "h3_s3_3": "Hva som kjennetegner en god bordgruppe",
     "s3_bullets": [
       "Aldersgruppen gir deg bordnaboer i samme livsfase, slik at samtalene kommer i gang uten stress allerede under første rett.",
       "Språket du velger avgjør hvilke gjester du deler bord med, og ti språk dekker de fleste reisende som kommer til Milano over nyttår.",
-      "Du kan justere opplysningene frem til 20. desember 2026, når de verifiserte minigruppene åpner for hvert bord.",
+      "Du kan justere opplysningene frem til 26. desember 2026, når de verifiserte minigruppene åpner for hvert bord.",
       "For modne single finnes en egen utvalgsguide for 40 og 50 år, som utfyller denne gjennomgangen av hvordan systemet fungerer."
     ],
-    "h2_s4": "Steg 3: WhatsApp-minigruppen fra 20. desember",
+    "h2_s4": "Steg 3: WhatsApp-minigruppen fra 26. desember",
     "h3_s4_1": "Bryt isen før 31. desember",
-    "s4_p1": "Fra 20. desember 2026, den offisielle åpningsdagen, blir du lagt til i en verifisert WhatsApp-minigruppe sammen med de andre som deler bordet og aldersgruppen din. Tanken er enkel: ingen skal måtte sette seg ved et bord fullt av fremmede klokken ni på nyttårsaften. I gruppen kan dere presentere dere, fortelle hvilket språk dere foretrekker, snakke om hva dere skal ha på dere og bestemme hvor dere møtes. Etter et par uker med hverdagslige meldinger er isen allerede brutt når dere endelig møtes, og kvelden kan starte som en fest blant nyfunne venner.",
+    "s4_p1": "Fra 26. desember 2026, den offisielle åpningsdagen, blir du lagt til i en verifisert WhatsApp-minigruppe sammen med de andre som deler bordet og aldersgruppen din. Tanken er enkel: ingen skal måtte sette seg ved et bord fullt av fremmede klokken ni på nyttårsaften. I gruppen kan dere presentere dere, fortelle hvilket språk dere foretrekker, snakke om hva dere skal ha på dere og bestemme hvor dere møtes. Etter et par uker med hverdagslige meldinger er isen allerede brutt når dere endelig møtes, og kvelden kan starte som en fest blant nyfunne venner.",
     "h3_s4_2": "Møtested og felles ankomst",
     "s4_p2": "Gruppen er også det praktiske verktøyet for selve kvelden. Dere blir enige om et møtested nær lokalet, for eksempel ved Piazza della Repubblica hvis dere skal til REPVBLIC, eller ved Torre Branca for Just Me, og går deretter inn sammen ved døren 31. desember. Det reduserer køen, gjør ankomsten tryggere og betyr at ingen står alene i garderobekøen. Telefonnumrene deles bare innad i gruppen, og du kan forlate den når som helst, slik at personvernet alltid ligger i dine hender.",
     "h3_s4_3": "Sjekkliste før nyttårsaften",
     "s4_bullets": [
-      "Kontroller at du har fått invitasjonen til minigruppen fra og med 20. desember 2026 og presenter deg med navn og språk.",
+      "Kontroller at du har fått invitasjonen til minigruppen fra og med 26. desember 2026 og presenter deg med navn og språk.",
       "Bestem et tydelig møtested og et tidspunkt, helst en halvtime før dørene åpner, slik at hele bordet kan gå inn samtidig.",
       "Spør i gruppen om kleskode, og ha bookingbekreftelsen i telefonen slik at inngangen går raskt for alle.",
       "Planlegg hjemreisen sammen, for nattransport i Milano blir krevende etter midnatt, og det er tryggere å dele bil med flere."
@@ -862,9 +862,9 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Hva skjer hvis noen i minigruppen avbestiller?",
     "faq1_a": "Gruppen fortsetter å fungere med de som er igjen, og bordet ditt påvirkes ikke av at en bordnabo avbestiller. Din egen kvote er individuell og bekreftet, så du trenger ikke betale for den andres plass. Vi kan foreslå at en ny gjest i samme aldersgruppe og språk fyller plassen, men ingen garanti gis. Avbestillingsvilkårene for din plass står i bookingbekreftelsen.",
     "faq2_q": "Er telefonnummeret mitt beskyttet i WhatsApp-gruppen?",
-    "faq2_a": "Nummeret vises bare for gjestene som sitter ved samme bord og er i samme minigruppe, aldri for andre besøkende. Gruppen er verifisert og åpner først 20. desember 2026, og du kan forlate den når du vil. Del ikke mer enn du er komfortabel med, og rapporter upassende oppførsel via WhatsApp +39 351 912 7047, så handler vi.",
+    "faq2_a": "Nummeret vises bare for gjestene som sitter ved samme bord og er i samme minigruppe, aldri for andre besøkende. Gruppen er verifisert og åpner først 26. desember 2026, og du kan forlate den når du vil. Del ikke mer enn du er komfortabel med, og rapporter upassende oppførsel via WhatsApp +39 351 912 7047, så handler vi.",
     "faq3_q": "Kan jeg bytte bord etter at jeg har booket?",
-    "faq3_a": "Du kan be om bytte av bord eller aldersgruppe før minigruppene åpner 20. desember 2026, ved å skrive til oss på WhatsApp +39 351 912 7047. Bytte til et annet lokale avhenger av tilgang og prisforskjell, og betales på samme måte med kort på nightlifemilan.com med gebyrer (20%). Vi bekrefter endringen skriftlig før noe belastes."
+    "faq3_a": "Du kan be om bytte av bord eller aldersgruppe før minigruppene åpner 26. desember 2026, ved å skrive til oss på WhatsApp +39 351 912 7047. Bytte til et annet lokale avhenger av tilgang og prisforskjell, og betales på samme måte med kort på nightlifemilan.com med gebyrer (20%). Vi bekrefter endringen skriftlig før noe belastes."
   },
   "is": {
     "title": "Áramót fyrir einhleypa í Mílanó 2027: Single Pass",
@@ -874,16 +874,16 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "h2_s1": "Áramótamatur og veislur fyrir einhleypa í Mílanó 2027",
     "h3_s1_intro": "Vandinn við VIP-borð sem enginn vill bóka einn",
     "lead_pre": "Að halda upp á áramót einn í Mílanó þarf ekki að kosta dýrt borð fyrir sex manns, því þú getur bókað eitt sæti með",
-    "lead_post": ". Kerfið virkar þannig að þú greiðir einn einstaklingshlut með korti, fyllir út aldurshóp og tungumál og frá 20. desember 2026 kemstu í staðfestan WhatsApp smáhóp með borðfélögum þínum. Verðin eru staðfest: Pineta Milano Buffet og Club kosta 40 EUR á lista og 48 EUR í netkassanum, Gran Cenone Moulin Rouge 160 EUR á móti 192 EUR á netinu, REPVBLIC 45 EUR á móti 54 EUR og 55 Milano Cenone 160 EUR á móti 192 EUR. Greitt er eingöngu með korti á nightlifemilan.com, með þjónustugjaldi og færslugjöldum (20%).",
+    "lead_post": ". Kerfið virkar þannig að þú greiðir einn einstaklingshlut með korti, fyllir út aldurshóp og tungumál og frá 26. desember 2026 kemstu í staðfestan WhatsApp smáhóp með borðfélögum þínum. Verðin eru staðfest: Pineta Milano Buffet og Club kosta 40 EUR á lista og 48 EUR í netkassanum, Gran Cenone Moulin Rouge 160 EUR á móti 192 EUR á netinu, REPVBLIC 45 EUR á móti 54 EUR og 55 Milano Cenone 160 EUR á móti 192 EUR. Greitt er eingöngu með korti á nightlifemilan.com, með þjónustugjaldi og færslugjöldum (20%).",
     "deep_p2": "Pineta Milano við Via Messina 38 höfðar til gesta á aldrinum 18 til 29 eða 32 ára og er aðgengilegasta leiðin inn: Buffet og Club kosta 40 EUR á lista og 48 EUR í netkassanum, en Gran Cenone Moulin Rouge er á 160 EUR á móti 192 EUR á netinu, með möguleika á að kaupa hlut í sameiginlegu VIP-borði. REPVBLIC Milano á Piazza della Repubblica 12 safnar saman alþjóðlegum hópi á aldrinum 23 til 38 ára, með aðgangi á 45 EUR á móti 54 EUR á netinu og VIP-borð á 600 og 1.200 EUR. Þessir tveir staðir sýna hversu mikill munur er á eigin hlut og heilu borði.",
-    "deep_p3": "55 Milano við Via Piero della Francesca 55 miðar við 28 til 50 ára og býður Buffet á 100 EUR á móti 120 EUR, Cenone á 160 EUR á móti 192 EUR og VIP á 350 EUR. Just Me Milano við Torre Branca hefur alþjóðlegan hóp á aldrinum 25 til 50 ára, með Dopocena á 80 EUR á móti 96 EUR og Gran Cenone á 300 EUR á móti 360 EUR. Bobino við Navigli hentar 30 til 50 ára með Cenone á 120 EUR á móti 144 EUR og Party á 35 til 50 EUR á móti 42 til 60 EUR. Bókaðu snemma, því vinsælustu borðin fyllast fyrst og smáhóparnir opna 20. desember.",
+    "deep_p3": "55 Milano við Via Piero della Francesca 55 miðar við 28 til 50 ára og býður Buffet á 100 EUR á móti 120 EUR, Cenone á 160 EUR á móti 192 EUR og VIP á 350 EUR. Just Me Milano við Torre Branca hefur alþjóðlegan hóp á aldrinum 25 til 50 ára, með Dopocena á 80 EUR á móti 96 EUR og Gran Cenone á 300 EUR á móti 360 EUR. Bobino við Navigli hentar 30 til 50 ára með Cenone á 120 EUR á móti 144 EUR og Party á 35 til 50 EUR á móti 42 til 60 EUR. Bókaðu snemma, því vinsælustu borðin fyllast fyrst og smáhóparnir opna 26. desember.",
     "h3_s1_t1": "Samanburður á stöðum og einstaklingsformum",
     "thT1Formula": "Einstaklingsform",
     "t1Rows": [
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Öll Mílanó",
-        "formulaNote": "Einn einstaklingshlutur við sameiginlegt borð, með aldurshópi, tungumáli og WhatsApp smáhóp frá 20. desember 2026",
+        "formulaNote": "Einn einstaklingshlutur við sameiginlegt borð, með aldurshópi, tungumáli og WhatsApp smáhóp frá 26. desember 2026",
         "priceSummary": "Frá einum hlut á mann, kortagreiðsla með þjónustugjaldi (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -953,7 +953,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Einhleypur sem vill einfalda byrjun",
-        "col2": "Veldu einstaklingshlut í Single Pass, fylltu út aldur og tungumál og bíddu eftir smáhópnum 20. desember",
+        "col2": "Veldu einstaklingshlut í Single Pass, fylltu út aldur og tungumál og bíddu eftir smáhópnum 26. desember",
         "col3": "Frá 48 EUR á netinu, kortagreiðsla með gjöldum (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1006,24 +1006,24 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     ],
     "h2_s3": "Skref 2: aldurshópur og talað tungumál",
     "h3_s3_1": "Tíu tungumál og skýr aldurshópur",
-    "s3_p1": "Þegar hluturinn er valinn fyllirðu út tvö atriði sem móta alla upplifunina: aldurshópinn þinn og tungumálið sem þú talar. Kerfið styður tíu tungumál, nefnilega ítölsku, ensku, spænsku, frönsku, þýsku, portúgölsku, hollensku, rússnesku, arabísku og kínversku. Aldurshópurinn tryggir að þú lendir meðal fólks á svipuðu æviskeiði, sem þýðir í reynd að gestur á 24. ári er ekki settur við hlið einhvers á 52. ári. Upplýsingarnar eru aðeins notaðar til að raða borðum og þú getur alltaf breytt þeim áður en smáhóparnir opna 20. desember 2026.",
+    "s3_p1": "Þegar hluturinn er valinn fyllirðu út tvö atriði sem móta alla upplifunina: aldurshópinn þinn og tungumálið sem þú talar. Kerfið styður tíu tungumál, nefnilega ítölsku, ensku, spænsku, frönsku, þýsku, portúgölsku, hollensku, rússnesku, arabísku og kínversku. Aldurshópurinn tryggir að þú lendir meðal fólks á svipuðu æviskeiði, sem þýðir í reynd að gestur á 24. ári er ekki settur við hlið einhvers á 52. ári. Upplýsingarnar eru aðeins notaðar til að raða borðum og þú getur alltaf breytt þeim áður en smáhóparnir opna 26. desember 2026.",
     "h3_s3_2": "Hvernig borðin eru sett saman",
     "s3_p2": "Borðin eru sett saman eftir markhópi, tungumáli og stað. Pineta safnar aðallega ungu fólki á aldrinum 18 til 29 eða 32 ára, REPVBLIC alþjóðlegum hópi á aldrinum 23 til 38, 55 Milano gestum á aldrinum 28 til 50, en Just Me við Torre Branca og Bobino við Navigli taka á móti örlítið eldri hópum. Ef fimm gestir tala spænsku og ensku geta þeir fengið sama borð, svo samræðurnar renni vel strax frá forréttinum. Markmiðið er ekki að fylla stóla heldur að skapa borð þar sem allir hafa eitthvað sameiginlegt að ræða um miðnætti.",
     "h3_s3_3": "Hvað einkennir gott borðfélag",
     "s3_bullets": [
       "Aldurshópurinn gefur þér borðfélaga á svipuðu æviskeiði, svo samræðurnar komist af stað án fyrirhafnar strax í fyrsta rétti.",
       "Tungumálið sem þú velur ræður hverja þú deilir borði með, og tíu tungumál ná til flestra ferðamanna sem koma til Mílanó um áramót.",
-      "Þú getur breytt upplýsingunum allt til 20. desember 2026, þegar staðfestu smáhóparnir opna fyrir hvert borð.",
+      "Þú getur breytt upplýsingunum allt til 26. desember 2026, þegar staðfestu smáhóparnir opna fyrir hvert borð.",
       "Fyrir þroskaða einhleypa er til sérstakur leiðarvísir fyrir 40 og 50 ára og eldri, sem bætir við þessa yfirferð á því hvernig kerfið virkar."
     ],
-    "h2_s4": "Skref 3: WhatsApp smáhópurinn frá 20. desember",
+    "h2_s4": "Skref 3: WhatsApp smáhópurinn frá 26. desember",
     "h3_s4_1": "Brjóttu ísinn fyrir 31. desember",
-    "s4_p1": "Frá 20. desember 2026, opinberum opnunardegi, ertu bætt eða bættur í staðfestan WhatsApp smáhóp ásamt hinum sem deila borði þínu og aldurshópi. Hugmyndin er einföld: enginn á að þurfa að setjast við borð fullt af ókunnugum klukkan níu á gamlárskvöld. Í hópnum getið þið kynnt ykkur, sagt hvaða tungumál þið kjósið, rætt hvað þið ætlið að klæðast og ákveðið hvar þið hittist. Eftir nokkrar vikur af hversdagslegum skilaboðum er ísinn þegar brotinn þegar þið loks hittist og kvöldið getur byrjað eins og veisla meðal nýrra vina.",
+    "s4_p1": "Frá 26. desember 2026, opinberum opnunardegi, ertu bætt eða bættur í staðfestan WhatsApp smáhóp ásamt hinum sem deila borði þínu og aldurshópi. Hugmyndin er einföld: enginn á að þurfa að setjast við borð fullt af ókunnugum klukkan níu á gamlárskvöld. Í hópnum getið þið kynnt ykkur, sagt hvaða tungumál þið kjósið, rætt hvað þið ætlið að klæðast og ákveðið hvar þið hittist. Eftir nokkrar vikur af hversdagslegum skilaboðum er ísinn þegar brotinn þegar þið loks hittist og kvöldið getur byrjað eins og veisla meðal nýrra vina.",
     "h3_s4_2": "Fundarstaður og sameiginleg koma",
     "s4_p2": "Hópurinn er líka hagnýta verkfærið fyrir sjálft kvöldið. Þið komið ykkur saman um fundarstað nálægt staðnum, til dæmis við Piazza della Repubblica ef förinni er heitið á REPVBLIC, eða við Torre Branca fyrir Just Me, og gangið svo inn saman við dyrnar 31. desember. Það styttir biðröðina, gerir komuna öruggari og tryggir að enginn standi einn í fatahengisröðinni. Símanúmer eru aðeins sýnileg innan hópsins og þú getur yfirgefið hann hvenær sem er, svo friðhelgi þín er alltaf í þínum höndum.",
     "h3_s4_3": "Gátlisti fyrir gamlárskvöld",
     "s4_bullets": [
-      "Athugaðu að þú hafir fengið boð í smáhópinn frá 20. desember 2026 og kynntu þig með nafni og tungumáli.",
+      "Athugaðu að þú hafir fengið boð í smáhópinn frá 26. desember 2026 og kynntu þig með nafni og tungumáli.",
       "Ákveðið skýran fundarstað og tíma, helst hálftíma áður en dyrnar opna, svo allt borðið komist inn á sama tíma.",
       "Spyrðu í hópnum um klæðaburð og hafðu bókunarstaðfestinguna í símanum svo innganga gangi hratt fyrir alla.",
       "Skipuleggið heimferðina saman, því næturflutningar í Mílanó eru erfiðir eftir miðnætti og öruggara er að deila bíl með fleirum."
@@ -1035,28 +1035,28 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Hvað gerist ef einhver í smáhópnum afbókar?",
     "faq1_a": "Hópurinn heldur áfram með þeim sem eftir eru og borðið þitt breytist ekki þótt borðfélagi afbóki. Þinn hlutur er einstaklingsbundinn og staðfestur, svo þú þarft ekki að greiða fyrir sæti annars. Við getum lagt til að nýr gestur í sama aldurshópi og með sama tungumál fylli sætið, en engin trygging er gefin. Afbókunarskilmálar fyrir þitt sæti koma fram í bókunarstaðfestingunni.",
     "faq2_q": "Er símanúmerið mitt varið í WhatsApp hópnum?",
-    "faq2_a": "Númerið sést aðeins hjá þeim gestum sem sitja við sama borð og eru í sama smáhóp, aldrei hjá öðrum gestum. Hópurinn er staðfestur og opnar ekki fyrr en 20. desember 2026 og þú getur yfirgefið hann hvenær sem er. Deildu ekki meiru en þér líður vel með og tilkynntu óviðeigandi hegðun á WhatsApp +39 351 912 7047 og við bregðumst við.",
+    "faq2_a": "Númerið sést aðeins hjá þeim gestum sem sitja við sama borð og eru í sama smáhóp, aldrei hjá öðrum gestum. Hópurinn er staðfestur og opnar ekki fyrr en 26. desember 2026 og þú getur yfirgefið hann hvenær sem er. Deildu ekki meiru en þér líður vel með og tilkynntu óviðeigandi hegðun á WhatsApp +39 351 912 7047 og við bregðumst við.",
     "faq3_q": "Get ég skipt um borð eftir að ég hef bókað?",
-    "faq3_a": "Þú getur óskað eftir breytingu á borði eða aldurshópi áður en smáhóparnir opna 20. desember 2026 með því að skrifa okkur á WhatsApp +39 351 912 7047. Breyting yfir á annan stað fer eftir framboði og verðmun og er greidd á sama hátt með korti á nightlifemilan.com með gjöldum (20%). Við staðfestum breytinguna skriflega áður en nokkuð er skuldfært."
+    "faq3_a": "Þú getur óskað eftir breytingu á borði eða aldurshópi áður en smáhóparnir opna 26. desember 2026 með því að skrifa okkur á WhatsApp +39 351 912 7047. Breyting yfir á annan stað fer eftir framboði og verðmun og er greidd á sama hátt með korti á nightlifemilan.com með gjöldum (20%). Við staðfestum breytinguna skriflega áður en nokkuð er skuldfært."
   },
   "uk": {
     "title": "Новий рік для сінглів у Мілані 2027: Single Pass",
     "disp": "Single Pass Мілан",
-    "exc": "Як працює Single Pass на Новий рік 2027 у Мілані: спільні столи, міні-групи WhatsApp з 20 грудня, ціни клубів і оплата карткою.",
+    "exc": "Як працює Single Pass на Новий рік 2027 у Мілані: спільні столи, міні-групи WhatsApp з 26 грудня, ціни клубів і оплата карткою.",
     "primaryAnc": "Single Pass",
     "h2_s1": "Чому сінглу не потрібен цілий VIP-стіл на Новий рік у Мілані",
     "h3_s1_intro": "Проблема столу за 600-1.500 EUR і відповідь Single Pass",
     "lead_pre": "Новорічна ніч у Мілані найкраще вдається в компанії, а самотньому гостю зазвичай ніхто не пропонує простого способу її знайти. Саме для цього створено",
-    "lead_post": "для кожного, хто святкує сам: ви платите лише одну індивідуальну квоту, а не VIP-стіл за 600-1.500 EUR, який ніхто не хоче бронювати наодинці. Оберіть клуб, вкажіть вікову групу та розмовну мову, оплатіть карткою на nightlifemilan.com із Concierge Service & Transaction Fees (20%), і з 20 грудня 2026 вас додадуть до перевіреної міні-групи WhatsApp. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. та MIB мають офіційні ціни онлайн, наприклад 48 EUR за Buffet/Club у Pineta і 192 EUR за Gran Cenone.",
+    "lead_post": "для кожного, хто святкує сам: ви платите лише одну індивідуальну квоту, а не VIP-стіл за 600-1.500 EUR, який ніхто не хоче бронювати наодинці. Оберіть клуб, вкажіть вікову групу та розмовну мову, оплатіть карткою на nightlifemilan.com із Concierge Service & Transaction Fees (20%), і з 26 грудня 2026 вас додадуть до перевіреної міні-групи WhatsApp. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. та MIB мають офіційні ціни онлайн, наприклад 48 EUR за Buffet/Club у Pineta і 192 EUR за Gran Cenone.",
     "deep_p2": "Pineta Milano на Via Messina 38 орієнтована на гостей від 18 до 29 або 32 років: вхід Buffet/Club коштує 40 EUR за прейскурантом і 48 EUR онлайн, а Gran Cenone Moulin Rouge 160 EUR за прейскурантом і 192 EUR онлайн, причому частки спільного VIP-столу доступні окремо. REPVBLIC Milano на Piazza della Repubblica 12 збирає міжнародну публіку від 23 до 38 років: вхід на вечір 45 EUR, онлайн 54 EUR, VIP-столи 600 і 1.200 EUR для тих, хто бронює всю групу. 55 Milano на Via Piero della Francesca 55 приймає гостей від 28 до 50 років: Buffet 100 EUR, онлайн 120 EUR, Cenone 160 EUR, онлайн 192 EUR, а VIP 350 EUR.",
-    "deep_p3": "Just Me Milano біля Torre Branca обрали гості від 25 до 50 років з міжнародним колом: Dopocena коштує 80 EUR за прейскурантом і 96 EUR онлайн, Gran Cenone 300 EUR і 360 EUR онлайн. Bobino Milano на Навільї підходить тим, кому від 30 до 50: Cenone 120 EUR, онлайн 144 EUR, Party від 35 до 50 EUR за прейскурантом і від 42 до 60 EUR онлайн. TOM. The Ordinary Market на Via Molino delle Armi 16 і MIB Piazza Affari працюють на цифрах 160, 70 та від 40 до 50 EUR. Бронювати варто якнайраніше, бо найкращі місця за столом розходяться першими, а міні-групи відкриваються 20 грудня 2026.",
+    "deep_p3": "Just Me Milano біля Torre Branca обрали гості від 25 до 50 років з міжнародним колом: Dopocena коштує 80 EUR за прейскурантом і 96 EUR онлайн, Gran Cenone 300 EUR і 360 EUR онлайн. Bobino Milano на Навільї підходить тим, кому від 30 до 50: Cenone 120 EUR, онлайн 144 EUR, Party від 35 до 50 EUR за прейскурантом і від 42 до 60 EUR онлайн. TOM. The Ordinary Market на Via Molino delle Armi 16 і MIB Piazza Affari працюють на цифрах 160, 70 та від 40 до 50 EUR. Бронювати варто якнайраніше, бо найкращі місця за столом розходяться першими, а міні-групи відкриваються 26 грудня 2026.",
     "h3_s1_t1": "Клуби на Новий рік 2027: формули, адреси та ціни онлайн",
     "thT1Formula": "Формула для гостя без компанії",
     "t1Rows": [
       {
         "venueLabel": "Single Pass, квота на людину",
         "district": "Мілан, усі райони",
-        "formulaNote": "Одна індивідуальна квота замість цілого столу, спільний стіл за віком і мовою, міні-група WhatsApp з 20 грудня",
+        "formulaNote": "Одна індивідуальна квота замість цілого столу, спільний стіл за віком і мовою, міні-група WhatsApp з 26 грудня",
         "priceSummary": "Ціна обраного клубу, оплата карткою",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1126,7 +1126,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Сінгл 18-29 років",
-        "col2": "Оберіть Pineta Milano, вкажіть мову, і з 20 грудня міні-група познайомить вас із сусідами по столу до вечора 31 грудня",
+        "col2": "Оберіть Pineta Milano, вкажіть мову, і з 26 грудня міні-група познайомить вас із сусідами по столу до вечора 31 грудня",
         "col3": "Buffet/Club 48 EUR онлайн, Cenone 192 EUR, картка (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1189,8 +1189,8 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "55 Milano і Just Me приймають гостей від 28 до 50 років, що дає змогу поєднати вечерю й танці в зрілішій компанії.",
       "Bobino Milano на Навільї орієнтований на 30-50 років, а сінглам старшим за сорок ми радимо окремий путівник із добіркою клубів."
     ],
-    "h2_s4": "Крок 3: міні-група WhatsApp з 20 грудня 2026",
-    "h3_s4_1": "Що відбувається 20 грудня",
+    "h2_s4": "Крок 3: міні-група WhatsApp з 26 грудня 2026",
+    "h3_s4_1": "Що відбувається 26 грудня",
     "s4_p1": "Двадцятого грудня 2026 року, у день офіційного відкриття міні-груп, вас додають до перевіреного чату WhatsApp разом із гостями вашого столу та вашої вікової групи. Це не відкритий чат із сотнями незнайомців, а невелика група, де кожен учасник оплатив власну квоту. Адміністратор вітає всіх, пропонує коротко представитися та вказати, звідки ви приїхали, і ділиться практичними деталями вечора. Номери телефонів бачать лише учасники міні-групи, і жоден контакт не передається клубам чи третім особам. Так у вас є одинадцять днів, щоб розговоритися до 31 грудня.",
     "h3_s4_2": "Як дійти до вхідних дверей разом",
     "s4_p2": "Головна мета міні-групи, прийти до клубу не поодинці. Ближче до 31 грудня учасники домовляються про точку зустрічі, наприклад біля станції метро чи на площі поруч із клубом, і підтверджують час. Зустрівшись за годину до входу, ви вже знаєте імена, мови й смаки сусідів, тому коли офіціант веде вас до столу, ніяковість зникає. Якщо хтось затримується, група знає про це наперед і не чекає на морозі. Саме цей простий механізм перетворює спільний стіл з абстракції на живу компанію, з якою легко підняти келих опівночі.",
@@ -1208,7 +1208,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Що буде, якщо хтось із міні-групи скасує участь?",
     "faq1_a": "Місця інших учасників не змінюються: стіл залишається за вами, а склад чату оновлюється. Якщо ви самі не можете прийти, напишіть у WhatsApp +39 351 912 7047 якомога раніше, і команда пояснить умови вашої конкретної броні. Умови скасування залежать від клубу та обраної формули, тому перед оплатою перегляньте їх на сторінці події.",
     "faq2_q": "Чи бачать інші мій номер телефону?",
-    "faq2_a": "Ваш номер бачать лише учасники вашої міні-групи WhatsApp після її відкриття 20 грудня 2026. Клуби, рекламодавці та інші гості нічого не отримують. Якщо ви не хочете ділитися номером, напишіть команді до відкриття групи, і ми разом знайдемо спосіб участі, який вам підходить.",
+    "faq2_a": "Ваш номер бачать лише учасники вашої міні-групи WhatsApp після її відкриття 26 грудня 2026. Клуби, рекламодавці та інші гості нічого не отримують. Якщо ви не хочете ділитися номером, напишіть команді до відкриття групи, і ми разом знайдемо спосіб участі, який вам підходить.",
     "faq3_q": "Чи можна змінити стіл або клуб після оплати?",
     "faq3_a": "Зміну столу чи формули в межах того самого клубу найчастіше можна узгодити, поки склад ще не остаточний, а перехід в інший клуб залежить від його умов і наявності місць. Напишіть у WhatsApp +39 351 912 7047 із номером броні, і команда перевірить доступні варіанти на вашу дату."
   },
@@ -1222,7 +1222,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Nata e Vitit të Ri në Milano shkon më mirë në shoqëri, por kush vjen vetëm rrallë gjen një rrugë të thjeshtë. Prandaj ekziston",
     "lead_post": "për këdo që feston vetëm: paguani vetëm një kuotë individuale, jo një tavolinë VIP prej 600-1.500 EUR që askush nuk dëshiron ta rezervojë i vetëm. Zgjidhni klubin, shënoni grupmoshën dhe gjuhën që flisni, paguani me kartë në nightlifemilan.com me Concierge Service & Transaction Fees (20%), dhe nga 20 dhjetori 2026 do të shtoheni në një mini-grup WhatsApp të verifikuar. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. dhe MIB kanë çmime zyrtare online, për shembull 48 EUR për Buffet/Club në Pineta dhe 192 EUR për Gran Cenone.",
     "deep_p2": "Pineta Milano në Via Messina 38 synon mysafirë nga 18 deri në 29 ose 32 vjeç: hyrja Buffet/Club kushton 40 EUR me listë çmimesh dhe 48 EUR online, ndërsa Gran Cenone Moulin Rouge kushton 160 EUR me listë dhe 192 EUR online, me kuota të tavolinës VIP të përbashkët në dispozicion. REPVBLIC Milano në Piazza della Repubblica 12 mbledh publik ndërkombëtar nga 23 deri në 38 vjeç: hyrja e mbrëmjes 45 EUR, online 54 EUR, tavolinat VIP 600 dhe 1.200 EUR për grupet që rezervojnë së bashku. 55 Milano në Via Piero della Francesca 55 pret mysafirë nga 28 deri në 50 vjeç: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR.",
-    "deep_p3": "Just Me Milano pranë Torre Branca zgjidhet nga mysafirë 25-50 vjeç me qarqe ndërkombëtare: Dopocena kushton 80 EUR me listë dhe 96 EUR online, Gran Cenone 300 EUR dhe 360 EUR online. Bobino Milano te Navigli i përshtatet atyre 30-50 vjeç: Cenone 120 EUR, online 144 EUR, Party nga 35 deri në 50 EUR me listë dhe nga 42 deri në 60 EUR online. TOM. The Ordinary Market në Via Molino delle Armi 16 dhe MIB Piazza Affari ndjekin shifrat 160, 70 dhe 40-50 EUR. Rezervoni sa më herët, sepse vendet më të mira në tavolinë mbarojnë të parat, dhe mini-grupet hapen më 20 dhjetor 2026.",
+    "deep_p3": "Just Me Milano pranë Torre Branca zgjidhet nga mysafirë 25-50 vjeç me qarqe ndërkombëtare: Dopocena kushton 80 EUR me listë dhe 96 EUR online, Gran Cenone 300 EUR dhe 360 EUR online. Bobino Milano te Navigli i përshtatet atyre 30-50 vjeç: Cenone 120 EUR, online 144 EUR, Party nga 35 deri në 50 EUR me listë dhe nga 42 deri në 60 EUR online. TOM. The Ordinary Market në Via Molino delle Armi 16 dhe MIB Piazza Affari ndjekin shifrat 160, 70 dhe 40-50 EUR. Rezervoni sa më herët, sepse vendet më të mira në tavolinë mbarojnë të parat, dhe mini-grupet hapen më 26 dhjetor 2026.",
     "h3_s1_t1": "Klubet për Vitin e Ri 2027: formula, adresa dhe çmime online",
     "thT1Formula": "Formula për mysafirin pa shoqëri",
     "t1Rows": [
@@ -1363,14 +1363,14 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Bobino Milano te Navigli synon 30-50 vjeç, ndërsa beqarëve mbi dyzet u rekomandojmë udhëzuesin e veçantë me përzgjedhjen e klubeve."
     ],
     "h2_s4": "Hapi 3: mini-grupi WhatsApp nga 20 dhjetori 2026",
-    "h3_s4_1": "Çfarë ndodh më 20 dhjetor",
-    "s4_p1": "Më 20 dhjetor 2026, ditën e hapjes zyrtare të mini-grupeve, ju shtojnë në një bisedë WhatsApp të verifikuar me mysafirët e tavolinës suaj dhe të grupmoshës suaj. Nuk është një bisedë e hapur me qindra të huaj, por një grup i vogël ku secili anëtar ka paguar kuotën e vet. Administratori i përshëndet të gjithë, ju fton të prezantoheni shkurt dhe të thoni nga vini, dhe ndan detajet praktike të mbrëmjes. Numrat e telefonit i shohin vetëm anëtarët e mini-grupit, dhe asnjë kontakt nuk i jepet klubeve ose palëve të treta. Kështu keni njëmbëdhjetë ditë për të krijuar miqësi para 31 dhjetorit.",
+    "h3_s4_1": "Çfarë ndodh më 26 dhjetor",
+    "s4_p1": "Më 26 dhjetor 2026, ditën e hapjes zyrtare të mini-grupeve, ju shtojnë në një bisedë WhatsApp të verifikuar me mysafirët e tavolinës suaj dhe të grupmoshës suaj. Nuk është një bisedë e hapur me qindra të huaj, por një grup i vogël ku secili anëtar ka paguar kuotën e vet. Administratori i përshëndet të gjithë, ju fton të prezantoheni shkurt dhe të thoni nga vini, dhe ndan detajet praktike të mbrëmjes. Numrat e telefonit i shohin vetëm anëtarët e mini-grupit, dhe asnjë kontakt nuk i jepet klubeve ose palëve të treta. Kështu keni njëmbëdhjetë ditë për të krijuar miqësi para 31 dhjetorit.",
     "h3_s4_2": "Si të arrini bashkë te dera e hyrjes",
     "s4_p2": "Qëllimi kryesor i mini-grupit është të mos shkoni vetëm në klub. Pak para 31 dhjetorit anëtarët bien dakord për një pikë takimi, për shembull te stacioni i metrosë ose në sheshin pranë klubit, dhe konfirmojnë orën. Kur takoheni një orë para hyrjes, tashmë i dini emrat, gjuhët dhe shijet e shokëve të tavolinës, prandaj kur kamerieri ju çon te tavolina, ngurrimi zhduket. Nëse dikush vonohet, grupi e di paraprakisht dhe nuk pret në të ftohtë. Pikërisht ky mekanizëm i thjeshtë e shndërron tavolinën e përbashkët nga një ide abstrakte në një shoqëri të gjallë, me të cilën është e lehtë të ngrihet gotën në mesnatë.",
     "h3_s4_3": "Lista e kontrollit nga pagesa te dolli",
     "s4_bullets": [
       "Paguani kuotën me kartë në nightlifemilan.com, shënoni grupmoshën dhe gjuhën dhe ruani konfirmimin që do t'ju vijë në email.",
-      "Më 20 dhjetor kontrolloni WhatsApp: do t'ju shtojnë në mini-grup, ku ia vlen të prezantoheni dhe të konfirmoni që do të vini në mbrëmje.",
+      "Më 26 dhjetor kontrolloni WhatsApp: do t'ju shtojnë në mini-grup, ku ia vlen të prezantoheni dhe të konfirmoni që do të vini në mbrëmje.",
       "Midis 21 dhe 30 dhjetorit bini dakord për pikën e takimit dhe orën, dhe nëse mundeni shkoni në klub bashkë me shokët e tavolinës.",
       "Më 31 dhjetor mbani me vete konfirmimin dhe dokumentin, mbërrini në kohë dhe thoni në hyrje klubin, tavolinën dhe grupin tuaj."
     ],
@@ -1381,28 +1381,28 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Çfarë ndodh nëse dikush nga mini-grupi anulon pjesëmarrjen?",
     "faq1_a": "Vendet e anëtarëve të tjerë nuk ndryshojnë: tavolina mbetet e juaja dhe përbërja e bisedës përditësohet. Nëse nuk mund të vini ju vetë, shkruani në WhatsApp +39 351 912 7047 sa më herët dhe ekipi do t'ju shpjegojë kushtet e rezervimit tuaj. Kushtet e anulimit varen nga klubi dhe formula e zgjedhur, prandaj shikojini në faqen e eventit para pagesës.",
     "faq2_q": "A e shohin të tjerët numrin tim të telefonit?",
-    "faq2_a": "Numrin tuaj e shohin vetëm anëtarët e mini-grupit tuaj WhatsApp pasi të hapet më 20 dhjetor 2026. Klubet, reklamuesit dhe mysafirët e tjerë nuk marrin asgjë. Nëse nuk dëshironi ta ndani numrin, shkruani ekipit para hapjes së grupit dhe së bashku do të gjejmë një mënyrë pjesëmarrjeje që ju përshtatet.",
+    "faq2_a": "Numrin tuaj e shohin vetëm anëtarët e mini-grupit tuaj WhatsApp pasi të hapet më 26 dhjetor 2026. Klubet, reklamuesit dhe mysafirët e tjerë nuk marrin asgjë. Nëse nuk dëshironi ta ndani numrin, shkruani ekipit para hapjes së grupit dhe së bashku do të gjejmë një mënyrë pjesëmarrjeje që ju përshtatet.",
     "faq3_q": "A mund ta ndryshoj tavolinën ose klubin pas pagesës?",
     "faq3_a": "Ndryshimi i tavolinës ose formulës brenda të njëjtit klub zakonisht mund të bihet dakord ndërsa përbërja nuk është përfundimtare, ndërsa kalimi në një klub tjetër varet nga kushtet e tij dhe vendet e lira. Shkruani në WhatsApp +39 351 912 7047 me numrin e rezervimit dhe ekipi do të kontrollojë variantet në dispozicion për datën tuaj."
   },
   "sr": {
     "title": "Nova godina za samce u Milanu 2027: Single Pass",
     "disp": "Single Pass Milano",
-    "exc": "Kako radi Single Pass za Novu godinu 2027 u Milanu: zajednički stolovi, WhatsApp mini-grupe od 20. decembra, cene i plaćanje karticom.",
+    "exc": "Kako radi Single Pass za Novu godinu 2027 u Milanu: zajednički stolovi, WhatsApp mini-grupe od 26. decembra, cene i plaćanje karticom.",
     "primaryAnc": "Single Pass",
     "h2_s1": "Zašto samcu ne treba ceo VIP sto za Novu godinu u Milanu",
     "h3_s1_intro": "Problem stola od 600-1.500 EUR i odgovor Single Pass sistema",
     "lead_pre": "Novogodišnja noć u Milanu najbolje prolazi u društvu, ali gostu koji dolazi sam retko ko nudi jednostavan način da ga pronađe. Zato postoji",
-    "lead_post": "za svakoga ko slavi sam: plaćate samo jednu individualnu kvotu, a ne VIP sto od 600-1.500 EUR koji niko ne želi da rezerviše sam. Izaberite klub, upišite starosnu grupu i jezik kojim govorite, platite karticom na nightlifemilan.com uz Concierge Service & Transaction Fees (20%), a od 20. decembra 2026. bićete dodati u proverenu WhatsApp mini-grupu. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. i MIB imaju zvanične online cene, na primer 48 EUR za Buffet/Club u Pineti i 192 EUR za Gran Cenone.",
+    "lead_post": "za svakoga ko slavi sam: plaćate samo jednu individualnu kvotu, a ne VIP sto od 600-1.500 EUR koji niko ne želi da rezerviše sam. Izaberite klub, upišite starosnu grupu i jezik kojim govorite, platite karticom na nightlifemilan.com uz Concierge Service & Transaction Fees (20%), a od 26. decembra 2026. bićete dodati u proverenu WhatsApp mini-grupu. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. i MIB imaju zvanične online cene, na primer 48 EUR za Buffet/Club u Pineti i 192 EUR za Gran Cenone.",
     "deep_p2": "Pineta Milano u Via Messina 38 cilja goste od 18 do 29 ili 32 godine: ulaz Buffet/Club košta 40 EUR po cenovniku i 48 EUR online, a Gran Cenone Moulin Rouge 160 EUR po cenovniku i 192 EUR online, uz kvote zajedničkog VIP stola. REPVBLIC Milano na Piazza della Repubblica 12 okuplja internacionalnu publiku od 23 do 38 godina: ulaz za večeras 45 EUR, online 54 EUR, VIP stolovi 600 i 1.200 EUR za društva koja rezervišu zajedno. 55 Milano u Via Piero della Francesca 55 dočekuje goste od 28 do 50 godina: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR.",
-    "deep_p3": "Just Me Milano kod Torre Branca biraju gosti od 25 do 50 godina sa međunarodnim društvom: Dopocena košta 80 EUR po cenovniku i 96 EUR online, Gran Cenone 300 EUR i 360 EUR online. Bobino Milano na Navigliju odgovara onima od 30 do 50 godina: Cenone 120 EUR, online 144 EUR, Party od 35 do 50 EUR po cenovniku i od 42 do 60 EUR online. TOM. The Ordinary Market u Via Molino delle Armi 16 i MIB Piazza Affari prate brojke 160, 70 i 40-50 EUR. Rezervišite što ranije, jer se najbolja mesta za stolom prva rasprodaju, a mini-grupe se otvaraju 20. decembra 2026.",
+    "deep_p3": "Just Me Milano kod Torre Branca biraju gosti od 25 do 50 godina sa međunarodnim društvom: Dopocena košta 80 EUR po cenovniku i 96 EUR online, Gran Cenone 300 EUR i 360 EUR online. Bobino Milano na Navigliju odgovara onima od 30 do 50 godina: Cenone 120 EUR, online 144 EUR, Party od 35 do 50 EUR po cenovniku i od 42 do 60 EUR online. TOM. The Ordinary Market u Via Molino delle Armi 16 i MIB Piazza Affari prate brojke 160, 70 i 40-50 EUR. Rezervišite što ranije, jer se najbolja mesta za stolom prva rasprodaju, a mini-grupe se otvaraju 26. decembra 2026.",
     "h3_s1_t1": "Klubovi za Novu godinu 2027: formule, adrese i online cene",
     "thT1Formula": "Formula za gosta bez društva",
     "t1Rows": [
       {
         "venueLabel": "Single Pass, kvota po osobi",
         "district": "Milano, svi kvartovi",
-        "formulaNote": "Jedna individualna kvota umesto celog stola, zajednički sto po uzrastu i jeziku, WhatsApp mini-grupa od 20. decembra",
+        "formulaNote": "Jedna individualna kvota umesto celog stola, zajednički sto po uzrastu i jeziku, WhatsApp mini-grupa od 26. decembra",
         "priceSummary": "Cena izabranog kluba, plaćanje karticom",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1472,7 +1472,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Samac 18-29 godina",
-        "col2": "Izaberite Pineta Milano, upišite jezik, a od 20. decembra mini-grupa vas upoznaje sa drugovima za stolom pre večeri 31. decembra",
+        "col2": "Izaberite Pineta Milano, upišite jezik, a od 26. decembra mini-grupa vas upoznaje sa drugovima za stolom pre večeri 31. decembra",
         "col3": "Buffet/Club 48 EUR online, Cenone 192 EUR, kartica (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1535,8 +1535,8 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "55 Milano i Just Me primaju goste od 28 do 50 godina, što omogućava spoj večere i plesa u zrelijem društvu.",
       "Bobino Milano na Navigliju cilja 30-50 godina, a samcima starijim od četrdeset preporučujemo poseban vodič sa selekcijom klubova."
     ],
-    "h2_s4": "Korak 3: WhatsApp mini-grupa od 20. decembra 2026",
-    "h3_s4_1": "Šta se dešava 20. decembra",
+    "h2_s4": "Korak 3: WhatsApp mini-grupa od 26. decembra 2026",
+    "h3_s4_1": "Šta se dešava 26. decembra",
     "s4_p1": "Dvadesetog decembra 2026, na dan zvaničnog otvaranja mini-grupa, dodaju vas u proveren WhatsApp čet sa gostima vašeg stola i vaše starosne grupe. To nije otvoren čet sa stotinama nepoznatih, nego mala grupa u kojoj je svaki član platio svoju kvotu. Administrator pozdravlja sve, poziva vas da se kratko predstavite i kažete odakle dolazite, i deli praktične detalje večeri. Brojeve telefona vide samo članovi mini-grupe, a nijedan kontakt se ne prosleđuje klubovima ni trećim licima. Tako imate jedanaest dana da se razgovorite pre 31. decembra.",
     "h3_s4_2": "Kako zajedno stići do ulaznih vrata",
     "s4_p2": "Glavni cilj mini-grupe je da ne stignete u klub pojedinačno. Bliže 31. decembru članovi se dogovaraju oko mesta susreta, na primer kod stanice metroa ili na trgu pored kluba, i potvrđuju vreme. Kada se nađete sat vremena pre ulaza, već znate imena, jezike i ukuse drugara za stolom, pa kad vas konobar povede do stola, nelagoda nestaje. Ako neko kasni, grupa to zna unapred i ne čeka na hladnoći. Upravo taj jednostavan mehanizam pretvara zajednički sto iz apstrakcije u živo društvo sa kojim je lako podići čašu u ponoć.",
@@ -1554,28 +1554,28 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "faq1_q": "Šta ako neko iz mini-grupe otkaže učešće?",
     "faq1_a": "Mesta ostalih članova se ne menjaju: sto ostaje vaš, a sastav četa se ažurira. Ako vi sami ne možete da dođete, pišite na WhatsApp +39 351 912 7047 što ranije i tim će vam objasniti uslove vaše rezervacije. Uslovi otkazivanja zavise od kluba i izabrane formule, pa ih pogledajte na stranici događaja pre plaćanja.",
     "faq2_q": "Da li drugi vide moj broj telefona?",
-    "faq2_a": "Vaš broj vide samo članovi vaše WhatsApp mini-grupe nakon njenog otvaranja 20. decembra 2026. Klubovi, oglašivači i drugi gosti ne dobijaju ništa. Ako ne želite da delite broj, pišite timu pre otvaranja grupe i zajedno ćemo naći način učešća koji vam odgovara.",
+    "faq2_a": "Vaš broj vide samo članovi vaše WhatsApp mini-grupe nakon njenog otvaranja 26. decembra 2026. Klubovi, oglašivači i drugi gosti ne dobijaju ništa. Ako ne želite da delite broj, pišite timu pre otvaranja grupe i zajedno ćemo naći način učešća koji vam odgovara.",
     "faq3_q": "Mogu li da promenim sto ili klub posle plaćanja?",
     "faq3_a": "Promena stola ili formule unutar istog kluba najčešće se može dogovoriti dok sastav još nije konačan, dok prelazak u drugi klub zavisi od njegovih uslova i slobodnih mesta. Pišite na WhatsApp +39 351 912 7047 sa brojem rezervacije i tim će proveriti dostupne opcije za vaš datum."
   },
   "bs": {
     "title": "Doček Nove godine za samce u Milanu 2027: Single Pass",
     "disp": "Single Pass 2027",
-    "exc": "Vodič korak po korak: individualna kvota, jezik, WhatsApp mini-grupe od 20.12.2026. i cijene za samce na dočeku u Milanu 2027.",
+    "exc": "Vodič korak po korak: individualna kvota, jezik, WhatsApp mini-grupe od 26.12.2026. i cijene za samce na dočeku u Milanu 2027.",
     "primaryAnc": "sistem Single Pass",
     "h2_s1": "Zašto samac ne treba kupiti cijeli VIP sto",
     "h3_s1_intro": "Problem stola od 600 do 1.500 EUR",
     "lead_pre": "Samac u Milanu na Silvestrovo obično odustane zbog stola od 600 do 1.500 EUR, a pravo rješenje je individualna kvota koju nudi",
-    "lead_post": "u okviru kojeg plaćate samo svoje mjesto, bez potrebe da sami snosite cijeli VIP sto. Cijene su jasne: Pineta Milano, Via Messina 38, nudi Buffet/Club za 40 EUR u cjeniku, odnosno 48 EUR na online blagajni, a Gran Cenone Moulin Rouge 160 EUR odnosno 192 EUR. Plaćanje je isključivo karticom na nightlifemilan.com uz naknadu za konsijerž servis i transakcije (20%), a dostupni su Apple Pay, Google Pay, Klarna i Scalapay. Od 20. decembra 2026. ulazite u verificiranu WhatsApp mini-grupu sa ostalim gostima vašeg stola.",
+    "lead_post": "u okviru kojeg plaćate samo svoje mjesto, bez potrebe da sami snosite cijeli VIP sto. Cijene su jasne: Pineta Milano, Via Messina 38, nudi Buffet/Club za 40 EUR u cjeniku, odnosno 48 EUR na online blagajni, a Gran Cenone Moulin Rouge 160 EUR odnosno 192 EUR. Plaćanje je isključivo karticom na nightlifemilan.com uz naknadu za konsijerž servis i transakcije (20%), a dostupni su Apple Pay, Google Pay, Klarna i Scalapay. Od 26. decembra 2026. ulazite u verificiranu WhatsApp mini-grupu sa ostalim gostima vašeg stola.",
     "deep_p2": "Pineta Milano, u ulici Via Messina 38, cilja na goste od 18 do 29 ili 32 godine i za mlađe samce je najpristupačniji ulaz: Buffet/Club košta 40 EUR u cjeniku i 48 EUR online, dok Gran Cenone Moulin Rouge košta 160 EUR u cjeniku i 192 EUR online, uz kvote za zajednički VIP sto. REPVBLIC Milano, Piazza della Repubblica 12, okuplja međunarodnu publiku od 23 do 38 godina: ulaz za večer je 45 EUR u cjeniku i 54 EUR online, dok su VIP stolovi 600 i 1.200 EUR, pa upravo tu individualna kvota u zajedničkom stolu štedi najviše novca i najviše truda oko organizacije.",
-    "deep_p3": "Za starije samce 55 Milano, Via Piero della Francesca 55, cilja na publiku od 28 do 50 godina: Buffet je 100 EUR u cjeniku i 120 EUR online, Cenone 160 EUR odnosno 192 EUR, a VIP sto 350 EUR. Just Me Milano kod Torre Branca prima međunarodne goste od 25 do 50 godina, s Dopocenom od 80 EUR odnosno 96 EUR i Gran Cenone od 300 EUR odnosno 360 EUR. Bobino Milano na Navigli, za goste od 30 do 50 godina, naplaćuje Cenone 120 EUR odnosno 144 EUR. Rezervirajte što ranije, jer se mjesta u zajedničkim stolovima popunjavaju prije nego što se 20. decembra otvore mini-grupe.",
+    "deep_p3": "Za starije samce 55 Milano, Via Piero della Francesca 55, cilja na publiku od 28 do 50 godina: Buffet je 100 EUR u cjeniku i 120 EUR online, Cenone 160 EUR odnosno 192 EUR, a VIP sto 350 EUR. Just Me Milano kod Torre Branca prima međunarodne goste od 25 do 50 godina, s Dopocenom od 80 EUR odnosno 96 EUR i Gran Cenone od 300 EUR odnosno 360 EUR. Bobino Milano na Navigli, za goste od 30 do 50 godina, naplaćuje Cenone 120 EUR odnosno 144 EUR. Rezervirajte što ranije, jer se mjesta u zajedničkim stolovima popunjavaju prije nego što se 26. decembra otvore mini-grupe.",
     "h3_s1_t1": "Poređenje lokala po ciljnoj dobi",
     "thT1Formula": "Formula i cijena",
     "t1Rows": [
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Cijeli Milano",
-        "formulaNote": "Jedna individualna kvota po osobi, izbor stola, dobi i jezika te WhatsApp mini-grupa od 20. decembra 2026.",
+        "formulaNote": "Jedna individualna kvota po osobi, izbor stola, dobi i jezika te WhatsApp mini-grupa od 26. decembra 2026.",
         "priceSummary": "Od 48 EUR online, kartica, naknada (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1645,7 +1645,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Samac na prvom Silvestrovu u Milanu",
-        "col2": "Odaberite jedno mjesto za stolom, navedite dob i jezik i čekajte poziv u WhatsApp mini-grupu od 20. decembra.",
+        "col2": "Odaberite jedno mjesto za stolom, navedite dob i jezik i čekajte poziv u WhatsApp mini-grupu od 26. decembra.",
         "col3": "Od 48 EUR online, kartica, naknada (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1694,7 +1694,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Izaberite lokal prema ciljnoj dobi, jer se sto popunjava ljudima slične dobne skupine i zajedničkog tempa večeri tokom cijele noći.",
       "Individualna kvota znači jednu osobu i jednu uplatu, pa ne morate unaprijed okupiti društvo niti dijeliti račun za cijeli sto.",
       "Uporedite cjenik i online cijenu prije plaćanja, na primjer 40 EUR prema 48 EUR za Buffet/Club u Pineta Milano.",
-      "Rezervirajte rano, jer su zajednički stolovi ograničeni i popunjavaju se prije otvaranja WhatsApp mini-grupa 20. decembra 2026. godine, osobito za najtraženije večeri."
+      "Rezervirajte rano, jer su zajednički stolovi ograničeni i popunjavaju se prije otvaranja WhatsApp mini-grupa 26. decembra 2026. godine, osobito za najtraženije večeri."
     ],
     "h2_s3": "Korak 2: dobna skupina i jezik među deset podržanih",
     "h3_s3_1": "Šta unosite u obrazac",
@@ -1708,47 +1708,47 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "55 Milano (28 do 50) i Just Me Milano (25 do 50) odgovaraju zrelijoj publici, uz Cenone od 192 EUR i Dopocenu od 96 EUR.",
       "Bobino Milano na Navigli cilja na goste od 30 do 50 godina, s cijenom Cenone od 144 EUR online i Party od 42-60 EUR."
     ],
-    "h2_s4": "Korak 3: WhatsApp mini-grupa od 20. decembra 2026.",
-    "h3_s4_1": "Šta se događa 20. decembra",
-    "s4_p1": "Od 20. decembra 2026. službeno se otvaraju mini-grupe. Svaki gost koji je platio kvotu ulazi u verificiranu WhatsApp grupu sa ostalim učesnicima istog stola i iste dobne skupine. Grupu verificira tim Nightlife Milan. U prvim danima dovoljno je predstaviti se, napisati odakle dolazite i šta volite slušati, jer se led najlakše razbija prije same noći. Do 31. decembra imate jedanaest dana da upoznate ljude s kojima ćete nazdraviti, umjesto da u klub ulazite kao stranac, i da na vrata stignete već kao dio društva koje se poznaje.",
+    "h2_s4": "Korak 3: WhatsApp mini-grupa od 26. decembra 2026.",
+    "h3_s4_1": "Šta se događa 26. decembra",
+    "s4_p1": "Od 26. decembra 2026. službeno se otvaraju mini-grupe. Svaki gost koji je platio kvotu ulazi u verificiranu WhatsApp grupu sa ostalim učesnicima istog stola i iste dobne skupine. Grupu verificira tim Nightlife Milan. U prvim danima dovoljno je predstaviti se, napisati odakle dolazite i šta volite slušati, jer se led najlakše razbija prije same noći. Do 31. decembra imate jedanaest dana da upoznate ljude s kojima ćete nazdraviti, umjesto da u klub ulazite kao stranac, i da na vrata stignete već kao dio društva koje se poznaje.",
     "h3_s4_2": "Dogovor oko mjesta sastanka i zajedničkog dolaska",
     "s4_p2": "Druga polovina mini-grupe je logistika. Dogovorite jedno mjesto okupljanja, na primjer ispred stanice metroa ili na trgu blizu lokala, i tačno vrijeme, pa na vrata dođite kao grupa. Time izbjegavate neugodan trenutak kad samac sam staje u red i traži svoj sto. Ako ste rezervirali u Pineta Milano, Via Messina 38, ili u REPVBLIC Milano, Piazza della Repubblica 12, dogovorite dolazak prije najveće gužve. Privatnost je zaštićena: brojevi telefona ostaju unutar grupe i ne dijele se izvan nje, a svako može napustiti grupu kad poželi.",
     "h3_s4_3": "Kontrolna lista do 31. decembra",
     "s4_bullets": [
-      "Do 20. decembra 2026. provjerite da su dob i jezik tačno uneseni, kako biste završili u pravoj mini-grupi.",
+      "Do 26. decembra 2026. provjerite da su dob i jezik tačno uneseni, kako biste završili u pravoj mini-grupi.",
       "Predstavite se u grupi prvog dana, napišite jezik kojim govorite i kakvu večer očekujete, jer se tako lakše razbija led.",
       "Dogovorite mjesto i vrijeme okupljanja najkasnije nekoliko dana prije, da svi dođu zajedno do ulaza lokala 31. decembra.",
       "Ponesite potvrdu rezervacije na telefonu i dokument, te se držite dogovorenog vremena kako sto ne bi čekao nepotpun."
     ],
     "s5_p1": "Dress code ovisi o lokalu. Pineta Milano i REPVBLIC Milano očekuju noćni stil, dok su 55 Milano, Just Me Milano i Bobino Milano elegantniji, pa za Gran Cenone birajte svečanu odjeću. Svaki lokal ima ciljnu dob, na primjer 18 do 29 ili 32 godine u Pineta Milano ili 30 do 50 u Bobino Milano, a organizator zadržava pravo da prilagodi ulaz na vratima. Dođite sa dokumentom i potvrdom rezervacije, budite ljubazni prema osoblju na ulazu i poštujte dogovoreno vrijeme. Za svaku večer provjerite pravila lokala na stranici događaja.",
     "s5_p2": "Samci mogu rezervirati sami ili s prijateljem, a grupe od dvoje ili troje mogu birati istu kvotu i tražiti isti sto. Ako formula nestane s popisa, to znači da je rasprodana, i to ćemo jasno napisati umjesto da vas vodimo do mjesta kojeg više nema. Najtraženiji su zajednički VIP stolovi u REPVBLIC Milano te Gran Cenone u Pineta Milano i 55 Milano, pa se odluka ne odgađa do posljednjeg dana. Kada se kvote popune, ostaju formule Buffet i Party.",
-    "s6_p1": "Plaćanje je isključivo karticom na nightlifemilan.com ili preko službene poveznice za kartično plaćanje koju šaljemo na WhatsApp +39 351 912 7047. Uz cijenu kvote dodaje se naknada za konsijerž servis i transakcije (20%), koja se prikazuje prije potvrde. Podržani su Apple Pay, Google Pay, Klarna i Scalapay, pa kvotu možete platiti odjednom ili u ratama, ovisno o opciji koju vaša kartica i banka dozvoljavaju. Nakon uplate primate potvrdu rezervacije, a od 20. decembra 2026. poziv u WhatsApp mini-grupu. Drugi načini plaćanja ne postoje, pa ne odgovarajte na poruke koje traže uplatu mimo stranice.",
+    "s6_p1": "Plaćanje je isključivo karticom na nightlifemilan.com ili preko službene poveznice za kartično plaćanje koju šaljemo na WhatsApp +39 351 912 7047. Uz cijenu kvote dodaje se naknada za konsijerž servis i transakcije (20%), koja se prikazuje prije potvrde. Podržani su Apple Pay, Google Pay, Klarna i Scalapay, pa kvotu možete platiti odjednom ili u ratama, ovisno o opciji koju vaša kartica i banka dozvoljavaju. Nakon uplate primate potvrdu rezervacije, a od 26. decembra 2026. poziv u WhatsApp mini-grupu. Drugi načini plaćanja ne postoje, pa ne odgovarajte na poruke koje traže uplatu mimo stranice.",
     "s6_p2": "Za noć 31. decembra unaprijed planirajte povratak. Parkiranje u centru je ograničeno, pa je bolje koristiti metro do ponoći i unaprijed dogovoren prijevoz poslije ponoći, na primjer taksi. Piazza della Repubblica je blizu stanice Repubblica na liniji M3, Piazza Affari je dostupan od Cordusio na M1, a Navigli od Porta Genova na M2. Javni prijevoz u novogodišnjoj noći ima poseban red vožnje, pa provjerite raspored ATM-a prije polaska. Ako ste dio mini-grupe, dogovorite zajednički povratak i ne ostajte sami na ulici.",
     "faq1_q": "Šta ako se jedan član moje mini-grupe otkaže?",
     "faq1_a": "Mini-grupa je okupljanje više osoba za istim stolom, pa otkazivanje jednog člana ne ruši cijelu večer. Ostali zadržavaju svoje kvote i mjesta, a grupa ostaje aktivna do 31. decembra. Uslove otkazivanja vlastite rezervacije provjerite prije plaćanja na stranici događaja ili pišite na WhatsApp +39 351 912 7047.",
     "faq2_q": "Ko vidi moj broj telefona u WhatsApp grupi?",
     "faq2_a": "Brojeve vide samo članovi vaše mini-grupe, odnosno ljudi za istim stolom. Ne dijelimo ih s drugim grupama niti ih objavljujemo. Ako vam to ne odgovara, grupu možete napustiti u bilo kojem trenutku, a rezervacija i dalje vrijedi, pa na večer dolazite normalno. Ako imate dilemu, pišite nam prije uplate.",
     "faq3_q": "Mogu li promijeniti sto ili lokal poslije plaćanja?",
-    "faq3_a": "Promjena stola ili formule ovisi o raspoloživosti i pravilima lokala, pa je najbolje pisati na WhatsApp +39 351 912 7047 što ranije. Prije 20. decembra promjena je lakša jer se mini-grupe još formiraju. Naknada (20%) i cijena formule ostaju u skladu s uslovima pri kupovini."
+    "faq3_a": "Promjena stola ili formule ovisi o raspoloživosti i pravilima lokala, pa je najbolje pisati na WhatsApp +39 351 912 7047 što ranije. Prije 26. decembra promjena je lakša jer se mini-grupe još formiraju. Naknada (20%) i cijena formule ostaju u skladu s uslovima pri kupovini."
   },
   "mk": {
     "title": "Нова Година за самци во Милано 2027: Single Pass",
     "disp": "Single Pass 2027",
-    "exc": "Водич чекор по чекор: индивидуална квота, јазик, WhatsApp мини-групи од 20.12.2026 и цени за самци на пречекот во Милано 2027.",
+    "exc": "Водич чекор по чекор: индивидуална квота, јазик, WhatsApp мини-групи од 26.12.2026 и цени за самци на пречекот во Милано 2027.",
     "primaryAnc": "системот Single Pass",
     "h2_s1": "Зошто самецот не мора да купи цела VIP маса",
     "h3_s1_intro": "Проблемот на масата од 600 до 1.500 EUR",
     "lead_pre": "Самец во Милано на Нова Година најчесто се откажува заради маса од 600 до 1.500 EUR, а вистинскиот одговор е индивидуалната квота на",
-    "lead_post": "со кој плаќате само сопствено место, без да ја сносите цената на целата VIP маса. Цените се јасни: Pineta Milano, Via Messina 38, нуди Buffet/Club за 40 EUR по ценовник, односно 48 EUR на онлајн каса, а Gran Cenone Moulin Rouge за 160 EUR односно 192 EUR. Плаќањето е исклучиво со картичка на nightlifemilan.com со Concierge услуга и трансакциски надомест (20%), а достапни се Apple Pay, Google Pay, Klarna и Scalapay. Од 20 декември 2026 влегувате во верификувана WhatsApp мини-група со останатите гости на вашата маса.",
+    "lead_post": "со кој плаќате само сопствено место, без да ја сносите цената на целата VIP маса. Цените се јасни: Pineta Milano, Via Messina 38, нуди Buffet/Club за 40 EUR по ценовник, односно 48 EUR на онлајн каса, а Gran Cenone Moulin Rouge за 160 EUR односно 192 EUR. Плаќањето е исклучиво со картичка на nightlifemilan.com со Concierge услуга и трансакциски надомест (20%), а достапни се Apple Pay, Google Pay, Klarna и Scalapay. Од 26 декември 2026 влегувате во верификувана WhatsApp мини-група со останатите гости на вашата маса.",
     "deep_p2": "Pineta Milano, на Via Messina 38, цели кон гости од 18 до 29 или 32 години и за помладите самци е најпристапниот влез: Buffet/Club чини 40 EUR по ценовник и 48 EUR онлајн, додека Gran Cenone Moulin Rouge чини 160 EUR по ценовник и 192 EUR онлајн, со квоти за заедничка VIP маса. REPVBLIC Milano, на Piazza della Repubblica 12, собира меѓународна публика од 23 до 38 години: влезот за вечерта е 45 EUR по ценовник и 54 EUR онлајн, а VIP масите се 600 и 1.200 EUR, па токму таму индивидуалната квота на заедничка маса штеди најмногу пари и организација.",
-    "deep_p3": "За позрелите самци 55 Milano, на Via Piero della Francesca 55, цели кон публика од 28 до 50 години: Buffet е 100 EUR по ценовник и 120 EUR онлајн, Cenone 160 EUR односно 192 EUR, а VIP масата е 350 EUR. Just Me Milano кај Torre Branca прима меѓународни гости од 25 до 50 години, со Dopocena од 80 EUR односно 96 EUR и Gran Cenone од 300 EUR односно 360 EUR. Bobino Milano на Навиљи, за гости од 30 до 50 години, го наплаќа Cenone 120 EUR односно 144 EUR. Резервирајте што порано, бидејќи местата на заедничките маси се полнат пред да се отворат мини-групите на 20 декември.",
+    "deep_p3": "За позрелите самци 55 Milano, на Via Piero della Francesca 55, цели кон публика од 28 до 50 години: Buffet е 100 EUR по ценовник и 120 EUR онлајн, Cenone 160 EUR односно 192 EUR, а VIP масата е 350 EUR. Just Me Milano кај Torre Branca прима меѓународни гости од 25 до 50 години, со Dopocena од 80 EUR односно 96 EUR и Gran Cenone од 300 EUR односно 360 EUR. Bobino Milano на Навиљи, за гости од 30 до 50 години, го наплаќа Cenone 120 EUR односно 144 EUR. Резервирајте што порано, бидејќи местата на заедничките маси се полнат пред да се отворат мини-групите на 26 декември.",
     "h3_s1_t1": "Споредба на локалите според возрасна група",
     "thT1Formula": "Формула и цена",
     "t1Rows": [
       {
         "venueLabel": "Single Pass Nightlife Milan",
         "district": "Цело Милано",
-        "formulaNote": "Една индивидуална квота по личност, избор на маса, возраст и јазик и WhatsApp мини-група од 20 декември 2026.",
+        "formulaNote": "Една индивидуална квота по личност, избор на маса, возраст и јазик и WhatsApp мини-група од 26 декември 2026.",
         "priceSummary": "Од 48 EUR онлајн, картичка, надомест (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1818,7 +1818,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "t2Rows": [
       {
         "col1": "Самец на првиот пречек во Милано",
-        "col2": "Изберете едно место на маса, наведете возраст и јазик и чекајте покана во WhatsApp мини-група од 20 декември.",
+        "col2": "Изберете едно место на маса, наведете возраст и јазик и чекајте покана во WhatsApp мини-група од 26 декември.",
         "col3": "Од 48 EUR онлајн, картичка, надомест (20%)",
         "targetKind": "primary",
         "targetSlug": "/single-pass",
@@ -1867,7 +1867,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Изберете локал според целната возраст, бидејќи масата се полни со луѓе од слична возрасна група и со ист ритам на вечерта.",
       "Индивидуалната квота значи една личност и една уплата, па не мора однапред да собирате друштво ниту да делите сметка за цела маса.",
       "Споредете ценовник и онлајн цена пред плаќање, на пример 40 EUR наспроти 48 EUR за Buffet/Club во Pineta Milano.",
-      "Резервирајте рано, бидејќи заедничките маси се ограничени и се полнат пред отворањето на WhatsApp мини-групите на 20 декември 2026."
+      "Резервирајте рано, бидејќи заедничките маси се ограничени и се полнат пред отворањето на WhatsApp мини-групите на 26 декември 2026."
     ],
     "h2_s3": "Чекор 2: возрасна група и јазик меѓу десетте поддржани",
     "h3_s3_1": "Што внесувате во формуларот",
@@ -1881,27 +1881,27 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "55 Milano (28-50) и Just Me Milano (25-50) одговараат на позрела публика, со Cenone од 192 EUR и Dopocena од 96 EUR.",
       "Bobino Milano на Навиљи цели кон гости од 30 до 50 години, со Cenone од 144 EUR онлајн и Party од 42-60 EUR."
     ],
-    "h2_s4": "Чекор 3: WhatsApp мини-група од 20 декември 2026",
-    "h3_s4_1": "Што се случува на 20 декември",
-    "s4_p1": "Од 20 декември 2026 официјално се отвораат мини-групите. Секој гостин што ја платил квотата влегува во верификувана WhatsApp група со останатите учесници на истата маса и истата возрасна група. Групата ја верификува тимот на Nightlife Milan. Во првите денови доволно е да се претставите, да напишете од каде доаѓате и што сакате да слушате, бидејќи мразот најлесно се крши пред самата ноќ. До 31 декември имате единаесет дена да ги запознаете луѓето со кои ќе наздравите, наместо во клубот да влезете како странец, и на вратата да стигнете веќе како дел од друштво што меѓусебно се познава.",
+    "h2_s4": "Чекор 3: WhatsApp мини-група од 26 декември 2026",
+    "h3_s4_1": "Што се случува на 26 декември",
+    "s4_p1": "Од 26 декември 2026 официјално се отвораат мини-групите. Секој гостин што ја платил квотата влегува во верификувана WhatsApp група со останатите учесници на истата маса и истата возрасна група. Групата ја верификува тимот на Nightlife Milan. Во првите денови доволно е да се претставите, да напишете од каде доаѓате и што сакате да слушате, бидејќи мразот најлесно се крши пред самата ноќ. До 31 декември имате единаесет дена да ги запознаете луѓето со кои ќе наздравите, наместо во клубот да влезете како странец, и на вратата да стигнете веќе како дел од друштво што меѓусебно се познава.",
     "h3_s4_2": "Договор за место на средба и заедничко доаѓање",
     "s4_p2": "Втората половина на мини-групата е логистика. Договорете едно место на собирање, на пример пред станица на метро или на плоштад близу локалот, и точно време, па на вратата дојдете како група. Така избегнувате непријатен момент кога самецот сам стои на опашка и бара своја маса. Ако сте резервирале во Pineta Milano, Via Messina 38, или во REPVBLIC Milano, Piazza della Repubblica 12, договорете доаѓање пред најголемата гужва. Приватноста е заштитена: телефонските броеви остануваат во групата и не се делат надвор од неа, а секој може да ја напушти групата кога ќе посака.",
     "h3_s4_3": "Контролна листа до 31 декември",
     "s4_bullets": [
-      "До 20 декември 2026 проверете дали возраста и јазикот се точно внесени, за да завршите во вистинската мини-група.",
+      "До 26 декември 2026 проверете дали возраста и јазикот се точно внесени, за да завршите во вистинската мини-група.",
       "Претставете се во групата првиот ден, напишете го јазикот на кој зборувате и каква вечер очекувате, за полесно да се скрши мразот.",
       "Договорете место и време на собирање најдоцна неколку дена порано, за сите заедно да стигнете до влезот на локалот на 31 декември.",
       "Понесете потврда за резервацијата на телефон и документ, и држете се до договореното време за масата да не чека нецелосна."
     ],
     "s5_p1": "Дрес кодот зависи од локалот. Pineta Milano и REPVBLIC Milano очекуваат ноќен стил, додека 55 Milano, Just Me Milano и Bobino Milano се поелегантни, па за Gran Cenone изберете свечена облека. Секој локал има целна возраст, на пример 18 до 29 или 32 години во Pineta Milano или 30 до 50 во Bobino Milano, а организаторот го задржува правото да го прилагоди влезот на вратата. Дојдете со документ и потврда за резервација, бидете љубезни со персоналот на влезот и почитувајте го договореното време. За секоја вечер проверете ги правилата на локалот на страницата на настанот.",
     "s5_p2": "Самците можат да резервираат сами или со пријател, а групи од двајца или тројца можат да ја изберат истата квота и да побараат иста маса. Ако некоја формула исчезне од списокот, тоа значи дека е распродадена, и тоа јасно ќе го напишеме наместо да ве водиме до место што веќе не постои. Најбарани се заедничките VIP маси во REPVBLIC Milano и Gran Cenone во Pineta Milano и 55 Milano, па одлуката не се одложува до последниот ден. Кога квотите ќе се пополнат, остануваат формулите Buffet и Party.",
-    "s6_p1": "Плаќањето е исклучиво со картичка на nightlifemilan.com или преку официјалната врска за плаќање со картичка што ја испраќаме на WhatsApp +39 351 912 7047. Кон цената на квотата се додава Concierge услуга и трансакциски надомест (20%), што се прикажува пред потврдата. Поддржани се Apple Pay, Google Pay, Klarna и Scalapay, па квотата можете да ја платите одеднаш или на рати, зависно од опцијата што ја дозволуваат вашата картичка и банка. По уплатата добивате потврда за резервацијата, а од 20 декември 2026 покана во WhatsApp мини-групата. Други начини на плаќање не постојат, па не одговарајте на пораки што бараат уплата надвор од страницата.",
+    "s6_p1": "Плаќањето е исклучиво со картичка на nightlifemilan.com или преку официјалната врска за плаќање со картичка што ја испраќаме на WhatsApp +39 351 912 7047. Кон цената на квотата се додава Concierge услуга и трансакциски надомест (20%), што се прикажува пред потврдата. Поддржани се Apple Pay, Google Pay, Klarna и Scalapay, па квотата можете да ја платите одеднаш или на рати, зависно од опцијата што ја дозволуваат вашата картичка и банка. По уплатата добивате потврда за резервацијата, а од 26 декември 2026 покана во WhatsApp мини-групата. Други начини на плаќање не постојат, па не одговарајте на пораки што бараат уплата надвор од страницата.",
     "s6_p2": "За ноќта на 31 декември планирајте го враќањето однапред. Паркирањето во центарот е ограничено, па подобро е да користите метро до полноќ и однапред договорен превоз по полноќ, на пример такси. Piazza della Repubblica е блиску до станицата Repubblica на линијата М3, Piazza Affari е достапна од Cordusio на М1, а Навиљи од Porta Genova на М2. Јавниот превоз во новогодишната ноќ има посебен ред на возење, па проверете го распоредот на ATM пред да тргнете. Ако сте дел од мини-група, договорете заедничко враќање и не останувајте сами на улица.",
     "faq1_q": "Што ако еден член на мојата мини-група се откаже?",
     "faq1_a": "Мини-групата е собирање на повеќе луѓе за иста маса, па откажувањето на еден член не ја урива целата вечер. Другите ги задржуваат своите квоти и места, а групата останува активна до 31 декември. Условите за откажување на сопствената резервација проверете ги пред плаќањето на страницата на настанот или пишете на WhatsApp +39 351 912 7047.",
     "faq2_q": "Кој го гледа мојот телефонски број во WhatsApp групата?",
     "faq2_a": "Броевите ги гледаат само членовите на вашата мини-група, односно луѓето од иста маса. Не ги споделуваме со други групи ниту ги објавуваме. Ако не ви одговара, можете да ја напуштите групата во секое време, а резервацијата останува важечка и на вечерта доаѓате нормално. Ако имате дилема, пишете ни пред уплатата.",
     "faq3_q": "Можам ли да сменам маса или локал по плаќањето?",
-    "faq3_a": "Промената на маса или формула зависи од достапноста и правилата на локалот, па најдобро е да пишете на WhatsApp +39 351 912 7047 што порано. Пред 20 декември промената е полесна бидејќи мини-групите сè уште се формираат. Надоместот (20%) и цената на формулата остануваат според условите при купувањето."
+    "faq3_a": "Промената на маса или формула зависи од достапноста и правилата на локалот, па најдобро е да пишете на WhatsApp +39 351 912 7047 што порано. Пред 26 декември промената е полесна бидејќи мини-групите сè уште се формираат. Надоместот (20%) и цената на формулата остануваат според условите при купувањето."
   }
 };

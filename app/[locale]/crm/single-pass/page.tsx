@@ -687,7 +687,7 @@ export default async function CrmSinglePassPage({
                 <th className="p-3">Acquisto &amp; Ospiti</th>
                 <th className="p-3">Flusso &amp; Provenienza</th>
                 <th className="p-3 text-right">Importo &amp; Valuta</th>
-                <th className="p-3">WhatsApp 20/12 &amp; Azioni</th>
+                <th className="p-3">WhatsApp 26/12 &amp; Azioni</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/10">
@@ -857,7 +857,7 @@ export default async function CrmSinglePassPage({
                             aria-label={`Stato gruppo WhatsApp per ${o.id}`}
                             className="h-11 border border-white/20 bg-[#17191c] px-2 text-[11px] text-white"
                           >
-                            <option value="scheduled_dec_20">Dal 20/12</option>
+                            <option value="scheduled_dec_20">Dal 26/12</option>
                             <option value="invited">Invitato</option>
                             <option value="active">Attivo</option>
                           </select>

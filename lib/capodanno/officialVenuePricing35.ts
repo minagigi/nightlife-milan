@@ -314,7 +314,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social Table Gala Dinner + Shared Dancefloor VIP Table",
           "unitLabel": "per person",
           "points": [
-            "From 20:00 till dawn: 1 reserved seat at the 30–49 Social Table for the 5-course Gala Dinner with wines + 1 guaranteed spot at a shared Dancefloor VIP bottle table from 23:30.",
+            "From 20:00 till dawn: 1 reserved seat at the 30–49 Social Table for the 5-course Gala Dinner with wines + 1 guaranteed spot at a shared Dancefloor VIP bottle table from 23:30. Social Table: 6–10 guests. At the VIP table: 1 bottle of champagne to share.",
             "Designed for solo guests or two friends wishing to enjoy both the seated gala dinner and VIP bottle service with curated peers.",
             "Includes dedicated WhatsApp mini-group access plus immediate personal Concierge follow-up via Email and WhatsApp."
           ]
@@ -324,7 +324,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-Course Gala Dinner at 30–49 Social Table",
           "unitLabel": "per person",
           "points": [
-            "Red Carpet 19:30 & dinner 20:00: 1 reserved seat at an age-matched 30–49 Social Table including 5 gourmet courses, wines, live show, and club party till 05:30.",
+            "Red Carpet 19:30 & dinner 20:00: 1 reserved seat at an age-matched 30–49 Social Table including 5 gourmet courses, wines, live show, and club party till 05:30. Social Table: 6–10 guests.",
             "Curated seating with balanced men/women ratio; let your Concierge know if you want to sit beside a friend.",
             "Immediate Email and WhatsApp contact from your Concierge after payment for dietary notes and mini-group coordination."
           ]
@@ -345,7 +345,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "per person",
           "points": [
             "Priority VIP entry from 23:30 with 1 individual seat at a Dancefloor VIP Table shared among up to 6 verified solo guests aged 30–49.",
-            "Shared table bottle service, midnight toast, and dedicated WhatsApp mini-group to meet your tablemates before arrival.",
+            "1 bottle of champagne to share at the table, midnight toast and WhatsApp mini-group to meet before arriving.",
             "Immediate personal Concierge follow-up via Email and WhatsApp right after checkout."
           ]
         },
@@ -562,7 +562,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gran Cenone Tavolo Social + Quota Tavolo VIP Pista",
           "unitLabel": "a persona",
           "points": [
-            "Dalle 20:00 all’alba: posto riservato al Tavolo Social 30–49 per il Gran Cenone 5 portate con vini inclusi + posto garantito al Tavolo VIP condiviso in Pista dalle 23:30.",
+            "Dalle 20:00 all’alba: posto riservato al Tavolo Social 30–49 per il Gran Cenone 5 portate con vini inclusi + posto garantito al Tavolo VIP condiviso in Pista dalle 23:30. Tavolo Social: 6–10 persone. Al Tavolo VIP: 1 bottiglia di champagne da condividere.",
             "Ideale per chi partecipa da solo o con un amico e vuole vivere sia la cena servita sia il tavolo bottiglie dopocena in compagnia selezionata.",
             "Include mini-gruppo WhatsApp dedicato e contatto personale del Concierge via Email e WhatsApp subito dopo l’ordine."
           ]
@@ -572,7 +572,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gran Cenone di Gala al Tavolo Social (30–49)",
           "unitLabel": "a persona",
           "points": [
-            "Red Carpet 19:30 e cena 20:00: 1 posto riservato in Tavolo Social composto per fascia 30–49 anni con menù 5 portate, vini inclusi, live show e festa club fino alle 05:30.",
+            "Red Carpet 19:30 e cena 20:00: 1 posto riservato in Tavolo Social composto per fascia 30–49 anni con menù 5 portate, vini inclusi, live show e festa club fino alle 05:30. Tavolo Social: 6–10 persone.",
             "Abbinamento curato dal Concierge con equilibrio uomo/donna; puoi segnalare un amico per sedere accanto nello stesso tavolo.",
             "Contatto immediato del Concierge via Email e WhatsApp dopo il pagamento per allergie, preferenze e accesso al mini-gruppo."
           ]
@@ -593,7 +593,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "a persona",
           "points": [
             "Ingresso VIP prioritario dalle 23:30 con 1 posto individuale in Tavolo VIP Pista condiviso tra massimo 6 ospiti singoli fascia 30–49.",
-            "Dotazione bottiglie condivisa al tavolo, brindisi di mezzanotte e mini-gruppo WhatsApp per conoscersi prima dell’ingresso.",
+            "1 bottiglia di champagne da condividere al tavolo, brindisi di mezzanotte e mini-gruppo WhatsApp per conoscersi prima dell’ingresso.",
             "Assistenza personale immediata via Email e WhatsApp del Concierge appena completato l’acquisto."
           ]
         },
@@ -810,7 +810,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Cena de Gala en Mesa Social + Plaza en Mesa VIP Pista",
           "unitLabel": "por persona",
           "points": [
-            "De 20:00 al amanecer: 1 plaza reservada en Mesa Social 30–49 para la Cena de Gala de 5 tiempos con vinos + 1 plaza garantizada en Mesa VIP compartida en Pista desde las 23:30.",
+            "De 20:00 al amanecer: 1 plaza reservada en Mesa Social 30–49 para la Cena de Gala de 5 tiempos con vinos + 1 plaza garantizada en Mesa VIP compartida en Pista desde las 23:30. Mesa Social: 6–10 personas. En la mesa VIP: 1 botella de champán para compartir.",
             "Ideal para quienes asisten solos o con un amigo y quieren disfrutar tanto de la cena servida como de mesa con botellas.",
             "Incluye mini-grupo de WhatsApp dedicado y contacto personal del Concierge por Email y WhatsApp tras el pedido."
           ]
@@ -820,7 +820,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gran Cena de Gala en Mesa Social (30–49)",
           "unitLabel": "por persona",
           "points": [
-            "Red Carpet 19:30 y cena 20:00: 1 asiento reservado en Mesa Social 30–49 con menú de 5 tiempos, vinos, espectáculo en vivo y fiesta hasta las 05:30.",
+            "Red Carpet 19:30 y cena 20:00: 1 asiento reservado en Mesa Social 30–49 con menú de 5 tiempos, vinos, espectáculo en vivo y fiesta hasta las 05:30. Mesa Social: 6–10 personas.",
             "Composición cuidada por el Concierge con equilibrio hombres/mujeres; puedes indicar un amigo para sentaros juntos.",
             "Contacto inmediato del Concierge por Email y WhatsApp tras el pago para alergias y acceso al mini-grupo."
           ]
@@ -841,7 +841,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "por persona",
           "points": [
             "Entrada VIP prioritaria desde las 23:30 con 1 plaza individual en Mesa VIP Pista compartida entre un máximo de 6 asistentes de 30 a 49 años.",
-            "Servicio de botellas compartido en mesa, brindis de medianoche y mini-grupo de WhatsApp para conocerse antes de entrar.",
+            "1 botella de champán para compartir en la mesa, brindis de medianoche y minigrupo de WhatsApp para conoceros antes de entrar.",
             "Atención personal inmediata por Email y WhatsApp del Concierge nada más finalizar la compra."
           ]
         },
@@ -1058,7 +1058,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49) : Dîner de Gala Table Sociale + Place Table VIP Piste",
           "unitLabel": "par personne",
           "points": [
-            "De 20h00 à l’aube : 1 place réservée à la Table Sociale 30–49 pour le Dîner 5 services avec vins + 1 place garantie à une Table VIP partagée en Piste dès 23h30.",
+            "De 20h00 à l’aube : 1 place réservée à la Table Sociale 30–49 pour le Dîner 5 services avec vins + 1 place garantie à une Table VIP partagée en Piste dès 23h30. Table Sociale : 6–10 personnes. À la table VIP : 1 bouteille de champagne à partager.",
             "Idéal pour venir seul ou avec un ami et profiter à la fois du dîner assis et du service bouteilles en soirée.",
             "Inclut le mini-groupe WhatsApp dédié et le suivi personnel du Concierge par Email et WhatsApp dès la commande."
           ]
@@ -1068,7 +1068,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Grand Dîner de Gala à la Table Sociale (30–49)",
           "unitLabel": "par personne",
           "points": [
-            "Red Carpet 19h30 et dîner 20h00 : 1 place réservée en Table Sociale 30–49 avec menu 5 services, vins inclus, spectacle live et soirée club jusqu’à 05h30.",
+            "Red Carpet 19h30 et dîner 20h00 : 1 place réservée en Table Sociale 30–49 avec menu 5 services, vins inclus, spectacle live et soirée club jusqu’à 05h30. Table Sociale : 6–10 personnes.",
             "Placement soigné par le Concierge avec parité hommes/femmes ; signalez un ami pour être assis côte à côte.",
             "Contact immédiat du Concierge par Email et WhatsApp après paiement pour vos allergies et l’accès au mini-groupe."
           ]
@@ -1089,7 +1089,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "par personne",
           "points": [
             "Entrée VIP prioritaire dès 23h30 avec 1 place individuelle à une Table VIP Piste partagée entre 6 convives solos maximum (30–49 ans).",
-            "Dotation bouteilles partagée à table, toast de minuit et mini-groupe WhatsApp pour faire connaissance avant d’entrer.",
+            "1 bouteille de champagne à partager à table, toast de minuit et mini-groupe WhatsApp pour faire connaissance avant l’entrée.",
             "Suivi personnel immédiat par Email et WhatsApp de votre Concierge sitôt le paiement validé."
           ]
         },
@@ -1306,7 +1306,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala-Dinner am Social Table + Platz am Geteilten Dancefloor-VIP-Tisch",
           "unitLabel": "pro Person",
           "points": [
-            "Von 20:00 Uhr bis zum Morgen: 1 reservierter Platz am 30–49 Social Table zum 5-Gänge-Dinner inkl. Wein + 1 garantierter Platz am geteilten Dancefloor-VIP-Tisch ab 23:30 Uhr.",
+            "Von 20:00 Uhr bis zum Morgen: 1 reservierter Platz am 30–49 Social Table zum 5-Gänge-Dinner inkl. Wein + 1 garantierter Platz am geteilten Dancefloor-VIP-Tisch ab 23:30 Uhr. Social Table: 6–10 Personen. Am VIP-Tisch: 1 Flasche Champagner zum Teilen.",
             "Optimal für Alleinreisende oder zwei Freunde, die sowohl das servierte Dinner als auch VIP-Flaschenservice in passender Runde genießen möchten.",
             "Inklusive eigener WhatsApp-Minigruppe sowie persönlicher Concierge-Betreuung per E-Mail und WhatsApp direkt nach Buchung."
           ]
@@ -1316,7 +1316,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-Gänge-Gala-Dinner am Social Table (30–49)",
           "unitLabel": "pro Person",
           "points": [
-            "Red Carpet 19:30 & Dinner 20:00: 1 reservierter Sitzplatz am 30–49 Social Table mit 5-Gänge-Menü, Weinen, Live-Show und Clubparty bis 05:30 Uhr.",
+            "Red Carpet 19:30 & Dinner 20:00: 1 reservierter Sitzplatz am 30–49 Social Table mit 5-Gänge-Menü, Weinen, Live-Show und Clubparty bis 05:30 Uhr. Social Table: 6–10 Personen.",
             "Kuratierte Tischrunde mit ausgewogenem Damen/Herren-Verhältnis; auf Wunsch Platzierung direkt neben einem mitreisenden Freund.",
             "Sofortige Kontaktaufnahme Ihres Concierge per E-Mail und WhatsApp nach Zahlung für Allergien und Minigruppen-Zugang."
           ]
@@ -1337,7 +1337,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "pro Person",
           "points": [
             "Bevorzugter VIP-Einlass ab 23:30 Uhr mit 1 Einzelplatz an einem unter maximal 6 Einzelgästen (30–49) geteilten Dancefloor-VIP-Tisch.",
-            "Inklusive geteiltem Flaschenservice, Mitternachtsanstoß und WhatsApp-Minigruppe zum Kennenlernen vor dem Einlass.",
+            "1 Flasche Champagner zum Teilen am Tisch, Mitternachtstoast und WhatsApp-Minigruppe zum Kennenlernen vor dem Einlass.",
             "Unmittelbare persönliche Betreuung per E-Mail und WhatsApp durch Ihren Concierge direkt nach Abschluss der Buchung."
           ]
         },
@@ -1554,7 +1554,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Ceia de Gala Mesa Social + Lugar em Mesa VIP Pista",
           "unitLabel": "por pessoa",
           "points": [
-            "Das 20:00 ao amanhecer: 1 lugar reservado na Mesa Social 30–49 para a Ceia de 5 pratos com vinhos + 1 lugar garantido em Mesa VIP partilhada na Pista das 23:30.",
+            "Das 20:00 ao amanhecer: 1 lugar reservado na Mesa Social 30–49 para a Ceia de 5 pratos com vinhos + 1 lugar garantido em Mesa VIP partilhada na Pista das 23:30. Mesa Social: 6–10 pessoas. Na mesa VIP: 1 garrafa de champanhe para compartilhar.",
             "Ideal para quem vem sozinho ou com um amigo e quer viver tanto o jantar servido como o serviço de garrafas.",
             "Inclui mini-grupo WhatsApp dedicado e contacto pessoal do Concierge por Email e WhatsApp após o pedido."
           ]
@@ -1564,7 +1564,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Grande Ceia de Gala na Mesa Social (30–49)",
           "unitLabel": "por pessoa",
           "points": [
-            "Red Carpet 19:30 e jantar 20:00: 1 lugar reservado em Mesa Social 30–49 com menu de 5 pratos, vinhos, show ao vivo e festa até às 05:30.",
+            "Red Carpet 19:30 e jantar 20:00: 1 lugar reservado em Mesa Social 30–49 com menu de 5 pratos, vinhos, show ao vivo e festa até às 05:30. Mesa Social: 6–10 pessoas.",
             "Composição cuidada pelo Concierge com equilíbrio homem/mulher; pode indicar um amigo para ficarem sentados juntos.",
             "Contacto imediato do Concierge por Email e WhatsApp após o pagamento para alergias e acesso ao mini-grupo."
           ]
@@ -1585,7 +1585,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "por pessoa",
           "points": [
             "Entrada VIP prioritária das 23:30 com 1 lugar individual em Mesa VIP Pista partilhada por até 6 convidados solos (30–49 anos).",
-            "Garrafas partilhadas na mesa, brinde da meia-noite e mini-grupo WhatsApp para conhecer o grupo antes de entrar.",
+            "1 garrafa de champanhe para compartilhar na mesa, brinde da meia-noite e minigrupo de WhatsApp para se conhecerem antes da entrada.",
             "Acompanhamento pessoal imediato por Email e WhatsApp do Concierge logo após concluir a compra."
           ]
         },
@@ -1802,7 +1802,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Galadiner Social Table + Plek Gedeelde Dancefloor VIP-Tafel",
           "unitLabel": "per persoon",
           "points": [
-            "Van 20:00 tot zonsopgang: 1 gereserveerde stoel aan de 30–49 Social Table voor het 5-gangendiner met wijn + 1 gegarandeerde plek aan een gedeelde Dancefloor VIP-tafel vanaf 23:30.",
+            "Van 20:00 tot zonsopgang: 1 gereserveerde stoel aan de 30–49 Social Table voor het 5-gangendiner met wijn + 1 gegarandeerde plek aan een gedeelde Dancefloor VIP-tafel vanaf 23:30. Social Table: 6–10 personen. Aan de VIP-tafel: 1 fles champagne om te delen.",
             "Ideaal voor wie solo of met een vriend(in) zowel het diner als VIP-flessenservice in geselecteerd gezelschap wil beleven.",
             "Inclusief besloten WhatsApp-minigroep en direct persoonlijk Concierge-contact per e-mail en WhatsApp."
           ]
@@ -1812,7 +1812,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-Gangen Galadiner aan 30–49 Social Table",
           "unitLabel": "per persoon",
           "points": [
-            "Red Carpet 19:30 & diner 20:00: 1 zitplaats aan een 30–49 Social Table met 5-gangenmenu, wijnen, liveshow en clubfeest tot 05:30.",
+            "Red Carpet 19:30 & diner 20:00: 1 zitplaats aan een 30–49 Social Table met 5-gangenmenu, wijnen, liveshow en clubfeest tot 05:30. Social Table: 6–10 personen.",
             "Zorgvuldige tafelsamenstelling met man/vrouw-balans; geef een vriend(in) door om naast elkaar te zitten.",
             "Direct e-mail- en WhatsApp-contact van je Concierge na betaling voor dieetwensen en minigroep-toegang."
           ]
@@ -1833,7 +1833,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "per persoon",
           "points": [
             "Priority VIP-entree vanaf 23:30 met 1 individuele plek aan een Dancefloor VIP-tafel gedeeld met maximaal 6 solo-gasten (30–49 jaar).",
-            "Gedeelde flessenservice aan tafel, middernachttoast en WhatsApp-minigroep om kennis te maken voor binnenkomst.",
+            "1 fles champagne om te delen aan tafel, middernachttoost en WhatsApp-minigroep om elkaar vóór binnenkomst te leren kennen.",
             "Directe persoonlijke opvolging via e-mail en WhatsApp door je Concierge meteen na het afrekenen."
           ]
         },
@@ -2050,7 +2050,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Гала-Ужин за Social-Столом + Место за VIP-Столом у Танцпола",
           "unitLabel": "за персону",
           "points": [
-            "С 20:00 до утра: 1 место за столом Social (30–49) на гала-ужин из 5 блюд с винами + 1 место за совместным VIP-столом у танцпола с 23:30.",
+            "С 20:00 до утра: 1 место за столом Social (30–49) на гала-ужин из 5 блюд с винами + 1 место за совместным VIP-столом у танцпола с 23:30. Social-стол: 6–10 человек. За VIP-столом: 1 бутылка шампанского на всех.",
             "Лучший выбор для соло-гостей или двух друзей, желающих совместить ужин и ночной VIP-стол в отборной компании.",
             "Включает закрытую мини-группу WhatsApp и личную связь консьержа по Email и WhatsApp сразу после покупки."
           ]
@@ -2060,7 +2060,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Гала-Ужин из 5 Блюд за Столом Social (30–49)",
           "unitLabel": "за персону",
           "points": [
-            "Red Carpet 19:30 и ужин 20:00: 1 место за столом Social 30–49 с меню из 5 блюд, винами, живым шоу и вечеринкой до 05:30.",
+            "Red Carpet 19:30 и ужин 20:00: 1 место за столом Social 30–49 с меню из 5 блюд, винами, живым шоу и вечеринкой до 05:30. Social-стол: 6–10 человек.",
             "Продуманная рассадка с балансом мужчин и женщин; можно указать друга, чтобы сидеть рядом.",
             "Мгновенный контакт консьержа по Email и WhatsApp после оплаты для учёта диеты и доступа в мини-группу."
           ]
@@ -2081,7 +2081,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "за персону",
           "points": [
             "Приоритетный VIP-вход с 23:30 и 1 место за VIP-столом у танцпола на компанию до 6 соло-гостей (30–49 лет).",
-            "Напитки в бутылках на стол, полуночный тост и мини-группа WhatsApp для знакомства до прихода в клуб.",
+            "1 бутылка шампанского на весь стол, тост в полночь и мини-группа в WhatsApp, чтобы познакомиться до входа.",
             "Персональная поддержка консьержа по Email и WhatsApp сразу после оформления заказа."
           ]
         },
@@ -2298,7 +2298,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Sosyal Masada Gala Yemeği + Paylaşımlı Pist VIP Masa",
           "unitLabel": "kişi başı",
           "points": [
-            "20:00’den sabaha: şaraplı 5 aşamalı Gala Yemeği için 30–49 Sosyal Masa’da 1 kişilik yer + 23:30’dan itibaren paylaşımlı Pist VIP Masası’nda garantili yer.",
+            "20:00’den sabaha: şaraplı 5 aşamalı Gala Yemeği için 30–49 Sosyal Masa’da 1 kişilik yer + 23:30’dan itibaren paylaşımlı Pist VIP Masası’nda garantili yer. Sosyal Masa: 6–10 kişi. VIP masada: paylaşmak için 1 şişe şampanya.",
             "Hem servisli gala yemeğini hem gece VIP şişe servisini seçkin bir ortamda yaşamak isteyen tek katılımcılar veya iki arkadaş için idealdir.",
             "Özel WhatsApp mini grubu ile sipariş sonrası E-posta ve WhatsApp üzerinden kişisel Concierge takibi dahildir."
           ]
@@ -2308,7 +2308,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 30–49 Sosyal Masada 5 Aşamalı Gala Yemeği",
           "unitLabel": "kişi başı",
           "points": [
-            "19:30 Red Carpet ve 20:00 yemek: 30–49 yaş grubuna özel Sosyal Masa’da 5 aşamalı menü, şaraplar, canlı şov ve 05:30’a kadar parti dahil 1 koltuk.",
+            "19:30 Red Carpet ve 20:00 yemek: 30–49 yaş grubuna özel Sosyal Masa’da 5 aşamalı menü, şaraplar, canlı şov ve 05:30’a kadar parti dahil 1 koltuk. Sosyal Masa: 6–10 kişi.",
             "Kadın/erkek dengesi gözetilerek Concierge tarafından planlanan oturma düzeni; arkadaşınızla yan yana oturma talebi iletilebilir.",
             "Ödeme sonrası alerji notları ve mini grup erişimi için E-posta ve WhatsApp üzerinden anında Concierge iletişimi."
           ]
@@ -2329,7 +2329,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "kişi başı",
           "points": [
             "23:30’dan itibaren öncelikli VIP giriş ve en fazla 6 tek katılımcının (30–49 yaş) paylaştığı Pist VIP Masası’nda 1 kişilik yer.",
-            "Masada paylaşımlı şişe servisi, gece yarısı kadeh kaldırma ve giriş öncesi tanışma için WhatsApp mini grubu.",
+            "Masada paylaşmak için 1 şişe şampanya, gece yarısı kadeh kaldırma ve girişten önce tanışmak için WhatsApp mini grubu.",
             "Ödeme tamamlanır tamamlanmaz E-posta ve WhatsApp üzerinden birebir Concierge desteği."
           ]
         },
@@ -2546,7 +2546,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 全夜通票 (30–49岁)：社交桌跨年晚宴 + 舞池共享 VIP 卡座席位",
           "unitLabel": "每人",
           "points": [
-            "20:00 至黎明：30–49 岁社交晚宴桌 1 个五道式含酒晚宴席位 + 23:30 起舞池共享 VIP 卡座 1 个保证席位。",
+            "20:00 至黎明：30–49 岁社交晚宴桌 1 个五道式含酒晚宴席位 + 23:30 起舞池共享 VIP 卡座 1 个保证席位。社交餐桌：6–10人。VIP桌：1瓶香槟全桌共享。",
             "非常适合独自前往或两位好友同行，一次畅享正式晚宴与午夜卡座香槟社交。",
             "含专属 WhatsApp 小群邀请及下单后邮件与 WhatsApp 专属礼宾一对一跟进。"
           ]
@@ -2556,7 +2556,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 30–49 岁社交桌五道式跨年晚宴",
           "unitLabel": "每人",
           "points": [
-            "19:30 红毯及 20:00 晚宴：30–49 岁同龄社交餐桌 1 个席位，含五道式菜单、精选葡萄酒、现场秀及至 05:30 派对。",
+            "19:30 红毯及 20:00 晚宴：30–49 岁同龄社交餐桌 1 个席位，含五道式菜单、精选葡萄酒、现场秀及至 05:30 派对。社交餐桌：6–10人。",
             "礼宾顾问平衡男女比例精心排座；如与一位好友同行可备注安排相邻座位。",
             "付款后礼宾顾问立即通过邮件与 WhatsApp 确认忌口及专属小群入群指引。"
           ]
@@ -2577,7 +2577,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "每人",
           "points": [
             "23:30 起 VIP 优先入场，在最多 6 位 30–49 岁单人宾客共享的舞池 VIP 卡座拥有 1 个席位。",
-            "含同桌共享瓶装酒水、午夜祝酒及入场前互相认识的 WhatsApp 小群。",
+            "全桌共享1瓶香槟、午夜举杯，以及入场前认识彼此的WhatsApp小组。",
             "结账完成后礼宾顾问立即通过邮件与 WhatsApp 提供个人跟进服务。"
           ]
         },
@@ -2794,7 +2794,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): عشاء غالا بطاولة اجتماعية + مقعد طاولة VIP عند الساحة",
           "unitLabel": "للشخص الواحد",
           "points": [
-            "من 20:00 حتى الفجر: مقعد محجوز على الطاولة الاجتماعية (30–49) لعشاء من 5 أطباق مع النبيذ + مقعد مضمون على طاولة VIP مشتركة عند الساحة من 23:30.",
+            "من 20:00 حتى الفجر: مقعد محجوز على الطاولة الاجتماعية (30–49) لعشاء من 5 أطباق مع النبيذ + مقعد مضمون على طاولة VIP مشتركة عند الساحة من 23:30. الطاولة الاجتماعية: 6–10 أشخاص. على طاولة VIP: زجاجة شمبانيا واحدة للمشاركة.",
             "مثالي لمن يحضر بمفرده أو مع صديق ويرغب في الجمع بين العشاء الفاخر وطاولة الزجاجات الليلية برفقة منتقاة.",
             "يشمل مجموعة واتساب مصغرة ومتابعة شخصية من الكونسيرج عبر البريد الإلكتروني وواتساب فور الطلب."
           ]
@@ -2804,7 +2804,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass عشاء غالا من 5 أطباق على الطاولة الاجتماعية (30–49)",
           "unitLabel": "للشخص الواحد",
           "points": [
-            "السجادة الحمراء 19:30 والعشاء 20:00: مقعد محجوز على طاولة اجتماعية (30–49) يشمل 5 أطباق ونبيذاً وعرضاً حياً وسهرة حتى 05:30.",
+            "السجادة الحمراء 19:30 والعشاء 20:00: مقعد محجوز على طاولة اجتماعية (30–49) يشمل 5 أطباق ونبيذاً وعرضاً حياً وسهرة حتى 05:30. الطاولة الاجتماعية: 6–10 أشخاص.",
             "تنسيق مدروس بتوازن بين الرجال والسيدات مع إمكانية الجلوس بجانب صديق مرافق.",
             "تواصل فوري من الكونسيرج عبر البريد الإلكتروني وواتساب بعد الدفع لتسجيل الملاحظات الغذائية والانضمام للمجموعة المصغرة."
           ]
@@ -2825,7 +2825,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "للشخص الواحد",
           "points": [
             "دخول VIP ذو أولوية من 23:30 مع مقعد فردي على طاولة VIP عند الساحة يتشاركها بحد أقصى 6 ضيوف أفراد (30–49 سنة).",
-            "زجاجات مشتركة على الطاولة ونخب منتصف الليل ومجموعة واتساب للتعارف قبل الدخول.",
+            "زجاجة شمبانيا واحدة للمشاركة على الطاولة، ونخب منتصف الليل، ومجموعة واتساب صغيرة للتعارف قبل الدخول.",
             "متابعة شخصية فورية عبر البريد الإلكتروني وواتساب من الكونسيرج فور إتمام الدفع."
           ]
         },
@@ -3042,7 +3042,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Гала вечеря на Social маса + Място на споделена VIP маса",
           "unitLabel": "на човек",
           "points": [
-            "От 20:00 до зори: 1 място на Social маса (30–49) за 5-степенната Гала вечеря с вина + 1 място на споделена VIP маса до дансинга от 23:30.",
+            "От 20:00 до зори: 1 място на Social маса (30–49) за 5-степенната Гала вечеря с вина + 1 място на споделена VIP маса до дансинга от 23:30. Social маса: 6–10 души. На VIP масата: 1 бутилка шампанско за споделяне.",
             "Идеално за соло гости или двама приятели, които искат и сервирана вечеря, и клубна VIP маса.",
             "Включва WhatsApp мини-група и незабавен личен контакт от Concierge по имейл и WhatsApp."
           ]
@@ -3052,7 +3052,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Гала вечеря с 5 степени на Social маса (30–49)",
           "unitLabel": "на човек",
           "points": [
-            "Red Carpet 19:30 и вечеря 20:00: 1 запазено място на Social маса (30–49) с 5 блюда, вина, шоу на живо и парти до 05:30.",
+            "Red Carpet 19:30 и вечеря 20:00: 1 запазено място на Social маса (30–49) с 5 блюда, вина, шоу на живо и парти до 05:30. Social маса: 6–10 души.",
             "Балансиран подбор от Concierge с възможност да седнете до приятел.",
             "Веднага след плащането Concierge се свързва по имейл и WhatsApp за меню и мини-група."
           ]
@@ -3073,7 +3073,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "на човек",
           "points": [
             "Приоритетен VIP вход от 23:30 с 1 място на VIP маса до дансинга за максимум 6 соло гости (30–49).",
-            "Споделени бутилки на масата, полунощен тост и WhatsApp мини-група преди входа.",
+            "1 бутилка шампанско за споделяне на масата, наздравица в полунощ и WhatsApp мини-група за запознанство преди влизане.",
             "Незабавно лично съдействие по имейл и WhatsApp веднага след плащане."
           ]
         },
@@ -3290,7 +3290,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večera za Social stolom + Mjesto za dijeljenim VIP stolom",
           "unitLabel": "po osobi",
           "points": [
-            "Od 20:00 do zore: 1 rezervirano mjesto za Social stolom (30–49) za večeru od 5 sljedova s vinima + 1 mjesto za dijeljenim VIP stolom uz podij od 23:30.",
+            "Od 20:00 do zore: 1 rezervirano mjesto za Social stolom (30–49) za večeru od 5 sljedova s vinima + 1 mjesto za dijeljenim VIP stolom uz podij od 23:30. Social stol: 6–10 osoba. Za VIP stolom: 1 boca šampanjca za dijeljenje.",
             "Idealno za solo goste ili dvoje prijatelja koji žele i posluženu večeru i noćni VIP stol.",
             "Uključuje WhatsApp mini-grupu te osobni kontakt Conciergea putem e-pošte i WhatsAppa odmah nakon narudžbe."
           ]
@@ -3300,7 +3300,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gala večera od 5 sljedova za Social stolom (30–49)",
           "unitLabel": "po osobi",
           "points": [
-            "Red Carpet 19:30 i večera 20:00: 1 mjesto za Social stolom (30–49) s 5 sljedova, vinima, nastupom uživo i zabavom do 05:30.",
+            "Red Carpet 19:30 i večera 20:00: 1 mjesto za Social stolom (30–49) s 5 sljedova, vinima, nastupom uživo i zabavom do 05:30. Social stol: 6–10 osoba.",
             "Uravnotežen sastav gostiju uz mogućnost sjedenja pokraj prijatelja.",
             "Trenutačni kontakt Conciergea putem e-pošte i WhatsAppa nakon uplate za prehranu i mini-grupu."
           ]
@@ -3321,7 +3321,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "po osobi",
           "points": [
             "Prioritetni VIP ulaz od 23:30 uz 1 mjesto za VIP stolom uz podij koji dijeli najviše 6 solo gostiju (30–49).",
-            "Dijeljene boce za stolom, ponoćna zdravica i WhatsApp mini-grupa za upoznavanje.",
+            "1 boca šampanjca za dijeljenje za stolom, zdravica u ponoć i WhatsApp mini-grupa za upoznavanje prije ulaska.",
             "Trenutačna osobna podrška Conciergea putem e-pošte i WhatsAppa nakon plaćanja."
           ]
         },
@@ -3538,7 +3538,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večeře u Social stolu + Místo u sdíleného VIP stolu",
           "unitLabel": "za osobu",
           "points": [
-            "Od 20:00 až do rána: 1 místo u Social stolu (30–49) na 5chodovou Gala večeři s víny + 1 místo u sdíleného VIP stolu u parketu od 23:30.",
+            "Od 20:00 až do rána: 1 místo u Social stolu (30–49) na 5chodovou Gala večeři s víny + 1 místo u sdíleného VIP stolu u parketu od 23:30. Social stůl: 6–10 osob. U VIP stolu: 1 láhev šampaňského pro všechny.",
             "Ideální pro jednotlivce nebo dva přátele, kteří chtějí jak servírovanou večeři, tak noční VIP stůl.",
             "Zahrnuje WhatsApp mini-skupinu a okamžitý osobní kontakt Concierge e-mailem a přes WhatsApp."
           ]
@@ -3548,7 +3548,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5chodová Gala večeře u Social stolu (30–49)",
           "unitLabel": "za osobu",
           "points": [
-            "Red Carpet 19:30 a večeře 20:00: 1 rezervované místo u Social stolu (30–49) s 5 chody, víny, živou show a party do 05:30.",
+            "Red Carpet 19:30 a večeře 20:00: 1 rezervované místo u Social stolu (30–49) s 5 chody, víny, živou show a party do 05:30. Social stůl: 6–10 osob.",
             "Vyvážené složení hostů s možností sedět vedle kamaráda.",
             "Okamžitý kontakt Concierge e-mailem a přes WhatsApp po platbě ohledně diet a mini-skupiny."
           ]
@@ -3569,7 +3569,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "za osobu",
           "points": [
             "Prioritní VIP vstup od 23:30 s 1 místem u VIP stolu u parketu pro maximálně 6 solo hostů (30–49).",
-            "Sdílené lahve na stole, půlnoční přípitek a WhatsApp mini-skupina k seznámení.",
+            "1 láhev šampaňského pro celý stůl, půlnoční přípitek a WhatsApp miniskupina, abyste se poznali ještě před vstupem.",
             "Okamžitá osobní péče Concierge e-mailem a přes WhatsApp po dokončení nákupu."
           ]
         },
@@ -3786,7 +3786,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-bord Gallamiddag + Andel i VIP-bord ved gulvet",
           "unitLabel": "pr. person",
           "points": [
-            "Fra kl. 20:00 til daggry: 1 plads ved 30–49 Social-bordet til 5-retters Gallamiddag inkl. vine + 1 plads ved delt VIP-bord ved dansegulvet fra 23:30.",
+            "Fra kl. 20:00 til daggry: 1 plads ved 30–49 Social-bordet til 5-retters Gallamiddag inkl. vine + 1 plads ved delt VIP-bord ved dansegulvet fra 23:30. Social-bord: 6–10 personer. Ved VIP-bordet: 1 flaske champagne til deling.",
             "Ideelt til sologæster eller to venner, der ønsker både serveret middag og VIP-flaskebord i udvalgt selskab.",
             "Inkluderer WhatsApp-minigruppe samt personlig Concierge-opfølgning på e-mail og WhatsApp straks efter køb."
           ]
@@ -3796,7 +3796,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-retters Gallamiddag ved 30–49 Social-bord",
           "unitLabel": "pr. person",
           "points": [
-            "Red Carpet 19:30 & middag 20:00: 1 reserveret plads ved aldersmatchet 30–49 Social-bord med 5 retter, vine, liveshow og fest til 05:30.",
+            "Red Carpet 19:30 & middag 20:00: 1 reserveret plads ved aldersmatchet 30–49 Social-bord med 5 retter, vine, liveshow og fest til 05:30. Social-bord: 6–10 personer.",
             "Balanceret sammensætning af mænd og kvinder; giv besked hvis du vil sidde ved siden af en ven.",
             "Øjeblikkelig kontakt fra din Concierge på e-mail og WhatsApp efter betaling om allergier og minigruppe."
           ]
@@ -3817,7 +3817,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "pr. person",
           "points": [
             "Prioriteret VIP-entré fra 23:30 med 1 plads ved et Dancefloor VIP-bord delt mellem højst 6 sologæster (30–49).",
-            "Delte flasker ved bordet, midnatsskål og WhatsApp-minigruppe til at mødes før ankomst.",
+            "1 flaske champagne til deling ved bordet, skål ved midnat og WhatsApp-minigruppe, så I kan mødes før indgangen.",
             "Personlig Concierge-kontakt på e-mail og WhatsApp lige efter betaling."
           ]
         },
@@ -4034,7 +4034,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-laua Gala-õhtusöök + Koht jagatud VIP-lauas",
           "unitLabel": "inimese kohta",
           "points": [
-            "Kella 20:00-st koiduni: 1 koht 30–49 Social-lauas 5-käiguliseks õhtusöögiks veinidega + 1 koht jagatud VIP-lauas tantsupõranda ääres alates 23:30.",
+            "Kella 20:00-st koiduni: 1 koht 30–49 Social-lauas 5-käiguliseks õhtusöögiks veinidega + 1 koht jagatud VIP-lauas tantsupõranda ääres alates 23:30. Social-laud: 6–10 inimest. VIP-lauas: 1 pudel šampanjat jagamiseks.",
             "Sobib ideaalselt üksikkülalisele või kahele sõbrale, kes soovivad nii õhtusööki kui ka öist VIP-lauda.",
             "Sisaldab WhatsAppi minigruppi ning kohest Concierge’i kontakti e-posti ja WhatsAppi teel."
           ]
@@ -4044,7 +4044,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-käiguline Gala-õhtusöök 30–49 Social-lauas",
           "unitLabel": "inimese kohta",
           "points": [
-            "Red Carpet 19:30 ja õhtusöök 20:00: 1 koht 30–49 Social-lauas koos 5 käigu, veinide, live-show ja peoga kuni 05:30.",
+            "Red Carpet 19:30 ja õhtusöök 20:00: 1 koht 30–49 Social-lauas koos 5 käigu, veinide, live-show ja peoga kuni 05:30. Social-laud: 6–10 inimest.",
             "Tasakaalustatud laudkond võimalusega istuda koos sõbraga.",
             "Kohene Concierge’i kontakt e-posti ja WhatsAppi teel pärast makset toidusoovide ja minigrupi jaoks."
           ]
@@ -4065,7 +4065,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "inimese kohta",
           "points": [
             "Eelis-VIP sissepääs alates 23:30 koos 1 kohaga kuni 6 üksikkülalise vahel jagatud VIP-lauas (30–49).",
-            "Jagatud pudelid lauas, südaöine toost ja WhatsAppi minigrupp tutvumiseks.",
+            "1 pudel šampanjat kogu lauale jagamiseks, südaöine tost ja WhatsAppi minigrupp, et enne sisenemist tuttavaks saada.",
             "Kohene personaalne Concierge’i tugi e-posti ja WhatsAppi teel pärast makset."
           ]
         },
@@ -4282,7 +4282,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-pöydän Gaalaillallinen + Paikka jaetussa VIP-pöydässä",
           "unitLabel": "henkilöltä",
           "points": [
-            "Klo 20:00 aamuun asti: 1 paikka 30–49 Social-pöydässä 5 ruokalajin illalliselle viineineen + 1 paikka jaetussa tanssilattian VIP-pöydässä klo 23:30 alkaen.",
+            "Klo 20:00 aamuun asti: 1 paikka 30–49 Social-pöydässä 5 ruokalajin illalliselle viineineen + 1 paikka jaetussa tanssilattian VIP-pöydässä klo 23:30 alkaen. Social-pöytä: 6–10 henkeä. VIP-pöydässä: 1 pullo samppanjaa jaettavaksi.",
             "Täydellinen yksin tai ystävän kanssa saapuvalle, joka haluaa sekä tarjoillun illallisen että VIP-pullopöydän.",
             "Sisältää WhatsApp-miniryhmän sekä Conciergen välittömän yhteydenoton sähköpostitse ja WhatsAppissa."
           ]
@@ -4292,7 +4292,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5 ruokalajin Gaalaillallinen 30–49 Social-pöydässä",
           "unitLabel": "henkilöltä",
           "points": [
-            "Red Carpet 19:30 & illallinen 20:00: 1 varattu paikka 30–49 Social-pöydässä sisältäen 5 ruokalajia, viinit, live-show’n ja juhlat klo 05:30 asti.",
+            "Red Carpet 19:30 & illallinen 20:00: 1 varattu paikka 30–49 Social-pöydässä sisältäen 5 ruokalajia, viinit, live-show’n ja juhlat klo 05:30 asti. Social-pöytä: 6–10 henkeä.",
             "Tasapainoinen seurue ja mahdollisuus istua ystävän vieressä.",
             "Concierge ottaa heti maksun jälkeen yhteyttä sähköpostitse ja WhatsAppissa ruokavalioista ja miniryhmästä."
           ]
@@ -4313,7 +4313,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "henkilöltä",
           "points": [
             "Priorisoitu VIP-sisäänpääsy klo 23:30 ja 1 paikka enintään 6 soolovieraan jakamassa VIP-pöydässä (30–49).",
-            "Jaetut pullot pöydässä, keskiyön malja ja WhatsApp-miniryhmä ennen saapumista.",
+            "1 pullo samppanjaa pöydän kesken jaettavaksi, keskiyön malja ja WhatsApp-miniryhmä tutustumiseen ennen sisäänpääsyä.",
             "Välitön henkilökohtainen Concierge-palvelu sähköpostitse ja WhatsAppissa maksun jälkeen."
           ]
         },
@@ -4530,7 +4530,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social Τραπέζι Gala Dinner + Θέση σε Κοινόχρηστο VIP Τραπέζι",
           "unitLabel": "ανά άτομο",
           "points": [
-            "Από 20:00 έως το πρωί: 1 θέση στο Social Τραπέζι (30–49) για το δείπνο 5 πιάτων με κρασιά + 1 θέση σε κοινόχρηστο VIP τραπέζι πίστας από 23:30.",
+            "Από 20:00 έως το πρωί: 1 θέση στο Social Τραπέζι (30–49) για το δείπνο 5 πιάτων με κρασιά + 1 θέση σε κοινόχρηστο VIP τραπέζι πίστας από 23:30. Social τραπέζι: 6–10 άτομα. Στο VIP τραπέζι: 1 μπουκάλι σαμπάνια για όλο το τραπέζι.",
             "Ιδανικό για όσους συμμετέχουν μόνοι ή με έναν φίλο και θέλουν και σερβιριζόμενο δείπνο και βραδινό τραπέζι φιαλών.",
             "Περιλαμβάνει WhatsApp mini-group και άμεση επικοινωνία Concierge μέσω Email και WhatsApp."
           ]
@@ -4540,7 +4540,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gala Dinner 5 Πιάτων σε Social Τραπέζι (30–49)",
           "unitLabel": "ανά άτομο",
           "points": [
-            "Red Carpet 19:30 & δείπνο 20:00: 1 κρατημένη θέση σε Social Τραπέζι (30–49) με 5 πιάτα, κρασιά, live show και πάρτι έως 05:30.",
+            "Red Carpet 19:30 & δείπνο 20:00: 1 κρατημένη θέση σε Social Τραπέζι (30–49) με 5 πιάτα, κρασιά, live show και πάρτι έως 05:30. Social τραπέζι: 6–10 άτομα.",
             "Ισορροπημένη σύνθεση ανδρών/γυναικών με δυνατότητα να καθίσετε δίπλα σε φίλο.",
             "Άμεση επικοινωνία Concierge μέσω Email και WhatsApp μετά την πληρωμή για διατροφικές σημειώσεις και mini-group."
           ]
@@ -4561,7 +4561,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "ανά άτομο",
           "points": [
             "VIP είσοδος προτεραιότητας από 23:30 με 1 θέση σε VIP τραπέζι πίστας για έως 6 solo καλεσμένους (30–49).",
-            "Κοινόχρηστες φιάλες στο τραπέζι, πρόποση μεσάνυχτων και WhatsApp mini-group γνωριμίας.",
+            "1 μπουκάλι σαμπάνια για όλο το τραπέζι, πρόποση τα μεσάνυχτα και μίνι ομάδα WhatsApp για να γνωριστείτε πριν από την είσοδο.",
             "Άμεση προσωπική εξυπηρέτηση Concierge μέσω Email και WhatsApp μετά την πληρωμή."
           ]
         },
@@ -4778,7 +4778,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-asztalos Gálavacsora + Megosztott VIP-asztal hely",
           "unitLabel": "főre",
           "points": [
-            "20:00-tól hajnalig: 1 foglalt hely a 30–49 Social-asztalnál az 5 fogásos boros gálavacsorán + 1 hely megosztott tánctéri VIP-asztalnál 23:30-tól.",
+            "20:00-tól hajnalig: 1 foglalt hely a 30–49 Social-asztalnál az 5 fogásos boros gálavacsorán + 1 hely megosztott tánctéri VIP-asztalnál 23:30-tól. Social asztal: 6–10 fő. A VIP-asztalnál: 1 üveg champagne közösen.",
             "Ideális egyedül vagy egy baráttal érkezőknek, akik a felszolgált vacsorát és az éjszakai VIP-asztalt is szeretnék.",
             "Tartalmazza a WhatsApp minicsoportot és a Concierge azonnali megkeresését e-mailben és WhatsAppon."
           ]
@@ -4788,7 +4788,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5 fogásos Gálavacsora 30–49 Social-asztalnál",
           "unitLabel": "főre",
           "points": [
-            "Red Carpet 19:30 és vacsora 20:00: 1 foglalt hely 30–49 Social-asztalnál 5 fogással, borokkal, élő show-val és bulival 05:30-ig.",
+            "Red Carpet 19:30 és vacsora 20:00: 1 foglalt hely 30–49 Social-asztalnál 5 fogással, borokkal, élő show-val és bulival 05:30-ig. Social asztal: 6–10 fő.",
             "Kiegyensúlyozott társaság, kérésre barátod melletti ültetéssel.",
             "A Concierge fizetés után azonnal keres e-mailben és WhatsAppon az étrendi kérések és a minicsoport miatt."
           ]
@@ -4809,7 +4809,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "főre",
           "points": [
             "Elsőbbségi VIP-belépés 23:30-tól és 1 hely legfeljebb 6 egyéni vendég (30–49) által megosztott tánctéri VIP-asztalnál.",
-            "Megosztott palackok az asztalnál, éjféli koccintás és WhatsApp minicsoport érkezés előtt.",
+            "1 üveg champagne az egész asztalnak, éjféli koccintás és WhatsApp-minicsoport, hogy belépés előtt megismerkedjetek.",
             "Azonnali személyes Concierge-támogatás e-mailben és WhatsAppon fizetés után."
           ]
         },
@@ -5026,7 +5026,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Dinnéar Gala ag Bord Sóisialta + Suíochán VIP Comhroinnte",
           "unitLabel": "an duine",
           "points": [
-            "Ó 20:00 go maidin: 1 suíochán ag Bord Sóisialta 30–49 don Dinnéar Gala 5 chúrsa le fíonta + 1 áit ag Bord VIP comhroinnte cois urláir ó 23:30.",
+            "Ó 20:00 go maidin: 1 suíochán ag Bord Sóisialta 30–49 don Dinnéar Gala 5 chúrsa le fíonta + 1 áit ag Bord VIP comhroinnte cois urláir ó 23:30. Bord Sóisialta: 6–10 duine. Ag an mbord VIP: 1 buidéal seaimpéin le roinnt.",
             "Foirfe d’aíonna aonair nó beirt chairde ar mian leo an dinnéar suíte agus seirbhís buidéal VIP araon.",
             "Áirítear mionghrúpa WhatsApp agus teagmháil phearsanta Concierge trí Ríomhphost agus WhatsApp."
           ]
@@ -5036,7 +5036,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Dinnéar Gala 5 Chúrsa ag Bord Sóisialta (30–49)",
           "unitLabel": "an duine",
           "points": [
-            "Red Carpet 19:30 & dinnéar 20:00: 1 suíochán in áirithe ag Bord Sóisialta 30–49 le 5 chúrsa, fíonta, seó beo agus cóisir go 05:30.",
+            "Red Carpet 19:30 & dinnéar 20:00: 1 suíochán in áirithe ag Bord Sóisialta 30–49 le 5 chúrsa, fíonta, seó beo agus cóisir go 05:30. Bord Sóisialta: 6–10 duine.",
             "Suíocháin chothroma idir fir agus mná; is féidir suí in aice le cara.",
             "Teagmháil láithreach ó do Concierge trí Ríomhphost agus WhatsApp tar éis íocaíochta maidir le bia agus mionghrúpa."
           ]
@@ -5057,7 +5057,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "an duine",
           "points": [
             "Iontráil tosaíochta VIP ó 23:30 le 1 suíochán ag Bord VIP roinnte idir uasmhéid 6 aoi aonair (30–49).",
-            "Buidéil chomhroinnte ag an mbord, tósta meán oíche agus mionghrúpa WhatsApp roimh theacht.",
+            "1 buidéal seaimpéin le roinnt ag an mbord, sláinte meán oíche agus mionghrúpa WhatsApp chun aithne a chur ar a chéile roimh an mbealach isteach.",
             "Tacaíocht phearsanta láithreach trí Ríomhphost agus WhatsApp díreach tar éis seiceáil amach."
           ]
         },
@@ -5274,7 +5274,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social galda Gala vakariņas + Vieta koplietotā VIP galdiņā",
           "unitLabel": "par personu",
           "points": [
-            "No 20:00 līdz rītam: 1 vieta pie 30–49 Social galda 5 kārtu vakariņām ar vīniem + 1 vieta koplietotā deju grīdas VIP galdiņā no 23:30.",
+            "No 20:00 līdz rītam: 1 vieta pie 30–49 Social galda 5 kārtu vakariņām ar vīniem + 1 vieta koplietotā deju grīdas VIP galdiņā no 23:30. Social galds: 6–10 cilvēki. Pie VIP galda: 1 šampanieša pudele visiem kopā.",
             "Ideāli solo viesiem vai diviem draugiem, kuri vēlas gan vakariņas, gan nakts VIP galdiņu.",
             "Iekļauta WhatsApp mini-grupa un tūlītēja Concierge saziņa e-pastā un WhatsApp."
           ]
@@ -5284,7 +5284,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5 kārtu Gala vakariņas pie 30–49 Social galda",
           "unitLabel": "par personu",
           "points": [
-            "Red Carpet 19:30 un vakariņas 20:00: 1 rezervēta vieta pie 30–49 Social galda ar 5 ēdieniem, vīniem, dzīvo šovu un ballīti līdz 05:30.",
+            "Red Carpet 19:30 un vakariņas 20:00: 1 rezervēta vieta pie 30–49 Social galda ar 5 ēdieniem, vīniem, dzīvo šovu un ballīti līdz 05:30. Social galds: 6–10 cilvēki.",
             "Līdzsvarots viesu sastāvs ar iespēju sēdēt blakus draugam.",
             "Tūlītēja Concierge saziņa e-pastā un WhatsApp pēc maksājuma par diētu un mini-grupu."
           ]
@@ -5305,7 +5305,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "par personu",
           "points": [
             "Prioritāra VIP ieeja no 23:30 ar 1 vietu VIP galdiņā pie grīdas ne vairāk kā 6 solo viesiem (30–49).",
-            "Koplietotas pudeles pie galda, pusnakts tosts un WhatsApp mini-grupa iepazīšanai.",
+            "1 šampanieša pudele visam galdam, pusnakts tosts un WhatsApp minigrupa, lai iepazītos pirms ieejas.",
             "Tūlītējs personīgs Concierge atbalsts e-pastā un WhatsApp pēc apmaksas."
           ]
         },
@@ -5522,7 +5522,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social stalo Gala vakarienė + Vieta bendrame VIP staliuke",
           "unitLabel": "asmeniui",
           "points": [
-            "Nuo 20:00 iki aušros: 1 vieta prie 30–49 Social stalo 5 patiekalų vakarienei su vynais + 1 vieta bendrame šokių aikštelės VIP staliuke nuo 23:30.",
+            "Nuo 20:00 iki aušros: 1 vieta prie 30–49 Social stalo 5 patiekalų vakarienei su vynais + 1 vieta bendrame šokių aikštelės VIP staliuke nuo 23:30. Social stalas: 6–10 žmonių. Prie VIP stalo: 1 šampano butelis visiems.",
             "Puikiai tinka pavieniams svečiams ar dviem draugams, norintiems ir vakarienės, ir naktinio VIP stalo.",
             "Įskaičiuota WhatsApp mini grupė bei skubus Concierge kontaktas el. paštu ir WhatsApp."
           ]
@@ -5532,7 +5532,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5 patiekalų Gala vakarienė prie 30–49 Social stalo",
           "unitLabel": "asmeniui",
           "points": [
-            "Red Carpet 19:30 ir vakarienė 20:00: 1 rezervuota vieta prie 30–49 Social stalo su 5 patiekalais, vynais, gyvu šou ir vakarėliu iki 05:30.",
+            "Red Carpet 19:30 ir vakarienė 20:00: 1 rezervuota vieta prie 30–49 Social stalo su 5 patiekalais, vynais, gyvu šou ir vakarėliu iki 05:30. Social stalas: 6–10 žmonių.",
             "Subalansuota kompanija su galimybe sėdėti šalia draugo.",
             "Concierge iškart po apmokėjimo susisiekia el. paštu ir WhatsApp dėl mitybos ir mini grupės."
           ]
@@ -5553,7 +5553,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "asmeniui",
           "points": [
             "Prioritetinis VIP įėjimas nuo 23:30 su 1 vieta VIP staliuke iki 6 pavienių svečių (30–49).",
-            "Bendri buteliai ant stalo, vidurnakčio tostas ir WhatsApp mini grupė susipažinimui.",
+            "1 šampano butelis visam stalui, vidurnakčio tostas ir WhatsApp minigrupė susipažinti prieš įėjimą.",
             "Skubi asmeninė Concierge pagalba el. paštu ir WhatsApp po apmokėjimo."
           ]
         },
@@ -5770,7 +5770,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Ikla ta’ Gala f’Mejda Social + Post f’Mejda VIP Maqsuma",
           "unitLabel": "għal kull persuna",
           "points": [
-            "Minn 20:00 sa filgħodu: 1 post f’Mejda Social (30–49) għall-Ikla ta’ 5 korsijiet bl-inbejjed + 1 post f’Mejda VIP maqsuma mal-pista minn 23:30.",
+            "Minn 20:00 sa filgħodu: 1 post f’Mejda Social (30–49) għall-Ikla ta’ 5 korsijiet bl-inbejjed + 1 post f’Mejda VIP maqsuma mal-pista minn 23:30. Mejda Soċjali: 6–10 persuni. Fil-mejda VIP: flixkun xampanja wieħed biex jinqasam.",
             "Ideali għal min ġej waħdu jew ma’ ħabib u jixtieq kemm l-ikla servuta kif ukoll il-mejda VIP bil-fliexken.",
             "Jinkludi mini-grupp WhatsApp u kuntatt immedjat mill-Concierge bl-Email u WhatsApp."
           ]
@@ -5780,7 +5780,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Ikla ta’ Gala 5 Korsijiet f’Mejda Social (30–49)",
           "unitLabel": "għal kull persuna",
           "points": [
-            "Red Carpet 19:30 u ikla 20:00: 1 post riżervat f’Mejda Social (30–49) b’5 korsijiet, inbejjed, live show u festa sas-05:30.",
+            "Red Carpet 19:30 u ikla 20:00: 1 post riżervat f’Mejda Social (30–49) b’5 korsijiet, inbejjed, live show u festa sas-05:30. Mejda Soċjali: 6–10 persuni.",
             "Bilanċ bejn irġiel u nisa bil-possibbiltà li tpoġġi ħdejn ħabib.",
             "Kuntatt immedjat mill-Concierge bl-Email u WhatsApp wara l-ħlas għad-dieta u l-mini-grupp."
           ]
@@ -5801,7 +5801,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "għal kull persuna",
           "points": [
             "Dħul VIP prijoritarju minn 23:30 b’post f’Mejda VIP mal-pista maqsuma bejn sa 6 mistednin singoli (30–49).",
-            "Fliexken maqsuma mal-mejda, brindisi ta’ nofsillejl u mini-grupp WhatsApp qabel id-dħul.",
+            "Flixkun xampanja wieħed biex jinqasam fuq il-mejda, tost f’nofsillejl u mini-grupp WhatsApp biex issiru tafu lil xulxin qabel id-dħul.",
             "Assistenza personali immedjata mill-Concierge bl-Email u WhatsApp wara l-ħlas."
           ]
         },
@@ -6018,7 +6018,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Kolacja Galowa przy Stoliku Social + Miejsce przy Stoliku VIP",
           "unitLabel": "za osobę",
           "points": [
-            "Od 20:00 do białego rana: 1 miejsce przy Stoliku Social (30–49) na 5-daniową Kolację z winami + 1 miejsce przy wspólnym stoliku VIP przy parkiecie od 23:30.",
+            "Od 20:00 do białego rana: 1 miejsce przy Stoliku Social (30–49) na 5-daniową Kolację z winami + 1 miejsce przy wspólnym stoliku VIP przy parkiecie od 23:30. Stolik Social: 6–10 osób. Przy stoliku VIP: 1 butelka szampana do podziału.",
             "Idealne dla gości solo lub dwójki znajomych, którzy chcą połączyć zasiadaną kolację i nocny stolik z butelkami.",
             "Zawiera minigrupę WhatsApp oraz natychmiastowy kontakt Concierge przez e-mail i WhatsApp."
           ]
@@ -6028,7 +6028,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-Daniowa Kolacja Galowa przy Stoliku Social (30–49)",
           "unitLabel": "za osobę",
           "points": [
-            "Red Carpet 19:30 i kolacja 20:00: 1 miejsce przy Stoliku Social (30–49) z 5 daniami, winami, live show i zabawą do 05:30.",
+            "Red Carpet 19:30 i kolacja 20:00: 1 miejsce przy Stoliku Social (30–49) z 5 daniami, winami, live show i zabawą do 05:30. Stolik Social: 6–10 osób.",
             "Zbalansowany skład gości oraz możliwość siedzenia obok znajomego.",
             "Natychmiastowy kontakt Concierge przez e-mail i WhatsApp po płatności w sprawie diety i minigrupy."
           ]
@@ -6049,7 +6049,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "za osobę",
           "points": [
             "Priorytetowe wejście VIP od 23:30 z 1 miejscem przy stoliku VIP dzielonym przez maks. 6 gości solo (30–49).",
-            "Wspólne butelki na stole, toast o północy i minigrupa WhatsApp do poznania się przed wejściem.",
+            "1 butelka szampana do podziału przy stoliku, toast o północy i minigrupa WhatsApp, by poznać się przed wejściem.",
             "Natychmiastowa osobista opieka Concierge przez e-mail i WhatsApp po opłaceniu."
           ]
         },
@@ -6266,7 +6266,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Cină de Gală la Masă Social + Loc la Masă VIP Partajată",
           "unitLabel": "de persoană",
           "points": [
-            "De la 20:00 până în zori: 1 loc rezervat la Masa Social (30–49) pentru Cina cu 5 feluri și vinuri + 1 loc la Masa VIP partajată lângă ring de la 23:30.",
+            "De la 20:00 până în zori: 1 loc rezervat la Masa Social (30–49) pentru Cina cu 5 feluri și vinuri + 1 loc la Masa VIP partajată lângă ring de la 23:30. Masa Socială: 6–10 persoane. La masa VIP: 1 sticlă de șampanie de împărțit.",
             "Ideal pentru oaspeți solo sau doi prieteni care își doresc atât cina servită, cât și masa VIP cu sticle.",
             "Include mini-grup WhatsApp și contact imediat al Concierge-ului prin Email și WhatsApp."
           ]
@@ -6276,7 +6276,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Cină de Gală 5 Feluri la Masă Social (30–49)",
           "unitLabel": "de persoană",
           "points": [
-            "Red Carpet 19:30 și cină 20:00: 1 loc la Masa Social (30–49) cu 5 feluri, vinuri, live show și petrecere până la 05:30.",
+            "Red Carpet 19:30 și cină 20:00: 1 loc la Masa Social (30–49) cu 5 feluri, vinuri, live show și petrecere până la 05:30. Masa Socială: 6–10 persoane.",
             "Selecție echilibrată bărbați/femei și opțiunea de a sta lângă un prieten.",
             "Contact imediat pe Email și WhatsApp după plată pentru preferințe culinare și mini-grup."
           ]
@@ -6297,7 +6297,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "de persoană",
           "points": [
             "Acces VIP prioritar de la 23:30 cu 1 loc la o Masă VIP lângă ring partajată între cel mult 6 oaspeți solo (30–49).",
-            "Sticle partajate la masă, toast la miezul nopții și mini-grup WhatsApp înainte de sosire.",
+            "1 sticlă de șampanie de împărțit la masă, toast la miezul nopții și minigrup WhatsApp ca să vă cunoașteți înainte de intrare.",
             "Asistență personală imediată pe Email și WhatsApp după finalizarea plății."
           ]
         },
@@ -6514,7 +6514,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večera pri Social stole + Miesto pri zdieľanom VIP stole",
           "unitLabel": "na osobu",
           "points": [
-            "Od 20:00 až do rána: 1 miesto pri Social stole (30–49) na 5-chodovú večeru s vínami + 1 miesto pri zdieľanom VIP stole pri parkete od 23:30.",
+            "Od 20:00 až do rána: 1 miesto pri Social stole (30–49) na 5-chodovú večeru s vínami + 1 miesto pri zdieľanom VIP stole pri parkete od 23:30. Social stôl: 6–10 osôb. Pri VIP stole: 1 fľaša šampanského pre všetkých.",
             "Ideálne pre jednotlivcov alebo dvoch priateľov, ktorí chcú servírovanú večeru aj nočný VIP stôl.",
             "Zahŕňa WhatsApp mini-skupinu a okamžitý osobný kontakt Concierge e-mailom a cez WhatsApp."
           ]
@@ -6524,7 +6524,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-chodová Gala večera pri Social stole (30–49)",
           "unitLabel": "na osobu",
           "points": [
-            "Red Carpet 19:30 a večera 20:00: 1 rezervované miesto pri Social stole (30–49) s 5 chodmi, vínami, živou show a párty do 05:30.",
+            "Red Carpet 19:30 a večera 20:00: 1 rezervované miesto pri Social stole (30–49) s 5 chodmi, vínami, živou show a párty do 05:30. Social stôl: 6–10 osôb.",
             "Vyvážené zloženie hostí s možnosťou sedieť vedľa kamaráta.",
             "Okamžitý kontakt Concierge e-mailom a cez WhatsApp po platbe ohľadom diét a mini-skupiny."
           ]
@@ -6545,7 +6545,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "na osobu",
           "points": [
             "Prioritný VIP vstup od 23:30 s 1 miestom pri VIP stole pri parkete pre maximálne 6 solo hostí (30–49).",
-            "Zdieľané fľaše na stole, polnočný prípitok a WhatsApp mini-skupina na zoznámenie.",
+            "1 fľaša šampanského pre celý stôl, polnočný prípitok a WhatsApp miniskupina, aby ste sa spoznali ešte pred vstupom.",
             "Okamžitá osobná starostlivosť Concierge e-mailom a cez WhatsApp po dokončení nákupu."
           ]
         },
@@ -6762,7 +6762,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večerja za Social mizo + Mesto za deljeno VIP mizo",
           "unitLabel": "na osebo",
           "points": [
-            "Od 20:00 do zore: 1 mesto za Social mizo (30–49) za 5-hodno večerjo z vini + 1 mesto za deljeno VIP mizo ob plesišču od 23:30.",
+            "Od 20:00 do zore: 1 mesto za Social mizo (30–49) za 5-hodno večerjo z vini + 1 mesto za deljeno VIP mizo ob plesišču od 23:30. Social miza: 6–10 oseb. Za VIP mizo: 1 steklenica šampanjca za vse.",
             "Idealno za solo goste ali dva prijatelja, ki želita tako postreženo večerjo kot nočno VIP mizo.",
             "Vključuje WhatsApp mini-skupino ter takojšen stik Conciergea po e-pošti in WhatsAppu."
           ]
@@ -6772,7 +6772,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-hodna Gala večerja za Social mizo (30–49)",
           "unitLabel": "na osebo",
           "points": [
-            "Red Carpet 19:30 in večerja 20:00: 1 rezervirano mesto za Social mizo (30–49) s 5 hodi, vini, šovom v živo in zabavo do 05:30.",
+            "Red Carpet 19:30 in večerja 20:00: 1 rezervirano mesto za Social mizo (30–49) s 5 hodi, vini, šovom v živo in zabavo do 05:30. Social miza: 6–10 oseb.",
             "Uravnotežena sestava gostov z možnostjo sedenja ob prijatelju.",
             "Takojšen stik Conciergea po e-pošti in WhatsAppu po plačilu za prehrano in mini-skupino."
           ]
@@ -6793,7 +6793,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "na osebo",
           "points": [
             "Prednostni VIP vstop od 23:30 z 1 mestom za VIP mizo ob plesišču za največ 6 solo gostov (30–49).",
-            "Deljene steklenice na mizi, polnočna zdravica in WhatsApp mini-skupina za spoznavanje.",
+            "1 steklenica šampanjca za celo mizo, opolnočna zdravica in WhatsApp miniskupina, da se spoznate že pred vstopom.",
             "Takojšnja osebna podpora Conciergea po e-pošti in WhatsAppu po plačilu."
           ]
         },
@@ -7010,7 +7010,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-bord Galamiddag + Plats vid delat VIP-bord",
           "unitLabel": "per person",
           "points": [
-            "Från 20:00 till gryningen: 1 plats vid 30–49 Social-bordet för 5-rätters Galamiddag med viner + 1 plats vid delat VIP-bord vid dansgolvet från 23:30.",
+            "Från 20:00 till gryningen: 1 plats vid 30–49 Social-bordet för 5-rätters Galamiddag med viner + 1 plats vid delat VIP-bord vid dansgolvet från 23:30. Socialt bord: 6–10 personer. Vid VIP-bordet: 1 flaska champagne att dela.",
             "Perfekt för sologäster eller två vänner som vill ha både sittande middag och VIP-flaskbord i utvalt sällskap.",
             "Inkluderar WhatsApp-minigrupp samt omedelbar Concierge-kontakt via e-post och WhatsApp."
           ]
@@ -7020,7 +7020,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-rätters Galamiddag vid 30–49 Social-bord",
           "unitLabel": "per person",
           "points": [
-            "Red Carpet 19:30 & middag 20:00: 1 reserverad plats vid åldersmatchat 30–49 Social-bord med 5 rätter, viner, liveshow och fest till 05:30.",
+            "Red Carpet 19:30 & middag 20:00: 1 reserverad plats vid åldersmatchat 30–49 Social-bord med 5 rätter, viner, liveshow och fest till 05:30. Socialt bord: 6–10 personer.",
             "Balanserad sammansättning män/kvinnor; meddela gärna om du vill sitta bredvid en vän.",
             "Omedelbar kontakt från din Concierge via e-post och WhatsApp efter betalning om kost och minigrupp."
           ]
@@ -7041,7 +7041,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "per person",
           "points": [
             "Prioriterad VIP-entré från 23:30 med 1 plats vid ett Dancefloor VIP-bord delat mellan högst 6 sologäster (30–49).",
-            "Delade flaskor vid bordet, tolvslagsskål och WhatsApp-minigrupp inför ankomst.",
+            "1 flaska champagne att dela vid bordet, skål vid midnatt och WhatsApp-minigrupp så att ni träffas före entrén.",
             "Direkt personlig Concierge-uppföljning via e-post och WhatsApp efter betalning."
           ]
         },
@@ -7258,7 +7258,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-bord Gallamiddag + Plass ved delt VIP-bord",
           "unitLabel": "per person",
           "points": [
-            "Fra kl. 20:00 til daggry: 1 plass ved 30–49 Social-bordet for 5-retters Gallamiddag med vin + 1 plass ved delt VIP-bord ved dansegulvet fra 23:30.",
+            "Fra kl. 20:00 til daggry: 1 plass ved 30–49 Social-bordet for 5-retters Gallamiddag med vin + 1 plass ved delt VIP-bord ved dansegulvet fra 23:30. Sosialt bord: 6–10 personer. Ved VIP-bordet: 1 flaske champagne å dele.",
             "Perfekt for sologjester eller to venner som ønsker både servert middag og VIP-flaskebord i utvalgt selskap.",
             "Inkluderer WhatsApp-minigruppe samt umiddelbar Concierge-oppfølging på e-post og WhatsApp."
           ]
@@ -7268,7 +7268,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5-retters Gallamiddag ved 30–49 Social-bord",
           "unitLabel": "per person",
           "points": [
-            "Red Carpet 19:30 & middag 20:00: 1 reservert plass ved aldersmatchet 30–49 Social-bord med 5 retter, vin, liveshow og fest til 05:30.",
+            "Red Carpet 19:30 & middag 20:00: 1 reservert plass ved aldersmatchet 30–49 Social-bord med 5 retter, vin, liveshow og fest til 05:30. Sosialt bord: 6–10 personer.",
             "Balansert sammensetning menn/kvinner; gi beskjed om du vil sitte ved siden av en venn.",
             "Umiddelbar kontakt fra din Concierge på e-post og WhatsApp etter betaling om allergier og minigruppe."
           ]
@@ -7289,7 +7289,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "per person",
           "points": [
             "Prioritert VIP-inngang fra 23:30 med 1 plass ved et Dancefloor VIP-bord delt mellom maks 6 sologjester (30–49).",
-            "Delte flasker ved bordet, midnattsskål og WhatsApp-minigruppe før ankomst.",
+            "1 flaske champagne å dele ved bordet, skål ved midnatt og WhatsApp-minigruppe så dere blir kjent før inngangen.",
             "Personlig Concierge-kontakt på e-post og WhatsApp rett etter betaling."
           ]
         },
@@ -7506,7 +7506,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Social-borð Galakvöldverður + Sæti við sameiginlegt VIP-borð",
           "unitLabel": "á mann",
           "points": [
-            "Frá 20:00 til dögunar: 1 sæti við 30–49 Social-borðið í 5 rétta kvöldverði með vínum + 1 sæti við sameiginlegt VIP-borð við gólfið frá 23:30.",
+            "Frá 20:00 til dögunar: 1 sæti við 30–49 Social-borðið í 5 rétta kvöldverði með vínum + 1 sæti við sameiginlegt VIP-borð við gólfið frá 23:30. Félagsborð: 6–10 manns. Við VIP-borðið: 1 kampavínsflaska til að deila.",
             "Tilvalið fyrir einstaklinga eða tvo vini sem vilja bæði kvöldverð og nætur-VIP borð.",
             "Innifelur WhatsApp-smáhóp og tafarlaust samband frá Concierge í tölvupósti og WhatsApp."
           ]
@@ -7516,7 +7516,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass 5 rétta Galakvöldverður við 30–49 Social-borð",
           "unitLabel": "á mann",
           "points": [
-            "Red Carpet 19:30 & kvöldverður 20:00: 1 frátekið sæti við 30–49 Social-borð með 5 réttum, vínum, sýningu og veislu til 05:30.",
+            "Red Carpet 19:30 & kvöldverður 20:00: 1 frátekið sæti við 30–49 Social-borð með 5 réttum, vínum, sýningu og veislu til 05:30. Félagsborð: 6–10 manns.",
             "Jöfn samsetning karla og kvenna; láttu vita ef þú vilt sitja við hlið vinar.",
             "Tafarlaust samband frá Concierge í tölvupósti og WhatsApp eftir greiðslu vegna mataræðis og smáhóps."
           ]
@@ -7537,7 +7537,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "á mann",
           "points": [
             "Forgangs VIP-inngangur frá 23:30 með 1 sæti við VIP-borð deilt með allt að 6 einstaklingum (30–49).",
-            "Sameiginlegar flöskur á borði, miðnæturskál og WhatsApp-smáhópur fyrir komu.",
+            "1 kampavínsflaska til að deila við borðið, skál á miðnætti og WhatsApp-smáhópur til að kynnast fyrir innganginn.",
             "Persónuleg eftirfylgni frá Concierge í tölvupósti og WhatsApp strax eftir greiðslu."
           ]
         },
@@ -7754,7 +7754,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Гала-вечеря за столом Social + Місце за спільним VIP-столом",
           "unitLabel": "за особу",
           "points": [
-            "З 20:00 до світанку: 1 місце за столом Social (30–49) на вечерю з 5 страв і винами + 1 місце за спільним VIP-столом біля танцполу з 23:30.",
+            "З 20:00 до світанку: 1 місце за столом Social (30–49) на вечерю з 5 страв і винами + 1 місце за спільним VIP-столом біля танцполу з 23:30. Social-стіл: 6–10 осіб. За VIP-столом: 1 пляшка шампанського на всіх.",
             "Ідеально для соло-гостей або двох друзів, які хочуть поєднати вечерю та нічний стіл із пляшками.",
             "Включає мінігрупу WhatsApp і миттєвий зв’язок Concierge через Email і WhatsApp."
           ]
@@ -7764,7 +7764,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Гала-вечеря з 5 страв за столом Social (30–49)",
           "unitLabel": "за особу",
           "points": [
-            "Red Carpet 19:30 і вечеря 20:00: 1 місце за столом Social (30–49) із 5 стравами, винами, шоу та вечіркою до 05:30.",
+            "Red Carpet 19:30 і вечеря 20:00: 1 місце за столом Social (30–49) із 5 стравами, винами, шоу та вечіркою до 05:30. Social-стіл: 6–10 осіб.",
             "Збалансований склад гостей із можливістю сісти поруч із другом.",
             "Миттєвий контакт Concierge через Email і WhatsApp після оплати щодо дієти та мінігрупи."
           ]
@@ -7785,7 +7785,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "за особу",
           "points": [
             "Пріоритетний VIP-вхід із 23:30 з 1 місцем за VIP-столом на максимум 6 соло-гостей (30–49).",
-            "Спільні пляшки на столі, опівнічний тост і WhatsApp-мінігрупа для знайомства.",
+            "1 пляшка шампанського на весь стіл, тост опівночі та міні-група у WhatsApp, щоб познайомитися ще до входу.",
             "Миттєвий персональний супровід Concierge через Email і WhatsApp після оплати."
           ]
         },
@@ -8002,7 +8002,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Darkë Gala në Tavolinë Social + Vend në Tavolinë VIP të Përbashkët",
           "unitLabel": "për person",
           "points": [
-            "Nga 20:00 deri në agim: 1 vend në Tavolinën Social (30–49) për Darkën me 5 pjata dhe verëra + 1 vend në Tavolinën VIP të përbashkët pranë pistës nga 23:30.",
+            "Nga 20:00 deri në agim: 1 vend në Tavolinën Social (30–49) për Darkën me 5 pjata dhe verëra + 1 vend në Tavolinën VIP të përbashkët pranë pistës nga 23:30. Tavolina Sociale: 6–10 persona. Në tavolinën VIP: 1 shishe shampanjë për ta ndarë.",
             "Ideale për të ftuar solo ose dy miq që dëshirojnë si darkën e shërbyer ashtu edhe tavolinën VIP me shishe.",
             "Përfshin mini-grupin WhatsApp dhe kontakt të menjëhershëm nga Concierge me Email dhe WhatsApp."
           ]
@@ -8012,7 +8012,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Darkë Gala me 5 Pjata në Tavolinë Social (30–49)",
           "unitLabel": "për person",
           "points": [
-            "Red Carpet 19:30 & darka 20:00: 1 vend i rezervuar në Tavolinën Social (30–49) me 5 pjata, verëra, live show dhe festë deri në 05:30.",
+            "Red Carpet 19:30 & darka 20:00: 1 vend i rezervuar në Tavolinën Social (30–49) me 5 pjata, verëra, live show dhe festë deri në 05:30. Tavolina Sociale: 6–10 persona.",
             "Përbërje e balancuar burra/gra me mundësi për t’u ulur pranë një miku.",
             "Kontakt i menjëhershëm nga Concierge me Email dhe WhatsApp pas pagesës për dietën dhe mini-grupin."
           ]
@@ -8033,7 +8033,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "për person",
           "points": [
             "Hyrje VIP prioritare nga 23:30 me 1 vend në Tavolinë VIP të ndarë mes deri në 6 të ftuarve solo (30–49).",
-            "Shishe të përbashkëta në tavolinë, dolli e mesnatës dhe mini-grup WhatsApp para mbërritjes.",
+            "1 shishe shampanjë për ta ndarë në tavolinë, dolli në mesnatë dhe minigrup WhatsApp për t’u njohur para hyrjes.",
             "Asistencë personale e menjëhershme nga Concierge me Email dhe WhatsApp pas pagesës."
           ]
         },
@@ -8250,7 +8250,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večera za Social stolom + Mesto za deljenim VIP stolom",
           "unitLabel": "po osobi",
           "points": [
-            "Od 20:00 do zore: 1 mesto za Social stolom (30–49) za večeru od 5 sledova sa vinima + 1 mesto za deljenim VIP stolom uz podijum od 23:30.",
+            "Od 20:00 do zore: 1 mesto za Social stolom (30–49) za večeru od 5 sledova sa vinima + 1 mesto za deljenim VIP stolom uz podijum od 23:30. Social sto: 6–10 osoba. Za VIP stolom: 1 boca šampanjca za deljenje.",
             "Idealno za solo goste ili dvoje prijatelja koji žele i posluženu večeru i noćni VIP sto.",
             "Uključuje WhatsApp mini-grupu i trenutni kontakt Conciergea putem imejla i WhatsAppa."
           ]
@@ -8260,7 +8260,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gala večera od 5 sledova za Social stolom (30–49)",
           "unitLabel": "po osobi",
           "points": [
-            "Red Carpet 19:30 i večera 20:00: 1 rezervisano mesto za Social stolom (30–49) sa 5 sledova, vinima, nastupom uživo i žurkom do 05:30.",
+            "Red Carpet 19:30 i večera 20:00: 1 rezervisano mesto za Social stolom (30–49) sa 5 sledova, vinima, nastupom uživo i žurkom do 05:30. Social sto: 6–10 osoba.",
             "Uravnotežen sastav gostiju uz mogućnost sedenja pored prijatelja.",
             "Trenutni kontakt Conciergea putem imejla i WhatsAppa nakon plaćanja za ishranu i mini-grupu."
           ]
@@ -8281,7 +8281,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "po osobi",
           "points": [
             "Prioritetni VIP ulaz od 23:30 uz 1 mesto za VIP stolom koji deli najviše 6 solo gostiju (30–49).",
-            "Deljene flaše za stolom, ponoćna zdravica i WhatsApp mini-grupa za upoznavanje.",
+            "1 boca šampanjca za ceo sto, zdravica u ponoć i WhatsApp mini-grupa za upoznavanje pre ulaska.",
             "Trenutna lična podrška Conciergea putem imejla i WhatsAppa nakon plaćanja."
           ]
         },
@@ -8498,7 +8498,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Gala večera za Social stolom + Mjesto za dijeljenim VIP stolom",
           "unitLabel": "po osobi",
           "points": [
-            "Od 20:00 do zore: 1 rezervisano mjesto za Social stolom (30–49) za večeru od 5 sljedova s vinima + 1 mjesto za dijeljenim VIP stolom uz podij od 23:30.",
+            "Od 20:00 do zore: 1 rezervisano mjesto za Social stolom (30–49) za večeru od 5 sljedova s vinima + 1 mjesto za dijeljenim VIP stolom uz podij od 23:30. Social sto: 6–10 osoba. Za VIP stolom: 1 boca šampanjca za dijeljenje.",
             "Idealno za solo goste ili dvoje prijatelja koji žele i posluženu večeru i noćni VIP sto.",
             "Uključuje WhatsApp mini-grupu te lični kontakt Conciergea putem e-maila i WhatsAppa odmah nakon narudžbe."
           ]
@@ -8508,7 +8508,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Gala večera od 5 sljedova za Social stolom (30–49)",
           "unitLabel": "po osobi",
           "points": [
-            "Red Carpet 19:30 i večera 20:00: 1 mjesto za Social stolom (30–49) s 5 sljedova, vinima, nastupom uživo i zabavom do 05:30.",
+            "Red Carpet 19:30 i večera 20:00: 1 mjesto za Social stolom (30–49) s 5 sljedova, vinima, nastupom uživo i zabavom do 05:30. Social sto: 6–10 osoba.",
             "Uravnotežen sastav gostiju uz mogućnost sjedenja pokraj prijatelja.",
             "Trenutni kontakt Conciergea putem e-maila i WhatsAppa nakon uplate za ishranu i mini-grupu."
           ]
@@ -8529,7 +8529,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "po osobi",
           "points": [
             "Prioritetni VIP ulaz od 23:30 uz 1 mjesto za VIP stolom koji dijeli najviše 6 solo gostiju (30–49).",
-            "Dijeljene boce za stolom, ponoćna zdravica i WhatsApp mini-grupa za upoznavanje.",
+            "1 boca šampanjca za cijeli sto, zdravica u ponoć i WhatsApp mini-grupa za upoznavanje prije ulaska.",
             "Trenutna lična podrška Conciergea putem e-maila i WhatsAppa nakon plaćanja."
           ]
         },
@@ -8746,7 +8746,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass All-Night (30–49): Гала вечера на Social маса + Место на споделена VIP маса",
           "unitLabel": "по лице",
           "points": [
-            "Од 20:00 до зори: 1 место на Social маса (30–49) за вечера од 5 следа со вина + 1 место на споделена VIP маса до подиумот од 23:30.",
+            "Од 20:00 до зори: 1 место на Social маса (30–49) за вечера од 5 следа со вина + 1 место на споделена VIP маса до подиумот од 23:30. Social маса: 6–10 лица. На VIP масата: 1 шише шампањ за споделување.",
             "Идеално за соло гости или двајца пријатели кои сакаат и сервирана вечера и ноќна VIP маса.",
             "Вклучува WhatsApp мини-група и моментален контакт од Concierge преку е-пошта и WhatsApp."
           ]
@@ -8756,7 +8756,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "title": "Single Pass Гала вечера од 5 следа на Social маса (30–49)",
           "unitLabel": "по лице",
           "points": [
-            "Red Carpet 19:30 и вечера 20:00: 1 резервирано место на Social маса (30–49) со 5 следа, вина, шоу во живо и забава до 05:30.",
+            "Red Carpet 19:30 и вечера 20:00: 1 резервирано место на Social маса (30–49) со 5 следа, вина, шоу во живо и забава до 05:30. Social маса: 6–10 лица.",
             "Избалансиран состав на гости со можност за седење до пријател.",
             "Моментален контакт од Concierge преку е-пошта и WhatsApp по уплатата за исхрана и мини-група."
           ]
@@ -8777,7 +8777,7 @@ const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricin
           "unitLabel": "по лице",
           "points": [
             "Приоритетен VIP влез од 23:30 со 1 место на VIP маса која ја делат најмногу 6 соло гости (30–49).",
-            "Споделени шишиња на масата, полноќна здравица и WhatsApp мини-група за запознавање.",
+            "1 шише шампањ за споделување на масата, здравица на полноќ и WhatsApp мини-група за запознавање пред влезот.",
             "Моментална лична поддршка од Concierge преку е-пошта и WhatsApp по плаќањето."
           ]
         },

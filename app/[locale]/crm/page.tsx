@@ -2216,7 +2216,7 @@ export default async function CrmPage({
                                     aria-label="Stato gruppo WhatsApp"
                                     className="h-11 border border-white/20 bg-[#17191c] px-1.5 text-[11px] text-white"
                                   >
-                                    <option value="scheduled_dec_20">Gruppo 20/12</option>
+                                    <option value="scheduled_dec_20">Gruppo 26/12</option>
                                     <option value="invited">Invitato</option>
                                     <option value="active">Attivo</option>
                                   </select>

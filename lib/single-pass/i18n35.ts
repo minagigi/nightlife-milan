@@ -115,7 +115,7 @@ export type SinglePassCopyPack = {
 const IT_PACK: SinglePassCopyPack = {
   seoTitle: 'Single Pass Capodanno Milano 2027 · Tavoli Condivisi Online',
   seoDescription:
-    'Single Pass Capodanno Milano 2027 per chi festeggia da solo: 8 locali confermati per età, acquisto diretto sul sito con pagamento sicuro con carta, mini-gruppo WhatsApp dal 20/12.',
+    'Single Pass Capodanno Milano 2027 per chi festeggia da solo: 8 locali confermati per età, acquisto diretto sul sito con pagamento sicuro con carta, mini-gruppo WhatsApp dal 26/12.',
   navShopLabel: 'SINGLE PASS',
   navCartLabel: 'Carrello',
   navAccountLabel: 'Area Riservata',
@@ -126,7 +126,7 @@ const IT_PACK: SinglePassCopyPack = {
   trustOnlinePayment:
     'Prezzi di listino del locale, pagamento sicuro con carta direttamente sul sito',
   trustEqualPrice: 'Prezzo identico uomo e donna: nessuna tariffa ridotta o incentivo per genere',
-  trustWhatsAppDate: 'Mini-gruppo WhatsApp ufficiale attivo dal 20 dicembre 2026 in poi',
+  trustWhatsAppDate: 'Mini-gruppo WhatsApp ufficiale attivo dal 26 dicembre 2026 in poi',
   trustConciergeHost: 'Ingresso coordinato insieme al nostro referente in Lista o Tavolo NIGHTLIFE MILAN',
   filterHeading: 'Filtra per fascia d’età, locale e formula confermata',
   filterAllVenues: 'Tutti i locali confermati',
@@ -166,8 +166,8 @@ const IT_PACK: SinglePassCopyPack = {
       body: 'Completa la registrazione direttamente nel checkout o accedi alla tua Area Riservata per scaricare subito il codice ordine, il PIN d’ingresso e la ricevuta ufficiale.',
     },
     {
-      title: '4. Mini-gruppo WhatsApp dal 20 dicembre 2026',
-      body: 'Dal 20 dicembre in poi ti inseriamo nel mini-gruppo WhatsApp del tuo locale e della tua fascia d’età sul numero verificato nell’ordine per entrare insieme.',
+      title: '4. Mini-gruppo WhatsApp dal 26 dicembre 2026',
+      body: 'Dal 26 dicembre in poi ti inseriamo nel mini-gruppo WhatsApp del tuo locale e della tua fascia d’età sul numero verificato nell’ordine per entrare insieme.',
     },
   ],
   drawerTitle: 'Il tuo Carrello',
@@ -197,7 +197,7 @@ const IT_PACK: SinglePassCopyPack = {
   formAge: 'Età al 31/12/2026',
   formCountry: 'Paese di residenza',
   formWhatsapp: 'Numero di Telefono / WhatsApp (es. +39 3...)',
-  formWhatsappHint: 'Indispensabile per ricevere il pass, assistenza concierge 24/7 e accedere ai mini-gruppi dal 20/12.',
+  formWhatsappHint: 'Indispensabile per ricevere il pass, assistenza concierge 24/7 e accedere ai mini-gruppi dal 26/12.',
   formEmail: 'Indirizzo Email per voucher e codice PIN',
   formCreateAccountToggle: 'Crea ora un account per l’Area Riservata (consigliato)',
   formPassword: 'Password Area Riservata (minimo 8 caratteri)',
@@ -233,9 +233,9 @@ const IT_PACK: SinglePassCopyPack = {
   completePaymentCta: 'Completa Pagamento Ora',
   miniGroupHeading: 'Mini-Gruppo WhatsApp Single Pass',
   miniGroupNoticeBody:
-    'Se hai acquistato un Single Pass Capodanno, il mini-gruppo WhatsApp dedicato apre progressivamente dal 20 dicembre 2026 sul tuo numero di telefono salvato.',
+    'Se hai acquistato un Single Pass Capodanno, il mini-gruppo WhatsApp dedicato apre progressivamente dal 26 dicembre 2026 sul tuo numero di telefono salvato.',
   miniGroupScheduledBody:
-    'Attivazione dal 20 dicembre 2026 in poi sul numero verificato sopra per il tuo locale e la tua fascia d’età.',
+    'Attivazione dal 26 dicembre 2026 in poi sul numero verificato sopra per il tuo locale e la tua fascia d’età.',
   miniGroupActiveBody:
     'Il tuo mini-gruppo WhatsApp ufficiale è attivo. Clicca per entrare e conoscere gli altri partecipanti.',
   openMiniGroupCta: 'Apri Mini-Gruppo WhatsApp',
@@ -276,7 +276,7 @@ const IT_PACK: SinglePassCopyPack = {
 const EN_PACK: SinglePassCopyPack = {
   seoTitle: 'Milan New Year’s Eve 2027 Single Pass · Direct Online Storefront',
   seoDescription:
-    'Milan NYE 2027 Single Pass concierge and booking service: 8 confirmed venues by age bracket, official venue list prices with secure on-site card payment, WhatsApp groups from Dec 20.',
+    'Milan NYE 2027 Single Pass concierge and booking service: 8 confirmed venues by age bracket, official venue list prices with secure on-site card payment, WhatsApp groups from Dec 26.',
   navShopLabel: 'SINGLE PASS',
   navCartLabel: 'Cart',
   navAccountLabel: 'Account',
@@ -287,7 +287,7 @@ const EN_PACK: SinglePassCopyPack = {
   trustOnlinePayment:
     'Official venue list prices, secure card payment directly on site',
   trustEqualPrice: 'Identical male and female pricing: zero gender discounts or price differences',
-  trustWhatsAppDate: 'Official WhatsApp mini-groups open progressively from December 20, 2026',
+  trustWhatsAppDate: 'Official WhatsApp mini-groups open progressively from December 26, 2026',
   trustConciergeHost: 'Priority coordinated entry under Lista / Tavolo NIGHTLIFE MILAN',
   filterHeading: 'Filter by age bracket, venue and confirmed package',
   filterAllVenues: 'All Confirmed Venues',
@@ -327,8 +327,8 @@ const EN_PACK: SinglePassCopyPack = {
       body: 'Create your Reserved Area account directly during checkout or sign in later to access your Order PIN, itemized receipt, and digital admission pass.',
     },
     {
-      title: '4. Official WhatsApp mini-group from December 20',
-      body: 'Starting December 20 onwards, our concierge connects verified Single Pass holders per venue and age band on WhatsApp so guests arrive together.',
+      title: '4. Official WhatsApp mini-group from December 26',
+      body: 'Starting December 26 onwards, our concierge connects verified Single Pass holders per venue and age band on WhatsApp so guests arrive together.',
     },
   ],
   drawerTitle: 'Your Shopping Cart',
@@ -358,7 +358,7 @@ const EN_PACK: SinglePassCopyPack = {
   formAge: 'Age on Dec 31, 2026',
   formCountry: 'Country of Residence',
   formWhatsapp: 'Mobile / WhatsApp Number (with prefix, e.g. +39 3...)',
-  formWhatsappHint: 'Used for digital voucher delivery, 24/7 concierge support, and Dec 20 mini-groups.',
+  formWhatsappHint: 'Used for digital voucher delivery, 24/7 concierge support, and Dec 26 mini-groups.',
   formEmail: 'Email Address (for digital voucher & PIN)',
   formCreateAccountToggle: 'Register my Reserved Area account now (recommended)',
   formPassword: 'Account Password (minimum 8 characters)',
@@ -379,7 +379,7 @@ const EN_PACK: SinglePassCopyPack = {
   bischeriAdvisory: 'For guests aged 50 and above, Bischeri Navigli Over 50 Social Table and Voya Rooftop provide the ideal peer atmosphere.',
   accountTitle: 'Customer Reserved Area · Nightlife Milan',
   accountSubtitle:
-    'Register an account, sign in to view paid digital passes, inspect EUR and local currency totals, and check December 20 WhatsApp group status.',
+    'Register an account, sign in to view paid digital passes, inspect EUR and local currency totals, and check December 26 WhatsApp group status.',
   tabLogin: 'Sign In',
   tabRegister: 'Register',
   tabOrderLookup: 'Find Order',
@@ -394,9 +394,9 @@ const EN_PACK: SinglePassCopyPack = {
   completePaymentCta: 'Pay Now On-Site',
   miniGroupHeading: 'Official WhatsApp Mini-Group Status',
   miniGroupNoticeBody:
-    'For New Year’s Eve Single Pass orders, dedicated WhatsApp mini-groups launch progressively from December 20, 2026 using your registered phone number.',
+    'For New Year’s Eve Single Pass orders, dedicated WhatsApp mini-groups launch progressively from December 26, 2026 using your registered phone number.',
   miniGroupScheduledBody:
-    'Activates from December 20, 2026 onwards on the phone number saved on this order.',
+    'Activates from December 26, 2026 onwards on the phone number saved on this order.',
   miniGroupActiveBody:
     'Your official WhatsApp mini-group is ready. Open the link to meet your venue group.',
   openMiniGroupCta: 'Join WhatsApp Group',

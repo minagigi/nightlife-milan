@@ -127,15 +127,15 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     singleH1: 'Capodanno per Single a Milano 2027: Tavoli Condivisi per Cena Cantata, Cenone e Tavolo VIP Serata',
     honeyH1: 'Capodanno in Luna di Miele 2027: Tavoli Privati a Due tra Milano, Montagna, Brescia e Bergamo',
     socialH1: 'Tavoli Social Table Capodanno 2027: Festeggia in 2 (Amici o Coppie) in Tavoli Condivisi Selezionati',
-    soloSub: 'Viaggi da solo a Milano o sulle Alpi il 31 dicembre 2026: voucher nominale verificato alla porta, accoglienza internazionale in inglese, mini-gruppo WhatsApp dal 20 dicembre e pagamento multivaluta.',
-    singleSub: 'Tavoli condivisi organizzati per fascia d’età omogenea sia per il Gran Cenone e la Cena Cantata sia per il Tavolo VIP della serata nei club partner di Milano, con mini-gruppo WhatsApp dal 20 dicembre.',
+    soloSub: 'Viaggi da solo a Milano o sulle Alpi il 31 dicembre 2026: voucher nominale verificato alla porta, accoglienza internazionale in inglese, mini-gruppo WhatsApp dal 26 dicembre e pagamento multivaluta.',
+    singleSub: 'Tavoli condivisi organizzati per fascia d’età omogenea sia per il Gran Cenone e la Cena Cantata sia per il Tavolo VIP della serata nei club partner di Milano, con mini-gruppo WhatsApp dal 26 dicembre.',
     honeySub: 'Viaggio di nozze di San Silvestro con tavolo privato garantito per due tra Milano (Voya Rooftop 20° piano e Just Me), Montagna (Campiglio, Cortina, Cervinia, Courmayeur, Aprica, Bormio), Brescia (Sirmione Garda e Franciacorta) e Bergamo.',
     socialSub: 'Siete in 2 amici o una coppia socievole e volete festeggiare insieme ad altre persone affini senza pagare un intero tavolo VIP da 10 posti: prenotate 2 quote in Social Table per cena e serata.',
     bannerEyebrow: 'PERCORSI SU MISURA CAPODANNO 2027 · IN ORDINE DI SCELTA',
     bannerHeading: 'Viaggi da solo, cerchi tavolo single, sei in luna di miele o siete in 2?',
     bannerSub: 'Quattro format costruiti sui dubbi reali del 31 dicembre: dall’ingresso garantito per chi arriva in città da solo ai tavoli condivisi cena e serata, fino ai viaggi di nozze tra Milano, Alpi, Brescia e Bergamo e ai Social Table per coppie e duetti di amici.',
     openHubCta: 'Apri percorso e locali',
-    soloCardHook: 'Voucher nominale anti-rimbalzo alla selezione, staff anglofono, pagamento multivaluta e mini-gruppo internazionale WhatsApp dal 20/12.',
+    soloCardHook: 'Voucher nominale anti-rimbalzo alla selezione, staff anglofono, pagamento multivaluta e mini-gruppo internazionale WhatsApp dal 26/12.',
     singleCardHook: 'Tavoli condivisi per fascia d’età sia a cena (Cenone, Cena Cantata, Royal Buffet) sia al tavolo VIP dopocena nei club partner.',
     honeyCardHook: 'Tavolo privato garantito per due sposi tra skyline di Milano (Voya 20° piano), chalet Super G e Valmalenco, Terme di Sirmione/Franciacorta e Bergamo.',
     socialCardHook: 'Formula Duo 2 quote per due amici o una coppia che vogliono condividere tavolo VIP o cena spettacolo con altri duetti della stessa età.',
@@ -148,8 +148,8 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     soloGuideH2: 'Come funziona il Capodanno Solo Traveler a Milano senza rischi alla porta',
     soloDoorH3: '1. Ingresso garantito per chi si presenta da solo alla selezione',
     soloDoorBody: 'La notte del 31 dicembre molti club milanesi respingono alla cassa chi arriva da solo senza prenotazione nominale. Con il Single Pass o i biglietti ufficiali verificati su Just Me Torre Branca (30-49 anni), REPVBLIC (22-40 internazionale), Pineta (18-29), 55 Milano, Bobino, Voya Rooftop, TOM e Gate entri con codice ordine nominale e referente Nightlife Milan all’ingresso.',
-    soloAgeH3: '2. Pubblico internazionale, mini-gruppo WhatsApp dal 20 dicembre e trasporti',
-    soloAgeBody: 'Dal 20 dicembre 2026 attiviamo i mini-gruppi WhatsApp divisi per locale e fascia d’età così conosci altri viaggiatori internazionali prima ancora di arrivare al club. Tutti i locali partner in città sono serviti dalle linee metro M1, M2, M5 e dai bus notturni ATM.',
+    soloAgeH3: '2. Pubblico internazionale, mini-gruppo WhatsApp dal 26 dicembre e trasporti',
+    soloAgeBody: 'Dal 26 dicembre 2026 attiviamo i mini-gruppi WhatsApp divisi per locale e fascia d’età così conosci altri viaggiatori internazionali prima ancora di arrivare al club. Tutti i locali partner in città sono serviti dalle linee metro M1, M2, M5 e dai bus notturni ATM.',
     soloPayH3: '3. Pagamento online multivaluta, rateizzazione BNPL e condizioni trasparenti',
     soloPayBody: 'Paghi direttamente online in EUR, USD, GBP o CHF anche a rate con Klarna, Scalapay, Affirm e Afterpay. Sugli acquisti tramite checkout del sito o link Concierge WhatsApp si applica il +20% Servizio di Conciergerie & Transaction Fees (15% sul pacchetto 5 giorni World Winter Week Aprica; nessun costo aggiuntivo tramite link affiliato).',
     singleGuideH2: 'Tavoli Condivisi per Single: Cena Conviviale e Tavolo VIP per Fascia d’Età',
@@ -157,8 +157,8 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     singleDinnerBody: 'Niente sale anonime o etichette imbarazzanti: ti siedi a una vera tavolata conviviale nei locali simbolo della notte milanese (Pineta Cena Cantata Under 30, Just Me Gran Galà 30-49, Voya Rooftop 25-50, Bobino Legends, 55 Milano, Carlsberg Øl e Bischeri Over 50), composta dal nostro Concierge unendo ospiti della tua stessa fascia anagrafica.',
     singleNightH3: '2. Quota Tavolo VIP condiviso per la serata e il brindisi di mezzanotte',
     singleNightBody: 'Se preferisci arrivare dalle 23:00, puoi acquistare la singola quota in Tavolo VIP Condiviso con bottle service incluso e bracciale privé (REPVBLIC, Just Me, Pineta, Gate PERREO XL, Bobino e MIB), saltando la fila esterna e avendo una base riservata tutta la notte.',
-    singleGroupH3: '3. Prezzo identico uomo e donna e coordinamento dal 20 dicembre',
-    singleGroupBody: 'Tutte le quote tavolo condiviso mantengono la stessa tariffa per uomo e donna per garantire equilibrio reale e qualità del pubblico. Dal 20 dicembre ti inseriamo nel mini-gruppo WhatsApp ufficiale del tuo tavolo per rompere il ghiaccio prima del 31 dicembre.',
+    singleGroupH3: '3. Prezzo identico uomo e donna e coordinamento dal 26 dicembre',
+    singleGroupBody: 'Tutte le quote tavolo condiviso mantengono la stessa tariffa per uomo e donna per garantire equilibrio reale e qualità del pubblico. Dal 26 dicembre ti inseriamo nel mini-gruppo WhatsApp ufficiale del tuo tavolo per rompere il ghiaccio prima del 31 dicembre.',
     honeyTerritoriesH2: 'Luna di Miele di Capodanno sui 4 Territori: Milano, Montagna, Brescia e Bergamo',
     honeyTerritoriesSub: 'Ogni coppia in viaggio di nozze ha il tavolo privato a due riservato o la propria esperienza esclusiva verificata: esplora i caroselli dedicati alle quattro destinazioni.',
     terrMilanTitle: '1. Milano: Skyline al 20° Piano, Torre Branca e Gran Galà a Due',
@@ -180,14 +180,14 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     socialCouplesH3: '2. Siete una coppia che a Capodanno vuole fare festa in compagnia',
     socialCouplesBody: 'Non tutte le coppie cercano la cena silenziosa a lume di candela: se siete fidanzati o giovani sposi e preferite cantare, brindare e conoscere altre coppie brillanti tra i 25 e i 45 anni (da Just Me, Pineta, Voya Rooftop, 55 Milano, Bobino, REPVBLIC o Capogiro Bergamo), acquistate 2 posti contigui nel Social Table della vostra fascia anagrafica.',
     socialCostH3: '3. Posti vicini garantiti per chi acquista 2 quote nello stesso ordine',
-    socialCostBody: 'Acquistando le 2 quote in un unico checkout (o segnalando i due nominativi su WhatsApp +39 351 912 7047) il sistema assegna automaticamente entrambi i posti allo stesso tavolo e vi inserisce insieme nel mini-gruppo WhatsApp ufficiale attivo dal 20 dicembre.',
+    socialCostBody: 'Acquistando le 2 quote in un unico checkout (o segnalando i due nominativi su WhatsApp +39 351 912 7047) il sistema assegna automaticamente entrambi i posti allo stesso tavolo e vi inserisce insieme nel mini-gruppo WhatsApp ufficiale attivo dal 26 dicembre.',
     soloFaq1: [
       'Posso entrare da solo in una discoteca di Milano a Capodanno senza rischiare di essere rimbalzato?',
       'Sì: acquistando in anticipo un pacchetto Single Pass o una prevendita nominale verificata per Just Me, Pineta, REPVBLIC, Voya Rooftop, 55 Milano, Bobino, TOM o Gate hai ingresso certificato rispettando il dress code del locale e l’assistenza del nostro referente alla porta.'
     ],
     soloFaq2: [
       'In che lingua comunicano lo staff e i mini-gruppi per i Solo Traveler?',
-      'Il nostro Concierge su WhatsApp +39 351 912 7047 assiste in italiano, inglese e nelle principali lingue internazionali, e i mini-gruppi attivi dal 20 dicembre per i viaggiatori esteri sono coordinati anche in inglese.'
+      'Il nostro Concierge su WhatsApp +39 351 912 7047 assiste in italiano, inglese e nelle principali lingue internazionali, e i mini-gruppi attivi dal 26 dicembre per i viaggiatori esteri sono coordinati anche in inglese.'
     ],
     singleFaq1: [
       'Come vengono composti i tavoli condivisi per single tra cena e serata?',
@@ -195,7 +195,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     ],
     singleFaq2: [
       'Quando conosco le altre persone del mio tavolo condiviso?',
-      'Dal 20 dicembre 2026 apriamo il mini-gruppo WhatsApp ufficiale riservato agli iscritti verificati del tuo stesso locale e della tua fascia d’età, così arrivate ed entrate già insieme il 31 dicembre.'
+      'Dal 26 dicembre 2026 apriamo il mini-gruppo WhatsApp ufficiale riservato agli iscritti verificati del tuo stesso locale e della tua fascia d’età, così arrivate ed entrate già insieme il 31 dicembre.'
     ],
     honeyFaq1: [
       'Per la Luna di Miele il tavolo del cenone è garantito privato solo per due persone?',
@@ -238,15 +238,15 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     singleH1: 'Singles New Year’s Eve in Milan 2027: Age-Matched Shared Gala Dinners & Shared VIP Club Tables',
     honeyH1: 'New Year’s Eve Honeymoon 2027: Private Tables for Two Across Milan, the Alps, Brescia & Bergamo',
     socialH1: 'New Year’s Eve Social Tables 2027: Celebrate as a Duo (Friends or Couples) at Shared VIP Tables',
-    soloSub: 'Visiting Milan or the Italian Alps alone on December 31, 2026: verified named voucher for smooth club door entry, English-speaking international crowd, WhatsApp mini-group from Dec 20, and multi-currency checkout.',
-    singleSub: 'Age-matched shared tables for both Served Gala Dinners / Singing Dinner Shows and Shared VIP Bottle-Service Tables inside Milan’s flagship partner clubs, with official WhatsApp mini-groups active from Dec 20.',
+    soloSub: 'Visiting Milan or the Italian Alps alone on December 31, 2026: verified named voucher for smooth club door entry, English-speaking international crowd, WhatsApp mini-group from Dec 26, and multi-currency checkout.',
+    singleSub: 'Age-matched shared tables for both Served Gala Dinners / Singing Dinner Shows and Shared VIP Bottle-Service Tables inside Milan’s flagship partner clubs, with official WhatsApp mini-groups active from Dec 26.',
     honeySub: 'Celebrate your winter honeymoon on Dec 31 with a guaranteed private table for two across Milan (Voya Rooftop 20th floor & Just Me), the Alps (Campiglio, Cortina, Cervinia, Courmayeur, Aprica, Bormio), Brescia (Sirmione Spa & Franciacorta), and Bergamo.',
     socialSub: 'Traveling as 2 friends or a sociable couple and want to party with like-minded people without paying €1,200 for a full 10-seat VIP table: book 2 contiguous seats at a curated Social Table.',
     bannerEyebrow: 'TAILORED NYE 2027 EXPERIENCES · ORDERED BY PRIORITY',
     bannerHeading: 'Traveling solo, single looking for a shared table, on your honeymoon, or a duo of 2?',
     bannerSub: 'Four dedicated New Year’s Eve paths built around real December 31st needs: guaranteed solo-visitor entry, age-matched shared dinner and VIP night tables, private honeymoon galas across Milan, the Alps, Brescia and Bergamo, plus Duo Social Tables for pairs of friends and couples.',
     openHubCta: 'Explore venues & packages',
-    soloCardHook: 'Named door-verified pass so solo visitors never get turned away, English-speaking hosts, multi-currency checkout, and Dec 20 WhatsApp group.',
+    soloCardHook: 'Named door-verified pass so solo visitors never get turned away, English-speaking hosts, multi-currency checkout, and Dec 26 WhatsApp group.',
     singleCardHook: 'Age-banded shared tables for both Gala Dinner / Singing Dinner Show and post-dinner VIP bottle service at Milan’s top partner clubs.',
     honeyCardHook: 'Guaranteed private table for two newlyweds across Milan rooftops (Voya 20th floor), Alpine chalets (Super G, Valmalenco), Sirmione Thermal Spa/Franciacorta, and Bergamo.',
     socialCardHook: 'Duo 2-seat booking for two friends or a sociable couple wanting to share a lively dinner or VIP club table with other age-matched duos.',
@@ -259,8 +259,8 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     soloGuideH2: 'How Solo Travelers Celebrate New Year’s Eve in Milan Without Door Stress',
     soloDoorH3: '1. Guaranteed door clearance when arriving alone on December 31st',
     soloDoorBody: 'On New Year’s Eve, Milanese club doormen routinely turn away unbooked solo walk-ins. Booking an official Single Pass or verified named ticket for Just Me Torre Branca (ages 30-49), REPVBLIC (22-40 international crowd), Pineta (18-29), 55 Milano, Bobino, Voya Rooftop, TOM, or Gate secures your named entry PIN and meeting point with our host.',
-    soloAgeH3: '2. English-speaking crowd, December 20 WhatsApp mini-group & metro access',
-    soloAgeBody: 'Starting December 20, 2026, every verified solo guest joins the official WhatsApp mini-group for their chosen venue and age band so you meet fellow international travelers before stepping inside. Central partner venues connect directly via M1, M2, M5 metro lines and ATM night buses.',
+    soloAgeH3: '2. English-speaking crowd, December 26 WhatsApp mini-group & metro access',
+    soloAgeBody: 'Starting December 26, 2026, every verified solo guest joins the official WhatsApp mini-group for their chosen venue and age band so you meet fellow international travelers before stepping inside. Central partner venues connect directly via M1, M2, M5 metro lines and ATM night buses.',
     soloPayH3: '3. Multi-currency payment, BNPL installments & transparent fee policy',
     soloPayBody: 'Pay online in EUR, USD, GBP, or CHF with Card, Apple Pay, Google Pay, Klarna, Affirm, Afterpay/Clearpay, or Scalapay. Checkout purchases on nightlifemilan.com and WhatsApp Concierge payment links carry a +20% Concierge Service & Transaction Fees (+15% on the 5-day Aprica World Winter Week package; affiliat).',
     singleGuideH2: 'Singles Shared Tables in Milan: Seated Dinner & VIP Bottle Service by Age Band',
@@ -269,7 +269,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     singleNightH3: '2. Shared VIP Bottle-Service Tables for the midnight countdown & club party',
     singleNightBody: 'Prefer joining from 23:00 onwards? Book an individual Shared VIP Table spot with premium bottle credit and privé wristband included (REPVBLIC, Just Me, Pineta, Gate PERREO XL, Bobino and MIB), skipping the outdoor queue with a reserved lounge base until dawn.',
     singleGroupH3: '3. Identical pricing for men and women plus pre-party WhatsApp introductions',
-    singleGroupBody: 'Every shared table package enforces equal pricing for men and women to keep the crowd balanced and natural. From December 20 onwards you enter your venue’s verified WhatsApp mini-group to break the ice ahead of NYE.',
+    singleGroupBody: 'Every shared table package enforces equal pricing for men and women to keep the crowd balanced and natural. From December 26 onwards you enter your venue’s verified WhatsApp mini-group to break the ice ahead of NYE.',
     honeyTerritoriesH2: 'New Year’s Eve Honeymoon Across 4 Destinations: Milan, Alps, Brescia & Bergamo',
     honeyTerritoriesSub: 'Every honeymoon couple enjoys a guaranteed private table for two or verified luxury alpine/thermal experience across four connected Northern Italian territories.',
     terrMilanTitle: '1. Milan Skyline Rooftops, Torre Branca & Five-Star Candlelit Galas',
@@ -291,14 +291,14 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     socialCouplesH3: '2. Couples who want high-energy celebration and new friends on New Year’s Eve',
     socialCouplesBody: 'Not every couple wants a quiet whisper-only restaurant: if you and your partner want to sing, toast, and party alongside upbeat couples aged 25 to 45 (at Just Me, Pineta, Voya Rooftop, 55 Milano, Bobino, REPVBLIC, or Capogiro Bergamo), book 2 contiguous seats at an age-matched Social Table.',
     socialCostH3: '3. Guaranteed side-by-side seating when booking 2 spots in one order',
-    socialCostBody: 'Adding 2 seats in a single checkout (or confirming both names via WhatsApp +39 351 912 7047) locks both of you onto the exact same table and places you together inside the venue’s December 20 WhatsApp mini-group.',
+    socialCostBody: 'Adding 2 seats in a single checkout (or confirming both names via WhatsApp +39 351 912 7047) locks both of you onto the exact same table and places you together inside the venue’s December 26 WhatsApp mini-group.',
     soloFaq1: [
       'Can I enter a top Milan nightclub alone on New Year’s Eve without getting rejected at the door?',
       'Yes. With a pre-booked Single Pass or verified named ticket for Just Me, Pineta, REPVBLIC, Voya Rooftop, 55 Milano, Bobino, TOM, or Gate, your admission is pre-authorized under your name and coordinated at the entrance by our host.'
     ],
     soloFaq2: [
       'Are the WhatsApp mini-groups and Concierge hosted in English for international solo travelers?',
-      'Yes. Our WhatsApp Concierge (+39 351 912 7047) assists fluently in English and major international languages, and the December 20 mini-groups welcome international solo guests in English.'
+      'Yes. Our WhatsApp Concierge (+39 351 912 7047) assists fluently in English and major international languages, and the December 26 mini-groups welcome international solo guests in English.'
     ],
     singleFaq1: [
       'How do you match singles across shared dinner tables and shared VIP club tables?',
@@ -306,7 +306,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     ],
     singleFaq2: [
       'When do I meet the other guests at my shared table?',
-      'From December 20, 2026 onwards we open the official WhatsApp mini-group for verified guests of your specific club and age bracket so everyone connects and arrives together on NYE.'
+      'From December 26, 2026 onwards we open the official WhatsApp mini-group for verified guests of your specific club and age bracket so everyone connects and arrives together on NYE.'
     ],
     honeyFaq1: [
       'Is a private table for two guaranteed if we book for our honeymoon?',
