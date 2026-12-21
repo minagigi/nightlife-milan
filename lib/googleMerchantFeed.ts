@@ -90,6 +90,47 @@ function cleanText(value: string): string {
     .trim();
 }
 
+// Google Shopping: niente testo promozionale nel titolo/descrizione ("50% Off", "-30%", "sconto")
+// e, nel feed internazionale (EN, 100 paesi), niente marchi o nomi di alcolici: in vari paesi
+// i prodotti che li citano vengono limitati per la norma «Bevande alcoliche».
+function stripPromo(value: string): string {
+  return value
+    .replace(/\(\s*[^()]*?(?:\d+\s?%\s*(?:off|sconto|discount)|sconto|discount)[^()]*\)/gi, '')
+    .replace(/[-–]?\s?\d+\s?%\s*(?:off|di sconto|sconto|discount)\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/\s+([,.;:)])/g, '$1')
+    .trim();
+}
+
+const ALCOHOL_BRANDS =
+  /\b(?:Grey Goose|Gin Mare|Mo[eë]t(?:\s*&\s*Chandon)?(?:\s+(?:Brut|Imp[ée]rial|Ros[ée]))?|Dom P[ée]rignon|Belvedere|Veuve Clicquot|Ruinart|C[iî]roc|Absolut|Hendrick['’]?s|Bombay(?: Sapphire)?|Tanqueray|Jack Daniel['’]?s|Johnnie Walker|Bacardi|Ketel One|Cristal|Krug|Bollinger|Armand de Brignac|Ace of Spades|Ferrari Brut|Ca' del Bosco|Berlucchi|Aperol|Campari|Jägermeister|Jagermeister|Don Julio|Patr[oó]n|Hennessy|Brut)\b/gi;
+const ALCOHOL_WORDS =
+  /\b(?:champagne|prosecco|spumante|sparkling wine|wines?|vodka|gin|rum|whiske?y|tequila|beers?|liquors?|spirits|cocktails?|open bar|mixers?)\b/gi;
+
+function stripAlcohol(value: string): string {
+  return value
+    .replace(ALCOHOL_BRANDS, '')
+    .replace(/\b\d+[.,]\d+\s?L\b/gi, '')
+    .replace(/\bmidnight toast\b/gi, 'midnight countdown')
+    .replace(/\btoast\b/gi, 'celebration')
+    .replace(/\b(?:champagne|prosecco|spumante|vodka|gin|rum)\s+(table|bottles?|area|lounge|tower|package|service|quota|experience)\b/gi, 'Premium $1')
+    .replace(ALCOHOL_WORDS, 'drink')
+    .replace(/\bdrink(s)?(?:\s*(?:[/&,+]|and|or)\s*drinks?)+/gi, 'drink$1')
+    .replace(/\(\s*(?:[/·,]\s*)+/g, '(')
+    .replace(/\s*(?:[/·,]\s*)+\)/g, ')')
+    .replace(/\s*\/\s*(?=[/·)])/g, '')
+    .replace(/\(\s*(?:[,/·]|\bor\b|\band\b|\s)*\)/gi, '')
+    .replace(/,\s*(?=[,)])/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/\s+([,.;:)])/g, '$1')
+    .trim();
+}
+
+function safeText(value: string, lang: MerchantFeedLang): string {
+  const promoFree = stripPromo(value);
+  return lang === 'en' ? stripAlcohol(promoFree) : promoFree;
+}
+
 function clip(value: string, max: number): string {
   if (value.length <= max) return value;
   const cut = value.slice(0, max - 1);
@@ -186,8 +227,8 @@ export function buildMerchantFeedItems(nowMs = Date.now(), lang: MerchantFeedLan
       seen.add(sku.id);
       items.push({
         id: clip(sku.id, 50),
-        title: buildTitle(sku, ev, lang),
-        description: buildDescription(sku, ev, feeRate, lang),
+        title: clip(safeText(buildTitle(sku, ev, lang), lang), 150),
+        description: clip(safeText(buildDescription(sku, ev, feeRate, lang), lang), 5000),
         link,
         imageLink,
         availability: soldOut ? 'out_of_stock' : 'in_stock',
