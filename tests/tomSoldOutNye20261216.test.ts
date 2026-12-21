@@ -4,15 +4,17 @@ import {
   getSoldOutPricesVisibleAlternativeSlug,
   isSoldOutPricesVisibleNye,
   isSoldOutSinglePassVenue,
+  isWhatsAppOnlyReopenedNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 import { buildVoiceWeeklyCatalog } from '@/lib/voice/weeklyCatalog';
 
-// Luigi, 16 dic 2026: «metti il TOM come sold out», «sold out sito bot concierge telefono».
+// Luigi, 21 dic 2026: TOM 31/12 riaperto online solo-WhatsApp su NLM (prezzi visibili, carrello spento, redirect PR Bobino).
 const SLUG = 'capodanno-tom-the-ordinary-market-milano';
 
-test('TOM Capodanno: sold out sul sito, checkout spento, alternativa Bobino', () => {
-  assert.equal(isSoldOutPricesVisibleNye(SLUG), true);
+test('TOM Capodanno: riaperto solo-WhatsApp sul sito, checkout spento, alternativa PR Bobino', () => {
+  assert.equal(isWhatsAppOnlyReopenedNye(SLUG), true);
+  assert.equal(isSoldOutPricesVisibleNye(SLUG), false);
   assert.equal(isSoldOutSinglePassVenue('tom-milano'), true);
   assert.equal(getSoldOutPricesVisibleAlternativeSlug(SLUG), 'capodanno-bobino-milano');
 });

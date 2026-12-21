@@ -137,7 +137,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
     STOREFRONT_VENUES.map((v) => v.id),
     ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino', 'gate'],
   );
-  assert.equal(ALPINE_STOREFRONT_VENUES.length, 8);
+  assert.equal(ALPINE_STOREFRONT_VENUES.length, 7); // 8 - bormio-orchidee solo-WhatsApp
   assert.equal(SPECIAL_HOLIDAY_STOREFRONT_VENUES.length, 2);
   for (const av of [...ALPINE_STOREFRONT_VENUES, ...SPECIAL_HOLIDAY_STOREFRONT_VENUES]) {
     const skus = getSkusForVenue(av.id);

@@ -4,7 +4,10 @@ import path from 'node:path';
 import test from 'node:test';
 import { CAPODANNO_EVENTS } from '../lib/capodannoEvents';
 import { getStructuredOfficialVenuePricing35 } from '../lib/capodanno/officialVenuePricing35';
-import { isSoldOutPricesVisibleNye } from '../lib/capodanno/soldOutPricesVisibleNye';
+import {
+  isSoldOutPricesVisibleNye,
+  isWhatsAppOnlyReopenedNye,
+} from '../lib/capodanno/soldOutPricesVisibleNye';
 import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 import {
   DISABLED_DIRECT_CHECKOUT_VENUE_IDS,
@@ -51,19 +54,13 @@ test('Client components CapodannoOfficialPricingTable & CapodannoDedicatedSingle
   );
 });
 
-test('Excluded, sold-out, hidden, TBA, piazza, Christmas and unconfirmed venues return null', () => {
+test('Excluded, hidden, TBA, piazza, Christmas and unconfirmed venues return null; WhatsApp-only reopened SKU venues return whatsappOnly=true', () => {
   const mustBeNull = [
     'christmas-voya-rooftop-milan-2026',
     'capodanno-terrazza-duomo-21',
     'capodanno-il-gattopardo-milano',
-    'capodanno-terrazza-gallia-excelsior-milano',
     'capodanno-qc-terme-milano-porta-romana',
-    'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
-    'capodanno-hotel-barchetta-excelsior-como',
-    'capodanno-albergo-terminus-como',
     'capodanno-como-made-club-villa-erba-palace-hotel',
-    'capodanno-in-villa-borromeo-fenaroli-reale',
-    'capodanno-franciacorta-number-one-villa-fenaroli',
     'capodanno-black-hole-milano',
     'capodanno-aria-club-milano',
     'capodanno-hollywood-milano',
@@ -81,6 +78,28 @@ test('Excluded, sold-out, hidden, TBA, piazza, Christmas and unconfirmed venues 
       null,
       `Expected ${slug} to return null in en`,
     );
+  }
+
+  for (const waSlug of [
+    'capodanno-terrazza-gallia-excelsior-milano',
+    'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+    'capodanno-hotel-barchetta-excelsior-como',
+    'capodanno-albergo-terminus-como',
+    'capodanno-in-villa-borromeo-fenaroli-reale',
+    'capodanno-franciacorta-number-one-villa-fenaroli',
+    'capodanno-radio-rooftop-milano',
+    'capodanno-tom-the-ordinary-market-milano',
+    'capodanno-bormio-residence-le-orchidee',
+    'capodanno-tempio-del-futuro-perduto',
+    'capodanno-rotonda-della-besana-milano',
+  ]) {
+    for (const loc of ['it', 'en'] as const) {
+      const pack = getStructuredOfficialVenuePricing35(waSlug, loc);
+      assert.ok(pack, `Expected WhatsApp-only structured pricing pack for ${waSlug} (${loc})`);
+      assert.equal(pack.whatsappOnly, true, `${waSlug} (${loc}) must set whatsappOnly=true`);
+      assert.equal(pack.dedicatedSinglePass, null, `${waSlug} (${loc}) must suppress dedicatedSinglePass`);
+      assert.ok(pack.ui.whatsappOnlyCta && pack.ui.whatsappOnlyCta.length > 3, `${waSlug} (${loc}) missing whatsappOnlyCta`);
+    }
   }
 
   for (const ev of CAPODANNO_EVENTS) {
@@ -115,7 +134,7 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
     if (unconfirmed.has(ev.slug)) continue;
     if (isTemporarilyHiddenCapodannoSlug(ev.slug)) continue;
     if (ev.closedForNye || ev.soldOutForNye) continue;
-    if (isSoldOutPricesVisibleNye(ev.slug)) continue;
+    if (isSoldOutPricesVisibleNye(ev.slug) || isWhatsAppOnlyReopenedNye(ev.slug)) continue;
     if (ev.category === 'piazza' || ev.priceFromEur <= 0) continue;
     const venueId = getVenueIdByEventSlug(ev.slug);
     assert.ok(venueId, `Active Capodanno event ${ev.slug} has no SinglePassVenueId mapping`);

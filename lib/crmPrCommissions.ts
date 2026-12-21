@@ -90,9 +90,20 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
   'super-g-courmayeur': 'superg',
   'super-g-campiglio': 'superg',
   'zangola-club': 'conti',
+  'zangola-campiglio': 'conti',
   'the-club': 'conti',
   'mib-milano': 'conti',
+  'the-beach': 'conti',
+  'noir-lissone': 'conti',
+  'the-box-courmayeur': 'conti',
+  'aprica-world-winter-week': 'conti',
+  'chiesa-baita-campanacci': 'conti',
   'philipps-milano': 'sammy',
+  'vita-prive-brescia': 'sammy',
+  'capogiro-bergamo': 'sammy',
+  bobadilla: 'sammy',
+  'bolgia-bergamo': 'sammy',
+  'number-one-brescia': 'sammy',
   voya: 'voya',
   'voya-christmas': 'voya',
   pineta: 'axel',
@@ -107,9 +118,11 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
   bischeri: 'axel',
   'magazzini-generali': 'axel',
   pelledoca: 'axel',
+  'tocqueville-13': 'axel',
   // 16 dic 2026, Luigi: «Carlsberg, marchese, bobino 20% axel».
   'carlsberg-ol': 'axel',
   'il-marchese': 'axel',
+  'il-marchese-milano': 'axel',
   bobino: 'axel',
   // Farinami Garden: prenotazioni passate ad Axel e Lele (27 nov 2026), stessa quota dei locali di Axel.
   'farinami-garden': 'axel',
@@ -119,10 +132,15 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
 const DEFAULT_PARTNER_RULES: readonly { partner: PrPartnerId; match: RegExp }[] = [
   { partner: 'superg', match: /super\s*-?g\b|faloria|meraviglioso/ },
   { partner: 'voya', match: /\bvoya\b/ },
-  { partner: 'sammy', match: /philipp|plein|grand\s*gala/ },
+  {
+    partner: 'sammy',
+    match:
+      /philipp|plein|grand\s*gala|vita\s*priv|vita\s*mood|capogiro|bobadilla|\bsetai\b|\bbolgia\b|number\s*one|hype\s*club|qi\s*clubbing|tiky\s*klub|zero\s*club/,
+  },
   {
     partner: 'conti',
-    match: /zangola|\bthe\s*club\b|\bmib\b|the\s*beach|\bnomad\b|\bnoir\b|movie\s*club|molto\s*club|\bthe\s*box\b/,
+    match:
+      /zangola|\bthe\s*club\b|\bmib\b|the\s*beach|\bnomad\b|\bnoir\b|movie\s*club|molto\s*club|\bthe\s*box\b|world\s*winter\s*week|\baprica\b|campanacci|valmalenco/,
   },
   {
     partner: 'axel',
@@ -146,6 +164,27 @@ export function defaultPartnerForVenue(venueKey: string, venueName: string, extr
   const text = `${fold(venueKey.replace(/-/g, ' '))} ${fold(venueName)} ${fold(extraText)}`;
   const rule = DEFAULT_PARTNER_RULES.find((r) => r.match.test(text));
   return rule ? rule.partner : null;
+}
+
+const EXCLUDED_DIRECT_PR_CAPODANNO_VENUE_KEYS: ReadonlySet<string> = new Set([
+  'tom-milano',
+  'bormio-orchidee',
+  'il-gattopardo',
+  'terrazza-duomo-21',
+  'justme-thanksgiving',
+  'justme-partenopea',
+]);
+
+/**
+ * True se per il Capodanno 31/12 il locale ha accordo di commissione PR diretto ed è vendibile subito
+ * da Luis e dal Bot WhatsApp (esclusi TOM 31/12, Bormio Orchidee e i locali rimossi/vietati).
+ */
+export function isDirectPrSaleCapodannoVenue(venueKey: string, venueName = '', eventSlug = ''): boolean {
+  if (!venueKey || EXCLUDED_DIRECT_PR_CAPODANNO_VENUE_KEYS.has(venueKey)) return false;
+  if (eventSlug === 'capodanno-tom-the-ordinary-market-milano' || eventSlug === 'capodanno-bormio-residence-le-orchidee') {
+    return false;
+  }
+  return defaultPartnerForVenue(venueKey, venueName, eventSlug) !== null;
 }
 
 // ---------- Calcolo per ordine ----------

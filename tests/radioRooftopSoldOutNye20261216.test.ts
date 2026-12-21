@@ -4,16 +4,17 @@ import {
   getSoldOutPricesVisibleAlternativeSlug,
   isSoldOutPricesVisibleNye,
   isSoldOutSinglePassVenue,
+  isWhatsAppOnlyReopenedNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 import { CAPODANNO_EVENTS } from '@/lib/capodannoEvents';
 
-// Luigi, 16 dic 2026: «metti sold out il capodanno a radio rooftop e come non disponibile,
-// sia su sito che su bot che su concierge».
+// Luigi, 21 dic 2026: Radio Rooftop riaperto online solo-WhatsApp (prezzi visibili, carrello spento, redirect WhatsApp -> Voya).
 const SLUG = 'capodanno-radio-rooftop-milano';
 
-test('Radio Rooftop Capodanno: sold out sul sito, checkout spento, alternativa Voya', () => {
-  assert.equal(isSoldOutPricesVisibleNye(SLUG), true);
+test('Radio Rooftop Capodanno: riaperto solo-WhatsApp sul sito, checkout spento, alternativa PR Voya', () => {
+  assert.equal(isWhatsAppOnlyReopenedNye(SLUG), true);
+  assert.equal(isSoldOutPricesVisibleNye(SLUG), false);
   assert.equal(isSoldOutSinglePassVenue('radio-rooftop'), true);
   assert.equal(getSoldOutPricesVisibleAlternativeSlug(SLUG), 'capodanno-voya-rooftop-milano');
 });

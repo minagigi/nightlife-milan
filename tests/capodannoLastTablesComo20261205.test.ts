@@ -14,11 +14,12 @@ import {
   getSoldOutPricesVisibleAlternativeSlug,
   isSoldOutPricesVisibleNye,
   isSoldOutSinglePassVenue,
+  isWhatsAppOnlyReopenedNye,
 } from '../lib/capodanno/soldOutPricesVisibleNye';
 import { getVenueIdByEventSlug, SKU_BY_ID } from '../lib/single-pass/catalog';
 import { isTemporarilyHiddenCapodannoSlug } from '../lib/temporarilyHiddenVenues';
 
-test('alberghi sold out dal 13 dic 2026: listino in vista, checkout spento, alternativa aperta, niente «ultimi tavoli»', () => {
+test('alberghi riaperti solo-WhatsApp dal 21 dic 2026: listino in vista, checkout spento, alternativa PR aperta, niente «ultimi tavoli»', () => {
   for (const slug of [
     'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
     'capodanno-hotel-barchetta-excelsior-como',
@@ -27,19 +28,21 @@ test('alberghi sold out dal 13 dic 2026: listino in vista, checkout spento, alte
     'capodanno-in-villa-borromeo-fenaroli-reale',
     'capodanno-franciacorta-number-one-villa-fenaroli',
     'capodanno-terrazza-gallia-excelsior-milano',
+    'capodanno-palace-hotel-como',
   ]) {
     const ev = getCapodannoEventBySlug(slug);
     assert.ok(ev, `missing ${slug}`);
-    assert.equal(isSoldOutPricesVisibleNye(slug), true, slug);
+    assert.equal(isWhatsAppOnlyReopenedNye(slug), true, slug);
+    assert.equal(isSoldOutPricesVisibleNye(slug), false, slug);
     assert.equal(Boolean(ev.soldOutForNye || ev.closedForNye), false, `${slug}: listino e llms.txt restano`);
     assert.equal(getCapodannoLastTables(slug), undefined, slug);
     const venueId = getVenueIdByEventSlug(slug);
     if (venueId) assert.equal(isSoldOutSinglePassVenue(venueId), true, `${slug}: checkout ancora aperto`);
     const alternative = getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(slug));
     assert.ok(alternative && !alternative.soldOutForNye && !alternative.closedForNye, `${slug}: alternativa chiusa`);
-    assert.equal(isSoldOutPricesVisibleNye(alternative.slug), false, `${slug}: alternativa sold out`);
+    assert.equal(isWhatsAppOnlyReopenedNye(alternative.slug), false, `${slug}: alternativa non acquistabile`);
   }
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.has('capodanno-palace-hotel-como'), true);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
   assert.equal(LAST_TABLES_CAPODANNO.size, 0);
   const pay = fs.readFileSync(
     path.join(__dirname, '..', 'app', 'api', 'single-pass', 'orders', '[orderId]', 'pay', 'route.ts'),

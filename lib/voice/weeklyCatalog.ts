@@ -1,3 +1,4 @@
+import { defaultPartnerForVenue } from '@/lib/crmPrCommissions';
 import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
 import { isRemovedVenueEventSlug } from '@/lib/removedVenues';
 import type { VoiceLang } from '@/lib/voice/config';
@@ -17,15 +18,15 @@ const onlySaturday = (event: WeeklyEvent) => /\b55\b/.test(event.clubName) && ev
  * Locali con il Capodanno sold out che hanno anche una serata settimanale: Luis la propone, ma non per il 31/12.
  * TOM (giovedì): Luigi, 16 dic 2026, «metti il TOM come sold out», «sold out sito bot concierge telefono».
  */
-const NYE_SOLD_OUT_CLUB_SLUGS: ReadonlySet<string> = new Set(['tom']);
-const nyeSoldOutNote = (event: WeeklyEvent, it: boolean, now: Date) => {
-  if (!NYE_SOLD_OUT_CLUB_SLUGS.has(event.clubSlug)) return '';
+const NYE_WHATSAPP_REDIRECT_CLUB_SLUGS: ReadonlySet<string> = new Set(['tom']);
+const nyeRedirectNote = (event: WeeklyEvent, it: boolean, now: Date) => {
+  if (!NYE_WHATSAPP_REDIRECT_CLUB_SLUGS.has(event.clubSlug)) return '';
   if (new Date(now.getFullYear(), 11, 31).getDay() !== event.dayOfWeek) return '';
-  return it ? 'il 31/12 no: Capodanno sold out' : 'not on Dec 31: NYE sold out';
+  return it ? 'il 31/12 no, proponi Bobino sui Navigli' : 'not on Dec 31, propose Bobino in Navigli';
 };
 
 /**
- * Serate settimanali per Luis, generate da lib/eventsConfig.ts: locale, serata e prezzi scritti come sul sito.
+ * Serate settimanali per Luis, generate da lib/eventsConfig.ts per i soli locali del nostro circuito diretto PR.
  * I prezzi sono quelli del locale; la fee del servizio si aggiunge, e il link lo manda il team dopo l'ok.
  */
 export function buildVoiceWeeklyCatalog(lang: VoiceLang, now = new Date()): string {
@@ -34,6 +35,7 @@ export function buildVoiceWeeklyCatalog(lang: VoiceLang, now = new Date()): stri
   const rows = weeklyEvents
     .filter((e) => !isRemovedVenueEventSlug(e.eventSlug) && !isRemovedVenueEventSlug(e.clubSlug))
     .filter((e) => !NOT_FOR_LUIS_RE.test(`${e.clubSlug} ${e.clubName} ${e.eventSlug}`))
+    .filter((e) => defaultPartnerForVenue(e.clubSlug, e.clubName, e.eventSlug) !== null)
     .filter((e) => (e.seasonalSummerOnly ? summer : true) && !onlySaturday(e))
     .sort((a, b) => (a.dayOfWeek + 6) % 7 - (b.dayOfWeek + 6) % 7 || a.clubName.localeCompare(b.clubName));
   return rows
@@ -47,7 +49,7 @@ export function buildVoiceWeeklyCatalog(lang: VoiceLang, now = new Date()): stri
         e.pricing.aperitif ? `${it ? 'aperitivo' : 'aperitif'} ${e.pricing.aperitif}` : '',
         `${it ? 'ingresso' : 'entry'} ${e.pricing.club}`,
         `${it ? 'tavoli' : 'tables'} ${e.pricing.tables}`,
-        nyeSoldOutNote(e, it, now),
+        nyeRedirectNote(e, it, now),
       ]
         .filter(Boolean)
         .join(' | '),

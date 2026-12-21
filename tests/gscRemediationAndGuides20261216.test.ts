@@ -5,6 +5,7 @@ import test from 'node:test';
 import { capodannoEventPath } from '../lib/capodanno/routes';
 import {
   SOLD_OUT_PRICES_VISIBLE_CAPODANNO,
+  WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS,
   isSoldOutSinglePassVenue,
 } from '../lib/capodanno/soldOutPricesVisibleNye';
 import {
@@ -231,16 +232,17 @@ test('16 December 2026 Sold Out alignment holds in g-117, g-190..g-193 partner m
       `g-117 (${loc}) must explicitly declare Sold Out status`,
     );
 
-    // 2. Active partner matrix in Section 6 of g-190..g-193 links zero of the 14 SOLD_OUT_PRICES_VISIBLE_CAPODANNO slugs
+    // 2. Active partner matrix in Section 6 of g-190..g-193 links zero of the WhatsApp-only reopened ex-Sold Out slugs
+    assert.equal(SOLD_OUT_PRICES_VISIBLE_CAPODANNO.size, 0);
     for (const id of NEW_4_GUIDE_IDS) {
       const g = byId.get(id)!;
       const s6Html = g.sections[5].content[loc] || '';
-      for (const soldOutSlug of SOLD_OUT_PRICES_VISIBLE_CAPODANNO) {
+      for (const soldOutSlug of WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS) {
         const soldOutHref = capodannoEventPath(soldOutSlug, loc);
         assert.equal(
           s6Html.includes(`href="${soldOutHref}"`),
           false,
-          `${id} (${loc}) section 6 active matrix must not link Sold Out event ${soldOutSlug}`,
+          `${id} (${loc}) section 6 active matrix must not link WhatsApp-only ex-Sold Out event ${soldOutSlug}`,
         );
       }
       for (const openSlug of [
@@ -329,14 +331,14 @@ test('getAllFutureAvailableVenueEvents populates verified priceEur & isSoldOut a
   assert.ok(checkedEvents >= 50, `Expected >= 50 future venue events across mockVenues, got ${checkedEvents}`);
   assert.ok(checkedBgBsNullPrice >= 4, `Expected >= 4 Bergamo/Brescia active nights checked, got ${checkedBgBsNullPrice}`);
 
-  // Verify Sold Out NYE venues carry isSoldOut === true on their NYE card
-  for (const soldOutVenueId of ['v-radio-rooftop-bar-milano', 'v-terrazza-gallia-milano', 'v-tom']) {
-    const v = mockVenues.find((x) => x.id === soldOutVenueId);
-    assert.ok(v, `Missing venue ${soldOutVenueId}`);
+  // 21 dic 2026: Reopened WhatsApp-only NYE venues carry isSoldOut === false on their NYE card (no SOLD OUT badge/schema)
+  for (const reopenedVenueId of ['v-radio-rooftop-bar-milano', 'v-terrazza-gallia-milano', 'v-tom']) {
+    const v = mockVenues.find((x) => x.id === reopenedVenueId);
+    assert.ok(v, `Missing venue ${reopenedVenueId}`);
     const evs = getAllFutureAvailableVenueEvents(v, 'it', nowMs);
     const nyeCard = evs.find((e) => e.id.startsWith('future-nye-'));
-    assert.ok(nyeCard, `${soldOutVenueId} expected future-nye-* card`);
-    assert.equal(nyeCard.isSoldOut, true, `${soldOutVenueId} NYE card must have isSoldOut === true`);
+    assert.ok(nyeCard, `${reopenedVenueId} expected future-nye-* card`);
+    assert.equal(nyeCard.isSoldOut, false, `${reopenedVenueId} NYE card must have isSoldOut === false`);
   }
 
   // Verify Open NYE venues carry isSoldOut === false and confirmed numeric priceEur > 0

@@ -41,6 +41,7 @@ export type OfficialVenueFormulaSpec = {
   formattedEurPrice?: string;
   dietaryPreset?: string;
   requiresDietary?: boolean;
+  whatsappOnly?: boolean;
 };
 
 export type OfficialVenueInfoRowSpec = {
@@ -64,6 +65,7 @@ export type DedicatedSinglePassCardSpec = {
   formattedEurPrice?: string;
   dietaryPreset?: string;
   requiresDietary?: boolean;
+  whatsappOnly?: boolean;
 };
 
 export type DedicatedSinglePassSectionSpec = {
@@ -88,6 +90,7 @@ export type StructuredOfficialVenuePricingPack = {
     topCheckoutFeeNote?: string;
     addToCartCta?: string;
     buyNowCta?: string;
+    whatsappOnlyCta?: string;
     dietaryFormLabel?: string;
     dietaryStandardOptionLabel?: string;
     dietaryOptions?: DietarySelectOptionSpec[];
@@ -111,6 +114,7 @@ export type StructuredOfficialVenuePricingPack = {
   officialFormulas: OfficialVenueFormulaSpec[];
   infoRows?: OfficialVenueInfoRowSpec[];
   dedicatedSinglePass: DedicatedSinglePassSectionSpec | null;
+  whatsappOnly?: boolean;
 };
 
 const JUSTME_STRUCTURED_PRICING_35: Record<string, StructuredOfficialVenuePricingPack> = {

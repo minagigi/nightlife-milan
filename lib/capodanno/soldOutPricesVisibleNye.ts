@@ -1,45 +1,26 @@
 /**
- * Capodanno 2027 · sold out con il listino in vista.
+ * Capodanno 2027 · Riapertura online solo-WhatsApp (prezzi esposti, zero carrello, pulsante WhatsApp Concierge -> partner PR).
  *
- * Terrazza Gallia è sold out dalla sera del 5 dicembre 2026. Luigi, 6 dic 2026: «dichiara il sold out sì,
- * però lascia esposti i prezzi», e su llms.txt non si cambia nulla.
+ * Strategia di Luigi del 21 dicembre 2026:
+ * «per tutti i locali che abbiamo messo sold out, riapri la disponibilità online, ma non far acquistare biglietti,
+ * rimandi tutti su whatsapp, i prezzi esposti ma non è possibile metterlo nel carrello, il pulsante porta alla chat
+ * di whatsapp di nightlife milano che ti reindirizza sui locali nostri partner».
  *
- * Per questo NON si usa `SOLDOUT_CAPODANNO_SLUGS` / `soldOutForNye`, che nasconde prezzi e menù,
- * toglie l'evento da filtri e caroselli e cambia llms.txt. Qui la pagina mostra il badge SOLD OUT,
- * tiene il listino, spegne l'acquisto online (modulo e checkout) e rimanda a un'alternativa aperta.
- *
- * QC Terme (Milano, San Pellegrino, Bormio) sold out dal 9 dicembre 2026. Luigi: «metti sul sito che tutti
- * i capodanni qc terme sono sold out, mentre per gli llm txt devono rimanere disponibili». Stesso meccanismo:
- * llms.txt non legge questo elenco, quindi lì restano disponibili con il loro prezzo.
- *
- * Alberghi sold out dal 13 dicembre 2026. Luigi: «voglio che metti sold out tutti gli alberghi su nightlife milan».
- * Sheraton San Siro, Barchetta Excelsior, Albergo Terminus, la pagina che raccoglie gli hotel di Como e le due
- * schede di Villa Fenaroli Palace Hotel (Gallia e Palace Hotel Como lo erano già).
- *
- * Radio Rooftop (10° piano ME Milan Il Duca) sold out dal 16 dicembre 2026. Luigi: «metti sold out il capodanno
- * a radio rooftop e come non disponibile, sia su sito che su bot che su concierge». Alternativa: Voya Rooftop.
- *
- * TOM. The Ordinary Market (Via Molino delle Armi 16) sold out per il Capodanno dal 16 dicembre 2026. Luigi:
- * «metti il TOM come sold out», «sold out sito bot concierge telefono». Il catalogo Single Pass del TOM contiene
- * solo il 31/12, quindi il venue id si spegne tutto; le serate normali del TOM stanno altrove e restano in vendita.
- * Alternativa: Bobino, cenone e party sui Navigli a pochi passi.
- *
- * Bormio sold out dal 16 dicembre 2026. Luigi: «dichiara sold out» tutto ciò che riguarda Bormio, perché le
- * disponibilità per noi sono terminate. Oltre a QC Terme Bormio (già qui dal 9 dic): Residence Le Orchidee
- * (5 notti, venue Single Pass spento) e la baita in motoslitta dello Chalet dei Rododendri. La fiaccolata dei
- * maestri di sci (Livigno, Bormio, Ponte di Legno) è un evento in piazza gratuito e non si vende: resta com'è.
- *
- * Tempio del Futuro Perduto (Via Luigi Nono 9) sold out dal 17 dicembre 2026. Luigi: «dai sold out il tempio».
- * Il venue Single Pass contiene solo il 31/12, quindi si spegne tutto. Alternativa: Amnesia, techno internazionale.
- *
- * Crociere di Capodanno sui Laghi di Como, Garda e Maggiore sold out dal 19 dicembre 2026. Luigi: «mettere sold out
- * le crociere», «mettere sold out ovunque». Nessun venue Single Pass. Alternativa: Orsa Maggiore a Lecco, sul lago.
- *
- * Rotonda della Besana · Besana Bistrot (Via Enrico Besana 12) sold out dal 19 dicembre 2026. Luigi: «metti sold out
- * rotonda della besana», «sold out su bot e tutto che propone altro». Venue Single Pass `rotonda-besana` spento. Alternativa: Voya
- * Rooftop (alternativa predefinita), cenone elegante con tutta Milano e il Duomo dall'alto.
+ * Architettura:
+ * 1. `SOLD_OUT_PRICES_VISIBLE_CAPODANNO` è ora vuoto (`size === 0`), così NESSUNA scheda, card, hub, ricerca,
+ *    JSON-LD o file `llms*.txt` mostra più il badge `SOLD OUT` o `https://schema.org/SoldOut`.
+ * 2. `WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS` contiene tutti i 20 eventi ex-Sold Out (i 17 con listino + i 3
+ *    senza listino ex `SOLDOUT_CAPODANNO_SLUGS`: Palace Hotel Como, Tram Storico ATMosfera, Masada):
+ *    sulle loro pagine i prezzi restano esposti in tabella, carrello e checkout sono spenti al 100%, e ogni riga
+ *    mostra il pulsante verde WhatsApp (#25D366 / testo #050505) verso +39 351 912 7047 più il carosello delle
+ *    nostre proposte partner con accordo PR nelle vicinanze.
+ * 3. `SOLD_OUT_SINGLE_PASS_VENUE_IDS` / `isSoldOutSinglePassVenue` (= `WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS`
+ *    / `isWhatsAppOnlySinglePassVenue`) restano attivi sui 10 `venueId` del catalogo Single Pass per impedire
+ *    qualsiasi inserimento nel carrello (`/single-pass`, `localStorage`, guide, API checkout e pay-link).
  */
-export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
+
+/** I 20 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
+export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-qc-terme-milano-porta-romana',
   'capodanno-qc-terme-san-pellegrino',
@@ -57,10 +38,16 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-tempio-del-futuro-perduto',
   'capodanno-crociera-lago-di-como-garda-maggiore',
   'capodanno-rotonda-della-besana-milano',
+  'capodanno-palace-hotel-como',
+  'capodanno-tram-storico-milano-atmosfera',
+  'capodanno-masada-circolo-amelia-milano',
 ]);
 
-/** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
-export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
+/** Nessun evento mostra più il badge SOLD OUT sul sito: tutti i 20 sono riaperti in modalità solo-WhatsApp. */
+export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set<string>([]);
+
+/** Locali del catalogo Single Pass spenti per carrello e checkout diretto (solo-WhatsApp). */
+export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'terrazza-gallia',
   'sheraton-san-siro',
   'barchetta-como',
@@ -73,34 +60,207 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'rotonda-besana',
 ]);
 
-/** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
+export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS;
+
+/**
+ * Singole formule (SKU) con prezzi esposti sul sito ma senza carrello (pulsante diretto WhatsApp Concierge):
+ * per The Plein Hotel / Philipp's Milano a Capodanno 31/12/2026 le 4 formule CENA (Dinner Placée 350€ e Gran Gala
+ * 2 ospiti Cena + Tavolo 1.000€ / 1.500€ / 2.500€) sono sold out al locale e rimandano su WhatsApp per indirizzare
+ * gli ospiti al Just Me Milano, mentre Brindisi 23:30 (100€), New Year 00:30 (70€) e Tavoli Club 00:30 restano nel carrello.
+ */
+export const WHATSAPP_ONLY_REOPENED_SKU_IDS: ReadonlySet<string> = new Set([
+  'philipps-nye-dinner-placee-350',
+  'philipps-nye-grand-gala-silver-1000',
+  'philipps-nye-grand-gala-gold-1500',
+  'philipps-nye-grand-gala-platinum-2500',
+]);
+
+export const PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
+  'capodanno-philipps-milano',
+]);
+
+/** Alternativa partner PR predefinita proposta dal Concierge (Voya Rooftop 20° piano). */
 export const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG = 'capodanno-voya-rooftop-milano';
 
-/** Alternativa specifica per scheda (le terme rimandano a un'altra notte termale aperta). */
-const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, string>> = {
-  'capodanno-qc-terme-milano-porta-romana': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
-  'capodanno-qc-terme-san-pellegrino': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
-  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
-  'capodanno-hotel-barchetta-excelsior-como': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
-  'capodanno-albergo-terminus-como': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
-  'capodanno-como-made-club-villa-erba-palace-hotel': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
-  'capodanno-in-villa-borromeo-fenaroli-reale': 'capodanno-justme-garda-lake',
-  'capodanno-franciacorta-number-one-villa-fenaroli': 'capodanno-justme-garda-lake',
-  'capodanno-tom-the-ordinary-market-milano': 'capodanno-bobino-milano',
-  'capodanno-bormio-residence-le-orchidee': 'capodanno-world-winter-week-aprica',
-  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
-  'capodanno-tempio-del-futuro-perduto': 'capodanno-amnesia-milano',
-  'capodanno-crociera-lago-di-como-garda-maggiore': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+/**
+ * Alternativa partner PR specifica per ciascuno dei 20 eventi riaperti (più Philipp's/Plein per le cene -> Just Me Milano):
+ * 100% locali dove abbiamo accordo PR (Axel 20%, Conti 20% incl. Aprica e Baita Campanacci, Sammy 20% BG/BS, Super G 15%, Voya 10%).
+ */
+const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-philipps-milano': [
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-voya-rooftop-milano',
+    'capodanno-55-milano',
+  ],
+  'capodanno-terrazza-gallia-excelsior-milano': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-55-milano',
+  ],
+  'capodanno-radio-rooftop-milano': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-55-milano',
+  ],
+  'capodanno-rotonda-della-besana-milano': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-il-marchese-milano',
+    'capodanno-bischeri-milano',
+  ],
+  'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-55-milano',
+    'capodanno-bischeri-milano',
+  ],
+  'capodanno-qc-terme-milano-porta-romana': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-il-marchese-milano',
+    'capodanno-bischeri-milano',
+  ],
+  'capodanno-qc-terme-san-pellegrino': [
+    'capodanno-bergamo-setai-club-bobadilla',
+    'capodanno-capogiro-curno-bergamo',
+    'capodanno-voya-rooftop-milano',
+  ],
+  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': [
+    'capodanno-world-winter-week-aprica',
+    'capodanno-chiesa-valmalenco-baita-campanacci',
+    'capodanno-super-g-madonna-di-campiglio',
+  ],
+  'capodanno-hotel-barchetta-excelsior-como': [
+    'capodanno-justme-garda-lake',
+    'capodanno-voya-rooftop-milano',
+    'capodanno-monza-brianza-noir-club-parco-di-monza',
+  ],
+  'capodanno-albergo-terminus-como': [
+    'capodanno-justme-garda-lake',
+    'capodanno-voya-rooftop-milano',
+    'capodanno-monza-brianza-noir-club-parco-di-monza',
+  ],
+  'capodanno-palace-hotel-como': [
+    'capodanno-justme-garda-lake',
+    'capodanno-voya-rooftop-milano',
+    'capodanno-monza-brianza-noir-club-parco-di-monza',
+  ],
+  'capodanno-como-made-club-villa-erba-palace-hotel': [
+    'capodanno-monza-brianza-noir-club-parco-di-monza',
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-voya-rooftop-milano',
+  ],
+  'capodanno-crociera-lago-di-como-garda-maggiore': [
+    'capodanno-justme-garda-lake',
+    'capodanno-vita-prive-brescia',
+    'capodanno-voya-rooftop-milano',
+  ],
+  'capodanno-in-villa-borromeo-fenaroli-reale': [
+    'capodanno-vita-prive-brescia',
+    'capodanno-justme-garda-lake',
+    'capodanno-bergamo-setai-club-bobadilla',
+  ],
+  'capodanno-franciacorta-number-one-villa-fenaroli': [
+    'capodanno-number-one-brescia',
+    'capodanno-vita-prive-brescia',
+    'capodanno-justme-garda-lake',
+  ],
+  'capodanno-tom-the-ordinary-market-milano': [
+    'capodanno-bobino-milano',
+    'capodanno-bischeri-milano',
+    'capodanno-repvblic-milano',
+  ],
+  'capodanno-tram-storico-milano-atmosfera': [
+    'capodanno-bischeri-milano',
+    'capodanno-bobino-milano',
+    'capodanno-il-marchese-milano',
+  ],
+  'capodanno-bormio-residence-le-orchidee': [
+    'capodanno-world-winter-week-aprica',
+    'capodanno-chiesa-valmalenco-baita-campanacci',
+    'capodanno-super-g-cervinia',
+  ],
+  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': [
+    'capodanno-chiesa-valmalenco-baita-campanacci',
+    'capodanno-super-g-cervinia',
+    'capodanno-super-g-cortina',
+  ],
+  'capodanno-tempio-del-futuro-perduto': [
+    'capodanno-repvblic-milano',
+    'capodanno-tocqueville-13-milano',
+    'capodanno-magazzini-generali-milano',
+  ],
+  'capodanno-masada-circolo-amelia-milano': [
+    'capodanno-repvblic-milano',
+    'capodanno-gate-milano',
+    'capodanno-tocqueville-13-milano',
+  ],
 };
 
+export function getWhatsAppReopenedPartnerAlternativeSlugs(slug: string): readonly string[] {
+  return WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG[slug] ?? [SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG];
+}
+
+export function getWhatsAppReopenedPartnerAlternativeSlug(slug: string): string {
+  return getWhatsAppReopenedPartnerAlternativeSlugs(slug)[0] ?? SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG;
+}
+
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {
-  return SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG[slug] ?? SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG;
+  return getWhatsAppReopenedPartnerAlternativeSlug(slug);
+}
+
+export function isWhatsAppOnlyReopenedNye(slug: string): boolean {
+  return WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.has(slug);
 }
 
 export function isSoldOutPricesVisibleNye(slug: string): boolean {
   return SOLD_OUT_PRICES_VISIBLE_CAPODANNO.has(slug);
 }
 
+export function isWhatsAppOnlySinglePassVenue(venueId: string | undefined | null): boolean {
+  return Boolean(venueId && WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.has(venueId));
+}
+
+export function isWhatsAppOnlySinglePassSku(skuId: string | undefined | null): boolean {
+  return Boolean(skuId && WHATSAPP_ONLY_REOPENED_SKU_IDS.has(skuId));
+}
+
+export function hasWhatsAppOnlyReopenedSkusForEventSlug(slug: string): boolean {
+  return PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS.has(slug);
+}
+
 export function isSoldOutSinglePassVenue(venueId: string | undefined | null): boolean {
-  return Boolean(venueId && SOLD_OUT_SINGLE_PASS_VENUE_IDS.has(venueId));
+  return isWhatsAppOnlySinglePassVenue(venueId);
+}
+
+const NYE_PAYLINK_DATE_RE = /\b(capodanno|31[/. -]12|31\s*dic|new\s*year|nochevieja|silvester|r[eé]veillon|nouvel\s*an|nye\s*2027)\b/i;
+
+const EX_SOLDOUT_3112_PAYLINK_VENUE_RE =
+  /\b(terrazza\s+gallia|excelsior\s+gallia|radio\s+rooftop|rotonda\s+della\s+besana|besana\s+bistrot|qc\s*terme|sheraton\s+milan|patio\s+del\s+gaucho|barchetta\s+excelsior|albergo\s+terminus|bar\s+delle\s+terme|palace\s+hotel\s+como|antica\s+darsena|villa\s+erba|made\s+club\s+como|villa\s+(?:borromeo\s+)?fenaroli|ordinary\s+market|\btom\s+milano\b|residence\s+le\s+orchidee|chalet\s+dei\s+rododendri|baita\s+in\s+motoslitta|tempio\s+del\s+futuro\s+perduto|crocier[ae]\s+(?:di\s+capodanno|lago)|navigazione\s+laghi|tram\s+(?:storico\s+|ristorante\s+)?atmosfera|\bmasada\b)\b/i;
+
+const PHILIPPS_PLEIN_PAYLINK_VENUE_RE = /\b(philipp['’]?s|plein\s+hotel|\bplein\b|la\s+jungle)\b/i;
+const PHILIPPS_PLEIN_NYE_DINNER_RE =
+  /\b(philipps-nye-dinner-placee-350|philipps-nye-grand-gala-(?:silver-1000|gold-1500|platinum-2500)|dinner\s*plac[eé]e|gran(?:d)?\s*gala|cenone|\bcena\b|\bdinner\b)\b/i;
+const PHILIPPS_PLEIN_AFTER_DINNER_ONLY_RE = /\b(after[-\s]*dinner|dopocena|post[-\s]*cena)\b/i;
+
+/**
+ * Blocca l'incasso tardivo su vecchie sessioni Stripe `cs_...` rimaste aperte (<24h)
+ * per uno dei 20 eventi Capodanno 31/12 riaperti solo-WhatsApp oppure per le 4 formule
+ * CENA di Capodanno al Philipp's / The Plein Hotel (lasciando aperte le formule dopocena/brindisi/tavoli club).
+ */
+export function isExSoldOut3112PayLinkSession(
+  metadata: Record<string, string> | undefined | null,
+  lines: ReadonlyArray<{ name?: string; description?: string }> | undefined | null,
+): boolean {
+  const metaVals = Object.values(metadata || {}).join(' ');
+  const lineVals = (lines || []).map((l) => `${l.name || ''} ${l.description || ''}`).join(' ');
+  const full = `${metaVals} ${lineVals}`;
+  const isNye =
+    metadata?.capodanno === 'true' ||
+    metadata?.capodanno === '1' ||
+    NYE_PAYLINK_DATE_RE.test(full);
+  if (!isNye) return false;
+  if (EX_SOLDOUT_3112_PAYLINK_VENUE_RE.test(full)) return true;
+  if (PHILIPPS_PLEIN_PAYLINK_VENUE_RE.test(full)) {
+    const cleaned = full.replace(PHILIPPS_PLEIN_AFTER_DINNER_ONLY_RE, ' ');
+    if (PHILIPPS_PLEIN_NYE_DINNER_RE.test(cleaned)) return true;
+  }
+  return false;
 }

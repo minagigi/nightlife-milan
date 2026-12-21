@@ -25,6 +25,7 @@ import {
   getSkuMaxQuantity,
   ADDON_REQUIRES_BASE_RULES,
   getSkusForVenue,
+  isCheckoutItemAllowed,
 } from '@/lib/single-pass/catalog';
 import {
   formatCheckoutFeeNote35,
@@ -302,7 +303,7 @@ export function isPurchasableSinglePassVenue(
   if (capEv && (capEv.soldOutForNye || capEv.closedForNye || isSoldOutPricesVisibleNye(capEv.slug))) {
     return false;
   }
-  const skus = getSkusForVenue(venueId, nowMs);
+  const skus = getSkusForVenue(venueId, nowMs).filter((s) => isCheckoutItemAllowed(s, 'venue').ok);
   return skus.length > 0 && skus.some(isStandalonePrimarySku);
 }
 
@@ -606,7 +607,9 @@ export function resolveGuideSalesContext(params: {
     .map((venueId) => {
       const spec = VENUE_BY_ID[venueId];
       if (!spec) return null;
-      const rawSkus = getSkusForVenue(venueId, nowMs);
+      const rawSkus = getSkusForVenue(venueId, nowMs).filter(
+        (s) => isCheckoutItemAllowed(s, 'venue').ok,
+      );
       if (rawSkus.length === 0) return null;
       const venueFeeRate = getSkuFeeRate(rawSkus[0], 'venue');
       const lastCount = getCapodannoLastTables(spec.eventSlug);

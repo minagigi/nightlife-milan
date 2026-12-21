@@ -17,6 +17,7 @@ import { capodannoEventPath } from '@/lib/capodanno/routes';
 import {
   isSoldOutPricesVisibleNye,
   isSoldOutSinglePassVenue,
+  isWhatsAppOnlyReopenedNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
   DISABLED_DIRECT_CHECKOUT_VENUE_IDS,
@@ -25,6 +26,7 @@ import {
   getSkuFeeRate,
   getSkusForVenue,
   getVenueIdByEventSlug,
+  isCheckoutItemAllowed,
 } from '@/lib/single-pass/catalog';
 import type { SinglePassPackageCategory, SinglePassSku } from '@/lib/single-pass/types';
 import { isTemporarilyHiddenSinglePassVenueId } from '@/lib/temporarilyHiddenVenues';
@@ -161,12 +163,14 @@ export function buildMerchantFeedItems(nowMs = Date.now(), lang: MerchantFeedLan
     if (isTemporarilyHiddenSinglePassVenueId(venueId)) continue;
     if (DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(venueId)) continue;
 
-    const soldOut = isSoldOutPricesVisibleNye(ev.slug) || isSoldOutSinglePassVenue(venueId);
+    if (isWhatsAppOnlyReopenedNye(ev.slug) || isSoldOutSinglePassVenue(venueId)) continue;
+    const soldOut = isSoldOutPricesVisibleNye(ev.slug);
     const link = `${baseUrl}${capodannoEventPath(ev.slug, lang)}`;
     const imageLink = absoluteUrl(baseUrl, ev.image || VENUE_BY_ID[venueId]?.posterSrc || '');
     if (!imageLink) continue;
 
     for (const sku of getSkusForVenue(venueId, nowMs)) {
+      if (!isCheckoutItemAllowed(sku, 'venue').ok) continue;
       if (seen.has(sku.id)) continue;
       const basePriceCents = sku.basePriceCents;
       if (!Number.isFinite(basePriceCents) || basePriceCents <= 0) continue;

@@ -41,7 +41,10 @@ import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
 import {
   getSoldOutPricesVisibleAlternativeSlug,
+  getWhatsAppReopenedPartnerAlternativeSlugs,
+  hasWhatsAppOnlyReopenedSkusForEventSlug,
   isSoldOutPricesVisibleNye,
+  isWhatsAppOnlyReopenedNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
   CAPODANNO_EVENTS,
@@ -138,25 +141,45 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);
   const isSoldOutForNye = Boolean(event.soldOutForNye || localized.soldOutForNye);
   const isUnavailableForNye = isClosedForNye || isSoldOutForNye;
-  // Sold out col listino in vista (Terrazza Gallia, QC Terme, alberghi): badge SOLD OUT, prezzi visibili, niente acquisto online.
+  const isWhatsAppOnlyReopened = !isUnavailableForNye && isWhatsAppOnlyReopenedNye(event.slug);
+  // Eventuali sold out col listino in vista (attualmente 0: i 20 ex-sold out sono riaperti solo-WhatsApp).
   const isSoldOutPricesVisible = !isUnavailableForNye && isSoldOutPricesVisibleNye(event.slug);
   const soldOutAlternative = isSoldOutPricesVisible
     ? getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(event.slug))
     : undefined;
   const lastTablesForNye =
-    isUnavailableForNye || isSoldOutPricesVisible ? undefined : getCapodannoLastTables(event.slug);
+    isUnavailableForNye || isSoldOutPricesVisible || isWhatsAppOnlyReopened
+      ? undefined
+      : getCapodannoLastTables(event.slug);
   const lastTablesLabel = lastTablesForNye ? getLastTablesNyeLabel35(locale, lastTablesForNye) : '';
   const multiOfferPrices = isPartyOnly ? partyOfferPrices : localized.offerPricesEur;
+  const hasPartialWhatsAppOnlySkus = hasWhatsAppOnlyReopenedSkusForEventSlug(event.slug);
+  const reopenedPartnerAlternativeSlugs =
+    isWhatsAppOnlyReopened || hasPartialWhatsAppOnlySkus
+      ? getWhatsAppReopenedPartnerAlternativeSlugs(event.slug)
+      : [];
   const alternativeSlugList =
-    localized.alternativeSlugs && localized.alternativeSlugs.length > 0
-      ? localized.alternativeSlugs
-      : ['capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano', 'capodanno-voya-rooftop-milano', 'capodanno-repvblic-milano'];
+    reopenedPartnerAlternativeSlugs.length > 0
+      ? [...reopenedPartnerAlternativeSlugs]
+      : localized.alternativeSlugs && localized.alternativeSlugs.length > 0
+        ? localized.alternativeSlugs
+        : ['capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano', 'capodanno-voya-rooftop-milano', 'capodanno-repvblic-milano'];
   const alternativeEventsResolved = alternativeSlugList
     .map((s) => getCapodannoEventBySlug(s))
-    .filter((e): e is CapodannoEventItem => e !== undefined && !e.closedForNye && !e.soldOutForNye && !isSoldOutPricesVisibleNye(e.slug));
+    .filter(
+      (e): e is CapodannoEventItem =>
+        e !== undefined &&
+        !e.closedForNye &&
+        !e.soldOutForNye &&
+        !isSoldOutPricesVisibleNye(e.slug) &&
+        !isWhatsAppOnlyReopenedNye(e.slug),
+    );
   const rooftopAlternatives = isUnavailableForNye ? alternativeEventsResolved : [];
   const confirmedAlternatives =
-    !isUnavailableForNye && localized.alternativeSlugs && localized.alternativeSlugs.length > 0
+    !isUnavailableForNye &&
+    (isWhatsAppOnlyReopened ||
+      hasPartialWhatsAppOnlySkus ||
+      (localized.alternativeSlugs && localized.alternativeSlugs.length > 0))
       ? alternativeEventsResolved
       : [];
   const isTermeDetail =
@@ -184,11 +207,16 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     ? `${prefix}/${getLocalizedDir35('clubs', locale as LocaleCode)}/${getLocalizedVenueSlug35(matchedPublicVenue.id, locale as LocaleCode)}`
     : null;
   const singlePassVenueId = getVenueIdByEventSlug(event.slug);
-  // Acquisto online spento per il locale (es. Villa Fenaroli in attesa di conferma): listino visibile,
-  // niente modulo di acquisto né nota sulla fee; si prenota dal pulsante WhatsApp qui sotto.
-  const isDirectCheckoutOff = Boolean(singlePassVenueId && DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(singlePassVenueId));
+  // Acquisto online spento per il locale (es. Villa Fenaroli o i 20 riaperti solo-WhatsApp): listino visibile,
+  // niente modulo di acquisto nel carrello né nota sulla fee; il pulsante porta direttamente alla chat WhatsApp.
+  const isDirectCheckoutOff = Boolean(
+    isWhatsAppOnlyReopened || (singlePassVenueId && DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(singlePassVenueId)),
+  );
   const structuredOfficialPricing =
-    !isUnavailableForNye && !isSoldOutPricesVisible && !isDirectCheckoutOff && singlePassVenueId
+    !isUnavailableForNye &&
+    !isSoldOutPricesVisible &&
+    singlePassVenueId &&
+    (isWhatsAppOnlyReopened || !isDirectCheckoutOff)
       ? getStructuredOfficialVenuePricing35(event.slug, locale)
       : null;
   const layoutCopy = getEventLayoutSectionsCopy35(locale);
@@ -1168,6 +1196,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                       `${title} (${event.venueName} - 31/12/2026)`,
                       `${SITE_URL}${canonicalPath}`,
                     )}
+                    pageUrl={`${SITE_URL}${canonicalPath}`}
                   />
                 ) : (
                   <>
@@ -1236,9 +1265,24 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                                   </p>
                                 </td>
                                 <td className="mt-2 block text-left align-top md:mt-0 md:table-cell md:whitespace-nowrap md:py-4 md:pl-6 md:text-right">
-                                  <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
+                                  <span className="block font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
                                     {tier.price}
                                   </span>
+                                  {isDirectCheckoutOff && (
+                                    <a
+                                      href={getConciergeBookingUrl(
+                                        locale,
+                                        `${event.venueName} · ${tier.label} (31/12/2026)`,
+                                        `${SITE_URL}${canonicalPath}`,
+                                      )}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      data-whatsapp-only-tier-cta
+                                      className="mt-2.5 inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                                    >
+                                      WhatsApp {SITE_CONTACT.whatsapp.number}
+                                    </a>
+                                  )}
                                 </td>
                               </tr>
                             ))}
@@ -1451,7 +1495,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
               </section>
             )}
 
-            {!isUnavailableForNye && (
+            {!isUnavailableForNye && !isWhatsAppOnlyReopened && (
               <section
                 id="termini-pagamento"
                 data-payment-terms-35
@@ -1525,7 +1569,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
             `${title} (${event.venueName} - 31/12/2026)`,
             `${SITE_URL}${canonicalPath}`,
           )}
-          feePanel={structuredOfficialPricing?.feePanel ?? null}
+          feePanel={
+            structuredOfficialPricing?.whatsappOnly ? null : (structuredOfficialPricing?.feePanel ?? null)
+          }
           conciergePanel={structuredOfficialPricing?.conciergePanel ?? null}
           mode={hasActiveCapodannoCheckout ? 'checkout-fee' : 'reservation'}
           feeRatePercent={event.slug === 'capodanno-world-winter-week-aprica' ? 15 : 20}

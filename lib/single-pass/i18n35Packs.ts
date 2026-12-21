@@ -1008,6 +1008,14 @@ export function detectSkuQualifier(sku: Pick<SinglePassSku, 'id' | 'titleEn' | '
   else if (sku.dietaryPreset === 'terra' || hay.includes('carne') || hay.includes('meat')) tags.push(ex.meat);
   else if (hay.includes('pizza')) tags.push(ex.pizza);
   else if (hay.includes('hotel')) tags.push(ex.hotelBuffet);
+  if (hay.includes('3-course') || hay.includes('rest-3c')) tags.push('3+1');
+  else if (hay.includes('2-course') || hay.includes('rest-2c')) tags.push('2+1');
+  if (hay.includes('-lady-') || hay.includes(' lady ')) tags.push('♀');
+  else if (hay.includes('-man-') || hay.includes(' man ')) tags.push('♂');
+  if (hay.includes('table-vip') || hay.includes('vip table')) tags.push('VIP');
+  else if (hay.includes('table-basic') || hay.includes('basic table')) tags.push('1');
+  if (hay.includes('platea')) tags.push('Platea');
+  else if (hay.includes('tribuna')) tags.push('Tribuna');
   if (hay.includes('combo') || (hay.includes('gala') && (hay.includes('bronze') || hay.includes('silver')))) tags.push(q?.galaPrefix || 'Gala');
   if (hay.includes('child') || hay.includes('kid') || hay.includes('u12') || hay.includes('u11') || hay.includes('bambin') || hay.includes('bimbi')) tags.push(q?.child || '0–11');
   else if (hay.includes('adult')) tags.push(q?.adult || '18+');

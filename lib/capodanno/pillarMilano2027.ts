@@ -13,7 +13,7 @@
  */
 import type { CapodannoEventItem } from '@/lib/capodannoEvents';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { isSoldOutPricesVisibleNye, isWhatsAppOnlyReopenedNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 
 export const CAPODANNO_PILLAR_ANCHORS_IT: readonly string[] = [
   'Capodanno Milano 2027',
@@ -89,7 +89,13 @@ const PILLAR_EXCLUDED_SLUGS: ReadonlySet<string> = new Set([
  * con almeno una formula a prezzo esposto e non segnata esaurita o chiusa.
  */
 export function isBookableCapodannoEvent(ev: CapodannoEventItem): boolean {
-  if (PILLAR_EXCLUDED_SLUGS.has(ev.slug) || ev.closedForNye || ev.soldOutForNye || isSoldOutPricesVisibleNye(ev.slug)) {
+  if (
+    PILLAR_EXCLUDED_SLUGS.has(ev.slug) ||
+    ev.closedForNye ||
+    ev.soldOutForNye ||
+    isSoldOutPricesVisibleNye(ev.slug) ||
+    isWhatsAppOnlyReopenedNye(ev.slug)
+  ) {
     return false;
   }
   if (ev.category === 'piazza') return true;

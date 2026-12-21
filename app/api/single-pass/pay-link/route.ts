@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { NO_STORE_HEADERS, checkOriginOrReject, sanitizeSinglePassLocale } from '@/lib/single-pass/apiHelpers';
 import { CURRENT_TERMS_VERSION } from '@/lib/single-pass/mandateCopy35';
+import { isExSoldOut3112PayLinkSession } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
   getPayLinkSession,
   isPayLinkSessionId,
@@ -29,6 +30,9 @@ export async function POST(request: Request) {
   const s = await getPayLinkSession(session);
   const hostedUrl = s?.url?.startsWith('https://checkout.stripe.com/') ? s.url : null;
   if (!s || s.status !== 'open' || !(s.clientSecret || hostedUrl)) return json({ error: 'CLOSED' }, 409);
+  if (isExSoldOut3112PayLinkSession(s.metadata, s.lines)) {
+    return json({ error: 'CLOSED' }, 409);
+  }
 
   const saved = await recordPayLinkAcceptance(
     session,

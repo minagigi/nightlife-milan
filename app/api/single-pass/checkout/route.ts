@@ -124,9 +124,13 @@ export async function POST(request: Request) {
     if (!resolvedSku) {
       return jsonError(`Confirmed package not available: ${skuId}`, 'INVALID_SKU', 400);
     }
-    // Sold out (Terrazza Gallia dal 5 dic 2026): il listino resta sul sito, ma non si vende più online.
+    // Riapertura solo-WhatsApp (21 dic 2026): il listino resta visibile sul sito, ma l'acquisto passa dal Concierge WhatsApp.
     if (isSoldOutSinglePassVenue(resolvedSku.venueId)) {
-      return jsonError(`Sold out: ${skuId}`, 'VENUE_DIRECT_CHECKOUT_DISABLED', 409);
+      return jsonError(
+        `Booked via WhatsApp Concierge (+39 351 912 7047): ${skuId}`,
+        'VENUE_DIRECT_CHECKOUT_DISABLED',
+        409,
+      );
     }
     const maxQty = getSkuMaxQuantity(resolvedSku);
     const qty = Math.max(1, Math.min(maxQty, Math.floor(Number(rawItem.quantity) || 1)));

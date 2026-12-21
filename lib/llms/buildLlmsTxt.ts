@@ -23,7 +23,12 @@ import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import { mockVenues, mockGuides, mockZones, mockEvents } from '@/lib/data';
 import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
-import { CAPODANNO_EVENTS, type CapodannoEventItem } from '@/lib/capodannoEvents';
+import {
+  getWhatsAppReopenedPartnerAlternativeSlug,
+  hasWhatsAppOnlyReopenedSkusForEventSlug,
+  isWhatsAppOnlyReopenedNye,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { CAPODANNO_EVENTS, getCapodannoEventBySlug, type CapodannoEventItem } from '@/lib/capodannoEvents';
 import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/routes';
 import {
   PRIORITY_4_NYE_SEGMENTS,
@@ -567,7 +572,21 @@ function capodannoCompactSection(m: Model, l: string, tier = 0): string {
     `${llmsT(l, 'capodanno_hub')}: ${abs(capodannoCategoryPath('capodanno-2027', l))}`,
     ...(priorityLines.length ? ['', ...priorityLines] : []),
     ''];
-  open.forEach((c, i) => out.push(`${i + 1}. **${c.venueName}** (${c.city}) · ${c.soldOutForNye ? llmsT(l, 'sold_out') : c.priceFromEur > 0 ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}` : llmsT(l, 'on_request')} · ${capoUrl(c, l)}`));
+  open.forEach((c, i) => {
+    const reopenAlt =
+      isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug)
+        ? getCapodannoEventBySlug(getWhatsAppReopenedPartnerAlternativeSlug(c.slug))
+        : undefined;
+    const priceLabel = c.soldOutForNye
+      ? llmsT(l, 'sold_out')
+      : c.priceFromEur > 0
+        ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}`
+        : llmsT(l, 'on_request');
+    const waNote = reopenAlt && tier < 5
+      ? ` · WhatsApp ${LLMS_WHATSAPP} · ${llmsT(l, 'other_alt')}: ${reopenAlt.venueName} ${capoUrl(reopenAlt, l)}`
+      : '';
+    out.push(`${i + 1}. **${c.venueName}** (${c.city}) · ${priceLabel} · ${capoUrl(c, l)}${waNote}`);
+  });
   if (closed.length) {
     out.push('', `### ${llmsT(l, 'closed_nye', { n: closed.length })}`, '');
     closed.forEach((c) => out.push(`- ${c.venueName} (${c.city}) · ${capoUrl(c, l)}`));
@@ -652,13 +671,28 @@ function alternativeFor(m: Model, o: OtherVenue, l: string): string {
   const byId = (id: string) => m.venues.find((v) => v.id === id);
   const link = (v: Venue | undefined) => (v ? `${en(v.localizedContent.name)} ${venueUrl(v, l)}` : '');
   const where = norm(`${o.city} ${o.area || ''} ${o.resort || ''}`);
-  const skiArea = /aprica|madesimo|ponte di legno|tonale|valmalenco|chiesa in|santa caterina|valfurva|foppolo|valdidentro|campodolcino|schilpario|colere|montecampione|piani di bobbio|bormio|livigno|cervinia|valtournenche/.test(where);
+    const skiArea = /aprica|madesimo|ponte di legno|tonale|valmalenco|chiesa in|santa caterina|valfurva|foppolo|valdidentro|campodolcino|schilpario|colere|montecampione|piani di bobbio|bormio|livigno|cervinia|valtournenche|courmayeur|campiglio|cortina/.test(where);
   if (o.group === 'montagna' || skiArea) {
-    const key = norm(o.resort || '');
-    // Stessa località se c'è un nostro Capodanno lì; altrimenti le nostre proposte in montagna (Bormio, Livigno).
-    let ours = key ? m.capodanno.filter((c) => norm(`${c.city} ${c.venueName}`).includes(key)) : [];
-    if (!ours.length) ours = m.capodanno.filter((c) => /bormio|livigno/i.test(`${c.city} ${c.venueName}`) && !c.closedForNye);
-    if (ours.length) return ours.slice(0, 1).map((c) => `${c.venueName} ${capoUrl(c, l)}`).join(' · ');
+    const prMountain = m.capodanno.filter(
+      (c) =>
+        !c.closedForNye &&
+        !isWhatsAppOnlyReopenedNye(c.slug) &&
+        /super-g|zangola|the-box-courmayeur|world-winter-week-aprica|baita-campanacci/i.test(c.slug),
+    );
+    const pickMountain =
+      /cervinia|valtournenche/.test(where)
+        ? prMountain.find((c) => c.slug.includes('cervinia'))
+        : /courmayeur|aosta/.test(where)
+          ? prMountain.find((c) => c.slug.includes('courmayeur'))
+          : /cortina|faloria|veneto/.test(where)
+            ? prMountain.find((c) => c.slug.includes('cortina'))
+            : /campiglio|trentino|pinzolo/.test(where)
+              ? prMountain.find((c) => c.slug.includes('campiglio'))
+              : /valmalenco|chiesa in|madesimo|campodolcino|piani di bobbio/.test(where)
+                ? prMountain.find((c) => c.slug.includes('baita-campanacci'))
+                : prMountain.find((c) => c.slug.includes('aprica')) || prMountain[0];
+    const chosen = pickMountain || prMountain[0];
+    if (chosen) return `${chosen.venueName} ${capoUrl(chosen, l)}`;
     return `${llmsT(l, 'topic_capodanno')} ${abs(capodannoCategoryPath('capodanno-2027', l))}`;
   }
   const prov = norm(o.province || '');
@@ -670,7 +704,7 @@ function alternativeFor(m: Model, o: OtherVenue, l: string): string {
   const pick =
     /san siro|ippodromo|stadium|stadio/.test(t) ? byId('v-aria')
       : /live music|live club|concert|rock|metal|punk|indie|centro sociale|social cent|circolo|arci\b|anarch|squat|alternative/.test(t) ? byId('v-magazzini')
-        : /techno|underground|electronic|house music|tech-house/.test(t) ? (byId('v-amnesia') || byId('v-volt') || byId('v-repvblic'))
+        : /techno|underground|electronic|house music|tech-house/.test(t) ? (byId('v-repvblic') || byId('v-tocqueville') || byId('v-magazzini'))
           : /tango|balera|ballo|liscio|salsa|bachata|latin|reggaeton|dinner show|cena|singing|cantat|karaoke/.test(t) ? byId('v-pineta')
             : /rooftop|terrace|terrazza|sky|panoram/.test(t) ? byId('v-voya')
               : /hip.?hop|urban|r&b|trap/.test(t) ? byId('v-repvblic')
@@ -850,6 +884,10 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
         const tiers = l === 'it' ? c.tiersIt : lc?.tiers?.length ? lc.tiers : c.tiersEn;
         const music = l === 'it' ? c.musicAndFormatIt : lc?.musicAndFormat || c.musicAndFormatEn;
         const dress = l === 'it' ? c.dressCodeIt : lc?.dressCode || c.dressCodeEn;
+        const reopenAlt =
+          isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug)
+            ? getCapodannoEventBySlug(getWhatsAppReopenedPartnerAlternativeSlug(c.slug))
+            : undefined;
         return [
           `### ${i + 1}. ${c.venueName} (${c.city})${c.closedForNye ? ` · ${llmsT(l, 'closed_nye', { n: 1 }).replace(/\s*\(1\)/, '')}` : c.soldOutForNye ? ` · ${llmsT(l, 'sold_out')}` : ''}`,
           `- ${capoUrl(c, l)}`,
@@ -857,6 +895,9 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
           `- ${llmsT(l, 'p_address')}: ${oneLine(c.address)} · ${llmsT(l, 'label_hours')}: ${oneLine(formatCapodannoHours35(c.hours, l))}`,
           `- ${capoPrice(c, l)}`,
           ...tiers.map((t) => `- ${oneLine(t.label)}: ${oneLine(t.price)}${t.details ? ` (${oneLine(t.details)})` : ''}`),
+          reopenAlt
+            ? `- WhatsApp ${LLMS_WHATSAPP} (${LLMS_WHATSAPP_URL}) · ${llmsT(l, 'other_alt')}: ${reopenAlt.venueName} ${capoUrl(reopenAlt, l)}`
+            : '',
           music ? `- ${llmsT(l, 'label_music')}: ${clipSentence(oneLine(music), 400)}` : '',
           dress ? `- ${llmsT(l, 'label_dress')}: ${oneLine(dress)}` : '',
         ].filter(Boolean).join('\n');

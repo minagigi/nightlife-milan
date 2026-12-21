@@ -1,4 +1,7 @@
-import { isSoldOutSinglePassVenue } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import {
+  isSoldOutSinglePassVenue,
+  isWhatsAppOnlySinglePassSku,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getCapodannoOfficialPosterSrc } from '@/lib/seoEventImages';
 import { OCTOBER_EVENTS_INVENTORY } from '@/lib/octoberEvents';
 import {
@@ -7988,7 +7991,7 @@ export function isSinglePassStorefrontPath(pathname?: string): boolean {
 }
 
 export function isCheckoutItemAllowed(
-  sku: Pick<SinglePassSku, 'venueId'>,
+  sku: Pick<SinglePassSku, 'venueId'> & { id?: string },
   channel: 'single-pass' | 'venue',
 ): { ok: true } | { ok: false; code: 'VENUE_BOOKING_EXTERNAL_ONLY' | 'VENUE_DIRECT_CHECKOUT_DISABLED'; message: string } {
   if (isTemporarilyHiddenSinglePassVenueId(sku.venueId)) {
@@ -7996,6 +7999,14 @@ export function isCheckoutItemAllowed(
       ok: false,
       code: 'VENUE_DIRECT_CHECKOUT_DISABLED',
       message: 'This venue is temporarily unavailable for online booking.',
+    };
+  }
+  if (isWhatsAppOnlySinglePassSku(sku.id) || isSoldOutSinglePassVenue(sku.venueId)) {
+    return {
+      ok: false,
+      code: 'VENUE_DIRECT_CHECKOUT_DISABLED',
+      message:
+        'Online cart checkout is disabled for this event. Message our Concierge on WhatsApp (+39 351 912 7047) for live partner availability.',
     };
   }
   if (DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(sku.venueId)) {

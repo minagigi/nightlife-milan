@@ -1,6 +1,11 @@
 import { CAPODANNO_EVENTS } from '@/lib/capodannoEvents';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
-import { isSoldOutPricesVisibleNye, isSoldOutSinglePassVenue } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import {
+  isSoldOutPricesVisibleNye,
+  isSoldOutSinglePassVenue,
+  isWhatsAppOnlyReopenedNye,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { isDirectPrSaleCapodannoVenue } from '@/lib/crmPrCommissions';
 import {
   VENUE_BY_ID,
   getOfficialVenueSkus,
@@ -20,19 +25,36 @@ const short = (text: string, max: number) => (text.length <= max ? text : `${tex
 
 export type VoiceCatalog = { cards: VoiceCard[]; text: string };
 
+const NYE_NIGHT_CUTOFF_MS = Date.parse('2027-01-01T12:00:00+01:00');
+
 /** Serate di Capodanno che si comprano davvero adesso, coi prezzi del checkout. */
 export function buildVoiceNyeCatalog(lang: VoiceLang, nowMs = Date.now()): VoiceCatalog {
+  if (nowMs >= NYE_NIGHT_CUTOFF_MS) return { cards: [], text: '' };
   const it = lang === 'it';
   const cards: VoiceCard[] = [];
   const lines: string[] = [];
   const addresses = new Set<string>();
 
   for (const event of CAPODANNO_EVENTS) {
-    if (!/^milano?\b/i.test(event.city) || NOT_FOR_ALEX_RE.test(event.slug)) continue;
-    if (event.closedForNye || event.soldOutForNye || isSoldOutPricesVisibleNye(event.slug)) continue;
+    if (NOT_FOR_ALEX_RE.test(event.slug)) continue;
+    if (
+      event.closedForNye ||
+      event.soldOutForNye ||
+      isSoldOutPricesVisibleNye(event.slug) ||
+      isWhatsAppOnlyReopenedNye(event.slug)
+    ) {
+      continue;
+    }
     if (Date.parse(event.endISO) <= nowMs) continue;
     const venueId = getVenueIdByEventSlug(event.slug);
-    if (!venueId || isSoldOutSinglePassVenue(venueId) || !isCheckoutItemAllowed({ venueId }, 'venue').ok) continue;
+    if (
+      !venueId ||
+      isSoldOutSinglePassVenue(venueId) ||
+      !isCheckoutItemAllowed({ venueId }, 'venue').ok ||
+      !isDirectPrSaleCapodannoVenue(venueId, event.venueName, event.slug)
+    ) {
+      continue;
+    }
 
     // Lo stesso locale può avere più pagine con nomi diversi: a voce se ne propone una.
     if (addresses.has(event.address)) continue;
@@ -41,7 +63,10 @@ export function buildVoiceNyeCatalog(lang: VoiceLang, nowMs = Date.now()): Voice
     const venue = VENUE_BY_ID[venueId];
     const offers = getOfficialVenueSkus(venueId)
       .map((sku) => resolveCatalogSku(sku.id, nowMs))
-      .filter((sku): sku is NonNullable<typeof sku> => Boolean(sku && sku.basePriceCents > 0));
+      .filter(
+        (sku): sku is NonNullable<typeof sku> =>
+          Boolean(sku && sku.basePriceCents > 0 && isCheckoutItemAllowed(sku, 'venue').ok),
+      );
     if (!offers.length) continue;
 
     const full = cards.length < FULL_DETAIL_COUNT;

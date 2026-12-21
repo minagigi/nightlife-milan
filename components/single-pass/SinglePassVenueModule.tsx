@@ -2,8 +2,11 @@
 
 import React from 'react';
 import { useRouter } from 'next/navigation';
-import { ShoppingBag, ShieldCheck, Users } from 'lucide-react';
+import { MessageCircle, ShoppingBag, ShieldCheck, Users } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
+import { SITE_CONTACT } from '@/config/contact';
+import { isWhatsAppOnlySinglePassSku } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { localePrefix } from '@/lib/i18n/locales';
 import {
   VENUE_BY_ID,
@@ -119,24 +122,42 @@ export default function SinglePassVenueModule({
                   )}
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  <button
-                    type="button"
-                    onClick={() => addItem(sku.id, 1, sku.dietaryPreset, true, undefined, undefined, 'venue')}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#050505] bg-[#FFFFFF] px-3.5 py-2 text-xs font-bold text-[#050505] transition hover:bg-[#050505] hover:text-[#F6F1E7]"
-                  >
-                    <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
-                    {copy.addToCartCta}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      buyNow([{ skuId: sku.id, quantity: 1, dietaryChoice: sku.dietaryPreset, channel: 'venue' }]);
-                      router.push(`${lp}/checkout`);
-                    }}
-                    className="inline-flex min-h-[44px] items-center bg-[#25D366] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
-                  >
-                    {copy.buyNowCta}
-                  </button>
+                  {isWhatsAppOnlySinglePassSku(sku.id) ? (
+                    <a
+                      href={getConciergeBookingUrl(
+                        locale,
+                        `${venue.name} · ${localizeSinglePassSku(sku, locale, copy, venue.name).title} (31/12/2026)`,
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-whatsapp-only-cta={sku.id}
+                      className="inline-flex min-h-[44px] items-center gap-1.5 bg-[#25D366] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>WhatsApp {SITE_CONTACT.whatsapp.number}</span>
+                    </a>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => addItem(sku.id, 1, sku.dietaryPreset, true, undefined, undefined, 'venue')}
+                        className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#050505] bg-[#FFFFFF] px-3.5 py-2 text-xs font-bold text-[#050505] transition hover:bg-[#050505] hover:text-[#F6F1E7]"
+                      >
+                        <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
+                        {copy.addToCartCta}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          buyNow([{ skuId: sku.id, quantity: 1, dietaryChoice: sku.dietaryPreset, channel: 'venue' }]);
+                          router.push(`${lp}/checkout`);
+                        }}
+                        className="inline-flex min-h-[44px] items-center bg-[#25D366] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
+                      >
+                        {copy.buyNowCta}
+                      </button>
+                    </>
+                  )}
                 </div>
               </div>
             </div>

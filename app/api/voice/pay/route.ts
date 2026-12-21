@@ -8,6 +8,7 @@ import {
   getSkuMaxQuantity,
   getSkuMinQuantity,
   getVenueIdByEventSlug,
+  isCheckoutItemAllowed,
   resolveCatalogSku,
 } from '@/lib/single-pass/catalog';
 import { resolveStripeCredentials } from '@/lib/single-pass/stripe';
@@ -102,7 +103,9 @@ export async function POST(request: Request) {
   const official = new Set(getOfficialVenueSkus(venueId).map((sku) => sku.id));
   const wanted = parseFormule(body.formule);
   const picked = wanted.map((w) => ({ w, sku: official.has(w.id) ? resolveCatalogSku(w.id) : null }));
-  const wrong = picked.filter((p) => !p.sku || p.sku.venueId !== venueId).map((p) => p.w.id);
+  const wrong = picked
+    .filter((p) => !p.sku || p.sku.venueId !== venueId || !isCheckoutItemAllowed(p.sku, 'venue').ok)
+    .map((p) => p.w.id);
   if (!wanted.length || wrong.length) {
     return reply(
       { code: 'BAD_FORMULA', message: `Formula non valida per ${card.name}: ${wrong.join(', ') || 'nessuna'}. Usa gli id tra graffe del listino di questo locale.` },

@@ -93,9 +93,13 @@ export async function POST(
   }
 
   for (const item of order.items) {
-    // Sold out: un ordine rimasto aperto non si paga più (stessa regola del checkout).
+    // Riapertura solo-WhatsApp (21 dic 2026): un vecchio ordine rimasto aperto non si paga dal checkout, passa dal Concierge WhatsApp.
     if (isSoldOutSinglePassVenue(item.venueId)) {
-      return jsonError(`Sold out: ${item.skuId}`, 'VENUE_DIRECT_CHECKOUT_DISABLED', 409);
+      return jsonError(
+        `Booked via WhatsApp Concierge (+39 351 912 7047): ${item.skuId}`,
+        'VENUE_DIRECT_CHECKOUT_DISABLED',
+        409,
+      );
     }
     const effectiveChannel: 'single-pass' | 'venue' =
       item.channel === 'single-pass' ||

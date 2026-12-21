@@ -15,10 +15,10 @@ import {
   isPartnerCapodannoSlug,
 } from '../lib/capodannoEvents';
 import {
-  getTemporarilyHiddenCapodannoSlugs,
-  isTemporarilyHiddenCapodannoSlug,
-  isTemporarilyHiddenSinglePassVenueId,
-} from '../lib/temporarilyHiddenVenues';
+  getWhatsAppReopenedPartnerAlternativeSlugs,
+  isWhatsAppOnlyReopenedNye,
+} from '../lib/capodanno/soldOutPricesVisibleNye';
+import { getTemporarilyHiddenCapodannoSlugs, isTemporarilyHiddenCapodannoSlug, isTemporarilyHiddenSinglePassVenueId } from '../lib/temporarilyHiddenVenues';
 import { getCapodannoLocalizedEventContent, getCapodannoUiCopy } from '../lib/capodanno/i18n';
 import { getCapodannoFilterOptions35 } from '../lib/capodanno/capodannoUi35';
 import { getT031OverrideContent } from '../lib/capodanno/t031Venues35';
@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    140 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
-    `Expected ${141 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    allCapodannoEventsIncludingTemporarilyHidden.length - getTemporarilyHiddenCapodannoSlugs().size,
+    `Expected ${allCapodannoEventsIncludingTemporarilyHidden.length - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -187,22 +187,24 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     assert.ok(getVenueIdByEventSlug(slug), `New open event must have checkout venue mapping: ${slug}`);
   }
 
-  // Palace Hotel Como is Sold Out -> excluded from open hubs, links to open lake nights (Barchetta & Terminus sold out, 13 dic 2026)
+  // 21 dic 2026: Palace Hotel Como, Tram ATMosfera e Masada sono riaperti online solo-WhatsApp (zero carrello, alternative PR)
   const palace = getCapodannoEventBySlug('capodanno-palace-hotel-como')!;
-  assert.equal(palace.soldOutForNye, true);
-  assert.ok(SOLDOUT_CAPODANNO_SLUGS.has('capodanno-palace-hotel-como'));
+  assert.equal(Boolean(palace.soldOutForNye), false);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
   assert.equal(getVenueIdByEventSlug('capodanno-palace-hotel-como'), null);
   const openHub = getCapodannoEventsForMode('capodanno-2027');
-  assert.equal(openHub.some((e) => e.slug === 'capodanno-palace-hotel-como'), false);
+  assert.equal(openHub.some((e) => e.slug === 'capodanno-palace-hotel-como'), true);
   const palaceIt = getCapodannoLocalizedEventContent(palace, 'it');
-  assert.equal(palaceIt.soldOutForNye, true);
-  assert.deepEqual(palaceIt.alternativeSlugs, [
-    'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  assert.equal(Boolean(palaceIt.soldOutForNye), false);
+  assert.equal(isWhatsAppOnlyReopenedNye('capodanno-palace-hotel-como'), true);
+  assert.deepEqual(getWhatsAppReopenedPartnerAlternativeSlugs('capodanno-palace-hotel-como'), [
     'capodanno-justme-garda-lake',
+    'capodanno-voya-rooftop-milano',
+    'capodanno-monza-brianza-noir-club-parco-di-monza',
   ]);
 
-  // Locali chiusi il 31/12: tutti ritirati con 308 (6 dic 2026, anche Battello Navigli e Circus/Art Club):
-  // nessun evento resta in catalogo come «chiuso»; «Sold Out» resta solo dove c'è una fonte (Palace Hotel Como, Tram ATMosfera).
+  // Locali chiusi il 31/12: tutti ritirati con 308 (6 dic 2026, anche Battello Navigli e Circus/Art Club);
+  // Palace Hotel Como, Tram ATMosfera e Masada sono riaperti online solo-WhatsApp senza prezzi inventati (priceFromEur=0) e senza checkout.
   const expectedSoldOutFromClosed: string[] = [];
   const retiredClosed = ['capodanno-battello-navigli-darsena-milano', 'capodanno-brescia-art-club-desenzano-circus-beatclub'];
   for (const slug of retiredClosed) {
@@ -210,25 +212,23 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     assert.ok(getT031OverrideContent(slug, 'it'), `${slug}: la nota «chiuso» resta per la scheda`);
   }
   assert.equal(CLOSED_CAPODANNO_SLUGS.size, 0);
-  const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', 'capodanno-masada-circolo-amelia-milano', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 3); // Ceresio 7 ritirato dal lotto A; Masada sold out dall'8 dic 2026
+  const reopenedWhatsappNoSku = [
+    'capodanno-palace-hotel-como',
+    'capodanno-tram-storico-milano-atmosfera',
+    'capodanno-masada-circolo-amelia-milano',
+  ];
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
   assert.match(castlesCombo.priceSummaryIt, /Malpaga chiuso il 31\/12/i);
-  for (const slug of expectedSoldOutFromClosed) {
-    assert.ok(CLOSED_CAPODANNO_SLUGS.has(slug), `Expected closed->SoldOut slug ${slug}`);
-  }
-  for (const slug of allExpectedSoldOut) {
-    assert.ok(SOLDOUT_CAPODANNO_SLUGS.has(slug), `Expected sold-out slug ${slug}`);
+  for (const slug of reopenedWhatsappNoSku) {
     const ev = getCapodannoEventBySlug(slug)!;
     assert.ok(ev, `Missing event ${slug}`);
-    const closed = expectedSoldOutFromClosed.includes(slug) && slug !== 'capodanno-ceresio-7-milano'; // Ceresio: lotto A
-    assert.equal(Boolean(ev.closedForNye), closed, `closedForNye on ${slug}`);
-    assert.equal(Boolean(ev.soldOutForNye), !closed, `soldOutForNye on ${slug}`);
+    assert.equal(Boolean(ev.closedForNye), false, `closedForNye on ${slug}`);
+    assert.equal(Boolean(ev.soldOutForNye), false, `soldOutForNye on ${slug}`);
     assert.equal(ev.priceFromEur, 0, `Expected priceFromEur=0 on ${slug}`);
-    assert.equal(openHub.some((e) => e.slug === slug), false, `SoldOut ${slug} leaked into capodanno-2027 hub`);
-    assert.equal(getVenueIdByEventSlug(slug), null, `SoldOut ${slug} must have no checkout venueId`);
+    assert.equal(openHub.some((e) => e.slug === slug), true, `Reopened ${slug} must appear in capodanno-2027 hub`);
+    assert.equal(getVenueIdByEventSlug(slug), null, `Reopened WhatsApp-only ${slug} must have no checkout venueId`);
   }
 
   // Verify 35-locale hygiene on all T-031, T-032 & Giro Totale overrides (zero !, zero em-dash, zero Stripe, zero +20%/fee inclusa)
@@ -238,8 +238,6 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-jazz-cafe-milano',
     'capodanno-hotel-barchetta-excelsior-como',
     'capodanno-albergo-terminus-como',
-    'capodanno-palace-hotel-como',
-    'capodanno-tram-storico-milano-atmosfera',
     'capodanno-armani-prive-milano',
     'capodanno-teatro-manzoni-milano',
     'capodanno-terrazza-gallia-excelsior-milano',
@@ -256,6 +254,14 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
       assert.equal(json.includes('!'), false, `Exclamation in ${slug} (${loc})`);
       assert.equal(json.includes('\u2014'), false, `Em-dash in ${slug} (${loc})`);
       assert.equal(forbiddenRe.test(json), false, `Forbidden token in ${slug} (${loc})`);
+    }
+    for (const reopenedSlug of ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera']) {
+      const ev = getCapodannoEventBySlug(reopenedSlug)!;
+      const content = getCapodannoLocalizedEventContent(ev, loc);
+      const json = JSON.stringify(content);
+      assert.equal(json.includes('!'), false, `Exclamation in ${reopenedSlug} (${loc})`);
+      assert.equal(json.includes('\u2014'), false, `Em-dash in ${reopenedSlug} (${loc})`);
+      assert.equal(forbiddenRe.test(json), false, `Forbidden token in ${reopenedSlug} (${loc})`);
     }
   }
 });

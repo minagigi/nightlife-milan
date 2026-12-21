@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Check, Mail, MessageCircle, Minus, Plus, ShoppingBag } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
+import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { localePrefix } from '@/lib/i18n/locales';
 import type { StructuredOfficialVenuePricingPack } from '@/lib/capodanno/officialVenuePricing35';
 import { useSinglePassCart } from './SinglePassCartContext';
@@ -15,6 +16,7 @@ type Props = {
   sellingFastBadge?: string;
   pack: StructuredOfficialVenuePricingPack;
   conciergeWhatsAppHref: string;
+  pageUrl?: string;
 };
 
 export default function CapodannoOfficialPricingTable({
@@ -24,6 +26,7 @@ export default function CapodannoOfficialPricingTable({
   sellingFastBadge,
   pack,
   conciergeWhatsAppHref,
+  pageUrl,
 }: Props) {
   const router = useRouter();
   const lp = localePrefix(locale);
@@ -50,6 +53,8 @@ export default function CapodannoOfficialPricingTable({
 
   const addToCartLabel = pack.ui.addToCartCta || 'Add to Cart';
   const buyNowLabel = pack.ui.buyNowCta || 'Buy Now';
+  const isWhatsAppOnly = Boolean(pack.whatsappOnly);
+  const whatsappOnlyLabel = pack.ui.whatsappOnlyCta || `WhatsApp ${SITE_CONTACT.whatsapp.number}`;
   const dietaryFormLabel = pack.ui.dietaryFormLabel || 'Menu';
   const dietaryStandardLabel = pack.ui.dietaryStandardOptionLabel || 'Standard Menu';
   const dietaryOptions = pack.ui.dietaryOptions ?? [];
@@ -80,12 +85,14 @@ export default function CapodannoOfficialPricingTable({
       <p className="mt-3 text-xs font-medium leading-relaxed text-[#4A453E] sm:text-[13px]">
         {sourceBasis}
       </p>
-      <p
-        className="mt-1.5 text-xs font-bold text-[#050505] sm:text-[13px]"
-        data-checkout-fee-note
-      >
-        {pack.ui.topCheckoutFeeNote || pack.ui.feeNoteShort}
-      </p>
+      {!isWhatsAppOnly ? (
+        <p
+          className="mt-1.5 text-xs font-bold text-[#050505] sm:text-[13px]"
+          data-checkout-fee-note
+        >
+          {pack.ui.topCheckoutFeeNote || pack.ui.feeNoteShort}
+        </p>
+      ) : null}
 
       {/* Official Venue Price Table with Direct Purchase Beside Each Individual Price */}
       <div
@@ -111,6 +118,7 @@ export default function CapodannoOfficialPricingTable({
               const showDietarySelect = Boolean(formula.requiresDietary && !formula.dietaryPreset);
               const selectedDietary =
                 formula.dietaryPreset || (dietaryChoices[formula.skuId] || undefined);
+              const rowWhatsAppOnly = isWhatsAppOnly || Boolean(formula.whatsappOnly);
 
               return (
                 <tr
@@ -184,112 +192,144 @@ export default function CapodannoOfficialPricingTable({
                         </p>
                       ) : null}
 
-                      <p className="mt-1.5 text-xs font-semibold text-[#5C4415]">
-                        {pack.ui.feeNoteShort}
-                      </p>
-
-                      {/* Quantity Stepper */}
-                      <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-[#050505]/12 pt-3">
-                        <span className="font-mono text-xs font-bold text-[#050505]">
-                          {qtyLabel}
-                        </span>
-                        <div className="inline-flex items-center border border-[#050505] bg-[#F6F1E7]">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              setRowQty(formula.skuId, formula.minQty, formula.maxQty, qty - 1)
+                      {rowWhatsAppOnly ? (
+                        <>
+                          <a
+                            href={
+                              pageUrl
+                                ? getConciergeBookingUrl(
+                                    locale,
+                                    `${venueName} · ${formula.title} (31/12/2026)`,
+                                    pageUrl,
+                                  )
+                                : conciergeWhatsAppHref
                             }
-                            disabled={qty <= formula.minQty}
-                            aria-label={`${qtyLabel} -1`}
-                            className="inline-flex h-9 w-9 items-center justify-center text-[#050505] transition hover:bg-[#EAE3D5] disabled:opacity-35"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-whatsapp-only-cta={formula.skuId}
+                            className="mt-3.5 inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 bg-[#25D366] px-3.5 py-2.5 text-center text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
                           >
-                            <Minus className="h-3.5 w-3.5" aria-hidden="true" />
-                          </button>
-                          <span
-                            data-sku-qty={formula.skuId}
-                            className="inline-flex min-w-[2.25rem] items-center justify-center font-mono text-xs font-extrabold text-[#050505]"
-                          >
-                            {qty}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={() =>
-                              setRowQty(formula.skuId, formula.minQty, formula.maxQty, qty + 1)
-                            }
-                            disabled={qty >= formula.maxQty}
-                            aria-label={`${qtyLabel} +1`}
-                            className="inline-flex h-9 w-9 items-center justify-center text-[#050505] transition hover:bg-[#EAE3D5] disabled:opacity-35"
-                          >
-                            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                          </button>
-                        </div>
-                      </div>
+                            <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                            <span>{whatsappOnlyLabel}</span>
+                          </a>
+                          <p className="mt-3 flex items-start gap-2 border-t border-[#050505]/12 pt-2.5 text-[11px] leading-relaxed text-[#24201B]">
+                            <Mail
+                              className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#050505]"
+                              aria-hidden="true"
+                            />
+                            <span>concierge@nightlifemilan.com · WhatsApp {SITE_CONTACT.whatsapp.number}</span>
+                          </p>
+                        </>
+                      ) : (
+                        <>
+                          <p className="mt-1.5 text-xs font-semibold text-[#5C4415]">
+                            {pack.ui.feeNoteShort}
+                          </p>
 
-                      {/* Optional Dietary Preference Selector */}
-                      {showDietarySelect && dietaryOptions.length > 0 ? (
-                        <div className="mt-3">
-                          <label
-                            htmlFor={`dietary-${formula.skuId}`}
-                            className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#4A453E]"
-                          >
-                            {dietaryFormLabel}
-                          </label>
-                          <select
-                            id={`dietary-${formula.skuId}`}
-                            value={dietaryChoices[formula.skuId] || ''}
-                            onChange={(e) => setRowDietary(formula.skuId, e.target.value)}
-                            className="mt-1 min-h-[38px] w-full border border-[#050505] bg-[#F6F1E7] px-2.5 py-1.5 text-xs font-semibold text-[#050505]"
-                          >
-                            <option value="">{dietaryStandardLabel}</option>
-                            {dietaryOptions.map((opt) => (
-                              <option key={opt.value} value={opt.value}>
-                                {opt.label}
-                              </option>
-                            ))}
-                          </select>
-                        </div>
-                      ) : null}
+                          {/* Quantity Stepper */}
+                          <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-[#050505]/12 pt-3">
+                            <span className="font-mono text-xs font-bold text-[#050505]">
+                              {qtyLabel}
+                            </span>
+                            <div className="inline-flex items-center border border-[#050505] bg-[#F6F1E7]">
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setRowQty(formula.skuId, formula.minQty, formula.maxQty, qty - 1)
+                                }
+                                disabled={qty <= formula.minQty}
+                                aria-label={`${qtyLabel} -1`}
+                                className="inline-flex h-9 w-9 items-center justify-center text-[#050505] transition hover:bg-[#EAE3D5] disabled:opacity-35"
+                              >
+                                <Minus className="h-3.5 w-3.5" aria-hidden="true" />
+                              </button>
+                              <span
+                                data-sku-qty={formula.skuId}
+                                className="inline-flex min-w-[2.25rem] items-center justify-center font-mono text-xs font-extrabold text-[#050505]"
+                              >
+                                {qty}
+                              </span>
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setRowQty(formula.skuId, formula.minQty, formula.maxQty, qty + 1)
+                                }
+                                disabled={qty >= formula.maxQty}
+                                aria-label={`${qtyLabel} +1`}
+                                className="inline-flex h-9 w-9 items-center justify-center text-[#050505] transition hover:bg-[#EAE3D5] disabled:opacity-35"
+                              >
+                                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                              </button>
+                            </div>
+                          </div>
 
-                      {/* Direct Action Buttons */}
-                      <div className="mt-3.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            addItem(
-                              formula.skuId,
-                              qty,
-                              selectedDietary,
-                              true,
-                              undefined,
-                              undefined,
-                              'venue',
-                            )
-                          }
-                          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 border border-[#050505] bg-[#FFFFFF] px-3 py-2.5 text-xs font-bold text-[#050505] transition hover:bg-[#050505] hover:text-[#F6F1E7]"
-                        >
-                          <ShoppingBag className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                          <span>{addToCartLabel}</span>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            buyNow([{ skuId: formula.skuId, quantity: qty, dietaryChoice: selectedDietary, channel: 'venue' }]);
-                            router.push(`${lp}/checkout`);
-                          }}
-                          className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-3.5 py-2.5 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
-                        >
-                          {buyNowLabel}
-                        </button>
-                      </div>
+                          {/* Optional Dietary Preference Selector */}
+                          {showDietarySelect && dietaryOptions.length > 0 ? (
+                            <div className="mt-3">
+                              <label
+                                htmlFor={`dietary-${formula.skuId}`}
+                                className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#4A453E]"
+                              >
+                                {dietaryFormLabel}
+                              </label>
+                              <select
+                                id={`dietary-${formula.skuId}`}
+                                value={dietaryChoices[formula.skuId] || ''}
+                                onChange={(e) => setRowDietary(formula.skuId, e.target.value)}
+                                className="mt-1 min-h-[38px] w-full border border-[#050505] bg-[#F6F1E7] px-2.5 py-1.5 text-xs font-semibold text-[#050505]"
+                              >
+                                <option value="">{dietaryStandardLabel}</option>
+                                {dietaryOptions.map((opt) => (
+                                  <option key={opt.value} value={opt.value}>
+                                    {opt.label}
+                                  </option>
+                                ))}
+                              </select>
+                            </div>
+                          ) : null}
 
-                      {/* Immediate Personal Concierge Email + WhatsApp Guarantee */}
-                      <p className="mt-3 flex items-start gap-2 border-t border-[#050505]/12 pt-2.5 text-[11px] leading-relaxed text-[#24201B]">
-                        <MessageCircle
-                          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#050505]"
-                          aria-hidden="true"
-                        />
-                        <span>{pack.ui.rowConcierge}</span>
-                      </p>
+                          {/* Direct Action Buttons */}
+                          <div className="mt-3.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                addItem(
+                                  formula.skuId,
+                                  qty,
+                                  selectedDietary,
+                                  true,
+                                  undefined,
+                                  undefined,
+                                  'venue',
+                                )
+                              }
+                              className="inline-flex min-h-[44px] items-center justify-center gap-1.5 border border-[#050505] bg-[#FFFFFF] px-3 py-2.5 text-xs font-bold text-[#050505] transition hover:bg-[#050505] hover:text-[#F6F1E7]"
+                            >
+                              <ShoppingBag className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                              <span>{addToCartLabel}</span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                buyNow([{ skuId: formula.skuId, quantity: qty, dietaryChoice: selectedDietary, channel: 'venue' }]);
+                                router.push(`${lp}/checkout`);
+                              }}
+                              className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-3.5 py-2.5 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
+                            >
+                              {buyNowLabel}
+                            </button>
+                          </div>
+
+                          {/* Immediate Personal Concierge Email + WhatsApp Guarantee */}
+                          <p className="mt-3 flex items-start gap-2 border-t border-[#050505]/12 pt-2.5 text-[11px] leading-relaxed text-[#24201B]">
+                            <MessageCircle
+                              className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#050505]"
+                              aria-hidden="true"
+                            />
+                            <span>{pack.ui.rowConcierge}</span>
+                          </p>
+                        </>
+                      )}
                     </div>
                   </td>
                 </tr>
