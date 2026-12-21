@@ -9,18 +9,27 @@ import { tr } from '@/lib/i18n/t';
 import EventImageGallery from '@/components/EventImageGallery';
 import { eventText } from '@/lib/eventPageLocale';
 
+export type GoldEventContentPart = 'all' | 'editorial' | 'offers' | 'faqs';
+
 interface GoldEventContentProps {
   locale: string;
   data?: RichContentPayload;
   localized?: LocalizedEventContent;
   gallery?: EventVisualGallery | null;
+  part?: GoldEventContentPart;
 }
 
 /**
  * Standard long-form event body. Existing EN/IT Blob payloads and locally
  * prepared locale payloads are normalized into the same visual structure.
  */
-export default function GoldEventContent({ locale, data, localized, gallery }: GoldEventContentProps) {
+export default function GoldEventContent({
+  locale,
+  data,
+  localized,
+  gallery,
+  part = 'all',
+}: GoldEventContentProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   if (!data && !localized) return null;
@@ -64,9 +73,20 @@ export default function GoldEventContent({ locale, data, localized, gallery }: G
     </section>
   ) : null;
 
+  const showEditorial = part === 'all' || part === 'editorial';
+  const showOffers = part === 'all' || part === 'offers';
+  const showFaqs = part === 'all' || part === 'faqs';
+
+  if (part === 'offers' && tickets.length === 0 && tables.length === 0 && guestlists.length === 0 && localized?.bookingIntro) {
+    return null;
+  }
+  if (part === 'faqs' && faqs.length === 0) {
+    return null;
+  }
+
   return (
-    <div className="mt-4" data-event-content="standard">
-      {!localized?.bookingIntro && <div className="not-prose flex flex-col sm:flex-row gap-3 mb-10">
+    <div className="mt-4" data-event-content={part === 'all' ? 'standard' : `standard-${part}`}>
+      {showOffers && !localized?.bookingIntro && <div className="not-prose flex flex-col sm:flex-row gap-3 mb-10">
         <a
           href={affiliateUrl}
           target="_blank"
@@ -89,9 +109,9 @@ export default function GoldEventContent({ locale, data, localized, gallery }: G
         </a>
       </div>}
 
-      {localized?.programmeBeforeSections ? programmeSection : null}
+      {showEditorial && localized?.programmeBeforeSections ? programmeSection : null}
 
-      {sections.map((section, index) => (
+      {showEditorial && sections.map((section, index) => (
         <section key={`${section.title}-${index}`} className="mb-8" data-event-section="description">
           <h2 className="text-2xl font-serif font-bold text-champagne mb-3">
             {section.icon ? <span aria-hidden="true">{section.icon} </span> : null}
@@ -101,12 +121,12 @@ export default function GoldEventContent({ locale, data, localized, gallery }: G
         </section>
       ))}
 
-      {!localized?.programmeBeforeSections ? programmeSection : null}
+      {showEditorial && !localized?.programmeBeforeSections ? programmeSection : null}
 
-      {gallery ? <EventImageGallery gallery={gallery} locale={locale} /> : null}
+      {part === 'all' && gallery ? <EventImageGallery gallery={gallery} locale={locale} /> : null}
 
-      {(tickets.length > 0 || tables.length > 0 || guestlists.length > 0) && (
-        <section className="mb-12 mt-12" data-event-section="offers">
+      {showOffers && (tickets.length > 0 || tables.length > 0 || guestlists.length > 0) && (
+        <section className="mb-12 mt-6" data-event-section="offers">
           <h2 className="text-2xl font-serif font-bold text-champagne mb-4">
             <span aria-hidden="true">🎟️ </span>
             {eventText(locale, 'Tickets & VIP Tables', 'Prezzi & Tavoli VIP', 'Ingressos e mesas VIP')}
@@ -124,8 +144,8 @@ export default function GoldEventContent({ locale, data, localized, gallery }: G
         </section>
       )}
 
-      {faqs.length > 0 && (
-        <section className="py-8" data-event-section="faqs">
+      {showFaqs && faqs.length > 0 && (
+        <section id="faq-evento" className="scroll-mt-28 py-8" data-event-section="faqs">
           <h2 className="text-2xl font-serif font-bold text-champagne mb-6">
             {eventText(locale, 'Frequently Asked Questions', 'Domande Frequenti', 'Perguntas frequentes')}
           </h2>

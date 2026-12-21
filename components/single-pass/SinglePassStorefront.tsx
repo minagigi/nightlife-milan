@@ -105,15 +105,38 @@ export default function SinglePassStorefront({
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    const params = new URLSearchParams(window.location.search);
-    const rawTab = (params.get('tab') || '').toLowerCase();
-    if (rawTab === 'alpine' || rawTab === 'alpi' || rawTab === 'montagna') {
-      setDestinationTab('alpine');
-    } else if (rawTab === 'winter' || rawTab === 'winter-dates' || rawTab === 'courmayeur') {
-      setDestinationTab('winter-dates');
-    } else if (rawTab === 'milan' || rawTab === 'milano') {
-      setDestinationTab('milan');
+    const applyHashTarget = () => {
+      const rawHash = window.location.hash || '';
+      if (rawHash.startsWith('#single-pass-')) {
+        const anchorId = decodeURIComponent(rawHash.slice(1));
+        setDestinationTab('all');
+        setSelectedVenue('all');
+        setSelectedCategory('all');
+        window.setTimeout(() => {
+          const el = document.getElementById(anchorId);
+          if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }, 60);
+        return true;
+      }
+      return false;
+    };
+
+    if (!applyHashTarget()) {
+      const params = new URLSearchParams(window.location.search);
+      const rawTab = (params.get('tab') || '').toLowerCase();
+      if (rawTab === 'alpine' || rawTab === 'alpi' || rawTab === 'montagna') {
+        setDestinationTab('alpine');
+      } else if (rawTab === 'winter' || rawTab === 'winter-dates' || rawTab === 'courmayeur') {
+        setDestinationTab('winter-dates');
+      } else if (rawTab === 'milan' || rawTab === 'milano') {
+        setDestinationTab('milan');
+      }
     }
+
+    window.addEventListener('hashchange', applyHashTarget);
+    return () => window.removeEventListener('hashchange', applyHashTarget);
   }, []);
 
   const copy = getSinglePassCopy(locale);

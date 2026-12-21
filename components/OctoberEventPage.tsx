@@ -4,6 +4,9 @@ import Image from 'next/image';
 import { MessageCircle, Ticket } from 'lucide-react';
 import EventCoverHero from '@/components/EventCoverHero';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import EventConciergeEndSection from '@/components/EventConciergeEndSection';
+import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import Terrazza21BookingNotice from '@/components/Terrazza21BookingNotice';
 import SuperGListinoSection from '@/components/SuperGListinoSection';
 import { getSuperGListinoCopy35, getSuperGListinoVenueId } from '@/lib/superGListini';
@@ -11,7 +14,10 @@ import EventVenueSection from '@/components/EventVenueSection';
 import CuratedSpecialEvents from '@/components/CuratedSpecialEvents';
 import EventMoneyPillarsStrip from '@/components/EventMoneyPillarsStrip';
 import ConfirmedEventTicketsBox from '@/components/single-pass/ConfirmedEventTicketsBox';
+import SinglePassEventReferralSection from '@/components/single-pass/SinglePassEventReferralSection';
+import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
 import { getConfirmedSkusForInventoryEvent } from '@/lib/single-pass/catalog';
+import { resolveSinglePassReferralForInventoryEvent } from '@/lib/single-pass/eventReferralAnchor';
 import { getOctoberVenue } from '@/lib/octoberVenue';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { jsonLdString } from '@/lib/seo';
@@ -111,6 +117,10 @@ export default async function OctoberEventPage({
   );
   const scriptFont = getScriptFont(locale);
   const confirmedSkus = beforeEnd ? getConfirmedSkusForInventoryEvent(event.id) : [];
+  const layoutCopy = getEventLayoutSectionsCopy35(locale);
+  const courmayeurSinglePassReferral = beforeEnd
+    ? resolveSinglePassReferralForInventoryEvent(event.id, locale)
+    : null;
 
   const voiceCall = isVoiceMountainVenue(event.venue.id) && beforeEnd;
   const voiceTopic = `${event.officialName} · ${date} · ${event.venue.name}`;
@@ -167,23 +177,30 @@ export default async function OctoberEventPage({
     </div>
   );
 
-  const tocItems = justmePage
-    ? justmePage.primaryH3
-    : [
-        { id: 'october-booking', heading: copy.headings.booking },
-        ...(superGListinoVenueId
-          ? [{ id: 'listino-super-g', heading: getSuperGListinoCopy35(locale).heading.replace('{venue}', event.venue.id === 'v-zangola-campiglio' ? 'Zangola Club · Super G Campiglio' : event.venue.name) }]
-          : []),
-        { id: 'october-overview', heading: copy.headings.overview },
-        ...copy.sections.slice(0, 2).map((sec, idx) => ({
-          id: `october-section-${idx}`,
-          heading: sec.heading,
-        })),
-        ...(seoPack.gallery.length > 0
-          ? [{ id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) }]
-          : []),
-        { id: 'october-faq', heading: copy.headings.faq },
-      ];
+  const tocItems = [
+    ...(seoPack.gallery.length > 0
+      ? [{ id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) }]
+      : []),
+    ...(justmePage
+      ? justmePage.primaryH3
+      : [
+          { id: 'october-overview', heading: copy.headings.overview },
+          ...copy.sections.slice(0, 2).map((sec, idx) => ({
+            id: `october-section-${idx}`,
+            heading: sec.heading,
+          })),
+        ]),
+    { id: 'recensioni-clienti', heading: layoutCopy.reviews.tocLabel },
+    { id: 'october-booking', heading: copy.headings.booking },
+    ...(superGListinoVenueId
+      ? [{ id: 'listino-super-g', heading: getSuperGListinoCopy35(locale).heading.replace('{venue}', event.venue.id === 'v-zangola-campiglio' ? 'Zangola Club · Super G Campiglio' : event.venue.name) }]
+      : []),
+    ...(courmayeurSinglePassReferral
+      ? [{ id: 'single-pass-dedicato', heading: layoutCopy.singlePass.tocLabel }]
+      : []),
+    { id: 'october-faq', heading: copy.headings.faq },
+    { id: 'servizio-concierge', heading: layoutCopy.concierge.tocLabel },
+  ];
 
   return (
     <>
@@ -286,10 +303,283 @@ export default async function OctoberEventPage({
             <BnplPaymentStrip locale={locale} placement="after-hero" />
           )}
 
-          {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Offerte, Biglietti & Prenotazione Immediata */}
+          {/* CAPITOLO 02 — NOTTE #050505: Immagini della Serata in Carosello 2s & Locandina Ufficiale */}
+          <div className="border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
+            <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
+              {justmeImages.length ? (
+                <section
+                  aria-label={copy.labels.venue}
+                  data-justme-body-images
+                  className="grid grid-cols-1 items-start gap-8 md:grid-cols-2"
+                >
+                  {justmeImages.map((image) => (
+                    <figure
+                      key={image.key}
+                      className="min-w-0"
+                    >
+                      <div
+                        className="w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]"
+                        style={{ aspectRatio: `${image.width} / ${image.height}` }}
+                      >
+                        <Image
+                          quality={92}
+                          src={image.src}
+                          alt={image.alt}
+                          width={image.width}
+                          height={image.height}
+                          sizes="(max-width: 767px) 100vw, 640px"
+                          className="block h-full w-full object-cover"
+                        />
+                      </div>
+                    </figure>
+                  ))}
+                </section>
+              ) : null}
+
+              {seoPack.gallery.length > 0 ? (
+                <section
+                  aria-labelledby="october-gallery"
+                  data-october-gallery
+                  data-seo-flow-gallery
+                  className="space-y-6"
+                >
+                  <div>
+                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                      {seoPack.eyebrow}
+                    </p>
+                    <h3
+                      id="october-gallery"
+                      className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl"
+                    >
+                      {seoPack.sectionHeading}
+                    </h3>
+                    <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA]">
+                      {seoPack.sectionSubtitle}
+                    </p>
+                    <p className="mt-2 text-xs text-[#EAE3D5]">
+                      {seoPack.targetPrefix}: {seoPack.targetLabel} · {seoPack.outfitPrefix}: {seoPack.outfitLabel}
+                    </p>
+                  </div>
+
+                  <EventImagesCarousel2s
+                    items={seoPack.gallery}
+                    locale={locale}
+                    venueName={event.venue.name}
+                  />
+                </section>
+              ) : null}
+
+              <figure
+                className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
+                data-october-poster-detail
+              >
+                <div
+                  className="w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5"
+                  style={{ aspectRatio: `${posterDims.width} / ${posterDims.height}` }}
+                >
+                  <Image
+                    quality={95}
+                    src={event.image.src}
+                    alt={seoPack.poster.alt}
+                    width={posterDims.width}
+                    height={posterDims.height}
+                    sizes="(max-width: 1080px) 100vw, 1080px"
+                    className="block h-full w-full object-cover"
+                  />
+                </div>
+                <figcaption className="space-y-3 text-sm leading-relaxed text-[#C2B9AA] lg:col-span-7">
+                  <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
+                    {seoPack.poster.badgeLabel} · {event.venue.name}
+                  </span>
+                  <p className="text-[#EAE3D5]">
+                    <strong>{seoPack.targetPrefix}:</strong> {seoPack.targetLabel}
+                  </p>
+                  <p className="text-[#C2B9AA]">
+                    <strong className="text-[#EAE3D5]">{seoPack.outfitPrefix}:</strong> {seoPack.outfitLabel}
+                  </p>
+                </figcaption>
+              </figure>
+              {event.secondaryImages && event.secondaryImages.length > 0
+                ? event.secondaryImages.map((secImg) => {
+                    const secDims = getPublicImageDimensions(secImg.src, {
+                      width: secImg.width,
+                      height: secImg.height,
+                    });
+                    return (
+                      <figure
+                        key={secImg.src}
+                        className="mt-8 grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
+                        data-october-secondary-poster
+                      >
+                        <div
+                          className="w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5"
+                          style={{ aspectRatio: `${secDims.width} / ${secDims.height}` }}
+                        >
+                          <Image
+                            quality={95}
+                            src={secImg.src}
+                            alt={secImg.alt || `${event.officialName} · ${event.venue.name}`}
+                            width={secDims.width}
+                            height={secDims.height}
+                            sizes="(max-width: 1080px) 100vw, 1080px"
+                            className="block h-full w-full object-cover"
+                          />
+                        </div>
+                        <figcaption className="space-y-3 text-sm leading-relaxed text-[#C2B9AA] lg:col-span-7">
+                          <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
+                            {seoPack.poster.badgeLabel} · {event.venue.name}
+                          </span>
+                          <p className="text-[#EAE3D5]">
+                            <strong>{event.officialName}:</strong> {secImg.alt || event.venue.name}
+                          </p>
+                        </figcaption>
+                      </figure>
+                    );
+                  })
+                : null}
+            </div>
+          </div>
+
+          {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Descrizione della Serata, Format & Dettagli */}
+          <section
+            aria-labelledby="october-overview"
+            className="border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]"
+          >
+            <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+              <div>
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  02 · FORMAT & GUIDA SERATA
+                </p>
+                <h2
+                  id="october-overview"
+                  className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-[#050505] sm:text-3xl"
+                >
+                  {copy.headings.overview}
+                </h2>
+                {justmePage ? (
+                  <h3
+                    id={justmePage.primaryH3[0].id}
+                    className="mt-4 font-display text-xl font-bold text-[#050505]"
+                  >
+                    {justmePage.primaryH3[0].heading}
+                  </h3>
+                ) : null}
+              </div>
+
+              <div className="grid gap-5 md:grid-cols-2">
+                {copy.sections.slice(0, 4).map((s, i) => (
+                  <section
+                    key={i}
+                    aria-labelledby={`october-section-${i}`}
+                    className="border border-[#050505]/20 bg-[#FFFFFF] p-5 text-[#050505]"
+                  >
+                    {justmePage ? (
+                      <h4
+                        id={`october-section-${i}`}
+                        className="font-display text-lg font-bold text-[#050505]"
+                      >
+                        {s.heading}
+                      </h4>
+                    ) : (
+                      <h3
+                        id={`october-section-${i}`}
+                        className="font-display text-lg font-bold text-[#050505]"
+                      >
+                        {s.heading}
+                      </h3>
+                    )}
+                    <p
+                      className="mt-2.5 text-sm leading-relaxed text-[#24201B] sm:text-base"
+                      data-justme-body-copy={justmePage ? `section${i}` : undefined}
+                    >
+                      {s.body}
+                    </p>
+                  </section>
+                ))}
+              </div>
+
+              {copy.sections.length > 4 && (
+                <div className="space-y-5">
+                  {justmePage ? (
+                    <h3
+                      id={justmePage.primaryH3[1].id}
+                      className="font-display text-xl font-bold text-[#050505]"
+                    >
+                      {justmePage.primaryH3[1].heading}
+                    </h3>
+                  ) : null}
+                  <div className="grid gap-5 md:grid-cols-2">
+                    {copy.sections.slice(4).map((s, i) => (
+                      <section
+                        key={i}
+                        aria-labelledby={`october-section-${i + 4}`}
+                        className="border border-[#050505]/20 bg-[#F6F1E7] p-5 text-[#050505]"
+                      >
+                        {justmePage ? (
+                          <h4
+                            id={`october-section-${i + 4}`}
+                            className="font-display text-lg font-bold text-[#050505]"
+                          >
+                            {s.heading}
+                          </h4>
+                        ) : (
+                          <h3
+                            id={`october-section-${i + 4}`}
+                            className="font-display text-lg font-bold text-[#050505]"
+                          >
+                            {s.heading}
+                          </h3>
+                        )}
+                        <p
+                          className="mt-2.5 text-sm leading-relaxed text-[#24201B] sm:text-base"
+                          data-justme-body-copy={justmePage ? `section${i + 4}` : undefined}
+                        >
+                          {s.body}
+                        </p>
+                      </section>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {justmePage ? (
+                <div className="space-y-6" data-justme-expansion>
+                  {justmePage.expansionSections.map((section, i) => (
+                    <section
+                      key={i}
+                      className="border border-[#050505]/20 bg-[#FFFFFF] p-5 text-[#050505] sm:p-6"
+                    >
+                      <h4 className="font-display text-xl font-bold text-[#050505]">
+                        {section.heading}
+                      </h4>
+                      {section.body.split(/\n\s*\n/u).map((body, j) => (
+                        <p
+                          key={j}
+                          className="mt-3 text-sm leading-relaxed text-[#24201B] sm:text-base"
+                          data-justme-body-copy={`expansion${i}-${j}`}
+                        >
+                          {body}
+                        </p>
+                      ))}
+                    </section>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </section>
+
+          {/* CAPITOLO 04 — RECENSIONI CLIENTI VERIFICATE (subito prima della sezione Pagamenti) */}
+          <VerifiedClientReviewsSection
+            locale={locale}
+            venueName={event.venue.name}
+            venueHint={`${event.venue.id} ${eventSlug}`}
+            variant="dark"
+          />
+
+          {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Sezione Pagamenti, Offerte, Biglietti & Prenotazione */}
           <section
             aria-labelledby="october-booking"
-            className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
+            className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
           >
             <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
               {isTerrazza21 ? null : (
@@ -459,291 +749,17 @@ export default async function OctoberEventPage({
             />
           ) : null}
 
-          {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Guida alla Serata, Format & Dettagli */}
-          <section
-            aria-labelledby="october-overview"
-            className="border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]"
-          >
-            <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
-              <div>
-                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                  02 · FORMAT & GUIDA SERATA
-                </p>
-                <h2
-                  id="october-overview"
-                  className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-[#050505] sm:text-3xl"
-                >
-                  {copy.headings.overview}
-                </h2>
-                {justmePage ? (
-                  <h3
-                    id={justmePage.primaryH3[0].id}
-                    className="mt-4 font-display text-xl font-bold text-[#050505]"
-                  >
-                    {justmePage.primaryH3[0].heading}
-                  </h3>
-                ) : null}
-              </div>
+          {/* ALLA FINE DELLA SEZIONE PAGAMENTI: Rimando tramite sezione separata all'evento in /single-pass */}
+          <SinglePassEventReferralSection
+            locale={locale}
+            venueName={`${event.venue.name} · ${copy.title}`}
+            referral={courmayeurSinglePassReferral}
+          />
 
-              <div className="grid gap-5 md:grid-cols-2">
-                {copy.sections.slice(0, 4).map((s, i) => (
-                  <section
-                    key={i}
-                    aria-labelledby={`october-section-${i}`}
-                    className="border border-[#050505]/20 bg-[#FFFFFF] p-5 text-[#050505]"
-                  >
-                    {justmePage ? (
-                      <h4
-                        id={`october-section-${i}`}
-                        className="font-display text-lg font-bold text-[#050505]"
-                      >
-                        {s.heading}
-                      </h4>
-                    ) : (
-                      <h3
-                        id={`october-section-${i}`}
-                        className="font-display text-lg font-bold text-[#050505]"
-                      >
-                        {s.heading}
-                      </h3>
-                    )}
-                    <p
-                      className="mt-2.5 text-sm leading-relaxed text-[#24201B] sm:text-base"
-                      data-justme-body-copy={justmePage ? `section${i}` : undefined}
-                    >
-                      {s.body}
-                    </p>
-                  </section>
-                ))}
-              </div>
-
-              {copy.sections.length > 4 && (
-                <div className="space-y-5">
-                  {justmePage ? (
-                    <h3
-                      id={justmePage.primaryH3[1].id}
-                      className="font-display text-xl font-bold text-[#050505]"
-                    >
-                      {justmePage.primaryH3[1].heading}
-                    </h3>
-                  ) : null}
-                  <div className="grid gap-5 md:grid-cols-2">
-                    {copy.sections.slice(4).map((s, i) => (
-                      <section
-                        key={i}
-                        aria-labelledby={`october-section-${i + 4}`}
-                        className="border border-[#050505]/20 bg-[#F6F1E7] p-5 text-[#050505]"
-                      >
-                        {justmePage ? (
-                          <h4
-                            id={`october-section-${i + 4}`}
-                            className="font-display text-lg font-bold text-[#050505]"
-                          >
-                            {s.heading}
-                          </h4>
-                        ) : (
-                          <h3
-                            id={`october-section-${i + 4}`}
-                            className="font-display text-lg font-bold text-[#050505]"
-                          >
-                            {s.heading}
-                          </h3>
-                        )}
-                        <p
-                          className="mt-2.5 text-sm leading-relaxed text-[#24201B] sm:text-base"
-                          data-justme-body-copy={justmePage ? `section${i + 4}` : undefined}
-                        >
-                          {s.body}
-                        </p>
-                      </section>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {justmePage ? (
-                <div className="space-y-6" data-justme-expansion>
-                  {justmePage.expansionSections.map((section, i) => (
-                    <section
-                      key={i}
-                      className="border border-[#050505]/20 bg-[#FFFFFF] p-5 text-[#050505] sm:p-6"
-                    >
-                      <h4 className="font-display text-xl font-bold text-[#050505]">
-                        {section.heading}
-                      </h4>
-                      {section.body.split(/\n\s*\n/u).map((body, j) => (
-                        <p
-                          key={j}
-                          className="mt-3 text-sm leading-relaxed text-[#24201B] sm:text-base"
-                          data-justme-body-copy={`expansion${i}-${j}`}
-                        >
-                          {body}
-                        </p>
-                      ))}
-                    </section>
-                  ))}
-                </div>
-              ) : null}
-            </div>
-          </section>
-
-          {/* CAPITOLO 04 — NOTTE #050505: Galleria Atmosfera a pieno placeholder (1 colonna mobile) & Locandina */}
-          <div className="bg-[#050505] py-10 text-[#F6F1E7]">
-            <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
-              {justmeImages.length ? (
-                <section
-                  aria-label={copy.labels.venue}
-                  data-justme-body-images
-                  className="grid grid-cols-1 items-start gap-8 md:grid-cols-2"
-                >
-                  {justmeImages.map((image) => (
-                    <figure
-                      key={image.key}
-                      className="min-w-0"
-                    >
-                      <div
-                        className="w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]"
-                        style={{ aspectRatio: `${image.width} / ${image.height}` }}
-                      >
-                        <Image
-                          quality={92}
-                          src={image.src}
-                          alt={image.alt}
-                          width={image.width}
-                          height={image.height}
-                          sizes="(max-width: 767px) 100vw, 640px"
-                          className="block h-full w-full object-cover"
-                        />
-                      </div>
-                    </figure>
-                  ))}
-                </section>
-              ) : null}
-
-              {seoPack.gallery.length > 0 ? (
-                <section
-                  aria-labelledby="october-gallery"
-                  data-october-gallery
-                  data-seo-flow-gallery
-                  className="space-y-6"
-                >
-                  <div>
-                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                      {seoPack.eyebrow}
-                    </p>
-                    <h3
-                      id="october-gallery"
-                      className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl"
-                    >
-                      {seoPack.sectionHeading}
-                    </h3>
-                    <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA]">
-                      {seoPack.sectionSubtitle}
-                    </p>
-                    <p className="mt-2 text-xs text-[#EAE3D5]">
-                      {seoPack.targetPrefix}: {seoPack.targetLabel} · {seoPack.outfitPrefix}: {seoPack.outfitLabel}
-                    </p>
-                  </div>
-
-                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                    {seoPack.gallery.map((img, idx) => (
-                      <figure
-                        key={img.src}
-                        data-seo-flow-item={idx + 1}
-                        className="min-w-0"
-                      >
-                        <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]">
-                          <img
-                            src={img.src}
-                            alt={img.alt}
-                            width={1080}
-                            height={1350}
-                            loading="lazy"
-                            decoding="async"
-                            className="block h-full w-full object-cover"
-                          />
-                        </div>
-                      </figure>
-                    ))}
-                  </div>
-                </section>
-              ) : null}
-
-              <figure
-                className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
-                data-october-poster-detail
-              >
-                <div
-                  className="w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5"
-                  style={{ aspectRatio: `${posterDims.width} / ${posterDims.height}` }}
-                >
-                  <Image
-                    quality={95}
-                    src={event.image.src}
-                    alt={seoPack.poster.alt}
-                    width={posterDims.width}
-                    height={posterDims.height}
-                    sizes="(max-width: 1080px) 100vw, 1080px"
-                    className="block h-full w-full object-cover"
-                  />
-                </div>
-                <figcaption className="space-y-3 text-sm leading-relaxed text-[#C2B9AA] lg:col-span-7">
-                  <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
-                    {seoPack.poster.badgeLabel} · {event.venue.name}
-                  </span>
-                  <p className="text-[#EAE3D5]">
-                    <strong>{seoPack.targetPrefix}:</strong> {seoPack.targetLabel}
-                  </p>
-                  <p className="text-[#C2B9AA]">
-                    <strong className="text-[#EAE3D5]">{seoPack.outfitPrefix}:</strong> {seoPack.outfitLabel}
-                  </p>
-                </figcaption>
-              </figure>
-              {event.secondaryImages && event.secondaryImages.length > 0
-                ? event.secondaryImages.map((secImg) => {
-                    const secDims = getPublicImageDimensions(secImg.src, {
-                      width: secImg.width,
-                      height: secImg.height,
-                    });
-                    return (
-                      <figure
-                        key={secImg.src}
-                        className="mt-8 grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
-                        data-october-secondary-poster
-                      >
-                        <div
-                          className="w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5"
-                          style={{ aspectRatio: `${secDims.width} / ${secDims.height}` }}
-                        >
-                          <Image
-                            quality={95}
-                            src={secImg.src}
-                            alt={secImg.alt || `${event.officialName} · ${event.venue.name}`}
-                            width={secDims.width}
-                            height={secDims.height}
-                            sizes="(max-width: 1080px) 100vw, 1080px"
-                            className="block h-full w-full object-cover"
-                          />
-                        </div>
-                        <figcaption className="space-y-3 text-sm leading-relaxed text-[#C2B9AA] lg:col-span-7">
-                          <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
-                            {seoPack.poster.badgeLabel} · {event.venue.name}
-                          </span>
-                          <p className="text-[#EAE3D5]">
-                            <strong>{event.officialName}:</strong> {secImg.alt || event.venue.name}
-                          </p>
-                        </figcaption>
-                      </figure>
-                    );
-                  })
-                : null}
-            </div>
-          </div>
-
-          {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Domande Frequenti */}
+          {/* CAPITOLO 06 — CARTA CALDA #F6F1E7: Domande Frequenti */}
           <section
             aria-labelledby="october-faq"
-            className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
+            className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
           >
             <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
               <div className="border border-[#050505] bg-[#FFFFFF] p-5 sm:p-8">
@@ -799,7 +815,16 @@ export default async function OctoberEventPage({
             </div>
           </section>
 
-          {/* CAPITOLO 06 — NOTTE #050505: Venue, Eventi Speciali & Pillars */}
+          {/* CAPITOLO 07 — SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+          <EventConciergeEndSection
+            locale={locale}
+            venueName={event.venue.name}
+            conciergeWhatsAppHref={inquiry}
+            mode={confirmedSkus.length > 0 && beforeEnd ? 'checkout-fee' : 'reservation'}
+            feeRatePercent={20}
+          />
+
+          {/* CAPITOLO 08 — NOTTE #050505: Venue, Eventi Speciali & Pillars */}
           <div className="bg-[#050505] pt-10 text-[#F6F1E7]">
             <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
               {venue ? (

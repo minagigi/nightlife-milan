@@ -18,12 +18,17 @@ import {
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import EventConciergeEndSection from '@/components/EventConciergeEndSection';
+import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getPaymentTerms35 } from '@/lib/capodanno/paymentTerms35';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
+import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getLocalizedEventSlug35, getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
@@ -169,6 +174,22 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
   };
 
   const mapEmbedUrl = `https://maps.google.com/maps?q=${THANKSGIVING_JUSTME_VENUE.latitude},${THANKSGIVING_JUSTME_VENUE.longitude}&hl=${encodeURIComponent(locale)}&z=16&output=embed`;
+  const layoutCopy = getEventLayoutSectionsCopy35(locale);
+  const masterSeo = getCapodannoMasterSeo35(locale);
+  const tocMap = new Map(c.tocItems.map((it) => [it.id, it.label]));
+  const orderedTocItems = [
+    { id: 'galleria-seo-flow', label: masterSeo.tocPhotos },
+    { id: 'buffet-culinary', label: tocMap.get('buffet-culinary') || c.buffetHeading },
+    { id: 'overview', label: tocMap.get('overview') || c.overviewHeading },
+    { id: 'dress-code-shuttle-logistics', label: tocMap.get('dress-code-shuttle-logistics') || c.dressShuttleHeading },
+    { id: 'recensioni-clienti', label: layoutCopy.reviews.tocLabel },
+    { id: 'official-xceed-booking', label: c.tiersHeading },
+    { id: 'tables-vip-pricing', label: tocMap.get('tables-vip-pricing') || c.tiersHeading },
+    { id: 'payment-terms', label: tocMap.get('payment-terms') || terms.tocLabel },
+    { id: 'faqs', label: tocMap.get('faqs') || c.faqHeading },
+    { id: 'servizio-concierge', label: layoutCopy.concierge.tocLabel },
+    { id: 'mappa-locale', label: c.mapHeading },
+  ];
 
   return (
     <article className="min-h-screen bg-[#050505] text-[#F6F1E7]">
@@ -312,7 +333,7 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
             <span>{c.tocTitle}</span>
           </div>
           <ol className="mt-3 flex gap-2 overflow-x-auto pb-1.5 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-2.5 md:overflow-visible md:pb-0">
-            {c.tocItems.map((item) => (
+            {orderedTocItems.map((item) => (
               <li key={item.id} className="shrink-0">
                 <a
                   href={`#${item.id}`}
@@ -328,88 +349,32 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
 
       <BnplPaymentStrip locale={locale} placement="after-hero" />
 
-      {/* Official Xceed #249216 & 24/7 WhatsApp Concierge Booking Strip — Alternativa 02 Carta Calda #F6F1E7 */}
-      <section
-        id="official-xceed-booking"
-        className="w-full scroll-mt-24 border-y border-[#050505] bg-[#F6F1E7] text-[#050505]"
-      >
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-5 border-x border-[#050505]/18 px-5 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-14">
-          <div className="space-y-1.5">
-            <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[#4A453E]">
-              {c.tiersHeading}
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-12 sm:px-14">
+        {/* 1. Immagini della Serata in Carosello 2s subito dopo Barra Pagamenti Flessibili */}
+        <section
+          id="galleria-seo-flow"
+          aria-label={seoImages.sectionHeading}
+          data-seo-flow-gallery="thanksgiving-justme-2026"
+          className="scroll-mt-24 space-y-6 border border-white/15 bg-white/[0.02] p-6 sm:p-8"
+        >
+          <div className="space-y-2">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-champagne">
+              {seoImages.eyebrow}
             </p>
-            <p className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">{c.priceBadge}</p>
-            <p className="font-sans text-xs text-[#3D3830] sm:text-sm">{c.tiersSubheading}</p>
-          </div>
-          <div className="flex shrink-0 flex-wrap gap-3 bg-[#050505] p-2">
-            <a
-              href={THANKSGIVING_JUSTME_AFFILIATE_URL}
-              target="_blank"
-              rel="sponsored noopener noreferrer"
-              className="inline-flex min-h-[46px] items-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#F6F1E7]"
-            >
-              {c.ctaXceedLabel}
-              <ExternalLink className="h-4 w-4" />
-            </a>
-            <a
-              href={whatsappGeneralUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[46px] items-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472]"
-            >
-              <MessageCircle className="h-4 w-4" />
-              {c.ctaWhatsappLabel}
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
-        {/* Section 1: Overview & Timeline */}
-        <section id="overview" className="scroll-mt-24 space-y-8">
-          <div className="max-w-4xl space-y-4">
-            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-              {c.overviewHeading}
+            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+              {seoImages.sectionHeading}
             </h2>
-            <div className="space-y-4 font-sans text-base leading-relaxed text-[#C2B9AA]">
-              {c.overviewParagraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
-            </div>
+            <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
           </div>
 
-          <div className="rounded-xl border border-white/15 bg-white/[0.025] p-6 sm:p-8">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
-              <Clock className="h-4 w-4" />
-              <span>{c.timelineSubheading}</span>
-            </div>
-            <h3 className="mt-2 font-serif text-2xl text-[#F6F1E7]">
-              {c.timelineHeading}
-            </h3>
-            <div className="mt-6 space-y-4">
-              {c.timelineSteps.map((step) => (
-                <div
-                  key={step.time}
-                  className="flex flex-col gap-2 rounded-lg border border-white/10 bg-black/40 p-4 sm:flex-row sm:items-start sm:gap-6"
-                >
-                  <span className="shrink-0 rounded-full border border-champagne/40 bg-champagne/10 px-3 py-1 font-mono text-xs font-bold text-champagne">
-                    {step.time}
-                  </span>
-                  <div className="space-y-1">
-                    <div className="font-sans text-base font-semibold text-[#F6F1E7]">
-                      {step.title}
-                    </div>
-                    <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">
-                      {step.detail}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <EventImagesCarousel2s
+            items={seoImages.gallery}
+            locale={locale}
+            venueName={THANKSGIVING_JUSTME_VENUE.name}
+          />
         </section>
 
-        {/* Section 2: American Royal Buffet, Old Turkey Show Cooking & Dual Couture Noir Cards */}
+        {/* 2. American Royal Buffet, Show Cooking & Dual Couture Noir Cards */}
         <section id="buffet-culinary" className="scroll-mt-24 space-y-8">
           <div className="space-y-2">
             <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
@@ -424,7 +389,6 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
             </p>
           </div>
 
-          {/* 2 Couture Noir Event Cards — 100% full 4:5 placeholder */}
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <figure className="overflow-hidden border border-champagne/30 bg-[#050505]">
               <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
@@ -494,253 +458,51 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
           </div>
         </section>
 
-        {/* Section 3: All 7 Official Offers & Tables */}
-        <section id="tables-vip-pricing" className="scroll-mt-24 space-y-6">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
-              <Wine className="h-4 w-4" />
-              <span>Xceed #249216 · Nightlife Milan Official Attribution</span>
-            </div>
+        {/* 3. Overview, Descrizione Serata & Timeline */}
+        <section id="overview" className="scroll-mt-24 space-y-8">
+          <div className="max-w-4xl space-y-4">
             <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-              {c.tiersHeading}
+              {c.overviewHeading}
             </h2>
-            <p className="font-sans text-base text-[#C2B9AA]">{c.tiersSubheading}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {c.tiers.map((tier) => (
-              <div
-                key={tier.id}
-                className="flex flex-col justify-between rounded-xl border border-white/15 bg-white/[0.03] p-6 space-y-5"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-full border border-champagne/35 bg-champagne/10 px-2.5 py-0.5 font-mono text-[11px] text-champagne">
-                      {tier.badge}
-                    </span>
-                    <span className="font-serif text-2xl font-bold text-[#F6F1E7]">
-                      {tier.price}
-                    </span>
-                  </div>
-                  <h3 className="font-serif text-xl text-[#F6F1E7]">{tier.title}</h3>
-                  <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">
-                    {tier.summary}
-                  </p>
-                  <ul className="space-y-1.5 border-t border-white/10 pt-3">
-                    {tier.bullets.map((b) => (
-                      <li key={b} className="flex items-start gap-2 font-sans text-xs text-white/85">
-                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-champagne" />
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {tier.ctaKind === 'whatsapp' ? (
-                  <a
-                    href={whatsappVipFrontUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-[#25D366]/45 bg-[#25D366]/15 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#25D366] transition-colors hover:bg-[#25D366] hover:text-[#050505]"
-                  >
-                    <MessageCircle className="h-3.5 w-3.5" />
-                    {tier.ctaLabel}
-                  </a>
-                ) : (
-                  <a
-                    href={THANKSGIVING_JUSTME_AFFILIATE_URL}
-                    target="_blank"
-                    rel="sponsored noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-[#EAE3D5] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
-                  >
-                    {tier.ctaLabel}
-                    <ExternalLink className="h-3.5 w-3.5" />
-                  </a>
-                )}
-              </div>
-            ))}
-          </div>
-
-          <p className="rounded-lg border border-white/10 bg-white/[0.02] p-4 font-sans text-sm text-[#C2B9AA]">
-            {c.vipConciergeNote}
-          </p>
-        </section>
-
-        {/* Google Flow 4 Real Venue SEO Gallery */}
-        <section
-          aria-label={seoImages.sectionHeading}
-          data-seo-flow-gallery="thanksgiving-justme-2026"
-          className="space-y-6 rounded-xl border border-white/15 bg-white/[0.02] p-6 sm:p-8"
-        >
-          <div className="space-y-2">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-champagne">
-              {seoImages.eyebrow}
-            </p>
-            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-              {seoImages.sectionHeading}
-            </h2>
-            <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            {seoImages.gallery.map((item) => (
-              <figure
-                key={item.src}
-                className="overflow-hidden border border-white/15 bg-[#050505]"
-              >
-                <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
-                  <img
-                    src={item.src}
-                    alt={item.alt}
-                    width={1080}
-                    height={1350}
-                    loading="lazy"
-                    decoding="async"
-                    className="block h-full w-full object-cover"
-                  />
-                </div>
-              </figure>
-            ))}
-          </div>
-        </section>
-
-        {/* Section 4: Dress Code 21+, Free Shuttle & Logistics */}
-        <section id="dress-code-shuttle-logistics" className="scroll-mt-24 space-y-8">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
-              <Music className="h-4 w-4" />
-              <span>House · Hip-Hop · Hits · EDM · Reggaeton · 21+</span>
-            </div>
-            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-              {c.dressShuttleHeading}
-            </h2>
-            <p className="font-sans text-base text-[#C2B9AA]">
-              {c.dressShuttleSubheading}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            <div className="rounded-xl border border-emerald-400/25 bg-emerald-500/5 p-6 space-y-3">
-              <h3 className="flex items-center gap-2 font-serif text-xl text-emerald-300">
-                <CheckCircle2 className="h-5 w-5" />
-                {c.dressCodeOkTitle}
-              </h3>
-              <ul className="space-y-2">
-                {c.dressCodeOkItems.map((item) => (
-                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="rounded-xl border border-rose-400/25 bg-rose-500/5 p-6 space-y-3">
-              <h3 className="flex items-center gap-2 font-serif text-xl text-rose-300">
-                <XCircle className="h-5 w-5" />
-                {c.dressCodeNoTitle}
-              </h3>
-              <ul className="space-y-2">
-                {c.dressCodeNoItems.map((item) => (
-                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Dedicated Partner Car Park with Free Shuttle CTA */}
-          <div className="flex flex-col justify-between gap-4 rounded-xl border border-champagne/40 bg-champagne/10 p-6 sm:flex-row sm:items-center">
-            <div className="space-y-1.5">
-              <div className="flex items-center gap-2 font-serif text-xl text-[#F6F1E7]">
-                <Car className="h-5 w-5 text-champagne" />
-                <span>{c.shuttleHighlightTitle}</span>
-              </div>
-              <p className="font-sans text-sm text-[#EAE3D5]/85">
-                {c.shuttleHighlightDesc}
-              </p>
-            </div>
-            <a
-              href={THANKSGIVING_JUSTME_SHUTTLE_MAP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center gap-2 rounded-sm bg-[#EAE3D5] px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
-            >
-              <MapPin className="h-4 w-4" />
-              {c.ctaShuttleLabel}
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
-          </div>
-
-          {/* Logistics & Map */}
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="space-y-4 lg:col-span-6">
-              <h3 className="font-serif text-2xl text-[#F6F1E7]">{c.logisticsHeading}</h3>
-              {c.logisticsParagraphs.map((p, i) => (
-                <p key={i} className="font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
-                  {p}
-                </p>
+            <div className="space-y-4 font-sans text-base leading-relaxed text-[#C2B9AA]">
+              {c.overviewParagraphs.map((para, idx) => (
+                <p key={idx}>{para}</p>
               ))}
-              <dl className="grid grid-cols-1 divide-y divide-white/10 border-t border-white/10 pt-2 md:grid-cols-2 md:gap-x-6 md:divide-y-0">
-                {c.logisticsFacts.map((lf) => (
-                  <div
-                    key={lf.label}
-                    className="py-3 md:border-b md:border-white/10"
-                  >
-                    <dt className="font-mono text-[11px] uppercase text-champagne">{lf.label}</dt>
-                    <dd className="mt-1 font-sans text-xs text-[#F6F1E7]">{lf.value}</dd>
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-white/15 bg-white/[0.025] p-6 sm:p-8">
+            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
+              <Clock className="h-4 w-4" />
+              <span>{c.timelineSubheading}</span>
+            </div>
+            <h3 className="mt-2 font-serif text-2xl text-[#F6F1E7]">
+              {c.timelineHeading}
+            </h3>
+            <div className="mt-6 space-y-4">
+              {c.timelineSteps.map((step) => (
+                <div
+                  key={step.time}
+                  className="flex flex-col gap-2 rounded-lg border border-white/10 bg-black/40 p-4 sm:flex-row sm:items-start sm:gap-6"
+                >
+                  <span className="shrink-0 rounded-full border border-champagne/40 bg-champagne/10 px-3 py-1 font-mono text-xs font-bold text-champagne">
+                    {step.time}
+                  </span>
+                  <div className="space-y-1">
+                    <div className="font-sans text-base font-semibold text-[#F6F1E7]">
+                      {step.title}
+                    </div>
+                    <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">
+                      {step.detail}
+                    </p>
                   </div>
-                ))}
-              </dl>
-            </div>
-
-            <div className="space-y-3 lg:col-span-6">
-              <h3 className="font-serif text-2xl text-[#F6F1E7]">{c.mapHeading}</h3>
-              <EventVenueMap
-                id="thanksgiving-justme-map"
-                mapUrl={mapEmbedUrl}
-                labels={c.mapLabels}
-              />
+                </div>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* Section 5: Payment Protocol (100% Prepayment) */}
-        <section
-          id="payment-terms"
-          className="scroll-mt-24 rounded-xl border border-white/15 bg-white/[0.03] p-6 sm:p-8 space-y-5"
-        >
-          <div className="space-y-1.5">
-            <p className="font-mono text-xs uppercase tracking-wider text-champagne">
-              {terms.eyebrow}
-            </p>
-            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-              {terms.heading}
-            </h2>
-            <p className="font-sans text-sm text-[#C2B9AA]">{terms.subtitle}</p>
-            <p className="inline-block rounded-full border border-champagne/35 bg-champagne/10 px-3 py-1 font-mono text-xs text-champagne">
-              {terms.methodsBadge}
-            </p>
-          </div>
-          <ol className="list-none pl-0 grid grid-cols-1 gap-3 md:grid-cols-2">
-            {terms.steps.map((step, idx) => (
-              <li
-                key={step}
-                className="flex items-start gap-3 rounded-lg border border-white/10 bg-black/40 p-4 font-sans text-sm text-[#F6F1E7]/90"
-              >
-                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center bg-[#EAE3D5] font-mono text-xs font-bold tabular-nums text-[#050505]">
-                  {idx + 1}
-                </span>
-                <span className="min-w-0 flex-1 leading-relaxed">
-                  {step.replace(/^\s*(?:\(\d+\)|[\d\u0660-\u0669\u06F0-\u06F9]+[.):、-])\s*/u, '')}
-                </span>
-              </li>
-            ))}
-          </ol>
-          <p className="font-sans text-xs text-[#C2B9AA]">{terms.note}</p>
-        </section>
-
-        {/* Internal Cross-Links: JustMe Dossier, Dec 31 NYE & Jan 13 Orthodox NYE */}
+        {/* Internal Cross-Links */}
         <section
           data-no-lightbox="true"
           data-event-crosslink-cards="thanksgiving-justme"
@@ -841,7 +603,227 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
           </HumanEventCarousel>
         </section>
 
-        {/* Section 6: 12 FAQs — Alternativa 02 Capitolo Carta Calda #F6F1E7 */}
+        {/* 4. Dress Code 21+ & Free Shuttle */}
+        <section id="dress-code-shuttle-logistics" className="scroll-mt-24 space-y-8">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
+              <Music className="h-4 w-4" />
+              <span>House · Hip-Hop · Hits · EDM · Reggaeton · 21+</span>
+            </div>
+            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
+              {c.dressShuttleHeading}
+            </h2>
+            <p className="font-sans text-base text-[#C2B9AA]">
+              {c.dressShuttleSubheading}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="rounded-xl border border-emerald-400/25 bg-emerald-500/5 p-6 space-y-3">
+              <h3 className="flex items-center gap-2 font-serif text-xl text-emerald-300">
+                <CheckCircle2 className="h-5 w-5" />
+                {c.dressCodeOkTitle}
+              </h3>
+              <ul className="space-y-2">
+                {c.dressCodeOkItems.map((item) => (
+                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-xl border border-rose-400/25 bg-rose-500/5 p-6 space-y-3">
+              <h3 className="flex items-center gap-2 font-serif text-xl text-rose-300">
+                <XCircle className="h-5 w-5" />
+                {c.dressCodeNoTitle}
+              </h3>
+              <ul className="space-y-2">
+                {c.dressCodeNoItems.map((item) => (
+                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="flex flex-col justify-between gap-4 rounded-xl border border-champagne/40 bg-champagne/10 p-6 sm:flex-row sm:items-center">
+            <div className="space-y-1.5">
+              <div className="flex items-center gap-2 font-serif text-xl text-[#F6F1E7]">
+                <Car className="h-5 w-5 text-champagne" />
+                <span>{c.shuttleHighlightTitle}</span>
+              </div>
+              <p className="font-sans text-sm text-[#EAE3D5]/85">
+                {c.shuttleHighlightDesc}
+              </p>
+            </div>
+            <a
+              href={THANKSGIVING_JUSTME_SHUTTLE_MAP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center gap-2 rounded-sm bg-[#EAE3D5] px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
+            >
+              <MapPin className="h-4 w-4" />
+              {c.ctaShuttleLabel}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </div>
+        </section>
+      </div>
+
+      {/* 5. Recensioni Clienti Verificate (subito prima della sezione Pagamenti) */}
+      <VerifiedClientReviewsSection
+        locale={locale}
+        venueName={THANKSGIVING_JUSTME_VENUE.name}
+        venueHint="justme"
+        variant="dark"
+      />
+
+      {/* 6. Sezione Pagamenti, Biglietti & Tavoli VIP */}
+      <section
+        id="official-xceed-booking"
+        className="w-full scroll-mt-24 border-b border-[#050505] bg-[#F6F1E7] text-[#050505]"
+      >
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-5 border-x border-[#050505]/18 px-5 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-14">
+          <div className="space-y-1.5">
+            <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[#4A453E]">
+              {c.tiersHeading}
+            </p>
+            <p className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">{c.priceBadge}</p>
+            <p className="font-sans text-xs text-[#3D3830] sm:text-sm">{c.tiersSubheading}</p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-3 bg-[#050505] p-2">
+            <a
+              href={THANKSGIVING_JUSTME_AFFILIATE_URL}
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              className="inline-flex min-h-[46px] items-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#F6F1E7]"
+            >
+              {c.ctaXceedLabel}
+              <ExternalLink className="h-4 w-4" />
+            </a>
+            <a
+              href={whatsappGeneralUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[46px] items-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472]"
+            >
+              <MessageCircle className="h-4 w-4" />
+              {c.ctaWhatsappLabel}
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
+        <section id="tables-vip-pricing" className="scroll-mt-24 space-y-6">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
+              <Wine className="h-4 w-4" />
+              <span>Xceed #249216 · Nightlife Milan Official Attribution</span>
+            </div>
+            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
+              {c.tiersHeading}
+            </h2>
+            <p className="font-sans text-base text-[#C2B9AA]">{c.tiersSubheading}</p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+            {c.tiers.map((tier) => (
+              <div
+                key={tier.id}
+                className="flex flex-col justify-between rounded-xl border border-white/15 bg-white/[0.03] p-6 space-y-5"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-full border border-champagne/35 bg-champagne/10 px-2.5 py-0.5 font-mono text-[11px] text-champagne">
+                      {tier.badge}
+                    </span>
+                    <span className="font-serif text-2xl font-bold text-[#F6F1E7]">
+                      {tier.price}
+                    </span>
+                  </div>
+                  <h3 className="font-serif text-xl text-[#F6F1E7]">{tier.title}</h3>
+                  <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">
+                    {tier.summary}
+                  </p>
+                  <ul className="space-y-1.5 border-t border-white/10 pt-3">
+                    {tier.bullets.map((b) => (
+                      <li key={b} className="flex items-start gap-2 font-sans text-xs text-white/85">
+                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-champagne" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {tier.ctaKind === 'whatsapp' ? (
+                  <a
+                    href={whatsappVipFrontUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-[#25D366]/45 bg-[#25D366]/15 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#25D366] transition-colors hover:bg-[#25D366] hover:text-[#050505]"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" />
+                    {tier.ctaLabel}
+                  </a>
+                ) : (
+                  <a
+                    href={THANKSGIVING_JUSTME_AFFILIATE_URL}
+                    target="_blank"
+                    rel="sponsored noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-[#EAE3D5] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
+                  >
+                    {tier.ctaLabel}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <p className="rounded-lg border border-white/10 bg-white/[0.02] p-4 font-sans text-sm text-[#C2B9AA]">
+            {c.vipConciergeNote}
+          </p>
+        </section>
+
+        {/* 7. Payment Protocol (100% Prepayment) */}
+        <section
+          id="payment-terms"
+          className="scroll-mt-24 rounded-xl border border-white/15 bg-white/[0.03] p-6 sm:p-8 space-y-5"
+        >
+          <div className="space-y-1.5">
+            <p className="font-mono text-xs uppercase tracking-wider text-champagne">
+              {terms.eyebrow}
+            </p>
+            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+              {terms.heading}
+            </h2>
+            <p className="font-sans text-sm text-[#C2B9AA]">{terms.subtitle}</p>
+            <p className="inline-block rounded-full border border-champagne/35 bg-champagne/10 px-3 py-1 font-mono text-xs text-champagne">
+              {terms.methodsBadge}
+            </p>
+          </div>
+          <ol className="list-none pl-0 grid grid-cols-1 gap-3 md:grid-cols-2">
+            {terms.steps.map((step, idx) => (
+              <li
+                key={step}
+                className="flex items-start gap-3 rounded-lg border border-white/10 bg-black/40 p-4 font-sans text-sm text-[#F6F1E7]/90"
+              >
+                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center bg-[#EAE3D5] font-mono text-xs font-bold tabular-nums text-[#050505]">
+                  {idx + 1}
+                </span>
+                <span className="min-w-0 flex-1 leading-relaxed">
+                  {step.replace(/^\s*(?:\(\d+\)|[\d\u0660-\u0669\u06F0-\u06F9]+[.):、-])\s*/u, '')}
+                </span>
+              </li>
+            ))}
+          </ol>
+          <p className="font-sans text-xs text-[#C2B9AA]">{terms.note}</p>
+        </section>
+
+        {/* 8. 12 FAQs */}
         <section id="faqs" className="scroll-mt-24 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
           <h2 className="font-serif text-2xl font-bold text-[#050505] sm:text-4xl">
             {c.faqHeading}
@@ -858,6 +840,48 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
             ))}
           </div>
         </section>
+      </div>
+
+      {/* 9. Sezione Concierge & Trasparenza alla fine, dopo le Domande Frequenti */}
+      <EventConciergeEndSection
+        locale={locale}
+        venueName={THANKSGIVING_JUSTME_VENUE.name}
+        conciergeWhatsAppHref={whatsappGeneralUrl}
+        mode="reservation"
+      />
+
+      {/* 10. Logistica & Mappa */}
+      <div id="mappa-locale" className="mx-auto max-w-[1440px] scroll-mt-24 border-x border-white/10 px-5 py-12 sm:px-14">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div className="space-y-4 lg:col-span-6">
+            <h2 className="font-serif text-2xl text-[#F6F1E7]">{c.logisticsHeading}</h2>
+            {c.logisticsParagraphs.map((p, i) => (
+              <p key={i} className="font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                {p}
+              </p>
+            ))}
+            <dl className="grid grid-cols-1 divide-y divide-white/10 border-t border-white/10 pt-2 md:grid-cols-2 md:gap-x-6 md:divide-y-0">
+              {c.logisticsFacts.map((lf) => (
+                <div
+                  key={lf.label}
+                  className="py-3 md:border-b md:border-white/10"
+                >
+                  <dt className="font-mono text-[11px] uppercase text-champagne">{lf.label}</dt>
+                  <dd className="mt-1 font-sans text-xs text-[#F6F1E7]">{lf.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div className="space-y-3 lg:col-span-6">
+            <h2 className="font-serif text-2xl text-[#F6F1E7]">{c.mapHeading}</h2>
+            <EventVenueMap
+              id="thanksgiving-justme-map"
+              mapUrl={mapEmbedUrl}
+              labels={c.mapLabels}
+            />
+          </div>
+        </div>
       </div>
 
       {/* Sitewide 21-Point SEO Authority Hub */}

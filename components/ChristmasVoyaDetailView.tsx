@@ -2,9 +2,16 @@ import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import EventConciergeEndSection from '@/components/EventConciergeEndSection';
+import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import EventVenueMap from '@/components/EventVenueMap';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
+import SinglePassEventReferralSection from '@/components/single-pass/SinglePassEventReferralSection';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
+import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
+import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
+import { resolveSinglePassReferralForSpecialVenue } from '@/lib/single-pass/eventReferralAnchor';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { SITE_CONTACT } from '@/config/contact';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -37,6 +44,9 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
   const scarcity = getScarcityAndChatCopy(locale);
   const venueMapCopy = getEventVenueCopy(loc);
   const singlePassCopy = getSinglePassCopy(locale);
+  const layoutCopy = getEventLayoutSectionsCopy35(locale);
+  const masterSeo = getCapodannoMasterSeo35(locale);
+  const voyaSinglePassReferral = resolveSinglePassReferralForSpecialVenue('voya-christmas', locale);
 
   const canonicalPath = christmasVoyaPath(locale);
   const fullCanonicalUrl = `${SITE_URL}${canonicalPath}`;
@@ -225,8 +235,8 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
               <nav aria-label={c.tocTitle} className="mt-6 border-t border-[#F6F1E7]/15 pt-4">
                 <ul className="flex gap-2 overflow-x-auto pb-1.5 text-xs font-bold md:flex-wrap md:overflow-visible md:pb-0">
                   <li className="shrink-0">
-                    <a href="#prezzi-natale" className="inline-flex min-h-[36px] items-center bg-[#F6F1E7] px-3 py-1.5 text-[#050505]">
-                      {c.tocPrice}
+                    <a href="#galleria-seo-flow" className="inline-flex min-h-[36px] items-center bg-[#F6F1E7] px-3 py-1.5 text-[#050505]">
+                      {masterSeo.tocPhotos}
                     </a>
                   </li>
                   <li className="shrink-0">
@@ -240,10 +250,27 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
                     </a>
                   </li>
                   <li className="shrink-0">
+                    <a href="#recensioni-clienti" className="inline-flex min-h-[36px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
+                      {layoutCopy.reviews.tocLabel}
+                    </a>
+                  </li>
+                  <li className="shrink-0">
+                    <a href="#prezzi-natale" className="inline-flex min-h-[36px] items-center bg-[#25D366] px-3 py-1.5 text-[#050505]">
+                      {c.tocPrice}
+                    </a>
+                  </li>
+                  <li className="shrink-0">
                     <a href="#prenota-concierge" className="inline-flex min-h-[36px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
                       {c.tocBooking}
                     </a>
                   </li>
+                  {voyaSinglePassReferral && (
+                    <li className="shrink-0">
+                      <a href="#single-pass-dedicato" className="inline-flex min-h-[36px] items-center border border-[#25D366]/60 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
+                        {layoutCopy.singlePass.tocLabel}
+                      </a>
+                    </li>
+                  )}
                   <li className="shrink-0">
                     <a href="#termini-pagamento" className="inline-flex min-h-[36px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
                       {c.tocPayment}
@@ -252,6 +279,11 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
                   <li className="shrink-0">
                     <a href="#faq-evento" className="inline-flex min-h-[36px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
                       {c.tocFaq}
+                    </a>
+                  </li>
+                  <li className="shrink-0">
+                    <a href="#servizio-concierge" className="inline-flex min-h-[36px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]">
+                      {layoutCopy.concierge.tocLabel}
                     </a>
                   </li>
                   <li className="shrink-0">
@@ -267,76 +299,61 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
 
         <BnplPaymentStrip locale={locale} placement="after-hero" />
 
-        {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Tariffa Ufficiale, E-Commerce & Prenotazione */}
-        <div className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
-          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
-            <div id="prezzi-natale" className="bg-[#F6F1E7] text-[#050505]">
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#050505] pb-4">
-                <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-                  {c.priceHeading}
+        {/* CAPITOLO 02 — NOTTE #050505: Immagini della Serata in Carosello 2s & Locandina */}
+        <div className="border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
+          <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
+            <section id="galleria-seo-flow" data-seo-flow-gallery className="space-y-6">
+              <div>
+                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#EAE3D5]">
+                  {seoPack.eyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
+                  {seoPack.sectionHeading}
                 </h2>
-                <span
-                  className="bg-[#050505] px-3 py-1 font-mono text-xs font-extrabold uppercase tracking-wider text-[#F6F1E7]"
-                  data-selling-fast-badge
-                >
-                  {scarcity.sellingFastBadge}
+                <p className="mt-1.5 text-sm leading-relaxed text-[#C2B9AA]">
+                  {seoPack.sectionSubtitle}
+                </p>
+              </div>
+              <EventImagesCarousel2s
+                items={seoPack.gallery}
+                locale={locale}
+                venueName={VOYA_VENUE_NAME}
+              />
+            </section>
+
+            <figure
+              data-capodanno-poster-detail
+              className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
+            >
+              <div className="aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
+                <Image
+                  quality={95}
+                  src={c.posterSrc}
+                  alt={seoPack.poster.alt}
+                  width={1080}
+                  height={1350}
+                  sizes="(max-width: 1080px) 100vw, 1080px"
+                  className="block h-full w-full object-cover"
+                />
+              </div>
+              <figcaption className="space-y-3 lg:col-span-7">
+                <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
+                  {seoPack.poster.badgeLabel}
                 </span>
-              </div>
-              <div className="mt-4 border-b border-[#050505]/20 pb-5">
-                <div className="flex flex-wrap items-start justify-between gap-3">
-                  <h3 className="font-display text-xl font-bold text-[#050505]">
-                    {c.priceCardTitle}
-                  </h3>
-                  <span className="shrink-0 bg-[#050505] px-4 py-1.5 font-display text-xl font-bold text-[#F6F1E7]">
-                    {c.priceCardAmount}
-                  </span>
-                </div>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#24201B]">
-                  {c.priceCardDetails}
+                <p className="text-xs text-[#EAE3D5] sm:text-sm">
+                  <strong className="text-[#F6F1E7]">{seoPack.targetPrefix}:</strong> {seoPack.targetLabel} ·{' '}
+                  <strong className="text-[#F6F1E7]">{seoPack.outfitPrefix}:</strong> {seoPack.outfitLabel}
                 </p>
-                <p className="mt-2 text-xs font-bold text-[#050505]" data-checkout-fee-note>
-                  {singlePassCopy.feeCalculatedAtCheckoutNote}
+                <p className="text-xs leading-relaxed text-[#C2B9AA] sm:text-sm">
+                  <strong className="text-[#F6F1E7]">{c.title}</strong> · {VOYA_ADDRESS}
                 </p>
-              </div>
-            </div>
-
-            <SinglePassVenueModule locale={locale} venueId="voya-christmas" />
-
-            <div id="prenota-concierge" className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8">
-              <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
-                {c.bookingHeading}
-              </h2>
-              <p className="mt-2 text-sm text-[#C2B9AA]">{c.bookingSubtitle}</p>
-              <div className="mt-5 flex flex-wrap gap-3">
-                <a
-                  href={waHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-event-cta-kind="table"
-                  aria-label={`WhatsApp ${SITE_CONTACT.whatsapp.number}`}
-                  className="inline-flex min-h-[46px] items-center bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
-                >
-                  WhatsApp {SITE_CONTACT.whatsapp.number}
-                </a>
-                <a
-                  href="mailto:concierge@nightlifemilan.com"
-                  className="inline-flex min-h-[46px] items-center border border-[#F6F1E7]/25 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:border-[#F6F1E7]"
-                >
-                  concierge@nightlifemilan.com
-                </a>
-                <Link
-                  href={voyaNyeHref}
-                  className="inline-flex min-h-[46px] items-center bg-[#EAE3D5] px-5 py-3 text-sm font-bold text-[#050505] hover:bg-[#F6F1E7]"
-                >
-                  {c.nyeCrossCta.replace(/\s*→+$/, '')} →
-                </Link>
-              </div>
-            </div>
+              </figcaption>
+            </figure>
           </div>
         </div>
 
-        {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Menu di Natale a pieno placeholder & Programma */}
-        <div className="border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
+        {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Menu di Natale, Descrizione Serata, Card Locale & Programma */}
+        <div className="border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
             <section id="menu-natale" data-official-menus className="text-[#050505]">
               <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-[#050505] pb-4">
@@ -491,77 +508,91 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
           </div>
         </div>
 
-        {/* CAPITOLO 04 — NOTTE #050505: Galleria 4:5 a pieno placeholder & Locandina */}
-        <div className="bg-[#050505] py-10 text-[#F6F1E7]">
-          <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
-            <section id="galleria-seo-flow" data-seo-flow-gallery className="space-y-6">
-              <div>
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#EAE3D5]">
-                  {seoPack.eyebrow}
-                </p>
-                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
-                  {seoPack.sectionHeading}
-                </h2>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#C2B9AA]">
-                  {seoPack.sectionSubtitle}
-                </p>
-              </div>
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                {seoPack.gallery.map((img, idx) => (
-                  <figure
-                    key={img.src}
-                    data-seo-flow-item={idx + 1}
-                    className="min-w-0"
-                  >
-                    <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]">
-                      <img
-                        src={img.src}
-                        alt={img.alt}
-                        width={1080}
-                        height={1350}
-                        loading="lazy"
-                        decoding="async"
-                        className="block h-full w-full object-cover"
-                      />
-                    </div>
-                  </figure>
-                ))}
-              </div>
-            </section>
+        {/* CAPITOLO 04 — RECENSIONI CLIENTI VERIFICATE (subito prima della sezione Pagamenti) */}
+        <VerifiedClientReviewsSection
+          locale={locale}
+          venueName={VOYA_VENUE_NAME}
+          venueHint="voya"
+          variant="dark"
+        />
 
-            <figure
-              data-capodanno-poster-detail
-              className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
-            >
-              <div className="aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
-                <Image
-                  quality={95}
-                  src={c.posterSrc}
-                  alt={seoPack.poster.alt}
-                  width={1080}
-                  height={1350}
-                  sizes="(max-width: 1080px) 100vw, 1080px"
-                  className="block h-full w-full object-cover"
-                />
-              </div>
-              <figcaption className="space-y-3 lg:col-span-7">
-                <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
-                  {seoPack.poster.badgeLabel}
+        {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Sezione Pagamenti, E-Commerce & Prenotazione */}
+        <div className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
+          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+            <div id="prezzi-natale" className="bg-[#F6F1E7] text-[#050505]">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#050505] pb-4">
+                <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                  {c.priceHeading}
+                </h2>
+                <span
+                  className="bg-[#050505] px-3 py-1 font-mono text-xs font-extrabold uppercase tracking-wider text-[#F6F1E7]"
+                  data-selling-fast-badge
+                >
+                  {scarcity.sellingFastBadge}
                 </span>
-                <p className="text-xs text-[#EAE3D5] sm:text-sm">
-                  <strong className="text-[#F6F1E7]">{seoPack.targetPrefix}:</strong> {seoPack.targetLabel} ·{' '}
-                  <strong className="text-[#F6F1E7]">{seoPack.outfitPrefix}:</strong> {seoPack.outfitLabel}
+              </div>
+              <div className="mt-4 border-b border-[#050505]/20 pb-5">
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <h3 className="font-display text-xl font-bold text-[#050505]">
+                    {c.priceCardTitle}
+                  </h3>
+                  <span className="shrink-0 bg-[#050505] px-4 py-1.5 font-display text-xl font-bold text-[#F6F1E7]">
+                    {c.priceCardAmount}
+                  </span>
+                </div>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#24201B]">
+                  {c.priceCardDetails}
                 </p>
-                <p className="text-xs leading-relaxed text-[#C2B9AA] sm:text-sm">
-                  <strong className="text-[#F6F1E7]">{c.title}</strong> · {VOYA_ADDRESS}
+                <p className="mt-2 text-xs font-bold text-[#050505]" data-checkout-fee-note>
+                  {singlePassCopy.feeCalculatedAtCheckoutNote}
                 </p>
-              </figcaption>
-            </figure>
+              </div>
+            </div>
+
+            <SinglePassVenueModule locale={locale} venueId="voya-christmas" />
+
+            <div id="prenota-concierge" className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8">
+              <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+                {c.bookingHeading}
+              </h2>
+              <p className="mt-2 text-sm text-[#C2B9AA]">{c.bookingSubtitle}</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-event-cta-kind="table"
+                  aria-label={`WhatsApp ${SITE_CONTACT.whatsapp.number}`}
+                  className="inline-flex min-h-[46px] items-center bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                >
+                  WhatsApp {SITE_CONTACT.whatsapp.number}
+                </a>
+                <a
+                  href="mailto:concierge@nightlifemilan.com"
+                  className="inline-flex min-h-[46px] items-center border border-[#F6F1E7]/25 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:border-[#F6F1E7]"
+                >
+                  concierge@nightlifemilan.com
+                </a>
+                <Link
+                  href={voyaNyeHref}
+                  className="inline-flex min-h-[46px] items-center bg-[#EAE3D5] px-5 py-3 text-sm font-bold text-[#050505] hover:bg-[#F6F1E7]"
+                >
+                  {c.nyeCrossCta.replace(/\s*→+$/, '')} →
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Protocollo Pagamenti & FAQ senza cassettoni */}
-        <div className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
+        {/* ALLA FINE DELLA SEZIONE PAGAMENTI: Rimando tramite sezione separata a voya-christmas in /single-pass */}
+        <SinglePassEventReferralSection
+          locale={locale}
+          venueName={c.title}
+          referral={voyaSinglePassReferral}
+        />
+
+        {/* CAPITOLO 06 — CARTA CALDA #F6F1E7: Protocollo Pagamenti & FAQ senza cassettoni */}
+        <div className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
             <section
               id="termini-pagamento"
@@ -623,7 +654,16 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
           </div>
         </div>
 
-        {/* CAPITOLO 06 — NOTTE #050505: Mappa Venue */}
+        {/* CAPITOLO 07 — SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+        <EventConciergeEndSection
+          locale={locale}
+          venueName={VOYA_VENUE_NAME}
+          conciergeWhatsAppHref={waHref}
+          mode="checkout-fee"
+          feeRatePercent={20}
+        />
+
+        {/* CAPITOLO 08 — NOTTE #050505: Mappa Venue */}
         <div id="mappa-locale" className="mx-auto max-w-5xl px-4 pt-10 sm:px-6 lg:px-8">
           <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">{c.mapHeading}</h2>
           <p className="mt-1 text-sm text-[#C2B9AA]">

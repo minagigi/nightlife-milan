@@ -15,6 +15,9 @@ import {
 } from 'lucide-react';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import EventConciergeEndSection from '@/components/EventConciergeEndSection';
+import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import BergamoBresciaListinoSection from '@/components/BergamoBresciaListinoSection';
 import EventVenueMap from '@/components/EventVenueMap';
 import Link from '@/components/LocalizedLink';
@@ -23,6 +26,7 @@ import {
   computeActiveNightWindowISO,
   getBergamoBresciaNightLocalized,
 } from '@/lib/bergamo-brescia/activeNights35';
+import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
@@ -141,13 +145,16 @@ export default function BergamoBresciaEventDetailView({
     },
   ];
 
+  const layoutCopy = getEventLayoutSectionsCopy35(locale);
   const tocItems = [
+    ...(seoImages.gallery.length > 0 ? [{ id: 'galleria-seo', label: ui.tocGallery }] : []),
     { id: 'panoramica', label: ui.tocOverview },
     { id: 'programma-orari', label: ui.tocSchedule },
+    { id: 'recensioni-clienti', label: layoutCopy.reviews.tocLabel },
     { id: 'formule-tavoli', label: ui.tocTiers },
-    { id: 'galleria-seo', label: ui.tocGallery },
-    { id: 'mappa-logistica', label: ui.tocMap },
     { id: 'faq-evento', label: ui.tocFaq },
+    { id: 'servizio-concierge', label: layoutCopy.concierge.tocLabel },
+    { id: 'mappa-logistica', label: ui.tocMap },
   ];
 
   return (
@@ -305,43 +312,34 @@ export default function BergamoBresciaEventDetailView({
 
       <BnplPaymentStrip locale={locale} placement="after-hero" />
 
-      {/* Warm Paper Chapter Strip — Booking & Cross-Link */}
-      <section className="w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-5 border-x border-[#050505]/18 px-5 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-14">
-          <div className="space-y-1.5">
-            <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[#4A453E]">
-              {seed.venueName} · {fullAddr}
-            </p>
-            <p className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">
-              {ui.tiersHeading}: {ui.uponRequest}
-            </p>
-            <p className="font-sans text-xs text-[#24201B] sm:text-sm">
-              WhatsApp Concierge +39 351 912 7047 · {highway}
-            </p>
-          </div>
-          <div className="flex shrink-0 flex-wrap gap-3 bg-[#050505] p-2">
-            <a
-              href={detail.waMainUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[46px] items-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472]"
-            >
-              <MessageCircle className="h-4 w-4" />
-              {ui.bookWaCta}
-            </a>
-            <Link
-              href={detail.hubPath}
-              className="inline-flex min-h-[46px] items-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
-            >
-              {ui.openHubCta}
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-12 sm:px-14">
+        {/* 1. Immagini della Serata in Carosello 2s subito dopo Barra Pagamenti Flessibili */}
+        {seoImages.gallery.length > 0 ? (
+          <section
+            id="galleria-seo"
+            aria-label={seoImages.sectionHeading}
+            data-seo-flow-gallery={`bg-bs-${seed.id}`}
+            className="scroll-mt-24 space-y-6 border border-white/15 bg-[#141311] p-6 sm:p-8"
+          >
+            <div className="space-y-2">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
+                {seoImages.eyebrow}
+              </p>
+              <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+                {seoImages.sectionHeading}
+              </h2>
+              <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
+            </div>
 
-      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
-        {/* 1. Overview + 2. Timeline */}
+            <EventImagesCarousel2s
+              items={seoImages.gallery}
+              locale={locale}
+              venueName={seed.venueName}
+            />
+          </section>
+        ) : null}
+
+        {/* 2. Overview, Descrizione della Serata, Timeline & Card Correlate */}
         <section id="panoramica" className="scroll-mt-24 space-y-8">
           <div className="max-w-4xl space-y-4">
             <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#EAE3D5]">
@@ -390,7 +388,135 @@ export default function BergamoBresciaEventDetailView({
           </div>
         </section>
 
-        {/* 3. Entry, Dinner & VIP Privé Tiers */}
+        <nav
+          data-no-lightbox="true"
+          data-event-crosslink-cards="bergamo-brescia"
+        >
+          <HumanEventCarousel locale={rawLocale}>
+          <div className="flex flex-col justify-between gap-4 border border-white/15 bg-[#141311] p-5">
+            <div className="space-y-4">
+              <Link
+                href={detail.clubPath}
+                className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
+              >
+                <Image
+                  src={getVenueCardPhoto4x5(
+                    seed.clubKey === 'setai'
+                      ? 'setai-club-bergamo'
+                      : seed.clubKey === 'capogiro'
+                        ? 'capogiro-curno-bergamo'
+                        : seed.clubKey === 'tiky'
+                          ? 'tiky-klub-seriate-bergamo'
+                          : seed.clubKey === 'zeroclub'
+                            ? 'zero-club-bergamo'
+                            : seed.clubKey === 'qiclubbing'
+                              ? 'qi-clubbing-erbusco-brescia'
+                              : 'number-one-corte-franca-brescia'
+                  )}
+                  alt={seed.venueName}
+                  fill
+                  quality={92}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                />
+              </Link>
+              <div className="flex items-start gap-3">
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#EAE3D5]" />
+                <div>
+                  <h3 className="font-serif text-lg text-[#F6F1E7]">{seed.venueName}</h3>
+                  <p className="font-sans text-sm text-[#C2B9AA]">
+                    {fullAddr} · {highway}
+                  </p>
+                </div>
+              </div>
+            </div>
+            <Link
+              href={detail.clubPath}
+              className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-white"
+            >
+              {ui.openClubCta}
+            </Link>
+          </div>
+
+          <div className="flex flex-col justify-between gap-4 border border-white/15 bg-[#141311] p-5">
+            <div className="space-y-4">
+              <Link
+                href={detail.nyePath}
+                className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
+              >
+                <Image
+                  src={`/images/events/cards-4x5/capodanno-2027-posters/${seed.nyeSlug}.webp`}
+                  alt={`${seed.venueName} · Capodanno 2027`}
+                  fill
+                  quality={92}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                />
+              </Link>
+              <div className="space-y-1">
+                <p className="font-mono text-[11px] uppercase tracking-wider text-[#EAE3D5]">
+                  31/12/2026 · {seed.city} ({seed.province})
+                </p>
+                <h3 className="font-serif text-lg text-[#F6F1E7]">
+                  {seed.venueName} · Capodanno 2027
+                </h3>
+              </div>
+            </div>
+            <Link
+              href={detail.nyePath}
+              className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 border border-[#EAE3D5]/45 bg-[#050505] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] hover:border-[#EAE3D5]"
+            >
+              {ui.openNyeCta}
+            </Link>
+          </div>
+          </HumanEventCarousel>
+        </nav>
+      </div>
+
+      {/* 3. Recensioni Clienti Verificate (subito prima della sezione Pagamenti) */}
+      <VerifiedClientReviewsSection
+        locale={locale}
+        venueName={seed.venueName}
+        venueHint={seed.venueId}
+        variant="dark"
+      />
+
+      {/* 4. Sezione Pagamenti, Formule, Tavoli VIP & Listino Ufficiale */}
+      <section className="w-full border-b border-[#050505] bg-[#F6F1E7] text-[#050505]">
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-5 border-x border-[#050505]/18 px-5 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-14">
+          <div className="space-y-1.5">
+            <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[#4A453E]">
+              {seed.venueName} · {fullAddr}
+            </p>
+            <p className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">
+              {ui.tiersHeading}: {ui.uponRequest}
+            </p>
+            <p className="font-sans text-xs text-[#24201B] sm:text-sm">
+              WhatsApp Concierge +39 351 912 7047 · {highway}
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-3 bg-[#050505] p-2">
+            <a
+              href={detail.waMainUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[46px] items-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472]"
+            >
+              <MessageCircle className="h-4 w-4" />
+              {ui.bookWaCta}
+            </a>
+            <Link
+              href={detail.hubPath}
+              className="inline-flex min-h-[46px] items-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
+            >
+              {ui.openHubCta}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
         <section id="formule-tavoli" className="scroll-mt-24 space-y-6">
           <div className="space-y-2">
             <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#EAE3D5]">
@@ -430,7 +556,6 @@ export default function BergamoBresciaEventDetailView({
           </div>
         </section>
 
-        {/* 3b. Listino ufficiale del locale (ingressi, tavoli, bottiglie) */}
         <BergamoBresciaListinoSection
           locale={locale}
           venueId={seed.venueId}
@@ -439,46 +564,35 @@ export default function BergamoBresciaEventDetailView({
           day={seed.kind === 'weekly' ? seed.dayKey : undefined}
         />
 
-        {/* 4. Real Venue & Outfit 16:9 SEO Gallery */}
-        <section
-          id="galleria-seo"
-          aria-label={seoImages.sectionHeading}
-          data-seo-flow-gallery={`bg-bs-${seed.id}`}
-          className="scroll-mt-24 space-y-6 border border-white/15 bg-[#141311] p-6 sm:p-8"
-        >
-          <div className="space-y-2">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
-              {seoImages.eyebrow}
-            </p>
-            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-              {seoImages.sectionHeading}
-            </h2>
-            <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            {seoImages.gallery.map((item) => (
-              <figure
-                key={item.src}
-                className="overflow-hidden border border-white/15 bg-[#050505]"
+        {/* 5. FAQ Section */}
+        <section id="faq-evento" className="scroll-mt-24 space-y-6">
+          <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
+            {ui.faqHeading}
+          </h2>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {detail.faqs.map((faq) => (
+              <div
+                key={faq.q}
+                className="space-y-2 border border-white/15 bg-[#141311] p-5"
               >
-                <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
-                  <img
-                    src={item.src}
-                    alt={item.alt}
-                    width={1080}
-                    height={1350}
-                    loading="lazy"
-                    decoding="async"
-                    className="block h-full w-full object-cover"
-                  />
-                </div>
-              </figure>
+                <h3 className="font-serif text-lg text-[#F6F1E7]">{faq.q}</h3>
+                <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">{faq.a}</p>
+              </div>
             ))}
           </div>
         </section>
+      </div>
 
-        {/* 5. A4 Motorway Access, Parking & Interactive Map */}
+      {/* 6. Sezione Concierge & Trasparenza alla fine, dopo le Domande Frequenti */}
+      <EventConciergeEndSection
+        locale={locale}
+        venueName={seed.venueName}
+        conciergeWhatsAppHref={detail.waMainUrl}
+        mode="reservation"
+      />
+
+      {/* 7. A4 Motorway Access, Parking & Interactive Map */}
+      <div className="mx-auto max-w-[1440px] border-x border-white/10 px-5 py-14 sm:px-14">
         <section id="mappa-logistica" className="scroll-mt-24 space-y-6">
           <div className="space-y-2">
             <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#EAE3D5]">
@@ -505,90 +619,6 @@ export default function BergamoBresciaEventDetailView({
             ))}
           </div>
 
-          <nav
-            data-no-lightbox="true"
-            data-event-crosslink-cards="bergamo-brescia"
-          >
-            <HumanEventCarousel locale={rawLocale}>
-            <div className="flex flex-col justify-between gap-4 border border-white/15 bg-[#141311] p-5">
-              <div className="space-y-4">
-                <Link
-                  href={detail.clubPath}
-                  className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
-                >
-                  <Image
-                    src={getVenueCardPhoto4x5(
-                      seed.clubKey === 'setai'
-                        ? 'setai-club-bergamo'
-                        : seed.clubKey === 'capogiro'
-                          ? 'capogiro-curno-bergamo'
-                          : seed.clubKey === 'tiky'
-                            ? 'tiky-klub-seriate-bergamo'
-                            : seed.clubKey === 'zeroclub'
-                              ? 'zero-club-bergamo'
-                              : seed.clubKey === 'qiclubbing'
-                                ? 'qi-clubbing-erbusco-brescia'
-                                : 'number-one-corte-franca-brescia'
-                    )}
-                    alt={seed.venueName}
-                    fill
-                    quality={92}
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                  />
-                </Link>
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#EAE3D5]" />
-                  <div>
-                    <h3 className="font-serif text-lg text-[#F6F1E7]">{seed.venueName}</h3>
-                    <p className="font-sans text-sm text-[#C2B9AA]">
-                      {fullAddr} · {highway}
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <Link
-                href={detail.clubPath}
-                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-white"
-              >
-                {ui.openClubCta}
-              </Link>
-            </div>
-
-            <div className="flex flex-col justify-between gap-4 border border-white/15 bg-[#141311] p-5">
-              <div className="space-y-4">
-                <Link
-                  href={detail.nyePath}
-                  className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
-                >
-                  <Image
-                    src={`/images/events/cards-4x5/capodanno-2027-posters/${seed.nyeSlug}.webp`}
-                    alt={`${seed.venueName} · Capodanno 2027`}
-                    fill
-                    quality={92}
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                  />
-                </Link>
-                <div className="space-y-1">
-                  <p className="font-mono text-[11px] uppercase tracking-wider text-[#EAE3D5]">
-                    31/12/2026 · {seed.city} ({seed.province})
-                  </p>
-                  <h3 className="font-serif text-lg text-[#F6F1E7]">
-                    {seed.venueName} · Capodanno 2027
-                  </h3>
-                </div>
-              </div>
-              <Link
-                href={detail.nyePath}
-                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 border border-[#EAE3D5]/45 bg-[#050505] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] hover:border-[#EAE3D5]"
-              >
-                {ui.openNyeCta}
-              </Link>
-            </div>
-            </HumanEventCarousel>
-          </nav>
-
           <EventVenueMap
             id={`map-${seed.id}`}
             mapUrl={mapEmbedUrl}
@@ -598,24 +628,6 @@ export default function BergamoBresciaEventDetailView({
               privacyLoadNotice: mapCopy.privacyLoadNotice,
             }}
           />
-        </section>
-
-        {/* 6. FAQ Section */}
-        <section id="faq-evento" className="scroll-mt-24 space-y-6">
-          <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-            {ui.faqHeading}
-          </h2>
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-            {detail.faqs.map((faq) => (
-              <div
-                key={faq.q}
-                className="space-y-2 border border-white/15 bg-[#141311] p-5"
-              >
-                <h3 className="font-serif text-lg text-[#F6F1E7]">{faq.q}</h3>
-                <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
       </div>
 

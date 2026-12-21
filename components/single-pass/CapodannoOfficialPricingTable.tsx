@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Check, Mail, MessageCircle, Minus, Plus, ShieldCheck, ShoppingBag } from 'lucide-react';
+import { Check, Mail, MessageCircle, Minus, Plus, ShoppingBag } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
 import { localePrefix } from '@/lib/i18n/locales';
 import type { StructuredOfficialVenuePricingPack } from '@/lib/capodanno/officialVenuePricing35';
@@ -86,92 +86,6 @@ export default function CapodannoOfficialPricingTable({
       >
         {pack.ui.topCheckoutFeeNote || pack.ui.feeNoteShort}
       </p>
-
-      {/* Two Transparency & Personal Concierge Panels */}
-      <div className="mt-6 grid grid-cols-1 gap-5 lg:grid-cols-2">
-        {/* Panel A: Why the Fee Applies */}
-        <section
-          aria-labelledby="fee-transparency-heading"
-          data-fee-explanation-panel
-          className="flex flex-col justify-between border border-[#050505] bg-[#FFFFFF] p-5 text-[#050505] sm:p-6"
-        >
-          <div>
-            <p className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#5C4415]">
-              <ShieldCheck className="h-4 w-4 shrink-0 text-[#050505]" aria-hidden="true" />
-              <span>{pack.feePanel.eyebrow}</span>
-            </p>
-            <h3
-              id="fee-transparency-heading"
-              className="mt-2 font-display text-xl font-bold leading-snug text-[#050505]"
-            >
-              {pack.feePanel.heading}
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-[#24201B] sm:text-[13px]">
-              {pack.feePanel.lead}
-            </p>
-            <ol className="mt-4 space-y-2.5 border-t border-[#050505]/15 pt-3.5 text-xs leading-relaxed text-[#050505] sm:text-[13px]">
-              {pack.feePanel.points.map((pt, idx) => (
-                <li key={`fee-pt-${idx}`} className="flex items-start gap-2.5">
-                  <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center bg-[#050505] font-mono text-[10px] font-bold text-[#F6F1E7]">
-                    0{idx + 1}
-                  </span>
-                  <span>{pt}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-
-        {/* Panel B: Personal Concierge Follow-Up via Email & WhatsApp Right After Order */}
-        <section
-          aria-labelledby="personal-concierge-heading"
-          data-personal-concierge-panel
-          className="flex flex-col justify-between border border-[#050505] bg-[#050505] p-5 text-[#F6F1E7] sm:p-6"
-        >
-          <div>
-            <p className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#25D366]">
-              <MessageCircle className="h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
-              <span>{pack.conciergePanel.eyebrow}</span>
-            </p>
-            <h3
-              id="personal-concierge-heading"
-              className="mt-2 font-display text-xl font-bold leading-snug text-[#F6F1E7]"
-            >
-              {pack.conciergePanel.heading}
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-[#EAE3D5] sm:text-[13px]">
-              {pack.conciergePanel.lead}
-            </p>
-            <ul className="mt-4 space-y-2.5 border-t border-[#F6F1E7]/16 pt-3.5 text-xs leading-relaxed text-[#F6F1E7] sm:text-[13px]">
-              {pack.conciergePanel.points.map((pt, idx) => (
-                <li key={`concierge-pt-${idx}`} className="flex items-start gap-2.5">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
-                  <span>{pt}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="mt-5 flex flex-wrap items-center gap-2.5 border-t border-[#F6F1E7]/16 pt-4">
-            <a
-              href={conciergeWhatsAppHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[40px] items-center gap-1.5 bg-[#25D366] px-3.5 py-2 font-mono text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
-            >
-              <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>WhatsApp {SITE_CONTACT.whatsapp.number}</span>
-            </a>
-            <a
-              href="mailto:concierge@nightlifemilan.com"
-              className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#EAE3D5]/35 bg-[#141311] px-3.5 py-2 font-mono text-xs font-semibold text-[#F6F1E7] transition hover:border-[#F6F1E7]"
-            >
-              <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>concierge@nightlifemilan.com</span>
-            </a>
-          </div>
-        </section>
-      </div>
 
       {/* Official Venue Price Table with Direct Purchase Beside Each Individual Price */}
       <div

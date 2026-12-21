@@ -18,10 +18,15 @@ import {
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import EventConciergeEndSection from '@/components/EventConciergeEndSection';
+import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
+import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getLocalizedEventSlug35, getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { imageRightsFields } from '@/lib/imageLicense';
@@ -185,6 +190,21 @@ export default function JustSingingJustMeDetailView({
   };
 
   const mapEmbedUrl = `https://www.google.com/maps?q=${JUST_SINGING_RAIN_VENUE.latitude},${JUST_SINGING_RAIN_VENUE.longitude}&hl=${encodeURIComponent(locale)}&z=16&output=embed`;
+  const layoutCopy = getEventLayoutSectionsCopy35(locale);
+  const masterSeo = getCapodannoMasterSeo35(locale);
+  const tocMap = new Map(c.tocItems.map((it) => [it.id, it.label]));
+  const orderedTocItems = [
+    { id: 'galleria-seo-flow', label: masterSeo.tocPhotos },
+    { id: 'overview', label: tocMap.get('overview') || c.overviewHeading },
+    { id: 'evening-timeline', label: tocMap.get('evening-timeline') || c.timelineHeading },
+    { id: 'dress-code-18plus', label: tocMap.get('dress-code-18plus') || c.dressLogisticsHeading },
+    { id: 'recensioni-clienti', label: layoutCopy.reviews.tocLabel },
+    { id: 'how-to-enter', label: tocMap.get('how-to-enter') || c.howToHeading },
+    { id: 'three-formats', label: tocMap.get('three-formats') || c.formatsHeading },
+    { id: 'faqs', label: tocMap.get('faqs') || c.faqHeading },
+    { id: 'servizio-concierge', label: layoutCopy.concierge.tocLabel },
+    { id: 'getting-there-dry', label: tocMap.get('getting-there-dry') || c.mapHeading },
+  ];
 
   return (
     <article className="min-h-screen bg-[#050505] text-[#F6F1E7]">
@@ -341,7 +361,7 @@ export default function JustSingingJustMeDetailView({
             <span>{c.tocTitle}</span>
           </div>
           <ol className="mt-3 flex gap-2 overflow-x-auto pb-1.5 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-2.5 md:overflow-visible md:pb-0">
-            {c.tocItems.map((item) => (
+            {orderedTocItems.map((item) => (
               <li key={item.id} className="shrink-0">
                 <a
                   href={`#${item.id}`}
@@ -357,73 +377,32 @@ export default function JustSingingJustMeDetailView({
 
       <BnplPaymentStrip locale={locale} placement="after-hero" />
 
-      {/* 2-Step Eventbrite + WhatsApp Strip — Alternativa 02 Capitolo Carta Calda #F6F1E7 */}
-      <section
-        id="how-to-enter"
-        className="w-full scroll-mt-24 border-y border-[#050505] bg-[#F6F1E7] text-[#050505]"
-      >
-        <div className="mx-auto max-w-[1440px] space-y-6 border-x border-[#050505]/18 px-5 py-10 sm:px-14">
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-12 sm:px-14">
+        {/* 1. Immagini della Serata in Carosello 2s subito dopo Barra Pagamenti Flessibili */}
+        <section
+          id="galleria-seo-flow"
+          aria-label={seoImages.sectionHeading}
+          data-seo-flow-gallery="just-singing-rain-justme-2026"
+          className="scroll-mt-24 space-y-6 border border-white/15 bg-white/[0.02] p-6 sm:p-8"
+        >
           <div className="space-y-2">
-            <div className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.18em] text-[#4A453E]">
-              <Sparkles className="h-4 w-4 text-[#050505]" />
-              <span>Nightlife Milan Official Accreditation · 0 €</span>
-            </div>
-            <h2 className="font-serif text-2xl font-bold text-[#050505] sm:text-4xl">
-              {c.howToHeading}
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-champagne">
+              {seoImages.eyebrow}
+            </p>
+            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+              {seoImages.sectionHeading}
             </h2>
-            <p className="font-sans text-sm text-[#3D3830] sm:text-base">{c.howToSubheading}</p>
+            <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-            {c.howToSteps.map((step) => (
-              <div
-                key={step.stepNumber}
-                className="flex flex-col justify-between space-y-5 border border-[#050505] bg-[#FFFFFF] p-6 text-[#050505]"
-              >
-                <div className="space-y-3">
-                  <span className="inline-flex items-center bg-[#050505] px-3 py-1 font-mono text-xs font-bold text-[#F6F1E7]">
-                    {step.stepNumber}
-                  </span>
-                  <h3 className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">{step.title}</h3>
-                  <p className="font-sans text-sm leading-relaxed text-[#24201B]">{step.detail}</p>
-                </div>
+          <EventImagesCarousel2s
+            items={fullGallery}
+            locale={locale}
+            venueName={JUST_SINGING_RAIN_VENUE.name}
+          />
+        </section>
 
-                <div className="bg-[#050505] p-1.5 sm:w-fit">
-                  {step.ctaKind === 'eventbrite' && eventbriteUrl ? (
-                    <a
-                      href={eventbriteUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#F6F1E7] sm:w-auto"
-                    >
-                      <Ticket className="h-4 w-4" />
-                      {step.ctaLabel}
-                      <ExternalLink className="h-3.5 w-3.5" />
-                    </a>
-                  ) : (
-                    <a
-                      href={whatsappConfirmUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472] sm:w-auto"
-                    >
-                      <MessageCircle className="h-4 w-4" />
-                      {step.ctaKind === 'eventbrite' ? c.ctaWhatsappLabel : step.ctaLabel}
-                    </a>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <p className="border border-[#050505]/25 bg-[#EAE3D5] px-4 py-3 font-sans text-xs font-medium leading-relaxed text-[#050505] sm:text-sm">
-            {c.whatsappTemplateNote}
-          </p>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
-        {/* Section 1: Overview & Storytelling */}
+        {/* 2. Overview, Descrizione della Serata & Timeline */}
         <section id="overview" className="scroll-mt-24 space-y-8">
           <div className="max-w-4xl space-y-4">
             <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
@@ -438,7 +417,6 @@ export default function JustSingingJustMeDetailView({
             </div>
           </div>
 
-          {/* Section 4: Evening Timeline */}
           <div
             id="evening-timeline"
             className="scroll-mt-24 rounded-xl border border-white/15 bg-white/[0.025] p-6 sm:p-8"
@@ -471,201 +449,7 @@ export default function JustSingingJustMeDetailView({
           </div>
         </section>
 
-        {/* Section 3: Aperitivo, Dinner on Request & Club Night */}
-        <section id="three-formats" className="scroll-mt-24 space-y-6">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
-              <UtensilsCrossed className="h-4 w-4" />
-              <span>19:30 – 05:00 · Commercial · Hip Hop · R&B</span>
-            </div>
-            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-              {c.formatsHeading}
-            </h2>
-            <p className="font-sans text-base text-[#C2B9AA]">{c.formatsSubheading}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-            {c.formats.map((fmt) => (
-              <div
-                key={fmt.id}
-                className="flex flex-col justify-between rounded-xl border border-white/15 bg-white/[0.03] p-6 space-y-5"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-full border border-champagne/35 bg-champagne/10 px-2.5 py-0.5 font-mono text-[11px] uppercase text-champagne">
-                      {fmt.badge}
-                    </span>
-                    <span className="font-mono text-xs text-white/65">{fmt.timing}</span>
-                  </div>
-                  <h3 className="font-serif text-xl text-[#F6F1E7]">{fmt.title}</h3>
-                  <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">{fmt.summary}</p>
-                  <ul className="space-y-1.5 border-t border-white/10 pt-3">
-                    {fmt.bullets.map((b) => (
-                      <li
-                        key={b}
-                        className="flex items-start gap-2 font-sans text-xs text-white/85"
-                      >
-                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-champagne" />
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {fmt.ctaKind === 'whatsapp' ? (
-                  <a
-                    href={whatsappDinnerUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-opacity hover:opacity-90"
-                  >
-                    <MessageCircle className="h-3.5 w-3.5" />
-                    {fmt.ctaLabel}
-                  </a>
-                ) : eventbriteUrl ? (
-                  <a
-                    href={eventbriteUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#EAE3D5] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
-                  >
-                    <Ticket className="h-3.5 w-3.5" />
-                    {fmt.ctaLabel}
-                    <ExternalLink className="h-3.5 w-3.5" />
-                  </a>
-                ) : (
-                  <a
-                    href={whatsappConfirmUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-opacity hover:opacity-90"
-                  >
-                    <MessageCircle className="h-3.5 w-3.5" />
-                    {c.ctaWhatsappLabel}
-                  </a>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Google Flow 4 Real Venue SEO Gallery */}
-        <section
-          aria-label={seoImages.sectionHeading}
-          data-seo-flow-gallery="just-singing-rain-justme-2026"
-          className="space-y-6 rounded-xl border border-white/15 bg-white/[0.02] p-6 sm:p-8"
-        >
-          <div className="space-y-2">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-champagne">
-              {seoImages.eyebrow}
-            </p>
-            <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-              {seoImages.sectionHeading}
-            </h2>
-            <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            {fullGallery.map((item) => (
-              <figure
-                key={item.src}
-                className="overflow-hidden border border-white/15 bg-[#050505]"
-              >
-                <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
-                  <img
-                    src={item.src}
-                    alt={item.alt}
-                    width={1080}
-                    height={1350}
-                    loading="lazy"
-                    decoding="async"
-                    className="block h-full w-full object-cover"
-                  />
-                </div>
-              </figure>
-            ))}
-          </div>
-        </section>
-
-        {/* Section 5 & 6: 18+ Dress Code & Rainy-Night Logistics */}
-        <section id="dress-code-18plus" className="scroll-mt-24 space-y-8">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
-              <Music className="h-4 w-4" />
-              <span>Commercial · Hip Hop · R&B · 18+</span>
-            </div>
-            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
-              {c.dressLogisticsHeading}
-            </h2>
-            <p className="font-sans text-base text-[#C2B9AA]">{c.dressLogisticsSubheading}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            <div className="rounded-xl border border-emerald-400/25 bg-emerald-500/5 p-6 space-y-3">
-              <h3 className="flex items-center gap-2 font-serif text-xl text-emerald-300">
-                <CheckCircle2 className="h-5 w-5" />
-                {c.dressCodeOkTitle}
-              </h3>
-              <ul className="space-y-2">
-                {c.dressCodeOkItems.map((item) => (
-                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="rounded-xl border border-rose-400/25 bg-rose-500/5 p-6 space-y-3">
-              <h3 className="flex items-center gap-2 font-serif text-xl text-rose-300">
-                <XCircle className="h-5 w-5" />
-                {c.dressCodeNoTitle}
-              </h3>
-              <ul className="space-y-2">
-                {c.dressCodeNoItems.map((item) => (
-                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div id="getting-there-dry" className="scroll-mt-24 grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="space-y-4 lg:col-span-6">
-              <h3 className="flex items-center gap-2 font-serif text-2xl text-[#F6F1E7]">
-                <MapPin className="h-5 w-5 text-champagne" />
-                <span>{c.logisticsHeading}</span>
-              </h3>
-              {c.logisticsParagraphs.map((p, i) => (
-                <p key={i} className="font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
-                  {p}
-                </p>
-              ))}
-              <dl className="grid grid-cols-1 divide-y divide-white/10 border-t border-white/10 pt-2 md:grid-cols-2 md:gap-x-6 md:divide-y-0">
-                {c.logisticsFacts.map((lf) => (
-                  <div
-                    key={lf.label}
-                    className="py-3 md:border-b md:border-white/10"
-                  >
-                    <dt className="font-mono text-[11px] uppercase text-champagne">{lf.label}</dt>
-                    <dd className="mt-1 font-sans text-xs text-[#F6F1E7]">{lf.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            <div className="space-y-3 lg:col-span-6">
-              <h3 className="font-serif text-2xl text-[#F6F1E7]">{c.mapHeading}</h3>
-              <EventVenueMap
-                id="just-singing-rain-justme-map"
-                mapUrl={mapEmbedUrl}
-                labels={c.mapLabels}
-              />
-            </div>
-          </div>
-        </section>
-
-        {/* Internal Cross-Links: Just Me Dossier, Nov 26 Thanksgiving, Nov 27 Partenopea & Dec 31 NYE */}
+        {/* Internal Cross-Links: Just Me Dossier & Upcoming Events */}
         <section
           data-no-lightbox="true"
           data-event-crosslink-cards="just-singing-justme"
@@ -797,7 +581,203 @@ export default function JustSingingJustMeDetailView({
           </HumanEventCarousel>
         </section>
 
-        {/* Section 7: 12 FAQs — Alternativa 02 Capitolo Carta Calda #F6F1E7 */}
+        {/* 3. Dress Code 18+ */}
+        <section id="dress-code-18plus" className="scroll-mt-24 space-y-8">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
+              <Music className="h-4 w-4" />
+              <span>Commercial · Hip Hop · R&B · 18+</span>
+            </div>
+            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
+              {c.dressLogisticsHeading}
+            </h2>
+            <p className="font-sans text-base text-[#C2B9AA]">{c.dressLogisticsSubheading}</p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="rounded-xl border border-emerald-400/25 bg-emerald-500/5 p-6 space-y-3">
+              <h3 className="flex items-center gap-2 font-serif text-xl text-emerald-300">
+                <CheckCircle2 className="h-5 w-5" />
+                {c.dressCodeOkTitle}
+              </h3>
+              <ul className="space-y-2">
+                {c.dressCodeOkItems.map((item) => (
+                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-xl border border-rose-400/25 bg-rose-500/5 p-6 space-y-3">
+              <h3 className="flex items-center gap-2 font-serif text-xl text-rose-300">
+                <XCircle className="h-5 w-5" />
+                {c.dressCodeNoTitle}
+              </h3>
+              <ul className="space-y-2">
+                {c.dressCodeNoItems.map((item) => (
+                  <li key={item} className="font-sans text-sm text-[#F6F1E7]/90">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      {/* 4. Recensioni Clienti Verificate (subito prima della sezione Pagamenti/Prenotazione) */}
+      <VerifiedClientReviewsSection
+        locale={locale}
+        venueName={JUST_SINGING_RAIN_VENUE.name}
+        venueHint="justme"
+        variant="dark"
+      />
+
+      {/* 5. Sezione Pagamenti / Accredito & Formule Serata */}
+      <section
+        id="how-to-enter"
+        className="w-full scroll-mt-24 border-b border-[#050505] bg-[#F6F1E7] text-[#050505]"
+      >
+        <div className="mx-auto max-w-[1440px] space-y-6 border-x border-[#050505]/18 px-5 py-10 sm:px-14">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.18em] text-[#4A453E]">
+              <Sparkles className="h-4 w-4 text-[#050505]" />
+              <span>Nightlife Milan Official Accreditation · 0 €</span>
+            </div>
+            <h2 className="font-serif text-2xl font-bold text-[#050505] sm:text-4xl">
+              {c.howToHeading}
+            </h2>
+            <p className="font-sans text-sm text-[#3D3830] sm:text-base">{c.howToSubheading}</p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+            {c.howToSteps.map((step) => (
+              <div
+                key={step.stepNumber}
+                className="flex flex-col justify-between space-y-5 border border-[#050505] bg-[#FFFFFF] p-6 text-[#050505]"
+              >
+                <div className="space-y-3">
+                  <span className="inline-flex items-center bg-[#050505] px-3 py-1 font-mono text-xs font-bold text-[#F6F1E7]">
+                    {step.stepNumber}
+                  </span>
+                  <h3 className="font-serif text-xl font-bold text-[#050505] sm:text-2xl">{step.title}</h3>
+                  <p className="font-sans text-sm leading-relaxed text-[#24201B]">{step.detail}</p>
+                </div>
+
+                <div className="bg-[#050505] p-1.5 sm:w-fit">
+                  {step.ctaKind === 'eventbrite' && eventbriteUrl ? (
+                    <a
+                      href={eventbriteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#F6F1E7] sm:w-auto"
+                    >
+                      <Ticket className="h-4 w-4" />
+                      {step.ctaLabel}
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  ) : (
+                    <a
+                      href={whatsappConfirmUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition-colors hover:bg-[#2EE472] sm:w-auto"
+                    >
+                      <MessageCircle className="h-4 w-4" />
+                      {step.ctaKind === 'eventbrite' ? c.ctaWhatsappLabel : step.ctaLabel}
+                    </a>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="border border-[#050505]/25 bg-[#EAE3D5] px-4 py-3 font-sans text-xs font-medium leading-relaxed text-[#050505] sm:text-sm">
+            {c.whatsappTemplateNote}
+          </p>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-[1440px] space-y-16 border-x border-white/10 px-5 py-14 sm:px-14">
+        <section id="three-formats" className="scroll-mt-24 space-y-6">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-champagne">
+              <UtensilsCrossed className="h-4 w-4" />
+              <span>19:30 – 05:00 · Commercial · Hip Hop · R&B</span>
+            </div>
+            <h2 className="font-serif text-3xl font-normal text-[#F6F1E7] sm:text-4xl">
+              {c.formatsHeading}
+            </h2>
+            <p className="font-sans text-base text-[#C2B9AA]">{c.formatsSubheading}</p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            {c.formats.map((fmt) => (
+              <div
+                key={fmt.id}
+                className="flex flex-col justify-between rounded-xl border border-white/15 bg-white/[0.03] p-6 space-y-5"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-full border border-champagne/35 bg-champagne/10 px-2.5 py-0.5 font-mono text-[11px] uppercase text-champagne">
+                      {fmt.badge}
+                    </span>
+                    <span className="font-mono text-xs text-white/65">{fmt.timing}</span>
+                  </div>
+                  <h3 className="font-serif text-xl text-[#F6F1E7]">{fmt.title}</h3>
+                  <p className="font-sans text-sm leading-relaxed text-[#C2B9AA]">{fmt.summary}</p>
+                  <ul className="space-y-1.5 border-t border-white/10 pt-3">
+                    {fmt.bullets.map((b) => (
+                      <li
+                        key={b}
+                        className="flex items-start gap-2 font-sans text-xs text-white/85"
+                      >
+                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-champagne" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {fmt.ctaKind === 'whatsapp' ? (
+                  <a
+                    href={whatsappDinnerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-opacity hover:opacity-90"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" />
+                    {fmt.ctaLabel}
+                  </a>
+                ) : eventbriteUrl ? (
+                  <a
+                    href={eventbriteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#EAE3D5] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-colors hover:bg-white"
+                  >
+                    <Ticket className="h-3.5 w-3.5" />
+                    {fmt.ctaLabel}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                ) : (
+                  <a
+                    href={whatsappConfirmUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition-opacity hover:opacity-90"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" />
+                    {c.ctaWhatsappLabel}
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 6. 12 FAQs */}
         <section id="faqs" className="scroll-mt-24 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
           <h2 className="font-serif text-2xl font-bold text-[#050505] sm:text-4xl">
             {c.faqHeading}
@@ -814,6 +794,51 @@ export default function JustSingingJustMeDetailView({
             ))}
           </div>
         </section>
+      </div>
+
+      {/* 7. Sezione Concierge & Trasparenza alla fine, dopo le Domande Frequenti */}
+      <EventConciergeEndSection
+        locale={locale}
+        venueName={JUST_SINGING_RAIN_VENUE.name}
+        conciergeWhatsAppHref={whatsappConfirmUrl}
+        mode="reservation"
+      />
+
+      {/* 8. Logistica & Mappa */}
+      <div className="mx-auto max-w-[1440px] border-x border-white/10 px-5 py-12 sm:px-14">
+        <div id="getting-there-dry" className="scroll-mt-24 grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div className="space-y-4 lg:col-span-6">
+            <h2 className="flex items-center gap-2 font-serif text-2xl text-[#F6F1E7]">
+              <MapPin className="h-5 w-5 text-champagne" />
+              <span>{c.logisticsHeading}</span>
+            </h2>
+            {c.logisticsParagraphs.map((p, i) => (
+              <p key={i} className="font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                {p}
+              </p>
+            ))}
+            <dl className="grid grid-cols-1 divide-y divide-white/10 border-t border-white/10 pt-2 md:grid-cols-2 md:gap-x-6 md:divide-y-0">
+              {c.logisticsFacts.map((lf) => (
+                <div
+                  key={lf.label}
+                  className="py-3 md:border-b md:border-white/10"
+                >
+                  <dt className="font-mono text-[11px] uppercase text-champagne">{lf.label}</dt>
+                  <dd className="mt-1 font-sans text-xs text-[#F6F1E7]">{lf.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div className="space-y-3 lg:col-span-6">
+            <h2 className="font-serif text-2xl text-[#F6F1E7]">{c.mapHeading}</h2>
+            <EventVenueMap
+              id="just-singing-rain-justme-map"
+              mapUrl={mapEmbedUrl}
+              labels={c.mapLabels}
+            />
+          </div>
+        </div>
       </div>
 
       {/* Sitewide 21-Point SEO Authority Hub */}
