@@ -32284,5 +32284,325 @@
     "mode": "google_flow_from_real_venue_photo_event_dressing",
     "event": "aston-circle-madison-2026-12-26",
     "note": "Flow generation of the real Madison room dressed for Aston x Circle; raw Google Maps user photo used only as structure reference, never published"
+  },
+  "repvblic-milano-interior-02": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-02.webp",
+    "raw_sha256": "8b4185fb09fe8ff2e71c0b8264b460f65a57d82204815d317614661f9d9b42da",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-02.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
+  },
+  "repvblic-milano-interior-02.webp": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-02.webp",
+    "raw_sha256": "8b4185fb09fe8ff2e71c0b8264b460f65a57d82204815d317614661f9d9b42da",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-02.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
+  },
+  "repvblic-milano-interior-03": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-03.webp",
+    "raw_sha256": "6c8c229fa793fea66f2cdb8d625d510281ae7d1e87aca8a4e4f015c892d6f8d8",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-03.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
+  },
+  "repvblic-milano-interior-03.webp": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-03.webp",
+    "raw_sha256": "6c8c229fa793fea66f2cdb8d625d510281ae7d1e87aca8a4e4f015c892d6f8d8",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-03.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
+  },
+  "repvblic-milano-interior-05": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-05.webp",
+    "raw_sha256": "f55d41b6493856fa0093663df323da18f0f990541b04d610e948ea722f3e07d7",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.693
+  },
+  "repvblic-milano-interior-05.webp": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-05.webp",
+    "raw_sha256": "f55d41b6493856fa0093663df323da18f0f990541b04d610e948ea722f3e07d7",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.693
+  },
+  "repvblic-milano-interior-07": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-07.webp",
+    "raw_sha256": "4dffe175981de86356e48c0bb092993f4afe3ea199ed63ec2e812598688af772",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-07.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.693
+  },
+  "repvblic-milano-interior-07.webp": {
+    "club": "repvblic",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-07.webp",
+    "raw_sha256": "4dffe175981de86356e48c0bb092993f4afe3ea199ed63ec2e812598688af772",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\repvblic-milano\\repvblic-milano-interior-07.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.693
+  },
+  "mib-milano-interior-05": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-05.webp",
+    "raw_sha256": "66d32ac7976590689c540cf8bb46bc09becb3f002da3e8a651d431a86f16656c",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-05.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "mib-milano-interior-05.webp": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-05.webp",
+    "raw_sha256": "66d32ac7976590689c540cf8bb46bc09becb3f002da3e8a651d431a86f16656c",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-05.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "mib-milano-interior-06": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-06.webp",
+    "raw_sha256": "594cda034ac254fcfd57e1795ea8492e899f638445a0df62f340cbabb2c8ddbc",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-06.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "mib-milano-interior-06.webp": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-06.webp",
+    "raw_sha256": "594cda034ac254fcfd57e1795ea8492e899f638445a0df62f340cbabb2c8ddbc",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-06.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "mib-milano-interior-07": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-07.webp",
+    "raw_sha256": "8909d6e85ae2fa1ba48e239497dfd4afafd86d2f733a235bfa7c2833d748fd32",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-07.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "mib-milano-interior-07.webp": {
+    "club": "mib",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-07.webp",
+    "raw_sha256": "8909d6e85ae2fa1ba48e239497dfd4afafd86d2f733a235bfa7c2833d748fd32",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\mib-milano\\mib-milano-interior-07.webp",
+    "mode": "wave0_verified_flow_4x5",
+    "arch_sim": 0.524
+  },
+  "magazzini-generali-interior-05": {
+    "club": "magazzini",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\magazzini-generali\\magazzini-generali-interior-05.webp",
+    "raw_sha256": "f1e4fdbdf5843dbb70811503ff7189fac58967e6748930165e8d9073123b4806",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\magazzini-generali\\magazzini-generali-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "magazzini-generali-interior-05.webp": {
+    "club": "magazzini",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\magazzini-generali\\magazzini-generali-interior-05.webp",
+    "raw_sha256": "f1e4fdbdf5843dbb70811503ff7189fac58967e6748930165e8d9073123b4806",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\magazzini-generali\\magazzini-generali-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "volt-club-milano-interior-05": {
+    "club": "volt",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-05.webp",
+    "raw_sha256": "28fbd6bf99b5bb7cc9ea7a35d6a2195729c0011cafb77942c64bb1d42e0c3843",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.529
+  },
+  "volt-club-milano-interior-05.webp": {
+    "club": "volt",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-05.webp",
+    "raw_sha256": "28fbd6bf99b5bb7cc9ea7a35d6a2195729c0011cafb77942c64bb1d42e0c3843",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-05.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.529
+  },
+  "volt-club-milano-interior-06": {
+    "club": "volt",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-06.webp",
+    "raw_sha256": "1f27c8fecbf307f60c6146f71d3f1d92709ed7654bb19c3f22df7b074a78e005",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-06.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.946
+  },
+  "volt-club-milano-interior-06.webp": {
+    "club": "volt",
+    "raw_real_photo": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-06.webp",
+    "raw_sha256": "1f27c8fecbf307f60c6146f71d3f1d92709ed7654bb19c3f22df7b074a78e005",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\nightlife milan\\wt-layout-eventi-recensioni-20261220\\public\\images\\venues\\volt-club-milano\\volt-club-milano-interior-06.webp",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.946
   }
 }

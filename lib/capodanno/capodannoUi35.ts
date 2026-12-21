@@ -13,6 +13,7 @@ import type {
 import type { CapodannoLocalizedEventContent } from '@/lib/capodanno/repvblic35';
 import { capodannoNavigation } from '@/lib/capodanno/routes';
 import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/localeRegistry';
+import { getEventLayoutSectionsCopy35, interpolateLayoutTpl } from '@/lib/i18n/eventLayoutSections35';
 import { EURO_WORDS_24 } from './capodannoUi35Euro';
 import {
   getExpansionSeed35,
@@ -1354,6 +1355,7 @@ export function getCapodannoDetailFaqs35(params: {
   paymentSteps: readonly string[];
 }): Array<{ q: string; a: string }> {
   const w = getWords35(params.locale);
+  const s17 = getEventLayoutSectionsCopy35(params.locale).s17;
   return [
     {
       q: w.detailFaqQ1Tpl.replace('{venue}', params.venueName),
@@ -1373,6 +1375,10 @@ export function getCapodannoDetailFaqs35(params: {
     {
       q: w.detailFaqQ3Tpl.replace('{venue}', params.venueName),
       a: `${params.venueName} (${params.address}, ${params.city} · ${params.priceSummary}): ${w.freeAdviceTpl}. ${params.paymentSteps.join(' ')}`,
+    },
+    {
+      q: interpolateLayoutTpl(s17.nyeFaq4QTpl, { venue: params.venueName }),
+      a: interpolateLayoutTpl(s17.nyeFaq4ATpl, { venue: params.venueName }),
     },
   ];
 }
@@ -1471,6 +1477,19 @@ export function buildFallbackLocalizedEventContent35(
   const musicText = w.music[event.musicTag] || event.musicAndFormatEn;
   const venueTypeText = w.venueTypes[event.venueType] || '';
   const zoneText = w.zones[event.zoneTag] || event.city;
+  const localizedTiers =
+    event.tiersEn.length > 0 && event.priceFromEur > 0
+      ? event.tiersEn.map((tierEn, idx) => {
+          const fKey = event.formulas[idx] || event.formulas[0];
+          const formulaLabel = fKey ? w.formulas[fKey] : '';
+          const tierPrice = tierEn.price || priceLabel;
+          return {
+            label: formulaLabel ? `${formulaLabel}${event.tiersEn.length > 1 ? ` · #${idx + 1}` : ''}` : `${event.venueName} · #${idx + 1}`,
+            price: tierPrice,
+            details: `${event.venueName} (${event.city}) · ${w.hoursLabel} ${hoursText} · ${musicText} · WhatsApp ${SITE_CONTACT.whatsapp.number}`,
+          };
+        })
+      : [];
   return {
     title,
     subtitle,
@@ -1478,13 +1497,7 @@ export function buildFallbackLocalizedEventContent35(
     musicAndFormat: musicText,
     dressCode: event.category === 'piazza' ? w.freeEntryLabel : `${w.dressCodeLabel}: Elegant / Smart Chic`,
     priceSummary: priceLabel,
-    tiers: event.tiersEn.length > 0 && event.priceFromEur > 0
-      ? event.formulas.slice(0, 3).map((f) => ({
-          label: w.formulas[f] || priceLabel,
-          price: priceLabel,
-          details: `${w.hoursLabel} ${hoursText} · WhatsApp ${SITE_CONTACT.whatsapp.number}`,
-        }))
-      : [],
+    tiers: localizedTiers,
     highlights: [
       `${event.venueName} · ${event.address}, ${event.city}`,
       `${w.hoursLabel} ${hoursText} · ${w.dateBadge}`,

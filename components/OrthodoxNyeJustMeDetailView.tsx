@@ -9,19 +9,17 @@ import CapodannoOfficialPricingTable from '@/components/single-pass/CapodannoOff
 import SinglePassEventReferralSection from '@/components/single-pass/SinglePassEventReferralSection';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
-import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { SITE_CONTACT } from '@/config/contact';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import { getStructuredOfficialVenuePricing35 } from '@/lib/capodanno/officialVenuePricing35';
 import { getPaymentTerms35 } from '@/lib/capodanno/paymentTerms35';
-import { capodannoEventPath } from '@/lib/capodanno/routes';
+import { capodannoPath } from '@/lib/capodanno/routes';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
-import { getEventLayoutSectionsCopy35 } from '@/lib/i18n/eventLayoutSections35';
+import { getEventLayoutSectionsCopy35, interpolateLayoutTpl } from '@/lib/i18n/eventLayoutSections35';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { imageRightsFields } from '@/lib/imageLicense';
-import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import {
   getOrthodoxNyeJustMeContent,
@@ -48,11 +46,8 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 
   const eventsDir = getLocalizedDir35('events', loc);
-  const clubsDir = getLocalizedDir35('clubs', loc);
   const eventsHubHref = `${prefix}/${eventsDir}`;
   const specialEventsHref = `${prefix}/${eventsDir}/special`;
-  const justMeClubHref = `${prefix}/${clubsDir}/${getLocalizedVenueSlug35('just-me-milan', loc)}`;
-  const dec31NyeHref = capodannoEventPath('capodanno-justme-milano-torre-branca', loc);
   const canonicalPath = orthodoxNyeJustMePath(loc);
   const fullCanonicalUrl = `${baseUrl}${canonicalPath}`;
 
@@ -71,6 +66,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
     loc,
   );
   const layoutCopy = getEventLayoutSectionsCopy35(loc);
+  const s17 = layoutCopy.s17;
   const masterSeo = getCapodannoMasterSeo35(loc);
   const orthodoxSinglePassReferral = resolveSinglePassReferralForSpecialVenue(
     'justme-orthodox',
@@ -86,7 +82,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
     h3List: [c.silverMenuTitle, c.goldMenuTitle, c.logisticsHeading],
     categorySlug: 'special',
     music: 'House · Hip-Hop · International Hits · DJ Nazar Radchuk',
-    dressCode: 'Elegant with red or luminous accessory (21+)',
+    dressCode: c.ageDressBadge,
     posterSrc: ORTHODOX_NYE_JUSTME_POSTER_SRC,
     customAssetKeys: [
       'just-me-milano-torre-branca-01',
@@ -99,12 +95,11 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
 
   const tocLabelById = new Map(c.tocItems.map((it) => [it.id, it.label]));
   const orderedTocItems = [
-    { id: 'galleria-seo-flow', label: masterSeo.tocPhotos },
+    { id: 'galleria-seo-flow', label: masterSeo.tocPhotos, primary: true },
     { id: 'menus', label: tocLabelById.get('menus') || c.menusHeading },
     { id: 'overview', label: tocLabelById.get('overview') || c.overviewHeading },
-    { id: 'contest-dresscode', label: tocLabelById.get('contest-dresscode') || c.contestHeading },
     { id: 'recensioni-clienti', label: layoutCopy.reviews.tocLabel },
-    { id: 'tickets-vip', label: tocLabelById.get('tickets-vip') || c.ticketsHeading },
+    { id: 'tickets-vip', label: tocLabelById.get('tickets-vip') || c.ticketsHeading, accent: true },
     ...(orthodoxSinglePassReferral
       ? [{ id: 'single-pass-dedicato', label: layoutCopy.singlePass.tocLabel }]
       : []),
@@ -241,412 +236,422 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
     })),
   };
 
+  const menusList = [
+    {
+      id: 'silver',
+      title: c.silverMenuTitle,
+      subtitle: c.silverBeverages,
+      price: c.silverMenuPrice,
+      courses: c.silverCourses,
+      imageSrc: ORTHODOX_NYE_JUSTME_SILVER_MENU_SRC,
+      imageAlt: c.silverMenuAlt,
+    },
+    {
+      id: 'gold',
+      title: c.goldMenuTitle,
+      subtitle: c.goldBeverages,
+      price: c.goldMenuPrice,
+      courses: c.goldCourses,
+      imageSrc: ORTHODOX_NYE_JUSTME_GOLD_MENU_SRC,
+      imageAlt: c.goldMenuAlt,
+    },
+  ];
+
   return (
-    <main className="min-h-screen bg-[#050505] pb-20 text-[#F6F1E7]">
+    <main
+      data-layout-alt="alternativa-02-capitoli-colore-netto"
+      className="min-h-screen bg-[#050505] pb-20 text-[#F6F1E7]"
+    >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(eventJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(faqJsonLd) }} />
 
-      <div className="mx-auto max-w-6xl px-4 pb-16 pt-3 sm:px-6 sm:pt-4 lg:px-8">
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs text-[#C2B9AA]">
-          <Link href={prefix || '/'} className="hover:text-[#F6F1E7]">
-            {c.breadcrumbHome}
-          </Link>
-          <span>/</span>
-          <Link href={eventsHubHref} className="hover:text-[#F6F1E7]">
-            {c.breadcrumbEvents}
-          </Link>
-          <span>/</span>
-          <Link href={specialEventsHref} className="hover:text-[#F6F1E7]">
-            {c.breadcrumbSpecial}
-          </Link>
-          <span>/</span>
-          <span className="font-medium text-[#C9A84C]">{c.h1}</span>
-        </nav>
+      <article className="w-full">
+        {/* CAPITOLO 01 · NOTTE #050505: Locandina 4:5, Sintesi Rapida S17 & Indice Compatto */}
+        <div className="bg-[#050505] pb-8 pt-3 text-[#F6F1E7] sm:pt-4">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-[#C2B9AA] sm:mb-4">
+              <Link href={prefix || '/'} className="hover:text-[#F6F1E7]">
+                {c.breadcrumbHome}
+              </Link>
+              <span>/</span>
+              <Link href={eventsHubHref} className="hover:text-[#F6F1E7]">
+                {c.breadcrumbEvents}
+              </Link>
+              <span>/</span>
+              <Link href={specialEventsHref} className="hover:text-[#F6F1E7]">
+                {c.breadcrumbSpecial}
+              </Link>
+              <span>/</span>
+              <span className="font-medium text-[#F6F1E7]">{c.h1}</span>
+            </nav>
 
-        {/* Hero Section */}
-        <section className="border-b border-[#F6F1E7]/15 pb-8">
-          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505]">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">
+              <div className="lg:col-span-5">
+                <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505]">
+                  <Image
+                    src={ORTHODOX_NYE_JUSTME_POSTER_SRC}
+                    alt={imagePack.poster.alt}
+                    title={imagePack.poster.title}
+                    fill
+                    priority
+                    fetchPriority="high"
+                    quality={95}
+                    sizes="(max-width: 1080px) 100vw, 1080px"
+                    className="block h-full w-full object-cover"
+                  />
+                </div>
+              </div>
+
+              <div className="min-w-0 lg:col-span-7">
+                <div className="mb-3 flex flex-wrap gap-2">
+                  <span className="bg-[#F6F1E7] px-3 py-1 font-mono text-xs font-bold text-[#050505]">
+                    {c.dateBadge}
+                  </span>
+                  <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
+                    {ORTHODOX_NYE_JUSTME_VENUE.district}
+                  </span>
+                  {scarcity?.sellingFastBadge && (
+                    <span
+                      className="bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase text-[#050505]"
+                      data-almost-sold-out-badge
+                    >
+                      {scarcity.sellingFastBadge}
+                    </span>
+                  )}
+                </div>
+
+                <h1 className="font-display text-3xl font-bold uppercase leading-[1.03] text-[#F6F1E7] sm:text-5xl">
+                  {c.h1}
+                </h1>
+                <p className="mt-2 font-sans text-base font-semibold text-[#EAE3D5]">
+                  {c.themeTag}
+                </p>
+                <p className="mt-2.5 max-w-[60ch] font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                  {c.subtitle}
+                </p>
+
+                <section data-s17-summary-grid className="mt-6 border-t border-[#F6F1E7]/16">
+                  <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8">
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                        {s17.pricesLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-display text-xl font-extrabold text-[#F6F1E7]">
+                        {c.priceBadge}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.hoursLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-mono text-sm font-bold tabular-nums text-[#F6F1E7]">
+                        19:30 – 05:00
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.targetLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {imagePack.targetLabel}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.dressCodeLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {c.ageDressBadge}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.musicFormatLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {c.quickFacts[2]?.value || 'DJ Nazar Radchuk · House, Hip-Hop & International Hits'}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.addressLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {ORTHODOX_NYE_JUSTME_VENUE.name} · {ORTHODOX_NYE_JUSTME_VENUE.address}
+                      </dd>
+                    </div>
+                  </dl>
+                </section>
+
+                <nav aria-label={c.tocTitle} className="mt-4 border-t border-[#F6F1E7]/14 pt-4">
+                  <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#C2B9AA]">
+                    {c.tocTitle}
+                  </p>
+                  <ul className="flex gap-2 overflow-x-auto pb-1.5 text-xs font-bold md:flex-wrap md:overflow-visible md:pb-0">
+                    {orderedTocItems.map((item) => (
+                      <li key={item.id} className="shrink-0">
+                        <a
+                          href={`#${item.id}`}
+                          className={
+                            item.accent
+                              ? 'inline-flex min-h-[38px] items-center bg-[#25D366] px-3.5 py-1.5 text-[#050505]'
+                              : item.primary
+                                ? 'inline-flex min-h-[38px] items-center bg-[#EAE3D5] px-3.5 py-1.5 text-[#050505]'
+                                : 'inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]'
+                          }
+                        >
+                          {item.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
+
+        {/* CAPITOLO 02 · NOTTE #050505: Galleria 2s & Locandina Ufficiale */}
+        <div className="border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
+          <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
+            {imagePack.gallery.length > 0 && (
+              <section
+                id="galleria-seo-flow"
+                data-seo-flow-gallery="orthodox-nye-justme-2027"
+                className="space-y-6"
+              >
+                <div>
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                    {imagePack.eyebrow}
+                  </p>
+                  <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl">
+                    {imagePack.sectionHeading}
+                  </h2>
+                  <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                    {imagePack.sectionSubtitle}
+                  </p>
+                </div>
+
+                <EventImagesCarousel2s
+                  items={imagePack.gallery}
+                  locale={loc}
+                  venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
+                />
+              </section>
+            )}
+
+            <figure
+              data-capodanno-poster-detail
+              className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
+            >
+              <div className="aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
                 <Image
+                  quality={95}
                   src={ORTHODOX_NYE_JUSTME_POSTER_SRC}
                   alt={imagePack.poster.alt}
-                  title={imagePack.poster.title}
-                  fill
-                  priority
-                  fetchPriority="high"
-                  quality={95}
+                  width={1080}
+                  height={1350}
                   sizes="(max-width: 1080px) 100vw, 1080px"
-                  className="object-cover"
+                  className="block h-full w-full object-cover"
                 />
               </div>
-            </div>
-
-            <div className="space-y-6 lg:col-span-7">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <span className="border border-[#C9A84C] bg-[#C9A84C]/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-[#C9A84C]">
-                  {c.dateBadge}
+              <figcaption className="space-y-3 lg:col-span-7">
+                <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.04em] text-[#F6F1E7]">
+                  {imagePack.poster.badgeLabel}
                 </span>
-                <span className="border border-[#2A2A34] bg-[#12131A] px-3 py-1 font-mono text-[11px] font-semibold tabular-nums tracking-wider text-[#EAE3D5]">
-                  {c.priceBadge}
-                </span>
-                <span className="border border-[#8B1E2B] bg-[#8B1E2B]/20 px-3 py-1 text-[11px] font-semibold tracking-wider text-[#F6E3E6]">
-                  {c.ageDressBadge}
-                </span>
-                {scarcity?.sellingFastBadge && (
-                  <span className="border border-emerald-700/60 bg-emerald-950/60 px-3 py-1 text-[11px] font-semibold text-emerald-300">
-                    {scarcity.sellingFastBadge}
-                  </span>
-                )}
-              </div>
-
-              <div className="space-y-3">
-                <p className="font-serif text-sm italic text-[#C9A84C]"><em>{c.themeTag}</em></p>
-                <h1 className="font-serif text-3xl font-bold leading-tight text-[#F6F1E7] sm:text-5xl">{c.h1}</h1>
-                <p className="text-sm font-medium text-[#D6CEC0] sm:text-base">{c.subtitle}</p>
-              </div>
-
-              <p className="max-w-4xl text-base leading-relaxed text-[#EAE3D5]">{c.description}</p>
-
-              {/* Primary Action Bar */}
-              <div className="flex flex-wrap gap-3 pt-1">
-                <a
-                  href="#official-tickets-ecommerce"
-                  className="inline-flex min-h-[48px] items-center justify-center bg-[#C9A84C] px-6 py-3 text-sm font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
-                >
-                  {c.ticketsCtaLabel} →
-                </a>
-                <a
-                  href={whatsappGeneralHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-[48px] items-center justify-center border border-[#25D366]/70 bg-[#25D366]/15 px-6 py-3 text-sm font-bold text-[#F6F1E7] transition hover:bg-[#25D366] hover:text-[#050505]"
-                >
-                  {c.whatsappCtaLabel}
-                </a>
-              </div>
-
-              {/* Key Facts — 1 col below md:, hairline dividers */}
-              <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/12 border-t border-[#F6F1E7]/15 pt-2 md:grid-cols-2 md:gap-x-8 md:divide-y-0 lg:grid-cols-3">
-                {c.quickFacts.map((fact) => (
-                  <div key={fact.label} className="py-3 md:border-b md:border-[#F6F1E7]/12">
-                    <dt className="text-[11px] font-bold tracking-wider text-[#C9A84C]">{fact.label}</dt>
-                    <dd className="mt-1 text-sm font-medium text-[#F6F1E7]">{fact.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
+                <p className="text-sm leading-relaxed text-[#EAE3D5]">
+                  <strong>{imagePack.targetPrefix}:</strong> {imagePack.targetLabel}
+                </p>
+                <p className="text-sm leading-relaxed text-[#C2B9AA]">
+                  <strong className="text-[#EAE3D5]">{imagePack.outfitPrefix}:</strong> {imagePack.outfitLabel}
+                </p>
+              </figcaption>
+            </figure>
           </div>
-        </section>
-
-        <div className="mt-6">
-          <BnplPaymentStrip locale={locale} placement="after-hero" />
         </div>
 
-        {/* Table of Contents */}
-        <section className="mt-6 border-b border-[#F6F1E7]/15 pb-5">
-          <h2 className="font-mono text-xs font-bold uppercase tracking-widest text-[#C9A84C]">{c.tocTitle}</h2>
-          <div className="mt-3 flex gap-2 overflow-x-auto pb-1.5 md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-2.5 md:overflow-visible md:pb-0">
-            {orderedTocItems.map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className="inline-flex min-h-[38px] shrink-0 items-center border border-[#F6F1E7]/16 bg-[#141311] px-3.5 py-2 text-xs font-semibold text-[#EAE3D5] transition hover:border-[#C9A84C] hover:text-[#C9A84C]"
-              >
-                {item.label}
-              </a>
-            ))}
-          </div>
-        </section>
-
-        {/* 1. Immagini della Serata in Carosello 2s subito dopo Barra Pagamenti Flessibili */}
-        {imagePack.gallery.length > 0 && (
-          <section
-            id="galleria-seo-flow"
-            data-seo-flow-gallery="orthodox-nye-justme-2027"
-            className="mt-8 scroll-mt-28 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10"
-          >
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C9A84C]">{imagePack.eyebrow}</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
-                {imagePack.sectionHeading}
-              </h2>
-              <p className="mt-1 text-sm text-[#C2B9AA]">{imagePack.sectionSubtitle}</p>
-            </div>
-
-            <EventImagesCarousel2s
-              items={imagePack.gallery}
-              locale={loc}
-              venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
-            />
-          </section>
-        )}
-
-        {/* 2. Silver €60 & Gold €80 Menus */}
-        <section id="menus" className="mt-10 scroll-mt-28 space-y-8 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10">
-          <div>
-            <h2 className="font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">{c.menusHeading}</h2>
-            <p className="mt-1 text-sm text-[#C2B9AA]">{c.menusSubheading}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-            {/* Silver 60 EUR */}
-            <article className="flex flex-col border border-[#2B2D36] bg-[#101116]">
-              <div className="relative aspect-[4/5] w-full overflow-hidden border-b border-[#24242C] bg-[#050505]">
-                <Image
-                  src={ORTHODOX_NYE_JUSTME_SILVER_MENU_SRC}
-                  alt={c.silverMenuAlt}
-                  title={c.silverMenuAlt}
-                  fill
-                  quality={92}
-                  sizes="(max-width: 1024px) 100vw, 48vw"
-                  className="object-cover"
-                />
+        {/* CAPITOLO 03 · CHAMPAGNE #EAE3D5: Menu Silver & Gold, Programma, Orari & Dress Code */}
+        <div className="border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
+          <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <section
+              id="menus"
+              data-official-menus
+              data-lightbox-group="orthodox-menus"
+              className="space-y-8"
+            >
+              <div className="border-b border-[#050505] pb-4">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  {s17.menusEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                  {c.menusHeading}
+                </h2>
+                <p className="mt-1 text-sm text-[#3D3830]">{c.menusSubheading}</p>
               </div>
-              <div className="flex flex-1 flex-col justify-between p-6">
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="font-serif text-2xl font-bold text-[#F6F1E7]">{c.silverMenuTitle}</h3>
-                    <span className="border border-[#C9A84C] bg-[#C9A84C]/15 px-3 py-1 text-base font-bold text-[#C9A84C]">
-                      {c.silverMenuPrice}
-                    </span>
-                  </div>
-                  <p className="mt-2 text-xs font-semibold text-emerald-300">{c.silverBeverages}</p>
-                  <div className="mt-5 space-y-4">
-                    {c.silverCourses.map((course) => (
-                      <div key={course.course} className="border-l-2 border-[#C9A84C] pl-3.5">
-                        <div className="text-[11px] font-bold tracking-wider text-[#C9A84C]">
-                          {course.course}
-                        </div>
-                        <div className="mt-0.5 text-sm font-bold text-[#F6F1E7]">{course.dish}</div>
-                        <p className="mt-1 text-xs leading-relaxed text-[#C2B9AA]">{course.details}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="mt-6 pt-4">
-                  <a
-                    href="#official-tickets-ecommerce"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
+
+              <div className="space-y-10">
+                {menusList.map((menu) => (
+                  <article
+                    key={menu.id}
+                    className="grid grid-cols-1 gap-6 border-b border-[#050505]/20 pb-8 last:border-0 last:pb-0 lg:grid-cols-12 lg:items-start lg:gap-10"
                   >
-                    {c.silverMenuTitle} · {c.silverMenuPrice} →
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            {/* Gold 80 EUR */}
-            <article className="flex flex-col border border-[#C9A84C]/60 bg-[#12100B]">
-              <div className="relative aspect-[4/5] w-full overflow-hidden border-b border-[#C9A84C]/30 bg-[#050505]">
-                <Image
-                  src={ORTHODOX_NYE_JUSTME_GOLD_MENU_SRC}
-                  alt={c.goldMenuAlt}
-                  title={c.goldMenuAlt}
-                  fill
-                  quality={92}
-                  sizes="(max-width: 1024px) 100vw, 48vw"
-                  className="object-cover"
-                />
-              </div>
-              <div className="flex flex-1 flex-col justify-between p-6">
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="font-serif text-2xl font-bold text-[#F6F1E7]">{c.goldMenuTitle}</h3>
-                    <span className="bg-[#C9A84C] px-3 py-1 text-base font-bold text-[#050505]">
-                      {c.goldMenuPrice}
-                    </span>
-                  </div>
-                  <p className="mt-2 text-xs font-semibold text-emerald-300">{c.goldBeverages}</p>
-                  <div className="mt-5 space-y-4">
-                    {c.goldCourses.map((course) => (
-                      <div key={course.course} className="border-l-2 border-[#C9A84C] pl-3.5">
-                        <div className="text-[11px] font-bold tracking-wider text-[#C9A84C]">
-                          {course.course}
+                    <div className="lg:col-span-7">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#050505]/20 pb-3">
+                        <div>
+                          <h3 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
+                            {menu.title}
+                          </h3>
                         </div>
-                        <div className="mt-0.5 text-sm font-bold text-[#F6F1E7]">{course.dish}</div>
-                        <p className="mt-1 text-xs leading-relaxed text-[#C2B9AA]">{course.details}</p>
+                        <span className="shrink-0 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.04em] text-[#F6F1E7]">
+                          {menu.price}
+                        </span>
                       </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="mt-6 pt-4">
-                  <a
-                    href="#official-tickets-ecommerce"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
-                  >
-                    {c.goldMenuTitle} · {c.goldMenuPrice} →
-                  </a>
-                </div>
+                      <dl className="mt-4 divide-y divide-[#050505]/14 text-sm">
+                        {menu.courses.map((course) => (
+                          <div key={`${menu.id}-${course.course}`} className="py-2.5">
+                            <dt className="font-mono text-xs font-bold uppercase tracking-wide text-[#4A453E]">
+                              {course.course}
+                            </dt>
+                            <dd className="mt-0.5 text-sm font-semibold leading-relaxed text-[#050505] sm:text-base">
+                              {course.dish}
+                            </dd>
+                            <dd className="mt-0.5 text-xs leading-relaxed text-[#3D3830] sm:text-sm">
+                              {course.details}
+                            </dd>
+                          </div>
+                        ))}
+                      </dl>
+                      <p className="mt-4 border-l-2 border-[#050505] pl-3.5 text-xs font-semibold italic text-[#24201B] sm:text-sm">
+                        {menu.subtitle}
+                      </p>
+                    </div>
+                    <div className="lg:col-span-5">
+                      <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]">
+                        <Image
+                          src={menu.imageSrc}
+                          alt={menu.imageAlt}
+                          title={menu.imageAlt}
+                          fill
+                          quality={92}
+                          sizes="(max-width: 1024px) 100vw, 48vw"
+                          className="object-cover"
+                        />
+                      </div>
+                    </div>
+                  </article>
+                ))}
               </div>
-            </article>
-          </div>
-        </section>
+            </section>
 
-        {/* 3. Overview, Evening Description & Timeline */}
-        <section id="overview" className="mt-10 scroll-mt-28 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10">
-          <div className="space-y-2">
-            <h2 className="font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">{c.overviewHeading}</h2>
-            <p className="text-sm text-[#C9A84C]">{c.subtitle}</p>
-          </div>
+            <section id="overview" className="space-y-6">
+              <div className="border-b border-[#050505] pb-4">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  {s17.programEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                  {c.overviewHeading}
+                </h2>
+              </div>
 
-          <div className="space-y-4 text-base leading-relaxed text-[#EAE3D5]">
-            {c.overviewParagraphs.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
-          </div>
+              <ul className="grid grid-cols-1 divide-y divide-[#050505]/15 border-b border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                {c.highlights.map((item) => (
+                  <li key={item} className="py-3 text-sm font-medium leading-relaxed text-[#050505] sm:text-base">
+                    • {item}
+                  </li>
+                ))}
+              </ul>
 
-          <div className="border-t border-[#202028] pt-6">
-            <h3 className="font-serif text-xl font-bold text-[#F6F1E7]">{c.timelineHeading}</h3>
-            <p className="mt-1 text-sm text-[#C2B9AA]">{c.timelineSubheading}</p>
-            <div className="mt-5 divide-y divide-[#F6F1E7]/12 border-y border-[#F6F1E7]/12">
-              {c.timelineSteps.map((step) => (
-                <div
-                  key={step.time}
-                  className="flex flex-col gap-2 py-4 sm:flex-row sm:items-start sm:gap-5"
-                >
-                  <span className="inline-block w-28 shrink-0 border border-[#C9A84C]/50 bg-[#C9A84C]/10 px-2.5 py-1 text-center text-xs font-bold text-[#C9A84C]">
-                    {step.time}
-                  </span>
+              <div className="space-y-3 pt-1">
+                {c.overviewParagraphs.map((paragraph, i) => (
+                  <p key={i} className="max-w-[68ch] text-base leading-relaxed text-[#24201B]">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+
+              <div className="border-t border-[#050505]/20 pt-6">
+                <h3 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
+                  {c.timelineHeading}
+                </h3>
+                <p className="mt-1 text-sm text-[#3D3830]">{c.timelineSubheading}</p>
+                <ol className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-t border-[#050505]/15 md:grid-cols-2 md:gap-x-8 lg:grid-cols-3">
+                  {c.timelineSteps.map((step) => (
+                    <li key={step.time} className="py-3.5">
+                      <span className="inline-block bg-[#050505] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[#F6F1E7]">
+                        {step.time}
+                      </span>
+                      <p className="mt-1.5 text-sm font-bold text-[#050505]">{step.title}</p>
+                      <p className="mt-0.5 text-xs leading-relaxed text-[#3D3830] sm:text-sm">{step.detail}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              <div id="contest-dresscode" className="space-y-5 border-t border-[#050505]/20 pt-6">
+                <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
-                    <div className="font-semibold text-[#F6F1E7]">{step.title}</div>
-                    <p className="mt-1 text-sm leading-relaxed text-[#C2B9AA]">{step.detail}</p>
+                    <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
+                      {c.contestSubheading}
+                    </p>
+                    <h3 className="mt-1 font-display text-xl font-bold uppercase text-[#050505] sm:text-2xl">
+                      {c.contestHeading}
+                    </h3>
+                  </div>
+                  <span className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase text-[#F6F1E7]">
+                    {c.contestPrizeBadge}
+                  </span>
+                </div>
+                <div className="space-y-2 text-sm leading-relaxed text-[#24201B] sm:text-base">
+                  {c.contestParagraphs.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+                <div className="border-l-2 border-[#050505] pl-4">
+                  <p className="font-display text-lg font-bold text-[#050505]">{c.contestPrizeTitle}</p>
+                  <p className="mt-1 text-sm text-[#24201B]">{c.contestPrizeDetails}</p>
+                </div>
+                <div className="grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8 md:divide-y-0">
+                  <div className="py-4">
+                    <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-[#050505]">
+                      {c.dressCodeOkTitle}
+                    </h4>
+                    <ul className="mt-2.5 space-y-1.5 text-sm text-[#24201B]">
+                      {c.dressCodeOkItems.map((item) => (
+                        <li key={item}>• {item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="py-4">
+                    <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                      {c.dressCodeNoTitle}
+                    </h4>
+                    <ul className="mt-2.5 space-y-1.5 text-sm text-[#3D3830]">
+                      {c.dressCodeNoItems.map((item) => (
+                        <li key={item}>• {item}</li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Cross Banners: JustMe Club + Dec 31 Gatsby NYE */}
-        <section
-          data-no-lightbox="true"
-          data-event-crosslink-cards="orthodox-nye-justme"
-          className="mt-10"
-        >
-          <HumanEventCarousel locale={locale}>
-          <div className="flex flex-col justify-between gap-4 border border-[#24242C] bg-[#0D0E13] p-5">
-            <div className="space-y-4">
-              <Link
-                href={justMeClubHref}
-                className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
-              >
-                <Image
-                  src="/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp"
-                  alt={c.venueBannerTitle}
-                  fill
-                  quality={92}
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                />
-              </Link>
-              <div>
-                <span className="text-[11px] font-bold tracking-wider text-[#C9A84C]">
-                  {c.venueBannerEyebrow}
-                </span>
-                <h3 className="mt-1 font-serif text-lg font-bold text-[#F6F1E7]">{c.venueBannerTitle}</h3>
-                <p className="mt-1 text-xs leading-relaxed text-[#C2B9AA]">{c.venueBannerDesc}</p>
               </div>
-            </div>
-            <Link
-              href={justMeClubHref}
-              className="inline-flex min-h-[44px] w-full items-center justify-center border border-[#C9A84C] bg-[#C9A84C]/10 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:bg-[#C9A84C] hover:text-[#050505]"
-            >
-              {c.venueBannerCta}
-            </Link>
+            </section>
           </div>
-
-          <div className="flex flex-col justify-between gap-4 border border-[#8B1E2B]/60 bg-[#120A0D] p-5">
-            <div className="space-y-4">
-              <Link
-                href={dec31NyeHref}
-                className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
-              >
-                <Image
-                  src="/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-                  alt={c.dec31BannerTitle}
-                  fill
-                  quality={92}
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                />
-              </Link>
-              <div>
-                <span className="text-[11px] font-bold tracking-wider text-[#E69A9A]">
-                  {c.dec31BannerEyebrow}
-                </span>
-                <h3 className="mt-1 font-serif text-lg font-bold text-[#F6F1E7]">{c.dec31BannerTitle}</h3>
-                <p className="mt-1 text-xs leading-relaxed text-[#EAE3D5]">{c.dec31BannerDesc}</p>
-              </div>
-            </div>
-            <Link
-              href={dec31NyeHref}
-              className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#F6F1E7] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
-            >
-              {c.dec31BannerCta}
-            </Link>
-          </div>
-          </HumanEventCarousel>
-        </section>
-
-        {/* 4. Theme, Dress Code & 4-Star Mountain Contest */}
-        <section id="contest-dresscode" className="mt-10 scroll-mt-28 space-y-6 border border-[#8B1E2B]/50 bg-[#0D0A0C] p-6 sm:p-10">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="text-xs font-bold tracking-wider text-[#E69A9A]">{c.contestSubheading}</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">{c.contestHeading}</h2>
-            </div>
-            <span className="border border-[#C9A84C] bg-[#C9A84C]/15 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-[#C9A84C]">
-              {c.contestPrizeBadge}
-            </span>
-          </div>
-
-          <div className="space-y-3 text-base leading-relaxed text-[#EAE3D5]">
-            {c.contestParagraphs.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
-          </div>
-
-          <div className="border border-[#C9A84C]/50 bg-[#14110B] p-5">
-            <h3 className="font-serif text-lg font-bold text-[#C9A84C]">{c.contestPrizeTitle}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-[#EAE3D5]">{c.contestPrizeDetails}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-            <div className="border border-emerald-700/50 bg-[#0B120E] p-5">
-              <h3 className="text-sm font-bold uppercase tracking-wider text-emerald-300">{c.dressCodeOkTitle}</h3>
-              <ul className="mt-3 space-y-2 text-sm text-[#EAE3D5]">
-                {c.dressCodeOkItems.map((item) => (
-                  <li key={item}>✓ {item}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="border border-[#8B1E2B]/60 bg-[#140B0D] p-5">
-              <h3 className="text-sm font-bold uppercase tracking-wider text-[#F29999]">{c.dressCodeNoTitle}</h3>
-              <ul className="mt-3 space-y-2 text-sm text-[#EAE3D5]">
-                {c.dressCodeNoItems.map((item) => (
-                  <li key={item}>✕ {item}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        {/* 5. Recensioni Clienti Verificate (subito prima della sezione Pagamenti) */}
-        <div className="mt-10">
-          <VerifiedClientReviewsSection
-            locale={loc}
-            venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
-            venueHint="justme"
-            variant="dark"
-          />
         </div>
 
-        {/* 6. Tickets & VIP Privé Pricing Grid — Sezione Pagamenti */}
-        <section id="tickets-vip" className="mt-10 scroll-mt-28 space-y-6 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
-          {structuredPricing ? (
-            <>
+        {/* CAPITOLO 04 · RECENSIONI CLIENTI VERIFICATE */}
+        <VerifiedClientReviewsSection
+          locale={loc}
+          venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
+          venueHint="justme"
+          variant="dark"
+        />
+
+        {/* CAPITOLO 05 · CARTA CALDA #F6F1E7: Sezione Pagamenti, Biglietteria Diretta & Plinto Concierge */}
+        <div id="tickets-vip" className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
+          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+            {structuredPricing ? (
               <CapodannoOfficialPricingTable
                 locale={loc}
                 venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
@@ -655,147 +660,204 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
                 pack={structuredPricing}
                 conciergeWhatsAppHref={whatsappVipHref}
               />
-              <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">
-                {c.vipConciergeNote}
+            ) : (
+              <div className="space-y-5">
+                <div className="border-b border-[#050505] pb-4">
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                    {s17.pricingEyebrow}
+                  </p>
+                  <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                    {c.ticketsHeading}
+                  </h2>
+                  <p className="mt-1 text-sm text-[#3D3830]">{c.ticketsSubheading}</p>
+                </div>
+                <SinglePassVenueModule locale={locale} venueId="justme-orthodox" />
+              </div>
+            )}
+
+            <p className="border-l-2 border-[#050505] bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">
+              {c.vipConciergeNote}
+            </p>
+
+            <div className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8">
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                {s17.conciergeEyebrow}
               </p>
-            </>
-          ) : (
-            <>
-              <div>
-                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                  TARIFFE UFFICIALI & PRENOTAZIONE
-                </p>
-                <h2 className="mt-1 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">{c.ticketsHeading}</h2>
-                <p className="mt-1 text-sm text-[#3D3830]">{c.ticketsSubheading}</p>
+              <h2 className="mt-1 font-display text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
+                {s17.conciergeHeading}
+              </h2>
+              <p className="mt-2 max-w-[56ch] text-sm leading-relaxed text-[#C2B9AA]">
+                {interpolateLayoutTpl(s17.conciergeSubtitleTpl, { venue: ORTHODOX_NYE_JUSTME_VENUE.name })}
+              </p>
+              <div className="mt-5 flex flex-col gap-3 md:flex-row md:flex-wrap">
+                <a
+                  href={whatsappGeneralHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-event-cta-kind="table"
+                  className="inline-flex min-h-[48px] items-center justify-center bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                >
+                  WhatsApp {SITE_CONTACT.whatsapp.number}
+                </a>
+                <a
+                  href={`mailto:${SITE_CONTACT.email}`}
+                  className="inline-flex min-h-[48px] items-center justify-center border border-[#EAE3D5]/32 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:border-[#EAE3D5]"
+                >
+                  {SITE_CONTACT.email}
+                </a>
+                <Link
+                  href={capodannoPath(loc)}
+                  className="inline-flex min-h-[48px] items-center justify-center border border-[#EAE3D5]/32 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:bg-[#EAE3D5] hover:text-[#050505]"
+                >
+                  {c.breadcrumbSpecial} →
+                </Link>
               </div>
-              <SinglePassVenueModule locale={locale} venueId="justme-orthodox" />
-              <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">{c.vipConciergeNote}</p>
-            </>
-          )}
-        </section>
-
-        {/* Alla fine della sezione Pagamenti: Rimando tramite sezione separata a justme-orthodox in /single-pass */}
-        <div className="mt-6">
-          <SinglePassEventReferralSection
-            locale={loc}
-            venueName={c.h1}
-            referral={orthodoxSinglePassReferral}
-          />
-        </div>
-
-        {/* 7. Official 6-Step 100% Prepayment Terms */}
-        <section id="payment-terms" className="mt-10 scroll-mt-28 space-y-5 border-t border-[#F6F1E7]/15 pt-8">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C9A84C]">{paymentTerms.eyebrow}</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-[#F6F1E7]">{paymentTerms.heading}</h2>
             </div>
-            <span className="border border-[#C9A84C]/60 bg-[#C9A84C]/10 px-3 py-1 text-xs font-bold text-[#C9A84C]">
-              {paymentTerms.methodsBadge}
-            </span>
           </div>
-
-          <p className="text-sm text-[#C2B9AA]">{paymentTerms.subtitle}</p>
-
-          <ol className="list-none pl-0 grid grid-cols-1 divide-y divide-[#F6F1E7]/12 border-y border-[#F6F1E7]/12 md:grid-cols-2 md:gap-x-8 md:divide-y-0 lg:grid-cols-3">
-            {paymentTerms.steps.map((step, index) => (
-              <li key={step} className="flex items-start gap-3 py-4 text-sm text-[#EAE3D5] md:border-b md:border-[#F6F1E7]/12">
-                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center bg-[#C9A84C] font-mono text-xs font-bold tabular-nums text-[#050505]">
-                  {index + 1}
-                </span>
-                <span className="min-w-0 flex-1 leading-relaxed">
-                  {step.replace(/^\s*(?:\(\d+\)|[\d\u0660-\u0669\u06F0-\u06F9]+[.):、-])\s*/u, '')}
-                </span>
-              </li>
-            ))}
-          </ol>
-
-          <p className="text-xs text-[#C2B9AA]">{paymentTerms.note}</p>
-        </section>
-
-        {/* 8. FAQ Section */}
-        <section id="faq" className="mt-10 scroll-mt-28 space-y-5 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
-          <h2 className="font-serif text-2xl font-bold text-[#050505] sm:text-3xl">{c.faqHeading}</h2>
-          <div className="divide-y divide-[#050505]/15 border-y border-[#050505]/15 bg-[#FFFFFF] px-5">
-            {c.faqs.map((faq, idx) => (
-              <details
-                key={faq.q}
-                open={idx < 2}
-                className="group py-4"
-              >
-                <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 font-bold text-[#050505] marker:hidden">
-                  <span>{faq.q}</span>
-                  <span className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                </summary>
-                <p className="pt-2 text-sm leading-relaxed text-[#24201B]">{faq.a}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
-        {/* 9. Sezione Concierge & Trasparenza alla fine, dopo le Domande Frequenti */}
-        <div className="mt-10">
-          <EventConciergeEndSection
-            locale={loc}
-            venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
-            conciergeWhatsAppHref={whatsappGeneralHref}
-            feePanel={structuredPricing?.feePanel ?? null}
-            conciergePanel={structuredPricing?.conciergePanel ?? null}
-            mode="checkout-fee"
-            feeRatePercent={20}
-          />
         </div>
 
-        {/* 10. Logistics & Interactive Map */}
-        <section id="venue-map" className="mt-10 scroll-mt-28 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10">
-          <div>
-            <h2 className="font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">{c.logisticsHeading}</h2>
-            <p className="mt-1 text-sm text-[#C9A84C]">{c.mapHeading}</p>
-          </div>
+        {/* SEZIONE SEPARATA SINGLE PASS */}
+        <SinglePassEventReferralSection
+          locale={loc}
+          venueName={c.h1}
+          referral={orthodoxSinglePassReferral}
+        />
 
-          <div className="space-y-3 text-base leading-relaxed text-[#EAE3D5]">
-            {c.logisticsParagraphs.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
-          </div>
+        {/* CAPITOLO 06 · CARTA CALDA #F6F1E7: Condizioni Ufficiali, Protocollo Pagamenti & FAQ */}
+        <div className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
+          <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <section data-official-conditions className="bg-[#F6F1E7] text-[#050505]">
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                {s17.conditionsEyebrow}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                {s17.conditionsHeading}
+              </h2>
+              <ul className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                {s17.nyeConditions.map((cond) => (
+                  <li key={cond} className="py-3.5 text-xs leading-relaxed text-[#050505] sm:text-sm">
+                    {cond}
+                  </li>
+                ))}
+              </ul>
+            </section>
 
-          <div className="grid grid-cols-1 divide-y divide-[#F6F1E7]/12 border-y border-[#F6F1E7]/12 md:grid-cols-2 md:gap-x-8 md:divide-y-0 lg:grid-cols-4">
-            {c.logisticsFacts.map((item) => (
-              <div key={item.label} className="py-3.5 md:border-b md:border-[#F6F1E7]/12">
-                <div className="text-[11px] font-bold uppercase tracking-wider text-[#C9A84C]">{item.label}</div>
-                <div className="mt-1 text-xs font-medium text-[#F6F1E7]">{item.value}</div>
+            <section
+              id="payment-terms"
+              data-payment-terms-35
+              className="border-t border-[#050505]/20 bg-[#F6F1E7] pt-8 text-[#050505]"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                  {paymentTerms.heading}
+                </h2>
+                <span className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold text-[#F6F1E7]">
+                  {paymentTerms.methodsBadge}
+                </span>
               </div>
-            ))}
-          </div>
+              <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#3D3830]">
+                {paymentTerms.subtitle}
+              </p>
+              <ol className="mt-5 list-none pl-0 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8 md:divide-y-0 lg:grid-cols-3">
+                {paymentTerms.steps.map((step, index) => (
+                  <li
+                    key={step}
+                    className="flex items-start gap-3 py-4 text-[#050505] md:border-b md:border-[#050505]/15"
+                  >
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center bg-[#050505] font-mono text-xs font-bold tabular-nums text-[#F6F1E7]">
+                      {index + 1}
+                    </span>
+                    <span className="min-w-0 flex-1 text-sm leading-relaxed text-[#050505]">
+                      {step.replace(/^\s*(?:\(\d+\)|[\d\u0660-\u0669\u06F0-\u06F9]+[.):、-])\s*/u, '')}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-4 border-l-2 border-[#050505] pl-3.5 text-xs font-medium leading-relaxed text-[#24201B] sm:text-[13px]">
+                {paymentTerms.note}
+              </p>
+            </section>
 
-          <EventVenueMap
-            id="orthodox-nye-justme-map-2027"
-            mapUrl={`https://www.google.com/maps?q=${encodeURIComponent(
-              `${ORTHODOX_NYE_JUSTME_VENUE.name} ${ORTHODOX_NYE_JUSTME_VENUE.address}`,
-            )}&output=embed`}
-            labels={{
-              loadMap: venueMapCopy.loadMap,
-              mapTitle: venueMapCopy.mapTitle.replace('{venue}', ORTHODOX_NYE_JUSTME_VENUE.name),
-              privacyLoadNotice: venueMapCopy.privacyLoadNotice,
-            }}
-          />
-
-          <div className="flex flex-wrap gap-3 pt-2">
-            <a
-              href="#official-tickets-ecommerce"
-              className="inline-flex min-h-[44px] items-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] hover:bg-[#DFBE63]"
+            <section
+              id="faq"
+              className="border-t border-[#050505]/20 bg-[#F6F1E7] pt-8 text-[#050505]"
             >
-              {c.ticketsCtaLabel}
-            </a>
-            <a
-              href={`mailto:${SITE_CONTACT.email}`}
-              className="inline-flex min-h-[44px] items-center border border-[#2A2A34] px-5 py-2.5 text-xs font-semibold text-[#F6F1E7] hover:border-[#C9A84C]"
-            >
-              {SITE_CONTACT.email}
-            </a>
+              <h2 className="font-display text-2xl font-bold uppercase text-[#050505]">
+                {c.faqHeading}
+              </h2>
+              <div className="mt-4 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
+                {c.faqs.map((faq, idx) => (
+                  <details key={faq.q} open={idx < 2} className="group py-4">
+                    <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 marker:hidden">
+                      <h3 className="text-sm font-bold text-[#050505] sm:text-base">{faq.q}</h3>
+                      <span
+                        className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45"
+                        aria-hidden="true"
+                      >
+                        +
+                      </span>
+                    </summary>
+                    <p className="pt-2 text-sm leading-relaxed text-[#3D3830]">{faq.a}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
           </div>
-        </section>
-      </div>
+        </div>
+
+        {/* CAPITOLO 07 · SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+        <EventConciergeEndSection
+          locale={loc}
+          venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
+          conciergeWhatsAppHref={whatsappGeneralHref}
+          feePanel={structuredPricing?.feePanel ?? null}
+          conciergePanel={structuredPricing?.conciergePanel ?? null}
+          mode="checkout-fee"
+          feeRatePercent={20}
+        />
+
+        {/* CAPITOLO 08 · NOTTE #050505: Logistica & Mappa Venue */}
+        <div className="bg-[#050505] pt-10 text-[#F6F1E7]">
+          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+            <section id="venue-map" className="space-y-4">
+              <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+                {c.mapHeading}
+              </h2>
+              <p className="text-sm text-[#C2B9AA]">
+                {ORTHODOX_NYE_JUSTME_VENUE.name} · {ORTHODOX_NYE_JUSTME_VENUE.address} · 19:30 – 05:00
+              </p>
+              <div className="space-y-2 text-sm leading-relaxed text-[#EAE3D5]">
+                {c.logisticsParagraphs.map((paragraph, idx) => (
+                  <p key={idx}>{paragraph}</p>
+                ))}
+              </div>
+              <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 border-y border-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8 md:divide-y-0 lg:grid-cols-4">
+                {c.logisticsFacts.map((item) => (
+                  <div key={item.label} className="py-3 md:border-b md:border-[#F6F1E7]/14">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                      {item.label}
+                    </dt>
+                    <dd className="mt-1 text-xs font-medium text-[#F6F1E7]">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <div className="pt-2">
+                <EventVenueMap
+                  id="orthodox-nye-justme-map-2027"
+                  mapUrl={`https://www.google.com/maps?q=${encodeURIComponent(
+                    `${ORTHODOX_NYE_JUSTME_VENUE.name} ${ORTHODOX_NYE_JUSTME_VENUE.address}`,
+                  )}&output=embed`}
+                  labels={{
+                    loadMap: venueMapCopy.loadMap,
+                    mapTitle: venueMapCopy.mapTitle.replace('{venue}', ORTHODOX_NYE_JUSTME_VENUE.name),
+                    privacyLoadNotice: venueMapCopy.privacyLoadNotice,
+                  }}
+                />
+              </div>
+            </section>
+          </div>
+        </div>
+      </article>
 
       <SeoAuthorityHub lang={loc} />
     </main>

@@ -2,8 +2,10 @@ import CapodannoHubView from '@/components/CapodannoHubView';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import EventConciergeEndSection from '@/components/EventConciergeEndSection';
 import EventImagesCarousel2s from '@/components/EventImagesCarousel2s';
+import EventVenueMap from '@/components/EventVenueMap';
 import VerifiedClientReviewsSection from '@/components/VerifiedClientReviewsSection';
 import Terrazza21BookingNotice from '@/components/Terrazza21BookingNotice';
+import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import {
   getEventLayoutSectionsCopy35,
   interpolateLayoutTpl,
@@ -937,45 +939,180 @@ export default async function EventPage({ params }: Props) {
             },
           };
 
+    const weeklyLayoutCopy = getEventLayoutSectionsCopy35(locale);
+    const ws17 = weeklyLayoutCopy.s17;
+    const weeklyMapCopy = getEventVenueCopy(locale as LocaleCode);
+    const weeklyFullAddress = weeklyVenue?.address?.streetAddress
+      ? `${weeklyVenue.address.streetAddress}, ${weeklyCityLabel}`
+      : `${weeklyEvent.clubName}, ${weeklyCityLabel}`;
+    const weeklyFaqsCombined = [
+      ...weeklyEvent.faqs.map((faq) => ({
+        q: isIt ? faq.q.it : faq.q.en,
+        a: isIt ? faq.a.it : faq.a.en,
+      })),
+      {
+        q: interpolateLayoutTpl(ws17.regFaq3QTpl, { venue: weeklyEvent.clubName }),
+        a: interpolateLayoutTpl(ws17.regFaq3ATpl, { venue: weeklyEvent.clubName }),
+      },
+      {
+        q: interpolateLayoutTpl(ws17.regFaq4QTpl, { venue: weeklyEvent.clubName }),
+        a: interpolateLayoutTpl(ws17.regFaq4ATpl, { venue: weeklyEvent.clubName }),
+      },
+    ];
+
     return (
-      <main data-layout-alt="alternativa-02-capitoli-colore-netto" className="min-h-screen bg-[#050505] text-[#F6F1E7]">
+      <main data-layout-alt="alternativa-02-capitoli-colore-netto" className="min-h-screen bg-[#050505] pb-20 text-[#F6F1E7]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
 
-        {/* CAPITOLO 01 — NOTTE #050505: Locandina 4:5 a pieno placeholder & Titolo */}
-        <section className="border-b border-[#F6F1E7]/14 bg-[#050505] pt-3 pb-8 sm:pt-4">
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-4 sm:px-6 lg:grid-cols-12 lg:items-start lg:gap-10 lg:px-8">
-            <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
-              <Image
-                src={weeklyEvent.image}
-                alt={title}
-                fill
-                quality={95}
-                priority
-                fetchPriority="high"
-                sizes="(max-width: 1080px) 100vw, 1080px"
-                className="object-cover"
-                referrerPolicy="no-referrer"
-              />
-            </div>
-            <div className="min-w-0 lg:col-span-7">
-              <div className="mb-3 flex flex-wrap gap-2">
-                <span className="bg-[#EAE3D5] px-3 py-1 font-mono text-xs font-extrabold uppercase tracking-wider text-[#050505]">
-                  {weeklyEvent.clubName}
-                </span>
-                <span className="border border-[#F6F1E7]/25 bg-[#141311] px-3 py-1 text-xs font-semibold text-[#EAE3D5]">
-                  {weeklyEvent.genres.join(' · ')}
-                </span>
-                <span className="border border-[#F6F1E7]/25 bg-[#141311] px-3 py-1 font-mono text-xs font-semibold capitalize text-[#C2B9AA]">
-                  {weeklyEvent.day}
-                </span>
+        {/* CAPITOLO 01 · NOTTE #050505: Locandina 4:5, Sintesi Rapida S17 & Indice Compatto */}
+        <section className="border-b border-[#F6F1E7]/14 bg-[#050505] pb-8 pt-3 sm:pt-4">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-[#C2B9AA] sm:mb-4">
+              <Link href={localePrefix(locale) || '/'} className="hover:text-[#F6F1E7]">
+                Nightlife Milan
+              </Link>
+              <span>/</span>
+              <Link href={`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}`} className="hover:text-[#F6F1E7]">
+                {getTocLabel35(locale, 'related')}
+              </Link>
+              <span>/</span>
+              <span className="font-medium text-[#F6F1E7]">{weeklyEvent.clubName}</span>
+            </nav>
+
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">
+              <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
+                <Image
+                  src={weeklyEvent.image}
+                  alt={title}
+                  fill
+                  quality={95}
+                  priority
+                  fetchPriority="high"
+                  sizes="(max-width: 1080px) 100vw, 1080px"
+                  className="object-cover"
+                  referrerPolicy="no-referrer"
+                />
               </div>
-              <h1 className="font-display text-3xl font-bold uppercase tracking-tight text-[#F6F1E7] sm:text-5xl">
-                {title}
-              </h1>
-              <p className="mt-3 max-w-2xl text-base text-[#C2B9AA] sm:text-lg">{weeklyEvent.target}</p>
+
+              <div className="min-w-0 lg:col-span-7">
+                <div className="mb-3 flex flex-wrap gap-2">
+                  <span className="bg-[#F6F1E7] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#050505]">
+                    {weeklyEvent.clubName}
+                  </span>
+                  <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
+                    {weeklyCityLabel}
+                  </span>
+                  <span className="bg-[#25D366] px-3 py-1 font-mono text-xs font-extrabold uppercase text-[#050505]">
+                    {weeklyEvent.day}
+                  </span>
+                </div>
+
+                <h1 className="font-display text-3xl font-bold uppercase leading-[1.03] text-[#F6F1E7] sm:text-5xl">
+                  {title}
+                </h1>
+                <p className="mt-2.5 max-w-[60ch] font-sans text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                  {weeklyEvent.target}
+                </p>
+
+                <section data-s17-summary-grid className="mt-6 border-t border-[#F6F1E7]/16">
+                  <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8">
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                        {ws17.pricesLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-display text-xl font-extrabold text-[#F6F1E7]">
+                        {priceText(weeklyEvent.pricing.club)}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ws17.hoursLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-mono text-sm font-bold capitalize tabular-nums text-[#F6F1E7]">
+                        {weeklyEvent.day} · 20:30 – 05:00
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ws17.targetLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {weeklySeoImages.targetLabel}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ws17.dressCodeLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {dressCode}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ws17.musicFormatLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {weeklyEvent.genres.join(' · ')}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ws17.addressLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {weeklyFullAddress}
+                      </dd>
+                    </div>
+                  </dl>
+                </section>
+
+                <nav aria-label={ws17.tocTitle} className="mt-4 border-t border-[#F6F1E7]/14 pt-4">
+                  <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#C2B9AA]">
+                    {ws17.tocTitle}
+                  </p>
+                  <ul className="flex gap-2 overflow-x-auto pb-1.5 text-xs font-bold md:flex-wrap md:overflow-visible md:pb-0">
+                    <li className="shrink-0">
+                      <a href="#galleria-seo" className="inline-flex min-h-[38px] items-center bg-[#EAE3D5] px-3.5 py-1.5 text-[#050505]">
+                        {getCapodannoMasterSeo35(locale).tocPhotos}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#programma-dettagli" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {getTocLabel35(locale, 'overview')}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#recensioni-clienti" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {weeklyLayoutCopy.reviews.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#tariffe-tavoli" className="inline-flex min-h-[38px] items-center bg-[#25D366] px-3.5 py-1.5 text-[#050505]">
+                        {ws17.pricesLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#faq-serata" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {weeklyLayoutCopy.faqFallback.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#servizio-concierge" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {weeklyLayoutCopy.concierge.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#mappa-locale-weekly" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {getTocLabel35(locale, 'clubs')}
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
             </div>
           </div>
         </section>
@@ -986,70 +1123,128 @@ export default async function EventPage({ params }: Props) {
           <BnplPaymentStrip locale={locale} placement="after-hero" />
         )}
 
-        <PageContextualToc
-          locale={locale}
-          items={[
-            ...(weeklySeoImages.gallery.length > 0
-              ? [{ id: 'galleria-seo', label: getCapodannoMasterSeo35(locale).tocPhotos }]
-              : []),
-            { id: 'programma-dettagli', label: getTocLabel35(locale, 'rules') },
-            { id: 'recensioni-clienti', label: getEventLayoutSectionsCopy35(locale).reviews.tocLabel },
-            { id: 'tariffe-tavoli', label: getTocLabel35(locale, 'pricing') },
-            { id: 'prenota-serata', label: getTocLabel35(locale, 'booking') },
-            { id: 'faq-serata', label: getTocLabel35(locale, 'faq') },
-            { id: 'servizio-concierge', label: getEventLayoutSectionsCopy35(locale).concierge.tocLabel },
-            { id: 'silo-correlati', label: getTocLabel35(locale, 'related') },
-          ]}
-        />
+        {/* CAPITOLO 02 · NOTTE #050505: Galleria 2s & Locandina Ufficiale */}
+        <div className="border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
+          <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
+            {weeklySeoImages.gallery.length > 0 ? (
+              <section
+                id="galleria-seo"
+                aria-label={weeklySeoImages.sectionHeading}
+                data-seo-flow-gallery={`weekly-${weeklyEvent.id}`}
+                className="space-y-6"
+              >
+                <div>
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                    {weeklySeoImages.eyebrow}
+                  </p>
+                  <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl">
+                    {weeklySeoImages.sectionHeading}
+                  </h2>
+                  <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                    {weeklySeoImages.sectionSubtitle}
+                  </p>
+                </div>
+                <EventImagesCarousel2s
+                  items={weeklySeoImages.gallery}
+                  locale={locale}
+                  venueName={weeklyEvent.clubName}
+                />
+              </section>
+            ) : null}
 
-        {/* CAPITOLO 02 — GALLERIA SERATA IN CAROSELLO 2S SUBITO DOPO BARRA PAGAMENTI FLESSIBILI (#050505) */}
-        {weeklySeoImages.gallery.length > 0 ? (
-          <section
-            id="galleria-seo"
-            aria-label={weeklySeoImages.sectionHeading}
-            data-seo-flow-gallery={`weekly-${weeklyEvent.id}`}
-            className="scroll-mt-24 border-b border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]"
-          >
-            <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-              <div className="space-y-2">
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
-                  {weeklySeoImages.eyebrow}
-                </p>
-                <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-                  {weeklySeoImages.sectionHeading}
-                </h2>
-                <p className="max-w-3xl text-sm text-[#C2B9AA]">
-                  {weeklySeoImages.sectionSubtitle}
-                </p>
+            <figure
+              id={weeklySeoImages.gallery.length === 0 ? 'galleria-seo' : undefined}
+              data-capodanno-poster-detail
+              className={`grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center lg:gap-10 ${
+                weeklySeoImages.gallery.length > 0 ? 'border-t border-[#F6F1E7]/16 pt-8' : ''
+              }`}
+            >
+              <div className="aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5">
+                <Image
+                  quality={95}
+                  src={weeklyEvent.image}
+                  alt={weeklySeoImages.poster.alt}
+                  width={1080}
+                  height={1350}
+                  sizes="(max-width: 1080px) 100vw, 1080px"
+                  className="block h-full w-full object-cover"
+                />
               </div>
-              <EventImagesCarousel2s
-                items={weeklySeoImages.gallery}
-                locale={locale}
-                venueName={weeklyEvent.clubName}
-              />
-            </div>
-          </section>
-        ) : null}
+              <figcaption className="space-y-3 lg:col-span-7">
+                <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.04em] text-[#F6F1E7]">
+                  {weeklySeoImages.poster.badgeLabel}
+                </span>
+                <p className="text-sm leading-relaxed text-[#EAE3D5]">
+                  <strong>{weeklySeoImages.targetPrefix}:</strong> {weeklySeoImages.targetLabel}
+                </p>
+                <p className="text-sm leading-relaxed text-[#C2B9AA]">
+                  <strong className="text-[#EAE3D5]">{weeklySeoImages.outfitPrefix}:</strong> {weeklySeoImages.outfitLabel}
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Descrizione della Serata, Esperienza & Dress Code */}
-        <section id="programma-dettagli" className="scroll-mt-24 border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
+        {/* CAPITOLO 03 · CHAMPAGNE #EAE3D5: Programma, Atmosfera, Dress Code & Orari */}
+        <section id="programma-dettagli" className="scroll-mt-24 border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-            <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-              {tr(locale, 'The Experience', "L'Esperienza")}
-            </h2>
-            <p className="max-w-3xl text-base leading-relaxed text-[#24201B] sm:text-lg">
+            <div className="border-b border-[#050505] pb-4">
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                {ws17.programEyebrow}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                {ws17.programHeading}
+              </h2>
+            </div>
+
+            <ul className="grid grid-cols-1 divide-y divide-[#050505]/15 border-b border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {weeklyEvent.clubName} · {weeklyFullAddress}
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {ws17.musicFormatLabel}: {weeklyEvent.genres.join(' · ')}
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {ws17.targetLabel}: {weeklyEvent.target}
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • WhatsApp Concierge 24/7 +39 351 912 7047
+              </li>
+            </ul>
+
+            <p className="max-w-[68ch] text-base leading-relaxed text-[#24201B]">
               {description}
             </p>
-            <div className="border border-[#050505] bg-[#FFFFFF] p-5 text-[#050505]">
-              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
-                {tr(locale, 'Dress Code', 'Dress Code')}
+            <p className="border-t border-[#050505]/15 pt-3 text-sm leading-relaxed text-[#3D3830]">
+              <strong className="text-[#050505]">{ws17.musicFormatLabel}:</strong> {weeklyEvent.genres.join(' · ')} ·{' '}
+              <strong className="text-[#050505]">{ws17.dressCodeLabel}:</strong> {dressCode}
+            </p>
+
+            <div className="border-t border-[#050505]/20 pt-6">
+              <h3 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
+                {interpolateLayoutTpl(ws17.scheduleHeadingTpl, { venue: weeklyEvent.clubName })}
               </h3>
-              <p className="mt-1.5 text-sm font-medium text-[#050505] sm:text-base">{dressCode}</p>
+              <ol className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-t border-[#050505]/15 md:grid-cols-3 md:gap-x-8 md:divide-y-0">
+                {[
+                  { time: '20:30', label: ws17.regularSchedule[0] },
+                  { time: '23:30', label: ws17.regularSchedule[1] },
+                  { time: '01:00', label: ws17.regularSchedule[2] },
+                ].map((step) => (
+                  <li key={step.time} className="py-3.5">
+                    <span className="inline-block bg-[#050505] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[#F6F1E7]">
+                      {step.time}
+                    </span>
+                    <p className="mt-1.5 text-sm font-medium leading-relaxed text-[#050505]">
+                      {step.label}
+                    </p>
+                  </li>
+                ))}
+              </ol>
             </div>
           </div>
         </section>
 
-        {/* CAPITOLO 04 — RECENSIONI CLIENTI VERIFICATE (subito prima della sezione Pagamenti) */}
+        {/* CAPITOLO 04 · RECENSIONI CLIENTI VERIFICATE */}
         <VerifiedClientReviewsSection
           locale={locale}
           venueName={weeklyEvent.clubName}
@@ -1057,127 +1252,137 @@ export default async function EventPage({ params }: Props) {
           variant="dark"
         />
 
-        {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Sezione Pagamenti, Tavoli VIP & Prenotazione */}
+        {/* CAPITOLO 05 · CARTA CALDA #F6F1E7: Prezzi, Formule, Tavoli VIP & Plinto Concierge */}
         <section id="tariffe-tavoli" className="scroll-mt-24 border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-            <div className="space-y-4 lg:col-span-7">
-              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                01 · TARIFFE & FORMULE D&apos;INGRESSO
-              </p>
-              <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-                {tr(locale, 'Pricing & VIP Tables', 'Prezzi & Tavoli VIP')}
-              </h2>
-              <div className="divide-y divide-[#050505]/18 border-y border-[#050505]/20">
+          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+            <div>
+              <div className="border-b border-[#050505] pb-4">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  {ws17.pricingEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                  {interpolateLayoutTpl(ws17.pricingHeadingTpl, { venue: weeklyEvent.clubName })}
+                </h2>
+              </div>
+
+              <div className="mt-4 divide-y divide-[#050505]/18 border-y border-[#050505]/25">
                 {weeklyEvent.pricing.aperitif && (
-                  <div className="py-4 text-[#050505]">
-                    <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
-                      {tr(locale, 'Aperitif', 'Aperitivo')}
-                    </h3>
-                    <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
+                  <div className="flex flex-wrap items-baseline justify-between gap-4 py-4">
+                    <div>
+                      <h3 className="font-display text-xl font-bold text-[#050505]">
+                        {tr(locale, 'Royal Aperitif & Dinner', 'Aperitivo Royal & Cena')}
+                      </h3>
+                      <p className="mt-0.5 text-sm text-[#3D3830]">{ws17.regularSchedule[0]}</p>
+                    </div>
+                    <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
                       {priceText(weeklyEvent.pricing.aperitif)}
-                    </p>
+                    </span>
                   </div>
                 )}
-                <div className="py-4 text-[#050505]">
-                  <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
-                    {tr(locale, 'Club Entry', 'Ingresso Club')}
-                  </h3>
-                  <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
+                <div className="flex flex-wrap items-baseline justify-between gap-4 py-4">
+                  <div>
+                    <h3 className="font-display text-xl font-bold text-[#050505]">
+                      {tr(locale, 'Club Entry & Guest List', 'Ingresso Club & Lista')}
+                    </h3>
+                    <p className="mt-0.5 text-sm text-[#3D3830]">{ws17.regularSchedule[1]}</p>
+                  </div>
+                  <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
                     {priceText(weeklyEvent.pricing.club)}
-                  </p>
+                  </span>
                 </div>
-                <div className="py-4 text-[#050505]">
-                  <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
-                    {tr(locale, 'VIP Tables', 'Tavoli VIP')}
-                  </h3>
-                  <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
+                <div className="flex flex-wrap items-baseline justify-between gap-4 py-4">
+                  <div>
+                    <h3 className="font-display text-xl font-bold text-[#050505]">
+                      {tr(locale, 'VIP Privé Bottle Tables', 'Tavoli VIP Privé con Bottiglie')}
+                    </h3>
+                    <p className="mt-0.5 text-sm text-[#3D3830]">{ws17.regularConditions[2]}</p>
+                  </div>
+                  <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
                     {priceText(weeklyEvent.pricing.tables)}
-                  </p>
-                  <p className="mt-1 text-xs text-[#3D3830]">
-                    {tr(
-                      locale,
-                      'Prices vary based on location and number of guests.',
-                      'I prezzi variano in base alla posizione e al numero di ospiti.',
-                    )}
-                  </p>
+                  </span>
                 </div>
               </div>
             </div>
 
-            <aside id="prenota-serata" className="scroll-mt-24 border border-[#050505] bg-[#050505] p-6 text-[#F6F1E7] lg:col-span-5">
+            {getBgBsListinoForNight(`v-${weeklyEvent.clubSlug}`, weeklyEvent.day) ? (
+              <BergamoBresciaListinoSection
+                locale={locale}
+                venueId={`v-${weeklyEvent.clubSlug}`}
+                venueName={weeklyEvent.clubName}
+                bookingHref={weeklyWaHref}
+                day={weeklyEvent.day}
+              />
+            ) : null}
+
+            <div id="prenota-serata" className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8">
               <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                CONCIERGE UFFICIALE
+                {ws17.conciergeEyebrow}
               </p>
-              <h3 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
-                {tr(locale, 'Event Details & Booking', 'Dettagli & Prenotazione')}
+              <h3 className="mt-1 font-display text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
+                {ws17.conciergeHeading}
               </h3>
-              <div className="mt-4 space-y-3 border-y border-[#F6F1E7]/15 py-4 text-sm">
-                <div className="flex justify-between gap-3">
-                  <span className="text-[#C2B9AA]">{tr(locale, 'Day', 'Giorno')}</span>
-                  <span className="font-bold capitalize text-[#F6F1E7]">{weeklyEvent.day}</span>
-                </div>
-                <div className="flex justify-between gap-3">
-                  <span className="text-[#C2B9AA]">{tr(locale, 'Target', 'Target')}</span>
-                  <span className="text-right font-semibold text-[#F6F1E7]">{weeklyEvent.target}</span>
-                </div>
-                <div className="flex justify-between gap-3">
-                  <span className="text-[#C2B9AA]">{tr(locale, 'Music', 'Musica')}</span>
-                  <span className="text-right font-semibold text-[#F6F1E7]">
-                    {weeklyEvent.genres.join(', ')}
-                  </span>
-                </div>
-              </div>
-              <div className="mt-5 space-y-3">
+              <p className="mt-2 max-w-[56ch] text-sm leading-relaxed text-[#C2B9AA]">
+                {interpolateLayoutTpl(ws17.conciergeSubtitleTpl, { venue: weeklyEvent.clubName })}
+              </p>
+              <div className="mt-5 flex flex-col gap-3 md:flex-row md:flex-wrap">
                 <a
                   href={weeklyWaHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex min-h-[48px] w-full items-center justify-center gap-2 bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                  data-event-cta-kind="table"
+                  className="inline-flex min-h-[48px] items-center justify-center bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
                 >
-                  {tr(locale, 'Book on WhatsApp', 'Prenota su WhatsApp')}
+                  WhatsApp {CONTACT.whatsapp.number}
                 </a>
                 {weeklyEvent.xceedLink && (
                   <a
                     href={weeklyEvent.xceedLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex min-h-[48px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
+                    className="inline-flex min-h-[48px] items-center justify-center bg-[#EAE3D5] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
                   >
-                    {tr(locale, 'Buy on Xceed', 'Acquista su Xceed')}
+                    {ws17.officialTicketsCta} →
                   </a>
                 )}
+                <a
+                  href="mailto:concierge@nightlifemilan.com"
+                  className="inline-flex min-h-[48px] items-center justify-center border border-[#EAE3D5]/32 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:border-[#EAE3D5]"
+                >
+                  concierge@nightlifemilan.com
+                </a>
               </div>
-            </aside>
+            </div>
           </div>
         </section>
 
-        {/* CAPITOLO 05A — Listino ufficiale dei locali Bergamo/Brescia (Setai, Capogiro, Number One) */}
-        {getBgBsListinoForNight(`v-${weeklyEvent.clubSlug}`, weeklyEvent.day) ? (
-          <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
-            <BergamoBresciaListinoSection
-              locale={locale}
-              venueId={`v-${weeklyEvent.clubSlug}`}
-              venueName={weeklyEvent.clubName}
-              bookingHref={weeklyWaHref}
-              day={weeklyEvent.day}
-            />
-          </div>
-        ) : null}
-
-        {/* CAPITOLO 06 — CARTA CALDA #F6F1E7: Domande Frequenti */}
+        {/* CAPITOLO 06 · CARTA CALDA #F6F1E7: Condizioni Ufficiali & Domande Frequenti */}
         <section id="faq-serata" className="scroll-mt-24 border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
-          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <div className="border border-[#050505] bg-[#FFFFFF] p-5 sm:p-8">
-              <h2 className="font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-                {tr(locale, 'Frequently Asked Questions', 'Domande Frequenti')}
+          <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <div data-official-conditions>
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                {ws17.conditionsEyebrow}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                {ws17.conditionsHeading}
               </h2>
-              <div className="mt-5 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
-                {weeklyEvent.faqs.map((faq, index) => (
-                  <details key={index} open={index < 2} className="group py-4">
+              <ul className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                {ws17.regularConditions.map((cond) => (
+                  <li key={cond} className="py-3.5 text-xs leading-relaxed text-[#050505] sm:text-sm">
+                    {cond}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="border-t border-[#050505]/20 pt-8">
+              <h2 className="font-display text-2xl font-bold uppercase text-[#050505]">
+                {weeklyLayoutCopy.faqFallback.tocLabel}
+              </h2>
+              <div className="mt-4 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
+                {weeklyFaqsCombined.map((faq, index) => (
+                  <details key={`${faq.q}-${index}`} open={index < 2} className="group py-4">
                     <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 marker:hidden">
-                      <h3 className="text-sm font-bold text-[#050505] sm:text-base">
-                        {isIt ? faq.q.it : faq.q.en}
-                      </h3>
+                      <h3 className="text-sm font-bold text-[#050505] sm:text-base">{faq.q}</h3>
                       <span
                         className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45"
                         aria-hidden="true"
@@ -1185,9 +1390,7 @@ export default async function EventPage({ params }: Props) {
                         +
                       </span>
                     </summary>
-                    <p className="pt-2 text-sm leading-relaxed text-[#3D3830]">
-                      {isIt ? faq.a.it : faq.a.en}
-                    </p>
+                    <p className="pt-2 text-sm leading-relaxed text-[#3D3830]">{faq.a}</p>
                   </details>
                 ))}
               </div>
@@ -1195,13 +1398,34 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        {/* CAPITOLO 07 — SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+        {/* CAPITOLO 07 · SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
         <EventConciergeEndSection
           locale={locale}
           venueName={weeklyEvent.clubName}
           conciergeWhatsAppHref={weeklyWaHref}
           mode="reservation"
         />
+
+        {/* CAPITOLO 08 · NOTTE #050505: Mappa Venue */}
+        <div id="mappa-locale-weekly" className="mx-auto max-w-5xl px-4 pt-10 sm:px-6 lg:px-8">
+          <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+            {interpolateLayoutTpl(ws17.mapHeadingTpl, { venue: weeklyEvent.clubName })}
+          </h2>
+          <p className="mt-1 text-sm text-[#C2B9AA]">
+            {weeklyFullAddress} · {weeklyEvent.day}
+          </p>
+          <div className="mt-4">
+            <EventVenueMap
+              id={`weekly-venue-map-${weeklyEvent.id}`}
+              mapUrl={`https://www.google.com/maps?q=${encodeURIComponent(weeklyFullAddress)}&output=embed`}
+              labels={{
+                loadMap: weeklyMapCopy.loadMap,
+                mapTitle: weeklyMapCopy.mapTitle.replace('{venue}', weeklyEvent.clubName),
+                privacyLoadNotice: weeklyMapCopy.privacyLoadNotice,
+              }}
+            />
+          </div>
+        </div>
 
         <SeoAuthorityHub lang={locale as LocaleCode} pageKey={`/events/${slug}`} pagePath={`${localePrefix(locale)}/events/${slug}`} />
       </main>
@@ -1434,6 +1658,22 @@ export default async function EventPage({ params }: Props) {
   const heroDims = getPublicImageDimensions(eventHeroImage, { width: 1080, height: 1350 });
   const isHeroPortrait4x5 = heroDims.height > heroDims.width;
 
+  const stdLayoutCopy = getEventLayoutSectionsCopy35(locale);
+  const ss17 = stdLayoutCopy.s17;
+  const stdMapCopy = getEventVenueCopy(locale as LocaleCode);
+  const stdFullAddress = String(
+    eventBatchValues?.address ||
+      `${venue.address.streetAddress}, ${locale === 'pt' ? 'Milão' : venue.address.addressLocality || 'Milano'}`,
+  );
+  const stdDressLabel =
+    eventBatchValues?.dressCode ||
+    standardSeoImages.outfitLabel;
+  const stdPriceSummary =
+    pricePhrase ||
+    (event.pricing.entry === null
+      ? eventText(locale, 'On request', 'Su richiesta', 'Sob consulta')
+      : entryText || ss17.pricesLabel);
+
   return (
     <>
       <script
@@ -1452,137 +1692,281 @@ export default async function EventPage({ params }: Props) {
       )}
 
       <main data-layout-alt="alternativa-02-capitoli-colore-netto" className="flex-1 flex flex-col w-full bg-[#050505] text-[#F6F1E7]">
-        {/* CAPITOLO 01 — NOTTE #050505: Locandina a pieno placeholder & Intestazione */}
-        <section className="w-full border-b border-[#F6F1E7]/14 bg-[#050505] pt-3 pb-8 sm:pt-4">
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-4 sm:px-6 lg:grid-cols-12 lg:items-start lg:gap-10 lg:px-8">
-            <div className={isHeroPortrait4x5 ? 'lg:col-span-5' : 'lg:col-span-6'}>
-              <div
-                className={`relative w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] ${isHeroPortrait4x5 ? 'aspect-[4/5]' : ''}`}
-                style={isHeroPortrait4x5 ? undefined : { aspectRatio: `${heroDims.width} / ${heroDims.height}` }}
-              >
-                <Image
-                  src={eventHeroImage}
-                  alt={eventVisualGallery?.hero?.alt || eventVisualGallery?.images[0]?.alt || title}
-                  width={heroDims.width}
-                  height={heroDims.height}
-                  quality={95}
-                  priority={true}
-                  fetchPriority="high"
-                  sizes={isHeroPortrait4x5 ? '(max-width: 1080px) 100vw, 1080px' : '(max-width: 1024px) 100vw, 1080px'}
-                  className="block h-full w-full object-cover"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-              {!eventHeroImage.startsWith('/images/events/') && (
-                <div className="flex flex-wrap items-center justify-between gap-2 border-x border-b border-[#F6F1E7]/18 bg-[#050505] px-4 py-2 font-mono text-[11px] font-bold tracking-[0.12em] text-[#F6F1E7]">
-                  <span>WWW.NIGHTLIFEMILAN.COM</span>
-                  <span className="inline-flex items-center gap-1.5 text-[#EAE3D5]">
-                    <span className="inline-block h-2 w-2 rounded-full bg-[#25D366]" aria-hidden="true" />
-                    +39 351 912 7047
-                  </span>
-                </div>
-              )}
-            </div>
+        {/* CAPITOLO 01 · NOTTE #050505: Locandina a pieno placeholder, Sintesi Rapida S17 & Indice Compatto */}
+        <section className="w-full border-b border-[#F6F1E7]/14 bg-[#050505] pb-8 pt-3 sm:pt-4">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-[#C2B9AA] sm:mb-4">
+              <Link href={localePrefix(locale) || '/'} className="hover:text-[#F6F1E7]">
+                Nightlife Milan
+              </Link>
+              <span>/</span>
+              <Link href={`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}`} className="hover:text-[#F6F1E7]">
+                {getTocLabel35(locale, 'related')}
+              </Link>
+              <span>/</span>
+              <Link href={venueHref} className="hover:text-[#F6F1E7]">
+                {venueName}
+              </Link>
+            </nav>
 
-            <div className={isHeroPortrait4x5 ? 'min-w-0 lg:col-span-7' : 'min-w-0 lg:col-span-6'}>
-              <div className="mb-3 flex flex-wrap items-center gap-2.5">
-                <span className="bg-[#EAE3D5] px-3 py-1 font-mono text-xs font-extrabold uppercase tracking-wider text-[#050505]">
-                  {venueName}
-                </span>
-                {event.genre.length > 0 && (
-                  <span className="border border-[#F6F1E7]/25 bg-[#141311] px-3 py-1 text-xs font-semibold text-[#EAE3D5]">
-                    {event.genre.map(g => formatEventGenre(locale, g)).join(' · ')}
-                  </span>
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">
+              <div className={isHeroPortrait4x5 ? 'lg:col-span-5' : 'lg:col-span-6'}>
+                <div
+                  className={`relative w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] ${isHeroPortrait4x5 ? 'aspect-[4/5]' : ''}`}
+                  style={isHeroPortrait4x5 ? undefined : { aspectRatio: `${heroDims.width} / ${heroDims.height}` }}
+                >
+                  <Image
+                    src={eventHeroImage}
+                    alt={eventVisualGallery?.hero?.alt || eventVisualGallery?.images[0]?.alt || title}
+                    width={heroDims.width}
+                    height={heroDims.height}
+                    quality={95}
+                    priority={true}
+                    fetchPriority="high"
+                    sizes={isHeroPortrait4x5 ? '(max-width: 1080px) 100vw, 1080px' : '(max-width: 1024px) 100vw, 1080px'}
+                    className="block h-full w-full object-cover"
+                    referrerPolicy="no-referrer"
+                  />
+                </div>
+                {!eventHeroImage.startsWith('/images/events/') && (
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-x border-b border-[#F6F1E7]/18 bg-[#050505] px-4 py-2 font-mono text-[11px] font-bold tracking-[0.12em] text-[#F6F1E7]">
+                    <span>WWW.NIGHTLIFEMILAN.COM</span>
+                    <span className="inline-flex items-center gap-1.5 text-[#EAE3D5]">
+                      <span className="inline-block h-2 w-2 rounded-full bg-[#25D366]" aria-hidden="true" />
+                      +39 351 912 7047
+                    </span>
+                  </div>
                 )}
               </div>
-              <h1 className="font-display text-3xl font-bold uppercase tracking-tight text-[#F6F1E7] sm:text-4xl md:text-5xl">
-                {title}
-              </h1>
-              <time dateTime={event.dateISO} className="mt-3 flex items-center gap-2 font-mono text-sm text-[#EAE3D5] sm:text-base">
-                <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
-                {formattedDate}
-              </time>
+
+              <div className={isHeroPortrait4x5 ? 'min-w-0 lg:col-span-7' : 'min-w-0 lg:col-span-6'}>
+                <div className="mb-3 flex flex-wrap items-center gap-2">
+                  <span className="bg-[#F6F1E7] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#050505]">
+                    {venueName}
+                  </span>
+                  {event.genre.length > 0 && (
+                    <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
+                      {event.genre.map((g) => formatEventGenre(locale, g)).join(' · ')}
+                    </span>
+                  )}
+                </div>
+                <h1 className="font-display text-3xl font-bold uppercase leading-[1.03] text-[#F6F1E7] sm:text-5xl">
+                  {title}
+                </h1>
+                <time dateTime={event.dateISO} className="mt-2.5 block font-mono text-sm font-semibold text-[#EAE3D5]">
+                  {formattedDate}
+                </time>
+
+                <section data-s17-summary-grid className="mt-6 border-t border-[#F6F1E7]/16">
+                  <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8">
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                        {ss17.pricesLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-display text-lg font-extrabold text-[#F6F1E7]">
+                        {stdPriceSummary}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ss17.hoursLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#F6F1E7] sm:text-sm">
+                        {formattedDate}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ss17.targetLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {standardSeoImages.targetLabel}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ss17.dressCodeLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {stdDressLabel}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ss17.musicFormatLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {event.genre.length > 0
+                          ? event.genre.map((g) => formatEventGenre(locale, g)).join(' · ')
+                          : venueName}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {ss17.addressLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {venueName} · {stdFullAddress}
+                      </dd>
+                    </div>
+                  </dl>
+                </section>
+
+                <nav aria-label={ss17.tocTitle} className="mt-4 border-t border-[#F6F1E7]/14 pt-4">
+                  <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#C2B9AA]">
+                    {ss17.tocTitle}
+                  </p>
+                  <ul className="flex gap-2 overflow-x-auto pb-1.5 text-xs font-bold md:flex-wrap md:overflow-visible md:pb-0">
+                    {standardSeoImages.gallery.length > 0 && (
+                      <li className="shrink-0">
+                        <a href="#galleria-seo-standard" className="inline-flex min-h-[38px] items-center bg-[#EAE3D5] px-3.5 py-1.5 text-[#050505]">
+                          {getCapodannoMasterSeo35(locale).tocPhotos}
+                        </a>
+                      </li>
+                    )}
+                    <li className="shrink-0">
+                      <a
+                        href={`#${isAstonMadison ? 'aston-madison-serata' : 'dettagli-evento'}`}
+                        className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]"
+                      >
+                        {getTocLabel35(locale, 'overview')}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#recensioni-clienti" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {stdLayoutCopy.reviews.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#sintesi-prezzi" className="inline-flex min-h-[38px] items-center bg-[#25D366] px-3.5 py-1.5 text-[#050505]">
+                        {ss17.pricesLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a
+                        href={`#${isAstonMadison ? 'aston-madison-faq' : faqItems.length > 0 ? 'faq-evento' : 'faq-evento-standard'}`}
+                        className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]"
+                      >
+                        {stdLayoutCopy.faqFallback.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#servizio-concierge" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {stdLayoutCopy.concierge.tocLabel}
+                      </a>
+                    </li>
+                    <li className="shrink-0">
+                      <a href="#mappa-locale-standard" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {getTocLabel35(locale, 'clubs')}
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
             </div>
           </div>
         </section>
 
         <BnplPaymentStrip locale={locale} placement="after-hero" />
 
-        <PageContextualToc
-          locale={locale}
-          items={[
-            ...(standardSeoImages.gallery.length > 0
-              ? [{ id: 'galleria-seo-standard', label: getCapodannoMasterSeo35(locale).tocPhotos }]
-              : []),
-            { id: isAstonMadison ? 'aston-madison-serata' : 'dettagli-evento', label: getTocLabel35(locale, 'overview') },
-            { id: 'recensioni-clienti', label: getEventLayoutSectionsCopy35(locale).reviews.tocLabel },
-            { id: 'sintesi-prezzi', label: getTocLabel35(locale, 'pricing') },
-            { id: 'booking', label: getTocLabel35(locale, 'booking') },
-            {
-              id: isAstonMadison
-                ? 'aston-madison-faq'
-                : faqItems.length > 0
-                  ? 'faq-evento'
-                  : 'faq-evento-standard',
-              label: getTocLabel35(locale, 'faq'),
-            },
-            { id: 'servizio-concierge', label: getEventLayoutSectionsCopy35(locale).concierge.tocLabel },
-            { id: 'club-consigliati', label: getTocLabel35(locale, 'clubs') },
-            { id: 'silo-correlati', label: getTocLabel35(locale, 'related') },
-          ]}
-        />
+        {/* CAPITOLO 02 · NOTTE #050505: Galleria 2s & Locandina Ufficiale */}
+        <div className="w-full border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
+          <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
+            {standardSeoImages.gallery.length > 0 ? (
+              <section
+                id="galleria-seo-standard"
+                aria-label={standardSeoImages.sectionHeading}
+                data-seo-flow-gallery={`event-${event.id}`}
+                className="space-y-6"
+              >
+                <div>
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                    {standardSeoImages.eyebrow}
+                  </p>
+                  <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl">
+                    {standardSeoImages.sectionHeading}
+                  </h2>
+                  <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                    {standardSeoImages.sectionSubtitle}
+                  </p>
+                </div>
+                <EventImagesCarousel2s
+                  items={standardSeoImages.gallery}
+                  locale={locale}
+                  venueName={venueName}
+                />
+              </section>
+            ) : null}
 
-        {/* CAPITOLO 02 — IMMAGINI DELLA SERATA IN CAROSELLO AUTOANIMATO A 2 SECONDI SUBITO DOPO BNPL */}
-        {standardSeoImages.gallery.length > 0 ? (
-          <section
-            id="galleria-seo-standard"
-            aria-label={standardSeoImages.sectionHeading}
-            data-seo-flow-gallery={`event-${event.id}`}
-            className="scroll-mt-24 w-full border-b border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]"
-          >
-            <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-              <div className="space-y-1.5">
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
-                  {standardSeoImages.eyebrow}
-                </p>
-                <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-                  {standardSeoImages.sectionHeading}
-                </h2>
-                <p className="text-sm text-[#C2B9AA]">{standardSeoImages.sectionSubtitle}</p>
+            <figure
+              data-capodanno-poster-detail
+              className={`grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center lg:gap-10 ${
+                standardSeoImages.gallery.length > 0 ? 'border-t border-[#F6F1E7]/16 pt-8' : ''
+              }`}
+            >
+              <div
+                className={`w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5 ${
+                  isHeroPortrait4x5 ? 'aspect-[4/5]' : ''
+                }`}
+                style={isHeroPortrait4x5 ? undefined : { aspectRatio: `${heroDims.width} / ${heroDims.height}` }}
+              >
+                <Image
+                  quality={95}
+                  src={eventHeroImage}
+                  alt={standardSeoImages.poster.alt}
+                  width={heroDims.width}
+                  height={heroDims.height}
+                  sizes="(max-width: 1080px) 100vw, 1080px"
+                  className="block h-full w-full object-cover"
+                />
               </div>
-              <EventImagesCarousel2s
-                items={standardSeoImages.gallery}
-                locale={locale}
-                venueName={venueName}
-              />
-            </div>
-          </section>
-        ) : null}
+              <figcaption className="space-y-3 lg:col-span-7">
+                <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.04em] text-[#F6F1E7]">
+                  {standardSeoImages.poster.badgeLabel}
+                </span>
+                <p className="text-sm leading-relaxed text-[#EAE3D5]">
+                  <strong>{standardSeoImages.targetPrefix}:</strong> {standardSeoImages.targetLabel}
+                </p>
+                <p className="text-sm leading-relaxed text-[#C2B9AA]">
+                  <strong className="text-[#EAE3D5]">{standardSeoImages.outfitPrefix}:</strong> {standardSeoImages.outfitLabel}
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        {/* CAPITOLO 03 — DESCRIZIONE SERATA, MENU / BOTTLE LIST, PROGRAMMA & CARD CORRELATE */}
+        {/* CAPITOLO 03 · CHAMPAGNE #EAE3D5: Descrizione Serata, Programma, Lineup & Atmosfera */}
         {isAstonMadison && (
           <AstonMadisonEventSection locale={locale as LocaleCode} part="editorial" />
         )}
 
-        <section id="dettagli-evento" className="scroll-mt-24 mx-auto w-full max-w-5xl border-b border-[#F6F1E7]/12 px-4 py-12 sm:px-6 md:px-12">
-          <div className="max-w-none">
-            <div className="not-prose mb-6 flex flex-wrap gap-2">
-              {[
-                venueName,
-                ...event.genre.map(g => formatEventGenre(locale, g)),
-                eventText(locale, 'Milan Events', 'Serate Milano', 'Eventos em Milão'),
-                eventText(locale, 'VIP Tables', 'Tavoli VIP', 'Mesas VIP'),
-              ].map(tag => (
-                <span key={tag} className="border border-[#F6F1E7]/16 bg-[#141311] px-3 py-1 text-xs font-semibold tracking-wide text-[#C2B9AA]">
-                  {tag}
-                </span>
-              ))}
+        <section id="dettagli-evento" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
+          <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
+            <div className="border-b border-[#050505] pb-4">
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                {ss17.programEyebrow}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                {ss17.programHeading}
+              </h2>
             </div>
 
-            <h2 className="mb-4 font-display text-2xl font-bold text-[#EAE3D5] sm:text-3xl">
-              {eventText(locale, 'About the event', "Informazioni sull'evento", 'Sobre o evento')}
-            </h2>
-            <p className="text-base leading-relaxed text-[#DED8CC] sm:text-lg">
+            <ul className="grid grid-cols-1 divide-y divide-[#050505]/15 border-b border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {venueName} · {stdFullAddress}
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {formattedDate}
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • {ss17.dressCodeLabel}: {stdDressLabel} ({eventBatchProfile?.minAge ?? 18}+)
+              </li>
+              <li className="py-3 text-sm font-medium text-[#050505] sm:text-base">
+                • WhatsApp Concierge 24/7 +39 351 912 7047
+              </li>
+            </ul>
+
+            <p className="max-w-[68ch] text-base leading-relaxed text-[#24201B]">
               {eventIntroduction}
             </p>
 
@@ -1590,61 +1974,52 @@ export default async function EventPage({ params }: Props) {
               const leadDims = getPublicImageDimensions(leadPoster.src, { width: 1080, height: 1350 });
               const isLeadPortrait = leadDims.height > leadDims.width;
               return (
-                <section className="mt-8" data-event-section="lead-poster">
-                  <h2 className="mb-4 font-display text-2xl font-bold text-[#EAE3D5]">{leadPoster.title}</h2>
+                <section className="mt-6 border-t border-[#050505]/15 pt-6" data-event-section="lead-poster">
+                  <h3 className="mb-4 font-display text-xl font-bold uppercase text-[#050505]">{leadPoster.title}</h3>
                   <figure className="not-prose md:max-w-[520px]">
                     <div
-                      className={`relative w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505] ${leadPoster.aspect === 'five-four' ? 'aspect-[5/4]' : isLeadPortrait ? 'aspect-[4/5]' : ''}`}
+                      className={`relative w-full overflow-hidden border border-[#050505]/20 bg-[#050505] ${leadPoster.aspect === 'five-four' ? 'aspect-[5/4]' : isLeadPortrait ? 'aspect-[4/5]' : ''}`}
                       style={leadPoster.aspect === 'five-four' || isLeadPortrait ? undefined : { aspectRatio: `${leadDims.width} / ${leadDims.height}` }}
                     >
-                      {leadPoster.aspect === 'five-four' ? (
-                        <Image
-                          src={leadPoster.src}
-                          alt={leadPoster.alt}
-                          fill
-                          quality={95}
-                          sizes="(max-width: 1080px) 100vw, 1080px"
-                          className="object-contain"
-                        />
-                      ) : (
-                        <Image
-                          src={leadPoster.src}
-                          alt={leadPoster.alt}
-                          fill
-                          quality={95}
-                          sizes="(max-width: 1080px) 100vw, 1080px"
-                          className="object-cover"
-                        />
-                      )}
+                      <Image
+                        src={leadPoster.src}
+                        alt={leadPoster.alt}
+                        fill
+                        quality={95}
+                        sizes="(max-width: 1080px) 100vw, 1080px"
+                        className={leadPoster.aspect === 'five-four' ? 'object-contain' : 'object-cover'}
+                      />
                     </div>
-                    {leadPoster.description ? <figcaption className="mt-3 text-sm leading-relaxed text-[#C2B9AA]">{leadPoster.description}</figcaption> : null}
+                    {leadPoster.description ? <figcaption className="mt-3 text-sm leading-relaxed text-[#3D3830]">{leadPoster.description}</figcaption> : null}
                   </figure>
                 </section>
               );
             })()}
 
             {performer && (
-              <div className="mt-8 border border-[#F6F1E7]/16 bg-[#141311] p-6">
-                <h3 className="font-display text-xl font-bold text-[#EAE3D5]">{eventText(locale, 'Lineup', 'Lineup', 'Line-up')}: {performer.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C2B9AA]">
+              <div className="border-t border-[#050505]/15 pt-6">
+                <h3 className="font-display text-xl font-bold uppercase text-[#050505]">
+                  {eventText(locale, 'Lineup', 'Lineup', 'Line-up')}: {performer.name}
+                </h3>
+                <p className="mt-2 max-w-[68ch] text-sm leading-relaxed text-[#24201B] sm:text-base">
                   {getLocalizedText(performer.localizedContent.bio, locale)}
                 </p>
               </div>
             )}
 
             {!localizedEventContent?.programmeBeforeSections && (
-              <>
-                <h2 className="mb-4 mt-10 font-display text-2xl font-bold text-[#EAE3D5]">
+              <div className="border-t border-[#050505]/15 pt-6">
+                <h3 className="font-display text-xl font-bold uppercase text-[#050505]">
                   {!localizedEventContent && venueHeading.prefix ? `${venueHeading.prefix} ` : null}
-                  <Link href={venueHref} className="underline decoration-[#EAE3D5]/40 underline-offset-4 transition-colors hover:text-[#F6F1E7]">
+                  <Link href={venueHref} className="underline decoration-[#050505]/40 underline-offset-4 transition-colors hover:text-[#3D3830]">
                     {venueName}
                   </Link>
                   {!localizedEventContent ? venueHeading.suffix || null : null}
-                </h2>
-                <p className="leading-relaxed text-[#DED8CC]">
+                </h3>
+                <p className="mt-2 max-w-[68ch] leading-relaxed text-[#24201B]">
                   {localizedEventContent?.venueDescription || buildVenueDescription(locale, venueName, venue.address.streetAddress)}
                 </p>
-              </>
+              </div>
             )}
 
             {localizedEventContent && (
@@ -1653,15 +2028,36 @@ export default async function EventPage({ params }: Props) {
             {!localizedEventContent && richContent && (
               <GoldEventContent data={richContent} locale={locale} gallery={bodyVisualGallery} part="editorial" />
             )}
-            {!localizedEventContent && !richContent && bodyVisualGallery && (
-              <EventImageGallery gallery={bodyVisualGallery} locale={locale} />
+            {!localizedEventContent && !richContent && (
+              <>
+                {bodyVisualGallery && <EventImageGallery gallery={bodyVisualGallery} locale={locale} />}
+                <div className="border-t border-[#050505]/20 pt-6">
+                  <h3 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
+                    {interpolateLayoutTpl(ss17.scheduleHeadingTpl, { venue: venueName })}
+                  </h3>
+                  <ol className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-t border-[#050505]/15 md:grid-cols-3 md:gap-x-8 md:divide-y-0">
+                    {[
+                      { time: '20:30', label: ss17.regularSchedule[0] },
+                      { time: '23:30', label: ss17.regularSchedule[1] },
+                      { time: '01:00', label: ss17.regularSchedule[2] },
+                    ].map((step) => (
+                      <li key={step.time} className="py-3.5">
+                        <span className="inline-block bg-[#050505] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[#F6F1E7]">
+                          {step.time}
+                        </span>
+                        <p className="mt-1.5 text-sm font-medium leading-relaxed text-[#050505]">
+                          {step.label}
+                        </p>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </>
             )}
-
-            <MoreVenueEvents items={moreVenueEvents} locale={locale} venueName={venueName} />
           </div>
         </section>
 
-        {/* CAPITOLO 04 — RECENSIONI CLIENTI VERIFICATE (subito prima della sezione Pagamenti) */}
+        {/* CAPITOLO 04 · RECENSIONI CLIENTI VERIFICATE */}
         <VerifiedClientReviewsSection
           locale={locale}
           venueName={venueName}
@@ -1669,184 +2065,195 @@ export default async function EventPage({ params }: Props) {
           variant="dark"
         />
 
-        {/* CAPITOLO 05 — CARTA CALDA #F6F1E7: Sezione Pagamenti, Biglietti & Prenotazione */}
+        {/* CAPITOLO 05 · CARTA CALDA #F6F1E7: Sezione Pagamenti, Biglietti, Tavoli VIP & Prenotazione */}
         <section id="sintesi-prezzi" className="scroll-mt-24 w-full border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:items-start lg:px-8">
-            <div className="space-y-6 lg:col-span-7">
-              {Date.parse(event.endDateISO || event.dateISO) < Date.now() && (
-                <div
-                  data-past-event-conversion-banner
-                  className="not-prose bg-[#050505] p-5 text-[#F6F1E7]"
-                >
-                  <p className="text-sm font-semibold text-[#F6F1E7]">
-                    {getEventTemporalCopy(locale as LocaleCode, event.dateISO.slice(0, 10)).endedNotice}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-3">
-                    <a
-                      href={currentEventWaHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
-                    >
-                      {getVenueUi35(locale as LocaleCode).bookWhatsApp} · {CONTACT.whatsapp.number}
-                    </a>
-                    <Link
-                      href={`${localePrefix(locale)}/events/tonight`}
-                      className="inline-flex min-h-[44px] items-center justify-center border border-[#F6F1E7]/40 bg-[#141311] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:border-[#F6F1E7]"
-                    >
-                      {getVenueUi35(locale as LocaleCode).tabTonight}
-                    </Link>
-                    <Link
-                      href={`${localePrefix(locale)}/vip-tables`}
-                      className="inline-flex min-h-[44px] items-center justify-center border border-[#F6F1E7]/25 bg-[#141311] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#C2B9AA] transition hover:text-[#F6F1E7]"
-                    >
-                      {getVenueUi35(locale as LocaleCode).labelPrices}
-                    </Link>
+          <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+              <div className="space-y-6 lg:col-span-7">
+                {Date.parse(event.endDateISO || event.dateISO) < Date.now() && (
+                  <div
+                    data-past-event-conversion-banner
+                    className="not-prose bg-[#050505] p-5 text-[#F6F1E7]"
+                  >
+                    <p className="text-sm font-semibold text-[#F6F1E7]">
+                      {getEventTemporalCopy(locale as LocaleCode, event.dateISO.slice(0, 10)).endedNotice}
+                    </p>
+                    <div className="mt-4 flex flex-wrap gap-3">
+                      <a
+                        href={currentEventWaHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                      >
+                        {getVenueUi35(locale as LocaleCode).bookWhatsApp} · {CONTACT.whatsapp.number}
+                      </a>
+                      <Link
+                        href={`${localePrefix(locale)}/events/tonight`}
+                        className="inline-flex min-h-[44px] items-center justify-center border border-[#F6F1E7]/40 bg-[#141311] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:border-[#F6F1E7]"
+                      >
+                        {getVenueUi35(locale as LocaleCode).tabTonight}
+                      </Link>
+                      <Link
+                        href={`${localePrefix(locale)}/vip-tables`}
+                        className="inline-flex min-h-[44px] items-center justify-center border border-[#F6F1E7]/25 bg-[#141311] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#C2B9AA] transition hover:text-[#F6F1E7]"
+                      >
+                        {getVenueUi35(locale as LocaleCode).labelPrices}
+                      </Link>
+                    </div>
                   </div>
-                </div>
-              )}
+                )}
 
-              {isAstonMadison ? (
-                <AstonMadisonQuickFacts
-                  locale={locale as LocaleCode}
-                  labels={{
-                    summary: eventText(locale, 'Quick Answer', 'Sintesi serata & prezzi', 'Resposta rapida'),
-                    dress: eventText(locale, 'Dress Code', 'Dress Code', 'Código de vestimenta'),
-                    age: eventText(locale, 'Minimum Age', 'Età Minima', 'Idade mínima'),
-                    ageValue: `18+ ${eventText(locale, '(ID required)', '(documento richiesto)', '(documento obrigatório)')}`,
-                    address: eventText(locale, 'Location', 'Indirizzo', 'Localização'),
-                  }}
-                />
-              ) : (
-              <>
-              {/* Sintesi Rapida aperta senza cassettone */}
-              <div className="not-prose border-b border-[#050505]/20 pb-5 text-left text-[#050505]">
-                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
-                  {eventText(locale, 'Quick Answer', 'Sintesi serata & prezzi', 'Resposta rapida')}
-                </p>
-                <p className="mt-2 font-sans text-sm leading-relaxed text-[#24201B] sm:text-base">
-                  {localizedEventContent?.seoSummary || buildEventQuickAnswer({ locale, title, venueName, formattedDate, pricePhrase })}
-                </p>
-              </div>
+                {isAstonMadison ? (
+                  <AstonMadisonQuickFacts
+                    locale={locale as LocaleCode}
+                    labels={{
+                      summary: ss17.pricesLabel,
+                      dress: ss17.dressCodeLabel,
+                      age: ss17.targetLabel,
+                      ageValue: `18+`,
+                      address: ss17.addressLabel,
+                    }}
+                  />
+                ) : (
+                  <>
+                    <div className="not-prose border-b border-[#050505] pb-4 text-left text-[#050505]">
+                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
+                        {ss17.pricingEyebrow}
+                      </p>
+                      <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                        {interpolateLayoutTpl(ss17.pricingHeadingTpl, { venue: venueName })}
+                      </h2>
+                      <p className="mt-2 font-sans text-sm leading-relaxed text-[#24201B] sm:text-base">
+                        {localizedEventContent?.seoSummary || buildEventQuickAnswer({ locale, title, venueName, formattedDate, pricePhrase })}
+                      </p>
+                    </div>
 
-              {/* Scheda Pratica — 1 Colonna Mobile con Filetti Sottili */}
-              <div className="not-prose grid grid-cols-1 divide-y divide-[#050505]/16 md:grid-cols-3 md:gap-6 md:divide-y-0">
-                <div className="py-3 text-[#050505]">
-                  <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
-                    {eventText(locale, 'Dress Code', 'Dress Code', 'Código de vestimenta')}
-                  </h2>
-                  <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
-                    {eventBatchValues?.dressCode || eventText(locale, 'Smart elegant. No sneakers or shorts.', 'Smart elegant. Niente sneakers o shorts.', 'Elegante e sofisticado. Sem tênis ou bermudas.')}
-                  </p>
-                </div>
-                <div className="py-3 text-[#050505]">
-                  <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
-                    {eventText(locale, 'Minimum Age', 'Età Minima', 'Idade mínima')}
-                  </h2>
-                  <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
-                    {eventBatchProfile?.minAge ?? 18}+ {eventText(locale, '(ID required)', '(documento richiesto)', '(documento obrigatório)')}
-                  </p>
-                </div>
-                <div className="py-3 text-[#050505]">
-                  <h2 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
-                    {eventText(locale, 'Location', 'Indirizzo', 'Localização')}
-                  </h2>
-                  <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
-                    {String(eventBatchValues?.address || `${venue.address.streetAddress}, ${eventText(locale, 'Milan', 'Milano', 'Milão')}`)}
-                  </p>
-                </div>
-              </div>
+                    <div className="not-prose grid grid-cols-1 divide-y divide-[#050505]/16 md:grid-cols-3 md:gap-6 md:divide-y-0">
+                      <div className="py-3 text-[#050505]">
+                        <h3 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
+                          {ss17.dressCodeLabel}
+                        </h3>
+                        <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
+                          {stdDressLabel}
+                        </p>
+                      </div>
+                      <div className="py-3 text-[#050505]">
+                        <h3 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
+                          {ss17.targetLabel}
+                        </h3>
+                        <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
+                          {eventBatchProfile?.minAge ?? 18}+
+                        </p>
+                      </div>
+                      <div className="py-3 text-[#050505]">
+                        <h3 className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
+                          {ss17.addressLabel}
+                        </h3>
+                        <p className="mt-1 font-sans text-sm font-semibold text-[#050505]">
+                          {stdFullAddress}
+                        </p>
+                      </div>
+                    </div>
+                  </>
+                )}
 
-              </>
-              )}
-
-              {localizedEventContent?.bookingIntro && (
-                <section className="border border-[#050505] bg-[#FFFFFF] p-5 text-[#050505]" data-event-section="booking-intro">
-                  <h2 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
-                    {eventText(locale, 'Tickets, admission and WhatsApp', 'Prenotazioni, biglietti e WhatsApp', 'Bilhetes, entrada e WhatsApp')}
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-[#24201B] sm:text-base">
-                    {localizedEventContent.bookingIntro}
-                  </p>
-                  <div className="not-prose mt-4 flex flex-col gap-3 bg-[#050505] p-3 sm:flex-row">
-                    <a
-                      href={localizedEventContent.affiliateUrl}
-                      target="_blank"
-                      rel="noopener noreferrer sponsored"
-                      data-analytics-source="event_intro_xceed"
-                      className="flex min-h-[46px] flex-1 items-center justify-center bg-[#EAE3D5] px-5 py-3 text-center text-xs font-extrabold uppercase tracking-[0.12em] text-[#050505] transition-colors hover:bg-[#F6F1E7]"
-                    >
-                      {eventText(locale, 'Buy on Xceed', 'Acquista su Xceed', 'Comprar na Xceed')}
-                    </a>
-                    <a
-                      href={currentEventWaHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-analytics-source="event_intro_whatsapp"
-                      className="flex min-h-[46px] flex-1 items-center justify-center bg-[#25D366] px-5 py-3 text-center text-xs font-extrabold uppercase tracking-[0.12em] text-[#050505] transition-colors hover:bg-[#2EE472]"
-                    >
-                      {eventText(locale, 'Confirm on WhatsApp', 'Conferma su WhatsApp', 'Confirmar no WhatsApp')} {CONTACT.whatsapp.number}
-                    </a>
+                {(localizedEventContent || richContent) && (
+                  <div>
+                    {localizedEventContent ? (
+                      <GoldEventContent localized={localizedEventContent} locale={locale} part="offers" />
+                    ) : richContent ? (
+                      <GoldEventContent data={richContent} locale={locale} part="offers" />
+                    ) : null}
                   </div>
-                </section>
-              )}
-            </div>
+                )}
 
-            {/* Plinto Notte #050505: Dettagli Ingresso, Xceed & Modulo Prenotazione */}
-            <aside id="booking" className="border border-[#050505] bg-[#050505] p-6 text-[#F6F1E7] lg:col-span-5 lg:sticky lg:top-24">
-              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                01 · PRENOTAZIONE DIRETTA
-              </p>
-              <h2 className="mt-1 border-b border-[#F6F1E7]/15 pb-4 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
-                {eventText(locale, 'Entry Details', 'Dettagli Ingresso & Tavoli', 'Detalhes de entrada')}
-              </h2>
-
-              <div className="my-5 space-y-3 text-sm tabular-nums">
-                <div className="flex items-baseline justify-between border border-[#F6F1E7]/14 bg-[#141311] px-4 py-3">
-                  <span className="text-[#C2B9AA]">{eventText(locale, 'Entry', 'Ingresso', 'Entrada')}</span>
-                  <span className="font-display text-2xl font-extrabold text-[#F6F1E7]">
-                    {event.pricing.entry === null
-                      ? eventText(locale, 'On request', 'Su richiesta', 'Sob consulta')
-                      : event.pricing.entry === 0
-                        ? eventText(locale, 'Free', 'Gratis', 'Grátis')
-                        : formattedPrice}
-                  </span>
-                </div>
-                {event.pricing.tableMinSpend && (
-                  <div className="flex items-baseline justify-between border border-[#F6F1E7]/14 bg-[#141311] px-4 py-3">
-                    <span className="text-[#C2B9AA]">{eventText(locale, 'Tables from', 'Tavoli VIP da', 'Mesas a partir de')}</span>
-                    <span className="font-display text-2xl font-extrabold text-[#EAE3D5]">
-                      {new Intl.NumberFormat(getIntlLocale(locale), { style: 'currency', currency: event.pricing.currency, maximumFractionDigits: 0 }).format(event.pricing.tableMinSpend)}
-                    </span>
-                  </div>
+                {localizedEventContent?.bookingIntro && (
+                  <section className="border border-[#050505] bg-[#FFFFFF] p-5 text-[#050505]" data-event-section="booking-intro">
+                    <h3 className="font-display text-xl font-bold text-[#050505] sm:text-2xl">
+                      {ss17.conciergeHeading}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#24201B] sm:text-base">
+                      {localizedEventContent.bookingIntro}
+                    </p>
+                    <div className="not-prose mt-4 flex flex-col gap-3 bg-[#050505] p-3 sm:flex-row">
+                      <a
+                        href={localizedEventContent.affiliateUrl}
+                        target="_blank"
+                        rel="noopener noreferrer sponsored"
+                        data-analytics-source="event_intro_xceed"
+                        className="flex min-h-[46px] flex-1 items-center justify-center bg-[#EAE3D5] px-5 py-3 text-center text-xs font-extrabold uppercase tracking-[0.12em] text-[#050505] transition-colors hover:bg-[#F6F1E7]"
+                      >
+                        {ss17.officialTicketsCta} →
+                      </a>
+                      <a
+                        href={currentEventWaHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-analytics-source="event_intro_whatsapp"
+                        className="flex min-h-[46px] flex-1 items-center justify-center bg-[#25D366] px-5 py-3 text-center text-xs font-extrabold uppercase tracking-[0.12em] text-[#050505] transition-colors hover:bg-[#2EE472]"
+                      >
+                        WhatsApp {CONTACT.whatsapp.number}
+                      </a>
+                    </div>
+                  </section>
                 )}
               </div>
 
-              {event.xceedUrl && (
-                <a
-                  href={event.xceedUrl}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                  className="mb-4 flex min-h-[48px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-6 py-3.5 font-sans text-xs font-extrabold uppercase tracking-[0.14em] text-[#050505] transition-colors hover:bg-[#F6F1E7]"
-                >
-                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" /></svg>
-                  {eventText(locale, 'Buy on Xceed', 'Acquista su Xceed', 'Comprar no Xceed')}
-                </a>
-              )}
+              {/* Plinto Notte #050505: Dettagli Ingresso, Biglietti & Modulo Prenotazione */}
+              <aside id="booking" className="border border-[#050505] bg-[#050505] p-6 text-[#F6F1E7] lg:col-span-5 lg:sticky lg:top-24">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                  {ss17.conciergeEyebrow}
+                </p>
+                <h2 className="mt-1 border-b border-[#F6F1E7]/15 pb-4 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
+                  {ss17.pricesLabel}
+                </h2>
 
-              <BookingForm
-                lang={locale}
-                prefilledDate={event.dateISO.split('T')[0]}
-                venueName={venueName}
-                eventName={title}
-              />
+                <div className="my-5 space-y-3 text-sm tabular-nums">
+                  <div className="flex items-baseline justify-between border border-[#F6F1E7]/14 bg-[#141311] px-4 py-3">
+                    <span className="text-[#C2B9AA]">{eventText(locale, 'Entry', 'Ingresso', 'Entrada')}</span>
+                    <span className="font-display text-2xl font-extrabold text-[#F6F1E7]">
+                      {event.pricing.entry === null
+                        ? eventText(locale, 'On request', 'Su richiesta', 'Sob consulta')
+                        : event.pricing.entry === 0
+                          ? eventText(locale, 'Free', 'Gratis', 'Grátis')
+                          : formattedPrice}
+                    </span>
+                  </div>
+                  {event.pricing.tableMinSpend && (
+                    <div className="flex items-baseline justify-between border border-[#F6F1E7]/14 bg-[#141311] px-4 py-3">
+                      <span className="text-[#C2B9AA]">{eventText(locale, 'Tables from', 'Tavoli VIP da', 'Mesas a partir de')}</span>
+                      <span className="font-display text-2xl font-extrabold text-[#EAE3D5]">
+                        {new Intl.NumberFormat(getIntlLocale(locale), { style: 'currency', currency: event.pricing.currency, maximumFractionDigits: 0 }).format(event.pricing.tableMinSpend)}
+                      </span>
+                    </div>
+                  )}
+                </div>
 
-              <div className="mt-5 border-t border-[#F6F1E7]/14 pt-4 text-xs">
-                <p className="font-mono uppercase tracking-wider text-[#C2B9AA]">{eventText(locale, 'Location', 'Location', 'Localização')}</p>
-                <p className="mt-1 font-bold text-[#F6F1E7]">{venueName}</p>
-                <p className="text-[#C2B9AA]">{venue.address.streetAddress}, {locale === 'pt' ? 'Milão' : venue.address.addressLocality}</p>
-              </div>
-            </aside>
+                {event.xceedUrl && (
+                  <a
+                    href={event.xceedUrl}
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    className="mb-4 flex min-h-[48px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-6 py-3.5 font-sans text-xs font-extrabold uppercase tracking-[0.14em] text-[#050505] transition-colors hover:bg-[#F6F1E7]"
+                  >
+                    {ss17.officialTicketsCta} →
+                  </a>
+                )}
+
+                <BookingForm
+                  lang={locale}
+                  prefilledDate={event.dateISO.split('T')[0]}
+                  venueName={venueName}
+                  eventName={title}
+                />
+
+                <div className="mt-5 border-t border-[#F6F1E7]/14 pt-4 text-xs">
+                  <p className="font-mono uppercase tracking-wider text-[#C2B9AA]">{ss17.addressLabel}</p>
+                  <p className="mt-1 font-bold text-[#F6F1E7]">{venueName}</p>
+                  <p className="text-[#C2B9AA]">{stdFullAddress}</p>
+                </div>
+              </aside>
+            </div>
           </div>
         </section>
 
@@ -1854,75 +2261,90 @@ export default async function EventPage({ params }: Props) {
           <AstonMadisonEventSection locale={locale as LocaleCode} part="whatsapp" />
         )}
 
-        {(localizedEventContent || richContent) && (
-          <div className="mx-auto w-full max-w-5xl px-4 sm:px-6 md:px-12">
-            {localizedEventContent ? (
-              <GoldEventContent localized={localizedEventContent} locale={locale} part="offers" />
-            ) : richContent ? (
-              <GoldEventContent data={richContent} locale={locale} part="offers" />
-            ) : null}
-          </div>
-        )}
-
-        {/* CAPITOLO 06 — DOMANDE FREQUENTI (FAQ) */}
+        {/* CAPITOLO 06 · CARTA CALDA #F6F1E7: Condizioni Ufficiali & Domande Frequenti */}
         {isAstonMadison ? (
           <AstonMadisonEventSection locale={locale as LocaleCode} part="faq" />
-        ) : faqItems.length > 0 ? (
-          <div className="mx-auto w-full max-w-5xl px-4 sm:px-6 md:px-12">
-            {localizedEventContent ? (
-              <GoldEventContent localized={localizedEventContent} locale={locale} part="faqs" />
-            ) : richContent ? (
-              <GoldEventContent data={richContent} locale={locale} part="faqs" />
-            ) : null}
-          </div>
         ) : (
-          (() => {
-            const fbFaq = getEventLayoutSectionsCopy35(locale).faqFallback;
-            return (
-              <section
-                id="faq-evento-standard"
-                className="scroll-mt-24 w-full border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
-              >
-                <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-                  <div className="border border-[#050505] bg-[#FFFFFF] p-5 sm:p-8">
-                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                      {fbFaq.eyebrow}
-                    </p>
-                    <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
-                      {interpolateLayoutTpl(fbFaq.headingTpl, { venue: venueName })}
-                    </h2>
-                    <div className="mt-4 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
-                      <details open className="group py-4">
-                        <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 marker:hidden">
-                          <h3 className="text-sm font-bold text-[#050505] sm:text-base">
-                            {interpolateLayoutTpl(fbFaq.q1Tpl, { venue: venueName })}
-                          </h3>
-                          <span className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                        </summary>
-                        <p className="pt-2 text-sm leading-relaxed text-[#24201B]">
-                          {interpolateLayoutTpl(fbFaq.a1Tpl, { venue: venueName })}
-                        </p>
-                      </details>
-                      <details open className="group py-4">
-                        <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 marker:hidden">
-                          <h3 className="text-sm font-bold text-[#050505] sm:text-base">
-                            {interpolateLayoutTpl(fbFaq.q2Tpl, { venue: venueName })}
-                          </h3>
-                          <span className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                        </summary>
-                        <p className="pt-2 text-sm leading-relaxed text-[#24201B]">
-                          {interpolateLayoutTpl(fbFaq.a2Tpl, { venue: venueName })}
-                        </p>
-                      </details>
-                    </div>
-                  </div>
+          <section
+            id={faqItems.length > 0 ? undefined : 'faq-evento-standard'}
+            className="scroll-mt-24 w-full border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
+          >
+            <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+              <div data-official-conditions>
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                  {ss17.conditionsEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                  {ss17.conditionsHeading}
+                </h2>
+                <ul className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                  {ss17.regularConditions.map((cond) => (
+                    <li key={cond} className="py-3.5 text-xs leading-relaxed text-[#050505] sm:text-sm">
+                      {cond}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {faqItems.length > 0 ? (
+                <div className="border-t border-[#050505]/20 pt-8">
+                  {localizedEventContent ? (
+                    <GoldEventContent localized={localizedEventContent} locale={locale} part="faqs" />
+                  ) : richContent ? (
+                    <GoldEventContent data={richContent} locale={locale} part="faqs" />
+                  ) : null}
                 </div>
-              </section>
-            );
-          })()
+              ) : (
+                (() => {
+                  const fbFaq = stdLayoutCopy.faqFallback;
+                  const fallbackFaqs = [
+                    {
+                      q: interpolateLayoutTpl(fbFaq.q1Tpl, { venue: venueName }),
+                      a: interpolateLayoutTpl(fbFaq.a1Tpl, { venue: venueName }),
+                    },
+                    {
+                      q: interpolateLayoutTpl(fbFaq.q2Tpl, { venue: venueName }),
+                      a: interpolateLayoutTpl(fbFaq.a2Tpl, { venue: venueName }),
+                    },
+                    {
+                      q: interpolateLayoutTpl(ss17.regFaq3QTpl, { venue: venueName }),
+                      a: interpolateLayoutTpl(ss17.regFaq3ATpl, { venue: venueName }),
+                    },
+                    {
+                      q: interpolateLayoutTpl(ss17.regFaq4QTpl, { venue: venueName }),
+                      a: interpolateLayoutTpl(ss17.regFaq4ATpl, { venue: venueName }),
+                    },
+                  ];
+                  return (
+                    <div className="border-t border-[#050505]/20 pt-8">
+                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                        {fbFaq.eyebrow}
+                      </p>
+                      <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                        {interpolateLayoutTpl(fbFaq.headingTpl, { venue: venueName })}
+                      </h2>
+                      <div className="mt-4 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
+                        {fallbackFaqs.map((fq, idx) => (
+                          <details key={fq.q} open={idx < 2} className="group py-4">
+                            <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 marker:hidden">
+                              <h3 className="text-sm font-bold text-[#050505] sm:text-base">{fq.q}</h3>
+                              <span className="font-mono text-xl font-bold text-[#050505] transition-transform group-open:rotate-45" aria-hidden="true">
+                                +
+                              </span>
+                            </summary>
+                            <p className="pt-2 text-sm leading-relaxed text-[#3D3830]">{fq.a}</p>
+                          </details>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })()
+              )}
+            </div>
+          </section>
         )}
 
-        {/* CAPITOLO 07 — SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+        {/* CAPITOLO 07 · SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
         <EventConciergeEndSection
           locale={locale}
           venueName={venueName}
@@ -1930,28 +2352,53 @@ export default async function EventPage({ params }: Props) {
           mode="reservation"
         />
 
-        {isAstonMadison && (
+        {/* CAPITOLO 08 · NOTTE #050505: Mappa Venue & Eventi Correlati */}
+        {isAstonMadison ? (
           <AstonMadisonEventSection locale={locale as LocaleCode} part="map" />
+        ) : (
+          <div id="mappa-locale-standard" className="mx-auto w-full max-w-5xl space-y-12 px-4 pt-10 sm:px-6 lg:px-8">
+            <div>
+              <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+                {interpolateLayoutTpl(ss17.mapHeadingTpl, { venue: venueName })}
+              </h2>
+              <p className="mt-1 text-sm text-[#C2B9AA]">
+                {venueName} · {stdFullAddress} · {formattedDate}
+              </p>
+              <div className="mt-4">
+                <EventVenueMap
+                  id={`dated-venue-map-${event.id}`}
+                  mapUrl={`https://www.google.com/maps?q=${encodeURIComponent(`${venueName} ${stdFullAddress}`)}&output=embed`}
+                  labels={{
+                    loadMap: stdMapCopy.loadMap,
+                    mapTitle: stdMapCopy.mapTitle.replace('{venue}', venueName),
+                    privacyLoadNotice: stdMapCopy.privacyLoadNotice,
+                  }}
+                />
+              </div>
+            </div>
+
+            <MoreVenueEvents items={moreVenueEvents} locale={locale} venueName={venueName} />
+          </div>
         )}
 
         {/* Discovery gallery: editorial and partner event inventory. */}
         {discoveryEvents.length > 0 && (
-          <section className="py-16 border-t border-white/5">
+          <section className="border-t border-[#F6F1E7]/10 py-14">
             <div>
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between mb-6">
-                  <h2 className="font-serif text-2xl md:text-3xl text-white">
-                    {eventText(locale, 'Featured events in Milan', 'Eventi in evidenza a Milano', 'Eventos em destaque em Milão')}
-                  </h2>
-                  <Link href={`${localePrefix(locale)}/events`} className="text-champagne text-sm tracking-wider hover:underline uppercase whitespace-nowrap">
-                    {eventText(locale, 'See all', 'Vedi tutti', 'Ver todos')} →
-                  </Link>
-                </div>
-                <EventsCarousel items={discoveryEvents} lang={locale} />
+              <div className="mx-auto mb-6 flex max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8">
+                <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+                  {ss17.relatedHeading}
+                </h2>
+                <Link href={`${localePrefix(locale)}/events`} className="whitespace-nowrap font-mono text-xs font-bold uppercase tracking-wider text-[#EAE3D5] hover:underline">
+                  {eventText(locale, 'See all', 'Vedi tutti', 'Ver todos')} →
+                </Link>
+              </div>
+              <EventsCarousel items={discoveryEvents} lang={locale} />
             </div>
           </section>
         )}
         <EventMoneyPillarsStrip locale={locale} />
-        <section id="club-consigliati" className="scroll-mt-24 w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-12">
+        <section id="club-consigliati" className="scroll-mt-24 mx-auto w-full min-w-0 max-w-5xl space-y-12 border-t border-[#F6F1E7]/14 px-4 py-14 sm:px-6 lg:px-8">
           <VipQuoteCalculator locale={locale} />
           <PrioritySixShowcase locale={locale} />
         </section>

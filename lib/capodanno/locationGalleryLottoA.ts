@@ -38,6 +38,9 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-jazz-cafe-milano': ["jazz-cafe-milano-01", "jazz-cafe-milano-02", "jazz-cafe-milano-03", "jazz-cafe-milano-04"],
   'capodanno-lago-di-garda-sesto-senso-coco-beach': ["coco-beach-lonato-01", "coco-beach-lonato-02", "coco-beach-lonato-03", "coco-beach-lonato-04"],
   'capodanno-live-club-trezzo-milano': ["live-club-trezzo-01", "live-club-trezzo-02", "live-club-trezzo-03", "live-club-trezzo-04"],
+  'capodanno-carlsberg-ol-milano': ["carlsberg-ol-01", "carlsberg-ol-02", "carlsberg-ol-03", "carlsberg-ol-04"],
+  'capodanno-franciacorta-number-one-villa-fenaroli': ["villa-fenaroli-rezzato-01", "villa-fenaroli-rezzato-02", "villa-fenaroli-rezzato-03", "villa-fenaroli-rezzato-04"],
+  'capodanno-in-villa-borromeo-fenaroli-reale': ["villa-fenaroli-rezzato-01", "villa-fenaroli-rezzato-02", "villa-fenaroli-rezzato-03", "villa-fenaroli-rezzato-04"],
 };
 
 export const LOTTO_A_GALLERY_HIDDEN: ReadonlySet<string> = new Set<string>([

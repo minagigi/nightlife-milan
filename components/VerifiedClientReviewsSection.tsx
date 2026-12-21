@@ -10,26 +10,23 @@ import {
 import {
   getEventLayoutSectionsCopy35,
   getOrderedVerifiedWhatsappReviews35,
-  interpolateLayoutTpl,
 } from '@/lib/i18n/eventLayoutSections35';
 
 export interface VerifiedClientReviewsSectionProps {
   locale: string;
-  venueName: string;
+  venueName?: string;
   venueHint?: string | null;
   variant?: 'dark' | 'light';
 }
 
 export default function VerifiedClientReviewsSection({
   locale,
-  venueName,
-  venueHint,
   variant = 'dark',
 }: VerifiedClientReviewsSectionProps) {
   const copy = useMemo(() => getEventLayoutSectionsCopy35(locale).reviews, [locale]);
   const reviews = useMemo(
-    () => getOrderedVerifiedWhatsappReviews35(locale, venueHint || venueName),
-    [locale, venueHint, venueName],
+    () => getOrderedVerifiedWhatsappReviews35(locale),
+    [locale],
   );
 
   const trackRef = useRef<HTMLDivElement | null>(null);
@@ -93,7 +90,7 @@ export default function VerifiedClientReviewsSection({
                 isLight ? 'text-[#24201B]' : 'text-[#DED8CC]'
               }`}
             >
-              {interpolateLayoutTpl(copy.subtitleTpl, { venue: venueName })}
+              {copy.subtitleTpl}
             </p>
           </div>
 

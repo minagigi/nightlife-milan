@@ -5,9 +5,7 @@ export interface VerifiedWhatsappReviewMediaSpec {
   id: string;
   initials: string;
   src: string;
-  venueName: string;
   dateIso: string;
-  venueMatchKeys: readonly string[];
 }
 
 export interface LocalizedVerifiedWhatsappReviewItem extends VerifiedWhatsappReviewMediaSpec {
@@ -73,87 +71,83 @@ export interface EventLayoutLocaleRawPack {
     q2Tpl: string;
     a2Tpl: string;
   };
+  s17: {
+    pricesLabel: string;
+    hoursLabel: string;
+    targetLabel: string;
+    dressCodeLabel: string;
+    musicFormatLabel: string;
+    addressLabel: string;
+    tocTitle: string;
+    menusEyebrow: string;
+    programEyebrow: string;
+    programHeading: string;
+    scheduleHeadingTpl: string;
+    pricingEyebrow: string;
+    pricingHeadingTpl: string;
+    conciergeEyebrow: string;
+    conciergeHeading: string;
+    conciergeSubtitleTpl: string;
+    officialTicketsCta: string;
+    conditionsEyebrow: string;
+    conditionsHeading: string;
+    mapHeadingTpl: string;
+    relatedHeading: string;
+    nyeSchedule: readonly [string, string, string, string];
+    regularSchedule: readonly [string, string, string];
+    nyeConditions: readonly [string, string, string, string];
+    regularConditions: readonly [string, string, string, string];
+    nyeFaq4QTpl: string;
+    nyeFaq4ATpl: string;
+    regFaq3QTpl: string;
+    regFaq3ATpl: string;
+    regFaq4QTpl: string;
+    regFaq4ATpl: string;
+  };
 }
 
 export const VERIFIED_WHATSAPP_REVIEW_MEDIA: readonly VerifiedWhatsappReviewMediaSpec[] = [
   {
-    "id": "pj-philipps",
+    "id": "review-pj",
     "initials": "P. J.",
-    "src": "/images/reviews/whatsapp/pj-philipps-milano-2026-12-19.webp",
-    "venueName": "Philipp’s Milano",
-    "dateIso": "2026-12-19",
-    "venueMatchKeys": [
-      "philipps",
-      "philipp"
-    ]
+    "src": "/images/reviews/whatsapp/review-pj-2026-12-19.webp",
+    "dateIso": "2026-12-19"
   },
   {
-    "id": "kz-stk",
+    "id": "review-kz",
     "initials": "K. Z.",
-    "src": "/images/reviews/whatsapp/kz-stk-milano-2026-12-17.webp",
-    "venueName": "STK Milan",
-    "dateIso": "2026-12-17",
-    "venueMatchKeys": [
-      "stk"
-    ]
+    "src": "/images/reviews/whatsapp/review-kz-2026-12-17.webp",
+    "dateIso": "2026-12-17"
   },
   {
-    "id": "rg-pineta",
+    "id": "review-rg",
     "initials": "R. G.",
-    "src": "/images/reviews/whatsapp/rg-pineta-milano-2026-11-22.webp",
-    "venueName": "Pineta Milano",
-    "dateIso": "2026-11-22",
-    "venueMatchKeys": [
-      "pineta"
-    ]
+    "src": "/images/reviews/whatsapp/review-rg-2026-11-22.webp",
+    "dateIso": "2026-11-22"
   },
   {
-    "id": "lg-philipps",
+    "id": "review-lg",
     "initials": "L. G.",
-    "src": "/images/reviews/whatsapp/lg-philipps-milano-2026-12-13.webp",
-    "venueName": "Philipp’s Milano",
-    "dateIso": "2026-12-13",
-    "venueMatchKeys": [
-      "philipps",
-      "philipp"
-    ]
+    "src": "/images/reviews/whatsapp/review-lg-2026-12-13.webp",
+    "dateIso": "2026-12-13"
   },
   {
-    "id": "aa-philipps",
+    "id": "review-aa",
     "initials": "A. Á.",
-    "src": "/images/reviews/whatsapp/aa-philipps-milano-2026-12-03.webp",
-    "venueName": "Philipp’s Milano",
-    "dateIso": "2026-12-03",
-    "venueMatchKeys": [
-      "philipps",
-      "philipp"
-    ]
+    "src": "/images/reviews/whatsapp/review-aa-2026-12-03.webp",
+    "dateIso": "2026-12-03"
   },
   {
-    "id": "lk-weekend",
+    "id": "review-lk",
     "initials": "L. K.",
-    "src": "/images/reviews/whatsapp/lk-vip-weekend-milano-2026-11-16.webp",
-    "venueName": "Milano VIP Table",
-    "dateIso": "2026-11-16",
-    "venueMatchKeys": [
-      "voya",
-      "repvblic",
-      "gate",
-      "tocqueville",
-      "bobino",
-      "bischeri"
-    ]
+    "src": "/images/reviews/whatsapp/review-lk-2026-11-16.webp",
+    "dateIso": "2026-11-16"
   },
   {
-    "id": "tl-justme",
+    "id": "review-tl",
     "initials": "T. L.",
-    "src": "/images/reviews/whatsapp/tl-justme-milano-2026-09-06.webp",
-    "venueName": "Just Me Milano",
-    "dateIso": "2026-09-06",
-    "venueMatchKeys": [
-      "justme",
-      "just-me"
-    ]
+    "src": "/images/reviews/whatsapp/review-tl-2026-09-06.webp",
+    "dateIso": "2026-09-06"
   }
 ] as const;
 
@@ -174,7 +168,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Client Reviews",
       "eyebrow": "VERIFIED WHATSAPP CHATS · REAL GUESTS",
       "heading": "What guests say after booking with our Concierge",
-      "subtitleTpl": "Real WhatsApp messages sent by guests after dinners, VIP tables and club nights across Milan and {venue}.",
+      "subtitleTpl": "Real WhatsApp messages sent by guests after dinners, VIP tables and nights arranged with our Concierge.",
       "privacyNote": "Names are shortened to initials and faces are blurred to protect guest privacy.",
       "tapToZoom": "Tap chat to read full screen",
       "origins": [
@@ -187,22 +181,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "International Guest"
       ],
       "contexts": [
-        "Dinner & VIP Table · Philipp’s Milano · 19 Dec 2026",
-        "Last-minute VIP Table · STK Milan · 17 Dec 2026",
-        "VIP Table for 7 · Pineta Milano · 21 Nov 2026",
-        "Dinner & Club · Philipp’s Milano · 12 Dec 2026",
-        "Dinner & Saint Club · Philipp’s Milano · 3 Dec 2026",
-        "VIP Table for 6 · Milan Weekend · 14 Nov 2026",
-        "Dinner & Club · Just Me Milano · 5 Sep 2026"
+        "19 Dec 2026",
+        "17 Dec 2026",
+        "22 Nov 2026",
+        "13 Dec 2026",
+        "3 Dec 2026",
+        "16 Nov 2026",
+        "6 Sep 2026"
       ],
       "quotes": [
-        "Thank you for everything, I appreciate it and will recommend you to all my friends.",
-        "Saving and sharing your contact with everyone, great evening at STK.",
-        "It was amazing, thank you for all your help, our whole table had a great time.",
-        "Thank you for your service, everything went smoothly all night.",
-        "Thank you so much, sharing our photo directly from the club floor.",
-        "All good and the weekend in Milan was spotless, thank you.",
-        "Dinner at Just Me was great and we stayed for drinks in the club."
+        "Thank you bro for everything. I appreciate it. Will let all my friends know to come to you, even the guys I know who are from here. Recommend.",
+        "Awesome, thank you so much. Honestly, any time... I am saving and sharing your contact with everyone. Hi, yes all good, lovely evening.",
+        "It was amazing, thank you very much for all your help, we all had a great time. How can we help you guys help more people, can we leave a review?",
+        "Thank you for your service. All is ok. Thank you.",
+        "Thank you very much.",
+        "Hello, all good and the weekend was perfect, thanks.",
+        "Dinner was great, thanks. We had a few drinks in the club after and left around 12."
       ]
     },
     "singlePass": {
@@ -253,6 +247,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Arrival times and formulas follow the official schedule of {venue}. Contact our Concierge on WhatsApp to confirm real-time VIP table placement.",
       "q2Tpl": "What dress code is required at {venue}?",
       "a2Tpl": "Smart, well-curated evening attire is required at the door of {venue} in line with Milanese club standards."
+    },
+    "s17": {
+      "pricesLabel": "Prices & Packages",
+      "hoursLabel": "Hours",
+      "targetLabel": "Guest Profile",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Music & Format",
+      "addressLabel": "Venue & Address",
+      "tocTitle": "Quick Evening Guide",
+      "menusEyebrow": "OFFICIAL DINING & WINE PAIRING",
+      "programEyebrow": "FORMAT, SCHEDULE & ATMOSPHERE",
+      "programHeading": "Evening Program, Atmosphere & Format",
+      "scheduleHeadingTpl": "Evening Timeline · {venue}",
+      "pricingEyebrow": "01 · OFFICIAL RATES & PACKAGES",
+      "pricingHeadingTpl": "Prices, Packages & VIP Tables · {venue}",
+      "conciergeEyebrow": "OFFICIAL NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Direct VIP Table & Personal Concierge Desk",
+      "conciergeSubtitleTpl": "Confirm VIP table placement, bottle lists, guest-list rules or dietary requests for {venue} 24/7 via WhatsApp or Email.",
+      "officialTicketsCta": "Official Tickets & Guest List",
+      "conditionsEyebrow": "OFFICIAL ENTRY RULES & CONDITIONS",
+      "conditionsHeading": "Official Conditions & Door Policy",
+      "mapHeadingTpl": "Venue Map, Address & Directions · {venue}",
+      "relatedHeading": "Recommended Upcoming Events & Nights",
+      "nyeSchedule": [
+        "Welcome reception, priority guest accreditation and seated Gala Dinner or Royal Aperitif opening",
+        "Live music, dinner show atmosphere and table bottle service leading up to midnight",
+        "Official New Year’s Eve 2027 countdown and midnight toast across the main room",
+        "After-dinner DJ set, club dancefloor and VIP Privé bottle service until closing"
+      ],
+      "regularSchedule": [
+        "Doors open for royal aperitivo, dinner reception and reserved table check-in",
+        "Main club opening, guest-list accreditation and VIP Privé table seating",
+        "Resident and guest DJ set on the main dancefloor until late night"
+      ],
+      "nyeConditions": [
+        "100% of listed rates match the official venue price card; online card checkout adds the transparent Concierge Service & Transaction Fee.",
+        "Original physical government-issued photo ID and curated New Year’s Eve evening attire are required at the door.",
+        "Immediately after online payment, a dedicated Nightlife Milan Concierge contacts you via Email and WhatsApp (+39 351 912 7047).",
+        "Group seating together across separate orders, bottle pre-selection and allergy or gluten-free menus are coordinated directly."
+      ],
+      "regularConditions": [
+        "Valid original physical photo ID and compliance with venue age requirements are checked at the entrance.",
+        "Curated smart-chic or evening attire and balanced group composition apply in line with Milanese door standards.",
+        "VIP table minimums include skip-the-line priority entry, reserved Privé seating and bottle credit at the table.",
+        "Personal Nightlife Milan Concierge support is active 7/7 on WhatsApp +39 351 912 7047 for tables and special requests."
+      ],
+      "nyeFaq4QTpl": "Can friends book separately and sit at the same table or request special menus at {venue}?",
+      "nyeFaq4ATpl": "Yes. Right after checkout for {venue}, our personal Concierge writes to you via Email and WhatsApp (+39 351 912 7047) to Seat friends together, register guest names and forward allergies or vegetarian and gluten-free requests.",
+      "regFaq3QTpl": "How do I reserve a VIP Privé table with bottle service at {venue}?",
+      "regFaq3ATpl": "Message our official Concierge on WhatsApp (+39 351 912 7047) to check real-time Privé availability, bottle list minimums and priority skip-the-line entry for your group at {venue}.",
+      "regFaq4QTpl": "Are physical ID and advance booking required for {venue}?",
+      "regFaq4ATpl": "Yes, always bring an original physical photo ID and book your ticket, guest list or VIP table in advance to avoid sell-outs and door delays at {venue}."
     }
   },
   "it": {
@@ -271,7 +317,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Recensioni Clienti",
       "eyebrow": "CHAT WHATSAPP VERIFICATE · CLIENTI REALI",
       "heading": "Cosa scrivono gli ospiti seguiti dal Concierge",
-      "subtitleTpl": "Messaggi reali inviati su WhatsApp dopo cene, serate e tavoli VIP prenotati a Milano e per {venue}.",
+      "subtitleTpl": "Messaggi reali inviati su WhatsApp dagli ospiti dopo cene, serate e tavoli VIP prenotati con il nostro Concierge.",
       "privacyNote": "Nomi ridotti alle iniziali e volti sfocati per tutelare la riservatezza degli ospiti.",
       "tapToZoom": "Tocca la chat per leggerla a tutto schermo",
       "origins": [
@@ -284,22 +330,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Ospite Internazionale"
       ],
       "contexts": [
-        "Cena & Tavolo VIP · Philipp’s Milano · 19 dic 2026",
-        "Tavolo ultimo minuto · STK Milan · 17 dic 2026",
-        "Tavolo VIP per 7 · Pineta Milano · 21 nov 2026",
-        "Cena & Club · Philipp’s Milano · 12 dic 2026",
-        "Cena & Club Saint · Philipp’s Milano · 3 dic 2026",
-        "Tavolo VIP per 6 · Weekend Milano · 14 nov 2026",
-        "Cena & After-Dinner · Just Me Milano · 5 set 2026"
+        "19 dic 2026",
+        "17 dic 2026",
+        "22 nov 2026",
+        "13 dic 2026",
+        "3 dic 2026",
+        "16 nov 2026",
+        "6 set 2026"
       ],
       "quotes": [
-        "Grazie di tutto, apprezzo davvero e consiglierò il vostro contatto a tutti gli amici.",
-        "Tutta la vita, mi salvo e giro il contatto a tutti: bella serata da STK.",
-        "Serata splendida al Pineta, grazie per tutto l’aiuto: ci siamo trovati benissimo.",
-        "Grazie per il servizio impeccabile, tutto perfetto dall’inizio alla fine.",
-        "Mille grazie, con foto inviata direttamente dal tavolo durante la serata.",
-        "Tutto ottimo e weekend a Milano riuscito alla perfezione, grazie.",
-        "Cena ottima al Just Me e drink nel club dopo cena, grazie."
+        "Grazie di tutto amico, lo apprezzo davvero. Dirò a tutti i miei amici di venire da te, anche ai ragazzi che conosco che sono di qui. Consigliato.",
+        "Grandissimo, grazie mille. Ma guarda, tutta la vita... mi salvo e giro il contatto a tutti. Ciao, sì tutto a posto, bella serata.",
+        "È stato fantastico, grazie mille per tutto il vostro aiuto, siamo stati tutti benissimo. Come possiamo darvi una mano con altre persone, possiamo lasciare una recensione?",
+        "Grazie per il vostro servizio. Tutto bene. Grazie mille.",
+        "Grazie mille.",
+        "Ciao, tutto bene e il weekend è stato perfetto, grazie.",
+        "La cena è stata ottima, grazie. Dopo abbiamo bevuto qualcosa nel club e siamo andati via verso mezzanotte."
       ]
     },
     "singlePass": {
@@ -350,6 +396,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Gli orari seguono il programma ufficiale di {venue}. Puoi scrivere al Concierge su WhatsApp per verificare disponibilità e posizione dei tavoli VIP.",
       "q2Tpl": "Quale dress code è richiesto all’ingresso di {venue}?",
       "a2Tpl": "All’ingresso di {venue} è richiesto un abbigliamento curato ed elegante, in linea con la selezione dei club di Milano."
+    },
+    "s17": {
+      "pricesLabel": "Prezzi e Formule",
+      "hoursLabel": "Orari",
+      "targetLabel": "Target & Pubblico",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Musica & Format",
+      "addressLabel": "Locale & Indirizzo",
+      "tocTitle": "Indice Rapido della Serata",
+      "menusEyebrow": "GASTRONOMIA & CALICI UFFICIALI",
+      "programEyebrow": "FORMAT, ORARI & ATMOSFERA",
+      "programHeading": "Programma, Atmosfera e Format della Serata",
+      "scheduleHeadingTpl": "Programma Orario · {venue}",
+      "pricingEyebrow": "01 · TARIFFE UFFICIALI & FORMULE",
+      "pricingHeadingTpl": "Prezzi, Formule e Tavoli VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE UFFICIALE NIGHTLIFE MILAN",
+      "conciergeHeading": "Prenota Ora con il Concierge Ufficiale WhatsApp",
+      "conciergeSubtitleTpl": "Ricevi subito su WhatsApp o Email conferma disponibilità tavoli VIP, liste, menu o richieste su misura per {venue}.",
+      "officialTicketsCta": "Biglietti & Liste Ufficiali",
+      "conditionsEyebrow": "REGOLAMENTO & CONDIZIONI D’INGRESSO",
+      "conditionsHeading": "Condizioni Ufficiali & Selezione all’Ingresso",
+      "mapHeadingTpl": "Mappa, Indirizzo e Come Arrivare · {venue}",
+      "relatedHeading": "Altri Eventi e Serate Consigliate",
+      "nyeSchedule": [
+        "Accoglienza ospiti, accredito prioritario e apertura Gran Cenone servito o Royal Buffet",
+        "Musica dal vivo, atmosfera dinner show e servizio al tavolo verso la mezzanotte",
+        "Countdown ufficiale di Capodanno 2027 e brindisi di mezzanotte in sala",
+        "Apertura club party, DJ set in pista e servizio bottiglie ai Tavoli VIP Privé fino a chiusura"
+      ],
+      "regularSchedule": [
+        "Apertura porte per aperitivo royal, cena e accoglienza tavoli prenotati",
+        "Ingresso serata club, accredito liste nominali e posizionamento Tavoli VIP Privé",
+        "DJ set resident e guest in pista principale con servizio bottiglie fino a tarda notte"
+      ],
+      "nyeConditions": [
+        "Il 100% dei prezzi esposti corrisponde al listino ufficiale del locale; al checkout online con carta si applica la fee trasparente di Conciergerie.",
+        "All’ingresso sono richiesti documento d’identità fisico originale con foto e abbigliamento elegante curato per la notte di San Silvestro.",
+        "Subito dopo l’ordine online, un referente Concierge Nightlife Milan ti contatta personalmente via Email e WhatsApp (+39 351 912 7047).",
+        "Unione allo stesso tavolo con amici che acquistano separatamente, pre-ordine bottiglie e varianti per allergie o celiachia gestite su misura."
+      ],
+      "regularConditions": [
+        "Ingresso riservato con documento d’identità fisico originale in corso di validità nel rispetto dei requisiti anagrafici del locale.",
+        "Selezione alla porta secondo standard milanesi: richiesto outfit smart-chic o serale curato e composizione equilibrata del gruppo.",
+        "I Tavoli VIP includono varco prioritario salta-fila, postazione riservata tutta la notte e credito convertito in bottiglie al tavolo.",
+        "Assistenza personale Concierge Nightlife Milan attiva 7 giorni su 7 su WhatsApp +39 351 912 7047 per tavoli, lauree e compleanni."
+      ],
+      "nyeFaq4QTpl": "Possiamo sedere allo stesso tavolo acquistando separatamente o segnalare allergie per {venue}?",
+      "nyeFaq4ATpl": "Sì. Subito dopo l’ordine online per {venue}, il Concierge ti scrive su Email e WhatsApp (+39 351 912 7047) per unire gli amici allo stesso tavolo, registrare la lista nominativa e comunicare intolleranze o menu dedicati alla cucina.",
+      "regFaq3QTpl": "Come si prenota un Tavolo VIP Privé con bottiglie da {venue}?",
+      "regFaq3ATpl": "Scrivi al Concierge ufficiale su WhatsApp (+39 351 912 7047) per verificare disponibilità in tempo reale, minimale bottiglie per zona e ingresso prioritario salta-fila per il tuo gruppo da {venue}.",
+      "regFaq4QTpl": "Servono documento fisico originale e prenotazione anticipata per {venue}?",
+      "regFaq4ATpl": "Sì, porta sempre un documento d’identità fisico originale e blocca in anticipo prevendita, lista o tavolo VIP per evitare attese o sold-out all’ingresso di {venue}."
     }
   },
   "es": {
@@ -368,7 +466,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Reseñas Clientes",
       "eyebrow": "CHATS DE WHATSAPP VERIFICADOS · CLIENTES REALES",
       "heading": "Lo que escriben los clientes atendidos por el Concierge",
-      "subtitleTpl": "Mensajes reales enviados por WhatsApp tras cenas, mesas VIP y noches reservadas en Milán y en {venue}.",
+      "subtitleTpl": "Mensajes reales enviados por WhatsApp tras cenas, mesas VIP y noches coordinadas con nuestro Concierge.",
       "privacyNote": "Nombres reducidos a iniciales y rostros difuminados para proteger la privacidad.",
       "tapToZoom": "Toca el chat para abrirlo a pantalla completa",
       "origins": [
@@ -381,22 +479,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Cliente Internacional"
       ],
       "contexts": [
-        "Cena y Mesa VIP · Philipp’s Milano · 19 dic 2026",
-        "Mesa de última hora · STK Milan · 17 dic 2026",
-        "Mesa VIP para 7 · Pineta Milano · 21 nov 2026",
-        "Cena y Club · Philipp’s Milano · 12 dic 2026",
-        "Cena y Saint Club · Philipp’s Milano · 3 dic 2026",
-        "Mesa VIP para 6 · Fin de semana en Milán · 14 nov 2026",
-        "Cena y Club · Just Me Milano · 5 sep 2026"
+        "19 dic 2026",
+        "17 dic 2026",
+        "22 nov 2026",
+        "13 dic 2026",
+        "3 dic 2026",
+        "16 nov 2026",
+        "6 sept 2026"
       ],
       "quotes": [
-        "Gracias por todo, lo valoro mucho y os recomendaré a todos mis amigos.",
-        "Guardo y comparto vuestro contacto con todos, gran velada en STK.",
-        "Fue increíble en Pineta, muchas gracias por vuestra ayuda toda la noche.",
-        "Gracias por el servicio, todo salió impecable de principio a fin.",
-        "Muchas gracias, compartiendo foto directamente desde la sala.",
-        "Todo genial y el fin de semana en Milán salió redondo, gracias.",
-        "La cena en Just Me estuvo estupenda y luego tomamos copas en el club."
+        "Gracias hermano por todo, lo aprecio mucho. Les diré a todos mis amigos que acudan a ti, incluso a los que conozco que viven aquí. Recomendado.",
+        "Enorme, muchísimas gracias. De verdad, para siempre... guardo y comparto tu contacto con todos. Hola, sí, todo en orden, muy buena noche.",
+        "Fue increíble, muchísimas gracias por toda vuestra ayuda, lo pasamos genial. ¿Cómo podemos ayudaros a llegar a más gente, podemos dejar una reseña?",
+        "Gracias por vuestro servicio. Todo está bien. Muchas gracias.",
+        "Muchas gracias.",
+        "Hola, todo genial y el fin de semana fue perfecto, gracias.",
+        "La cena estuvo genial, gracias. Tomamos unas copas después en el club y nos fuimos sobre las doce."
       ]
     },
     "singlePass": {
@@ -447,6 +545,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Los horarios siguen la programación oficial de {venue}. Escribe al Concierge por WhatsApp para confirmar disponibilidad y zona VIP.",
       "q2Tpl": "¿Qué código de vestimenta se pide en {venue}?",
       "a2Tpl": "En la puerta de {venue} se solicita vestimenta cuidada y elegante acorde con los clubes de Milán."
+    },
+    "s17": {
+      "pricesLabel": "Precios y Fórmulas",
+      "hoursLabel": "Horarios",
+      "targetLabel": "Público y Edad",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Música y Formato",
+      "addressLabel": "Local y Dirección",
+      "tocTitle": "Guía Rápida de la Noche",
+      "menusEyebrow": "GASTRONOMÍA Y BODEGA OFICIAL",
+      "programEyebrow": "FORMATO, HORARIOS Y AMBIENTE",
+      "programHeading": "Programa, Ambiente y Formato de la Noche",
+      "scheduleHeadingTpl": "Horario de la Velada · {venue}",
+      "pricingEyebrow": "01 · TARIFAS OFICIALES Y PAQUETES",
+      "pricingHeadingTpl": "Precios, Fórmulas y Mesas VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE OFICIAL NIGHTLIFE MILAN",
+      "conciergeHeading": "Reserva Ahora con Concierge Oficial por WhatsApp",
+      "conciergeSubtitleTpl": "Confirma disponibilidad de mesas VIP, listas, menús o peticiones a medida para {venue} 24/7 por WhatsApp o Email.",
+      "officialTicketsCta": "Entradas y Listas Oficiales",
+      "conditionsEyebrow": "REGLAMENTO Y CONDICIONES DE ACCESO",
+      "conditionsHeading": "Condiciones Oficiales y Política de Puerta",
+      "mapHeadingTpl": "Mapa, Dirección y Cómo Llegar · {venue}",
+      "relatedHeading": "Otros Eventos y Fiestas Recomendadas",
+      "nyeSchedule": [
+        "Recepción de invitados, acreditación prioritaria e inicio de Cena de Gala o Royal Buffet",
+        "Música en directo, ambiente dinner show y servicio en mesa hacia la medianoche",
+        "Cuenta atrás oficial de Nochevieja 2027 y brindis de medianoche en sala",
+        "Apertura de pista club, DJ set y servicio de botellas en Mesas VIP Privé hasta el cierre"
+      ],
+      "regularSchedule": [
+        "Apertura de puertas para aperitivo royal, cena y recepción de mesas reservadas",
+        "Inicio de sesión club, acceso por lista nominal y ubicación en Mesas VIP Privé",
+        "DJ set residente e invitados en la pista principal hasta altas horas"
+      ],
+      "nyeConditions": [
+        "El 100% de los precios mostrados corresponde a la tarifa oficial del local; el pago online con tarjeta añade la comisión transparente de Conciergerie.",
+        "En puerta se exige documento de identidad físico original con foto y vestimenta elegante acorde con Nochevieja.",
+        "Justo tras completar tu pedido online, un referente Concierge te escribe por Email y WhatsApp (+39 351 912 7047).",
+        "Unión en la misma mesa con amigos que compren por separado, selección de botellas y menús para alergias o sin gluten coordinados directamente."
+      ],
+      "regularConditions": [
+        "Se requiere documento de identidad físico original vigente en puerta cumpliendo la edad mínima del club.",
+        "Selección de acceso según el estándar de Milán: vestimenta smart-chic cuidada y grupos equilibrados.",
+        "Las Mesas VIP incluyen acceso prioritario sin cola, zona reservada toda la noche y crédito en botellas.",
+        "Atención personal Concierge Nightlife Milan activa 7/7 en WhatsApp +39 351 912 7047 para mesas y celebraciones."
+      ],
+      "nyeFaq4QTpl": "¿Podemos sentarnos juntos comprando por separado o indicar alergias en {venue}?",
+      "nyeFaq4ATpl": "Sí. Tras reservar online para {venue}, nuestro Concierge te contacta por Email y WhatsApp (+39 351 912 7047) para unir amigos en la misma mesa, registrar nombres y comunicar alergias a cocina.",
+      "regFaq3QTpl": "¿Cómo reservo una Mesa VIP Privé con botellas en {venue}?",
+      "regFaq3ATpl": "Escribe a nuestro Concierge oficial en WhatsApp (+39 351 912 7047) para consultar disponibilidad en tiempo real, consumo mínimo en botellas y entrada prioritaria en {venue}.",
+      "regFaq4QTpl": "¿Hace falta documento físico original y reserva previa para {venue}?",
+      "regFaq4ATpl": "Sí, lleva siempre documento físico original con foto y reserva con antelación tu entrada, lista o mesa VIP para asegurar el acceso en {venue}."
     }
   },
   "fr": {
@@ -465,7 +615,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Avis Clients",
       "eyebrow": "CONVERSATIONS WHATSAPP VÉRIFIÉES · CLIENTS RÉELS",
       "heading": "Ce qu’écrivent les hôtes suivis par notre Concierge",
-      "subtitleTpl": "Messages WhatsApp réels envoyés après des dîners, tables VIP et soirées réservés à Milan et pour {venue}.",
+      "subtitleTpl": "Messages WhatsApp réels envoyés par nos hôtes après des dîners, tables VIP et soirées suivis par notre Concierge.",
       "privacyNote": "Noms réduits aux initiales et visages floutés afin de préserver la confidentialité.",
       "tapToZoom": "Touchez la conversation pour lire en plein écran",
       "origins": [
@@ -478,22 +628,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Client International"
       ],
       "contexts": [
-        "Dîner & Table VIP · Philipp’s Milano · 19 déc. 2026",
-        "Table dernière minute · STK Milan · 17 déc. 2026",
-        "Table VIP pour 7 · Pineta Milano · 21 nov. 2026",
-        "Dîner & Club · Philipp’s Milano · 12 déc. 2026",
-        "Dîner & Saint Club · Philipp’s Milano · 3 déc. 2026",
-        "Table VIP pour 6 · Week-end à Milan · 14 nov. 2026",
-        "Dîner & Club · Just Me Milano · 5 sept. 2026"
+        "19 déc. 2026",
+        "17 déc. 2026",
+        "22 nov. 2026",
+        "13 déc. 2026",
+        "3 déc. 2026",
+        "16 nov. 2026",
+        "6 sept. 2026"
       ],
       "quotes": [
-        "Merci pour tout, j’apprécie vraiment et je vous recommanderai à tous mes amis.",
-        "Je garde et partage votre contact avec tout le monde, superbe soirée chez STK.",
-        "Soirée magnifique au Pineta, merci pour votre aide, tout notre groupe a adoré.",
-        "Merci pour votre accompagnement, tout s’est déroulé sans accroc.",
-        "Un grand merci, avec une photo envoyée directement depuis la salle.",
-        "Tout était impeccable et le week-end à Milan parfait, merci.",
-        "Très bon dîner au Just Me suivi de quelques verres au club, merci."
+        "Merci mon frère pour tout, j’apprécie vraiment. Je dirai à tous mes amis de passer par toi, même à ceux que je connais qui vivent ici. Je recommande.",
+        "Au top, mille mercis. Franchement sans hésiter... j’enregistre et je partage ton contact à tout le monde. Salut, oui tout s’est bien passé, belle soirée.",
+        "C’était formidable, merci infiniment pour toute votre aide, nous avons tous passé un super moment. Comment vous aider auprès d’autres personnes, peut-on laisser un avis ?",
+        "Merci pour votre service. Tout est parfait. Merci beaucoup.",
+        "Merci beaucoup.",
+        "Bonjour, tout s’est très bien passé et le week-end a été parfait, merci.",
+        "Le dîner était super, merci. Nous avons pris quelques verres au club ensuite et sommes partis vers minuit."
       ]
     },
     "singlePass": {
@@ -544,6 +694,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Les horaires suivent le programme officiel de {venue}. Contactez notre Concierge sur WhatsApp pour confirmer votre table VIP.",
       "q2Tpl": "Quelle tenue est demandée à l’entrée de {venue} ?",
       "a2Tpl": "Une tenue de soirée soignée et élégante est requise à l’entrée de {venue}, conformément aux standards des clubs milanais."
+    },
+    "s17": {
+      "pricesLabel": "Tarifs et Formules",
+      "hoursLabel": "Horaires",
+      "targetLabel": "Clientèle et Âge",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Musique et Format",
+      "addressLabel": "Lieu et Adresse",
+      "tocTitle": "Sommaire Rapide de la Soirée",
+      "menusEyebrow": "GASTRONOMIE ET CAVE OFFICIELLE",
+      "programEyebrow": "FORMAT, HORAIRES ET ATMOSPHÈRE",
+      "programHeading": "Programme, Ambiance et Format de la Soirée",
+      "scheduleHeadingTpl": "Déroulé Horaire · {venue}",
+      "pricingEyebrow": "01 · TARIFS OFFICIELS ET FORMULES",
+      "pricingHeadingTpl": "Tarifs, Formules et Tables VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGERIE OFFICIELLE NIGHTLIFE MILAN",
+      "conciergeHeading": "Réservez avec notre Conciergerie WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Vérifiez les disponibilités de tables VIP, listes, menus ou demandes sur mesure pour {venue} par WhatsApp ou Email.",
+      "officialTicketsCta": "Billetterie et Listes Officielles",
+      "conditionsEyebrow": "RÈGLEMENT ET CONDITIONS D’ACCÈS",
+      "conditionsHeading": "Conditions Officielles et Politique d’Entrée",
+      "mapHeadingTpl": "Carte, Adresse et Accès · {venue}",
+      "relatedHeading": "Autres Soirées et Événements Conseillés",
+      "nyeSchedule": [
+        "Accueil des convives, accréditation prioritaire et ouverture du Dîner de Gala ou Royal Buffet",
+        "Musique live, ambiance dinner show et service à table jusqu’à minuit",
+        "Compte à rebours officiel du Nouvel An 2027 et toast de minuit en salle",
+        "Ouverture du club party, DJ set sur la piste et service bouteilles aux Tables VIP Privé"
+      ],
+      "regularSchedule": [
+        "Ouverture des portes pour l’aperitivo royal, le dîner et l’accueil des tables réservées",
+        "Ouverture du club, entrée sur liste nominative et installation en Carré VIP Privé",
+        "DJ set résident et invités sur la piste principale jusqu’au bout de la nuit"
+      ],
+      "nyeConditions": [
+        "100 % des tarifs affichés correspondent à la grille officielle du lieu ; le paiement carte en ligne ajoute les frais transparents de Conciergerie.",
+        "Pièce d’identité physique originale avec photo et tenue de soirée élégante exigées à l’entrée.",
+        "Dès votre commande validée, un Concierge dédié Nightlife Milan vous écrit par Email et WhatsApp (+39 351 912 7047).",
+        "Regroupement à la même table entre amis réservant séparément, choix des bouteilles et menus sans gluten ou allergies gérés sur mesure."
+      ],
+      "regularConditions": [
+        "Pièce d’identité physique originale en cours de validité contrôlée à l’entrée selon l’âge requis.",
+        "Sélection à la porte selon les standards milanais : tenue smart-chic soignée et groupes équilibrés.",
+        "Les Tables VIP incluent l’accès coupe-file prioritaire, un espace réservé et le crédit en bouteilles à table.",
+        "Assistance personnelle Concierge Nightlife Milan 7j/7 sur WhatsApp +39 351 912 7047 pour tables et événements privés."
+      ],
+      "nyeFaq4QTpl": "Peut-on être placés à la même table avec des commandes séparées ou signaler des allergies chez {venue} ?",
+      "nyeFaq4ATpl": "Oui. Dès la réservation confirmée pour {venue}, notre Concierge vous contacte par Email et WhatsApp (+39 351 912 7047) pour réunir vos amis à la même table et transmettre toute allergie en cuisine.",
+      "regFaq3QTpl": "Comment réserver une Table VIP Privé avec bouteilles chez {venue} ?",
+      "regFaq3ATpl": "Contactez notre Conciergerie sur WhatsApp (+39 351 912 7047) pour vérifier les tables disponibles en direct, la carte des bouteilles et l’accès coupe-file chez {venue}.",
+      "regFaq4QTpl": "Faut-il une pièce d’identité physique et une réservation à l’avance pour {venue} ?",
+      "regFaq4ATpl": "Oui, présentez toujours une pièce d’identité physique originale et réservez votre prévente, liste ou table VIP à l’avance pour {venue}."
     }
   },
   "de": {
@@ -562,7 +764,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Kundenstimmen",
       "eyebrow": "VERIFIZIERTE WHATSAPP-CHATS · ECHTE GÄSTE",
       "heading": "Was Gäste nach der Betreuung durch unseren Concierge schreiben",
-      "subtitleTpl": "Echte WhatsApp-Nachrichten von Gästen nach Dinnern, VIP-Tischen und Clubnächten in Mailand und im {venue}.",
+      "subtitleTpl": "Echte WhatsApp-Nachrichten von Gästen nach Abendessen, VIP-Tischen und Clubnächten mit unserem Concierge.",
       "privacyNote": "Namen auf Initialen gekürzt und Gesichter unkenntlich gemacht zum Schutz der Privatsphäre.",
       "tapToZoom": "Chat antippen für Vollbildansicht",
       "origins": [
@@ -575,22 +777,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Internationaler Gast"
       ],
       "contexts": [
-        "Dinner & VIP-Tisch · Philipp’s Milano · 19. Dez. 2026",
-        "Last-Minute VIP-Tisch · STK Milan · 17. Dez. 2026",
-        "VIP-Tisch für 7 · Pineta Milano · 21. Nov. 2026",
-        "Dinner & Club · Philipp’s Milano · 12. Dez. 2026",
-        "Dinner & Saint Club · Philipp’s Milano · 3. Dez. 2026",
-        "VIP-Tisch für 6 · Mailand-Wochenende · 14. Nov. 2026",
-        "Dinner & Club · Just Me Milano · 5. Sep. 2026"
+        "19. Dez. 2026",
+        "17. Dez. 2026",
+        "22. Nov. 2026",
+        "13. Dez. 2026",
+        "3. Dez. 2026",
+        "16. Nov. 2026",
+        "6. Sept. 2026"
       ],
       "quotes": [
-        "Danke für alles, ich schätze den Service sehr und empfehle euch allen Freunden weiter.",
-        "Kontakt ist gespeichert und wird an alle weitergegeben, starker Abend im STK.",
-        "Es war großartig im Pineta, vielen Dank für eure Hilfe, unsere ganze Runde war begeistert.",
-        "Vielen Dank für den reibungslosen Service den ganzen Abend über.",
-        "Herzlichen Dank, inklusive Foto direkt aus dem Clubsaal.",
-        "Alles bestens und das Wochenende in Mailand war rundum gelungen, danke.",
-        "Das Dinner im Just Me war ausgezeichnet, danach blieben wir noch auf Drinks im Club."
+        "Danke Bruder für alles, ich weiß das sehr zu schätzen. Ich sage allen meinen Freunden Bescheid, auch den Leuten, die ich hier vor Ort kenne. Klare Empfehlung.",
+        "Großartig, vielen lieben Dank. Ehrlich, jederzeit wieder... ich speichere deinen Kontakt und teile ihn mit allen. Hi, ja alles bestens, schöner Abend.",
+        "Es war großartig, vielen herzlichen Dank für eure ganze Hilfe, wir hatten alle eine tolle Zeit. Wie können wir euch weiterhelfen, können wir eine Bewertung schreiben?",
+        "Vielen Dank für euren Service. Alles in bester Ordnung. Danke.",
+        "Vielen herzlichen Dank.",
+        "Hallo, alles bestens und das Wochenende war perfekt, danke.",
+        "Das Abendessen war super, danke. Wir hatten danach noch ein paar Drinks im Club und sind gegen Mitternacht gegangen."
       ]
     },
     "singlePass": {
@@ -641,6 +843,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Die Zeiten richten sich nach dem Programm von {venue}. Schreiben Sie unserem Concierge per WhatsApp für aktuelle VIP-Tischverfügbarkeiten.",
       "q2Tpl": "Welcher Dresscode gilt am Einlass von {venue}?",
       "a2Tpl": "Am Einlass von {venue} wird gepflegte, elegante Abendgarderobe gemäß Mailänder Clubstandard erwartet."
+    },
+    "s17": {
+      "pricesLabel": "Preise & Pakete",
+      "hoursLabel": "Zeiten",
+      "targetLabel": "Gästeprofil",
+      "dressCodeLabel": "Dresscode",
+      "musicFormatLabel": "Musik & Format",
+      "addressLabel": "Location & Adresse",
+      "tocTitle": "Schnellübersicht zum Abend",
+      "menusEyebrow": "OFFIZIELLES MENÜ & WEINBEGLEITUNG",
+      "programEyebrow": "FORMAT, ZEITPLAN & ATMOSPHÄRE",
+      "programHeading": "Programm, Atmosphäre und Abendformat",
+      "scheduleHeadingTpl": "Zeitlicher Ablauf · {venue}",
+      "pricingEyebrow": "01 · OFFIZIELLE TARIFE & PAKETE",
+      "pricingHeadingTpl": "Preise, Pakete und VIP-Tische · {venue}",
+      "conciergeEyebrow": "OFFIZIELLER NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Direktbuchung & Persönlicher WhatsApp Concierge",
+      "conciergeSubtitleTpl": "Prüfen Sie VIP-Tische, Flaschenpreise, Gästelisten oder Menüwünsche für {venue} rund um die Uhr per WhatsApp oder E-Mail.",
+      "officialTicketsCta": "Offizielle Tickets & Gästeliste",
+      "conditionsEyebrow": "OFFIZIELLE EINLASSREGELN & BEDINGUNGEN",
+      "conditionsHeading": "Offizielle Bedingungen & Einlasspolitik",
+      "mapHeadingTpl": "Karte, Adresse und Anfahrt · {venue}",
+      "relatedHeading": "Weitere Empfohlene Events & Clubnächte",
+      "nyeSchedule": [
+        "Empfang der Gäste, bevorzugter Check-in und Beginn von Galadinner oder Royal Buffet",
+        "Live-Musik, Dinner-Show-Atmosphäre und Tischservice bis kurz vor Mitternacht",
+        "Offizieller Silvester-Countdown 2027 und Mitternachtstoast im Hauptsaal",
+        "Club-Party, DJ-Set auf dem Dancefloor und Flaschenservice an den VIP-Privé-Tischen"
+      ],
+      "regularSchedule": [
+        "Einlassbeginn für Royal Aperitivo, Dinner und Check-in reservierter Tische",
+        "Start der Clubnacht, Gästelisten-Einlass und Platzierung der VIP-Privé-Tische",
+        "Resident- und Guest-DJ-Set auf der Haupttanzfläche bis tief in die Nacht"
+      ],
+      "nyeConditions": [
+        "100 % der Tabellenpreise entsprechen der offiziellen Preisliste der Location; beim Online-Kartencheckout kommt die transparente Concierge-Gebühr hinzu.",
+        "Am Einlass sind ein physischer Original-Lichtbildausweis sowie elegante Silvester-Abendgarderobe erforderlich.",
+        "Direkt nach Ihrer Online-Buchung meldet sich ein persönlicher Concierge per E-Mail und WhatsApp (+39 351 912 7047).",
+        "Zusammenlegung getrennt gebuchter Freunde an denselben Tisch, Flaschenvorauswahl und Allergie- oder glutenfreie Menüs werden direkt betreut."
+      ],
+      "regularConditions": [
+        "Gültiger physischer Original-Lichtbildausweis und Einhaltung des Mindestalters werden am Einlass geprüft.",
+        "Einlassauswahl nach Mailänder Clubstandard: gepflegter Smart-Chic- oder Abend-Dresscode und ausgewogene Gruppen.",
+        "VIP-Tische beinhalten bevorzugten Fast-Track-Einlass, festen Sitzbereich und Flaschenguthaben am Tisch.",
+        "Persönlicher Nightlife Milan Concierge 7/7 per WhatsApp +39 351 912 7047 für VIP-Tische und Gruppenfeiern erreichbar."
+      ],
+      "nyeFaq4QTpl": "Können getrennt buchende Freunde am selben Tisch sitzen oder Allergien für {venue} melden?",
+      "nyeFaq4ATpl": "Ja. Unmittelbar nach der Buchung für {venue} kontaktiert Sie unser Concierge per E-Mail und WhatsApp (+39 351 912 7047), um Freunde am selben Tisch zu platzieren und Unverträglichkeiten an die Küche weiterzugeben.",
+      "regFaq3QTpl": "Wie reserviere ich einen VIP-Privé-Tisch mit Flaschenservice im {venue}?",
+      "regFaq3ATpl": "Schreiben Sie unserem Concierge auf WhatsApp (+39 351 912 7047), um freie VIP-Zonen, Mindestumsatz für Flaschen und bevorzugten Einlass im {venue} direkt zu bestätigen.",
+      "regFaq4QTpl": "Werden Originalausweis und Vorabreservierung für {venue} benötigt?",
+      "regFaq4ATpl": "Ja, bringen Sie stets einen physischen Original-Lichtbildausweis mit und reservieren Sie Ticket, Gästeliste oder VIP-Tisch für {venue} rechtzeitig vorab."
     }
   },
   "pt": {
@@ -659,7 +913,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Avaliações",
       "eyebrow": "CHATS DE WHATSAPP VERIFICADOS · CLIENTES REAIS",
       "heading": "O que dizem os clientes acompanhados pelo Concierge",
-      "subtitleTpl": "Mensagens reais no WhatsApp após jantares, mesas VIP e noites reservadas em Milão e no {venue}.",
+      "subtitleTpl": "Mensagens reais de WhatsApp enviadas por clientes após jantares, mesas VIP e noites organizadas com o nosso Concierge.",
       "privacyNote": "Nomes reduzidos às iniciais e rostos desfocados para proteger a privacidade.",
       "tapToZoom": "Toque no chat para ler em ecrã inteiro",
       "origins": [
@@ -672,22 +926,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Cliente Internacional"
       ],
       "contexts": [
-        "Jantar e Mesa VIP · Philipp’s Milano · 19 dez 2026",
-        "Mesa de última hora · STK Milan · 17 dez 2026",
-        "Mesa VIP para 7 · Pineta Milano · 21 nov 2026",
-        "Jantar e Club · Philipp’s Milano · 12 dez 2026",
-        "Jantar e Saint Club · Philipp’s Milano · 3 dez 2026",
-        "Mesa VIP para 6 · Fim de semana Milão · 14 nov 2026",
-        "Jantar e Club · Just Me Milano · 5 set 2026"
+        "19 dez 2026",
+        "17 dez 2026",
+        "22 nov 2026",
+        "13 dez 2026",
+        "3 dez 2026",
+        "16 nov 2026",
+        "6 set 2026"
       ],
       "quotes": [
-        "Obrigado por tudo, vou recomendar o vosso contacto a todos os meus amigos.",
-        "Vou guardar e partilhar o contacto com todos, grande noite no STK.",
-        "Foi incrível no Pineta, muito obrigado por toda a ajuda ao nosso grupo.",
-        "Obrigado pelo serviço, correu tudo na perfeição toda a noite.",
-        "Muito obrigado, com foto enviada diretamente da pista.",
-        "Tudo ótimo e fim de semana impecável em Milão, obrigado.",
-        "O jantar no Just Me foi excelente e ficámos para bebidas no club."
+        "Obrigado irmão por tudo, agradeço mesmo. Vou dizer a todos os meus amigos para falarem contigo, até ao pessoal que conheço daqui. Recomendo.",
+        "Espetacular, muito obrigado. Sem dúvida alguma... vou guardar e partilhar o teu contacto com todos. Olá, sim tudo ótimo, bela noite.",
+        "Foi incrível, muito obrigado por toda a vossa ajuda, divertimo-nos imenso. Como podemos ajudar-vos a chegar a mais pessoas, podemos deixar uma avaliação?",
+        "Obrigado pelo vosso serviço. Está tudo ótimo. Muito obrigado.",
+        "Muito obrigado.",
+        "Olá, tudo ótimo e o fim de semana foi perfeito, obrigado.",
+        "O jantar foi ótimo, obrigado. Bebemos uns copos no clube depois e saímos por volta da meia-noite."
       ]
     },
     "singlePass": {
@@ -738,6 +992,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Os horários seguem a programação oficial de {venue}. Fale com o Concierge no WhatsApp para confirmar mesas VIP.",
       "q2Tpl": "Qual é o dress code exigido em {venue}?",
       "a2Tpl": "À entrada de {venue} pede-se traje noturno cuidado e elegante segundo o padrão dos clubes de Milão."
+    },
+    "s17": {
+      "pricesLabel": "Preços e Pacotes",
+      "hoursLabel": "Horários",
+      "targetLabel": "Perfil de Público",
+      "dressCodeLabel": "Traje / Dress Code",
+      "musicFormatLabel": "Música e Formato",
+      "addressLabel": "Local e Morada",
+      "tocTitle": "Guia Rápido da Noite",
+      "menusEyebrow": "GASTRONOMIA E GARRAFEIRA OFICIAL",
+      "programEyebrow": "FORMATO, HORÁRIOS E AMBIENTE",
+      "programHeading": "Programa, Ambiente e Formato da Noite",
+      "scheduleHeadingTpl": "Cronograma da Noite · {venue}",
+      "pricingEyebrow": "01 · TARIFAS OFICIAIS E PACOTES",
+      "pricingHeadingTpl": "Preços, Pacotes e Mesas VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE OFICIAL NIGHTLIFE MILAN",
+      "conciergeHeading": "Reserve Agora com Concierge Pessoal via WhatsApp",
+      "conciergeSubtitleTpl": "Confirme disponibilidade de mesas VIP, listas, menus ou pedidos especiais para {venue} 24/7 por WhatsApp ou Email.",
+      "officialTicketsCta": "Ingressos e Listas Oficiais",
+      "conditionsEyebrow": "REGULAMENTO E CONDIÇÕES DE ENTRADA",
+      "conditionsHeading": "Condições Oficiais e Política de Porta",
+      "mapHeadingTpl": "Mapa, Endereço e Como Chegar · {venue}",
+      "relatedHeading": "Outros Eventos e Noites Recomendadas",
+      "nyeSchedule": [
+        "Receção de convidados, acreditação prioritária e abertura da Ceia de Gala ou Royal Buffet",
+        "Música ao vivo, atmosfera dinner show e serviço de mesa até perto da meia-noite",
+        "Contagem decrescente oficial de Réveillon 2027 e brinde da meia-noite no salão",
+        "Abertura da pista club, DJ set e serviço de garrafas nas Mesas VIP Privé até ao fecho"
+      ],
+      "regularSchedule": [
+        "Abertura de portas para aperitivo royal, jantar e receção de mesas reservadas",
+        "Início da noite club, entrada por lista nominal e acomodação em Mesas VIP Privé",
+        "DJ set residente e convidados na pista principal até de madrugada"
+      ],
+      "nyeConditions": [
+        "100% dos preços apresentados correspondem à tabela oficial da casa; o pagamento online com cartão adiciona a taxa transparente de Conciergerie.",
+        "Na entrada são exigidos documento de identificação físico original com foto e traje de gala elegante.",
+        "Logo após concluir a reserva online, um Concierge dedicado entra em contacto por Email e WhatsApp (+39 351 912 7047).",
+        "Junção na mesma mesa com amigos em pedidos separados, escolha prévia de garrafas e menus para alergias são tratados diretamente."
+      ],
+      "regularConditions": [
+        "Documento de identificação físico original válido verificado à porta conforme a idade mínima da casa.",
+        "Seleção de porta segundo o padrão de Milão: traje smart-chic cuidado e equilíbrio no grupo.",
+        "As Mesas VIP incluem entrada prioritária sem fila, área reservada toda a noite e crédito em garrafas.",
+        "Apoio pessoal Concierge Nightlife Milan ativo 7/7 no WhatsApp +39 351 912 7047 para mesas e comemorações."
+      ],
+      "nyeFaq4QTpl": "Amigos com reservas separadas podem ficar na mesma mesa ou informar alergias no {venue}?",
+      "nyeFaq4ATpl": "Sim. Logo após o pagamento para {venue}, o nosso Concierge escreve por Email e WhatsApp (+39 351 912 7047) para juntar amigos na mesma mesa e transmitir restrições alimentares à cozinha.",
+      "regFaq3QTpl": "Como reservar uma Mesa VIP Privé com garrafas no {venue}?",
+      "regFaq3ATpl": "Envie mensagem ao nosso Concierge no WhatsApp (+39 351 912 7047) para confirmar zonas VIP disponíveis, consumação mínima e acesso sem fila no {venue}.",
+      "regFaq4QTpl": "É obrigatório documento físico original e reserva antecipada no {venue}?",
+      "regFaq4ATpl": "Sim, apresente sempre um documento físico original com foto e garanta antecipadamente o seu ingresso, lista ou mesa VIP para {venue}."
     }
   },
   "nl": {
@@ -756,7 +1062,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Klantreviews",
       "eyebrow": "GEVERIFIEERDE WHATSAPP-CHATS · ECHTE GASTEN",
       "heading": "Wat gasten schrijven na begeleiding door onze Concierge",
-      "subtitleTpl": "Echte WhatsApp-berichten na diners, VIP-tafels en clubavonden in Milaan en bij {venue}.",
+      "subtitleTpl": "Echte WhatsApp-berichten van gasten na diners, VIP-tafels en clubavonden geregeld met onze Concierge.",
       "privacyNote": "Namen zijn ingekort tot initialen en gezichten vervaagd voor de privacy.",
       "tapToZoom": "Tik op de chat voor volledig scherm",
       "origins": [
@@ -769,22 +1075,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Internationale gast"
       ],
       "contexts": [
-        "Diner & VIP-tafel · Philipp’s Milano · 19 dec 2026",
-        "Last-minute tafel · STK Milan · 17 dec 2026",
-        "VIP-tafel voor 7 · Pineta Milano · 21 nov 2026",
-        "Diner & Club · Philipp’s Milano · 12 dec 2026",
-        "Diner & Saint Club · Philipp’s Milano · 3 dec 2026",
-        "VIP-tafel voor 6 · Weekend Milaan · 14 nov 2026",
-        "Diner & Club · Just Me Milano · 5 sep 2026"
+        "19 dec 2026",
+        "17 dec 2026",
+        "22 nov 2026",
+        "13 dec 2026",
+        "3 dec 2026",
+        "16 nov 2026",
+        "6 sep 2026"
       ],
       "quotes": [
-        "Bedankt voor alles, ik waardeer het enorm en raad jullie aan al mijn vrienden aan.",
-        "Ik sla jullie nummer op en deel het met iedereen, geweldige avond bij STK.",
-        "Het was geweldig bij Pineta, veel dank voor alle hulp aan onze groep.",
-        "Bedankt voor de service, alles verliep de hele avond vlekkeloos.",
-        "Hartelijk dank, met foto direct vanuit de zaal.",
-        "Alles prima en het weekend in Milaan was geslaagd, bedankt.",
-        "Het diner bij Just Me was top en daarna bleven we voor drankjes in de club."
+        "Bedankt maat voor alles, ik waardeer het enorm. Ik laat al mijn vrienden weten dat ze bij jou moeten zijn, ook de jongens die ik hier ken. Aanrader.",
+        "Geweldig, ontzettend bedankt. Echt altijd... ik sla je contact op en deel het met iedereen. Hoi, ja alles prima, mooie avond.",
+        "Het was geweldig, heel erg bedankt voor al jullie hulp, we hebben allemaal genoten. Hoe kunnen we jullie helpen meer mensen te bereiken, kunnen we een review achterlaten?",
+        "Bedankt voor jullie service. Alles is in orde. Dank je wel.",
+        "Hartelijk bedankt.",
+        "Hallo, alles goed en het weekend was geweldig, bedankt.",
+        "Het diner was top, bedankt. We hebben daarna nog wat gedronken in de club en gingen rond middernacht weg."
       ]
     },
     "singlePass": {
@@ -835,6 +1141,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "De tijden volgen het programma van {venue}. Stuur een WhatsApp naar onze Concierge voor actuele VIP-tafels.",
       "q2Tpl": "Welke dresscode geldt bij {venue}?",
       "a2Tpl": "Aan de deur van {venue} wordt verzorgde, stijlvolle avondkleding verwacht volgens Milanese clubnormen."
+    },
+    "s17": {
+      "pricesLabel": "Prijzen & Formules",
+      "hoursLabel": "Tijden",
+      "targetLabel": "Doelgroep",
+      "dressCodeLabel": "Dresscode",
+      "musicFormatLabel": "Muziek & Format",
+      "addressLabel": "Locatie & Adres",
+      "tocTitle": "Sneloverzicht van de Avond",
+      "menusEyebrow": "OFFICIËLE GASTRONOMIE & WIJNEN",
+      "programEyebrow": "FORMAT, TIJDSCHEMA & SFEER",
+      "programHeading": "Programma, Sfeer en Avondformat",
+      "scheduleHeadingTpl": "Tijdschema · {venue}",
+      "pricingEyebrow": "01 · OFFICIËLE TARIEVEN & FORMULES",
+      "pricingHeadingTpl": "Prijzen, Formules en VIP-Tafels · {venue}",
+      "conciergeEyebrow": "OFFICIËLE NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Reserveer Direct met Persoonlijke WhatsApp Concierge",
+      "conciergeSubtitleTpl": "Bevestig VIP-tafels, flessenlijst, gastenlijst of dieetwensen voor {venue} 24/7 via WhatsApp of e-mail.",
+      "officialTicketsCta": "Officiële Tickets & Gastenlijst",
+      "conditionsEyebrow": "OFFICIËLE TOEGANGSREGELS",
+      "conditionsHeading": "Officiële Voorwaarden & Deurbeleid",
+      "mapHeadingTpl": "Kaart, Adres en Route · {venue}",
+      "relatedHeading": "Aanbevolen Evenementen en Clubavonden",
+      "nyeSchedule": [
+        "Ontvangst van gasten, prioritaire check-in en start Galadiner of Royal Buffet",
+        "Livemuziek, dinner show en tafelservice richting middernacht",
+        "Officiële Oud & Nieuw 2027 countdown en toast om middernacht",
+        "Clubparty, DJ-set op de dansvloer en VIP-flessenservice tot sluiting"
+      ],
+      "regularSchedule": [
+        "Deuren open voor royal aperitivo, diner en ontvangst van gereserveerde tafels",
+        "Start clubavond, gastenlijst-check-in en plaatsing aan VIP-Privétafels",
+        "Resident en guest DJ-set op de hoofddansvloer tot laat in de nacht"
+      ],
+      "nyeConditions": [
+        "100% van de tabelprijzen komt overeen met het officiële locatietarief; online kaartbetaling voegt de transparante Concierge-fee toe.",
+        "Origineel fysiek legitimatiebewijs met foto en verzorgde feestkleding zijn verplicht aan de deur.",
+        "Direct na uw online bestelling neemt een persoonlijke Concierge contact op via e-mail en WhatsApp (+39 351 912 7047).",
+        "Samenplaatsen van vrienden met aparte boekingen, flessenkeuze en allergie- of glutenvrije menu’s worden persoonlijk geregeld."
+      ],
+      "regularConditions": [
+        "Geldig origineel fysiek identiteitsbewijs met foto wordt aan de ingang gecontroleerd volgens de leeftijdsgrens.",
+        "Deurbeleid volgens Milanese clubstandaard: verzorgde smart-chic avondkleding en gebalanceerde groepen.",
+        "VIP-tafels zijn inclusief versnelde VIP-toegang, vaste zitplaats en volledig flessentegoed aan tafel.",
+        "Persoonlijke Nightlife Milan Concierge 7/7 bereikbaar op WhatsApp +39 351 912 7047 voor VIP-tafels en groepen."
+      ],
+      "nyeFaq4QTpl": "Kunnen vrienden met aparte boekingen aan dezelfde tafel zitten of allergieën doorgeven bij {venue}?",
+      "nyeFaq4ATpl": "Ja. Direct na uw boeking voor {venue} schrijft onze Concierge u via e-mail en WhatsApp (+39 351 912 7047) om vrienden samen te plaatsen en dieetwensen door te geven.",
+      "regFaq3QTpl": "Hoe reserveer ik een VIP-Privétafel met flessenservice bij {venue}?",
+      "regFaq3ATpl": "Stuur een bericht naar onze Concierge op WhatsApp (+39 351 912 7047) voor actuele beschikbaarheid, flessenminimum en versnelde toegang bij {venue}.",
+      "regFaq4QTpl": "Zijn een fysiek identiteitsbewijs en vooraf reserveren verplicht voor {venue}?",
+      "regFaq4ATpl": "Ja, neem altijd een origineel fysiek identiteitsbewijs mee en reserveer ticket, gastenlijst of VIP-tafel vooraf voor {venue}."
     }
   },
   "ru": {
@@ -853,7 +1211,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Отзывы гостей",
       "eyebrow": "ПРОВЕРЕННЫЕ ЧАТЫ WHATSAPP · РЕАЛЬНЫЕ ГОСТИ",
       "heading": "Что пишут гости после сопровождения нашего Concierge",
-      "subtitleTpl": "Реальные сообщения в WhatsApp после ужинов, VIP-столов и вечеринок в Милане и в {venue}.",
+      "subtitleTpl": "Реальные сообщения гостей в WhatsApp после ужинов, VIP-столов и вечеров, организованных с нашим Concierge.",
       "privacyNote": "Имена сокращены до инициалов, а лица размыты для защиты конфиденциальности гостей.",
       "tapToZoom": "Нажмите на чат для чтения во весь экран",
       "origins": [
@@ -866,22 +1224,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Международный гость"
       ],
       "contexts": [
-        "Ужин и VIP-стол · Philipp’s Milano · 19 дек 2026",
-        "Стол в последний момент · STK Milan · 17 дек 2026",
-        "VIP-стол на 7 гостей · Pineta Milano · 21 ноя 2026",
-        "Ужин и клуб · Philipp’s Milano · 12 дек 2026",
-        "Ужин и Saint Club · Philipp’s Milano · 3 дек 2026",
-        "VIP-стол на 6 гостей · Уикенд в Милане · 14 ноя 2026",
-        "Ужин и клуб · Just Me Milano · 5 сен 2026"
+        "19 дек. 2026",
+        "17 дек. 2026",
+        "22 нояб. 2026",
+        "13 дек. 2026",
+        "3 дек. 2026",
+        "16 нояб. 2026",
+        "6 сент. 2026"
       ],
       "quotes": [
-        "Спасибо за всё, очень ценю вашу помощь и буду рекомендовать вас всем друзьям.",
-        "Сохраняю и передаю ваш контакт всем знакомым, отличный вечер в STK.",
-        "Вечер в Pineta прошёл великолепно, спасибо за заботу о нашей компании.",
-        "Благодарю за сервис, весь вечер прошёл безупречно.",
-        "Большое спасибо и фото прямо из зала клуба.",
-        "Всё отлично, выходные в Милане прошли идеально, спасибо.",
-        "Ужин в Just Me был прекрасным, после остались на коктейли в клубе."
+        "Спасибо, брат, за всё, очень ценю. Скажу всем друзьям обращаться к тебе, даже ребятам, которых знаю здесь. Рекомендую.",
+        "Супер, огромное спасибо. Честно, без вопросов... сохраняю контакт и передам всем. Привет, да, всё отлично, прекрасный вечер.",
+        "Было потрясающе, огромное спасибо за всю вашу помощь, мы отлично провели время. Как мы можем помочь вам, можно оставить отзыв?",
+        "Спасибо за ваш сервис. Всё отлично. Большое спасибо.",
+        "Большое спасибо.",
+        "Привет, всё хорошо, выходные прошли безупречно, спасибо.",
+        "Ужин был отличный, спасибо. После мы выпили пару коктейлей в клубе и ушли около полуночи."
       ]
     },
     "singlePass": {
@@ -932,6 +1290,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Время входа соответствует программе {venue}. Напишите Concierge в WhatsApp для проверки свободных VIP-столов.",
       "q2Tpl": "Какой дресс-код действует в {venue}?",
       "a2Tpl": "На входе в {venue} требуется элегантный вечерний образ в соответствии со стандартами клубов Милана."
+    },
+    "s17": {
+      "pricesLabel": "Цены и Пакеты",
+      "hoursLabel": "Часы",
+      "targetLabel": "Публика",
+      "dressCodeLabel": "Дресс-код",
+      "musicFormatLabel": "Музыка и Формат",
+      "addressLabel": "Клуб и Адрес",
+      "tocTitle": "Быстрый Гид по Вечеру",
+      "menusEyebrow": "ОФИЦИАЛЬНОЕ МЕНЮ И ВИННАЯ КАРТА",
+      "programEyebrow": "ФОРМАТ, РАСПИСАНИЕ И АТМОСФЕРА",
+      "programHeading": "Программа, Атмосфера и Формат Вечера",
+      "scheduleHeadingTpl": "Тайминг Вечера · {venue}",
+      "pricingEyebrow": "01 · ОФИЦИАЛЬНЫЕ ТАРИФЫ И ПАКЕТЫ",
+      "pricingHeadingTpl": "Цены, Пакеты и VIP-Столы · {venue}",
+      "conciergeEyebrow": "ОФИЦИАЛЬНЫЙ CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Бронирование с Персональным Concierge в WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Уточните наличие VIP-столов, карту бутылок, списки гостей или меню для {venue} в WhatsApp или по Email.",
+      "officialTicketsCta": "Официальные Билеты и Списки",
+      "conditionsEyebrow": "ПРАВИЛА И УСЛОВИЯ ВХОДА",
+      "conditionsHeading": "Официальные Условия и Фейсконтроль",
+      "mapHeadingTpl": "Карта, Адрес и Маршрут · {venue}",
+      "relatedHeading": "Рекомендуемые События и Вечеринки",
+      "nyeSchedule": [
+        "Встреча гостей, приоритетная аккредитация и начало Гала-Ужина или Royal Buffet",
+        "Живая музыка, атмосфера dinner show и обслуживание столов до полуночи",
+        "Официальный новогодний отсчет 2027 и полуночный тост в главном зале",
+        "Клубная вечеринка, DJ-сет на танцполе и подача бутылок за VIP-столами до закрытия"
+      ],
+      "regularSchedule": [
+        "Открытие дверей на royal aperitivo, ужин и размещение забронированных столов",
+        "Начало клубной ночи, вход по спискам и посадка за столами VIP Privé",
+        "DJ-сеты резидентов и гостей на главном танцполе до поздней ночи"
+      ],
+      "nyeConditions": [
+        "100% указанных цен соответствуют официальному прайсу заведения; при онлайн-оплате картой добавляется прозрачный сбор Concierge.",
+        "На входе обязателен оригинал физического удостоверения личности с фото и элегантный вечерний дресс-код.",
+        "Сразу после онлайн-заказа персональный Concierge свяжется с вами по Email и WhatsApp (+39 351 912 7047).",
+        "Объединение друзей из разных заказов за одним столом, предзаказ бутылок и учет аллергий координируются напрямую."
+      ],
+      "regularConditions": [
+        "На входе проверяется физический оригинал удостоверения личности с фото согласно возрастному цензу.",
+        "Фейсконтроль по стандартам клубов Милана: ухоженный образ smart-chic и сбалансированный состав компании.",
+        "VIP-столы включают приоритетный вход без очереди, приватную зону на всю ночь и депозит на бутылки.",
+        "Персональная поддержка Concierge Nightlife Milan 7/7 в WhatsApp +39 351 912 7047 для брони столов и праздников."
+      ],
+      "nyeFaq4QTpl": "Могут ли друзья с отдельными заказами сесть вместе или сообщить об аллергии в {venue}?",
+      "nyeFaq4ATpl": "Да. Сразу после оплаты для {venue} наш Concierge напишет вам по Email и в WhatsApp (+39 351 912 7047), чтобы посадить друзей за один стол и передать пожелания кухне.",
+      "regFaq3QTpl": "Как забронировать стол VIP Privé с бутылками в {venue}?",
+      "regFaq3ATpl": "Напишите нашему Concierge в WhatsApp (+39 351 912 7047), чтобы узнать свободные VIP-зоны, депозит и условия входа без очереди в {venue}.",
+      "regFaq4QTpl": "Нужен ли физический документ и предварительная бронь для {venue}?",
+      "regFaq4ATpl": "Да, обязательно возьмите физический оригинал документа с фото и заранее оформите билет, список или VIP-стол в {venue}."
     }
   },
   "tr": {
@@ -950,7 +1360,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Müşteri Yorumları",
       "eyebrow": "DOĞRULANMIŞ WHATSAPP SOHBETLERİ · GERÇEK MİSAFİRLER",
       "heading": "Concierge desteği alan misafirlerimiz ne yazıyor",
-      "subtitleTpl": "Milano genelinde ve {venue} gecelerinde akşam yemeği ve VIP masa sonrası gönderilen gerçek WhatsApp mesajları.",
+      "subtitleTpl": "Concierge ekibimizle planlanan akşam yemekleri, VIP masalar ve gece organizasyonları sonrası gerçek WhatsApp mesajları.",
       "privacyNote": "Misafir gizliliği için isimler baş harflere kısaltılmış ve yüzler bulanıklaştırılmıştır.",
       "tapToZoom": "Tam ekran okumak için sohbete dokunun",
       "origins": [
@@ -963,22 +1373,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Uluslararası Misafir"
       ],
       "contexts": [
-        "Akşam Yemeği ve VIP Masa · Philipp’s Milano · 19 Ara 2026",
-        "Son dakika VIP Masa · STK Milan · 17 Ara 2026",
-        "7 Kişilik VIP Masa · Pineta Milano · 21 Kas 2026",
-        "Yemek ve Kulüp · Philipp’s Milano · 12 Ara 2026",
-        "Yemek ve Saint Club · Philipp’s Milano · 3 Ara 2026",
-        "6 Kişilik VIP Masa · Milano Hafta Sonu · 14 Kas 2026",
-        "Yemek ve Kulüp · Just Me Milano · 5 Eyl 2026"
+        "19 Ara 2026",
+        "17 Ara 2026",
+        "22 Kas 2026",
+        "13 Ara 2026",
+        "3 Ara 2026",
+        "16 Kas 2026",
+        "6 Eyl 2026"
       ],
       "quotes": [
-        "Her şey için teşekkürler, tüm arkadaşlarıma sizi gönül rahatlığıyla önereceğim.",
-        "Numaranızı kaydedip herkese iletiyorum, STK gecesi harikaydı.",
-        "Pineta gecesi muhteşemdi, tüm desteğiniz için grubumuz adına teşekkür ederiz.",
-        "Hizmetiniz için teşekkürler, gece boyunca her şey kusursuz ilerledi.",
-        "Çok teşekkürler, doğrudan kulüp salonundan fotoğrafımızla.",
-        "Her şey yolundaydı ve Milano hafta sonumuz eksiksiz geçti, teşekkürler.",
-        "Just Me akşam yemeği çok iyiydi, sonrasında kulüpte içecekler için kaldık."
+        "Her şey için teşekkürler kardeşim, gerçekten minnettarım. Buradaki tanıdıklarım dahil tüm arkadaşlarıma seni önereceğim. Tavsiye ederim.",
+        "Harikasın, çok teşekkürler. Kesinlikle her zaman... numaranı kaydedip herkese gönderiyorum. Selam, evet her şey yolundaydı, güzel geceydi.",
+        "Muhteşemdi, tüm desteğiniz için çok teşekkür ederiz, hepimiz harika vakit geçirdik. Daha fazla kişiye ulaşmanız için yorum bırakabilir miyiz?",
+        "Hizmetiniz için teşekkür ederim. Her şey yolunda. Çok teşekkürler.",
+        "Çok teşekkür ederim.",
+        "Merhaba, her şey yolundaydı ve hafta sonu kusursuz geçti, teşekkürler.",
+        "Akşam yemeği harikaydı, teşekkürler. Sonrasında kulüpte birkaç bir şey içtik ve gece yarısı civarı ayrıldık."
       ]
     },
     "singlePass": {
@@ -1029,6 +1439,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Saatler {venue} resmi programına göredir. Güncel VIP masa konumu için WhatsApp üzerinden Concierge ekibimize yazabilirsiniz.",
       "q2Tpl": "{venue} girişinde hangi kıyafet kuralı geçerlidir?",
       "a2Tpl": "{venue} kapısında Milano kulüp standartlarına uygun şık ve özenli gece kıyafeti beklenir."
+    },
+    "s17": {
+      "pricesLabel": "Fiyatlar ve Paketler",
+      "hoursLabel": "Saatler",
+      "targetLabel": "Misafir Profili",
+      "dressCodeLabel": "Kıyafet Kodu",
+      "musicFormatLabel": "Müzik ve Format",
+      "addressLabel": "Mekan ve Adres",
+      "tocTitle": "Gece İçin Hızlı Rehber",
+      "menusEyebrow": "RESMİ MENÜ VE ŞARAP EŞLEŞMESİ",
+      "programEyebrow": "FORMAT, AKIŞ VE ATMOSFER",
+      "programHeading": "Gece Programı, Atmosfer ve Format",
+      "scheduleHeadingTpl": "Saatlik Akış · {venue}",
+      "pricingEyebrow": "01 · RESMİ TARİFELER VE PAKETLER",
+      "pricingHeadingTpl": "Fiyatlar, Paketler ve VIP Masalar · {venue}",
+      "conciergeEyebrow": "RESMİ NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "7/24 Kişisel WhatsApp Concierge ile Hemen Rezervasyon",
+      "conciergeSubtitleTpl": "{venue} için VIP masa konumunu, şişe menüsünü, davetli listesini veya diyet taleplerini WhatsApp ya da E-posta ile teyit edin.",
+      "officialTicketsCta": "Resmi Biletler ve Davetli Listesi",
+      "conditionsEyebrow": "RESMİ GİRİŞ KURALLARI VE KOŞULLAR",
+      "conditionsHeading": "Resmi Koşullar ve Kapı Politikası",
+      "mapHeadingTpl": "Harita, Adres ve Ulaşım · {venue}",
+      "relatedHeading": "Önerilen Diğer Etkinlikler ve Geceler",
+      "nyeSchedule": [
+        "Misafir karşılama, öncelikli giriş kaydı ve Gala Yemeği ya da Royal Buffet açılışı",
+        "Canlı müzik, dinner show atmosferi ve gece yarısına doğru masa servisi",
+        "Resmi 2027 Yılbaşı geri sayımı ve ana salonda gece yarısı kadehi",
+        "Kulüp partisi, ana pistte DJ performansı ve kapanışa dek VIP Privé şişe servisi"
+      ],
+      "regularSchedule": [
+        "Royal aperitivo, akşam yemeği ve rezerve masalar için kapı açılışı",
+        "Kulüp gecesi başlangıcı, isim listesi girişi ve VIP Privé masa yerleşimi",
+        "Gece boyunca ana pistte resident ve konuk DJ performansları"
+      ],
+      "nyeConditions": [
+        "Tablodaki fiyatların %100’ü mekanın resmi liste fiyatıdır; online kart ödemesinde şeffaf Concierge hizmet bedeli eklenir.",
+        "Girişte fotoğraflı orijinal fiziksel kimlik belgesi ve şık yılbaşı gece kıyafeti zorunludur.",
+        "Online siparişin hemen ardından kişisel Concierge danışmanınız E-posta ve WhatsApp (+39 351 912 7047) üzerinden size ulaşır.",
+        "Ayrı sipariş veren arkadaşların aynı masada birleştirilmesi, şişe ön seçimi ve alerji menüleri birebir koordine edilir."
+      ],
+      "regularConditions": [
+        "Kapıda yaş sınırına uygun fotoğraflı orijinal fiziksel kimlik kontrolü yapılır.",
+        "Milano kulüp standartlarına uygun özenli smart-chic kıyafet ve dengeli grup yapısı aranır.",
+        "VIP masalara sıra beklemeden öncelikli giriş, gece boyu özel loca ve şişe kredisi dahildir.",
+        "VIP masa ve kutlamalar için 7/7 WhatsApp +39 351 912 7047 üzerinden kişisel Concierge desteği sunulur."
+      ],
+      "nyeFaq4QTpl": "Ayrı rezervasyon yapan arkadaşlar aynı masada oturabilir veya {venue} için alerji bildirebilir mi?",
+      "nyeFaq4ATpl": "Evet. {venue} siparişinizden hemen sonra Concierge ekibimiz E-posta ve WhatsApp (+39 351 912 7047) ile yazarak masa birleştirme ve özel menü taleplerinizi tamamlar.",
+      "regFaq3QTpl": "{venue} mekanında şişe servisli VIP Privé masa nasıl rezerve edilir?",
+      "regFaq3ATpl": "Anlık loca müsaitliği, şişe alt limiti ve öncelikli giriş için WhatsApp (+39 351 912 7047) üzerinden resmi Concierge hattımıza yazabilirsiniz.",
+      "regFaq4QTpl": "{venue} girişi için fiziksel kimlik ve ön rezervasyon gerekli mi?",
+      "regFaq4ATpl": "Evet, yanınızda mutlaka orijinal fiziksel kimlik bulundurun ve {venue} için bilet, liste veya VIP masanızı önceden ayırtın."
     }
   },
   "zh": {
@@ -1047,7 +1509,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "客户真实评价",
       "eyebrow": "经核实的 WHATSAPP 聊天记录 · 真实宾客",
       "heading": "由专属礼宾官服务的宾客真实反馈",
-      "subtitleTpl": "宾客在预订米兰及 {venue} 晚宴、VIP卡座与派对后发来的真实 WhatsApp 留言。",
+      "subtitleTpl": "宾客在通过我们的礼宾团队安排晚宴、VIP卡座与夜生活体验后发来的真实 WhatsApp 留言。",
       "privacyNote": "为保护宾客隐私，姓名均缩写为首字母，面部均已作模糊处理。",
       "tapToZoom": "点击聊天截图可全屏阅读",
       "origins": [
@@ -1060,22 +1522,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "国际宾客"
       ],
       "contexts": [
-        "晚宴与VIP卡座 · Philipp’s Milano · 2026年12月19日",
-        "临时预订VIP卡座 · STK Milan · 2026年12月17日",
-        "7人VIP卡座 · Pineta Milano · 2026年11月21日",
-        "晚宴与俱乐部 · Philipp’s Milano · 2026年12月12日",
-        "晚宴与Saint俱乐部 · Philipp’s Milano · 2026年12月3日",
-        "6人VIP卡座 · 米兰周末之夜 · 2026年11月14日",
-        "晚宴与俱乐部 · Just Me Milano · 2026年9月5日"
+        "2026年12月19日",
+        "2026年12月17日",
+        "2026年11月22日",
+        "2026年12月13日",
+        "2026年12月3日",
+        "2026年11月16日",
+        "2026年9月6日"
       ],
       "quotes": [
-        "非常感谢安排的一切，我会把你们推荐给所有朋友。",
-        "已保存并分享给身边朋友，在 STK 度过了很棒的一晚。",
-        "Pineta 之夜非常精彩，感谢全程协助，我们全桌都很满意。",
-        "感谢周到的礼宾服务，整晚流程都很顺畅。",
-        "十分感谢，附上我们在现场拍摄的照片。",
-        "一切顺利，米兰周末体验非常圆满，谢谢。",
-        "Just Me 的晚餐很棒，餐后我们还在俱乐部小酌。"
+        "兄弟，感谢你安排的一切，非常感激。我会告诉所有朋友来找你，包括我在这边认识的当地朋友。真心推荐。",
+        "太棒了，非常感谢。以后一定都找你，我已经存好联系方式并分享给大家了。嗨，一切顺利，非常美好的夜晚。",
+        "体验太棒了，非常感谢你们全程的帮助，我们所有人都玩得很开心。我们可以写一条评价帮你们介绍给更多人吗？",
+        "感谢你们的服务，一切都很顺利，非常感谢。",
+        "非常感谢。",
+        "你好，一切都很好，整个周末非常圆满，谢谢。",
+        "晚餐非常棒，谢谢。之后我们在俱乐部喝了几杯，大约午夜十二点离开。"
       ]
     },
     "singlePass": {
@@ -1126,6 +1588,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "入场时段遵循 {venue} 官方日程，可通过 WhatsApp 联系礼宾官确认实时 VIP 卡座位置。",
       "q2Tpl": "{venue} 对着装有哪些要求？",
       "a2Tpl": "{venue} 入场需穿着得体优雅的晚间服饰，符合米兰高端俱乐部礼仪。"
+    },
+    "s17": {
+      "pricesLabel": "价格与套餐",
+      "hoursLabel": "营业时间",
+      "targetLabel": "宾客画像",
+      "dressCodeLabel": "着装要求",
+      "musicFormatLabel": "音乐与形式",
+      "addressLabel": "场地与地址",
+      "tocTitle": "本场活动速览",
+      "menusEyebrow": "官方晚宴菜单与酒水搭配",
+      "programEyebrow": "活动形式、时间表与氛围",
+      "programHeading": "晚间流程、现场氛围与活动形式",
+      "scheduleHeadingTpl": "当晚时间安排 · {venue}",
+      "pricingEyebrow": "01 · 官方价格与套餐方案",
+      "pricingHeadingTpl": "官方票价、晚宴与 VIP 卡座 · {venue}",
+      "conciergeEyebrow": "NIGHTLIFE MILAN 官方礼宾服务",
+      "conciergeHeading": "通过 24/7 WhatsApp 专属礼宾预订咨询",
+      "conciergeSubtitleTpl": "通过 WhatsApp 或邮件随时确认 {venue} 的 VIP 卡座位置、酒水单、宾客名单或饮食需求。",
+      "officialTicketsCta": "官方门票与宾客名单",
+      "conditionsEyebrow": "官方入场规则与条款",
+      "conditionsHeading": "官方预订条款与门禁须知",
+      "mapHeadingTpl": "场地地图、地址与交通 · {venue}",
+      "relatedHeading": "更多推荐活动与精选夜生活",
+      "nyeSchedule": [
+        "贵宾迎宾签到、优先入场核验及跨年晚宴或皇家自助餐开席",
+        "现场音乐演出、晚宴秀氛围与午夜前桌边侍酒服务",
+        "2027 跨年官方倒计时与大厅午夜香槟祝酒仪式",
+        "俱乐部派对开启、主舞池 DJ 演出与 VIP 卡座酒水服务至打烊"
+      ],
+      "regularSchedule": [
+        "皇家开胃酒、晚餐时段开门迎宾及预订餐桌接待",
+        "俱乐部夜场开启、实名名单入场与 VIP Privé 卡座落座",
+        "驻场及特邀 DJ 在主舞池持续演出至深夜"
+      ],
+      "nyeConditions": [
+        "表中所列价格 100% 对应场地官方价目表；在线银行卡结账将另行计算透明的礼宾服务与交易费。",
+        "入场须出示带照片的实体身份证件原件，并符合跨年正式晚装要求。",
+        "完成在线订单后，专属礼宾顾问将立即通过邮件与 WhatsApp (+39 351 912 7047) 与您联系。",
+        "分开下单好友拼桌同坐、香槟烈酒预选及过敏或无麸质菜单均由专人协调。"
+      ],
+      "regularConditions": [
+        "入场处将核验带照片的有效实体身份证件原件及场地年龄要求。",
+        "遵循米兰俱乐部甄选标准：需着精致时尚晚装并保持同行人数比例均衡。",
+        "VIP 卡座包含免排队贵宾通道、整晚专属座位及全额酒水消费额度。",
+        "Nightlife Milan 礼宾团队每周 7 天通过 WhatsApp +39 351 912 7047 提供卡座与派对协助。"
+      ],
+      "nyeFaq4QTpl": "分开下单的朋友能否安排同桌就坐，或向 {venue} 提交饮食过敏需求？",
+      "nyeFaq4ATpl": "可以。完成 {venue} 在线预订后，礼宾顾问会立即通过邮件和 WhatsApp (+39 351 912 7047) 联系您协调同桌座位并向厨房传达特殊饮食需求。",
+      "regFaq3QTpl": "如何预订 {venue} 的 VIP Privé 酒水卡座？",
+      "regFaq3ATpl": "请通过 WhatsApp (+39 351 912 7047) 联系官方礼宾团队，实时确认 {venue} 卡座区域、最低酒水消费及免排队入场名额。",
+      "regFaq4QTpl": "前往 {venue} 需要携带实体证件原件并提前预订吗？",
+      "regFaq4ATpl": "是的，请务必随身携带带照片的实体证件原件，并提前锁定 {venue} 的门票、名单或 VIP 卡座。"
     }
   },
   "ar": {
@@ -1144,7 +1658,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "آراء العملاء",
       "eyebrow": "محادثات واتساب موثقة · ضيوف حقيقيون",
       "heading": "ماذا يكتب الضيوف بعد متابعة فريق الكونسيرج",
-      "subtitleTpl": "رسائل واتساب حقيقية أرسلها الضيوف بعد حجوزات العشاء وطاولات VIP والسهرات في ميلانو وفي {venue}.",
+      "subtitleTpl": "رسائل واتساب حقيقية أرسلها الضيوف بعد العشاء وطاولات VIP والسهرات المنسقة مع فريق الكونسيرج لدينا.",
       "privacyNote": "تم اختصار الأسماء إلى الأحرف الأولى وتمويه الوجوه حفاظاً على خصوصية الضيوف.",
       "tapToZoom": "اضغط على المحادثة لقراءتها بملء الشاشة",
       "origins": [
@@ -1157,22 +1671,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "ضيف دولي"
       ],
       "contexts": [
-        "عشاء وطاولة VIP · Philipp’s Milano · 19 ديسمبر 2026",
-        "طاولة اللحظة الأخيرة · STK Milan · 17 ديسمبر 2026",
-        "طاولة VIP لـ 7 ضيوف · Pineta Milano · 21 نوفمبر 2026",
-        "عشاء ونادٍ · Philipp’s Milano · 12 ديسمبر 2026",
-        "عشاء ونادي Saint · Philipp’s Milano · 3 ديسمبر 2026",
-        "طاولة VIP لـ 6 ضيوف · عطلة ميلانو · 14 نوفمبر 2026",
-        "عشاء ونادٍ · Just Me Milano · 5 سبتمبر 2026"
+        "19 ديسمبر 2026",
+        "17 ديسمبر 2026",
+        "22 نوفمبر 2026",
+        "13 ديسمبر 2026",
+        "3 ديسمبر 2026",
+        "16 نوفمبر 2026",
+        "6 سبتمبر 2026"
       ],
       "quotes": [
-        "شكراً على كل شيء، أقدر اهتمامكم وسأوصي بكم لجميع أصدقائي.",
-        "حفظت الرقم وسأشاركه مع الجميع، سهرة رائعة في STK.",
-        "كانت سهرة مميزة في Pineta، شكراً لكل مساعدتكم لمجموعتنا.",
-        "شكراً على الخدمة الراقية، كل شيء سار بسلاسة طوال السهرة.",
-        "جزيل الشكر مع صورة مباشرة من داخل الصالة.",
-        "كل شيء كان ممتازاً وعطلة نهاية الأسبوع في ميلانو كانت مثالية.",
-        "العشاء في Just Me كان رائعاً وبقينا بعدها للمشروبات في النادي."
+        "شكراً يا صديقي على كل شيء، أقدّر ذلك كثيراً. سأخبر جميع أصدقائي بالتواصل معك، حتى معارفي المقيمين هنا. أنصح بكم.",
+        "رائع جداً، ألف شكر. بصراحة دائماً... حفظت الرقم وسأشاركه مع الجميع. أهلاً، نعم كل شيء كان ممتازاً وسهرة جميلة.",
+        "كانت تجربة رائعة، شكراً جزيلاً على كل مساعدتكم، قضينا جميعاً وقتاً ممتعاً. كيف يمكننا مساعدتكم، هل يمكننا ترك تقييم؟",
+        "شكراً على خدمتكم. كل شيء على ما يرام. شكراً جزيلاً.",
+        "شكراً جزيلاً.",
+        "مرحباً، كل شيء كان ممتازاً وعطلة نهاية الأسبوع كانت مثالية، شكراً.",
+        "كان العشاء رائعاً، شكراً. تناولنا بعض المشروبات في النادي بعد ذلك وغادرنا قرابة منتصف الليل."
       ]
     },
     "singlePass": {
@@ -1223,6 +1737,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "تتبع المواعيد البرنامج الرسمي لـ {venue}، ويمكنك مراسلة الكونسيرج عبر واتساب لتأكيد موقع طاولة VIP.",
       "q2Tpl": "ما هو الزي المطلوب عند دخول {venue}؟",
       "a2Tpl": "يشترط عند بوابة {venue} ارتداء زي مسائي أنيق ومرتب يتماشى مع معايير نوادي ميلانو."
+    },
+    "s17": {
+      "pricesLabel": "الأسعار والباقات",
+      "hoursLabel": "المواعيد",
+      "targetLabel": "فئة الضيوف",
+      "dressCodeLabel": "قواعد اللباس",
+      "musicFormatLabel": "الموسيقى والأجواء",
+      "addressLabel": "المكان والعنوان",
+      "tocTitle": "دليل السهرة السريع",
+      "menusEyebrow": "قائمة الطعام الرسمية والضيافة",
+      "programEyebrow": "البرنامج والمواعيد والأجواء",
+      "programHeading": "برنامج السهرة والأجواء والتفاصيل",
+      "scheduleHeadingTpl": "الجدول الزمني للسهرة · {venue}",
+      "pricingEyebrow": "01 · الأسعار الرسمية والباقات",
+      "pricingHeadingTpl": "الأسعار والباقات وطاولات VIP · {venue}",
+      "conciergeEyebrow": "كونسيرج NIGHTLIFE MILAN الرسمي",
+      "conciergeHeading": "احجز الآن مع خدمة الكونسيرج عبر واتساب 24/7",
+      "conciergeSubtitleTpl": "تأكد من توفر طاولات VIP وقائمة المشروبات وقوائم الدخول أو الطلبات الغذائية في {venue} عبر واتساب أو البريد.",
+      "officialTicketsCta": "التذاكر الرسمية وقائمة الضيوف",
+      "conditionsEyebrow": "الشروط الرسمية وقواعد الدخول",
+      "conditionsHeading": "الشروط الرسمية وسياسة الباب",
+      "mapHeadingTpl": "الخريطة والعنوان وكيفية الوصول · {venue}",
+      "relatedHeading": "سهرات وفعاليات أخرى موصى بها",
+      "nyeSchedule": [
+        "استقبال الضيوف والتسجيل ذو الأولوية وبدء عشاء الغالا أو البوفيه الملكي",
+        "موسيقى حية وأجواء عروض العشاء وخدمة الطاولات حتى منتصف الليل",
+        "العد التنازلي الرسمي لرأس السنة 2027 ونخب منتصف الليل في القاعة",
+        "انطلاق حفل النادي وعروض الدي جي وخدمة الزجاجات لطاولات VIP حتى الإغلاق"
+      ],
+      "regularSchedule": [
+        "فتح الأبواب للأبيريتيفو الملكي والعشاء واستقبال الطاولات المحجوزة",
+        "بدء سهرة النادي والدخول عبر القائمة الاسمية والجلوس في طاولات VIP Privé",
+        "عروض الدي جي المقيمين والضيوف في ساحة الرقص الرئيسية حتى وقت متأخر"
+      ],
+      "nyeConditions": [
+        "تمثل الأسعار المعروضة 100% من القائمة الرسمية للمكان، وتُضاف رسوم خدمة الكونسيرج بشفافية عند الدفع الإلكتروني بالبطاقة.",
+        "يُشترط عند الدخول إبراز وثيقة هوية أصلية بصورة والالتزام بلباس سهرة أنيق يليق بليلة رأس السنة.",
+        "فور إتمام الطلب عبر الموقع يتواصل معك مستشار الكونسيرج شخصياً عبر البريد وواتساب (+39 351 912 7047).",
+        "يتم تنسيق جمع الأصدقاء ذوي الحجوزات المنفصلة على طاولة واحدة واختيار المشروبات ومراعاة الحساسية الغذائية مباشرة."
+      ],
+      "regularConditions": [
+        "يتم التحقق عند البوابة من وثيقة الهوية الأصلية السارية والحد الأدنى للعمر المعتمد.",
+        "تُطبق معايير الدخول في نوادي ميلانو من حيث الأناقة المسائية وتوازن المجموعات.",
+        "تشمل طاولات VIP مسار دخول سريع دون انتظار ومجلساً محجوزاً طوال الليل ورصيد زجاجات.",
+        "فريق كونسيرج Nightlife Milan متاح طوال الأسبوع عبر واتساب +39 351 912 7047 لحجوزات الطاولات والمناسبات."
+      ],
+      "nyeFaq4QTpl": "هل يمكن جمع الأصدقاء بحجوزات منفصلة على طاولة واحدة أو إبلاغ {venue} بالحساسية الغذائية؟",
+      "nyeFaq4ATpl": "نعم. فور تأكيد طلبك في {venue} يتواصل معك فريق الكونسيرج عبر البريد وواتساب (+39 351 912 7047) لتوحيد مقاعد الأصدقاء وإبلاغ المطبخ بأي متطلبات غذائية.",
+      "regFaq3QTpl": "كيف أحجز طاولة VIP Privé مع خدمة الزجاجات في {venue}؟",
+      "regFaq3ATpl": "تواصل مع الكونسيرج الرسمي عبر واتساب (+39 351 912 7047) للتحقق الفوري من المناطق المتاحة والحد الأدنى للزجاجات والدخول السريع في {venue}.",
+      "regFaq4QTpl": "هل يلزم إحضار هوية أصلية والحجز المسبق لدخول {venue}؟",
+      "regFaq4ATpl": "نعم، يرجى دائماً إحضار وثيقة هوية أصلية بصورة وتأكيد التذكرة أو القائمة أو طاولة VIP مسبقاً في {venue}."
     }
   },
   "bg": {
@@ -1241,7 +1807,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Отзиви на клиенти",
       "eyebrow": "ПОТВЪРДЕНИ WHATSAPP ЧАТОВЕ · РЕАЛНИ ГОСТИ",
       "heading": "Какво споделят гостите след съдействие от нашия Concierge",
-      "subtitleTpl": "Реални WhatsApp съобщения след вечери, VIP маси и клубни нощи в Милано и във {venue}.",
+      "subtitleTpl": "Реални WhatsApp съобщения от гости след вечери, VIP маси и нощи, организирани с нашия Concierge.",
       "privacyNote": "Имената са съкратени до инициали, а лицата са замъглени за защита на личните данни.",
       "tapToZoom": "Докоснете чата за цял екран",
       "origins": [
@@ -1254,22 +1820,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Международен гост"
       ],
       "contexts": [
-        "Вечеря и VIP маса · Philipp’s Milano · 19 дек 2026",
-        "Маса в последния момент · STK Milan · 17 дек 2026",
-        "VIP маса за 7 · Pineta Milano · 21 ное 2026",
-        "Вечеря и клуб · Philipp’s Milano · 12 дек 2026",
-        "Вечеря и Saint Club · Philipp’s Milano · 3 дек 2026",
-        "VIP маса за 6 · Уикенд в Милано · 14 ное 2026",
-        "Вечеря и клуб · Just Me Milano · 5 сеп 2026"
+        "19 дек 2026",
+        "17 дек 2026",
+        "22 ное 2026",
+        "13 дек 2026",
+        "3 дек 2026",
+        "16 ное 2026",
+        "6 сеп 2026"
       ],
       "quotes": [
-        "Благодаря за всичко, оценявам помощта и ще ви препоръчам на всички приятели.",
-        "Запазвам и споделям контакта ви с всички, страхотна вечер в STK.",
-        "Беше чудесно в Pineta, благодарим за цялата подкрепа за нашата компания.",
-        "Благодарим за обслужването, всичко мина гладко през цялата вечер.",
-        "Много благодарим, със снимка директно от залата.",
-        "Всичко беше отлично и уикендът в Милано мина чудесно, благодарим.",
-        "Вечерята в Just Me беше страхотна, а след това останахме на напитки в клуба."
+        "Благодаря за всичко, приятел, наистина го оценявам. Ще кажа на всички мои приятели да се обръщат към теб, дори на познатите ми тук. Препоръчвам.",
+        "Страхотен си, хиляди благодарности. Запазвам контакта и го пращам на всички. Здравей, да, всичко беше наред, прекрасна вечер.",
+        "Беше чудесно, много благодарим за цялата ви помощ, всички си изкарахме страхотно. Може ли да оставим отзив, за да помогнем на повече хора?",
+        "Благодаря за обслужването. Всичко е наред. Благодаря.",
+        "Много благодаря.",
+        "Здравейте, всичко беше супер и уикендът беше перфектен, благодаря.",
+        "Вечерята беше страхотна, благодаря. След това пихме по няколко питиета в клуба и тръгнахме около полунощ."
       ]
     },
     "singlePass": {
@@ -1320,6 +1886,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Часовете следват програмата на {venue}. Пишете на нашия Concierge в WhatsApp за налични VIP маси.",
       "q2Tpl": "Какъв дрескод се изисква във {venue}?",
       "a2Tpl": "На входа на {venue} се очаква елегантно вечерно облекло според стандарта на клубовете в Милано."
+    },
+    "s17": {
+      "pricesLabel": "Цени и Пакети",
+      "hoursLabel": "Часове",
+      "targetLabel": "Профил Гости",
+      "dressCodeLabel": "Дрескод",
+      "musicFormatLabel": "Музика и Формат",
+      "addressLabel": "Локация и Адрес",
+      "tocTitle": "Бърз Пътеводител на Вечерта",
+      "menusEyebrow": "ОФИЦИАЛНО МЕНЮ И ВИНЕНА ЛИСТА",
+      "programEyebrow": "ФОРМАТ, ГРАФИК И АТМОСФЕРА",
+      "programHeading": "Програма, Атмосфера и Формат на Вечерта",
+      "scheduleHeadingTpl": "Часови График · {venue}",
+      "pricingEyebrow": "01 · ОФИЦИАЛНИ ТАРИФИ И ПАКЕТИ",
+      "pricingHeadingTpl": "Цени, Пакети и VIP Маси · {venue}",
+      "conciergeEyebrow": "ОФИЦИАЛЕН CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Резервирайте с Личен WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Потвърдете VIP маси, бутилки, списъци за вход или диетични изисквания за {venue} по WhatsApp или имейл.",
+      "officialTicketsCta": "Официални Билети и Списъци",
+      "conditionsEyebrow": "ПРАВИЛА И УСЛОВИЯ ЗА ДОСТЪП",
+      "conditionsHeading": "Официални Условия и Политика на Входа",
+      "mapHeadingTpl": "Карта, Адрес и Навигация · {venue}",
+      "relatedHeading": "Други Препоръчани Събития и Вечери",
+      "nyeSchedule": [
+        "Посрещане на гостите, приоритетна регистрация и начало на Гала Вечерята или Royal Buffet",
+        "Музика на живо, dinner show атмосфера и сервиз на маса преди полунощ",
+        "Официално отброяване за Нова година 2027 и наздравица в полунощ",
+        "Клубно парти, DJ сет на дансинга и сервиз на бутилки за VIP Privé маси"
+      ],
+      "regularSchedule": [
+        "Отваряне на вратите за royal aperitivo, вечеря и настаняване на резервирани маси",
+        "Начало на клубната вечер, вход по списък и настаняване на VIP Privé маси",
+        "DJ сет на резиденти и гости на основния дансинг до късна нощ"
+      ],
+      "nyeConditions": [
+        "100% от обявените цени отговарят на официалната ценова листа на заведението; при онлайн плащане с карта се добавя прозрачна такса Concierge.",
+        "На входа се изискват оригинален физически документ за самоличност със снимка и елегантно вечерно облекло.",
+        "Веднага след онлайн поръчката личен Concierge се свързва с вас по имейл и WhatsApp (+39 351 912 7047).",
+        "Събиране на приятели с отделни поръчки на обща маса, избор на бутилки и менюта при алергии се координират директно."
+      ],
+      "regularConditions": [
+        "На входа се проверява валиден физически документ за самоличност според възрастовите изисквания.",
+        "Селекция по милански клубен стандарт: поддържан smart-chic външен вид и балансирани групи.",
+        "VIP масите включват приоритетен вход без опашка, запазена зона цяла нощ и кредит в бутилки.",
+        "Лично съдействие от Concierge Nightlife Milan 7/7 в WhatsApp +39 351 912 7047 за VIP маси и празници."
+      ],
+      "nyeFaq4QTpl": "Могат ли приятели с отделни резервации да седнат заедно или да заявят алергии за {venue}?",
+      "nyeFaq4ATpl": "Да. Веднага след поръчката за {venue} нашият Concierge ви пише по имейл и WhatsApp (+39 351 912 7047) за обединяване на местата и предаване на диетични нужди към кухнята.",
+      "regFaq3QTpl": "Как да резервирам VIP Privé маса с бутилки в {venue}?",
+      "regFaq3ATpl": "Пишете на официалния Concierge в WhatsApp (+39 351 912 7047) за свободни VIP зони, минимална консумация и бърз вход в {venue}.",
+      "regFaq4QTpl": "Необходими ли са физически документ и предварителна резервация за {venue}?",
+      "regFaq4ATpl": "Да, носете оригинален документ със снимка и резервирайте предварително билет, списък или VIP маса за {venue}."
     }
   },
   "hr": {
@@ -1338,7 +1956,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Recenzije gostiju",
       "eyebrow": "POTVRĐENI WHATSAPP RAZGOVORI · STVARNI GOSTI",
       "heading": "Što pišu gosti uz pratnju našeg Concierge tima",
-      "subtitleTpl": "Stvarne WhatsApp poruke poslane nakon večera, VIP stolova i izlazaka u Milanu i u {venue}.",
+      "subtitleTpl": "Stvarne WhatsApp poruke gostiju nakon večera, VIP stolova i izlazaka organiziranih uz naš Concierge.",
       "privacyNote": "Imena su skraćena na inicijale, a lica zamućena radi zaštite privatnosti.",
       "tapToZoom": "Dodirnite razgovor za cijeli zaslon",
       "origins": [
@@ -1351,22 +1969,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Međunarodni gost"
       ],
       "contexts": [
-        "Večera i VIP stol · Philipp’s Milano · 19. pro 2026.",
-        "VIP stol u zadnji tren · STK Milan · 17. pro 2026.",
-        "VIP stol za 7 · Pineta Milano · 21. stu 2026.",
-        "Večera i klub · Philipp’s Milano · 12. pro 2026.",
-        "Večera i Saint Club · Philipp’s Milano · 3. pro 2026.",
-        "VIP stol za 6 · Vikend u Milanu · 14. stu 2026.",
-        "Večera i klub · Just Me Milano · 5. ruj 2026."
+        "19. pro 2026.",
+        "17. pro 2026.",
+        "22. stu 2026.",
+        "13. pro 2026.",
+        "3. pro 2026.",
+        "16. stu 2026.",
+        "6. ruj 2026."
       ],
       "quotes": [
-        "Hvala na svemu, cijenim trud i preporučit ću vas svim prijateljima.",
-        "Spremam i dijelim vaš kontakt svima, odlična večer u STK.",
-        "Bilo je izvrsno u Pineti, hvala na pomoći cijeloj našoj ekipi.",
-        "Hvala na usluzi, sve je prošlo besprijekorno cijelu noć.",
-        "Veliko hvala uz fotografiju izravno iz kluba.",
-        "Sve super i vikend u Milanu prošao je savršeno, hvala.",
-        "Večera u Just Me bila je odlična, a zatim smo ostali na piću u klubu."
+        "Hvala brate na svemu, stvarno to cijenim. Reći ću svim prijateljima da ti se jave, čak i ekipi koju poznajem ovdje. Preporučujem.",
+        "Svaka čast, puno hvala. Bez razmišljanja... spremam kontakt i šaljem ga svima. Bok, da, sve je bilo u redu, lijepa večer.",
+        "Bilo je izvrsno, puno hvala na svoj pomoći, svi smo se odlično proveli. Kako vam možemo pomoći da više ljudi čuje za vas, možemo li ostaviti recenziju?",
+        "Hvala na vašoj usluzi. Sve je u redu. Hvala vam.",
+        "Puno hvala.",
+        "Pozdrav, sve je bilo super i vikend je bio savršen, hvala.",
+        "Večera je bila odlična, hvala. Popili smo nekoliko pića u klubu nakon toga i otišli oko ponoći."
       ]
     },
     "singlePass": {
@@ -1417,6 +2035,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Termini prate službeni raspored za {venue}. Javite se Conciergeu na WhatsApp za provjeru VIP stolova.",
       "q2Tpl": "Kakav se dress code traži u {venue}?",
       "a2Tpl": "Na ulazu u {venue} očekuje se uredna i elegantna večernja odjeća u skladu s milanskim klubovima."
+    },
+    "s17": {
+      "pricesLabel": "Cijene i Paketi",
+      "hoursLabel": "Satnica",
+      "targetLabel": "Profil Gostiju",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Glazba i Format",
+      "addressLabel": "Lokacija i Adresa",
+      "tocTitle": "Brzi Vodič Kroz Večer",
+      "menusEyebrow": "SLUŽBENI JELOVNIK I VINSKA KARTA",
+      "programEyebrow": "FORMAT, RASPORED I ATMOSFERA",
+      "programHeading": "Program, Atmosfera i Format Večeri",
+      "scheduleHeadingTpl": "Raspored Večeri · {venue}",
+      "pricingEyebrow": "01 · SLUŽBENE CIJENE I PAKETI",
+      "pricingHeadingTpl": "Cijene, Paketi i VIP Stolovi · {venue}",
+      "conciergeEyebrow": "SLUŽBENI NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervirajte uz Osobni WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Potvrdite VIP stolove, kartu pića, popis gostiju ili posebne jelovnike za {venue} putem WhatsAppa ili e-pošte.",
+      "officialTicketsCta": "Službene Ulaznice i Popis Gostiju",
+      "conditionsEyebrow": "PRAVILA I UVJETI ULASKA",
+      "conditionsHeading": "Službeni Uvjeti i Pravila na Ulazu",
+      "mapHeadingTpl": "Karta, Adresa i Dolazak · {venue}",
+      "relatedHeading": "Preporučeni Događaji i Klupske Večeri",
+      "nyeSchedule": [
+        "Doček gostiju, prioritetna akreditacija i početak Gala Večere ili Royal Buffeta",
+        "Glazba uživo, dinner show ugođaj i posluživanje za stolom do ponoći",
+        "Službeno odbrojavanje za Novu godinu 2027. i ponoćna zdravica u dvorani",
+        "Klupski party, DJ set na podiju i posluživanje boca za VIP Privé stolovima"
+      ],
+      "regularSchedule": [
+        "Otvaranje vrata za royal aperitivo, večeru i smještaj rezerviranih stolova",
+        "Početak klupske večeri, ulaz s popisa i smještaj za VIP Privé stolove",
+        "Resident i gostujući DJ set na glavnom podiju do kasno u noć"
+      ],
+      "nyeConditions": [
+        "100% prikazanih cijena odgovara službenom cjeniku lokala; pri online plaćanju karticom dodaje se transparentna naknada Concierge usluge.",
+        "Na ulazu su obvezni fizički originalni osobni dokument s fotografijom i elegantna večernja odjeća.",
+        "Odmah nakon online narudžbe osobni Concierge javlja vam se e-poštom i na WhatsApp (+39 351 912 7047).",
+        "Spajanje prijatelja s odvojenim narudžbama za isti stol, odabir boca i jelovnici za alergije dogovaraju se izravno."
+      ],
+      "regularConditions": [
+        "Na ulazu se provjerava važeći fizički osobni dokument s fotografijom u skladu s dobnim uvjetima.",
+        "Selekcija na vratima prema milanskim standardima: njegovan smart-chic izgled i uravnotežene grupe.",
+        "VIP stolovi uključuju prioritetni ulaz bez čekanja, rezerviran prostor cijelu noć i iznos u bocama.",
+        "Osobna podrška Concierge Nightlife Milan dostupna 7/7 na WhatsApp +39 351 912 7047 za stolove i proslave."
+      ],
+      "nyeFaq4QTpl": "Mogu li prijatelji s odvojenim narudžbama sjediti zajedno ili prijaviti alergije u {venue}?",
+      "nyeFaq4ATpl": "Da. Odmah nakon rezervacije za {venue} naš Concierge vam se javlja e-poštom i na WhatsApp (+39 351 912 7047) radi spajanja mjesta i prijave prehrambenih zahtjeva.",
+      "regFaq3QTpl": "Kako rezervirati VIP Privé stol s bocama u {venue}?",
+      "regFaq3ATpl": "Javite se službenom Concierge timu na WhatsApp (+39 351 912 7047) za provjeru slobodnih VIP zona, minimalne potrošnje i brzog ulaza u {venue}.",
+      "regFaq4QTpl": "Jesu li fizički dokument i prethodna rezervacija obvezni za {venue}?",
+      "regFaq4ATpl": "Da, uvijek ponesite fizički originalni dokument s fotografijom i unaprijed osigurajte ulaznicu, popis ili VIP stol za {venue}."
     }
   },
   "cs": {
@@ -1435,7 +2105,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Recenze klientů",
       "eyebrow": "OVĚŘENÉ WHATSAPP CHATY · SKUTEČNÍ HOSTÉ",
       "heading": "Co píší hosté po péči našeho týmu Concierge",
-      "subtitleTpl": "Skutečné zprávy z WhatsAppu po večeřích, VIP stolech a klubových večerech v Miláně a v {venue}.",
+      "subtitleTpl": "Skutečné zprávy z WhatsAppu od hostů po večeřích, VIP stolech a večerech zajištěných naším týmem Concierge.",
       "privacyNote": "Jména jsou zkrácena na iniciály a tváře rozostřeny pro ochranu soukromí.",
       "tapToZoom": "Klepněte na chat pro zobrazení na celou obrazovku",
       "origins": [
@@ -1448,22 +2118,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Mezinárodní host"
       ],
       "contexts": [
-        "Večeře a VIP stůl · Philipp’s Milano · 19. 12. 2026",
-        "Stůl na poslední chvíli · STK Milan · 17. 12. 2026",
-        "VIP stůl pro 7 · Pineta Milano · 21. 11. 2026",
-        "Večeře a klub · Philipp’s Milano · 12. 12. 2026",
-        "Večeře a Saint Club · Philipp’s Milano · 3. 12. 2026",
-        "VIP stůl pro 6 · Víkend v Miláně · 14. 11. 2026",
-        "Večeře a klub · Just Me Milano · 5. 9. 2026"
+        "19. 12. 2026",
+        "17. 12. 2026",
+        "22. 11. 2026",
+        "13. 12. 2026",
+        "3. 12. 2026",
+        "16. 11. 2026",
+        "6. 9. 2026"
       ],
       "quotes": [
-        "Díky za všechno, moc si toho vážím a doporučím vás všem přátelům.",
-        "Ukládám a posílám váš kontakt dál, skvělý večer v STK.",
-        "V Pinetě to bylo parádní, děkujeme za veškerou pomoc pro naši skupinu.",
-        "Děkujeme za servis, celý večer proběhl naprosto hladce.",
-        "Moc děkujeme a posíláme fotku přímo ze sálu.",
-        "Všechno klaplo a víkend v Miláně byl bezchybný, díky.",
-        "Večeře v Just Me byla výborná a pak jsme zůstali na drinky v klubu."
+        "Díky moc za všechno, vážím si toho. Řeknu všem přátelům, ať se ozvou tobě, i lidem, které znám přímo tady. Doporučuji.",
+        "Paráda, mockrát děkuji. Určitě příště znovu... ukládám si kontakt a posílám ho všem. Ahoj, ano, vše v pořádku, krásný večer.",
+        "Bylo to skvělé, moc děkujeme za veškerou pomoc, všichni jsme si to užili. Jak vám můžeme pomoci oslovit další lidi, můžeme napsat recenzi?",
+        "Děkuji za vaše služby. Všechno je v pořádku. Děkuji.",
+        "Mockrát děkuji.",
+        "Ahoj, všechno v pořádku a víkend byl perfektní, díky.",
+        "Večeře byla skvělá, díky. Dali jsme si pak pár drinků v klubu a odešli kolem půlnoci."
       ]
     },
     "singlePass": {
@@ -1514,6 +2184,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Časy se řídí oficiálním programem {venue}. Napište našemu Concierge na WhatsApp pro ověření VIP stolů.",
       "q2Tpl": "Jaký dress code je vyžadován v {venue}?",
       "a2Tpl": "U vstupu do {venue} se očekává upravené elegantní večerní oblečení podle standardů milánských klubů."
+    },
+    "s17": {
+      "pricesLabel": "Ceny a Balíčky",
+      "hoursLabel": "Časy",
+      "targetLabel": "Profil Hostů",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Hudba a Formát",
+      "addressLabel": "Podnik a Adresa",
+      "tocTitle": "Rychlý Průvodce Večerem",
+      "menusEyebrow": "OFICIÁLNÍ MENU A VÁŠ VÝBĚR VÍN",
+      "programEyebrow": "FORMÁT, HARMONOGRAM A ATMOSFÉRA",
+      "programHeading": "Program, Atmosféra a Formát Večera",
+      "scheduleHeadingTpl": "Časový Harmonogram · {venue}",
+      "pricingEyebrow": "01 · OFICIÁLNÍ CENÍK A BALÍČKY",
+      "pricingHeadingTpl": "Ceny, Balíčky a VIP Stoly · {venue}",
+      "conciergeEyebrow": "OFICIÁLNÍ CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Rezervace s Osobním WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Ověřte VIP stoly, nápojový lístek, guestlist nebo dietní požadavky pro {venue} přes WhatsApp nebo e-mail.",
+      "officialTicketsCta": "Oficiální Vstupenky a Guestlist",
+      "conditionsEyebrow": "PRAVIDLA A PODMÍNKY VSTUPU",
+      "conditionsHeading": "Oficiální Podmínky a Pravidla u Vstupu",
+      "mapHeadingTpl": "Mapa, Adresa a Doprava · {venue}",
+      "relatedHeading": "Další Doporučené Akce a Klubové Noci",
+      "nyeSchedule": [
+        "Přivítání hostů, prioritní akreditace a zahájení Galavečeře nebo Royal Buffetu",
+        "Živá hudba, atmosféra dinner show a obsluha u stolů až k půlnoci",
+        "Oficiální silvestrovský odpočet 2027 a půlnoční přípitek v hlavním sále",
+        "Klubová party, DJ set na parketu a lahvový servis u stolů VIP Privé"
+      ],
+      "regularSchedule": [
+        "Otevření dveří pro royal aperitivo, večeři a usazení rezervovaných stolů",
+        "Start klubové noci, vstup přes jmenný seznam a usazení u VIP Privé stolů",
+        "Residentní a hostující DJ set na hlavním parketu až do rána"
+      ],
+      "nyeConditions": [
+        "100 % uvedených cen odpovídá oficiálnímu ceníku podniku; při online platbě kartou se připočítává transparentní poplatek Concierge.",
+        "U vstupu je vyžadován fyzický originál dokladu totožnosti s fotografií a společenský večerní oděv.",
+        "Ihned po online objednávce vás kontaktuje osobní Concierge e-mailem a přes WhatsApp (+39 351 912 7047).",
+        "Posazení přátel ze samostatných objednávek ke společnému stolu, výběr lahví i bezlepkové menu řešíme přímo."
+      ],
+      "regularConditions": [
+        "U vchodu se kontroluje platný fyzický doklad s fotografií a splnění věkové hranice klubu.",
+        "Výběr u dveří podle milánských standardů: upravený smart-chic oděv a vyvážené skupiny.",
+        "VIP stoly zahrnují přednostní vstup bez fronty, rezervovaný box po celou noc a kredit na lahve.",
+        "Osobní podpora Concierge Nightlife Milan 7/7 na WhatsApp +39 351 912 7047 pro stoly a oslavy."
+      ],
+      "nyeFaq4QTpl": "Mohou přátelé se samostatnými objednávkami sedět spolu nebo nahlásit alergie v {venue}?",
+      "nyeFaq4ATpl": "Ano. Hned po rezervaci pro {venue} vám napíše Concierge přes e-mail a WhatsApp (+39 351 912 7047), spojí místa u stolu a předá dietní požadavky kuchyni.",
+      "regFaq3QTpl": "Jak rezervovat stůl VIP Privé s lahvovým servisem v {venue}?",
+      "regFaq3ATpl": "Napište našemu Concierge na WhatsApp (+39 351 912 7047) pro ověření volných VIP zón, minimální konzumace a přednostního vstupu v {venue}.",
+      "regFaq4QTpl": "Je pro vstup do {venue} nutný fyzický doklad a rezervace předem?",
+      "regFaq4ATpl": "Ano, vezměte si vždy fyzický originál dokladu s fotkou a rezervujte si vstupenku, guestlist nebo VIP stůl do {venue} předem."
     }
   },
   "da": {
@@ -1532,7 +2254,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Kundeanmeldelser",
       "eyebrow": "VERIFICEREDE WHATSAPP-BESKEDER · RIGTIGE GÆSTER",
       "heading": "Hvad gæsterne skriver efter hjælp fra vores Concierge",
-      "subtitleTpl": "Ægte WhatsApp-beskeder sendt efter middage, VIP-borde og klubaftener i Milano og på {venue}.",
+      "subtitleTpl": "Ægte WhatsApp-beskeder sendt af gæster efter middage, VIP-borde og aftener arrangeret med vores Concierge.",
       "privacyNote": "Navne er forkortet til initialer og ansigter sløret af hensyn til privatlivet.",
       "tapToZoom": "Tryk på chatten for fuld skærm",
       "origins": [
@@ -1545,22 +2267,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "International gæst"
       ],
       "contexts": [
-        "Middag & VIP-bord · Philipp’s Milano · 19. dec. 2026",
-        "Last-minute bord · STK Milan · 17. dec. 2026",
-        "VIP-bord til 7 · Pineta Milano · 21. nov. 2026",
-        "Middag & klub · Philipp’s Milano · 12. dec. 2026",
-        "Middag & Saint Club · Philipp’s Milano · 3. dec. 2026",
-        "VIP-bord til 6 · Weekend i Milano · 14. nov. 2026",
-        "Middag & klub · Just Me Milano · 5. sep. 2026"
+        "19. dec. 2026",
+        "17. dec. 2026",
+        "22. nov. 2026",
+        "13. dec. 2026",
+        "3. dec. 2026",
+        "16. nov. 2026",
+        "6. sep. 2026"
       ],
       "quotes": [
-        "Tak for alt, jeg sætter stor pris på hjælpen og anbefaler jer til alle venner.",
-        "Gemmer og deler jeres kontakt med alle, skøn aften på STK.",
-        "Det var fantastisk på Pineta, tusind tak for hjælpen til hele vores bord.",
-        "Tak for god service, alt forløb glat hele aftenen.",
-        "Mange tak med billede direkte fra salen.",
-        "Alt gik godt og weekenden i Milano var helt i top, tak.",
-        "Middagen på Just Me var fremragende, og vi blev til drinks i klubben."
+        "Tak for alt min ven, jeg sætter stor pris på det. Jeg siger til alle mine venner, at de skal tage fat i dig, også dem jeg kender hernede. Kan anbefales.",
+        "Fantastisk, tusind tak. Uden tvivl... jeg gemmer og deler din kontakt med alle. Hej, ja alt gik fint, dejlig aften.",
+        "Det var fantastisk, tusind tak for al jeres hjælp, vi havde alle en skøn aften. Hvordan kan vi hjælpe jer videre, kan vi skrive en anmeldelse?",
+        "Tak for jeres service. Alt er i skønneste orden. Mange tak.",
+        "Tusind tak.",
+        "Hej, alt gik godt og weekenden var helt perfekt, tak.",
+        "Middagen var virkelig god, tak. Vi fik et par drinks i klubben bagefter og tog hjem omkring midnat."
       ]
     },
     "singlePass": {
@@ -1611,6 +2333,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Tiderne følger det officielle program for {venue}. Skriv til vores Concierge på WhatsApp for ledige VIP-borde.",
       "q2Tpl": "Hvilken dresscode gælder ved {venue}?",
       "a2Tpl": "Ved indgangen til {venue} forventes velklædt og elegant aftentøj i tråd med Milanos klubstandard."
+    },
+    "s17": {
+      "pricesLabel": "Priser og Pakker",
+      "hoursLabel": "Tider",
+      "targetLabel": "Gæsteprofil",
+      "dressCodeLabel": "Dresscode",
+      "musicFormatLabel": "Musik og Format",
+      "addressLabel": "Sted og Adresse",
+      "tocTitle": "Hurtig Aftenoversigt",
+      "menusEyebrow": "OFFICIEL MENU OG VINMENU",
+      "programEyebrow": "FORMAT, TIDSPLAN OG STEMNING",
+      "programHeading": "Aftenens Program, Stemning og Format",
+      "scheduleHeadingTpl": "Tidsplan for Aftenen · {venue}",
+      "pricingEyebrow": "01 · OFFICIELLE PRISER OG PAKKER",
+      "pricingHeadingTpl": "Priser, Pakker og VIP-Borde · {venue}",
+      "conciergeEyebrow": "OFFICIEL NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Book med Personlig WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Bekræft VIP-borde, flaskekort, gæsteliste eller kostønsker til {venue} via WhatsApp eller e-mail.",
+      "officialTicketsCta": "Officielle Billetter og Gæsteliste",
+      "conditionsEyebrow": "OFFICIELLE ADGANGSREGLER",
+      "conditionsHeading": "Officielle Betingelser og Dørpolitik",
+      "mapHeadingTpl": "Kort, Adresse og Rute · {venue}",
+      "relatedHeading": "Andre Anbefalede Events og Klubaftener",
+      "nyeSchedule": [
+        "Velkomst, prioriteret check-in og start på Gallamiddag eller Royal Buffet",
+        "Livemusik, dinner show-stemning og bordservering frem mod midnat",
+        "Officiel Nytårsnedtælling 2027 og midnatsskål i hovedsalen",
+        "Klubfest, DJ-set på dansegulvet og flaskeservice ved VIP Privé-borde"
+      ],
+      "regularSchedule": [
+        "Dørene åbner til royal aperitivo, middag og modtagelse af reserverede borde",
+        "Klubaftenen starter med gæsteliste-check-in og placering ved VIP Privé-borde",
+        "Resident- og gæste-DJ-set på hoveddansegulvet til ud på natten"
+      ],
+      "nyeConditions": [
+        "100 % af priserne i tabellen svarer til stedets officielle prisliste; ved online kortbetaling tillægges det gennemsigtige Concierge-gebyr.",
+        "Fysisk originalt billed-ID og velklædt nytårsgarderobe kræves ved indgangen.",
+        "Straks efter onlinebestilling kontakter en personlig Concierge dig via e-mail og WhatsApp (+39 351 912 7047).",
+        "Samplacering af venner med separate ordrer, forudvalg af flasker og allergimenuer koordineres direkte."
+      ],
+      "regularConditions": [
+        "Gyldigt fysisk billed-ID kontrolleres ved døren i henhold til klubbens alderskrav.",
+        "Dørpolitik efter milanesisk klubstandard: velplejet smart-chic påklædning og balancerede grupper.",
+        "VIP-borde inkluderer hurtig VIP-indgang uden kø, reserveret plads hele natten og flaskekredit.",
+        "Personlig Nightlife Milan Concierge er tilgængelig 7/7 på WhatsApp +39 351 912 7047 til borde og fejringer."
+      ],
+      "nyeFaq4QTpl": "Kan venner med separate bestillinger sidde ved samme bord eller oplyse allergier hos {venue}?",
+      "nyeFaq4ATpl": "Ja. Lige efter din bestilling til {venue} skriver vores Concierge via e-mail og WhatsApp (+39 351 912 7047) for at samle gruppen og give køkkenet besked om allergier.",
+      "regFaq3QTpl": "Hvordan reserverer jeg et VIP Privé-bord med flaskeservice hos {venue}?",
+      "regFaq3ATpl": "Skriv til vores Concierge på WhatsApp (+39 351 912 7047) for at tjekke ledige VIP-zoner, minimumsforbrug og hurtig indgang hos {venue}.",
+      "regFaq4QTpl": "Kræves fysisk billed-ID og forudbestilling til {venue}?",
+      "regFaq4ATpl": "Ja, medbring altid fysisk originalt billed-ID og reserver billet, gæsteliste eller VIP-bord på forhånd til {venue}."
     }
   },
   "et": {
@@ -1629,7 +2403,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Klientide arvustused",
       "eyebrow": "KINNITATUD WHATSAPPI VESTLUSED · PÄRIS KÜLALISED",
       "heading": "Mida külalised kirjutavad pärast Concierge teenust",
-      "subtitleTpl": "Päris WhatsAppi sõnumid pärast õhtusööke, VIP-laudu ja klubiõhtuid Milanos ning kohas {venue}.",
+      "subtitleTpl": "Päris WhatsAppi sõnumid külalistelt pärast meie Concierge tiimiga korraldatud õhtusööke, VIP-laudu ja klubiõhtuid.",
       "privacyNote": "Privaatsuse kaitseks on nimed lühendatud initsiaalideks ja näod hägustatud.",
       "tapToZoom": "Puuduta vestlust täisekraanil lugemiseks",
       "origins": [
@@ -1642,22 +2416,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Rahvusvaheline külaline"
       ],
       "contexts": [
-        "Õhtusöök ja VIP-laud · Philipp’s Milano · 19. dets 2026",
-        "Viimase hetke laud · STK Milan · 17. dets 2026",
-        "VIP-laud 7-le · Pineta Milano · 21. nov 2026",
-        "Õhtusöök ja klubi · Philipp’s Milano · 12. dets 2026",
-        "Õhtusöök ja Saint Club · Philipp’s Milano · 3. dets 2026",
-        "VIP-laud 6-le · Milano nädalavahetus · 14. nov 2026",
-        "Õhtusöök ja klubi · Just Me Milano · 5. sept 2026"
+        "19. dets 2026",
+        "17. dets 2026",
+        "22. nov 2026",
+        "13. dets 2026",
+        "3. dets 2026",
+        "16. nov 2026",
+        "6. sept 2026"
       ],
       "quotes": [
-        "Aitäh kõige eest, hindan teie abi kõrgelt ja soovitan teid kõigile sõpradele.",
-        "Salvestan ja jagan kontakti kõigiga, suurepärane õhtu STK-s.",
-        "Pinetas oli imeline õhtu, suur tänu kogu meie seltskonna aitamise eest.",
-        "Tänan teeninduse eest, kogu õhtu sujus laitmatult.",
-        "Suur aitäh koos otse saalist saadetud fotoga.",
-        "Kõik oli super ja nädalavahetus Milanos õnnestus täielikult, aitäh.",
-        "Õhtusöök Just Me-s oli suurepärane ja jäime pärast klubisse jookidele."
+        "Aitäh kõige eest, hindan seda väga. Ütlen kõigile oma sõpradele, et nad pöörduksid sinu poole, isegi kohalikele tuttavatele. Soovitan.",
+        "Suurepärane, suur tänu. Igal juhul... salvestan kontakti ja jagan seda kõigiga. Tere, jah kõik oli korras, tore õhtu.",
+        "See oli imeline, suur tänu kogu teie abi eest, meil kõigil oli väga tore. Kuidas saame teid omalt poolt aidata, kas võime jätta arvustuse?",
+        "Tänan teie teeninduse eest. Kõik on korras. Suur tänu.",
+        "Suur aitäh.",
+        "Tere, kõik läks hästi ja nädalavahetus oli suurepärane, aitäh.",
+        "Õhtusöök oli väga hea, aitäh. Võtsime pärast klubis paar jooki ja lahkusime kesköö paiku."
       ]
     },
     "singlePass": {
@@ -1708,6 +2482,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Kellaajad järgivad koha {venue} ametlikku kava. Kirjuta WhatsAppis meie Concierge tiimile VIP-laua kinnitamiseks.",
       "q2Tpl": "Milline riietus on nõutud kohas {venue}?",
       "a2Tpl": "Koha {venue} uksel oodatakse hoolitsetud ja elegantset õhturiietust vastavalt Milano klubitavadele."
+    },
+    "s17": {
+      "pricesLabel": "Hinnad ja Paketid",
+      "hoursLabel": "Kellaajad",
+      "targetLabel": "Külaliste Profiil",
+      "dressCodeLabel": "Riietusstiil",
+      "musicFormatLabel": "Muusika ja Formaat",
+      "addressLabel": "Asukoht ja Aadress",
+      "tocTitle": "Õhtu Kiirülevaade",
+      "menusEyebrow": "AMETLIK MENÜÜ JA VEINIVALIK",
+      "programEyebrow": "FORMAAT, AJAKAVA JA ATMOSFÄÄR",
+      "programHeading": "Õhtu Programm, Atmosfäär ja Formaat",
+      "scheduleHeadingTpl": "Õhtu Ajakava · {venue}",
+      "pricingEyebrow": "01 · AMETLIKUD HINNAD JA PAKETID",
+      "pricingHeadingTpl": "Hinnad, Paketid ja VIP-Lauad · {venue}",
+      "conciergeEyebrow": "AMETLIK NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Broneeri Isikliku WhatsApp Concierge Abil 24/7",
+      "conciergeSubtitleTpl": "Kinnita VIP-lauad, pudelikaart, külalistenimekiri või erimenüüd kohas {venue} WhatsAppi või e-posti teel.",
+      "officialTicketsCta": "Ametlikud Piletid ja Nimekiri",
+      "conditionsEyebrow": "AMETLIKUD SISSEPÄÄSUREEGLID",
+      "conditionsHeading": "Ametlikud Tingimused ja Uksepoliitika",
+      "mapHeadingTpl": "Kaart, Aadress ja Juhised · {venue}",
+      "relatedHeading": "Teised Soovitatud Sündmused ja Klubiõhtud",
+      "nyeSchedule": [
+        "Külaliste vastuvõtt, eelisjärjekorras registreerimine ning Galaõhtusöögi või Royal Buffeti algus",
+        "Elav muusika, dinner show meeleolu ja lauateenindus keskööni",
+        "Ametlik aastavahetuse 2027 loendus ja kesköine tervitusklaas saalis",
+        "Klubipidu, DJ-set tantsupõrandal ja pudeliteenindus VIP Privé laudades"
+      ],
+      "regularSchedule": [
+        "Uksed avatakse royal aperitivo, õhtusöögi ja broneeritud laudade vastuvõtuks",
+        "Klubiõhtu algus, nimekirjapõhine sissepääs ja VIP Privé laudade teenindus",
+        "Resident- ja külalis-DJ-d peamisel tantsupõrandal hilisööni"
+      ],
+      "nyeConditions": [
+        "100% tabelis toodud hindadest vastab koha ametlikule hinnakirjale; veebipõhisel kaardimaksel lisandub läbipaistev Concierge teenustasu.",
+        "Sissepääsul nõutakse fotoga füüsilist originaaldokumenti ja pidulikku õhturiietust.",
+        "Kohe pärast tellimust võtab isiklik Concierge teiega ühendust e-posti ja WhatsAppi (+39 351 912 7047) kaudu.",
+        "Eraldi tellinud sõprade paigutamine ühte lauda, jookide eelvalik ja allergiamenüüd korraldatakse otse."
+      ],
+      "regularConditions": [
+        "Sissepääsul kontrollitakse kehtivat füüsilist fotoga dokumenti ja vanusepiirangut.",
+        "Milano klubistandardile vastav uksevalik: hoolitsetud smart-chic riietus ja tasakaalus seltskonnad.",
+        "VIP-lauad sisaldavad eelisjärjekorras sissepääsu, reserveeritud ala kogu ööks ja pudelikrediiti.",
+        "Isiklik Nightlife Milan Concierge tugi 7/7 WhatsAppis +39 351 912 7047 laudade ja tähtpäevade jaoks."
+      ],
+      "nyeFaq4QTpl": "Kas eraldi broneerinud sõbrad saavad istuda samas lauas või teatada allergiatest kohas {venue}?",
+      "nyeFaq4ATpl": "Jah. Kohe pärast {venue} tellimust kirjutab Concierge e-posti ja WhatsAppi (+39 351 912 7047) teel, et ühendada seltskond ja edastada toitumissoovid köögile.",
+      "regFaq3QTpl": "Kuidas broneerida pudeliteenindusega VIP Privé laud kohas {venue}?",
+      "regFaq3ATpl": "Kirjutage meie Concierge tiimile WhatsAppis (+39 351 912 7047), et kontrollida vabu VIP-laudu, miinimumkulu ja kiiret sissepääsu kohas {venue}.",
+      "regFaq4QTpl": "Kas füüsiline dokument ja eelbroneering on koha {venue} jaoks vajalikud?",
+      "regFaq4ATpl": "Jah, võtke alati kaasa füüsiline fotoga originaaldokument ning broneerige pilet, nimekiri või VIP-laud kohta {venue} ette."
     }
   },
   "fi": {
@@ -1726,7 +2552,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Asiakaspalautteet",
       "eyebrow": "VAHVISTETUT WHATSAPP-VIESTIT · OIKEAT VIERAAT",
       "heading": "Mitä vieraat kertovat Concierge-palvelumme jälkeen",
-      "subtitleTpl": "Aitoja WhatsApp-viestejä illallisten, VIP-pöytien ja klubi-iltojen jälkeen Milanossa ja kohteessa {venue}.",
+      "subtitleTpl": "Aitoja vieraidemme lähettämiä WhatsApp-viestejä Concierge-palvelumme järjestämien illallisten ja VIP-pöytien jälkeen.",
       "privacyNote": "Nimet on lyhennetty nimikirjaimiin ja kasvot sumennettu yksityisyyden suojaamiseksi.",
       "tapToZoom": "Avaa keskustelu koko näytölle napauttamalla",
       "origins": [
@@ -1739,22 +2565,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Kansainvälinen vieras"
       ],
       "contexts": [
-        "Illallinen & VIP-pöytä · Philipp’s Milano · 19.12.2026",
-        "Viime hetken VIP-pöytä · STK Milan · 17.12.2026",
-        "VIP-pöytä 7 hengelle · Pineta Milano · 21.11.2026",
-        "Illallinen & klubi · Philipp’s Milano · 12.12.2026",
-        "Illallinen & Saint Club · Philipp’s Milano · 3.12.2026",
-        "VIP-pöytä 6 hengelle · Milanon viikonloppu · 14.11.2026",
-        "Illallinen & klubi · Just Me Milano · 5.9.2026"
+        "19.12.2026",
+        "17.12.2026",
+        "22.11.2026",
+        "13.12.2026",
+        "3.12.2026",
+        "16.11.2026",
+        "6.9.2026"
       ],
       "quotes": [
-        "Kiitos kaikesta, arvostan apua suuresti ja suosittelen teitä kaikille ystävilleni.",
-        "Tallennan ja jaan yhteystietonne kaikille, hieno ilta STK:ssa.",
-        "Ilta Pinetassa oli upea, kiitos avusta koko seurueemme puolesta.",
-        "Kiitos palvelusta, kaikki sujui vaivattomasti koko illan.",
-        "Suuret kiitokset ja kuva suoraan salin puolelta.",
-        "Kaikki meni hienosti ja Milanon viikonloppu oli täydellinen, kiitos.",
-        "Illallinen Just Me -ravintolassa oli erinomainen ja jäimme vielä drinkeille klubille."
+        "Kiitos kaikesta ystäväni, arvostan sitä todella. Kerron kaikille kavereilleni että ottavat yhteyttä sinuun, myös täällä asuville tutuilleni. Suosittelen.",
+        "Mahtavaa, tuhannet kiitokset. Ehdottomasti jatkossakin... tallennan yhteystietosi ja jaan kaikille. Moi, kyllä kaikki meni hyvin, hieno ilta.",
+        "Ilta oli upea, kiitos paljon kaikesta avustanne, meillä kaikilla oli hauskaa. Miten voisimme auttaa teitä tavoittamaan lisää ihmisiä, voimmeko jättää arvostelun?",
+        "Kiitos palvelustanne. Kaikki on kunnossa. Kiitos paljon.",
+        "Kiitos oikein paljon.",
+        "Moi, kaikki meni hienosti ja viikonloppu oli täydellinen, kiitos.",
+        "Illallinen oli erinomainen, kiitos. Otimme sen jälkeen muutaman drinkin klubilla ja lähdimme puolenyön maissa."
       ]
     },
     "singlePass": {
@@ -1805,6 +2631,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Aikataulut noudattavat kohteen {venue} ohjelmaa. Viestitä Conciergelle WhatsAppissa varmistaaksesi VIP-pöydän.",
       "q2Tpl": "Millainen pukukoodi kohteessa {venue} on?",
       "a2Tpl": "Kohteen {venue} ovella edellytetään huoliteltua ja tyylikästä iltapukeutumista Milanon klubikäytännön mukaisesti."
+    },
+    "s17": {
+      "pricesLabel": "Hinnat ja Paketit",
+      "hoursLabel": "Aukioloajat",
+      "targetLabel": "Kohderyhmä",
+      "dressCodeLabel": "Pukukoodi",
+      "musicFormatLabel": "Musiikki ja Formaatti",
+      "addressLabel": "Paikka ja Osoite",
+      "tocTitle": "Illan Pikaopas",
+      "menusEyebrow": "VIRALLINEN ILLALLISMENU JA VIINIT",
+      "programEyebrow": "FORMAATTI, AIKATAULU JA TUNNELMA",
+      "programHeading": "Illan Ohjelma, Tunnelma ja Formaatti",
+      "scheduleHeadingTpl": "Illan Aikataulu · {venue}",
+      "pricingEyebrow": "01 · VIRALLISET HINNAT JA PAKETIT",
+      "pricingHeadingTpl": "Hinnat, Paketit ja VIP-Pöydät · {venue}",
+      "conciergeEyebrow": "VIRALLINEN NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Varaa Henkilökohtaisen WhatsApp Conciergen Kautta 24/7",
+      "conciergeSubtitleTpl": "Varmista VIP-pöydät, pullolista, vieraslista tai erityisruokavaliot kohteeseen {venue} WhatsAppilla tai sähköpostitse.",
+      "officialTicketsCta": "Viralliset Liput ja Vieraslista",
+      "conditionsEyebrow": "VIRALLISET SISÄÄNPÄÄSYEHDOT",
+      "conditionsHeading": "Viralliset Ehdot ja Ovipolitiikka",
+      "mapHeadingTpl": "Kartta, Osoite ja Saapuminen · {venue}",
+      "relatedHeading": "Muut Suositellut Tapahtumat ja Klubi-illat",
+      "nyeSchedule": [
+        "Vieraiden vastaanotto, etuoikeutettu sisäänkirjaus ja Gaalaillallisen tai Royal Buffetin aloitus",
+        "Elävää musiikkia, dinner show -tunnelmaa ja pöytiintarjoilua kohti keskiyötä",
+        "Virallinen Uudenvuoden 2027 lähtölaskenta ja keskiyön malja pääsalissa",
+        "Klubijuhlat, DJ-setti tanssilattialla ja pullotarjoilu VIP Privé -pöydissä"
+      ],
+      "regularSchedule": [
+        "Ovet avautuvat royal aperitivolle, illalliselle ja varatuille pöydille",
+        "Klubi-illan aloitus, vieraslistasisäänpääsy ja ohjaus VIP Privé -pöytiin",
+        "Resident- ja vierailija-DJ:t päätanssilattialla myöhäiseen yöhön"
+      ],
+      "nyeConditions": [
+        "100 % taulukon hinnoista vastaa paikan virallista hinnastoa; verkkomaksussa kortilla lisätään läpinäkyvä Concierge-palvelumaksu.",
+        "Ovella vaaditaan alkuperäinen kuvallinen fyysinen henkilöllisyystodistus sekä juhlava iltapukeutuminen.",
+        "Heti verkkotilauksen jälkeen henkilökohtainen Concierge ottaa yhteyttä sähköpostitse ja WhatsAppissa (+39 351 912 7047).",
+        "Erikseen varanneiden ystävien yhdistäminen samaan pöytään, pullovalinnat ja allergiat hoidetaan suoraan."
+      ],
+      "regularConditions": [
+        "Ovella tarkistetaan voimassa oleva fyysinen kuvallinen henkilöllisyystodistus ja ikäraja.",
+        "Milanolaisen klubistandardin mukainen ovivalinta: huoliteltu smart-chic-asu ja tasapainoiset seurueet.",
+        "VIP-pöytiin sisältyy jonon ohittava VIP-sisäänpääsy, oma pöytä koko yöksi ja pullohyvitys.",
+        "Henkilökohtainen Nightlife Milan Concierge palvelee 7/7 WhatsAppissa +39 351 912 7047 pöytä- ja juhlavarauksissa."
+      ],
+      "nyeFaq4QTpl": "Voivatko erikseen tilanneet ystävät istua samassa pöydässä tai ilmoittaa allergioista kohteessa {venue}?",
+      "nyeFaq4ATpl": "Kyllä. Heti {venue}-varauksen jälkeen Concierge viestittää sähköpostitse ja WhatsAppissa (+39 351 912 7047) yhdistääkseen seurueen ja välittääkseen ruokavaliot keittiölle.",
+      "regFaq3QTpl": "Miten varaan VIP Privé -pöydän pullotarjoilulla kohteesta {venue}?",
+      "regFaq3ATpl": "Lähetä viesti Conciergelle WhatsAppissa (+39 351 912 7047) tarkistaaksesi vapaat VIP-alueet, minimiveloituksen ja jonon ohituksen kohteessa {venue}.",
+      "regFaq4QTpl": "Tarvitaanko kohteeseen {venue} fyysinen henkilötodistus ja ennakkovaraus?",
+      "regFaq4ATpl": "Kyllä, ota aina mukaan fyysinen alkuperäinen henkilötodistus ja varaa lippu, vieraslista tai VIP-pöytä kohteeseen {venue} etukäteen."
     }
   },
   "el": {
@@ -1823,7 +2701,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Κριτικές Πελατών",
       "eyebrow": "ΕΠΙΒΕΒΑΙΩΜΕΝΕΣ ΣΥΝΟΜΙΛΙΕΣ WHATSAPP · ΠΡΑΓΜΑΤΙΚΟΙ ΚΑΛΕΣΜΕΝΟΙ",
       "heading": "Τι γράφουν οι επισκέπτες μετά τη φροντίδα του Concierge",
-      "subtitleTpl": "Πραγματικά μηνύματα WhatsApp μετά από δείπνα, VIP τραπέζια και βραδιές στο Μιλάνο και στο {venue}.",
+      "subtitleTpl": "Πραγματικά μηνύματα WhatsApp από καλεσμένους μετά από δείπνα, VIP τραπέζια και βραδιές που οργάνωσε το Concierge μας.",
       "privacyNote": "Τα ονόματα εμφανίζονται με αρχικά και τα πρόσωπα έχουν θολωθεί για την προστασία του απορρήτου.",
       "tapToZoom": "Πατήστε στη συνομιλία για πλήρη οθόνη",
       "origins": [
@@ -1836,22 +2714,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Διεθνής Επισκέπτης"
       ],
       "contexts": [
-        "Δείπνο & VIP Τραπέζι · Philipp’s Milano · 19 Δεκ 2026",
-        "VIP Τραπέζι τελευταίας στιγμής · STK Milan · 17 Δεκ 2026",
-        "VIP Τραπέζι για 7 · Pineta Milano · 21 Νοε 2026",
-        "Δείπνο & Club · Philipp’s Milano · 12 Δεκ 2026",
-        "Δείπνο & Saint Club · Philipp’s Milano · 3 Δεκ 2026",
-        "VIP Τραπέζι για 6 · Σαββατοκύριακο Μιλάνο · 14 Νοε 2026",
-        "Δείπνο & Club · Just Me Milano · 5 Σεπ 2026"
+        "19 Δεκ 2026",
+        "17 Δεκ 2026",
+        "22 Νοε 2026",
+        "13 Δεκ 2026",
+        "3 Δεκ 2026",
+        "16 Νοε 2026",
+        "6 Σεπ 2026"
       ],
       "quotes": [
-        "Ευχαριστώ για όλα, εκτιμώ τη βοήθεια και θα σας προτείνω σε όλους τους φίλους μου.",
-        "Αποθηκεύω και μοιράζομαι την επαφή σας σε όλους, υπέροχη βραδιά στο STK.",
-        "Ήταν εξαιρετικά στο Pineta, ευχαριστούμε θερμά για όλη τη βοήθεια στην παρέα μας.",
-        "Ευχαριστούμε για την εξυπηρέτηση, όλα κύλησαν άψογα όλο το βράδυ.",
-        "Χίλια ευχαριστώ μαζί με φωτογραφία απευθείας από τη σάλα.",
-        "Όλα υπέροχα και το Σαββατοκύριακο στο Μιλάνο κύλησε ιδανικά, ευχαριστούμε.",
-        "Το δείπνο στο Just Me ήταν εξαιρετικό και μείναμε για ποτά στο κλαμπ."
+        "Ευχαριστώ αδερφέ για όλα, το εκτιμώ πραγματικά. Θα πω σε όλους τους φίλους μου να έρχονται σε εσένα, ακόμα και στους γνωστούς μου εδώ. Σας προτείνω.",
+        "Φοβερός, χίλια ευχαριστώ. Χωρίς δεύτερη σκέψη... αποθηκεύω την επαφή και τη στέλνω σε όλους. Γεια, ναι όλα πήγαν καλά, ωραία βραδιά.",
+        "Ήταν υπέροχα, ευχαριστούμε πολύ για όλη τη βοήθεια, περάσαμε όλοι εξαιρετικά. Πώς μπορούμε να σας βοηθήσουμε κι εμείς, μπορούμε να αφήσουμε κριτική;",
+        "Ευχαριστώ για την εξυπηρέτηση. Όλα είναι μια χαρά. Ευχαριστώ.",
+        "Ευχαριστώ πάρα πολύ.",
+        "Γεια σας, όλα καλά και το Σαββατοκύριακο ήταν τέλειο, ευχαριστώ.",
+        "Το δείπνο ήταν εξαιρετικό, ευχαριστώ. Ήπιαμε μερικά ποτά στο κλαμπ μετά και φύγαμε γύρω στα μεσάνυχτα."
       ]
     },
     "singlePass": {
@@ -1902,6 +2780,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Τα ωράρια ακολουθούν το επίσημο πρόγραμμα του {venue}. Στείλτε μήνυμα στον Concierge στο WhatsApp για VIP τραπέζια.",
       "q2Tpl": "Τι dress code ισχύει στο {venue};",
       "a2Tpl": "Στην είσοδο του {venue} απαιτείται προσεγμένο και κομψό βραδινό ντύσιμο σύμφωνα με τα πρότυπα του Μιλάνου."
+    },
+    "s17": {
+      "pricesLabel": "Τιμές & Πακέτα",
+      "hoursLabel": "Ωράριο",
+      "targetLabel": "Προφίλ Κοινού",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Μουσική & Format",
+      "addressLabel": "Χώρος & Διεύθυνση",
+      "tocTitle": "Γρήγορος Οδηγός Βραδιάς",
+      "menusEyebrow": "ΕΠΙΣΗΜΟ ΜΕΝΟΥ & ΕΠΙΛΟΓΗ ΚΡΑΣΙΩΝ",
+      "programEyebrow": "FORMAT, ΩΡΑΡΙΟ & ΑΤΜΟΣΦΑΙΡΑ",
+      "programHeading": "Πρόγραμμα, Ατμόσφαιρα και Format της Βραδιάς",
+      "scheduleHeadingTpl": "Ωρολόγιο Πρόγραμμα · {venue}",
+      "pricingEyebrow": "01 · ΕΠΙΣΗΜΕΣ ΤΙΜΕΣ & ΠΑΚΕΤΑ",
+      "pricingHeadingTpl": "Τιμές, Πακέτα και Τραπέζια VIP · {venue}",
+      "conciergeEyebrow": "ΕΠΙΣΗΜΟ CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Κράτηση με Προσωπικό WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Επιβεβαιώστε τραπέζια VIP, φιάλες, λίστα εισόδου ή διατροφικές ανάγκες για το {venue} μέσω WhatsApp ή Email.",
+      "officialTicketsCta": "Επίσημα Εισιτήρια & Λίστα",
+      "conditionsEyebrow": "ΚΑΝΟΝΙΣΜΟΣ & ΟΡΟΙ ΕΙΣΟΔΟΥ",
+      "conditionsHeading": "Επίσημοι Όροι & Πολιτική Εισόδου",
+      "mapHeadingTpl": "Χάρτης, Διεύθυνση & Πρόσβαση · {venue}",
+      "relatedHeading": "Άλλες Προτεινόμενες Εκδηλώσεις & Βραδιές",
+      "nyeSchedule": [
+        "Υποδοχή καλεσμένων, προτεραιότητα εισόδου και έναρξη Εορταστικού Δείπνου Gala ή Royal Buffet",
+        "Ζωντανή μουσική, ατμόσφαιρα dinner show και εξυπηρέτηση στα τραπέζια έως τα μεσάνυχτα",
+        "Επίσημη αντίστροφη μέτρηση Πρωτοχρονιάς 2027 και πρόποση στη κεντρική αίθουσα",
+        "Club party, DJ set στην πίστα και εξυπηρέτηση φιαλών στα Τραπέζια VIP Privé"
+      ],
+      "regularSchedule": [
+        "Άνοιγμα θυρών για royal aperitivo, δείπνο και υποδοχή κρατημένων τραπεζιών",
+        "Έναρξη club βραδιάς, είσοδος με ονομαστική λίστα και τοποθέτηση σε Τραπέζια VIP Privé",
+        "Resident και guest DJ set στην κεντρική πίστα μέχρι αργά τη νύχτα"
+      ],
+      "nyeConditions": [
+        "Το 100% των αναγραφόμενων τιμών αντιστοιχεί στον επίσημο τιμοκατάλογο του χώρου· στην online πληρωμή με κάρτα προστίθεται η διαφανής αμοιβή Concierge.",
+        "Στην είσοδο απαιτείται πρωτότυπο φυσικό έγγραφο ταυτότητας με φωτογραφία και κομψό βραδινό ένδυμα.",
+        "Αμέσως μετά την online παραγγελία, προσωπικός Concierge επικοινωνεί μαζί σας μέσω Email και WhatsApp (+39 351 912 7047).",
+        "Η ένωση φίλων με ξεχωριστές κρατήσεις στο ίδιο τραπέζι, η προεπιλογή φιαλών και τα μενού αλλεργιών συντονίζονται άμεσα."
+      ],
+      "regularConditions": [
+        "Στην είσοδο ελέγχεται έγκυρο φυσικό έγγραφο ταυτότητας με φωτογραφία σύμφωνα με το όριο ηλικίας.",
+        "Επιλογή εισόδου βάσει προτύπων Μιλάνου: προσεγμένο smart-chic ντύσιμο και ισορροπημένες παρέες.",
+        "Τα Τραπέζια VIP περιλαμβάνουν είσοδο προτεραιότητας χωρίς αναμονή, ιδιωτικό χώρο και πίστωση σε φιάλες.",
+        "Προσωπική υποστήριξη Concierge Nightlife Milan 7/7 στο WhatsApp +39 351 912 7047 για τραπέζια και εκδηλώσεις."
+      ],
+      "nyeFaq4QTpl": "Μπορούν φίλοι με ξεχωριστές κρατήσεις να καθίσουν μαζί ή να δηλώσουν αλλεργίες στο {venue};",
+      "nyeFaq4ATpl": "Ναι. Αμέσως μετά την κράτηση για το {venue}, ο Concierge επικοινωνεί μέσω Email και WhatsApp (+39 351 912 7047) για ένωση θέσεων και ενημέρωση της κουζίνας.",
+      "regFaq3QTpl": "Πώς κλείνω Τραπέζι VIP Privé με φιάλες στο {venue};",
+      "regFaq3ATpl": "Στείλτε μήνυμα στον επίσημο Concierge στο WhatsApp (+39 351 912 7047) για διαθεσιμότητα VIP ζωνών, ελάχιστη κατανάλωση και άμεση είσοδο στο {venue}.",
+      "regFaq4QTpl": "Απαιτείται φυσική ταυτότητα και προκράτηση για το {venue};",
+      "regFaq4ATpl": "Ναι, έχετε πάντα μαζί σας πρωτότυπη φυσική ταυτότητα και εξασφαλίστε εκ των προτέρων εισιτήριο, λίστα ή τραπέζι VIP για το {venue}."
     }
   },
   "hu": {
@@ -1920,7 +2850,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Vendégvélemények",
       "eyebrow": "HITELESÍTETT WHATSAPP-ÜZENETEK · VALÓDI VENDÉGEK",
       "heading": "Mit írnak a vendégek Concierge-csapatunk kísérete után",
-      "subtitleTpl": "Valódi WhatsApp-üzenetek milánói és {venue} vacsorák, VIP-asztalok és klubestek után.",
+      "subtitleTpl": "Valódi WhatsApp-üzenetek vendégeinktől a Concierge-csapatunkkal szervezett vacsorák, VIP-asztalok és esték után.",
       "privacyNote": "A neveket monogramra rövidítettük, az arcokat pedig elhomályosítottuk az adatvédelem érdekében.",
       "tapToZoom": "Koppintson a beszélgetésre a teljes képernyőhöz",
       "origins": [
@@ -1933,22 +2863,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Nemzetközi vendég"
       ],
       "contexts": [
-        "Vacsora és VIP-asztal · Philipp’s Milano · 2026. dec. 19.",
-        "Last minute VIP-asztal · STK Milan · 2026. dec. 17.",
-        "7 fős VIP-asztal · Pineta Milano · 2026. nov. 21.",
-        "Vacsora és klub · Philipp’s Milano · 2026. dec. 12.",
-        "Vacsora és Saint Club · Philipp’s Milano · 2026. dec. 3.",
-        "6 fős VIP-asztal · Milánói hétvége · 2026. nov. 14.",
-        "Vacsora és klub · Just Me Milano · 2026. szept. 5."
+        "2026. dec. 19.",
+        "2026. dec. 17.",
+        "2026. nov. 22.",
+        "2026. dec. 13.",
+        "2026. dec. 3.",
+        "2026. nov. 16.",
+        "2026. szept. 6."
       ],
       "quotes": [
-        "Köszönök mindent, nagyra értékelem és minden barátomnak ajánlani foglak titeket.",
-        "Elmentem és mindenkinek továbbadom az elérhetőségeteket, remek este volt az STK-ban.",
-        "Csodás este volt a Pinetában, köszönjük a segítséget az egész társaság nevében.",
-        "Köszönjük a gondoskodást, egész este minden gördülékenyen ment.",
-        "Nagyon köszönjük, egyenesen a teremből küldött fotóval.",
-        "Minden remekül sikerült, tökéletes milánói hétvége volt, köszönjük.",
-        "A vacsora kiváló volt a Just Me-ben, utána még maradtunk italokra a klubban."
+        "Köszönök mindent barátom, igazán nagyra értékelem. Minden ismerősömnek szólok, hogy hozzád forduljanak, még a helyi barátaimnak is. Ajánlom.",
+        "Óriási, nagyon szépen köszönöm. Bármikor újra... elmentem a számod és továbbküldöm mindenkinek. Szia, igen minden rendben volt, szép este volt.",
+        "Fantasztikus volt, nagyon köszönjük a sok segítséget, mindannyian remekül éreztük magunkat. Hogyan segíthetünk nektek, írhatunk értékelést?",
+        "Köszönöm a szolgáltatást. Minden rendben van. Köszönöm.",
+        "Nagyon szépen köszönöm.",
+        "Szia, minden rendben ment és a hétvége tökéletes volt, köszönöm.",
+        "A vacsora nagyszerű volt, köszönöm. Utána még ittunk pár italt a klubban, és éjfél körül indultunk."
       ]
     },
     "singlePass": {
@@ -1999,6 +2929,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Az időpontok a {venue} hivatalos programját követik. Írjon Concierge-csapatunknak WhatsAppon a szabad VIP-asztalokért.",
       "q2Tpl": "Milyen dress code érvényes itt: {venue}?",
       "a2Tpl": "A {venue} bejáratánál ápolt, elegáns esti öltözet szükséges a milánói klubszabványoknak megfelelően."
+    },
+    "s17": {
+      "pricesLabel": "Árak és Csomagok",
+      "hoursLabel": "Időpontok",
+      "targetLabel": "Vendégkör",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Zene és Formátum",
+      "addressLabel": "Helyszín és Cím",
+      "tocTitle": "Az Este Gyors Útmutatója",
+      "menusEyebrow": "HIVATALOS MENÜ ÉS BORSOR",
+      "programEyebrow": "FORMÁTUM, MENETREND ÉS HANGULAT",
+      "programHeading": "Az Este Programja, Hangulata és Formátuma",
+      "scheduleHeadingTpl": "Időrendi Program · {venue}",
+      "pricingEyebrow": "01 · HIVATALOS ÁRAK ÉS CSOMAGOK",
+      "pricingHeadingTpl": "Árak, Csomagok és VIP Asztalok · {venue}",
+      "conciergeEyebrow": "HIVATALOS NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Foglalás Személyes WhatsApp Concierge Segítségével 24/7",
+      "conciergeSubtitleTpl": "Egyeztessen VIP asztalt, itallapot, vendéglistát vagy ételérzékenységet a {venue} eseményére WhatsAppon vagy e-mailben.",
+      "officialTicketsCta": "Hivatalos Jegyek és Vendéglista",
+      "conditionsEyebrow": "HIVATALOS BELÉPÉSI SZABÁLYOK",
+      "conditionsHeading": "Hivatalos Feltételek és Beléptetés",
+      "mapHeadingTpl": "Térkép, Cím és Megközelítés · {venue}",
+      "relatedHeading": "További Ajánlott Események és Klubestek",
+      "nyeSchedule": [
+        "Vendégek fogadása, elsőbbségi beléptetés és a Gálavacsora vagy Royal Buffet kezdete",
+        "Élőzene, dinner show hangulat és asztalszerviz egészen éjfélig",
+        "Hivatalos 2027-es szilveszteri visszaszámlálás és éjféli koccintás a nagyteremben",
+        "Klubparti, DJ-szett a tánctéren és palackos kiszolgálás a VIP Privé asztaloknál"
+      ],
+      "regularSchedule": [
+        "Kapunyitás royal aperitivóra, vacsorára és a foglalt asztalok érkezésére",
+        "Klubest kezdete, névre szóló listás belépés és VIP Privé asztalok elfoglalása",
+        "Rezidens és vendég DJ-szettek a fő tánctéren késő éjszakáig"
+      ],
+      "nyeConditions": [
+        "A táblázat árai 100%-ban a helyszín hivatalos listaárai; az online kártyás fizetésnél átlátható Concierge szolgáltatási díj adódik hozzá.",
+        "A belépéshez fényképes eredeti fizikai igazolvány és elegáns szilveszteri öltözet szükséges.",
+        "Az online rendelés után azonnal felveszi Önnel a kapcsolatot személyes Concierge munkatársunk e-mailben és WhatsAppon (+39 351 912 7047).",
+        "A külön foglaló barátok egy asztalhoz ültetése, az italelőrendelés és az allergénmentes menük közvetlenül egyeztethetők."
+      ],
+      "regularConditions": [
+        "A bejáratnál ellenőrzik az érvényes, fényképes fizikai igazolványt és a korhatárt.",
+        "Milánói klubszintű beléptetés: ápolt smart-chic megjelenés és kiegyensúlyozott társaságok.",
+        "A VIP asztalok soron kívüli belépést, egész estés saját szekciót és palackokra beváltható keretet tartalmaznak.",
+        "Személyes Nightlife Milan Concierge támogatás 7/7 WhatsAppon (+39 351 912 7047) asztalfoglaláshoz és ünnepléshez."
+      ],
+      "nyeFaq4QTpl": "Ülhetnek egy asztalnál a külön foglaló barátok, vagy jelezhető ételallergia a {venue} helyszínen?",
+      "nyeFaq4ATpl": "Igen. A {venue} foglalása után Concierge csapatunk e-mailben és WhatsAppon (+39 351 912 7047) egyezteti a közös asztalt és továbbítja az étrendi kéréseket a konyhának.",
+      "regFaq3QTpl": "Hogyan foglalhatok palackos VIP Privé asztalt a {venue} klubba?",
+      "regFaq3ATpl": "Írjon hivatalos Concierge csapatunknak WhatsAppon (+39 351 912 7047) a szabad VIP zónák, a minimumfogyasztás és az elsőbbségi belépés megerősítéséhez.",
+      "regFaq4QTpl": "Szükséges eredeti igazolvány és előzetes foglalás a {venue} látogatásához?",
+      "regFaq4ATpl": "Igen, mindig hozzon eredeti fizikai fényképes igazolványt, és foglalja le előre jegyét, listás helyét vagy VIP asztalát a {venue} eseményére."
     }
   },
   "ga": {
@@ -2017,7 +2999,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Léirmheasanna Custaiméirí",
       "eyebrow": "COMHRÁITE WHATSAPP FIORaithe · AOIanna FÍORA",
       "heading": "A scríobhann aíonna tar éis cúnaimh ónár Concierge",
-      "subtitleTpl": "Teachtaireachtaí fíora WhatsApp tar éis dinnéar, bord VIP agus oícheanta club i Milano agus ag {venue}.",
+      "subtitleTpl": "Teachtaireachtaí fíora WhatsApp ó aíonna tar éis dinnéar, bord VIP agus oícheanta a socraíodh lenár Concierge.",
       "privacyNote": "Tá ainmneacha giorraithe go túslitreacha agus aghaidheanna doiléirithe ar mhaithe le príobháideachas.",
       "tapToZoom": "Tapáil an comhrá le léamh ar lánscáileán",
       "origins": [
@@ -2030,22 +3012,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Aoi Idirnáisiúnta"
       ],
       "contexts": [
-        "Dinnéar & Bord VIP · Philipp’s Milano · 19 Noll 2026",
-        "Bord ag an nóiméad deireanach · STK Milan · 17 Noll 2026",
-        "Bord VIP do 7 · Pineta Milano · 21 Samh 2026",
-        "Dinnéar & Club · Philipp’s Milano · 12 Noll 2026",
-        "Dinnéar & Saint Club · Philipp’s Milano · 3 Noll 2026",
-        "Bord VIP do 6 · Deireadh Seachtaine Milano · 14 Samh 2026",
-        "Dinnéar & Club · Just Me Milano · 5 MF 2026"
+        "19 Noll 2026",
+        "17 Noll 2026",
+        "22 Samh 2026",
+        "13 Noll 2026",
+        "3 Noll 2026",
+        "16 Samh 2026",
+        "6 MF 2026"
       ],
       "quotes": [
-        "Go raibh maith agaibh as gach rud, molfaidh mé sibh do mo chairde go léir.",
-        "Tá bhur dteagmháil sábháilte agus roinnte agam le gach duine, oíche iontach ag STK.",
-        "Bhí oíche den scoth againn ag Pineta, míle buíochas as an gcúnamh ar fad.",
-        "Go raibh maith agaibh as an tseirbhís, chuaigh gach rud go réidh ar feadh na hoíche.",
-        "Míle buíochas mar aon le grianghraf díreach ón urlár.",
-        "Bhí gach rud go hiontach agus deireadh seachtaine foirfe i Milano, go raibh maith agaibh.",
-        "Bhí an dinnéar ag Just Me ar fheabhas agus d’fhanamar le haghaidh deochanna sa chlub."
+        "Go raibh maith agat as gach rud a chara, is mór agam é. Inseoidh mé do mo chairde go léir dul i dteagmháil leat, fiú na daoine a bhfuil aithne agam orthu anseo. Molaim go hard.",
+        "Ar fheabhas, míle buíochas. Gan amhras ar bith... tá do theagmháil sábháilte agam agus roinnfidh mé le gach duine í. Haigh, bhí gach rud go breá, oíche álainn.",
+        "Bhí sé go hiontach, míle buíochas as bhur gcabhair ar fad, bhain muid go léir an-taitneamh as. An féidir linn léirmheas a fhágáil chun cabhrú libh?",
+        "Go raibh maith agaibh as bhur seirbhís. Tá gach rud go maith. Go raibh maith agaibh.",
+        "Míle buíochas.",
+        "Dia duit, bhí gach rud go maith agus bhí an deireadh seachtaine foirfe, go raibh maith agat.",
+        "Bhí an dinnéar go hiontach, go raibh maith agat. Bhí cúpla deoch againn sa chlub ina dhiaidh sin agus d’imíomar thart ar mheán oíche."
       ]
     },
     "singlePass": {
@@ -2096,6 +3078,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Leanann na hamanna sceideal oifigiúil {venue}. Scríobh chuig ár Concierge ar WhatsApp chun bord VIP a dheimhniú.",
       "q2Tpl": "Cén cód feistis atá riachtanach ag {venue}?",
       "a2Tpl": "Ag doras {venue} iarrtar feisteas tráthnóna galánta néata de réir chaighdeáin chlubanna Milano."
+    },
+    "s17": {
+      "pricesLabel": "Praghsanna & Pacáistí",
+      "hoursLabel": "Uaireanta",
+      "targetLabel": "Próifíl Aíonna",
+      "dressCodeLabel": "Cód Éadaigh",
+      "musicFormatLabel": "Ceol & Formáid",
+      "addressLabel": "Ionad & Seoladh",
+      "tocTitle": "Treoir Thapa na hOíche",
+      "menusEyebrow": "BIA OIFIGIÚIL & FÍONTA",
+      "programEyebrow": "FORMÁID, SCEIDEAL & ATMAISFÉAR",
+      "programHeading": "Clár, Atmaisféar agus Formáid na hOíche",
+      "scheduleHeadingTpl": "Amchlár na hOíche · {venue}",
+      "pricingEyebrow": "01 · RÁTAÍ OIFIGIÚLA & PACÁISTÍ",
+      "pricingHeadingTpl": "Praghsanna, Pacáistí agus Boird VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE OIFIGIÚIL NIGHTLIFE MILAN",
+      "conciergeHeading": "Áirithint le Concierge Pearsanta WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Deimhnigh boird VIP, liosta buidéal, liosta aíonna nó riachtanais chothaithe do {venue} trí WhatsApp nó Ríomhphost.",
+      "officialTicketsCta": "Ticéid Oifigiúla & Liosta Aíonna",
+      "conditionsEyebrow": "RIALACHA OIFIGIÚLA IONTRÁLA",
+      "conditionsHeading": "Coinníollacha Oifigiúla & Polasaí Dorais",
+      "mapHeadingTpl": "Léarscáil, Seoladh & Treoracha · {venue}",
+      "relatedHeading": "Imeachtaí agus Oícheanta Eile Molta",
+      "nyeSchedule": [
+        "Fáilte roimh aíonna, clárú tosaíochta agus tús le Dinnéar Mór Gala nó Royal Buffet",
+        "Ceol beo, atmaisféar dinner show agus seirbhís ag an mbord roimh mheán oíche",
+        "Comhaireamh síos oifigiúil Oíche Chinn Bhliana 2027 agus tósta mheán oíche",
+        "Cóisir chlub, seisiún DJ ar an urlár rince agus seirbhís bhuidéal ag Boird VIP Privé"
+      ],
+      "regularSchedule": [
+        "Oscailt na ndoirse le haghaidh royal aperitivo, dinnéir agus boird áirithinte",
+        "Tús oíche an chlub, iontráil ar liosta ainmnithe agus suíocháin VIP Privé",
+        "Tacair DJ cónaitheacha agus aíonna ar an bpríomhurlár go déanach san oíche"
+      ],
+      "nyeConditions": [
+        "Freagraíonn 100% de na praghsanna sa tábla do liosta oifigiúil an ionaid; cuireann íocaíocht chárta ar líne táille thrédhearcach Concierge leis.",
+        "Teastaíonn aitheantas fisiciúil bunaidh le grianghraf agus feisteas galánta tráthnóna ag an doras.",
+        "Díreach tar éis d’ordaithe ar líne, scríobhann Concierge pearsanta chugat trí Ríomhphost agus WhatsApp (+39 351 912 7047).",
+        "Déantar cairde le háirithintí ar leith a shuí le chéile, buidéil a réamhroghnú agus ailléirgí a chomhordú go díreach."
+      ],
+      "regularConditions": [
+        "Seiceáiltear aitheantas fisiciúil bunaidh bailí le grianghraf ag an doras de réir na haoise íosta.",
+        "Roghnaíocht dorais de réir chaighdeáin Mhíleán: feisteas smart-chic néata agus grúpaí cothroma.",
+        "Áirítear le Boird VIP bealach isteach tapa gan scuaine, limistéar curtha in áirithe agus creidmheas buidéal.",
+        "Tacaíocht phearsanta Concierge Nightlife Milan ar fáil 7/7 ar WhatsApp +39 351 912 7047 do bhoird agus ceiliúradh."
+      ],
+      "nyeFaq4QTpl": "An féidir le cairde a chuireann in áirithe ar leithligh suí ag an mbord céanna nó ailléirgí a lua ag {venue}?",
+      "nyeFaq4ATpl": "Is féidir. Tar éis áirithinte do {venue}, déanann ár Concierge teagmháil trí Ríomhphost agus WhatsApp (+39 351 912 7047) chun an grúpa a aontú agus riachtanais chothaithe a chur chuig an gcistin.",
+      "regFaq3QTpl": "Conas a chuirim Bord VIP Privé le seirbhís bhuidéal in áirithe ag {venue}?",
+      "regFaq3ATpl": "Seol teachtaireacht chuig ár Concierge ar WhatsApp (+39 351 912 7047) chun boird VIP, íosmhéid buidéal agus iontráil thapa ag {venue} a dheimhniú.",
+      "regFaq4QTpl": "An bhfuil aitheantas fisiciúil bunaidh agus réamháirithint riachtanach do {venue}?",
+      "regFaq4ATpl": "Tá, tabhair aitheantas fisiciúil bunaidh le grianghraf leat i gcónaí agus cuir ticéad, liosta nó bord VIP in áirithe roimh ré do {venue}."
     }
   },
   "lv": {
@@ -2114,7 +3148,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Klientu atsauksmes",
       "eyebrow": "VERIFICĒTAS WHATSAPP SARUNAS · ĪSTI VIESI",
       "heading": "Ko viesi raksta pēc mūsu Concierge atbalsta",
-      "subtitleTpl": "Īstas WhatsApp ziņas pēc vakariņām, VIP galdiņiem un klubu naktīm Milānā un {venue}.",
+      "subtitleTpl": "Īstas viesu WhatsApp ziņas pēc vakariņām, VIP galdiņiem un vakariem, kas organizēti ar mūsu Concierge komandu.",
       "privacyNote": "Vārdi saīsināti līdz iniciāļiem un sejas aizmiglotas viesu privātuma aizsardzībai.",
       "tapToZoom": "Pieskarieties sarunai pilnekrāna režīmam",
       "origins": [
@@ -2127,22 +3161,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Starptautisks viesis"
       ],
       "contexts": [
-        "Vakariņas un VIP galdiņš · Philipp’s Milano · 19.12.2026.",
-        "Pēdējā brīža galdiņš · STK Milan · 17.12.2026.",
-        "VIP galdiņš 7 viesiem · Pineta Milano · 21.11.2026.",
-        "Vakariņas un klubs · Philipp’s Milano · 12.12.2026.",
-        "Vakariņas un Saint Club · Philipp’s Milano · 03.12.2026.",
-        "VIP galdiņš 6 viesiem · Nedēļas nogale Milānā · 14.11.2026.",
-        "Vakariņas un klubs · Just Me Milano · 05.09.2026."
+        "19.12.2026.",
+        "17.12.2026.",
+        "22.11.2026.",
+        "13.12.2026.",
+        "03.12.2026.",
+        "16.11.2026.",
+        "06.09.2026."
       ],
       "quotes": [
-        "Paldies par visu, ļoti novērtēju un ieteikšu jūs visiem draugiem.",
-        "Saglabāju un pārsūtu jūsu kontaktu visiem, lielisks vakars STK.",
-        "Pineta vakars bija brīnišķīgs, liels paldies par palīdzību visai mūsu kompānijai.",
-        "Paldies par servisu, viss vakars noritēja nevainojami.",
-        "Liels paldies ar foto tieši no kluba zāles.",
-        "Viss bija lieliski un nedēļas nogale Milānā izdevās nevainojami, paldies.",
-        "Vakariņas Just Me bija izcilas, pēc tam palikām uz dzērieniem klubā."
+        "Paldies par visu, draugs, patiesi novērtēju. Pateikšu visiem draugiem, lai vēršas pie tevis, arī tiem, kurus pazīstu šeit uz vietas. Iesaku.",
+        "Lieliski, milzīgs paldies. Noteikti vienmēr... saglabāju kontaktu un pārsūtu visiem. Sveiki, jā, viss bija kārtībā, jauks vakars.",
+        "Bija brīnišķīgi, liels paldies par visu jūsu palīdzību, mēs visi lieliski pavadījām laiku. Kā varam jums palīdzēt, vai varam atstāt atsauksmi?",
+        "Paldies par jūsu servisu. Viss ir kārtībā. Paldies.",
+        "Liels paldies.",
+        "Sveiki, viss bija labi un nedēļas nogale bija nevainojama, paldies.",
+        "Vakariņas bija lieliskas, paldies. Pēc tam klubā iedzērām pāris kokteiļus un devāmies prom ap pusnakti."
       ]
     },
     "singlePass": {
@@ -2193,6 +3227,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Laiki atbilst {venue} oficiālajai programmai. Rakstiet Concierge WhatsApp, lai apstiprinātu VIP galdiņu.",
       "q2Tpl": "Kāds dress code ir nepieciešams vietā {venue}?",
       "a2Tpl": "Pie {venue} ieejas tiek sagaidīts kopts un elegants vakara apģērbs atbilstoši Milānas klubu standartam."
+    },
+    "s17": {
+      "pricesLabel": "Cenas un Komplekti",
+      "hoursLabel": "Laiki",
+      "targetLabel": "Viesu Profils",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Mūzika un Formāts",
+      "addressLabel": "Norises Vieta un Adrese",
+      "tocTitle": "Vakara Ātrais Ceļvedis",
+      "menusEyebrow": "OFICIĀLĀ ĒDIENKARTE UN VĪNI",
+      "programEyebrow": "FORMĀTS, GRAFIKS UN ATMOSFĒRA",
+      "programHeading": "Vakara Programma, Atmosfēra un Formāts",
+      "scheduleHeadingTpl": "Vakara Laika Grafiks · {venue}",
+      "pricingEyebrow": "01 · OFICIĀLIE TARIFI UN KOMPLEKTI",
+      "pricingHeadingTpl": "Cenas, Komplekti un VIP Galdiņi · {venue}",
+      "conciergeEyebrow": "OFICIĀLAIS NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervējiet ar Personīgo WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Apstipriniet VIP galdiņus, pudeļu karti, viesu sarakstu vai diētas vēlmes vietā {venue} caur WhatsApp vai e-pastu.",
+      "officialTicketsCta": "Oficiālās Biļetes un Saraksts",
+      "conditionsEyebrow": "OFICIĀLIE IEEJAS NOTEIKUMI",
+      "conditionsHeading": "Oficiālie Nosacījumi un Ieejas Politika",
+      "mapHeadingTpl": "Karte, Adrese un Nokļūšana · {venue}",
+      "relatedHeading": "Citi Ieteicamie Pasākumi un Klubu Vakari",
+      "nyeSchedule": [
+        "Viesu sagaidīšana, prioritāra reģistrācija un Galā Vakariņu vai Royal Buffet atklāšana",
+        "Dzīvā mūzika, dinner show noskaņa un apkalpošana pie galdiņiem līdz pusnaktij",
+        "Oficiālā Jaungada 2027 atskaite un pusnakts tosts galvenajā zālē",
+        "Kluba ballīte, DJ sets deju grīdā un pudeļu serviss pie VIP Privé galdiņiem"
+      ],
+      "regularSchedule": [
+        "Durvju atvēršana royal aperitivo, vakariņām un rezervēto galdiņu uzņemšanai",
+        "Kluba nakts sākums, ieeja pēc vārdu saraksta un izvietošana pie VIP Privé galdiņiem",
+        "Rezidentu un viesu DJ seti galvenajā deju zālē līdz vēlai naktij"
+      ],
+      "nyeConditions": [
+        "100% tabulā norādīto cenu atbilst vietas oficiālajam cenrādim; maksājot tiešsaistē ar karti, tiek pievienota caurskatāma Concierge maksa.",
+        "Pie ieejas nepieciešams fizisks oriģināls personu apliecinošs dokuments ar foto un elegants vakara apģērbs.",
+        "Uzreiz pēc tiešsaistes pasūtījuma personīgais Concierge sazinās ar jums e-pastā un WhatsApp (+39 351 912 7047).",
+        "Atsevišķi pasūtījušu draugu sasēdināšana pie viena galda, pudeļu izvēle un alerģiju ēdienkartes tiek saskaņotas tieši."
+      ],
+      "regularConditions": [
+        "Pie ieejas tiek pārbaudīts derīgs fizisks foto dokuments un vecuma ierobežojums.",
+        "Milānas klubu standarta ieejas atlase: kopts smart-chic tērps un sabalansētas kompānijas.",
+        "VIP galdiņos ietilpst prioritāra ieeja bez rindas, rezervēta zona visu nakti un pudeļu kredīts.",
+        "Personīgs Nightlife Milan Concierge atbalsts 7/7 WhatsApp +39 351 912 7047 galdiņiem un svinībām."
+      ],
+      "nyeFaq4QTpl": "Vai atsevišķi rezervējuši draugi var sēdēt pie viena galda vai pieteikt alerģijas vietā {venue}?",
+      "nyeFaq4ATpl": "Jā. Uzreiz pēc {venue} pasūtījuma mūsu Concierge raksta e-pastā un WhatsApp (+39 351 912 7047), lai apvienotu galdiņu un nodotu virtuves komandai uztura prasības.",
+      "regFaq3QTpl": "Kā rezervēt VIP Privé galdiņu ar pudeļu servisu vietā {venue}?",
+      "regFaq3ATpl": "Rakstiet mūsu Concierge WhatsApp (+39 351 912 7047), lai precizētu brīvās VIP zonas, minimālo pasūtījumu un ātro ieeju vietā {venue}.",
+      "regFaq4QTpl": "Vai ieejai {venue} nepieciešams fizisks dokuments un iepriekšēja rezervācija?",
+      "regFaq4ATpl": "Jā, vienmēr ņemiet līdzi fizisku oriģinālu dokumentu ar foto un savlaicīgi rezervējiet biļeti, sarakstu vai VIP galdiņu uz {venue}."
     }
   },
   "lt": {
@@ -2211,7 +3297,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Klientų atsiliepimai",
       "eyebrow": "PATVIRTINTI WHATSAPP POKALBIAI · TIKRI SVEČIAI",
       "heading": "Ką rašo svečiai po mūsų Concierge komandos pagalbos",
-      "subtitleTpl": "Tikros WhatsApp žinutės po vakarienių, VIP staliukų ir klubų naktų Milane bei {venue}.",
+      "subtitleTpl": "Tikros svečių WhatsApp žinutės po vakarienių, VIP staliukų ir vakarų, suorganizuotų su mūsų Concierge komanda.",
       "privacyNote": "Privatumui užtikrinti vardai sutrumpinti iki inicialų, o veidai sulieti.",
       "tapToZoom": "Palieskite pokalbį skaitymui per visą ekraną",
       "origins": [
@@ -2224,22 +3310,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Tarptautinis svečias"
       ],
       "contexts": [
-        "Vakarienė ir VIP staliukas · Philipp’s Milano · 2026-12-19",
-        "Paskutinės minutės staliukas · STK Milan · 2026-12-17",
-        "VIP staliukas 7 asm. · Pineta Milano · 2026-11-21",
-        "Vakarienė ir klubas · Philipp’s Milano · 2026-12-12",
-        "Vakarienė ir Saint Club · Philipp’s Milano · 2026-12-03",
-        "VIP staliukas 6 asm. · Savaitgalis Milane · 2026-11-14",
-        "Vakarienė ir klubas · Just Me Milano · 2026-09-05"
+        "2026-12-19",
+        "2026-12-17",
+        "2026-11-22",
+        "2026-12-13",
+        "2026-12-03",
+        "2026-11-16",
+        "2026-09-06"
       ],
       "quotes": [
-        "Ačiū už viską, labai vertinu pagalbą ir rekomenduosiu jus visiems draugams.",
-        "Išsisaugau ir dalinuosi jūsų kontaktu su visais, puikus vakaras STK.",
-        "Pineta vakaras buvo nuostabus, labai ačiū už pagalbą visai mūsų kompanijai.",
-        "Dėkojame už aptarnavimą, visas vakaras praėjo sklandžiai.",
-        "Labai ačiū su nuotrauka tiesiai iš klubo salės.",
-        "Viskas puiku, savaitgalis Milane pavyko idealiai, ačiū.",
-        "Vakarienė Just Me buvo puiki, o po jos likome gėrimams klube."
+        "Ačiū, broli, už viską, labai vertinu. Pasakysiu visiems draugams kreiptis į tave, net ir tiems, kuriuos pažįstu čia vietoje. Rekomenduoju.",
+        "Nuostabu, labai ačiū. Be abejonės... išsisaugau kontaktą ir pasidalinsiu su visais. Sveiki, taip, viskas puikiai, gražus vakaras.",
+        "Buvo nuostabu, labai ačiū už visą pagalbą, visi puikiai praleidome laiką. Kaip galime jums padėti pasiekti daugiau žmonių, ar galime palikti atsiliepimą?",
+        "Ačiū už jūsų paslaugas. Viskas gerai. Ačiū.",
+        "Labai ačiū.",
+        "Sveiki, viskas puiku ir savaitgalis buvo tobulas, ačiū.",
+        "Vakarienė buvo puiki, ačiū. Po to klube išgėrėme kelis gėrimus ir išėjome apie vidurnaktį."
       ]
     },
     "singlePass": {
@@ -2290,6 +3376,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Laikai atitinka oficialią {venue} programą. Parašykite Concierge per WhatsApp dėl VIP staliukų.",
       "q2Tpl": "Koks aprangos kodas taikomas vietoje {venue}?",
       "a2Tpl": "Prie {venue} įėjimo tikimasi tvarkingos ir elegantiškos vakarinės aprangos pagal Milano klubų standartą."
+    },
+    "s17": {
+      "pricesLabel": "Kainos ir Paketai",
+      "hoursLabel": "Laikas",
+      "targetLabel": "Svečių Profilis",
+      "dressCodeLabel": "Aprangos Kodas",
+      "musicFormatLabel": "Muzika ir Formatas",
+      "addressLabel": "Vieta ir Adresas",
+      "tocTitle": "Greitas Vakaro Gidas",
+      "menusEyebrow": "OFICIALUS MENIU IR VYNŲ DERINIMAS",
+      "programEyebrow": "FORMATAS, TVARKARAŠTIS IR ATMOSFERA",
+      "programHeading": "Vakaro Programa, Atmosfera ir Formatas",
+      "scheduleHeadingTpl": "Vakaro Eiga · {venue}",
+      "pricingEyebrow": "01 · OFICIALŪS ĮKAINIAI IR PAKETAI",
+      "pricingHeadingTpl": "Kainos, Paketai ir VIP Stalai · {venue}",
+      "conciergeEyebrow": "OFICIALUS NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervuokite su Asmeniniu WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Patvirtinkite VIP stalus, gėrimų kortą, svečių sąrašą ar mitybos pageidavimus {venue} per WhatsApp arba el. paštu.",
+      "officialTicketsCta": "Oficialūs Bilietai ir Sąrašas",
+      "conditionsEyebrow": "OFICIALIOS ĮĖJIMO TAISYKLĖS",
+      "conditionsHeading": "Oficialios Sąlygos ir Durų Politika",
+      "mapHeadingTpl": "Žemėlapis, Adresas ir Atvykimas · {venue}",
+      "relatedHeading": "Kiti Rekomenduojami Renginiai ir Vakarai",
+      "nyeSchedule": [
+        "Svečių pasitikimas, prioritetinė registracija ir Šventinės Vakarienės arba Royal Buffet pradžia",
+        "Gyva muzika, dinner show atmosfera ir aptarnavimas prie stalų iki vidurnakčio",
+        "Oficialus Naujųjų Metų 2027 skaičiavimas ir vidurnakčio tostas pagrindinėje salėje",
+        "Klubo vakarėlis, DJ pasirodymas aikštelėje ir butelių servisas prie VIP Privé stalų"
+      ],
+      "regularSchedule": [
+        "Durys atveriamos royal aperitivo, vakarienei ir rezervuotų stalų svečiams",
+        "Klubinės nakties pradžia, įėjimas pagal vardinį sąrašą ir palyda prie VIP Privé stalų",
+        "Rezidentų ir kviestinių DJ pasirodymai pagrindinėje aikštelėje iki paryčių"
+      ],
+      "nyeConditions": [
+        "100 % lentelėje nurodytų kainų atitinka oficialų vietos kainyną; atsiskaitant kortele internetu pridedamas skaidrus Concierge mokestis.",
+        "Prie įėjimo būtinas fizinis originalus asmens dokumentas su nuotrauka ir elegantiška vakarinė apranga.",
+        "Iškart po užsakymo internetu asmeninis Concierge susisiekia su jumis el. paštu ir WhatsApp (+39 351 912 7047).",
+        "Atskirai užsisakiusių draugų susodinimas prie vieno stalo, gėrimų parinkimas ir alergijų meniu suderinami tiesiogiai."
+      ],
+      "regularConditions": [
+        "Prie durų tikrinamas galiojantis fizinis asmens dokumentas su nuotrauka ir amžiaus cenzas.",
+        "Atranka pagal Milano klubų standartus: tvarkinga smart-chic apranga ir subalansuotos grupės.",
+        "Į VIP stalus įskaičiuotas prioritetinis įėjimas be eilės, rezervuota erdvė visai nakčiai ir gėrimų kreditas.",
+        "Asmeninė Nightlife Milan Concierge pagalba 7/7 per WhatsApp +39 351 912 7047 stalams ir šventėms."
+      ],
+      "nyeFaq4QTpl": "Ar atskirai užsisakę draugai gali sėdėti prie to paties stalo ir pranešti apie alergijas {venue}?",
+      "nyeFaq4ATpl": "Taip. Iškart po {venue} užsakymo mūsų Concierge parašo el. paštu ir WhatsApp (+39 351 912 7047), sujungia vietas prie bendro stalo ir perduoda virtuvei mitybos poreikius.",
+      "regFaq3QTpl": "Kaip rezervuoti VIP Privé stalą su gėrimais klube {venue}?",
+      "regFaq3ATpl": "Parašykite mūsų Concierge per WhatsApp (+39 351 912 7047), kad patvirtintumėte laisvas VIP zonas, minimalią sumą ir greitą įėjimą į {venue}.",
+      "regFaq4QTpl": "Ar į {venue} būtinas fizinis dokumentas ir išankstinė rezervacija?",
+      "regFaq4ATpl": "Taip, visada turėkite fizinį originalų dokumentą su nuotrauka ir iš anksto rezervuokite bilietą, sąrašą ar VIP stalą į {venue}."
     }
   },
   "mt": {
@@ -2308,7 +3446,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Reviżjonijiet tal-Klijenti",
       "eyebrow": "CHATS TA’ WHATSAPP VERIFIKATI · MISTIEDNA REALI",
       "heading": "X’jiktbu l-mistiedna wara s-servizz tal-Concierge tagħna",
-      "subtitleTpl": "Messaġġi reali fuq WhatsApp wara ikliet, imwejjed VIP u serati f’Milan u ġewwa {venue}.",
+      "subtitleTpl": "Messaġġi reali fuq WhatsApp mibgħuta mill-klijenti wara ikliet, imwejjed VIP u serati organizzati mal-Concierge tagħna.",
       "privacyNote": "L-ismijiet huma mqassra għall-inizjali u l-uċuħ imċajpra għall-privatezza tal-mistiedna.",
       "tapToZoom": "Agħfas fuq iċ-chat biex taqra fuq skrin sħiħ",
       "origins": [
@@ -2321,22 +3459,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Mistieden Internazzjonali"
       ],
       "contexts": [
-        "Ikla u Mejda VIP · Philipp’s Milano · 19 Diċ 2026",
-        "Mejda fl-aħħar ħin · STK Milan · 17 Diċ 2026",
-        "Mejda VIP għal 7 · Pineta Milano · 21 Nov 2026",
-        "Ikla u Klabb · Philipp’s Milano · 12 Diċ 2026",
-        "Ikla u Saint Club · Philipp’s Milano · 3 Diċ 2026",
-        "Mejda VIP għal 6 · Tmiem il-Ġimgħa Milan · 14 Nov 2026",
-        "Ikla u Klabb · Just Me Milano · 5 Set 2026"
+        "19 Diċ 2026",
+        "17 Diċ 2026",
+        "22 Nov 2026",
+        "13 Diċ 2026",
+        "3 Diċ 2026",
+        "16 Nov 2026",
+        "6 Set 2026"
       ],
       "quotes": [
-        "Grazzi ta’ kollox, napprezza ħafna u nirrakkomandakom lil sħabi kollha.",
-        "Qed nerfa’ u naqsam il-kuntatt tagħkom ma’ kulħadd, serata mill-aqwa ġewwa STK.",
-        "Kienet serata meraviljuża ġewwa Pineta, grazzi tal-għajnuna kollha lill-grupp tagħna.",
-        "Grazzi tas-servizz, kollox mexa ħarir tul il-lejl kollu.",
-        "Grazzi ħafna b’ritratt mibgħut direttament mis-sala.",
-        "Kollox mar tajjeb u tmiem il-ġimgħa f’Milan kien mill-aqwa, grazzi.",
-        "L-ikla ġewwa Just Me kienet eċċellenti u bqajna għax-xorb fil-klabb."
+        "Grazzi ħabib ta’ kollox, napprezza ħafna. Se ngħid lil sħabi kollha biex jiġu għandek, anke lil dawk li naf li joqogħdu hawn. Nirrakkomanda.",
+        "Tal-ġenn, grazzi ħafna. Bla dubju ta’ xejn... se nissejvja l-kuntatt u ngħaddih lil kulħadd. Ħelow, iva kollox mar tajjeb, serata sabiħa.",
+        "Kienet serata meraviljuża, grazzi ħafna tal-għajnuna kollha, ħadna gost ilkoll. Kif nistgħu ngħinukom tilħqu aktar nies, nistgħu nħallu reviżjoni?",
+        "Grazzi tas-servizz tagħkom. Kollox sew. Grazzi ħafna.",
+        "Grazzi ħafna.",
+        "Ħelow, kollox sew u l-weekend kien perfett, grazzi.",
+        "L-ikla kienet mill-aqwa, grazzi. Ħadna ftit drinks fil-klabb wara u tlaqna għall-ħabta ta’ nofsillejl."
       ]
     },
     "singlePass": {
@@ -2387,6 +3525,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Il-ħinijiet isegwu l-programm uffiċjali ta’ {venue}. Ikteb lill-Concierge fuq WhatsApp biex tikkonferma mejda VIP.",
       "q2Tpl": "X’dress code huwa mitlub ġewwa {venue}?",
       "a2Tpl": "Fid-daħla ta’ {venue} huwa mitlub ilbies ta’ filgħaxija pulit u eleganti skont l-istandard tal-klabbs ta’ Milan."
+    },
+    "s17": {
+      "pricesLabel": "Prezzijiet u Pakketti",
+      "hoursLabel": "Ħinijiet",
+      "targetLabel": "Profil tal-Mistednin",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Mużika u Format",
+      "addressLabel": "Post u Indirizz",
+      "tocTitle": "Gwida Mgħaġġla tas-Serata",
+      "menusEyebrow": "MENU UFFIĊJALI U NBEJJED",
+      "programEyebrow": "FORMAT, SKEDA U ATMOSFERA",
+      "programHeading": "Programm, Atmosfera u Format tas-Serata",
+      "scheduleHeadingTpl": "Skeda tal-Ħinijiet · {venue}",
+      "pricingEyebrow": "01 · TARIFFI UFFIĊJALI U PAKKETTI",
+      "pricingHeadingTpl": "Prezzijiet, Pakketti u Imwejjed VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE UFFIĊJALI NIGHTLIFE MILAN",
+      "conciergeHeading": "Ibbukkja b’Concierge Personali fuq WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Ikkonferma imwejjed VIP, lista tal-fliexken, lista tal-mistednin jew talbiet tal-ikel għal {venue} fuq WhatsApp jew Email.",
+      "officialTicketsCta": "Biljetti Uffiċjali u Guest List",
+      "conditionsEyebrow": "REGOLI U KUNDIZZJONIJIET TAD-DĦUL",
+      "conditionsHeading": "Kundizzjonijiet Uffiċjali u Politika tal-Bieb",
+      "mapHeadingTpl": "Mappa, Indirizz u Direzzjonijiet · {venue}",
+      "relatedHeading": "Avvenimenti u Serati Oħra Rakkomandati",
+      "nyeSchedule": [
+        "Merħba lill-mistednin, dħul prijoritarju u ftuħ taċ-Ċena Gala jew Royal Buffet",
+        "Mużika live, atmosfera dinner show u servizz mal-mejda sa nofsillejl",
+        "Countdown uffiċjali tal-Ewwel tas-Sena 2027 u brindisi f’nofsillejl fis-sala",
+        "Festa fil-klabb, DJ set fuq id-dancefloor u servizz tal-fliexken fl-Imwejjed VIP Privé"
+      ],
+      "regularSchedule": [
+        "Ftuħ tal-bibien għal royal aperitivo, ċena u akkoljenza tal-imwejjed riservati",
+        "Bidu tas-serata fil-klabb, dħul bil-lista nominali u post fl-Imwejjed VIP Privé",
+        "DJ set residenti u mistiedna fuq id-dancefloor prinċipali sa tard bil-lejl"
+      ],
+      "nyeConditions": [
+        "100% tal-prezzijiet fit-tabella jaqblu mal-lista uffiċjali tal-post; il-ħlas online bil-karta jżid it-tariffa trasparenti ta’ Concierge.",
+        "Fid-dħul huma meħtieġa dokument oriġinali fiżiku tal-identità b’ritratt u lbies eleganti ta’ filgħaxija.",
+        "Eżatt wara l-ordni online, Concierge personali jikkuntattjak bl-Email u WhatsApp (+39 351 912 7047).",
+        "Tqegħid fl-istess mejda ma’ ħbieb b’ordnijiet separati, għażla tal-fliexken u menus għal allerġiji jiġu kkoordinati direttament."
+      ],
+      "regularConditions": [
+        "Dokument fiżiku oriġinali validu b’ritratt jiġi ċċekkjat fil-bieb skont ir-rekwiżit tal-età.",
+        "Għażla fil-bieb skont l-istandard ta’ Milan: ilbies smart-chic pulit u gruppi bilanċjati.",
+        "L-Imwejjed VIP jinkludu dħul prijoritarju mingħajr kju, żona riservata u kreditu fi fliexken.",
+        "Appoġġ personali Concierge Nightlife Milan 7/7 fuq WhatsApp +39 351 912 7047 għal imwejjed u ċelebrazzjonijiet."
+      ],
+      "nyeFaq4QTpl": "Jistgħu ħbieb bi prenotazzjonijiet separati joqogħdu fl-istess mejda jew jindikaw allerġiji f’{venue}?",
+      "nyeFaq4ATpl": "Iva. Malli tibbukkja għal {venue}, il-Concierge tagħna jikteb bl-Email u WhatsApp (+39 351 912 7047) biex jgħaqqad il-mejda u jgħaddi r-rekwiżiti tal-ikel lill-kċina.",
+      "regFaq3QTpl": "Kif nibbukkja Mejda VIP Privé bis-servizz tal-fliexken f’{venue}?",
+      "regFaq3ATpl": "Ibgħat messaġġ lill-Concierge fuq WhatsApp (+39 351 912 7047) biex tiċċekkja ż-żoni VIP, il-minimu tal-fliexken u d-dħul prijoritarju f’{venue}.",
+      "regFaq4QTpl": "Hemm bżonn ta’ dokument fiżiku oriġinali u prenotazzjoni minn qabel għal {venue}?",
+      "regFaq4ATpl": "Iva, dejjem ġib dokument fiżiku oriġinali b’ritratt u bbukkja biljett, lista jew mejda VIP minn qabel għal {venue}."
     }
   },
   "pl": {
@@ -2405,7 +3595,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Opinie Klientów",
       "eyebrow": "ZWERYFIKOWANE CZATY WHATSAPP · PRAWDZIWI GOŚCIE",
       "heading": "Co piszą goście po opiece naszego Concierge",
-      "subtitleTpl": "Prawdziwe wiadomości WhatsApp po kolacjach, stolikach VIP i nocach klubowych w Mediolanie oraz w {venue}.",
+      "subtitleTpl": "Prawdziwe wiadomości WhatsApp od gości po kolacjach, stolikach VIP i wieczorach zorganizowanych z naszym Concierge.",
       "privacyNote": "Imiona skrócono do inicjałów, a twarze rozmyto w celu ochrony prywatności gości.",
       "tapToZoom": "Dotknij czatu, aby przeczytać na pełnym ekranie",
       "origins": [
@@ -2418,22 +3608,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Gość międzynarodowy"
       ],
       "contexts": [
-        "Kolacja i stolik VIP · Philipp’s Milano · 19 gru 2026",
-        "Stolik last minute · STK Milan · 17 gru 2026",
-        "Stolik VIP dla 7 osób · Pineta Milano · 21 lis 2026",
-        "Kolacja i klub · Philipp’s Milano · 12 gru 2026",
-        "Kolacja i Saint Club · Philipp’s Milano · 3 gru 2026",
-        "Stolik VIP dla 6 osób · Weekend w Mediolanie · 14 lis 2026",
-        "Kolacja i klub · Just Me Milano · 5 wrz 2026"
+        "19 gru 2026",
+        "17 gru 2026",
+        "22 lis 2026",
+        "13 gru 2026",
+        "3 gru 2026",
+        "16 lis 2026",
+        "6 wrz 2026"
       ],
       "quotes": [
-        "Dziękuję za wszystko, bardzo to doceniam i polecę Was wszystkim znajomym.",
-        "Zapisuję i przekazuję kontakt dalej, świetny wieczór w STK.",
-        "W Pineta było wspaniale, dziękujemy za całą pomoc dla naszej grupy.",
-        "Dziękujemy za obsługę, cały wieczór przebiegł bez najmniejszych problemów.",
-        "Wielkie dzięki wraz ze zdjęciem prosto z sali klubowej.",
-        "Wszystko super, a weekend w Mediolanie udał się znakomicie, dziękujemy.",
-        "Kolacja w Just Me była wyśmienita, a potem zostaliśmy na drinki w klubie."
+        "Dzięki bracie za wszystko, bardzo to doceniam. Powiem wszystkim znajomym, żeby odzywali się do ciebie, nawet tym mieszkającym tutaj. Polecam.",
+        "Rewelacja, wielkie dzięki. Bez dwóch zdań... zapisuję kontakt i rozsyłam wszystkim. Cześć, tak, wszystko w porządku, udany wieczór.",
+        "Było wspaniale, bardzo dziękujemy za całą pomoc, wszyscy świetnie się bawiliśmy. Jak możemy wam pomóc dotrzeć do innych, możemy wystawić opinię?",
+        "Dziękuję za obsługę. Wszystko w porządku. Dziękuję.",
+        "Bardzo dziękuję.",
+        "Cześć, wszystko super, a weekend był idealny, dzięki.",
+        "Kolacja była świetna, dzięki. Wypiliśmy potem kilka drinków w klubie i wyszliśmy około północy."
       ]
     },
     "singlePass": {
@@ -2484,6 +3674,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Godziny wynikają z programu {venue}. Napisz do naszego Concierge na WhatsApp, aby potwierdzić stolik VIP.",
       "q2Tpl": "Jaki dress code obowiązuje w {venue}?",
       "a2Tpl": "Przy wejściu do {venue} wymagany jest zadbany, elegancki strój wieczorowy zgodny ze standardem klubów w Mediolanie."
+    },
+    "s17": {
+      "pricesLabel": "Ceny i Pakiety",
+      "hoursLabel": "Godziny",
+      "targetLabel": "Profil Gości",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Muzyka i Format",
+      "addressLabel": "Klub i Adres",
+      "tocTitle": "Szybki Przewodnik po Wieczorze",
+      "menusEyebrow": "OFICJALNE MENU I DOBÓR WIN",
+      "programEyebrow": "FORMAT, HARMONOGRAM I ATMOSFERA",
+      "programHeading": "Program, Atmosfera i Format Wieczoru",
+      "scheduleHeadingTpl": "Harmonogram Wieczoru · {venue}",
+      "pricingEyebrow": "01 · OFICJALNE CENY I PAKIETY",
+      "pricingHeadingTpl": "Ceny, Pakiety i Stoliki VIP · {venue}",
+      "conciergeEyebrow": "OFICJALNY CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Zarezerwuj z Osobistym Concierge na WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Potwierdź stoliki VIP, kartę alkoholi, listę gości lub diety dla {venue} przez WhatsApp lub e-mail.",
+      "officialTicketsCta": "Oficjalne Bilety i Lista Gości",
+      "conditionsEyebrow": "REGULAMIN I ZASADY WEJŚCIA",
+      "conditionsHeading": "Oficjalne Warunki i Selekcja przy Wejściu",
+      "mapHeadingTpl": "Mapa, Adres i Dojazd · {venue}",
+      "relatedHeading": "Polecane Wydarzenia i Wieczory Klubowe",
+      "nyeSchedule": [
+        "Powitanie gości, priorytetowa akredytacja oraz rozpoczęcie Kolacji Galowej lub Royal Buffetu",
+        "Muzyka na żywo, oprawa dinner show i obsługa kelnerska przed północą",
+        "Oficjalne odliczanie Sylwestra 2027 i toast o północy w sali głównej",
+        "Otwarcie parkietu klubowego, set DJ-ski i serwis butelkowy przy Stolikach VIP Privé"
+      ],
+      "regularSchedule": [
+        "Otwarcie drzwi na aperitivo royal, kolację i przyjęcie zarezerwowanych stolików",
+        "Start nocy klubowej, wejście z listy imiennej i obsługa strefy VIP Privé",
+        "Set DJ-ski rezydentów i gości na głównym parkiecie do późnych godzin"
+      ],
+      "nyeConditions": [
+        "100% cen w tabeli odpowiada oficjalnemu cennikowi lokalu; przy płatności kartą online doliczana jest przejrzysta opłata Concierge.",
+        "Przy wejściu wymagany jest fizyczny oryginał dokumentu tożsamości ze zdjęciem oraz elegancki strój wieczorowy.",
+        "Tuż po opłaceniu zamówienia osobisty Concierge kontaktuje się przez e-mail i WhatsApp (+39 351 912 7047).",
+        "Łączenie znajomych z osobnych zamówień przy jednym stole, wybór butelek oraz diety bezglutenowe i alergie są koordynowane indywidualnie."
+      ],
+      "regularConditions": [
+        "Oryginał fizycznego dokumentu tożsamości ze zdjęciem oraz wiek gości są weryfikowane przy wejściu.",
+        "Selekcja według mediolańskich standardów: zadbany strój smart-chic i zrównoważone grupy.",
+        "Stoliki VIP obejmują priorytetowe wejście bez kolejki, stałą lożę oraz kwotę do wykorzystania na butelki.",
+        "Osobisty Concierge Nightlife Milan dostępny 7/7 na WhatsApp +39 351 912 7047 w sprawie stolików i uroczystości."
+      ],
+      "nyeFaq4QTpl": "Czy znajomi kupujący osobno mogą usiąść razem lub zgłosić alergie w {venue}?",
+      "nyeFaq4ATpl": "Tak. Po rezerwacji dla {venue} nasz Concierge kontaktuje się przez e-mail i WhatsApp (+39 351 912 7047), aby połączyć grupę przy wspólnym stole i przekazać alergie kuchni.",
+      "regFaq3QTpl": "Jak zarezerwować Stolik VIP Privé z serwisem butelkowym w {venue}?",
+      "regFaq3ATpl": "Napisz do naszego Concierge na WhatsApp (+39 351 912 7047), aby sprawdzić dostępne strefy VIP, minimum butelkowe i szybkie wejście w {venue}.",
+      "regFaq4QTpl": "Czy oryginał dokumentu tożsamości i wcześniejsza rezerwacja są wymagane w {venue}?",
+      "regFaq4ATpl": "Tak, zabierz fizyczny dokument ze zdjęciem i zarezerwuj bilet, listę gości lub stolik VIP z wyprzedzeniem do {venue}."
     }
   },
   "ro": {
@@ -2502,7 +3744,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Recenzii Clienți",
       "eyebrow": "CONVERSAȚII WHATSAPP VERIFICATE · OASPEȚI REALI",
       "heading": "Ce scriu oaspeții asistați de echipa noastră Concierge",
-      "subtitleTpl": "Mesaje reale pe WhatsApp după cine, mese VIP și nopți de club rezervate în Milano și la {venue}.",
+      "subtitleTpl": "Mesaje reale pe WhatsApp trimise de oaspeți după cine, mese VIP și seri organizate împreună cu echipa noastră Concierge.",
       "privacyNote": "Numele sunt reduse la inițiale, iar chipurile sunt estompate pentru protejarea confidențialității.",
       "tapToZoom": "Atinge conversația pentru citire pe ecran complet",
       "origins": [
@@ -2515,22 +3757,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Oaspete Internațional"
       ],
       "contexts": [
-        "Cină și Masă VIP · Philipp’s Milano · 19 dec 2026",
-        "Masă last-minute · STK Milan · 17 dec 2026",
-        "Masă VIP pentru 7 · Pineta Milano · 21 nov 2026",
-        "Cină și Club · Philipp’s Milano · 12 dec 2026",
-        "Cină și Saint Club · Philipp’s Milano · 3 dec 2026",
-        "Masă VIP pentru 6 · Weekend Milano · 14 nov 2026",
-        "Cină și Club · Just Me Milano · 5 sep 2026"
+        "19 dec. 2026",
+        "17 dec. 2026",
+        "22 nov. 2026",
+        "13 dec. 2026",
+        "3 dec. 2026",
+        "16 nov. 2026",
+        "6 sept. 2026"
       ],
       "quotes": [
-        "Mulțumesc pentru tot, apreciez mult și vă voi recomanda tuturor prietenilor.",
-        "Salvez și trimit contactul vostru tuturor, o seară excelentă la STK.",
-        "A fost minunat la Pineta, mulțumim pentru tot ajutorul oferit grupului nostru.",
-        "Mulțumim pentru servicii, totul a decurs impecabil toată noaptea.",
-        "Mulțumim mult, cu o fotografie trimisă direct din sală.",
-        "Totul a fost grozav, iar weekendul în Milano a ieșit impecabil, mulțumim.",
-        "Cina la Just Me a fost excelentă și am rămas apoi la băuturi în club."
+        "Mulțumesc frate pentru tot, apreciez enorm. Le voi spune tuturor prietenilor mei să apeleze la tine, chiar și celor pe care îi cunosc aici. Recomand.",
+        "Excelent, mii de mulțumiri. Cu siguranță oricând... salvez contactul și îl trimit tuturor. Salut, da, totul a fost în regulă, o seară frumoasă.",
+        "A fost minunat, vă mulțumim mult pentru tot ajutorul, ne-am simțit cu toții excelent. Cum vă putem ajuta mai departe, putem lăsa o recenzie?",
+        "Vă mulțumesc pentru serviciu. Totul este în regulă. Mulțumesc.",
+        "Mulțumesc foarte mult.",
+        "Salut, totul a mers bine și weekendul a fost impecabil, mulțumesc.",
+        "Cina a fost excelentă, mulțumesc. Am mai băut câteva băuturi în club după și am plecat pe la miezul nopții."
       ]
     },
     "singlePass": {
@@ -2581,6 +3823,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Orele urmează programul oficial {venue}. Scrie-i Concierge-ului pe WhatsApp pentru confirmarea unei mese VIP.",
       "q2Tpl": "Ce dress code este solicitat la {venue}?",
       "a2Tpl": "La intrarea în {venue} se cere o ținută de seară îngrijită și elegantă, conform standardelor cluburilor din Milano."
+    },
+    "s17": {
+      "pricesLabel": "Prețuri și Pachete",
+      "hoursLabel": "Program",
+      "targetLabel": "Profil Oaspeți",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Muzică și Format",
+      "addressLabel": "Locație și Adresă",
+      "tocTitle": "Ghidul Rapid al Serii",
+      "menusEyebrow": "GASTRONOMIE ȘI VINURI OFICIALE",
+      "programEyebrow": "FORMAT, ORAR ȘI ATMOSFERĂ",
+      "programHeading": "Programul, Atmosfera și Formatul Serii",
+      "scheduleHeadingTpl": "Desfășurătorul Serii · {venue}",
+      "pricingEyebrow": "01 · TARIFE OFICIALE ȘI PACHETE",
+      "pricingHeadingTpl": "Prețuri, Pachete și Mese VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE OFICIAL NIGHTLIFE MILAN",
+      "conciergeHeading": "Rezervă Acum cu Asistență Personală WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Confirmă mese VIP, lista de sticle, accesul pe listă sau meniuri speciale pentru {venue} pe WhatsApp sau Email.",
+      "officialTicketsCta": "Bilete și Liste Oficiale",
+      "conditionsEyebrow": "REGULAMENT ȘI CONDIȚII DE ACCES",
+      "conditionsHeading": "Condiții Oficiale și Selecție la Intrare",
+      "mapHeadingTpl": "Hartă, Adresă și Acces · {venue}",
+      "relatedHeading": "Alte Evenimente și Seri Recomandate",
+      "nyeSchedule": [
+        "Primirea oaspeților, acreditare prioritară și deschiderea Cinei de Gală sau Royal Buffet",
+        "Muzică live, atmosferă dinner show și servire la masă până spre miezul nopții",
+        "Numărătoarea inversă oficială Revelion 2027 și toastul de la miezul nopții",
+        "Petrecere de club, DJ set pe ring și servire de sticle la Mesele VIP Privé"
+      ],
+      "regularSchedule": [
+        "Deschiderea porților pentru aperitivo royal, cină și primirea meselor rezervate",
+        "Startul serii de club, acces pe listă nominală și așezarea la Mesele VIP Privé",
+        "DJ set rezident și invitați pe ringul principal până târziu în noapte"
+      ],
+      "nyeConditions": [
+        "100% din tarifele afișate corespund listei oficiale a locației; la plata online cu cardul se adaugă taxa transparentă de Conciergerie.",
+        "La intrare sunt necesare un act de identitate fizic original cu fotografie și ținută elegantă de seară.",
+        "Imediat după comanda online, un Concierge dedicat vă scrie pe Email și WhatsApp (+39 351 912 7047).",
+        "Așezarea la aceeași masă cu prietenii din comenzi separate, alegerea sticlelor și meniurile pentru alergii sunt gestionate direct."
+      ],
+      "regularConditions": [
+        "Actul de identitate fizic original valabil este verificat la intrare conform limitei de vârstă.",
+        "Selecție la ușă conform standardelor din Milano: ținută smart-chic îngrijită și grupuri echilibrate.",
+        "Mesele VIP includ acces prioritar fără coadă, zonă rezervată toată noaptea și credit în sticle.",
+        "Suport personal Concierge Nightlife Milan activ 7/7 pe WhatsApp +39 351 912 7047 pentru mese VIP și aniversări."
+      ],
+      "nyeFaq4QTpl": "Putem sta la aceeași masă cu comenzi separate sau anunța alergii la {venue}?",
+      "nyeFaq4ATpl": "Da. Imediat după rezervare pentru {venue}, Concierge-ul vă contactează pe Email și WhatsApp (+39 351 912 7047) pentru unirea grupului și transmiterea alergiilor la bucătărie.",
+      "regFaq3QTpl": "Cum rezerv o Masă VIP Privé cu sticle la {venue}?",
+      "regFaq3ATpl": "Scrieți Concierge-ului pe WhatsApp (+39 351 912 7047) pentru disponibilitatea în timp real, consumația minimă și intrarea prioritară la {venue}.",
+      "regFaq4QTpl": "Sunt necesare actul fizic original și rezervarea în avans pentru {venue}?",
+      "regFaq4ATpl": "Da, prezentați mereu un document fizic original cu poză și rezervați din timp biletul, lista sau masa VIP la {venue}."
     }
   },
   "sk": {
@@ -2599,7 +3893,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Recenzie klientov",
       "eyebrow": "OVERENÉ WHATSAPP CHATY · SKUTOČNÍ HOSTIA",
       "heading": "Čo píšu hostia po starostlivosti nášho Concierge",
-      "subtitleTpl": "Skutočné WhatsApp správy po večerách, VIP stoloch a klubových nociach v Miláne a v {venue}.",
+      "subtitleTpl": "Skutočné správy z WhatsAppu od hostí po večerách, VIP stoloch a večeroch vybavených naším tímom Concierge.",
       "privacyNote": "Mená sú skrátené na iniciály a tváre rozmazané na ochranu súkromia hostí.",
       "tapToZoom": "Ťuknite na chat pre zobrazenie na celú obrazovku",
       "origins": [
@@ -2612,22 +3906,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Medzinárodný hosť"
       ],
       "contexts": [
-        "Večera a VIP stôl · Philipp’s Milano · 19. 12. 2026",
-        "Stôl na poslednú chvíľu · STK Milan · 17. 12. 2026",
-        "VIP stôl pre 7 · Pineta Milano · 21. 11. 2026",
-        "Večera a klub · Philipp’s Milano · 12. 12. 2026",
-        "Večera a Saint Club · Philipp’s Milano · 3. 12. 2026",
-        "VIP stôl pre 6 · Víkend v Miláne · 14. 11. 2026",
-        "Večera a klub · Just Me Milano · 5. 9. 2026"
+        "19. 12. 2026",
+        "17. 12. 2026",
+        "22. 11. 2026",
+        "13. 12. 2026",
+        "3. 12. 2026",
+        "16. 11. 2026",
+        "6. 9. 2026"
       ],
       "quotes": [
-        "Ďakujem za všetko, veľmi si to vážim a odporučím vás všetkým priateľom.",
-        "Ukladám a posielam váš kontakt ďalej, skvelý večer v STK.",
-        "V Pinete to bolo výborné, ďakujeme za všetku pomoc pre našu partiu.",
-        "Ďakujeme za starostlivosť, celý večer prebehol úplne hladko.",
-        "Veľká vďaka aj s fotkou priamo zo sály.",
-        "Všetko klaplo a víkend v Miláne bol bezchybný, ďakujeme.",
-        "Večera v Just Me bola skvelá a potom sme zostali na drinky v klube."
+        "Ďakujem za všetko, veľmi si to vážim. Poviem všetkým kamarátom, aby sa ozvali tebe, aj známym, ktorých mám priamo tu. Odporúčam.",
+        "Paráda, veľká vďaka. Určite vždy... ukladám si kontakt a posielam ho všetkým. Ahoj, áno, všetko bolo v poriadku, pekný večer.",
+        "Bolo to úžasné, veľmi pekne ďakujeme za všetku pomoc, všetci sme sa skvele zabavili. Ako vám môžeme pomôcť osloviť viac ľudí, môžeme nechať recenziu?",
+        "Ďakujem za vaše služby. Všetko je v poriadku. Ďakujem.",
+        "Veľmi pekne ďakujem.",
+        "Ahoj, všetko prebehlo super a víkend bol perfektný, vďaka.",
+        "Večera bola výborná, vďaka. Dali sme si potom pár drinkov v klube a odišli okolo polnoci."
       ]
     },
     "singlePass": {
@@ -2678,6 +3972,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Časy sa riadia oficiálnym programom {venue}. Napíšte Concierge na WhatsApp pre potvrdenie VIP stola.",
       "q2Tpl": "Aký dress code sa vyžaduje v {venue}?",
       "a2Tpl": "Pri vstupe do {venue} sa očakáva upravené a elegantné večerné oblečenie podľa štandardu milánskych klubov."
+    },
+    "s17": {
+      "pricesLabel": "Ceny a Balíčky",
+      "hoursLabel": "Časy",
+      "targetLabel": "Profil Hostí",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Hudba a Formát",
+      "addressLabel": "Podnik a Adresa",
+      "tocTitle": "Rýchly Sprievodca Večerom",
+      "menusEyebrow": "OFICIÁLNE MENU A VÍNNA KARTA",
+      "programEyebrow": "FORMÁT, HARMONOGRAM A ATMOSFÉRA",
+      "programHeading": "Program, Atmosféra a Formát Večera",
+      "scheduleHeadingTpl": "Časový Harmonogram · {venue}",
+      "pricingEyebrow": "01 · OFICIÁLNY CENNÍK A BALÍČKY",
+      "pricingHeadingTpl": "Ceny, Balíčky a VIP Stoly · {venue}",
+      "conciergeEyebrow": "OFICIÁLNY CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Rezervujte s Osobným WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Overte VIP stoly, ponuku fliaš, guestlist alebo diétne požiadavky pre {venue} cez WhatsApp alebo e-mail.",
+      "officialTicketsCta": "Oficiálne Vstupenky a Guestlist",
+      "conditionsEyebrow": "PRAVIDLÁ A PODMIENKY VSTUPU",
+      "conditionsHeading": "Oficiálne Podmienky a Pravidlá pri Vstupe",
+      "mapHeadingTpl": "Mapa, Adresa a Doprava · {venue}",
+      "relatedHeading": "Ďalšie Odporúčané Podujatia a Klubové Noci",
+      "nyeSchedule": [
+        "Privítanie hostí, prioritná akreditácia a začiatok Galavečere alebo Royal Buffetu",
+        "Živá hudba, atmosféra dinner show a obsluha pri stoloch až do polnoci",
+        "Oficiálne silvestrovské odpočítavanie 2027 a polnočný prípitok v sále",
+        "Klubová párty, DJ set na parkete a fľašový servis pri stoloch VIP Privé"
+      ],
+      "regularSchedule": [
+        "Otvorenie dverí pre royal aperitivo, večeru a usadenie rezervovaných stolov",
+        "Štart klubovej noci, vstup cez menný zoznam a usadenie pri VIP Privé stoloch",
+        "Rezidentní a hosťujúci DJ-i na hlavnom parkete až do neskorej noci"
+      ],
+      "nyeConditions": [
+        "100 % uvedených cien zodpovedá oficiálnemu cenníku podniku; pri online platbe kartou sa pripočítava transparentný poplatok Concierge.",
+        "Pri vstupe sa vyžaduje fyzický originál dokladu totožnosti s fotkou a elegantné večerné oblečenie.",
+        "Ihneď po online objednávke vás kontaktuje osobný Concierge e-mailom a cez WhatsApp (+39 351 912 7047).",
+        "Usadenie priateľov zo samostatných objednávok k spoločnému stolu, výber fliaš a alergie riešime priamo."
+      ],
+      "regularConditions": [
+        "Pri vchode sa kontroluje platný fyzický doklad s fotkou podľa vekového limitu podniku.",
+        "Selekcia podľa milánskych klubových štandardov: upravený smart-chic odev a vyvážené skupiny.",
+        "VIP stoly zahŕňajú prednostný vstup bez čakania, rezervovaný box na celú noc a kredit na fľaše.",
+        "Osobná podpora Concierge Nightlife Milan 7/7 na WhatsApp +39 351 912 7047 pre stoly a oslavy."
+      ],
+      "nyeFaq4QTpl": "Môžu priatelia so samostatnými objednávkami sedieť spolu alebo nahlásiť alergie v {venue}?",
+      "nyeFaq4ATpl": "Áno. Hneď po rezervácii pre {venue} vám napíše Concierge cez e-mail a WhatsApp (+39 351 912 7047), spojí miesta pri stole a odovzdá požiadavky kuchyni.",
+      "regFaq3QTpl": "Ako rezervovať stôl VIP Privé s fľašovým servisom v {venue}?",
+      "regFaq3ATpl": "Napíšte nášmu Concierge na WhatsApp (+39 351 912 7047) pre overenie voľných VIP zón, minimálnej konzumácie a rýchleho vstupu v {venue}.",
+      "regFaq4QTpl": "Vyžaduje sa pre vstup do {venue} fyzický doklad a rezervácia vopred?",
+      "regFaq4ATpl": "Áno, vždy si prineste fyzický originál dokladu s fotkou a vopred si rezervujte lístok, zoznam alebo VIP stôl do {venue}."
     }
   },
   "sl": {
@@ -2696,7 +4042,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Mnenja gostov",
       "eyebrow": "PREVERJENI WHATSAPP POGOVORI · RESNIČNI GOSTJE",
       "heading": "Kaj pišejo gostje po spremstvu našega Conciergea",
-      "subtitleTpl": "Resnična WhatsApp sporočila po večerjah, VIP mizah in klubskih večerih v Milanu ter v {venue}.",
+      "subtitleTpl": "Resnična WhatsApp sporočila gostov po večerjah, VIP mizah in večerih, organiziranih z našo ekipo Concierge.",
       "privacyNote": "Imena so skrajšana na začetnice, obrazi pa zamegljeni zaradi varovanja zasebnosti.",
       "tapToZoom": "Dotaknite se pogovora za celozaslonski prikaz",
       "origins": [
@@ -2709,22 +4055,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Mednarodni gost"
       ],
       "contexts": [
-        "Večerja in VIP miza · Philipp’s Milano · 19. dec. 2026",
-        "Miza v zadnjem hipu · STK Milan · 17. dec. 2026",
-        "VIP miza za 7 · Pineta Milano · 21. nov. 2026",
-        "Večerja in klub · Philipp’s Milano · 12. dec. 2026",
-        "Večerja in Saint Club · Philipp’s Milano · 3. dec. 2026",
-        "VIP miza za 6 · Vikend v Milanu · 14. nov. 2026",
-        "Večerja in klub · Just Me Milano · 5. sep. 2026"
+        "19. dec. 2026",
+        "17. dec. 2026",
+        "22. nov. 2026",
+        "13. dec. 2026",
+        "3. dec. 2026",
+        "16. nov. 2026",
+        "6. sep. 2026"
       ],
       "quotes": [
-        "Hvala za vse, zelo cenim pomoč in priporočil vas bom vsem prijateljem.",
-        "Shranjujem in delim vaš kontakt z vsemi, odličen večer v STK.",
-        "V Pineti je bilo čudovito, hvala za vso pomoč celotni naši družbi.",
-        "Hvala za storitev, vse je potekalo brezhibno ves večer.",
-        "Najlepša hvala skupaj s fotografijo naravnost iz dvorane.",
-        "Vse je bilo odlično in vikend v Milanu je uspel brezhibno, hvala.",
-        "Večerja v Just Me je bila izvrstna, nato smo ostali še na pijači v klubu."
+        "Hvala za vse, res cenim. Vsem prijateljem bom rekel, naj se obrnejo nate, tudi tistim, ki jih poznam tukaj. Priporočam.",
+        "Odlično, najlepša hvala. Brez dvoma... shranjujem stik in ga delim z vsemi. Živjo, ja, vse je bilo v redu, lep večer.",
+        "Bilo je čudovito, najlepša hvala za vso pomoč, vsi smo se imeli odlično. Kako vam lahko pomagamo, lahko pustimo oceno?",
+        "Hvala za vašo storitev. Vse je v redu. Hvala.",
+        "Najlepša hvala.",
+        "Živjo, vse je bilo super in vikend je bil popoln, hvala.",
+        "Večerja je bila odlična, hvala. Nato smo v klubu popili nekaj pijač in odšli okoli polnoči."
       ]
     },
     "singlePass": {
@@ -2775,6 +4121,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Ure sledijo uradnemu programu {venue}. Pišite Conciergeu na WhatsApp za potrditev VIP mize.",
       "q2Tpl": "Kakšen dress code velja v {venue}?",
       "a2Tpl": "Ob vhodu v {venue} se pričakuje urejena in elegantna večerna obleka v skladu s standardi milanskih klubov."
+    },
+    "s17": {
+      "pricesLabel": "Cene in Paketi",
+      "hoursLabel": "Urnik",
+      "targetLabel": "Profil Gostov",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Glasba in Format",
+      "addressLabel": "Prizorišče in Naslov",
+      "tocTitle": "Hitri Vodnik po Večeru",
+      "menusEyebrow": "URADNI MENI IN VINSKA SPREMLJAVA",
+      "programEyebrow": "FORMAT, ČASOVNICA IN VZDUŠJE",
+      "programHeading": "Program, Vzdušje in Format Večera",
+      "scheduleHeadingTpl": "Časovnica Večera · {venue}",
+      "pricingEyebrow": "01 · URADNI CENIK IN PAKETI",
+      "pricingHeadingTpl": "Cene, Paketi in VIP Mize · {venue}",
+      "conciergeEyebrow": "URADNI NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervirajte z Osebnim WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Potrdite VIP mize, izbor steklenic, seznam gostov ali prehranske zahteve za {venue} prek WhatsAppa ali e-pošte.",
+      "officialTicketsCta": "Uradne Vstopnice in Seznam Gostov",
+      "conditionsEyebrow": "PRAVILA IN POGOJI VSTOPA",
+      "conditionsHeading": "Uradni Pogoji in Pravila na Vhodu",
+      "mapHeadingTpl": "Zemljevid, Naslov in Prihod · {venue}",
+      "relatedHeading": "Drugi Priporočeni Dogodki in Klubski Večeri",
+      "nyeSchedule": [
+        "Sprejem gostov, prednostna akreditacija in začetek Gala Večerje ali Royal Buffeta",
+        "Glasba v živo, dinner show vzdušje in strežba pri mizah do polnoči",
+        "Uradno odštevanje v Novo leto 2027 in polnočna zdravica v dvorani",
+        "Klubska zabava, DJ set na plesišču in strežba steklenic pri mizah VIP Privé"
+      ],
+      "regularSchedule": [
+        "Odprtje vrat za royal aperitivo, večerjo in sprejem rezerviranih miz",
+        "Začetek klubskega večera, vstop po seznamu in namestitev pri mizah VIP Privé",
+        "Rezidenčni in gostujoči DJ set na glavnem plesišču pozno v noč"
+      ],
+      "nyeConditions": [
+        "100 % prikazanih cen ustreza uradnemu ceniku lokala; pri spletnem plačilu s kartico se doda pregleden strošek storitve Concierge.",
+        "Na vhodu sta obvezna fizični originalni osebni dokument s fotografijo in elegantna večerna obleka.",
+        "Takoj po spletnem naročilu vas osebni Concierge kontaktira po e-pošti in WhatsAppu (+39 351 912 7047).",
+        "Združitev prijateljev z ločenimi naročili za isto mizo, predizbor steklenic in alergijski meniji se uredijo neposredno."
+      ],
+      "regularConditions": [
+        "Na vhodu se preverja veljaven fizični osebni dokument s fotografijo skladno s starostno mejo.",
+        "Izbira na vratih po milanskih klubskih standardih: urejen smart-chic videz in uravnotežene skupine.",
+        "VIP mize vključujejo prednostni vstop brez vrste, rezervirano mizo vso noč in dobroimetje za steklenice.",
+        "Osebna podpora Concierge Nightlife Milan 7/7 na WhatsApp +39 351 912 7047 za mize in praznovanja."
+      ],
+      "nyeFaq4QTpl": "Ali lahko prijatelji z ločenimi naročili sedijo skupaj ali sporočijo alergije v {venue}?",
+      "nyeFaq4ATpl": "Da. Takoj po rezervaciji za {venue} vam Concierge piše po e-pošti in WhatsAppu (+39 351 912 7047), združi sedeže in sporoči prehranske omejitve kuhinji.",
+      "regFaq3QTpl": "Kako rezerviram mizo VIP Privé s steklenicami v {venue}?",
+      "regFaq3ATpl": "Pišite našemu Concierge timu na WhatsApp (+39 351 912 7047) za preverjanje prostih VIP con, minimalne porabe in hitrega vstopa v {venue}.",
+      "regFaq4QTpl": "Ali sta za {venue} obvezna fizični dokument in predhodna rezervacija?",
+      "regFaq4ATpl": "Da, vedno prinesite fizični originalni dokument s fotografijo in vnaprej rezervirajte vstopnico, seznam ali VIP mizo za {venue}."
     }
   },
   "sv": {
@@ -2793,7 +4191,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Kundomdömen",
       "eyebrow": "VERIFIERADE WHATSAPP-KONVERSATIONER · RIKTIGA GÄSTER",
       "heading": "Vad gäster skriver efter hjälp av vår Concierge",
-      "subtitleTpl": "Äkta WhatsApp-meddelanden efter middagar, VIP-bord och klubbkvällar i Milano och på {venue}.",
+      "subtitleTpl": "Äkta WhatsApp-meddelanden från gäster efter middagar, VIP-bord och utekvällar ordnade med vår Concierge.",
       "privacyNote": "Namn är förkortade till initialer och ansikten suddade för gästernas integritet.",
       "tapToZoom": "Tryck på chatten för helskärm",
       "origins": [
@@ -2806,22 +4204,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Internationell gäst"
       ],
       "contexts": [
-        "Middag & VIP-bord · Philipp’s Milano · 19 dec 2026",
-        "Sista minuten-bord · STK Milan · 17 dec 2026",
-        "VIP-bord för 7 · Pineta Milano · 21 nov 2026",
-        "Middag & klubb · Philipp’s Milano · 12 dec 2026",
-        "Middag & Saint Club · Philipp’s Milano · 3 dec 2026",
-        "VIP-bord för 6 · Weekend i Milano · 14 nov 2026",
-        "Middag & klubb · Just Me Milano · 5 sep 2026"
+        "19 dec. 2026",
+        "17 dec. 2026",
+        "22 nov. 2026",
+        "13 dec. 2026",
+        "3 dec. 2026",
+        "16 nov. 2026",
+        "6 sep. 2026"
       ],
       "quotes": [
-        "Tack för allt, uppskattar hjälpen enormt och rekommenderar er till alla vänner.",
-        "Sparar och delar er kontakt med alla, grym kväll på STK.",
-        "Det var fantastiskt på Pineta, stort tack för all hjälp till hela vårt sällskap.",
-        "Tack för servicen, allt flöt på smidigt hela kvällen.",
-        "Stort tack med bild direkt från klubbgolvet.",
-        "Allt gick toppen och helgen i Milano blev klockren, tack.",
-        "Middagen på Just Me var utmärkt och vi stannade kvar på drinkar i klubben."
+        "Tack för allt min vän, jag uppskattar det verkligen. Jag ska säga till alla mina vänner att höra av sig till dig, även de jag känner som bor här. Rekommenderas.",
+        "Grymt, tusen tack. Utan tvekan... jag sparar kontakten och delar den med alla. Hej, ja allt gick bra, trevlig kväll.",
+        "Det var fantastiskt, stort tack för all er hjälp, vi hade alla en underbar kväll. Hur kan vi hjälpa er att nå fler, kan vi lämna ett omdöme?",
+        "Tack för er service. Allt är i sin ordning. Tack så mycket.",
+        "Tusen tack.",
+        "Hej, allt gick bra och helgen var helt perfekt, tack.",
+        "Middagen var toppen, tack. Vi tog några drinkar på klubben efteråt och gick runt midnatt."
       ]
     },
     "singlePass": {
@@ -2872,6 +4270,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Tiderna följer det officiella schemat för {venue}. Skriv till vår Concierge på WhatsApp för att bekräfta VIP-bord.",
       "q2Tpl": "Vilken klädkod gäller på {venue}?",
       "a2Tpl": "Vid entrén till {venue} förväntas vårdad och elegant kvällsklädsel enligt Milanos klubbstandard."
+    },
+    "s17": {
+      "pricesLabel": "Priser & Paket",
+      "hoursLabel": "Tider",
+      "targetLabel": "Gästprofil",
+      "dressCodeLabel": "Klädkod",
+      "musicFormatLabel": "Musik & Format",
+      "addressLabel": "Plats & Adress",
+      "tocTitle": "Snabbguide till Kvällen",
+      "menusEyebrow": "OFFICIELL MENY & VINPAKET",
+      "programEyebrow": "FORMAT, TIDSPLAN & STÄMNING",
+      "programHeading": "Kvällens Program, Atmosfär och Format",
+      "scheduleHeadingTpl": "Kvällens Tidsplan · {venue}",
+      "pricingEyebrow": "01 · OFFICIELLA PRISER & PAKET",
+      "pricingHeadingTpl": "Priser, Paket och VIP-Bord · {venue}",
+      "conciergeEyebrow": "OFFICIELL NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Boka med Personlig WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Bekräfta VIP-bord, flasklista, gästlista eller kostönskemål för {venue} via WhatsApp eller e-post.",
+      "officialTicketsCta": "Officiella Biljetter & Gästlista",
+      "conditionsEyebrow": "OFFICIELLA INTRÄDESREGLER",
+      "conditionsHeading": "Officiella Villkor & Dörrpolicy",
+      "mapHeadingTpl": "Karta, Adress och Vägbeskrivning · {venue}",
+      "relatedHeading": "Andra Rekommenderade Event & Klubbkvällar",
+      "nyeSchedule": [
+        "Välkomstmottagning, prioriterad incheckning och start för Galamiddag eller Royal Buffet",
+        "Livemusik, dinner show-stämning och bordsservering fram till midnatt",
+        "Officiell nyårsnedräkning 2027 och midnattsskål i stora salen",
+        "Klubbfest, DJ-set på dansgolvet och flaskservice vid VIP Privé-bord"
+      ],
+      "regularSchedule": [
+        "Dörrarna öppnar för royal aperitivo, middag och bokade middagsbord",
+        "Klubbkvällen startar med gästlisteinsläpp och placering vid VIP Privé-bord",
+        "Resident- och gäst-DJ-set på huvudgolvet till sent på natten"
+      ],
+      "nyeConditions": [
+        "100 % av priserna i tabellen motsvarar lokalens officiella prislista; vid kortbetalning online tillkommer den transparenta Concierge-avgiften.",
+        "Fysisk originallegitimation med foto och välklädd nyårsklädsel krävs vid entrén.",
+        "Direkt efter onlinebokning kontaktar en personlig Concierge dig via e-post och WhatsApp (+39 351 912 7047).",
+        "Bordsplacering tillsammans med vänner på separata ordrar, flaskval och allergimenyer samordnas direkt."
+      ],
+      "regularConditions": [
+        "Giltig fysisk fotolegitimation kontrolleras i dörren enligt klubbens åldersgräns.",
+        "Dörrpolicy enligt milanesisk klubbstandard: vårdad smart-chic klädsel och balanserade sällskap.",
+        "VIP-bord inkluderar företräde i kön, reserverad plats hela natten och flaskkredit vid bordet.",
+        "Personlig Nightlife Milan Concierge nås 7/7 på WhatsApp +39 351 912 7047 för VIP-bord och firanden."
+      ],
+      "nyeFaq4QTpl": "Kan vänner med separata bokningar sitta vid samma bord eller anmäla allergier på {venue}?",
+      "nyeFaq4ATpl": "Ja. Direkt efter din bokning till {venue} skriver vår Concierge via e-post och WhatsApp (+39 351 912 7047) för att samla sällskapet och meddela köket eventuella allergier.",
+      "regFaq3QTpl": "Hur bokar jag ett VIP Privé-bord med flaskservice på {venue}?",
+      "regFaq3ATpl": "Skriv till vår Concierge på WhatsApp (+39 351 912 7047) för att se lediga VIP-zoner, minimikonsumtion och snabbentré till {venue}.",
+      "regFaq4QTpl": "Krävs fysisk legitimation och förhandsbokning till {venue}?",
+      "regFaq4ATpl": "Ja, ta alltid med fysisk originallegitimation med foto och boka biljett, gästlista eller VIP-bord i förväg till {venue}."
     }
   },
   "no": {
@@ -2890,7 +4340,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Kundeomtaler",
       "eyebrow": "VERIFISERTE WHATSAPP-SAMTALER · EKTE GJESTER",
       "heading": "Hva gjester skriver etter oppfølging fra vår Concierge",
-      "subtitleTpl": "Ekte WhatsApp-meldinger sendt etter middager, VIP-bord og klubbkvelder i Milano og på {venue}.",
+      "subtitleTpl": "Ekte WhatsApp-meldinger sendt av gjester etter middager, VIP-bord og kvelder arrangert med vår Concierge.",
       "privacyNote": "Navn er forkortet til initialer og ansikter sladdet av hensyn til personvernet.",
       "tapToZoom": "Trykk på samtalen for fullskjerm",
       "origins": [
@@ -2903,22 +4353,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Internasjonal gjest"
       ],
       "contexts": [
-        "Middag & VIP-bord · Philipp’s Milano · 19. des. 2026",
-        "Siste-liten-bord · STK Milan · 17. des. 2026",
-        "VIP-bord for 7 · Pineta Milano · 21. nov. 2026",
-        "Middag & klubb · Philipp’s Milano · 12. des. 2026",
-        "Middag & Saint Club · Philipp’s Milano · 3. des. 2026",
-        "VIP-bord for 6 · Helg i Milano · 14. nov. 2026",
-        "Middag & klubb · Just Me Milano · 5. sep. 2026"
+        "19. des. 2026",
+        "17. des. 2026",
+        "22. nov. 2026",
+        "13. des. 2026",
+        "3. des. 2026",
+        "16. nov. 2026",
+        "6. sep. 2026"
       ],
       "quotes": [
-        "Takk for alt, setter stor pris på hjelpen og anbefaler dere til alle venner.",
-        "Lagrer og deler kontakten deres med alle, strålende kveld på STK.",
-        "Det var helt topp på Pineta, tusen takk for all hjelp til hele gruppen vår.",
-        "Takk for god service, alt gikk knirkefritt hele kvelden.",
-        "Tusen takk med bilde direkte fra salen.",
-        "Alt gikk supert og helgen i Milano var helt strålende, takk.",
-        "Middagen på Just Me var utmerket, og vi ble igjen for drinker i klubben."
+        "Takk for alt kompis, jeg setter stor pris på det. Skal si til alle vennene mine at de må ta kontakt med deg, også folk jeg kjenner her nede. Anbefales.",
+        "Fantastisk, tusen hjertelig takk. Uten tvil... jeg lagrer og deler kontakten din med alle. Hei, ja alt gikk fint, hyggelig kveld.",
+        "Det var helt supert, tusen takk for all hjelpen, vi storkoste oss alle sammen. Hvordan kan vi hjelpe dere videre, kan vi legge igjen en anmeldelse?",
+        "Takk for servicen deres. Alt er i orden. Tusen takk.",
+        "Tusen hjertelig takk.",
+        "Hei, alt gikk fint og helgen var helt perfekt, takk.",
+        "Middagen var kjempebra, takk. Vi tok noen drinker i klubben etterpå og dro rundt midnatt."
       ]
     },
     "singlePass": {
@@ -2969,6 +4419,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Tidene følger det offisielle programmet for {venue}. Send melding til vår Concierge på WhatsApp for VIP-bord.",
       "q2Tpl": "Hvilken kleskode gjelder på {venue}?",
       "a2Tpl": "Ved inngangen til {venue} kreves velstelt og elegant kveldsantrekk i tråd med Milanos klubbstandard."
+    },
+    "s17": {
+      "pricesLabel": "Priser og Pakker",
+      "hoursLabel": "Tider",
+      "targetLabel": "Gjestegruppe",
+      "dressCodeLabel": "Kleskode",
+      "musicFormatLabel": "Musikk og Format",
+      "addressLabel": "Sted og Adresse",
+      "tocTitle": "Hurtigguide til Kvelden",
+      "menusEyebrow": "OFFISIELL MENY OG VINPAKKE",
+      "programEyebrow": "FORMAT, TIDSSKJEMA OG STEMNING",
+      "programHeading": "Kveldens Program, Atmosfære og Format",
+      "scheduleHeadingTpl": "Kveldens Tidslinje · {venue}",
+      "pricingEyebrow": "01 · OFFISIELLE PRISER OG PAKKER",
+      "pricingHeadingTpl": "Priser, Pakker og VIP-Bord · {venue}",
+      "conciergeEyebrow": "OFFISIELL NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Bestill med Personlig WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Bekreft VIP-bord, flaskekart, gjesteliste eller allergier for {venue} via WhatsApp eller e-post.",
+      "officialTicketsCta": "Offisielle Billetter og Gjesteliste",
+      "conditionsEyebrow": "OFFISIELLE INNGANGSREGLER",
+      "conditionsHeading": "Offisielle Vilkår og Dørpolitikk",
+      "mapHeadingTpl": "Kart, Adresse og Veibeskrivelse · {venue}",
+      "relatedHeading": "Andre Anbefalte Arrangementer og Klubbkvelder",
+      "nyeSchedule": [
+        "Velkomst, prioritert innsjekk og start på Gallamiddag eller Royal Buffet",
+        "Levende musikk, dinner show-stemning og bordservering frem mot midnatt",
+        "Offisiell nyttårsnedtelling 2027 og midnattsskål i hovedsalen",
+        "Klubbfest, DJ-set på dansegulvet og flaskeservice ved VIP Privé-bord"
+      ],
+      "regularSchedule": [
+        "Dørene åpner for royal aperitivo, middag og mottak av reserverte bord",
+        "Klubbkvelden starter med gjestelisteinnslipp og plassering ved VIP Privé-bord",
+        "Resident- og gjeste-DJ-set på hoveddansegulvet til sent på natt"
+      ],
+      "nyeConditions": [
+        "100 % av prisene i tabellen tilsvarer stedets offisielle prisliste; ved kortbetaling på nett legges det transparente Concierge-gebyret til.",
+        "Fysisk original legitimasjon med bilde og pent nyttårsantrekk kreves ved inngangen.",
+        "Rett etter nettbestilling tar en personlig Concierge kontakt på e-post og WhatsApp (+39 351 912 7047).",
+        "Samling av venner med separate bestillinger ved samme bord, valg av flasker og allergimenyer ordnes direkte."
+      ],
+      "regularConditions": [
+        "Gyldig fysisk legitimasjon med bilde kontrolleres i døren etter klubbens aldersgrense.",
+        "Dørpolitikk etter milanesisk klubbstandard: velstelt smart-chic antrekk og balanserte grupper.",
+        "VIP-bord inkluderer prioritert inngang uten kø, reservert bord hele natten og flaskekreditt.",
+        "Personlig Nightlife Milan Concierge er tilgjengelig 7/7 på WhatsApp +39 351 912 7047 for bord og feiringer."
+      ],
+      "nyeFaq4QTpl": "Kan venner med separate bestillinger sitte sammen eller melde fra om allergier på {venue}?",
+      "nyeFaq4ATpl": "Ja. Rett etter bestilling til {venue} kontakter vår Concierge deg på e-post og WhatsApp (+39 351 912 7047) for å samle gruppen ved samme bord og varsle kjøkkenet.",
+      "regFaq3QTpl": "Hvordan reserverer jeg et VIP Privé-bord med flaskeservice på {venue}?",
+      "regFaq3ATpl": "Send melding til vår Concierge på WhatsApp (+39 351 912 7047) for ledige VIP-soner, minimumsbeløp på flasker og hurtiginngang til {venue}.",
+      "regFaq4QTpl": "Kreves fysisk legitimasjon og forhåndsreservasjon til {venue}?",
+      "regFaq4ATpl": "Ja, ta alltid med fysisk originalt ID med bilde og bestill billett, gjesteliste eller VIP-bord på forhånd til {venue}."
     }
   },
   "is": {
@@ -2987,7 +4489,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Umsagnir gesta",
       "eyebrow": "STAÐFEST WHATSAPP SAMTÖL · RAUNVERULEGIR GESTIR",
       "heading": "Hvað gestir skrifa eftir þjónustu Concierge teymisins",
-      "subtitleTpl": "Raunveruleg WhatsApp skilaboð eftir kvöldverði, VIP-borð og klúbbakvöld í Mílanó og á {venue}.",
+      "subtitleTpl": "Raunveruleg WhatsApp-skilaboð frá gestum eftir kvöldverði, VIP-borð og kvöld skipulögð með Concierge-teymi okkar.",
       "privacyNote": "Nöfn eru stytt í upphafsstafi og andlit móðuð til að vernda friðhelgi gesta.",
       "tapToZoom": "Ýttu á spjallið til að lesa á öllum skjánum",
       "origins": [
@@ -3000,22 +4502,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Alþjóðlegur gestur"
       ],
       "contexts": [
-        "Kvöldverður og VIP-borð · Philipp’s Milano · 19. des. 2026",
-        "Borð á síðustu stundu · STK Milan · 17. des. 2026",
-        "VIP-borð fyrir 7 · Pineta Milano · 21. nóv. 2026",
-        "Kvöldverður og klúbbur · Philipp’s Milano · 12. des. 2026",
-        "Kvöldverður og Saint Club · Philipp’s Milano · 3. des. 2026",
-        "VIP-borð fyrir 6 · Helgi í Mílanó · 14. nóv. 2026",
-        "Kvöldverður og klúbbur · Just Me Milano · 5. sep. 2026"
+        "19. des. 2026",
+        "17. des. 2026",
+        "22. nóv. 2026",
+        "13. des. 2026",
+        "3. des. 2026",
+        "16. nóv. 2026",
+        "6. sep. 2026"
       ],
       "quotes": [
-        "Takk fyrir allt, kann virkilega að meta þetta og mæli með ykkur við alla vini mína.",
-        "Vista og deili tengiliðnum ykkar með öllum, frábært kvöld á STK.",
-        "Þetta var æðislegt á Pineta, kærar þakkir fyrir alla aðstoðina við hópinn okkar.",
-        "Takk fyrir þjónustuna, allt gekk snurðulaust allt kvöldið.",
-        "Kærar þakkir ásamt mynd beint úr salnum.",
-        "Allt gekk vel og helgin í Mílanó heppnaðist fullkomlega, takk.",
-        "Kvöldverðurinn á Just Me var frábær og við urðum eftir í drykki á klúbbnum."
+        "Takk fyrir allt vinur, ég kann virkilega að meta þetta. Ég mun láta alla vini mína vita að leita til þín, líka þá sem ég þekki hér á staðnum. Mæli með.",
+        "Frábært, þúsund þakkir. Án efa... ég vista tengiliðinn og deili honum með öllum. Hæ, já allt gekk vel, ljúft kvöld.",
+        "Þetta var æðislegt, kærar þakkir fyrir alla aðstoðina, við skemmtum okkur öll konunglega. Getum við skilið eftir umsögn til að hjálpa ykkur?",
+        "Takk fyrir þjónustuna. Allt er í góðu lagi. Kærar þakkir.",
+        "Kærar þakkir.",
+        "Hæ, allt gekk vel og helgin var fullkomin, takk fyrir.",
+        "Kvöldverðurinn var frábær, takk. Við fengum okkur nokkra drykki á klúbbnum á eftir og fórum um miðnætti."
       ]
     },
     "singlePass": {
@@ -3066,6 +4568,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Tímar fylgja opinberri dagskrá {venue}. Skrifaðu Concierge á WhatsApp til að staðfesta VIP-borð.",
       "q2Tpl": "Hvaða klæðaburður er krafist á {venue}?",
       "a2Tpl": "Við inngang {venue} er gerð krafa um snyrtilegan og glæsilegan kvöldklæðnað samkvæmt hefðum klúbba í Mílanó."
+    },
+    "s17": {
+      "pricesLabel": "Verð og Pakkar",
+      "hoursLabel": "Tímar",
+      "targetLabel": "Gestahópur",
+      "dressCodeLabel": "Klæðaburður",
+      "musicFormatLabel": "Tónlist og Snið",
+      "addressLabel": "Staður og Heimilisfang",
+      "tocTitle": "Flýtileiðarvísir Kvöldsins",
+      "menusEyebrow": "OPINBER MATSEÐILL OG VÍNPÖRUN",
+      "programEyebrow": "SNIÐ, DAGSKRÁ OG STEMNING",
+      "programHeading": "Dagskrá, Stemning og Snið Kvöldsins",
+      "scheduleHeadingTpl": "Tímalína Kvöldsins · {venue}",
+      "pricingEyebrow": "01 · OPINBER VERÐSKRÁ OG PAKKAR",
+      "pricingHeadingTpl": "Verð, Pakkar og VIP-Borð · {venue}",
+      "conciergeEyebrow": "OPINBER NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Bókaðu með Persónulegum WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Staðfestu VIP-borð, flöskulista, gestalista eða mataróskir fyrir {venue} á WhatsApp eða í tölvupósti.",
+      "officialTicketsCta": "Opinberir Miðar og Gestalisti",
+      "conditionsEyebrow": "OPINBERAR AÐGANGSREGLUR",
+      "conditionsHeading": "Opinberir Skilmálar og Reglur við Dyr",
+      "mapHeadingTpl": "Kort, Heimilisfang og Leiðir · {venue}",
+      "relatedHeading": "Aðrir Viðburðir og Klúbbakvöld sem Mælt er Með",
+      "nyeSchedule": [
+        "Móttaka gesta, forgangsinnritun og upphaf Hátíðarkvöldverðar eða Royal Buffet",
+        "Lifandi tónlist, dinner show stemning og borðþjónusta fram að miðnætti",
+        "Opinber áramótaniðurtalning 2027 og miðnætti-skál í aðalsal",
+        "Klúbbaveisla, DJ-sett á dansgólfinu og flöskuþjónusta við VIP Privé borð"
+      ],
+      "regularSchedule": [
+        "Húsið opnar fyrir royal aperitivo, kvöldverð og bókuð borð",
+        "Klúbbakvöld hefst með innritun af gestalista og fylgd að VIP Privé borðum",
+        "Plötusnúðar staðarins og gestir spila á aðalgólfinu fram á nótt"
+      ],
+      "nyeConditions": [
+        "100% af verði í töflu samsvarar opinberri verðskrá staðarins; við kortagreiðslu á netinu bætist við gagnsætt Concierge þjónustugjald.",
+        "Framvísa þarf upprunalegu persónuskilríki með mynd og klæðast glæsilegum áramótaklæðnaði.",
+        "Strax eftir pöntun á netinu hefur persónulegur Concierge samband í tölvupósti og á WhatsApp (+39 351 912 7047).",
+        "Samsetning vina úr sérbókunum við sama borð, forval á flöskum og ofnæmismatseðlar eru samræmd beint."
+      ],
+      "regularConditions": [
+        "Gilt upprunalegt skilríki með mynd er skoðað við inngang samkvæmt aldursmörkum.",
+        "Aðgangsval samkvæmt klúbbastöðlum Mílanó: snyrtilegur smart-chic klæðnaður og jafnvægi í hópum.",
+        "VIP-borð fela í sér forgangsaðgang framhjá röð, frátekið svæði alla nóttina og flöskuinneign.",
+        "Persónuleg Nightlife Milan Concierge aðstoð 7/7 á WhatsApp +39 351 912 7047 fyrir borð og fagnaði."
+      ],
+      "nyeFaq4QTpl": "Geta vinir með aðskildar bókanir setið saman eða tilkynnt ofnæmi á {venue}?",
+      "nyeFaq4ATpl": "Já. Strax eftir bókun fyrir {venue} skrifar Concierge í tölvupósti og á WhatsApp (+39 351 912 7047) til að sameina borðið og koma óskum til eldhússins.",
+      "regFaq3QTpl": "Hvernig bóka ég VIP Privé borð með flöskuþjónustu á {venue}?",
+      "regFaq3ATpl": "Sendu skilaboð á Concierge á WhatsApp (+39 351 912 7047) til að athuga laus VIP-svæði, lágmarkskostnað og forgangsinngang á {venue}.",
+      "regFaq4QTpl": "Þarf upprunalegt skilríki og fyrirframbókun fyrir {venue}?",
+      "regFaq4ATpl": "Já, hafðu alltaf meðferðis upprunalegt skilríki með mynd og bókaðu miða, gestalista eða VIP-borð fyrirfram á {venue}."
     }
   },
   "uk": {
@@ -3084,7 +4638,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Відгуки клієнтів",
       "eyebrow": "ПЕРЕВІРЕНІ ЧАТИ WHATSAPP · РЕАЛЬНІ ГОСТІ",
       "heading": "Що пишуть гості після супроводу нашого Concierge",
-      "subtitleTpl": "Реальні повідомлення у WhatsApp після вечерь, VIP-столів та клубних вечорів у Мілані та в {venue}.",
+      "subtitleTpl": "Реальні повідомлення гостей у WhatsApp після вечерь, VIP-столів та вечорів, організованих із нашим Concierge.",
       "privacyNote": "Імена скорочено до ініціалів, а обличчя розмито задля збереження приватності гостей.",
       "tapToZoom": "Торкніться чату для читання на весь екран",
       "origins": [
@@ -3097,22 +4651,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Міжнародний гість"
       ],
       "contexts": [
-        "Вечеря та VIP-стіл · Philipp’s Milano · 19 груд 2026",
-        "Стіл в останню хвилину · STK Milan · 17 груд 2026",
-        "VIP-стіл на 7 гостей · Pineta Milano · 21 лист 2026",
-        "Вечеря та клуб · Philipp’s Milano · 12 груд 2026",
-        "Вечеря та Saint Club · Philipp’s Milano · 3 груд 2026",
-        "VIP-стіл на 6 гостей · Вікенд у Мілані · 14 лист 2026",
-        "Вечеря та клуб · Just Me Milano · 5 вер 2026"
+        "19 груд. 2026",
+        "17 груд. 2026",
+        "22 лист. 2026",
+        "13 груд. 2026",
+        "3 груд. 2026",
+        "16 лист. 2026",
+        "6 вер. 2026"
       ],
       "quotes": [
-        "Дякую за все, дуже ціную допомогу та рекомендуватиму вас усім друзям.",
-        "Зберігаю й передаю ваш контакт усім знайомим, чудовий вечір у STK.",
-        "У Pineta було неймовірно, щиро дякуємо за підтримку всієї нашої компанії.",
-        "Дякуємо за сервіс, увесь вечір минув бездоганно.",
-        "Велике спасибі та фото просто із зали клубу.",
-        "Усе чудово, вікенд у Мілані пройшов бездоганно, дякуємо.",
-        "Вечеря в Just Me була чудовою, після неї залишилися на коктейлі в клубі."
+        "Дякую, друже, за все, дуже ціную. Скажу всім друзям звертатися до тебе, навіть знайомим, які живуть тут. Рекомендую.",
+        "Чудово, щиро дякую. Без сумнівів... зберігаю контакт і поділюся з усіма. Привіт, так, усе пройшло добре, гарний вечір.",
+        "Було неймовірно, велике дякую за всю вашу допомогу, ми всі чудово провели час. Як ми можемо допомогти вам, чи можна залишити відгук?",
+        "Дякую за ваш сервіс. Усе гаразд. Щиро дякую.",
+        "Щиро дякую.",
+        "Привіт, усе добре, вихідні минули бездоганно, дякую.",
+        "Вечеря була чудова, дякую. Після того ми випили кілька коктейлів у клубі й пішли близько опівночі."
       ]
     },
     "singlePass": {
@@ -3163,6 +4717,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Години відповідають офіційній програмі {venue}. Напишіть Concierge у WhatsApp для підтвердження VIP-столу.",
       "q2Tpl": "Який дрескод діє у {venue}?",
       "a2Tpl": "На вході до {venue} очікується охайний елегантний вечірній образ відповідно до стандартів клубів Мілана."
+    },
+    "s17": {
+      "pricesLabel": "Ціни та Пакети",
+      "hoursLabel": "Години",
+      "targetLabel": "Аудиторія",
+      "dressCodeLabel": "Дрес-код",
+      "musicFormatLabel": "Музика та Формат",
+      "addressLabel": "Заклад і Адреса",
+      "tocTitle": "Швидкий Гід Вечором",
+      "menusEyebrow": "ОФІЦІЙНЕ МЕНЮ ТА ВИННА КАРТА",
+      "programEyebrow": "ФОРМАТ, РОЗКЛАД І АТМОСФЕРА",
+      "programHeading": "Програма, Атмосфера та Формат Вечора",
+      "scheduleHeadingTpl": "Таймінг Вечора · {venue}",
+      "pricingEyebrow": "01 · ОФІЦІЙНІ ТАРИФИ ТА ПАКЕТИ",
+      "pricingHeadingTpl": "Ціни, Пакети та VIP-Столи · {venue}",
+      "conciergeEyebrow": "ОФІЦІЙНИЙ CONCIERGE NIGHTLIFE MILAN",
+      "conciergeHeading": "Бронюйте з Персональним WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Підтвердьте VIP-столи, карту напоїв, списки гостей або дієтичні побажання для {venue} у WhatsApp чи Email.",
+      "officialTicketsCta": "Офіційні Квитки та Списки",
+      "conditionsEyebrow": "ПРАВИЛА ТА УМОВИ ВХОДУ",
+      "conditionsHeading": "Офіційні Умови та Фейсконтроль",
+      "mapHeadingTpl": "Карта, Адреса та Маршрут · {venue}",
+      "relatedHeading": "Інші Рекомендовані Події та Вечірки",
+      "nyeSchedule": [
+        "Зустріч гостей, пріоритетна акредитація та початок Гала-Вечері або Royal Buffet",
+        "Жива музика, атмосфера dinner show та обслуговування столів до півночі",
+        "Офіційний новорічний відлік 2027 та опівнічний тост у головній залі",
+        "Клубна вечірка, DJ-сет на танцполі та подача пляшок за столами VIP Privé"
+      ],
+      "regularSchedule": [
+        "Відкриття дверей для royal aperitivo, вечері та прийому заброньованих столів",
+        "Початок клубної ночі, вхід за іменним списком і розміщення за столами VIP Privé",
+        "DJ-сети резидентів і гостей на головному танцполі до пізньої ночі"
+      ],
+      "nyeConditions": [
+        "100% зазначених цін відповідають офіційному прайсу закладу; під час онлайн-оплати карткою додається прозорий збір Concierge.",
+        "На вході обов’язковий фізичний оригінал документа з фото та елегантний вечірній дрес-код.",
+        "Одразу після онлайн-замовлення персональний Concierge зв’яжеться з вами через Email і WhatsApp (+39 351 912 7047).",
+        "Об’єднання друзів з окремих замовлень за одним столом, вибір напоїв та врахування алергій координуються напряму."
+      ],
+      "regularConditions": [
+        "На вході перевіряється дійсний фізичний документ із фото згідно з віковими правилами клубу.",
+        "Відбір на вході за міланськими стандартами: охайний smart-chic образ і збалансовані компанії.",
+        "VIP-столи включають пріоритетний вхід без черги, резерв зони на всю ніч і депозит на пляшки.",
+        "Персональна підтримка Concierge Nightlife Milan 7/7 у WhatsApp +39 351 912 7047 для столів і святкувань."
+      ],
+      "nyeFaq4QTpl": "Чи можуть друзі з окремими замовленнями сидіти разом або повідомити про алергії в {venue}?",
+      "nyeFaq4ATpl": "Так. Одразу після бронювання для {venue} наш Concierge напише вам на Email і WhatsApp (+39 351 912 7047), щоб об’єднати місця за одним столом і передати побажання кухні.",
+      "regFaq3QTpl": "Як забронювати стіл VIP Privé із пляшками у {venue}?",
+      "regFaq3ATpl": "Напишіть нашому Concierge у WhatsApp (+39 351 912 7047), щоб перевірити вільні VIP-зони, депозит та швидкий вхід до {venue}.",
+      "regFaq4QTpl": "Чи потрібні фізичний документ і попереднє бронювання для {venue}?",
+      "regFaq4ATpl": "Так, обов’язково майте фізичний оригінал документа з фото й заздалегідь бронюйте квиток, список або VIP-стіл у {venue}."
     }
   },
   "sq": {
@@ -3181,7 +4787,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Vlerësimet e Klientëve",
       "eyebrow": "BISEDA WHATSAPP TË VERIFIKUARA · KLIENTË REALË",
       "heading": "Çfarë shkruajnë mysafirët pas kujdesit të Concierge tonë",
-      "subtitleTpl": "Mesazhe reale në WhatsApp pas darkave, tavolinave VIP dhe netëve në Milano dhe te {venue}.",
+      "subtitleTpl": "Mesazhe reale në WhatsApp dërguar nga mysafirët pas darkave, tavolinave VIP dhe mbrëmjeve të organizuara me Concierge tonë.",
       "privacyNote": "Emrat janë shkurtuar në iniciale dhe fytyrat janë mjegulluar për të ruajtur privatësinë.",
       "tapToZoom": "Prekni bisedën për lexim në ekran të plotë",
       "origins": [
@@ -3194,22 +4800,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Mysafir Ndërkombëtar"
       ],
       "contexts": [
-        "Darkë & Tavolinë VIP · Philipp’s Milano · 19 dhj 2026",
-        "Tavolinë e momentit të fundit · STK Milan · 17 dhj 2026",
-        "Tavolinë VIP për 7 · Pineta Milano · 21 nën 2026",
-        "Darkë & Klub · Philipp’s Milano · 12 dhj 2026",
-        "Darkë & Saint Club · Philipp’s Milano · 3 dhj 2026",
-        "Tavolinë VIP për 6 · Fundjavë në Milano · 14 nën 2026",
-        "Darkë & Klub · Just Me Milano · 5 sht 2026"
+        "19 dhj 2026",
+        "17 dhj 2026",
+        "22 nën 2026",
+        "13 dhj 2026",
+        "3 dhj 2026",
+        "16 nën 2026",
+        "6 sht 2026"
       ],
       "quotes": [
-        "Faleminderit për gjithçka, e vlerësoj shumë dhe do t’ju rekomandoj te të gjithë miqtë.",
-        "Po e ruaj dhe po e ndaj kontaktin tuaj me të gjithë, mbrëmje e shkëlqyer te STK.",
-        "Ishte mrekulli te Pineta, shumë faleminderit për ndihmën ndaj gjithë grupit tonë.",
-        "Faleminderit për shërbimin, gjithçka shkoi pa asnjë pengesë gjithë natën.",
-        "Shumë faleminderit bashkë me një foto direkt nga salla.",
-        "Gjithçka shkoi shkëlqyeshëm dhe fundjava në Milano ishte perfekte, faleminderit.",
-        "Darka te Just Me ishte shumë e mirë dhe qëndruam për pije në klub."
+        "Faleminderit vëlla për gjithçka, e vlerësoj shumë. Do t’u them të gjithë miqve të mi të vijnë te ti, madje edhe djemve që njoh këtu. Ju rekomandoj.",
+        "Shkëlqyeshëm, shumë faleminderit. Pa diskutim... po e ruaj kontaktin dhe po ua dërgoj të gjithëve. Përshëndetje, po gjithçka në rregull, mbrëmje e bukur.",
+        "Ishte e mrekullueshme, shumë faleminderit për gjithë ndihmën tuaj, kaluam të gjithë shkëlqyeshëm. Si mund t’ju ndihmojmë, a mund të lëmë një vlerësim?",
+        "Faleminderit për shërbimin tuaj. Gjithçka është në rregull. Faleminderit.",
+        "Shumë faleminderit.",
+        "Përshëndetje, gjithçka shkoi mirë dhe fundjava ishte e përkryer, faleminderit.",
+        "Darka ishte shumë e mirë, faleminderit. Pimë disa pije në klub më pas dhe u larguam rreth mesnatës."
       ]
     },
     "singlePass": {
@@ -3260,6 +4866,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Oraret ndjekin programin zyrtar të {venue}. Shkruajini Concierge në WhatsApp për të konfirmuar tavolinat VIP.",
       "q2Tpl": "Çfarë dress code kërkohet te {venue}?",
       "a2Tpl": "Në hyrje të {venue} kërkohet veshje mbrëmjeje e kuruar dhe elegante sipas standardit të klubeve të Milanos."
+    },
+    "s17": {
+      "pricesLabel": "Çmimet dhe Paketat",
+      "hoursLabel": "Oraret",
+      "targetLabel": "Profili i Mysafirëve",
+      "dressCodeLabel": "Kodi i Veshjes",
+      "musicFormatLabel": "Muzika dhe Formati",
+      "addressLabel": "Lokali dhe Adresa",
+      "tocTitle": "Udhëzues i Shpejtë i Mbrëmjes",
+      "menusEyebrow": "MENUJA ZYRTARE DHE VERËRAT",
+      "programEyebrow": "FORMATI, ORARI DHE ATMOSFERA",
+      "programHeading": "Programi, Atmosfera dhe Formati i Mbrëmjes",
+      "scheduleHeadingTpl": "Rrjedha e Mbrëmjes · {venue}",
+      "pricingEyebrow": "01 · TARIFAT ZYRTARE DHE PAKETAT",
+      "pricingHeadingTpl": "Çmimet, Paketat dhe Tavolinat VIP · {venue}",
+      "conciergeEyebrow": "CONCIERGE ZYRTAR NIGHTLIFE MILAN",
+      "conciergeHeading": "Rezervoni me Concierge Personal në WhatsApp 24/7",
+      "conciergeSubtitleTpl": "Konfirmoni tavolinat VIP, listën e shisheve, listën e hyrjes ose kërkesat ushqimore për {venue} në WhatsApp ose Email.",
+      "officialTicketsCta": "Biletat Zyrtare dhe Lista",
+      "conditionsEyebrow": "RREGULLORJA DHE KUSHTET E HYRJES",
+      "conditionsHeading": "Kushtet Zyrtare dhe Politika në Hyrje",
+      "mapHeadingTpl": "Harta, Adresa dhe Orientimi · {venue}",
+      "relatedHeading": "Evente dhe Mbrëmje të Tjera të Sugjeruara",
+      "nyeSchedule": [
+        "Pritja e mysafirëve, akreditimi me përparësi dhe hapja e Darkës Gala ose Royal Buffet",
+        "Muzikë live, atmosferë dinner show dhe shërbim në tavolinë deri pranë mesnatës",
+        "Numërimi mbrapsht zyrtar i Vitit të Ri 2027 dhe dolli e mesnatës në sallë",
+        "Festa në klub, DJ set në pistë dhe shërbim shishesh në Tavolinat VIP Privé"
+      ],
+      "regularSchedule": [
+        "Hapja e dyerve për royal aperitivo, darkë dhe pritjen e tavolinave të rezervuara",
+        "Nisja e mbrëmjes në klub, hyrja me listë emërore dhe akomodimi në Tavolinat VIP Privé",
+        "DJ set rezidentë dhe të ftuar në pistën kryesore deri vonë natën"
+      ],
+      "nyeConditions": [
+        "100% e çmimeve në tabelë përputhen me listën zyrtare të lokalit; në pagesën online me kartë shtohet tarifa transparente e Concierge.",
+        "Në hyrje kërkohet dokument fizik origjinal identifikimi me foto dhe veshje elegante mbrëmjeje.",
+        "Menjëherë pas porosisë online, një Concierge personal ju kontakton me Email dhe WhatsApp (+39 351 912 7047).",
+        "Bashkimi në një tavolinë i miqve me porosi të ndara, përzgjedhja e shisheve dhe menutë për alergji koordinohen drejtpërdrejt."
+      ],
+      "regularConditions": [
+        "Në hyrje kontrollohet dokumenti fizik origjinal i vlefshëm sipas kriterit të moshës.",
+        "Përzgjedhje në derë sipas standardit të Milanos: veshje smart-chic e kuruar dhe grupe të balancuara.",
+        "Tavolinat VIP përfshijnë hyrje me përparësi pa radhë, hapësirë të rezervuar gjithë natën dhe kredi në shishe.",
+        "Mbështetje personale Concierge Nightlife Milan 7/7 në WhatsApp +39 351 912 7047 për tavolina dhe festa."
+      ],
+      "nyeFaq4QTpl": "A mund të ulen bashkë miqtë me rezervime të ndara ose të njoftojnë alergji në {venue}?",
+      "nyeFaq4ATpl": "Po. Menjëherë pas rezervimit për {venue}, Concierge ynë ju shkruan me Email dhe WhatsApp (+39 351 912 7047) për të bashkuar vendet dhe për t’ia përcjellë kërkesat kuzhinës.",
+      "regFaq3QTpl": "Si rezervohet një Tavolinë VIP Privé me shishe në {venue}?",
+      "regFaq3ATpl": "Shkruani Concierge zyrtar në WhatsApp (+39 351 912 7047) për zonat e lira VIP, konsumin minimal dhe hyrjen pa radhë në {venue}.",
+      "regFaq4QTpl": "A nevojitet dokument fizik origjinal dhe rezervim paraprak për {venue}?",
+      "regFaq4ATpl": "Po, mbani gjithmonë dokument fizik origjinal me foto dhe rezervoni paraprakisht biletën, listën ose tavolinën VIP për {venue}."
     }
   },
   "sr": {
@@ -3278,7 +4936,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Utisci gostiju",
       "eyebrow": "POTVRĐENI WHATSAPP RAZGOVORI · STVARNI GOSTI",
       "heading": "Šta pišu gosti nakon podrške našeg Concierge tima",
-      "subtitleTpl": "Stvarne WhatsApp poruke poslate nakon večera, VIP stolova i izlazaka u Milanu i u {venue}.",
+      "subtitleTpl": "Stvarne WhatsApp poruke gostiju nakon večera, VIP stolova i izlazaka organizovanih uz naš Concierge tim.",
       "privacyNote": "Imena su skraćena na inicijale, a lica zamućena radi zaštite privatnosti gostiju.",
       "tapToZoom": "Dodirnite razgovor za ceo ekran",
       "origins": [
@@ -3291,22 +4949,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Međunarodni gost"
       ],
       "contexts": [
-        "Večera i VIP sto · Philipp’s Milano · 19. dec 2026.",
-        "Sto u poslednjem trenutku · STK Milan · 17. dec 2026.",
-        "VIP sto za 7 · Pineta Milano · 21. nov 2026.",
-        "Večera i klub · Philipp’s Milano · 12. dec 2026.",
-        "Večera i Saint Club · Philipp’s Milano · 3. dec 2026.",
-        "VIP sto za 6 · Vikend u Milanu · 14. nov 2026.",
-        "Večera i klub · Just Me Milano · 5. sep 2026."
+        "19. dec 2026.",
+        "17. dec 2026.",
+        "22. nov 2026.",
+        "13. dec 2026.",
+        "3. dec 2026.",
+        "16. nov 2026.",
+        "6. sep 2026."
       ],
       "quotes": [
-        "Hvala na svemu, veoma cenim pomoć i preporučiću vas svim prijateljima.",
-        "Čuvam i delim vaš kontakt svima, sjajno veče u STK.",
-        "Bilo je odlično u Pineti, veliko hvala na pomoći celom našem društvu.",
-        "Hvala na usluzi, sve je proteklo besprekorno cele večeri.",
-        "Mnogo hvala uz fotografiju direktno iz sale.",
-        "Sve je bilo odlično i vikend u Milanu je prošao savršeno, hvala.",
-        "Večera u Just Me bila je sjajna, a posle smo ostali na piću u klubu."
+        "Hvala brate na svemu, zaista cenim. Reći ću svim prijateljima da ti se jave, čak i ljudima koje poznajem ovde. Preporučujem.",
+        "Svaka čast, hvala puno. Bez dileme... čuvam kontakt i prosleđujem ga svima. Ćao, da, sve je bilo na mestu, lepo veče.",
+        "Bilo je sjajno, mnogo hvala na svoj pomoći, svi smo se odlično proveli. Kako možemo da vam pomognemo, možemo li da ostavimo recenziju?",
+        "Hvala na vašoj usluzi. Sve je u redu. Hvala puno.",
+        "Mnogo hvala.",
+        "Pozdrav, sve je bilo super i vikend je bio savršen, hvala.",
+        "Večera je bila odlična, hvala. Popili smo nekoliko pića u klubu posle i otišli oko ponoći."
       ]
     },
     "singlePass": {
@@ -3357,6 +5015,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Termini prate zvanični program za {venue}. Pišite našem Concierge timu na WhatsApp za potvrdu VIP stola.",
       "q2Tpl": "Kakav dress code važi u {venue}?",
       "a2Tpl": "Na ulazu u {venue} očekuje se uredna i elegantna večernja garderoba u skladu sa standardom klubova u Milanu."
+    },
+    "s17": {
+      "pricesLabel": "Cene i Paketi",
+      "hoursLabel": "Satnica",
+      "targetLabel": "Profil Gostiju",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Muzika i Format",
+      "addressLabel": "Klub i Adresa",
+      "tocTitle": "Brzi Vodič Kroz Veče",
+      "menusEyebrow": "ZVANIČNI MENI I VINSKA KARTA",
+      "programEyebrow": "FORMAT, RASPORED I ATMOSFERA",
+      "programHeading": "Program, Atmosfera i Format Večeri",
+      "scheduleHeadingTpl": "Satnica Večeri · {venue}",
+      "pricingEyebrow": "01 · ZVANIČNE CENE I PAKETI",
+      "pricingHeadingTpl": "Cene, Paketi i VIP Stolovi · {venue}",
+      "conciergeEyebrow": "ZVANIČNI NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervišite uz Lični WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Potvrdite VIP stolove, kartu pića, spisak gostiju ili posebne menije za {venue} putem WhatsAppa ili imejla.",
+      "officialTicketsCta": "Zvanične Ulaznice i Spisak",
+      "conditionsEyebrow": "PRAVILA I USLOVI ULASKA",
+      "conditionsHeading": "Zvanični Uslovi i Pravila na Ulazu",
+      "mapHeadingTpl": "Mapa, Adresa i Dolazak · {venue}",
+      "relatedHeading": "Drugi Preporučeni Događaji i Klupske Večeri",
+      "nyeSchedule": [
+        "Doček gostiju, prioritetna akreditacija i početak Gala Večere ili Royal Buffeta",
+        "Muzika uživo, dinner show atmosfera i usluga za stolom do ponoći",
+        "Zvanično odbrojavanje za Novu godinu 2027. i ponoćna zdravica u sali",
+        "Klupska žurka, DJ set na podijumu i servis flaša za VIP Privé stolovima"
+      ],
+      "regularSchedule": [
+        "Otvaranje vrata za royal aperitivo, večeru i prijem rezervisanih stolova",
+        "Početak klupske večeri, ulaz sa spiska i smeštaj za VIP Privé stolove",
+        "Rezident i gostujući DJ set na glavnom podijumu do kasno u noć"
+      ],
+      "nyeConditions": [
+        "100% prikazanih cena odgovara zvaničnom cenovniku lokala; pri onlajn plaćanju karticom dodaje se transparentna Concierge naknada.",
+        "Na ulazu su obavezni fizički originalni lični dokument sa fotografijom i elegantna večernja garderoba.",
+        "Odmah nakon onlajn porudžbine lični Concierge vam se javlja imejlom i na WhatsApp (+39 351 912 7047).",
+        "Spajanje prijatelja sa odvojenim porudžbinama za isti sto, izbor flaša i meniji za alergije dogovaraju se direktno."
+      ],
+      "regularConditions": [
+        "Na ulazu se proverava važeći fizički dokument sa fotografijom u skladu sa starosnom granicom.",
+        "Selekcija na vratima po milanskim standardima: negovan smart-chic izgled i uravnotežene grupe.",
+        "VIP stolovi uključuju prioritetni ulaz bez reda, rezervisan separe celu noć i iznos u flašama.",
+        "Lična podrška Concierge Nightlife Milan dostupna 7/7 na WhatsApp +39 351 912 7047 za stolove i proslave."
+      ],
+      "nyeFaq4QTpl": "Mogu li prijatelji sa odvojenim porudžbinama sedeti zajedno ili prijaviti alergije u {venue}?",
+      "nyeFaq4ATpl": "Da. Odmah nakon rezervacije za {venue} naš Concierge vam piše imejlom i na WhatsApp (+39 351 912 7047) radi spajanja mesta i prijave posebnih obroka kuhinji.",
+      "regFaq3QTpl": "Kako da rezervišem VIP Privé sto sa flašama u {venue}?",
+      "regFaq3ATpl": "Pišite zvaničnom Concierge timu na WhatsApp (+39 351 912 7047) za slobodne VIP zone, minimalnu potrošnju i brz ulaz u {venue}.",
+      "regFaq4QTpl": "Da li su fizički dokument i rezervacija unapred obavezni za {venue}?",
+      "regFaq4ATpl": "Da, uvek ponesite fizički originalni dokument sa fotografijom i unapred obezbedite kartu, spisak ili VIP sto za {venue}."
     }
   },
   "bs": {
@@ -3375,7 +5085,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Utisci gostiju",
       "eyebrow": "POTVRĐENI WHATSAPP RAZGOVORI · STVARNI GOSTI",
       "heading": "Šta pišu gosti nakon podrške našeg Concierge tima",
-      "subtitleTpl": "Stvarne WhatsApp poruke poslane nakon večera, VIP stolova i izlazaka u Milanu i u {venue}.",
+      "subtitleTpl": "Stvarne WhatsApp poruke gostiju nakon večera, VIP stolova i izlazaka organizovanih uz naš Concierge tim.",
       "privacyNote": "Imena su skraćena na inicijale, a lica zamućena radi zaštite privatnosti gostiju.",
       "tapToZoom": "Dodirnite razgovor za cijeli ekran",
       "origins": [
@@ -3388,22 +5098,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Međunarodni gost"
       ],
       "contexts": [
-        "Večera i VIP sto · Philipp’s Milano · 19. dec 2026.",
-        "Sto u zadnji tren · STK Milan · 17. dec 2026.",
-        "VIP sto za 7 · Pineta Milano · 21. nov 2026.",
-        "Večera i klub · Philipp’s Milano · 12. dec 2026.",
-        "Večera i Saint Club · Philipp’s Milano · 3. dec 2026.",
-        "VIP sto za 6 · Vikend u Milanu · 14. nov 2026.",
-        "Večera i klub · Just Me Milano · 5. sep 2026."
+        "19. dec 2026.",
+        "17. dec 2026.",
+        "22. nov 2026.",
+        "13. dec 2026.",
+        "3. dec 2026.",
+        "16. nov 2026.",
+        "6. sep 2026."
       ],
       "quotes": [
-        "Hvala na svemu, zaista cijenim pomoć i preporučit ću vas svim prijateljima.",
-        "Čuvam i dijelim vaš kontakt sa svima, odlična noć u STK.",
-        "Bilo je sjajno u Pineti, veliko hvala na pomoći cijeloj našoj ekipi.",
-        "Hvala na usluzi, sve je prošlo uredno i bez zastoja cijelu noć.",
-        "Mnogo hvala uz fotografiju direktno iz sale.",
-        "Sve je bilo super i vikend u Milanu je prošao besprijekorno, hvala.",
-        "Večera u Just Me bila je izvrsna, a poslije smo ostali na piću u klubu."
+        "Hvala brate na svemu, zaista cijenim. Reći ću svim prijateljima da ti se jave, čak i raji koju poznajem ovdje. Preporučujem.",
+        "Odlično, puno hvala. Bez razmišljanja... spremam kontakt i dijelim ga svima. Ćao, da, sve je bilo uredno, lijepa noć.",
+        "Bilo je prelijepo, mnogo hvala na svoj pomoći, svi smo se sjajno proveli. Kako vam možemo pomoći dalje, možemo li ostaviti recenziju?",
+        "Hvala na vašoj usluzi. Sve je u redu. Hvala vam.",
+        "Puno hvala.",
+        "Pozdrav, sve je bilo dobro i vikend je bio savršen, hvala.",
+        "Večera je bila odlična, hvala. Popili smo nekoliko pića u klubu poslije i otišli oko ponoći."
       ]
     },
     "singlePass": {
@@ -3454,6 +5164,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Termini prate zvanični program za {venue}. Pišite našem Concierge timu na WhatsApp za potvrdu VIP stola.",
       "q2Tpl": "Kakav dress code važi u {venue}?",
       "a2Tpl": "Na ulazu u {venue} očekuje se uredna i elegantna večernja odjeća u skladu sa standardom klubova u Milanu."
+    },
+    "s17": {
+      "pricesLabel": "Cijene i Paketi",
+      "hoursLabel": "Satnica",
+      "targetLabel": "Profil Gostiju",
+      "dressCodeLabel": "Dress Code",
+      "musicFormatLabel": "Muzika i Format",
+      "addressLabel": "Lokacija i Adresa",
+      "tocTitle": "Brzi Vodič Kroz Večer",
+      "menusEyebrow": "ZVANIČNI MENI I VINSKA KARTA",
+      "programEyebrow": "FORMAT, RASPORED I ATMOSFERA",
+      "programHeading": "Program, Atmosfera i Format Večeri",
+      "scheduleHeadingTpl": "Raspored Večeri · {venue}",
+      "pricingEyebrow": "01 · ZVANIČNE CIJENE I PAKETI",
+      "pricingHeadingTpl": "Cijene, Paketi i VIP Stolovi · {venue}",
+      "conciergeEyebrow": "ZVANIČNI NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Rezervišite uz Lični WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Potvrdite VIP stolove, kartu pića, spisak gostiju ili posebne menije za {venue} putem WhatsAppa ili e-maila.",
+      "officialTicketsCta": "Zvanične Ulaznice i Spisak",
+      "conditionsEyebrow": "PRAVILA I USLOVI ULASKA",
+      "conditionsHeading": "Zvanični Uslovi i Pravila na Ulazu",
+      "mapHeadingTpl": "Mapa, Adresa i Dolazak · {venue}",
+      "relatedHeading": "Drugi Preporučeni Događaji i Klupske Noći",
+      "nyeSchedule": [
+        "Doček gostiju, prioritetna akreditacija i početak Gala Večere ili Royal Buffeta",
+        "Muzika uživo, dinner show ugođaj i usluga za stolom do ponoći",
+        "Zvanično odbrojavanje za Novu godinu 2027. i ponoćna zdravica u dvorani",
+        "Klupski party, DJ set na podiju i servis flaša za VIP Privé stolovima"
+      ],
+      "regularSchedule": [
+        "Otvaranje vrata za royal aperitivo, večeru i prijem rezervisanih stolova",
+        "Početak klupske noći, ulaz sa spiska i smještaj za VIP Privé stolove",
+        "Rezident i gostujući DJ set na glavnom podiju do kasno u noć"
+      ],
+      "nyeConditions": [
+        "100% prikazanih cijena odgovara zvaničnom cjenovniku lokala; pri online plaćanju karticom dodaje se transparentna Concierge naknada.",
+        "Na ulazu su obavezni fizički originalni dokument sa fotografijom i elegantna večernja odjeća.",
+        "Odmah nakon online narudžbe lični Concierge vam se javlja e-mailom i na WhatsApp (+39 351 912 7047).",
+        "Spajanje prijatelja sa odvojenim narudžbama za isti sto, odabir flaša i meniji za alergije dogovaraju se direktno."
+      ],
+      "regularConditions": [
+        "Na ulazu se provjerava važeći fizički dokument sa fotografijom u skladu sa starosnim uslovima.",
+        "Selekcija na vratima prema milanskim standardima: uredan smart-chic izgled i uravnotežene grupe.",
+        "VIP stolovi uključuju prioritetni ulaz bez čekanja, rezervisan separe cijelu noć i iznos u flašama.",
+        "Lična podrška Concierge Nightlife Milan dostupna 7/7 na WhatsApp +39 351 912 7047 za stolove i proslave."
+      ],
+      "nyeFaq4QTpl": "Mogu li prijatelji sa odvojenim narudžbama sjediti zajedno ili prijaviti alergije u {venue}?",
+      "nyeFaq4ATpl": "Da. Odmah nakon rezervacije za {venue} naš Concierge vam piše e-mailom i na WhatsApp (+39 351 912 7047) radi spajanja mjesta i prijave prehrambenih zahtjeva.",
+      "regFaq3QTpl": "Kako rezervisati VIP Privé sto sa flašama u {venue}?",
+      "regFaq3ATpl": "Javite se zvaničnom Concierge timu na WhatsApp (+39 351 912 7047) za slobodne VIP zone, minimalnu potrošnju i brzi ulaz u {venue}.",
+      "regFaq4QTpl": "Jesu li fizički dokument i prethodna rezervacija obavezni za {venue}?",
+      "regFaq4ATpl": "Da, uvijek ponesite fizički originalni dokument sa fotografijom i unaprijed rezervišite ulaznicu, spisak ili VIP sto za {venue}."
     }
   },
   "mk": {
@@ -3472,7 +5234,7 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "tocLabel": "Рецензии од гости",
       "eyebrow": "ПОТВРДЕНИ WHATSAPP РАЗГОВОРИ · РЕАЛНИ ГОСТИ",
       "heading": "Што пишуваат гостите по поддршката од нашиот Concierge",
-      "subtitleTpl": "Реални WhatsApp пораки испратени по вечери, VIP маси и клубски ноќи во Милано и во {venue}.",
+      "subtitleTpl": "Реални WhatsApp пораки од гости по вечери, VIP маси и излегувања организирани со нашиот Concierge тим.",
       "privacyNote": "Имињата се скратени на иницијали, а лицата се заматени за заштита на приватноста.",
       "tapToZoom": "Допрете го разговорот за цел екран",
       "origins": [
@@ -3485,22 +5247,22 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
         "Меѓународен гостин"
       ],
       "contexts": [
-        "Вечера и VIP маса · Philipp’s Milano · 19 дек 2026",
-        "Маса во последен миг · STK Milan · 17 дек 2026",
-        "VIP маса за 7 · Pineta Milano · 21 ное 2026",
-        "Вечера и клуб · Philipp’s Milano · 12 дек 2026",
-        "Вечера и Saint Club · Philipp’s Milano · 3 дек 2026",
-        "VIP маса за 6 · Викенд во Милано · 14 ное 2026",
-        "Вечера и клуб · Just Me Milano · 5 сеп 2026"
+        "19 дек 2026",
+        "17 дек 2026",
+        "22 ное 2026",
+        "13 дек 2026",
+        "3 дек 2026",
+        "16 ное 2026",
+        "6 сеп 2026"
       ],
       "quotes": [
-        "Ви благодарам за сè, многу ја ценам помошта и ќе ве препорачам на сите пријатели.",
-        "Го зачувувам и споделувам вашиот контакт со сите, одлична вечер во STK.",
-        "Беше прекрасно во Pineta, голема благодарност за целата помош за нашето друштво.",
-        "Благодариме за услугата, сè помина беспрекорно цела вечер.",
-        "Голема благодарност со фотографија директно од салата.",
-        "Сè беше одлично и викендот во Милано помина совршено, благодариме.",
-        "Вечерата во Just Me беше одлична, а потоа останавме на пијачки во клубот."
+        "Фала брате за сè, навистина го ценам тоа. Ќе им кажам на сите пријатели да ти се обратат, дури и на луѓето што ги познавам тука. Препорачувам.",
+        "Одлично, голема благодарност. Без двоумење... го зачувувам контактот и го споделувам со сите. Здраво, да, сè беше во ред, убава вечер.",
+        "Беше прекрасно, ви благодариме многу за целата помош, сите си поминавме одлично. Како можеме да ви помогнеме, може ли да оставиме рецензија?",
+        "Ви благодарам за услугата. Сè е во ред. Благодарам.",
+        "Ви благодарам многу.",
+        "Здраво, сè беше супер и викендот беше совршен, благодарам.",
+        "Вечерата беше одлична, благодарам. Испивме неколку пијачки во клубот потоа и си заминавме околу полноќ."
       ]
     },
     "singlePass": {
@@ -3551,6 +5313,58 @@ export const EVENT_LAYOUT_SECTIONS_35: Readonly<Record<LocaleCode, EventLayoutLo
       "a1Tpl": "Термините ја следат официјалната програма на {venue}. Пишете му на Concierge на WhatsApp за потврда на VIP маса.",
       "q2Tpl": "Каков дрескод се бара во {venue}?",
       "a2Tpl": "На влезот во {venue} се очекува уредна и елегантна вечерна облека според стандардот на клубовите во Милано."
+    },
+    "s17": {
+      "pricesLabel": "Цени и Пакети",
+      "hoursLabel": "Часови",
+      "targetLabel": "Профил на Гости",
+      "dressCodeLabel": "Дрес Код",
+      "musicFormatLabel": "Музика и Формат",
+      "addressLabel": "Локација и Адреса",
+      "tocTitle": "Брз Водич за Вечерта",
+      "menusEyebrow": "ОФИЦИЈАЛНО МЕНИ И ВИНСКА ЛИСТА",
+      "programEyebrow": "ФОРМАТ, РАСПОРЕД И АТМОСФЕРА",
+      "programHeading": "Програма, Атмосфера и Формат на Вечерта",
+      "scheduleHeadingTpl": "Часовен Распоред · {venue}",
+      "pricingEyebrow": "01 · ОФИЦИЈАЛНИ ТАРИФИ И ПАКЕТИ",
+      "pricingHeadingTpl": "Цени, Пакети и VIP Маси · {venue}",
+      "conciergeEyebrow": "ОФИЦИЈАЛЕН NIGHTLIFE MILAN CONCIERGE",
+      "conciergeHeading": "Резервирајте со Личен WhatsApp Concierge 24/7",
+      "conciergeSubtitleTpl": "Потврдете VIP маси, карта на пијалаци, список на гости или диетални барања за {venue} преку WhatsApp или е-пошта.",
+      "officialTicketsCta": "Официјални Билети и Список",
+      "conditionsEyebrow": "ПРАВИЛА И УСЛОВИ ЗА ВЛЕЗ",
+      "conditionsHeading": "Официјални Услови и Политика на Врата",
+      "mapHeadingTpl": "Мапа, Адреса и Пристап · {venue}",
+      "relatedHeading": "Други Препорачани Настани и Клупски Вечери",
+      "nyeSchedule": [
+        "Пречек на гостите, приоритетна акредитација и почеток на Гала Вечерата или Royal Buffet",
+        "Музика во живо, dinner show атмосфера и послужување на маса до полноќ",
+        "Официјално одбројување за Нова година 2027 и полноќна наздравица во салата",
+        "Клупска забава, DJ сет на подиумот и сервис со шишиња на VIP Privé масите"
+      ],
+      "regularSchedule": [
+        "Отворање на вратите за royal aperitivo, вечера и прием на резервирани маси",
+        "Почеток на клупската вечер, влез по список и сместување на VIP Privé маси",
+        "Резидент и гостински DJ сет на главниот подиум до доцна во ноќта"
+      ],
+      "nyeConditions": [
+        "100% од прикажаните цени одговараат на официјалниот ценовник на локалот; при онлајн плаќање со картичка се додава транспарентна такса Concierge.",
+        "На влез се бара оригинален физички документ за идентификација со фотографија и елегантна вечерна облека.",
+        "Веднаш по онлајн нарачката личен Concierge ве контактира по е-пошта и WhatsApp (+39 351 912 7047).",
+        "Спојување пријатели со одделни нарачки на иста маса, избор на шишиња и менија за алергии се координираат директно."
+      ],
+      "regularConditions": [
+        "На влез се проверува важечки физички документ со фотографија според возрасната граница.",
+        "Селекција на врата по милански клупски стандарди: негуван smart-chic изглед и балансирани групи.",
+        "VIP масите вклучуваат приоритетен влез без чекање, резервирано сепаре цела ноќ и кредит во шишиња.",
+        "Лична поддршка од Concierge Nightlife Milan 7/7 на WhatsApp +39 351 912 7047 за маси и прослави."
+      ],
+      "nyeFaq4QTpl": "Може ли пријатели со одделни резервации да седат заедно или да пријават алергии во {venue}?",
+      "nyeFaq4ATpl": "Да. Веднаш по резервацијата за {venue} нашиот Concierge ви пишува по е-пошта и WhatsApp (+39 351 912 7047) за спојување на масите и пренесување барања до кујната.",
+      "regFaq3QTpl": "Како да резервирам VIP Privé маса со шишиња во {venue}?",
+      "regFaq3ATpl": "Пишете му на официјалниот Concierge на WhatsApp (+39 351 912 7047) за слободни VIP зони, минимална потрошувачка и брз влез во {venue}.",
+      "regFaq4QTpl": "Дали се потребни физички документ и претходна резервација за {venue}?",
+      "regFaq4ATpl": "Да, секогаш носете физички оригинален документ со фотографија и однапред резервирајте билет, список или VIP маса за {venue}."
     }
   }
 } as const;
@@ -3581,40 +5395,21 @@ export function interpolateLayoutTpl(
 
 export function getOrderedVerifiedWhatsappReviews35(
   locale?: string | null,
-  venueHint?: string | null,
+  _venueHint?: string | null,
 ): LocalizedVerifiedWhatsappReviewItem[] {
   const pack = getEventLayoutSectionsCopy35(locale);
-  const normalizedHint = (venueHint || '')
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '-');
-
-  const items: LocalizedVerifiedWhatsappReviewItem[] = VERIFIED_WHATSAPP_REVIEW_MEDIA.map(
-    (media, idx) => {
-      const originLabel = pack.reviews.origins[idx] || '';
-      const contextLabel = pack.reviews.contexts[idx] || media.venueName;
-      const quoteExcerpt = pack.reviews.quotes[idx] || '';
-      return {
-        ...media,
-        originLabel,
-        contextLabel,
-        quoteExcerpt,
-        imageAlt: `WhatsApp Nightlife Milan · ${media.initials} (${originLabel}) · ${contextLabel}`,
-      };
-    },
-  );
-
-  if (!normalizedHint) return items;
-
-  const matched: LocalizedVerifiedWhatsappReviewItem[] = [];
-  const rest: LocalizedVerifiedWhatsappReviewItem[] = [];
-  for (const item of items) {
-    const isMatch = item.venueMatchKeys.some((key) => normalizedHint.includes(key));
-    if (isMatch) matched.push(item);
-    else rest.push(item);
-  }
-  return [...matched, ...rest];
+  return VERIFIED_WHATSAPP_REVIEW_MEDIA.map((media, idx) => {
+    const originLabel = pack.reviews.origins[idx] || '';
+    const contextLabel = pack.reviews.contexts[idx] || media.dateIso;
+    const quoteExcerpt = pack.reviews.quotes[idx] || '';
+    return {
+      ...media,
+      originLabel,
+      contextLabel,
+      quoteExcerpt,
+      imageAlt: `WhatsApp Nightlife Milan · ${media.initials} (${originLabel}) · ${contextLabel}`,
+    };
+  });
 }
 
 export const ALL_EVENT_LAYOUT_LOCALE_CODES: readonly LocaleCode[] = enabledLocaleCodes;

@@ -16,12 +16,15 @@ import {
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('7 verified WhatsApp review WebP assets exist on disk and venue-priority ordering works across 35 languages', () => {
+test('7 verified WhatsApp review WebP assets exist on disk with zero venue names across all 35 languages', () => {
   assert.equal(
     VERIFIED_WHATSAPP_REVIEW_MEDIA.length,
     7,
     'Must include strictly the 7 privacy-approved reconstructed WhatsApp screenshots',
   );
+
+  const forbiddenVenuePattern =
+    /\b(philipp|philipps|stk|pineta|just\s*me|justme|saint|voya|repvblic|bobino|bischeri|gate|tocqueville|gattopardo|aprica|zangola|super\s*g|amnesia|arman|hollywood|loolapaloosa|old\s*fashion|torre\s*branca)\b/i;
 
   for (const item of VERIFIED_WHATSAPP_REVIEW_MEDIA) {
     const absPath = path.join(REPO_ROOT, 'public', item.src.replace(/^\//, ''));
@@ -33,16 +36,48 @@ test('7 verified WhatsApp review WebP assets exist on disk and venue-priority or
       false,
       'Excluded screenshot #7 must never appear in VERIFIED_WHATSAPP_REVIEW_MEDIA',
     );
+    assert.equal(
+      forbiddenVenuePattern.test(JSON.stringify(item)),
+      false,
+      `Venue name leaked in VERIFIED_WHATSAPP_REVIEW_MEDIA item: ${JSON.stringify(item)}`,
+    );
   }
 
-  assert.equal(getOrderedVerifiedWhatsappReviews35('it', 'Pineta Milano')[0]?.id, 'rg-pineta');
-  assert.equal(getOrderedVerifiedWhatsappReviews35('it', 'STK Milan')[0]?.id, 'kz-stk');
-  assert.equal(
-    getOrderedVerifiedWhatsappReviews35('it', 'JustMe Milano Torre Branca')[0]?.id,
-    'tl-justme',
-  );
-  assert.equal(getOrderedVerifiedWhatsappReviews35('it', "Philipp's Milano")[0]?.id, 'pj-philipps');
-  assert.equal(getOrderedVerifiedWhatsappReviews35('it', '55 Milano').length, 7);
+  for (const loc of ALL_35_LOCALES) {
+    const pack = getEventLayoutSectionsCopy35(loc);
+    const ordered = getOrderedVerifiedWhatsappReviews35(loc, 'JustMe Milano Torre Branca');
+    assert.equal(ordered.length, 7);
+    assert.equal(ordered[0]?.id, 'review-pj');
+
+    const reviewBlob = JSON.stringify({ reviewsCopy: pack.reviews, ordered });
+    assert.equal(
+      reviewBlob.includes('{venue}'),
+      false,
+      `{venue} placeholder must never appear in reviews (${loc})`,
+    );
+    assert.equal(
+      forbiddenVenuePattern.test(reviewBlob),
+      false,
+      `Forbidden venue name found in reviews for locale ${loc}: ${reviewBlob}`,
+    );
+
+    for (const r of ordered) {
+      assert.equal(
+        r.contextLabel.includes('2026'),
+        true,
+        `Review caption below screenshot must display localized 2026 date in ${loc}: ${r.contextLabel}`,
+      );
+      assert.equal(
+        r.contextLabel.includes('·'),
+        false,
+        `Review caption must contain ONLY the localized date in ${loc}: ${r.contextLabel}`,
+      );
+      assert.ok(
+        r.quoteExcerpt.length >= 4,
+        `Review translation must be non-empty in ${loc}`,
+      );
+    }
+  }
 });
 
 test('35-language event layout copy pack satisfies native translation, zero calques/slop, and paragraph density gates', () => {
@@ -227,10 +262,10 @@ test('Universal vertical layout order and Single Pass checkout isolation across 
         'id="dettagli-evento"',
         '<VerifiedClientReviewsSection',
         'id="sintesi-prezzi"',
-        'id="booking"',
         'part="offers"',
+        'id="booking"',
+        'faq-evento-standard',
         'part="faqs"',
-        'id="faq-evento-standard"',
         '<EventConciergeEndSection',
         'part="map"',
       ],
@@ -329,12 +364,15 @@ test('Universal vertical layout order and Single Pass checkout isolation across 
     {
       file: 'components/AxelGroupDatedEventDetailView.tsx',
       tokensInOrder: [
+        'data-layout-alt="alternativa-02-capitoli-colore-netto"',
+        'data-s17-summary-grid',
         '<BnplPaymentStrip',
         '<EventImagesCarousel2s',
         'id="overview"',
         '<VerifiedClientReviewsSection',
-        'id="how-to-book"',
         'id="formulas-vip"',
+        'id="how-to-book"',
+        'data-official-conditions',
         'id="faqs"',
         '<EventConciergeEndSection',
         '<EventVenueMap',
@@ -344,6 +382,21 @@ test('Universal vertical layout order and Single Pass checkout isolation across 
 
   for (const check of templateOrderChecks) {
     const src = fs.readFileSync(path.join(REPO_ROOT, check.file), 'utf8');
+    assert.equal(
+      src.includes('data-layout-alt="alternativa-02-capitoli-colore-netto"'),
+      true,
+      `${check.file} must use JustMe S17 editorial chapters layout`,
+    );
+    assert.equal(
+      src.includes('data-s17-summary-grid'),
+      true,
+      `${check.file} must render the S17 6-row quick summary grid in Hero`,
+    );
+    assert.equal(
+      src.includes('data-official-conditions'),
+      true,
+      `${check.file} must render Official Conditions in Chapter 06`,
+    );
     let cursor = 0;
     for (const token of check.tokensInOrder) {
       const idx = src.indexOf(token, cursor);
@@ -354,5 +407,16 @@ test('Universal vertical layout order and Single Pass checkout isolation across 
       );
       cursor = idx + token.length;
     }
+  }
+
+  // User rule 21 Dec 2026: Capodanno event pages must NOT render mid-page venue card + alternative event box
+  for (const capRel of [
+    'components/CapodannoDetailView.tsx',
+    'components/OrthodoxNyeJustMeDetailView.tsx',
+  ]) {
+    const capSrc = fs.readFileSync(path.join(REPO_ROOT, capRel), 'utf8');
+    assert.equal(capSrc.includes('data-venue-authority-backlink'), false, `${capRel} must not contain data-venue-authority-backlink`);
+    assert.equal(capSrc.includes('data-related-holiday-banner'), false, `${capRel} must not contain data-related-holiday-banner`);
+    assert.equal(capSrc.includes('data-event-crosslink-cards'), false, `${capRel} must not contain data-event-crosslink-cards`);
   }
 });

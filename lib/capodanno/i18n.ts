@@ -59,6 +59,7 @@ import {
   isPriority4NyeSegment,
 } from '@/lib/capodanno/expansion4Segments35';
 import { SITE_CONTACT } from '@/config/contact';
+import { getEventLayoutSectionsCopy35, interpolateLayoutTpl } from '@/lib/i18n/eventLayoutSections35';
 
 const DANGLING_WORDS = new Set([
   'sotto', 'vista', 'con', 'per', 'di', 'da', 'in', 'su', 'a', 'e', 'ed', 'o',
@@ -766,16 +767,70 @@ export function getCapodannoLocalizedEventSubtitle(
   return `${nav.h1} @ ${event.venueName} (${event.address}, ${event.city}) · ${w.hoursLabel} ${hoursText} · ${priceBadge}.`;
 }
 
+function enrichCapodannoWithJustMeStandard35(
+  event: CapodannoEventItem,
+  locale: string,
+  content: CapodannoLocalizedEventContent,
+): CapodannoLocalizedEventContent {
+  if (event.closedForNye || event.soldOutForNye || content.closedForNye || content.soldOutForNye) {
+    return content;
+  }
+  const s17 = getEventLayoutSectionsCopy35(locale).s17;
+  const hasDinnerOrBuffet =
+    event.formulas.includes('cenone') ||
+    event.formulas.includes('buffet') ||
+    event.formulas.includes('hotel-camera');
+  const defaultSchedule = hasDinnerOrBuffet
+    ? [
+        { time: '20:00', label: s17.nyeSchedule[0] },
+        { time: '22:15', label: s17.nyeSchedule[1] },
+        { time: '00:00', label: s17.nyeSchedule[2] },
+        { time: '00:30', label: s17.nyeSchedule[3] },
+      ]
+    : [
+        { time: '23:00', label: s17.nyeSchedule[3] },
+        { time: '00:00', label: s17.nyeSchedule[2] },
+        { time: '01:00', label: s17.regularSchedule[2] },
+      ];
+
+  const nextSchedule =
+    content.schedule && content.schedule.length > 0 ? content.schedule : defaultSchedule;
+  const nextScheduleHeading =
+    content.scheduleHeading || interpolateLayoutTpl(s17.scheduleHeadingTpl, { venue: event.venueName });
+
+  const canAddPaidConditions = event.category !== 'piazza' && event.priceFromEur > 0;
+  const nextConditions =
+    content.conditions && content.conditions.length > 0
+      ? content.conditions
+      : canAddPaidConditions
+        ? [...s17.nyeConditions]
+        : content.conditions;
+  const nextConditionsHeading = content.conditionsHeading || s17.conditionsHeading;
+
+  return {
+    ...content,
+    scheduleHeading: nextScheduleHeading,
+    schedule: nextSchedule,
+    ...(nextConditions && nextConditions.length > 0
+      ? {
+          conditionsHeading: nextConditionsHeading,
+          conditions: nextConditions,
+        }
+      : {}),
+  };
+}
+
 export function getCapodannoLocalizedEventContent(
   event: CapodannoEventItem,
   locale: string,
 ): CapodannoLocalizedEventContent {
   const override = getOverrideEventContent(event.slug, locale);
   if (override) {
-    if (event.slug === 'capodanno-justme-milano-torre-branca' && !override.relatedHolidayBanner) {
-      return { ...override, relatedHolidayBanner: getJustMeOrthodoxRelatedBanner(locale) };
-    }
-    return override;
+    const withBanner =
+      event.slug === 'capodanno-justme-milano-torre-branca' && !override.relatedHolidayBanner
+        ? { ...override, relatedHolidayBanner: getJustMeOrthodoxRelatedBanner(locale) }
+        : override;
+    return enrichCapodannoWithJustMeStandard35(event, locale, withBanner);
   }
   const base = buildFallbackLocalizedEventContent35(
     event,
@@ -783,11 +838,11 @@ export function getCapodannoLocalizedEventContent(
     getCapodannoLocalizedEventTitle(event, locale),
     getCapodannoLocalizedEventSubtitle(event, locale),
   );
-  return {
+  return enrichCapodannoWithJustMeStandard35(event, locale, {
     ...base,
     relatedHolidayBanner:
       event.slug === 'capodanno-justme-milano-torre-branca'
         ? getJustMeOrthodoxRelatedBanner(locale)
         : undefined,
-  };
+  });
 }

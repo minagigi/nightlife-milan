@@ -128,7 +128,7 @@ export default async function OctoberEventPage({
     <div className="space-y-3">
       <div className="mb-1 flex items-center justify-between gap-2">
         <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#EAE3D5]">
-          CONCIERGE NIGHTLIFE MILAN
+          {layoutCopy.s17.conciergeEyebrow}
         </span>
         <span
           className="inline-flex bg-[#EAE3D5] px-2.5 py-0.5 font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#050505]"
@@ -271,6 +271,61 @@ export default async function OctoberEventPage({
                   {scarcity.almostSoldOutBadge}
                 </span>
               </div>
+
+              <section data-s17-summary-grid className="mt-5 border-t border-[#F6F1E7]/16">
+                <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8">
+                  <div className="py-3">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                      {layoutCopy.s17.pricesLabel}
+                    </dt>
+                    <dd className="mt-0.5 font-display text-lg font-extrabold text-[#F6F1E7]">
+                      {event.offers.find((o) => o.price !== null)
+                        ? money.format(event.offers.find((o) => o.price !== null)!.price!)
+                        : copy.labels.offers}
+                    </dd>
+                  </div>
+                  <div className="py-3">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                      {layoutCopy.s17.hoursLabel}
+                    </dt>
+                    <dd className="mt-0.5 font-mono text-sm font-bold tabular-nums text-[#F6F1E7]">
+                      {programmePeriod || date}
+                    </dd>
+                  </div>
+                  <div className="py-3">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                      {layoutCopy.s17.targetLabel}
+                    </dt>
+                    <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                      {seoPack.targetLabel}
+                    </dd>
+                  </div>
+                  <div className="py-3">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                      {layoutCopy.s17.dressCodeLabel}
+                    </dt>
+                    <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                      {event.dressCode || seoPack.outfitLabel}
+                    </dd>
+                  </div>
+                  <div className="py-3 md:col-span-2">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                      {layoutCopy.s17.musicFormatLabel}
+                    </dt>
+                    <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                      {event.genres.length > 0 ? event.genres.join(' · ') : event.officialName}
+                    </dd>
+                  </div>
+                  <div className="py-3 md:col-span-2">
+                    <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                      {layoutCopy.s17.addressLabel}
+                    </dt>
+                    <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                      {event.venue.name}
+                    </dd>
+                  </div>
+                </dl>
+              </section>
 
               <nav
                 aria-label={copy.headings.overview}
@@ -448,7 +503,7 @@ export default async function OctoberEventPage({
             <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
               <div>
                 <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                  02 · FORMAT & GUIDA SERATA
+                  {layoutCopy.s17.programEyebrow}
                 </p>
                 <h2
                   id="october-overview"
@@ -756,20 +811,36 @@ export default async function OctoberEventPage({
             referral={courmayeurSinglePassReferral}
           />
 
-          {/* CAPITOLO 06 — CARTA CALDA #F6F1E7: Domande Frequenti */}
+          {/* CAPITOLO 06 · CARTA CALDA #F6F1E7: Condizioni Ufficiali & Domande Frequenti */}
           <section
             aria-labelledby="october-faq"
             className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
           >
-            <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-              <div className="border border-[#050505] bg-[#FFFFFF] p-5 sm:p-8">
+            <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+              <div data-official-conditions className="bg-[#F6F1E7] text-[#050505]">
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                  {layoutCopy.s17.conditionsEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                  {layoutCopy.s17.conditionsHeading}
+                </h2>
+                <ul className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                  {(admissionNotices.length > 0 ? admissionNotices : layoutCopy.s17.regularConditions).map((cond) => (
+                    <li key={cond} className="py-3.5 text-xs leading-relaxed text-[#050505] sm:text-sm">
+                      {cond}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="border-t border-[#050505]/20 bg-[#F6F1E7] pt-8">
                 <h2
                   id="october-faq"
                   className="font-display text-2xl font-bold uppercase leading-tight text-[#050505]"
                 >
                   {copy.headings.faq}
                 </h2>
-                <div className="mt-5 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
+                <div className="mt-4 divide-y divide-[#050505]/15 border-y border-[#050505]/15">
                   {copy.faqs.map((faq, i) =>
                     justmePage ? (
                       <section key={i} className="py-5" data-october-faq={i + 1}>

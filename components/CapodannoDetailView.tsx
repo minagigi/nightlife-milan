@@ -533,7 +533,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     </div>
                     <div className="py-3">
                       <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
-                        TARGET
+                        {layoutCopy.s17.targetLabel}
                       </dt>
                       <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
                         {seoPack.targetLabel}
@@ -781,7 +781,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
               >
                 <div className="border-b border-[#050505] pb-4">
                   <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                    GASTRONOMIA & CALICI UFFICIALI
+                    {layoutCopy.s17.menusEyebrow}
                   </p>
                   <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
                     {localized.menusHeading || 'Menu'}
@@ -849,7 +849,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
             <div id="programma-serata" className="space-y-6">
               <div className="border-b border-[#050505] pb-4">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                  FORMAT, ORARI & ATMOSFERA
+                  {layoutCopy.s17.programEyebrow}
                 </p>
                 <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
                   {ui.programHeading}
@@ -876,106 +876,6 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <strong className="text-[#050505]">{ui.dressCodeLabel}:</strong> {dress}
                 </p>
               </div>
-
-              {(matchedPublicVenue && matchedPublicVenueHref) || localized.relatedHolidayBanner ? (
-                <div
-                  data-no-lightbox="true"
-                  data-event-crosslink-cards="capodanno-detail"
-                  className={`grid grid-cols-1 gap-4 ${
-                    matchedPublicVenue && matchedPublicVenueHref && localized.relatedHolidayBanner
-                      ? 'sm:grid-cols-2'
-                      : ''
-                  }`}
-                >
-                  {matchedPublicVenue && matchedPublicVenueHref && (
-                    <div
-                      data-venue-authority-backlink
-                      className="flex flex-col justify-between gap-4 bg-[#050505] p-5 text-[#F6F1E7]"
-                    >
-                      <div className="space-y-4">
-                        <Link
-                          href={matchedPublicVenueHref}
-                          className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/15 bg-[#050505]"
-                        >
-                          <Image
-                            src={toCardPoster4x5(
-                              matchedPublicVenue.image ||
-                                '/images/milan-nightclub-luxury-vip-champagne.webp',
-                            )}
-                            alt={matchedPublicVenueName}
-                            fill
-                            quality={92}
-                            sizes="(max-width: 768px) 100vw, 50vw"
-                            className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                          />
-                        </Link>
-                        <div>
-                          <p className="font-mono text-xs font-bold uppercase tracking-[0.06em] text-[#EAE3D5]">
-                            {ui.officialVenueGuideLabel}
-                          </p>
-                          <p className="mt-1 text-sm text-[#F6F1E7] sm:text-base">
-                            {ui.officialVenueGuideDescTpl.replace('{venue}', matchedPublicVenueName)}
-                          </p>
-                        </div>
-                      </div>
-                      <Link
-                        href={matchedPublicVenueHref}
-                        className="nlm-pressable inline-flex min-h-[44px] w-full items-center justify-center bg-[#25D366] px-5 py-2.5 text-xs font-extrabold uppercase tracking-[0.05em] text-[#050505] transition hover:bg-[#2EE472]"
-                      >
-                        {matchedPublicVenueName} →
-                      </Link>
-                    </div>
-                  )}
-
-                  {localized.relatedHolidayBanner && (
-                    <div
-                      data-related-holiday-banner
-                      className="flex flex-col justify-between gap-4 border border-[#050505]/25 bg-[#EAE3D5] p-5 text-[#050505]"
-                    >
-                      <div className="space-y-4">
-                        <Link
-                          href={localized.relatedHolidayBanner.href}
-                          className="group relative block aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]"
-                        >
-                          <Image
-                            src={
-                              localized.relatedHolidayBanner.href.includes('voya')
-                                ? '/images/events/cards-4x5/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp'
-                                : localized.relatedHolidayBanner.href.includes('garda')
-                                  ? '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-garda-lake.webp'
-                                  : event.slug === 'capodanno-justme-milano-torre-branca'
-                                    ? '/images/events/cards-4x5/orthodox-nye-2027/capodanno-ortodosso-justme-milano-2027.webp'
-                                    : toCardPoster4x5(event.image)
-                            }
-                            alt={localized.relatedHolidayBanner.title}
-                            fill
-                            quality={92}
-                            sizes="(max-width: 768px) 100vw, 50vw"
-                            className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                          />
-                        </Link>
-                        <div>
-                          <p className="font-mono text-xs font-bold uppercase tracking-[0.06em] text-[#4A453E]">
-                            {localized.relatedHolidayBanner.badge}
-                          </p>
-                          <p className="mt-1 font-display text-xl font-bold text-[#050505]">
-                            {localized.relatedHolidayBanner.title}
-                          </p>
-                          <p className="mt-1 text-sm text-[#3D3830]">
-                            {localized.relatedHolidayBanner.description}
-                          </p>
-                        </div>
-                      </div>
-                      <Link
-                        href={localized.relatedHolidayBanner.href}
-                        className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#050505] px-5 py-2.5 text-xs font-bold uppercase tracking-[0.05em] text-[#F6F1E7] transition hover:bg-[#1E1C19]"
-                      >
-                        {localized.relatedHolidayBanner.ctaLabel.replace(/\s*→+$/, '')} →
-                      </Link>
-                    </div>
-                  )}
-                </div>
-              ) : null}
 
               {localized.schedule && localized.schedule.length > 0 && (
                 <div className="border-t border-[#050505]/20 pt-6 text-[#050505]">
@@ -1306,7 +1206,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8"
                 >
                   <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                    CONCIERGE UFFICIALE NIGHTLIFE MILAN
+                    {layoutCopy.s17.conciergeEyebrow}
                   </p>
                   <h2 className="mt-1 font-display text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
                     {ui.bookingHeading}
@@ -1345,93 +1245,6 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     </Link>
                   </div>
                 </div>
-
-                {/* Confirmed Alternatives Cross-Sell (if any) */}
-                {confirmedAlternatives.length > 0 && (
-                  <section
-                    id="alternative-confermate"
-                    data-confirmed-alternatives
-                    className="border-t border-[#050505]/20 bg-[#F6F1E7] pt-8 text-[#050505]"
-                  >
-                    <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
-                      {ui.confirmedVenuesBanner}
-                    </p>
-                    {localized.alternativesHeading && (
-                      <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-                        {localized.alternativesHeading}
-                      </h2>
-                    )}
-                    {localized.alternativesSubheading && (
-                      <p className="mt-2 text-sm text-[#3D3830]">
-                        {localized.alternativesSubheading}
-                      </p>
-                    )}
-                    <HumanEventCarousel locale={locale} variant="light" className="mt-6">
-                      {confirmedAlternatives.map((alt) => {
-                        const altTitle = getCapodannoLocalizedEventTitle(alt, locale);
-                        const altSub = getCapodannoLocalizedEventSubtitle(alt, locale);
-                        const altHref = capodannoEventPath(alt.slug, locale);
-                        return (
-                          <article
-                            key={alt.slug}
-                            className="flex flex-col justify-between border-b border-[#050505]/20 bg-[#F6F1E7] pb-6 text-[#050505]"
-                          >
-                            <div>
-                              <div
-                                data-no-lightbox="true"
-                                className="aspect-[4/5] w-full overflow-hidden border border-[#050505]/18 bg-[#050505]"
-                              >
-                                <img
-                                  src={toCardPoster4x5(alt.image)}
-                                  alt={altTitle}
-                                  width={1080}
-                                  height={1350}
-                                  loading="lazy"
-                                  decoding="async"
-                                  className="block h-full w-full object-cover"
-                                />
-                              </div>
-                              <h3 className="mt-3.5 font-display text-xl font-bold text-[#050505]">
-                                {altTitle}
-                              </h3>
-                              <p className="mt-1 text-[13px] text-[#3D3830]">{altSub}</p>
-                              <p className="mt-2 font-mono text-[13px] font-bold text-[#050505]">
-                                {getCapodannoLocalizedEventContent(alt, locale).priceSummary}
-                              </p>
-                            </div>
-                            <Link
-                              href={altHref}
-                              locale={locale}
-                              className="mt-4 inline-flex min-h-[46px] items-center justify-center bg-[#050505] px-5 py-2.5 text-[13px] font-bold uppercase tracking-[0.04em] text-[#F6F1E7] transition hover:bg-[#1E1C19]"
-                            >
-                              {ui.viewPackagesCta}
-                            </Link>
-                          </article>
-                        );
-                      })}
-                    </HumanEventCarousel>
-                    <div className="mt-6 flex flex-wrap gap-3">
-                      <Link
-                        href={partnerGuideHref}
-                        locale={locale}
-                        className="inline-flex min-h-[44px] items-center bg-[#050505] px-5 py-2.5 text-[13px] font-bold uppercase tracking-[0.04em] text-[#F6F1E7] hover:bg-[#1E1C19]"
-                      >
-                        {(localized.relatedHolidayBanner?.ctaLabel || ui.viewPackagesCta).replace(
-                          /\s*→+$/,
-                          '',
-                        )}{' '}
-                        →
-                      </Link>
-                      <Link
-                        href={capodannoPath(locale)}
-                        locale={locale}
-                        className="inline-flex min-h-[44px] items-center border border-[#050505] bg-[#F6F1E7] px-5 py-2.5 text-[13px] font-bold uppercase tracking-[0.04em] text-[#050505] hover:bg-[#050505] hover:text-[#F6F1E7]"
-                      >
-                        {ui.backToAllBtn}
-                      </Link>
-                    </div>
-                  </section>
-                )}
               </>
             )}
           </div>

@@ -45,6 +45,7 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
   const venueMapCopy = getEventVenueCopy(loc);
   const singlePassCopy = getSinglePassCopy(locale);
   const layoutCopy = getEventLayoutSectionsCopy35(locale);
+  const s17 = layoutCopy.s17;
   const masterSeo = getCapodannoMasterSeo35(locale);
   const voyaSinglePassReferral = resolveSinglePassReferralForSpecialVenue('voya-christmas', locale);
 
@@ -200,36 +201,63 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
                   </span>
                 </div>
 
-                <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-[#F6F1E7] sm:text-4xl">
+                <h1 className="mt-4 font-display text-3xl font-bold uppercase leading-[1.03] text-[#F6F1E7] sm:text-5xl">
                   {c.title}
                 </h1>
-                <p className="mt-2 font-serif text-base italic text-[#EAE3D5]">{c.subtitle}</p>
-                <p className="mt-4 text-sm leading-relaxed text-[#C2B9AA]">{c.description}</p>
-              </div>
+                <p className="mt-2 font-sans text-base font-semibold text-[#EAE3D5]">{c.subtitle}</p>
 
-              <div className="mt-6 flex flex-wrap gap-3">
-                <a
-                  href="#prezzi-natale"
-                  className="inline-flex min-h-[46px] items-center bg-[#25D366] px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
-                >
-                  {c.tocPrice}
-                </a>
-                <a
-                  href={waHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-event-cta-kind="table"
-                  aria-label={`WhatsApp ${SITE_CONTACT.whatsapp.number}`}
-                  className="inline-flex min-h-[46px] items-center gap-2 bg-[#EAE3D5] px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
-                >
-                  WhatsApp {SITE_CONTACT.whatsapp.number}
-                </a>
-                <a
-                  href="#menu-natale"
-                  className="inline-flex min-h-[46px] items-center border border-[#F6F1E7]/35 bg-[#050505] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F6F1E7] transition hover:border-[#F6F1E7]"
-                >
-                  {c.tocMenu}
-                </a>
+                <section data-s17-summary-grid className="mt-6 border-t border-[#F6F1E7]/16">
+                  <dl className="grid grid-cols-1 divide-y divide-[#F6F1E7]/14 md:grid-cols-2 md:gap-x-8">
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                        {s17.pricesLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-display text-xl font-extrabold text-[#F6F1E7]">
+                        {c.priceCardAmount}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.hoursLabel}
+                      </dt>
+                      <dd className="mt-0.5 font-mono text-sm font-bold tabular-nums text-[#F6F1E7]">
+                        {c.scheduleValue}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.targetLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {seoPack.targetLabel}
+                      </dd>
+                    </div>
+                    <div className="py-3">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.dressCodeLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {c.dressCodeValue}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.musicFormatLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {c.locationBadge} · {c.menuHeading}
+                      </dd>
+                    </div>
+                    <div className="py-3 md:col-span-2">
+                      <dt className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#C2B9AA]">
+                        {s17.addressLabel}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold text-[#F6F1E7]">
+                        {VOYA_VENUE_NAME} · {VOYA_ADDRESS}
+                      </dd>
+                    </div>
+                  </dl>
+                </section>
               </div>
 
               <nav aria-label={c.tocTitle} className="mt-6 border-t border-[#F6F1E7]/15 pt-4">
@@ -407,9 +435,14 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
             </section>
 
             <div id="programma-natale" className="space-y-6">
-              <h2 className="border-b border-[#050505] pb-3 font-display text-2xl font-bold uppercase text-[#050505]">
-                {c.tocOverview}
-              </h2>
+              <div className="border-b border-[#050505] pb-3">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  {s17.programEyebrow}
+                </p>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                  {c.tocOverview}
+                </h2>
+              </div>
               <ul className="grid grid-cols-1 divide-y divide-[#050505]/15 border-b border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
                 {c.highlights.map((item) => (
                   <li key={item} className="py-3 text-sm font-medium text-[#050505] sm:text-base">
@@ -417,7 +450,8 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
                   </li>
                 ))}
               </ul>
-              <div className="grid grid-cols-1 divide-y divide-[#050505]/15 md:grid-cols-2 md:gap-x-8 md:divide-y-0">
+              <p className="max-w-[68ch] text-base leading-relaxed text-[#24201B]">{c.description}</p>
+              <div className="grid grid-cols-1 divide-y divide-[#050505]/15 border-t border-[#050505]/15 md:grid-cols-2 md:gap-x-8 md:divide-y-0">
                 <div className="py-3 text-[#050505]">
                   <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#4A453E]">
                     {c.scheduleLabel}
@@ -431,79 +465,6 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
                   <p className="mt-1 text-sm font-bold text-[#050505]">{c.dressCodeValue}</p>
                 </div>
               </div>
-
-              <nav
-                data-no-lightbox="true"
-                data-event-crosslink-cards="christmas-voya"
-              >
-                <HumanEventCarousel locale={locale} variant="light">
-                <div
-                  data-venue-authority-backlink
-                  className="flex flex-col justify-between gap-4 bg-[#050505] p-5 text-[#F6F1E7]"
-                >
-                  <div className="space-y-4">
-                    <Link
-                      href={voyaClubHref}
-                      className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/15 bg-[#050505]"
-                    >
-                      <Image
-                        src="/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp"
-                        alt="Voya Rooftop Milan"
-                        fill
-                        quality={92}
-                        sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                      />
-                    </Link>
-                    <div>
-                      <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-[#EAE3D5]">
-                        {c.venueBannerEyebrow}
-                      </p>
-                      <p className="mt-1 text-sm text-[#F6F1E7]">{c.venueBannerDesc}</p>
-                    </div>
-                  </div>
-                  <Link
-                    href={voyaClubHref}
-                    className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#25D366] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
-                  >
-                    Voya Rooftop Milan →
-                  </Link>
-                </div>
-
-                <div
-                  data-related-holiday-banner
-                  className="flex flex-col justify-between gap-4 border border-[#050505]/25 bg-[#EAE3D5] p-5 text-[#050505]"
-                >
-                  <div className="space-y-4">
-                    <Link
-                      href={voyaNyeHref}
-                      className="group relative block aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]"
-                    >
-                      <Image
-                        src="/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp"
-                        alt={c.nyeCrossTitle}
-                        fill
-                        quality={92}
-                        sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                      />
-                    </Link>
-                    <div>
-                      <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-[#4A453E]">
-                        {c.nyeCrossTitle}
-                      </p>
-                      <p className="mt-1 text-sm text-[#3D3830]">{c.nyeCrossDesc}</p>
-                    </div>
-                  </div>
-                  <Link
-                    href={voyaNyeHref}
-                    className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#050505] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:bg-[#1E1C19]"
-                  >
-                    {c.nyeCrossCta.replace(/\s*→+$/, '')} →
-                  </Link>
-                </div>
-                </HumanEventCarousel>
-              </nav>
             </div>
           </div>
         </div>
@@ -591,13 +552,29 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
           referral={voyaSinglePassReferral}
         />
 
-        {/* CAPITOLO 06 — CARTA CALDA #F6F1E7: Protocollo Pagamenti & FAQ senza cassettoni */}
+        {/* CAPITOLO 06 · CARTA CALDA #F6F1E7: Condizioni Ufficiali, Protocollo Pagamenti & FAQ */}
         <div className="border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <section data-official-conditions>
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E]">
+                {s17.conditionsEyebrow}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505]">
+                {s17.conditionsHeading}
+              </h2>
+              <ul className="mt-4 grid grid-cols-1 divide-y divide-[#050505]/15 border-y border-[#050505]/15 md:grid-cols-2 md:gap-x-8">
+                {s17.regularConditions.map((cond) => (
+                  <li key={cond} className="py-3.5 text-xs leading-relaxed text-[#050505] sm:text-sm">
+                    {cond}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
             <section
               id="termini-pagamento"
               data-payment-terms-35
-              className="bg-[#F6F1E7] text-[#050505]"
+              className="border-t border-[#050505]/20 bg-[#F6F1E7] pt-8 text-[#050505]"
             >
               <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
                 {paymentTerms.eyebrow}
@@ -663,23 +640,81 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
           feeRatePercent={20}
         />
 
-        {/* CAPITOLO 08 — NOTTE #050505: Mappa Venue */}
-        <div id="mappa-locale" className="mx-auto max-w-5xl px-4 pt-10 sm:px-6 lg:px-8">
-          <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">{c.mapHeading}</h2>
-          <p className="mt-1 text-sm text-[#C2B9AA]">
-            {VOYA_VENUE_NAME} · {VOYA_ADDRESS} · {c.dateBadge}
-          </p>
-          <div className="mt-4">
-            <EventVenueMap
-              id="voya-christmas-map-2026"
-              mapUrl={`https://www.google.com/maps?q=${encodeURIComponent('Voya Rooftop Milan Viale Achille Papa 30 Milano')}&output=embed`}
-              labels={{
-                loadMap: venueMapCopy.loadMap,
-                mapTitle: venueMapCopy.mapTitle.replace('{venue}', 'Voya Rooftop Milan'),
-                privacyLoadNotice: venueMapCopy.privacyLoadNotice,
-              }}
-            />
+        {/* CAPITOLO 08 · NOTTE #050505: Mappa Venue & Eventi Correlati */}
+        <div id="mappa-locale" className="mx-auto max-w-5xl space-y-12 px-4 pt-10 sm:px-6 lg:px-8">
+          <div>
+            <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">{c.mapHeading}</h2>
+            <p className="mt-1 text-sm text-[#C2B9AA]">
+              {VOYA_VENUE_NAME} · {VOYA_ADDRESS} · {c.dateBadge}
+            </p>
+            <div className="mt-4">
+              <EventVenueMap
+                id="voya-christmas-map-2026"
+                mapUrl={`https://www.google.com/maps?q=${encodeURIComponent('Voya Rooftop Milan Viale Achille Papa 30 Milano')}&output=embed`}
+                labels={{
+                  loadMap: venueMapCopy.loadMap,
+                  mapTitle: venueMapCopy.mapTitle.replace('{venue}', 'Voya Rooftop Milan'),
+                  privacyLoadNotice: venueMapCopy.privacyLoadNotice,
+                }}
+              />
+            </div>
           </div>
+
+          <section id="eventi-correlati" data-no-lightbox="true">
+            <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+              {s17.relatedHeading}
+            </h2>
+            <HumanEventCarousel locale={locale} ariaLabel={s17.relatedHeading} className="mt-6">
+              <Link
+                href={voyaNyeHref}
+                className="group flex flex-col overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09] transition hover:border-[#EAE3D5]"
+              >
+                <div className="relative aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]">
+                  <Image
+                    src="/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp"
+                    alt={c.nyeCrossTitle}
+                    fill
+                    quality={92}
+                    sizes="(max-width: 768px) 78vw, 340px"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="font-mono text-xs font-bold uppercase text-[#EAE3D5]">
+                    31/12/2026 · Voya Rooftop
+                  </p>
+                  <h3 className="mt-1 font-display text-lg font-bold text-[#F6F1E7] group-hover:text-[#EAE3D5]">
+                    {c.nyeCrossTitle}
+                  </h3>
+                  <p className="mt-1.5 text-xs text-[#C2B9AA]">{c.nyeCrossDesc}</p>
+                </div>
+              </Link>
+              <Link
+                href={voyaClubHref}
+                className="group flex flex-col overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09] transition hover:border-[#EAE3D5]"
+              >
+                <div className="relative aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]">
+                  <Image
+                    src="/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp"
+                    alt="Voya Rooftop Milan"
+                    fill
+                    quality={92}
+                    sizes="(max-width: 768px) 78vw, 340px"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="font-mono text-xs font-bold uppercase text-[#EAE3D5]">
+                    {c.venueBannerEyebrow}
+                  </p>
+                  <h3 className="mt-1 font-display text-lg font-bold text-[#F6F1E7] group-hover:text-[#EAE3D5]">
+                    Voya Rooftop Milan
+                  </h3>
+                  <p className="mt-1.5 text-xs text-[#C2B9AA]">{c.venueBannerDesc}</p>
+                </div>
+              </Link>
+            </HumanEventCarousel>
+          </section>
         </div>
       </article>
       <SeoAuthorityHub lang={loc} />

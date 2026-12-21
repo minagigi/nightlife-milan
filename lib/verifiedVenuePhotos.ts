@@ -35,13 +35,13 @@ const SIGNORVINO_ASSET_KEYS: AssetKeys = [
 ];
 
 const PLAY_CLUB_ASSET_KEYS: AssetKeys = [
-  'play-club-milano-interior-01',
+  'play-club-milano-interior-02',
   'play-club-milano-interior-03',
-  'play-club-milano-interior-05',
+  'play-club-milano-interior-04',
   'play-club-milano-interior-07',
 ];
 
-const TOM_ASSET_KEYS: AssetKeys = ['tom-milano-01', 'tom-milano-02', 'tom-milano-03', 'tom-milano-04'];
+const TOM_ASSET_KEYS: AssetKeys = ['tom-milano-01', 'tom-milano-03', 'tom-milano-1', 'tom-milano-2'];
 
 const WEEKLY_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
   aria: ARIA_ASSET_KEYS,
