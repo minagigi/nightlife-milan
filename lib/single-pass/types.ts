@@ -273,6 +273,10 @@ export type OrderFulfillmentDetails = {
   operatorNotes?: string;
   /** Conferma automatica al cliente (email + WhatsApp) partita quando il biglietto è stato segnato acquistato. */
   autoDispatchAt?: string | null;
+  /** Sigillo per singolo canale: evita doppi invii email se un tentativo precedente aveva fallito solo su WhatsApp. */
+  autoDispatchEmailAt?: string | null;
+  /** Sigillo per singolo canale: evita doppi invii WhatsApp se un tentativo precedente aveva fallito solo sull'email. */
+  autoDispatchWhatsappAt?: string | null;
   /** Lingua usata per la conferma automatica. */
   autoDispatchLang?: string | null;
   /** Perché la conferma automatica non è partita: lo vede l'operatore nella scheda cliente. */
@@ -285,6 +289,8 @@ export type OrderOperationalOverrides = {
   eventDate?: string | null;
   eventName?: string;
   venueName?: string;
+  /** Indirizzo civico personalizzato dallo staff per la conferma al cliente (sovrascrive la mappa automatica). */
+  venueAddress?: string;
   listOrTableName?: string;
   arrivalTime?: string;
   guestCount?: number;

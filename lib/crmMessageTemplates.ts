@@ -1,10 +1,17 @@
-// Modelli di messaggio al cliente (email e WhatsApp) in IT/EN/FR/DE/ES, modificabili prima dell'invio.
-// Segnaposto: {nome} {evento} {locale} {data} {orario} {persone} {lista} {ordine} {importo} {documenti}.
+// Modelli di messaggio al cliente (email e WhatsApp) in 9 lingue, modificabili prima dell'invio.
+// Segnaposto: {nome} {evento} {locale} {indirizzo} {pacchetto} {data} {orario} {persone} {lista} {ordine} {importo} {documenti}.
 
-export type CrmTemplateKind = 'biglietti' | 'tavolo' | 'rifiuto_location' | 'segnalazione' | 'libero';
+export type CrmTemplateKind =
+  | 'prenotazione_confermata'
+  | 'biglietti'
+  | 'tavolo'
+  | 'rifiuto_location'
+  | 'segnalazione'
+  | 'libero';
 export type CrmTemplateLang = 'it' | 'en' | 'fr' | 'de' | 'es' | 'pt' | 'ru' | 'ar' | 'ro';
 
 export const TEMPLATE_KINDS: Array<{ id: CrmTemplateKind; label: string }> = [
+  { id: 'prenotazione_confermata', label: 'Prenotazione confermata (dettagli completi e indirizzo)' },
   { id: 'biglietti', label: 'Invio biglietti e dettagli ingresso' },
   { id: 'tavolo', label: 'Conferma tavolo VIP' },
   { id: 'rifiuto_location', label: 'Rifiuto prenotazione dalla location e rimborso' },
@@ -37,13 +44,17 @@ type Template = { subject: string; body: string };
 
 const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
   it: {
+    prenotazione_confermata: {
+      subject: 'Prenotazione confermata: {locale} · {data}',
+      body: `Ciao {nome},\nla tua prenotazione è confermata. Ecco il riepilogo completo con tutti i dettagli:\n\nLocation: {locale}\nIndirizzo: {indirizzo}\nEvento: {evento}\nFormula: {pacchetto}\nData: {data}\nOrario di arrivo: {orario}\nPersone: {persone}\nRiferimento prenotazione: {lista}\nImporto pagato: {importo}\nOrdine: {ordine}\n\nDocumenti della prenotazione: {documenti}\n\nAll'ingresso comunica il riferimento indicato sopra o mostra questa conferma dal telefono. Per qualsiasi necessità scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'I tuoi biglietti per {evento} · {data}',
-      body: `Ciao {nome},\necco i documenti della tua prenotazione per {evento} da {locale}, {data}.\n\nIngresso: {orario}\nPersone: {persone}\nNome in lista o tavolo: {lista}\n\nTrovi i biglietti in allegato e a questo link: {documenti}\n\nMostrali all'ingresso dal telefono, non serve stamparli. Per qualsiasi cosa scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
+      subject: 'Prenotazione confermata e biglietti: {evento} · {data}',
+      body: `Ciao {nome},\nla tua prenotazione per {evento} da {locale} ({data}) è confermata. Ecco tutti i dettagli e i documenti per l'ingresso:\n\nLocation: {locale}\nIndirizzo: {indirizzo}\nFormula: {pacchetto}\nData: {data}\nIngresso: {orario}\nPersone: {persone}\nNome in lista o riferimento: {lista}\nImporto pagato: {importo}\nOrdine: {ordine}\n\nTrovi i biglietti in allegato e a questo link: {documenti}\n\nMostrali all'ingresso dal telefono, non serve stamparli. Per qualsiasi cosa scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Tavolo confermato: {locale}, {data}',
-      body: `Ciao {nome},\nil tuo tavolo da {locale} per {evento} è confermato.\n\nData: {data}\nArrivo: {orario}\nPersone: {persone}\nNome al tavolo: {lista}\n\nAll'ingresso dai il nome indicato sopra e lo staff ti accompagna al tavolo. Se cambiano l'orario di arrivo o il numero di persone, scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
+      body: `Ciao {nome},\nil tuo tavolo da {locale} per {evento} è confermato. Ecco tutti i dettagli della prenotazione:\n\nLocation: {locale}\nIndirizzo: {indirizzo}\nFormula: {pacchetto}\nData: {data}\nArrivo: {orario}\nPersone: {persone}\nNome al tavolo o riferimento: {lista}\nImporto pagato: {importo}\nOrdine: {ordine}\n\nDocumenti della prenotazione: {documenti}\n\nAll'ingresso comunica il riferimento indicato sopra e lo staff ti accompagnerà al tavolo. Se cambiano l'orario di arrivo o il numero di persone, scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Aggiornamento sulla tua prenotazione da {locale} ({data})',
@@ -59,13 +70,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   en: {
+    prenotazione_confermata: {
+      subject: 'Booking confirmed: {locale} · {data}',
+      body: `Hi {nome},\nyour booking is confirmed. Here are all the details for your reservation:\n\nVenue: {locale}\nAddress: {indirizzo}\nEvent: {evento}\nPackage: {pacchetto}\nDate: {data}\nArrival time: {orario}\nGuests: {persone}\nReservation reference: {lista}\nTotal paid: {importo}\nOrder ID: {ordine}\n\nBooking documents: {documenti}\n\nGive the reservation reference above at the entrance or show this confirmation on your phone. If you need anything, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Your tickets for {evento} · {data}',
-      body: `Hi {nome},\nhere are the documents for your booking at {locale} for {evento}, {data}.\n\nEntry: {orario}\nGuests: {persone}\nName on the list or table: {lista}\n\nYour tickets are attached and also available here: {documenti}\n\nJust show them on your phone at the door, no need to print. If you need anything, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+      subject: 'Booking confirmed and tickets: {evento} · {data}',
+      body: `Hi {nome},\nyour booking at {locale} for {evento} ({data}) is confirmed. Here are all your details and entry documents:\n\nVenue: {locale}\nAddress: {indirizzo}\nPackage: {pacchetto}\nDate: {data}\nEntry: {orario}\nGuests: {persone}\nReservation reference: {lista}\nTotal paid: {importo}\nOrder ID: {ordine}\n\nYour tickets are attached and also available here: {documenti}\n\nJust show them on your phone at the door, no need to print. If you need anything, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Table confirmed: {locale}, {data}',
-      body: `Hi {nome},\nyour table at {locale} for {evento} is confirmed.\n\nDate: {data}\nArrival: {orario}\nGuests: {persone}\nTable name: {lista}\n\nGive the name above at the door and the staff will take you to your table. If your arrival time or group size changes, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+      body: `Hi {nome},\nyour table at {locale} for {evento} is confirmed. Here are all the details for your reservation:\n\nVenue: {locale}\nAddress: {indirizzo}\nPackage: {pacchetto}\nDate: {data}\nArrival: {orario}\nGuests: {persone}\nTable reference: {lista}\nTotal paid: {importo}\nOrder ID: {ordine}\n\nBooking documents: {documenti}\n\nGive the reference above at the door and the staff will escort you to your table. If your arrival time or group size changes, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Update on your booking at {locale} ({data})',
@@ -81,13 +96,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   fr: {
+    prenotazione_confermata: {
+      subject: 'Réservation confirmée : {locale} · {data}',
+      body: `Bonjour {nome},\nvotre réservation est confirmée. Voici le récapitulatif complet de votre soirée :\n\nÉtablissement : {locale}\nAdresse : {indirizzo}\nÉvénement : {evento}\nFormule : {pacchetto}\nDate : {data}\nHeure d'arrivée : {orario}\nPersonnes : {persone}\nRéférence de réservation : {lista}\nMontant réglé : {importo}\nCommande : {ordine}\n\nDocuments de réservation : {documenti}\n\nIndiquez cette référence à l'entrée ou présentez cette confirmation sur votre téléphone. Pour toute question, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Vos billets pour {evento} · {data}',
-      body: `Bonjour {nome},\nvoici les documents de votre réservation chez {locale} pour {evento}, le {data}.\n\nEntrée : {orario}\nPersonnes : {persone}\nNom sur la liste ou la table : {lista}\n\nVos billets sont en pièce jointe et disponibles ici : {documenti}\n\nPrésentez-les à l'entrée sur votre téléphone, inutile de les imprimer. Pour toute question, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
+      subject: 'Réservation confirmée et billets : {evento} · {data}',
+      body: `Bonjour {nome},\nvotre réservation chez {locale} pour {evento} ({data}) est confirmée. Voici tous les détails et vos documents d'entrée :\n\nÉtablissement : {locale}\nAdresse : {indirizzo}\nFormule : {pacchetto}\nDate : {data}\nEntrée : {orario}\nPersonnes : {persone}\nNom ou référence : {lista}\nMontant réglé : {importo}\nCommande : {ordine}\n\nVos billets sont en pièce jointe et disponibles ici : {documenti}\n\nPrésentez-les à l'entrée sur votre téléphone, inutile de les imprimer. Pour toute question, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Table confirmée : {locale}, {data}',
-      body: `Bonjour {nome},\nvotre table chez {locale} pour {evento} est confirmée.\n\nDate : {data}\nArrivée : {orario}\nPersonnes : {persone}\nNom de la table : {lista}\n\nDonnez ce nom à l'entrée et l'équipe vous accompagnera à votre table. Si l'heure d'arrivée ou le nombre de personnes change, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
+      body: `Bonjour {nome},\nvotre table chez {locale} pour {evento} est confirmée. Voici tous les détails de votre réservation :\n\nÉtablissement : {locale}\nAdresse : {indirizzo}\nFormule : {pacchetto}\nDate : {data}\nArrivée : {orario}\nPersonnes : {persone}\nNom de la table : {lista}\nMontant réglé : {importo}\nCommande : {ordine}\n\nDocuments de réservation : {documenti}\n\nDonnez ce nom à l'entrée et l'équipe vous accompagnera à votre table. Si l'heure d'arrivée ou le nombre de personnes change, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Information sur votre réservation chez {locale} ({data})',
@@ -103,13 +122,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   de: {
+    prenotazione_confermata: {
+      subject: 'Reservierung bestätigt: {locale} · {data}',
+      body: `Hallo {nome},\ndeine Reservierung ist bestätigt. Hier findest du alle Details im Überblick:\n\nLocation: {locale}\nAdresse: {indirizzo}\nEvent: {evento}\nPaket: {pacchetto}\nDatum: {data}\nAnkunftszeit: {orario}\nPersonen: {persone}\nReservierungsreferenz: {lista}\nBezahlter Betrag: {importo}\nBestellung: {ordine}\n\nReservierungsunterlagen: {documenti}\n\nNenn am Eingang einfach die Referenz oben oder zeig diese Bestätigung auf dem Handy vor. Bei Fragen schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Deine Tickets für {evento} · {data}',
-      body: `Hallo {nome},\nhier sind die Unterlagen zu deiner Reservierung im {locale} für {evento} am {data}.\n\nEinlass: {orario}\nPersonen: {persone}\nName auf der Liste oder am Tisch: {lista}\n\nDie Tickets findest du im Anhang und unter diesem Link: {documenti}\n\nZeig sie einfach am Eingang auf dem Handy vor, ausdrucken ist nicht nötig. Bei Fragen schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
+      subject: 'Reservierung bestätigt und Tickets: {evento} · {data}',
+      body: `Hallo {nome},\ndeine Reservierung im {locale} für {evento} am {data} ist bestätigt. Hier sind alle Details und deine Unterlagen für den Einlass:\n\nLocation: {locale}\nAdresse: {indirizzo}\nPaket: {pacchetto}\nDatum: {data}\nEinlass: {orario}\nPersonen: {persone}\nName oder Referenz: {lista}\nBezahlter Betrag: {importo}\nBestellung: {ordine}\n\nDie Tickets findest du im Anhang und unter diesem Link: {documenti}\n\nZeig sie einfach am Eingang auf dem Handy vor, ausdrucken ist nicht nötig. Bei Fragen schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Tisch bestätigt: {locale}, {data}',
-      body: `Hallo {nome},\ndein Tisch im {locale} für {evento} ist bestätigt.\n\nDatum: {data}\nAnkunft: {orario}\nPersonen: {persone}\nName am Tisch: {lista}\n\nNenn am Eingang den Namen oben, das Team bringt dich zu deinem Tisch. Wenn sich Ankunftszeit oder Personenzahl ändern, schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
+      body: `Hallo {nome},\ndein Tisch im {locale} für {evento} ist bestätigt. Hier sind alle Details deiner Reservierung:\n\nLocation: {locale}\nAdresse: {indirizzo}\nPaket: {pacchetto}\nDatum: {data}\nAnkunft: {orario}\nPersonen: {persone}\nName am Tisch: {lista}\nBezahlter Betrag: {importo}\nBestellung: {ordine}\n\nReservierungsunterlagen: {documenti}\n\nNenn am Eingang den Namen oben, das Team bringt dich zu deinem Tisch. Wenn sich Ankunftszeit oder Personenzahl ändern, schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Update zu deiner Reservierung im {locale} ({data})',
@@ -125,13 +148,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   es: {
+    prenotazione_confermata: {
+      subject: 'Reserva confirmada: {locale} · {data}',
+      body: `Hola {nome}:\ntu reserva está confirmada. Aquí tienes todos los detalles completos:\n\nLocal: {locale}\nDirección: {indirizzo}\nEvento: {evento}\nPaquete: {pacchetto}\nFecha: {data}\nHora de llegada: {orario}\nPersonas: {persone}\nReferencia de reserva: {lista}\nImporte pagado: {importo}\nPedido: {ordine}\n\nDocumentos de la reserva: {documenti}\n\nIndica esta referencia en la entrada o muestra esta confirmación desde el móvil. Si necesitas algo, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Tus entradas para {evento} · {data}',
-      body: `Hola {nome}:\naquí tienes los documentos de tu reserva en {locale} para {evento}, el {data}.\n\nEntrada: {orario}\nPersonas: {persone}\nNombre en la lista o la mesa: {lista}\n\nTienes las entradas adjuntas y también en este enlace: {documenti}\n\nEnséñalas en la puerta desde el móvil, no hace falta imprimirlas. Si necesitas algo, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+      subject: 'Reserva confirmada y entradas: {evento} · {data}',
+      body: `Hola {nome}:\ntu reserva en {locale} para {evento} ({data}) está confirmada. Aquí tienes todos los detalles y los documentos de acceso:\n\nLocal: {locale}\nDirección: {indirizzo}\nPaquete: {pacchetto}\nFecha: {data}\nEntrada: {orario}\nPersonas: {persone}\nNombre o referencia: {lista}\nImporte pagado: {importo}\nPedido: {ordine}\n\nTienes las entradas adjuntas y también en este enlace: {documenti}\n\nEnséñalas en la puerta desde el móvil, no hace falta imprimirlas. Si necesitas algo, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Mesa confirmada: {locale}, {data}',
-      body: `Hola {nome}:\ntu mesa en {locale} para {evento} está confirmada.\n\nFecha: {data}\nLlegada: {orario}\nPersonas: {persone}\nNombre de la mesa: {lista}\n\nDa este nombre en la puerta y el equipo te acompañará a tu mesa. Si cambia la hora de llegada o el número de personas, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+      body: `Hola {nome}:\ntu mesa en {locale} para {evento} está confirmada. Aquí tienes todos los detalles de tu reserva:\n\nLocal: {locale}\nDirección: {indirizzo}\nPaquete: {pacchetto}\nFecha: {data}\nLlegada: {orario}\nPersonas: {persone}\nNombre de la mesa: {lista}\nImporte pagado: {importo}\nPedido: {ordine}\n\nDocumentos de la reserva: {documenti}\n\nDa este nombre en la puerta y el equipo te acompañará a tu mesa. Si cambia la hora de llegada o el número de personas, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Actualización sobre tu reserva en {locale} ({data})',
@@ -147,13 +174,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   pt: {
+    prenotazione_confermata: {
+      subject: 'Reserva confirmada: {locale} · {data}',
+      body: `Olá {nome},\na sua reserva está confirmada. Aqui estão todos os detalhes completos:\n\nEspaço: {locale}\nMorada: {indirizzo}\nEvento: {evento}\nPacote: {pacchetto}\nData: {data}\nHora de chegada: {orario}\nPessoas: {persone}\nReferência da reserva: {lista}\nValor pago: {importo}\nPedido: {ordine}\n\nDocumentos da reserva: {documenti}\n\nIndique esta referência à entrada ou mostre esta confirmação no telemóvel. Para qualquer questão, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Os seus bilhetes para {evento} · {data}',
-      body: `Olá {nome},\naqui estão os documentos da sua reserva no {locale} para {evento}, {data}.\n\nEntrada: {orario}\nPessoas: {persone}\nNome na lista ou na mesa: {lista}\n\nOs bilhetes seguem em anexo e também neste link: {documenti}\n\nBasta mostrá-los à entrada no telemóvel, não precisa de os imprimir. Para qualquer coisa, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
+      subject: 'Reserva confirmada e bilhetes: {evento} · {data}',
+      body: `Olá {nome},\na sua reserva no {locale} para {evento} ({data}) está confirmada. Aqui estão todos os detalhes e documentos de entrada:\n\nEspaço: {locale}\nMorada: {indirizzo}\nPacote: {pacchetto}\nData: {data}\nEntrada: {orario}\nPessoas: {persone}\nNome ou referência: {lista}\nValor pago: {importo}\nPedido: {ordine}\n\nOs bilhetes seguem em anexo e também neste link: {documenti}\n\nBasta mostrá-los à entrada no telemóvel, não precisa de os imprimir. Para qualquer coisa, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Mesa confirmada: {locale}, {data}',
-      body: `Olá {nome},\na sua mesa no {locale} para {evento} está confirmada.\n\nData: {data}\nChegada: {orario}\nPessoas: {persone}\nNome da mesa: {lista}\n\nIndique este nome à entrada e a equipa acompanha-o até à mesa. Se a hora de chegada ou o número de pessoas mudar, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
+      body: `Olá {nome},\na sua mesa no {locale} para {evento} está confirmada. Aqui estão todos os detalhes da sua reserva:\n\nEspaço: {locale}\nMorada: {indirizzo}\nPacote: {pacchetto}\nData: {data}\nChegada: {orario}\nPessoas: {persone}\nNome da mesa: {lista}\nValor pago: {importo}\nPedido: {ordine}\n\nDocumentos da reserva: {documenti}\n\nIndique este nome à entrada e a equipa acompanha-o até à mesa. Se a hora de chegada ou o número de pessoas mudar, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Atualização sobre a sua reserva no {locale} ({data})',
@@ -169,13 +200,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   ru: {
+    prenotazione_confermata: {
+      subject: 'Бронирование подтверждено: {locale} · {data}',
+      body: `Здравствуйте, {nome},\nваше бронирование подтверждено. Полная информация по вашему заказу:\n\nЗаведение: {locale}\nАдрес: {indirizzo}\nСобытие: {evento}\nПакет: {pacchetto}\nДата: {data}\nВремя прибытия: {orario}\nГостей: {persone}\nНомер или имя бронирования: {lista}\nОплачено: {importo}\nЗаказ: {ordine}\n\nДокументы бронирования: {documenti}\n\nНазовите номер бронирования на входе или покажите это подтверждение с телефона. По любым вопросам пишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Ваши билеты на {evento} · {data}',
-      body: `Здравствуйте, {nome},\nприсылаем документы по вашему бронированию в {locale} на {evento}, {data}.\n\nВход: {orario}\nГостей: {persone}\nИмя в списке или за столом: {lista}\n\nБилеты во вложении и по ссылке: {documenti}\n\nПокажите их на входе с телефона, распечатывать не нужно. По любым вопросам пишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
+      subject: 'Бронирование подтверждено и ваши билеты: {evento} · {data}',
+      body: `Здравствуйте, {nome},\nваше бронирование в {locale} на {evento} ({data}) подтверждено. Все детали и документы для входа:\n\nЗаведение: {locale}\nАдрес: {indirizzo}\nПакет: {pacchetto}\nДата: {data}\nВход: {orario}\nГостей: {persone}\nИмя или номер брони: {lista}\nОплачено: {importo}\nЗаказ: {ordine}\n\nБилеты во вложении и по ссылке: {documenti}\n\nПокажите их на входе с телефона, распечатывать не нужно. По любым вопросам пишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Стол подтверждён: {locale}, {data}',
-      body: `Здравствуйте, {nome},\nваш стол в {locale} на {evento} подтверждён.\n\nДата: {data}\nПриезд: {orario}\nГостей: {persone}\nИмя за столом: {lista}\n\nНазовите это имя на входе, и персонал проводит вас к столу. Если изменится время приезда или число гостей, напишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
+      body: `Здравствуйте, {nome},\nваш стол в {locale} на {evento} подтверждён. Все детали вашего бронирования:\n\nЗаведение: {locale}\nАдрес: {indirizzo}\nПакет: {pacchetto}\nДата: {data}\nПриезд: {orario}\nГостей: {persone}\nИмя за столом: {lista}\nОплачено: {importo}\nЗаказ: {ordine}\n\nДокументы бронирования: {documenti}\n\nНазовите это имя на входе, и персонал проводит вас к столу. Если изменится время приезда или число гостей, напишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Новости по вашему бронированию в {locale} ({data})',
@@ -191,13 +226,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   ar: {
+    prenotazione_confermata: {
+      subject: 'تم تأكيد الحجز: {locale} · {data}',
+      body: `مرحبًا {nome},\nتم تأكيد حجزك. إليك جميع تفاصيل الحجز الكاملة:\n\nالمكان: {locale}\nالعنوان: {indirizzo}\nالفعالية: {evento}\nالباقة: {pacchetto}\nالتاريخ: {data}\nوقت الوصول: {orario}\nعدد الأشخاص: {persone}\nمرجع الحجز: {lista}\nالمبلغ المدفوع: {importo}\nرقم الطلب: {ordine}\n\nمستندات الحجز: {documenti}\n\nاذكر مرجع الحجز أعلاه عند المدخل أو اعرض هذا التأكيد من هاتفك. لأي استفسار راسلنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'تذاكرك لـ {evento} · {data}',
-      body: `مرحبًا {nome},\nنرسل لك مستندات حجزك في {locale} لـ {evento} بتاريخ {data}.\n\nالدخول: {orario}\nعدد الأشخاص: {persone}\nالاسم في القائمة أو على الطاولة: {lista}\n\nالتذاكر مرفقة وكذلك على هذا الرابط: {documenti}\n\nاعرضها عند المدخل من هاتفك، لا حاجة إلى طباعتها. لأي استفسار اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
+      subject: 'تم تأكيد الحجز وتذاكرك لـ {evento} · {data}',
+      body: `مرحبًا {nome},\nتم تأكيد حجزك في {locale} لـ {evento} بتاريخ {data}. إليك جميع التفاصيل ومستندات الدخول:\n\nالمكان: {locale}\nالعنوان: {indirizzo}\nالباقة: {pacchetto}\nالتاريخ: {data}\nالدخول: {orario}\nعدد الأشخاص: {persone}\nالاسم أو مرجع الحجز: {lista}\nالمبلغ المدفوع: {importo}\nرقم الطلب: {ordine}\n\nالتذاكر مرفقة وكذلك على هذا الرابط: {documenti}\n\nاعرضها عند المدخل من هاتفك، لا حاجة إلى طباعتها. لأي استفسار اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'تم تأكيد الطاولة: {locale}، {data}',
-      body: `مرحبًا {nome},\nتم تأكيد طاولتك في {locale} لـ {evento}.\n\nالتاريخ: {data}\nالوصول: {orario}\nعدد الأشخاص: {persone}\nالاسم على الطاولة: {lista}\n\nاذكر هذا الاسم عند المدخل وسيرافقك الفريق إلى طاولتك. إذا تغيّر وقت الوصول أو عدد الأشخاص اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
+      body: `مرحبًا {nome},\nتم تأكيد طاولتك في {locale} لـ {evento}. إليك جميع تفاصيل الحجز:\n\nالمكان: {locale}\nالعنوان: {indirizzo}\nالباقة: {pacchetto}\nالتاريخ: {data}\nالوصول: {orario}\nعدد الأشخاص: {persone}\nالاسم على الطاولة: {lista}\nالمبلغ المدفوع: {importo}\nرقم الطلب: {ordine}\n\nمستندات الحجز: {documenti}\n\nاذكر هذا الاسم عند المدخل وسيرافقك الفريق إلى طاولتك. إذا تغيّر وقت الوصول أو عدد الأشخاص اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'تحديث بخصوص حجزك في {locale} ({data})',
@@ -213,13 +252,17 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     },
   },
   ro: {
+    prenotazione_confermata: {
+      subject: 'Rezervare confirmată: {locale} · {data}',
+      body: `Bună {nome},\nrezervarea ta este confirmată. Iată toate detaliile complete:\n\nLocație: {locale}\nAdresă: {indirizzo}\nEveniment: {evento}\nPachet: {pacchetto}\nData: {data}\nOra sosirii: {orario}\nPersoane: {persone}\nReferință rezervare: {lista}\nSumă achitată: {importo}\nComandă: {ordine}\n\nDocumentele rezervării: {documenti}\n\nComunică referința de mai sus la intrare sau arată această confirmare de pe telefon. Pentru orice întrebare scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
+    },
     biglietti: {
-      subject: 'Biletele tale pentru {evento} · {data}',
-      body: `Bună {nome},\nîți trimitem documentele rezervării tale la {locale} pentru {evento}, {data}.\n\nIntrare: {orario}\nPersoane: {persone}\nNumele pe listă sau la masă: {lista}\n\nBiletele sunt atașate și disponibile și la acest link: {documenti}\n\nArată-le la intrare de pe telefon, nu trebuie printate. Pentru orice întrebare scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
+      subject: 'Rezervare confirmată și biletele tale pentru {evento} · {data}',
+      body: `Bună {nome},\nrezervarea ta la {locale} pentru {evento} ({data}) este confirmată. Iată toate detaliile și documentele pentru intrare:\n\nLocație: {locale}\nAdresă: {indirizzo}\nPachet: {pacchetto}\nData: {data}\nIntrare: {orario}\nPersoane: {persone}\nNume sau referință: {lista}\nSumă achitată: {importo}\nComandă: {ordine}\n\nBiletele sunt atașate și disponibile și la acest link: {documenti}\n\nArată-le la intrare de pe telefon, nu trebuie printate. Pentru orice întrebare scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
     },
     tavolo: {
       subject: 'Masă confirmată: {locale}, {data}',
-      body: `Bună {nome},\nmasa ta la {locale} pentru {evento} este confirmată.\n\nData: {data}\nSosire: {orario}\nPersoane: {persone}\nNumele la masă: {lista}\n\nSpune numele de mai sus la intrare și echipa te conduce la masă. Dacă se schimbă ora sosirii sau numărul de persoane, scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
+      body: `Bună {nome},\nmasa ta la {locale} pentru {evento} este confirmată. Iată toate detaliile rezervării tale:\n\nLocație: {locale}\nAdresă: {indirizzo}\nPachet: {pacchetto}\nData: {data}\nSosire: {orario}\nPersoane: {persone}\nNumele la masă: {lista}\nSumă achitată: {importo}\nComandă: {ordine}\n\nDocumentele rezervării: {documenti}\n\nSpune numele de mai sus la intrare și echipa te conduce la masă. Dacă se schimbă ora sosirii sau numărul de persoane, scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
     },
     rifiuto_location: {
       subject: 'Veste despre rezervarea ta la {locale} ({data})',
@@ -272,10 +315,50 @@ export function templateLangForLocale(locale: string | null | undefined): CrmTem
   return isTemplateLang(code) ? code : 'en';
 }
 
+function stripLinesWithPlaceholder(text: string, token: string): string {
+  return text
+    .split('\n')
+    .filter((line) => !line.includes(token))
+    .join('\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+/**
+ * Secondo passaggio dedicato al solo segnaposto {documenti}: se non ci sono link allegati,
+ * rimuove la riga che lo contiene senza lasciare righe vuote o trattini '-'.
+ */
+export function resolveTemplateDocuments(text: string, documentLinksText: string): string {
+  const clean = (documentLinksText || '').trim();
+  if (!clean) return stripLinesWithPlaceholder(text, '{documenti}');
+  return text.replace(/\{documenti\}/g, () => clean).replace(/\n{3,}/g, '\n\n').trim();
+}
+
 export function fillTemplate(text: string, values: Record<string, string>): string {
-  return text.replace(/\{(nome|evento|locale|data|orario|persone|lista|ordine|importo|documenti)\}/g, (_, key: string) =>
-    (values[key] || '').trim() || '-',
+  const keys = Object.keys(values);
+  if (keys.length === 1 && keys[0] === 'documenti') {
+    return resolveTemplateDocuments(text, values.documenti || '');
+  }
+  let out = text;
+  if (!(values.indirizzo || '').trim()) {
+    out = stripLinesWithPlaceholder(out, '{indirizzo}');
+  }
+  if (!(values.pacchetto || '').trim()) {
+    out = stripLinesWithPlaceholder(out, '{pacchetto}');
+  }
+  if ('documenti' in values && values.documenti !== '{documenti}' && !(values.documenti || '').trim()) {
+    out = stripLinesWithPlaceholder(out, '{documenti}');
+  }
+  out = out.replace(
+    /\{(nome|evento|locale|indirizzo|pacchetto|data|orario|persone|lista|ordine|importo|documenti)\}/g,
+    (_, key: string) => {
+      if (key === 'documenti' && (!('documenti' in values) || values.documenti === '{documenti}')) {
+        return '{documenti}';
+      }
+      return (values[key] || '').trim() || '-';
+    },
   );
+  return out.replace(/\n{3,}/g, '\n\n').trim();
 }
 
 export function renderTemplate(

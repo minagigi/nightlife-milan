@@ -47,15 +47,23 @@ import {
   resolveOrderFeeEarnings,
   resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
+import { autoDispatchLanguage } from '@/lib/crmAutoDispatch';
 import {
   TEMPLATE_KINDS,
   TEMPLATE_LANGS,
   isTemplateLang,
   renderTemplate,
+  resolveTemplateDocuments,
   templateLangForLocale,
   type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
-import { formatOrderAmountForCustomer, loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
+import {
+  conciergeProductHintsForOrder,
+  formatOrderAmountForCustomer,
+  loadCustomer360,
+  templateValuesForOrder,
+} from '@/lib/crmOperations';
+import { resolveOrderVenueAddress, resolveOrderVenueDisplayName } from '@/lib/crmVenueAddress';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
@@ -238,6 +246,7 @@ function ConfirmBlockedCheckbox({ required }: { required?: boolean }) {
 function OrderCard({
   order,
   customer,
+  profile,
   locale,
   lang,
   back,
@@ -247,6 +256,7 @@ function OrderCard({
 }: {
   order: SinglePassOrder;
   customer: Customer360;
+  profile: CrmCustomerProfile | null;
   locale: string;
   lang: CrmTemplateLang;
   back: string | null;
@@ -266,7 +276,13 @@ function OrderCard({
   const margin = netMarginCents(order);
   const feePct = Math.round((order.feeRate || 0) * 100);
   const docs = order.documents || [];
-  const values = templateValuesForOrder(order, customer.fullName);
+  const extraHints = conciergeProductHintsForOrder(order, profile);
+  const rawValues = templateValuesForOrder(order, profile?.fullName || customer.fullName, lang, extraHints);
+  const values = docs.length === 0 ? { ...rawValues, documenti: '' } : rawValues;
+  const autoVenueAddress = resolveOrderVenueAddress({
+    ...order,
+    operational: order.operational ? { ...order.operational, venueAddress: '' } : undefined,
+  });
   const phone = (order.customer.whatsapp || customer.phones[0] || '').replace(/\D/g, '');
   const docLinks = docs.map((d) => signedDocumentUrl(d.id)).join('\n');
   const realCustomerEmail =
@@ -453,7 +469,7 @@ function OrderCard({
               </h3>
               <p className="c360-muted" style={{ margin: '2px 0 0' }}>
                 {isResOnly
-                  ? 'Ordine senza biglietti, cena completa o tavolo completo: conferma il lavoro fatto (senza notifiche al cliente) oppure registra il rifiuto della location con rimborso ed email.'
+                  ? 'Ordine senza biglietti fisici: conferma il lavoro fatto (oppure segna il lead «Confermato ed evaso» per inviare subito email e WhatsApp con dettagli e indirizzo) o registra il rifiuto della location con rimborso.'
                   : 'Ordine classificato come acquisto completo (biglietti, cena completa o tavolo). Puoi passarlo a sola prenotazione se hai incassato solo la quota di prenotazione.'}
               </p>
             </div>
@@ -540,7 +556,7 @@ function OrderCard({
                 <input type="hidden" name="originView" value="customer" />
                 <h3 style={{ margin: 0, color: '#14532d' }}>Esito positivo · Prenotazione effettuata</h3>
                 <p className="c360-muted" style={{ margin: 0 }}>
-                  Segna il lavoro come completato. Al cliente finale <strong>non arriverà alcuna notifica</strong> (né email né WhatsApp).
+                  Segna la prenotazione come effettuata{docs.length > 0 ? ' e invia la conferma con i documenti caricati.' : ' (senza documenti allegati non invia notifiche; usa «Confermato ed evaso» per inviare subito email + WhatsApp col riepilogo e l’indirizzo).'}
                 </p>
                 <label>
                   Nota interna o riferimento locale (facoltativo)
@@ -743,7 +759,7 @@ function OrderCard({
               <textarea name="operatorNotes" defaultValue={order.fulfillment?.operatorNotes || ''} />
             </label>
             <div className="c360-span">
-              <button type="submit" className="c360-btn">Salva gestione biglietto</button>
+              <CrmSubmitButton className="c360-btn">Salva gestione biglietto</CrmSubmitButton>
             </div>
           </form>
         </details>
@@ -796,7 +812,16 @@ function OrderCard({
           </label>
           <label>
             Locale
-            <input type="text" name="venueName" defaultValue={order.operational?.venueName || order.items[0]?.venueName || ''} />
+            <input type="text" name="venueName" defaultValue={resolveOrderVenueDisplayName(order)} />
+          </label>
+          <label className="c360-span">
+            Indirizzo location (incluso nella conferma email e WhatsApp; vuoto = indirizzo automatico della location)
+            <input
+              type="text"
+              name="venueAddress"
+              defaultValue={order.operational?.venueAddress || ''}
+              placeholder={autoVenueAddress || 'Es. Via ..., Milano'}
+            />
           </label>
           <label>
             Evento
@@ -864,7 +889,9 @@ function OrderCard({
         <div style={{ display: 'grid', gap: 16, marginTop: 10 }}>
           {TEMPLATE_KINDS.map((t) => {
             const rendered = renderTemplate(t.id, lang, values);
-            const waText = rendered.body.replace('{documenti}', docLinks || '-');
+            const waText = resolveTemplateDocuments(rendered.body, docLinks);
+            const isConfirmTemplate =
+              t.id === 'prenotazione_confermata' || t.id === 'biglietti' || t.id === 'tavolo';
             return (
               <div key={t.id} className="c360-card" style={{ display: 'grid', gap: 10, background: '#fbfaf7' }}>
                 <form action={sendCommunicationAction} style={{ display: 'grid', gap: 10 }}>
@@ -878,23 +905,23 @@ function OrderCard({
                   </label>
                   <label>
                     Testo (modificabile; {'{documenti}'} diventa il link ai file scelti)
-                    <textarea name="body" rows={9} defaultValue={rendered.body} />
+                    <textarea name="body" rows={11} defaultValue={rendered.body} />
                   </label>
                   {docs.length > 0 && (
                     <fieldset style={{ border: '1px solid #d6d2c8', padding: 10 }}>
                       <legend>Allega</legend>
                       {docs.map((d) => (
                         <label key={d.id} style={{ display: 'flex', gap: 8, alignItems: 'center', minHeight: 44, fontWeight: 400 }}>
-                          <input type="checkbox" name="docIds" value={d.id} defaultChecked={t.id === 'biglietti' || t.id === 'tavolo'} />
+                          <input type="checkbox" name="docIds" value={d.id} defaultChecked={isConfirmTemplate} />
                           {d.filename}
                         </label>
                       ))}
                     </fieldset>
                   )}
-                  {t.id === 'biglietti' && (
+                  {isConfirmTemplate && (
                     <label style={{ display: 'flex', gap: 8, alignItems: 'center', minHeight: 44, fontWeight: 400 }}>
                       <input type="checkbox" name="markSent" defaultChecked />
-                      Dopo l&apos;invio segna l&apos;ordine come inviato al cliente e il lead come confermato
+                      Dopo l&apos;invio segna l&apos;ordine come inviato al cliente e il lead come confermato ed evaso
                     </label>
                   )}
                   {doNotContact && <ConfirmBlockedCheckbox />}
@@ -1006,7 +1033,11 @@ export default async function Customer360Page({
   );
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const langParam = typeof query.lingua === 'string' ? query.lingua : '';
-  const lang: CrmTemplateLang = isTemplateLang(langParam) ? langParam : templateLangForLocale(customer.orders[0]?.locale || profile?.language);
+  const lang: CrmTemplateLang = isTemplateLang(langParam)
+    ? langParam
+    : customer.orders[0]
+      ? autoDispatchLanguage(profile?.language || customer.language, customer.orders[0])
+      : templateLangForLocale(profile?.language || customer.language);
   // Lingua dei messaggi scelta a mano: va conservata nei moduli, altrimenti dopo un salvataggio si perde.
   const lingua = isTemplateLang(langParam) ? langParam : '';
   const notice = typeof query.esito === 'string' ? query.esito : uploadNotice(query.upload);
@@ -1243,7 +1274,7 @@ export default async function Customer360Page({
                   <input type="text" name="tags" defaultValue={(profile?.tags || []).join(', ')} placeholder="VIP, Capodanno, gruppo" />
                 </label>
                 <div className="c360-span">
-                  <button type="submit" className="c360-btn">Salva lavorazione</button>
+                  <CrmSubmitButton className="c360-btn">Salva lavorazione</CrmSubmitButton>
                 </div>
               </form>
               {profile?.conciergeLead && (
@@ -1280,6 +1311,7 @@ export default async function Customer360Page({
               key={o.id}
               order={o}
               customer={customer}
+              profile={profile}
               locale={locale}
               lang={lang}
               back={back}

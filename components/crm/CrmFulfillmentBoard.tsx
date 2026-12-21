@@ -461,7 +461,9 @@ export default function CrmFulfillmentBoard({
                   {status === 'da_acquistare' && isResOnly && (
                     <>
                       <span className="c360-muted" style={{ fontSize: 13 }}>
-                        Confermando il lavoro fatto non parte alcuna notifica al cliente.
+                        {(o.documents || []).length > 0
+                          ? 'Confermando il lavoro fatto partono email e WhatsApp con il documento caricato.'
+                          : 'Senza allegati segna solo il lavoro interno; per inviare subito email + WhatsApp con dettagli e indirizzo sposta il cliente in «Confermato ed evaso».'}
                       </span>
                       <details>
                         <summary style={{ color: '#b52d16', fontSize: 14 }}>

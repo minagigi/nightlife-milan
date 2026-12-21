@@ -150,8 +150,11 @@ export async function confirmReservationDoneAction(form: FormData): Promise<void
   const orderId = field(form, 'orderId');
   const notes = field(form, 'operatorNotes');
   const res = await confirmReservationDoneOrder(id, orderId, notes ? { operatorNotes: notes } : undefined);
+  const sentAuto = Boolean(res.order?.fulfillment?.autoDispatchAt);
   const notice = res.ok
-    ? `Prenotazione confermata per l'ordine ${orderId}. Nessuna notifica è stata inviata al cliente.`
+    ? sentAuto
+      ? `Prenotazione confermata per l'ordine ${orderId}: conferma inviata al cliente via email e WhatsApp.`
+      : `Prenotazione confermata internamente per l'ordine ${orderId}. Per inviare email e WhatsApp con tutti i dettagli e l'indirizzo, carica un documento oppure segna il lead «Confermato ed evaso».`
     : `Conferma non riuscita: ${res.error || 'errore'}`;
   finishOrderAction(form, id, orderId, notice);
 }
@@ -294,23 +297,38 @@ export async function deleteCustomerNoteAction(form: FormData): Promise<void> {
 
 export async function savePipelineAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
+  const base = crmBase(field(form, 'locale'));
   const { id, path } = customerPath(form);
-  await updateCustomerPipeline(id, {
+  const res = await updateCustomerPipeline(id, {
     leadStage: field(form, 'leadStage'),
     followUpAt: field(form, 'followUpAt'),
     followUpReason: field(form, 'followUpReason'),
     tags: field(form, 'tags'),
   });
-  done(form, path, 'Lavorazione del lead aggiornata');
+  revalidatePath(base);
+  revalidatePath(`${base}/single-pass`);
+  let notice = 'Lavorazione del lead aggiornata';
+  if (res.dispatchedOrderIds.length > 0 && res.dispatchErrors.length === 0) {
+    notice = `Confermato ed evaso: conferma prenotazione inviata al cliente (email + WhatsApp) per ${res.dispatchedOrderIds.join(', ')}.`;
+  } else if (res.dispatchedOrderIds.length > 0 && res.dispatchErrors.length > 0) {
+    notice = `Conferma inviata per ${res.dispatchedOrderIds.join(', ')}; attenzione su ${res.dispatchErrors.map((e) => `${e.orderId} (${e.error})`).join('; ')}.`;
+  } else if (res.dispatchErrors.length > 0) {
+    notice = `Invio conferma non completato: ${res.dispatchErrors.map((e) => `${e.orderId}: ${e.error}`).join('; ')}.`;
+  }
+  done(form, path, notice);
 }
 
 export async function saveFulfillmentAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
+  const base = crmBase(field(form, 'locale'));
   const { id, path } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const prevOrder = await getOrderById(orderId);
+  const wasAlreadyDispatched = Boolean(prevOrder?.fulfillment?.autoDispatchAt);
   const hasVenueStatus = form.has('venuePayoutStatus');
   const hasVenuePaidAt = form.has('venuePaidAt');
   const hasVenueNote = form.has('venuePayoutNote');
-  await updateOrderFulfillment(id, field(form, 'orderId'), {
+  const saved = await updateOrderFulfillment(id, orderId, {
     status: field(form, 'status'),
     supplier: field(form, 'supplier'),
     externalReference: field(form, 'externalReference'),
@@ -321,7 +339,15 @@ export async function saveFulfillmentAction(form: FormData): Promise<void> {
     ...(hasVenuePaidAt ? { venuePaidAt: field(form, 'venuePaidAt') } : {}),
     ...(hasVenueNote ? { venuePayoutNote: field(form, 'venuePayoutNote') } : {}),
   });
-  done(form, path, 'Gestione biglietto e pagamento locale salvati');
+  revalidatePath(base);
+  revalidatePath(`${base}/single-pass`);
+  const notice =
+    !wasAlreadyDispatched && saved?.fulfillment?.autoDispatchAt
+      ? `Gestione biglietto salvata: conferma prenotazione inviata al cliente (email + WhatsApp) per ${orderId}.`
+      : saved?.fulfillment?.autoDispatchError && !saved?.fulfillment?.autoDispatchAt
+        ? `Gestione biglietto salvata. ${saved.fulfillment.autoDispatchError}`
+        : 'Gestione biglietto e pagamento locale salvati';
+  done(form, path, notice);
 }
 
 /** Segna in 1 clic se l'ordine è già stato pagato al locale o è ancora da pagare al locale. */
@@ -402,6 +428,7 @@ export async function saveOperationalAction(form: FormData): Promise<void> {
     eventDate: field(form, 'eventDate'),
     eventName: field(form, 'eventName'),
     venueName: field(form, 'venueName'),
+    ...(form.has('venueAddress') ? { venueAddress: field(form, 'venueAddress') } : {}),
     listOrTableName: field(form, 'listOrTableName'),
     arrivalTime: field(form, 'arrivalTime'),
     guestCount: field(form, 'guestCount'),

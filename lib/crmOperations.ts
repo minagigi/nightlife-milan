@@ -29,10 +29,12 @@ import {
   loadNoMergeTokens,
   profileIndexEntry,
   readCustomerProfile,
+  readMergedCustomerProfile,
   resolveCustomerIdForIdentity,
   updateCustomerProfile,
   upsertIndexEntries,
   type CrmCommunication,
+  type CrmCustomerProfile,
   type Customer360,
   type CrmCustomerIndexEntry,
   type LeadStage,
@@ -44,6 +46,7 @@ import {
 } from '@/lib/crmDocuments';
 import {
   effectiveFulfillmentStatus,
+  isReservationOnlyOrder,
   onOrderPaid,
   orderEventDate,
   orderHeadline,
@@ -51,8 +54,10 @@ import {
 } from '@/lib/crmFulfillment';
 import {
   AUTO_DISPATCH_SKIP_LABELS,
+  PIPELINE_CONFIRMED_ELIGIBLE_STATUSES,
   decideAutoDispatch,
   type AutoDispatchSkipReason,
+  type DecideAutoDispatchOptions,
 } from '@/lib/crmAutoDispatch';
 import {
   customerIdForOrder,
@@ -61,13 +66,14 @@ import {
   normalizeCustomerEmail,
 } from '@/lib/crmIdentity';
 import {
-  fillTemplate,
   isTemplateKind,
   renderTemplate,
+  resolveTemplateDocuments,
   templateLangForLocale,
   type CrmTemplateKind,
   type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
+import { resolveOrderVenueAddress, resolveOrderVenueDisplayName } from '@/lib/crmVenueAddress';
 import { resolveCustomerRecoveryLocale } from '@/lib/crmRecoveryLocale';
 import {
   enqueueWhatsappOutboxItem,
@@ -299,12 +305,12 @@ export async function updateOrderFulfillment(
   });
   if (prev?.status !== status) {
     await logActivity(groupCustomerId, 'stato', `Ordine ${orderId}: stato biglietto "${status.replace(/_/g, ' ')}"`, orderId);
-    // Biglietto segnato acquistato (o prenotazione confermata): la conferma al cliente parte da sé
-    // e porta l'ordine a «confermato ed evaso». Regola di Luigi, 11 dic 2026.
-    if (status === 'acquistato_da_inviare' || status === 'prenotazione_confermata') {
-      const esito = await autoDispatchOrderConfirmation(groupCustomerId, orderId);
-      if (esito.sent) return (await getOrderById(orderId)) || saved;
-    }
+  }
+  // Biglietto segnato acquistato (o prenotazione confermata): la conferma al cliente parte da sé
+  // anche risalvando lo stesso stato dopo aver caricato i documenti, e porta l'ordine a «confermato ed evaso».
+  if (status === 'acquistato_da_inviare' || status === 'prenotazione_confermata') {
+    await autoDispatchOrderConfirmation(groupCustomerId, orderId);
+    return (await getOrderById(orderId)) || saved;
   }
   return saved;
 }
@@ -736,7 +742,7 @@ export async function rejectReservationAndRefundOrder(input: {
     eurCents: refundedEurCents,
   });
   const values = {
-    ...templateValuesForOrder(savedOrder, customerName),
+    ...templateValuesForOrder(savedOrder, customerName, lang),
     importo: amountFormatted,
   };
   const rendered = renderTemplate('rifiuto_location', lang, values);
@@ -819,13 +825,26 @@ export async function rejectReservationAndRefundOrder(input: {
 
 export async function updateOrderOperational(
   orderId: string,
-  input: { eventDate?: string; eventName?: string; venueName?: string; listOrTableName?: string; arrivalTime?: string; guestCount?: string; notes?: string },
+  input: {
+    eventDate?: string;
+    eventName?: string;
+    venueName?: string;
+    venueAddress?: string;
+    listOrTableName?: string;
+    arrivalTime?: string;
+    guestCount?: string;
+    notes?: string;
+  },
 ): Promise<SinglePassOrder | null> {
   const order = await getOrderById(orderId);
   if (!order) return null;
   const nowIso = new Date().toISOString();
   const eventDate = input.eventDate ? parseEventDateToIso(input.eventDate) : null;
   const guests = Number.parseInt(input.guestCount || '', 10);
+  const nextVenueAddress =
+    input.venueAddress !== undefined
+      ? input.venueAddress.trim().slice(0, 240)
+      : (order.operational?.venueAddress || '').trim().slice(0, 240);
   return saveOrder({
     ...order,
     eventDate: eventDate || order.eventDate || null,
@@ -834,6 +853,7 @@ export async function updateOrderOperational(
       eventDate: eventDate || order.operational?.eventDate || null,
       eventName: (input.eventName ?? order.operational?.eventName ?? '').slice(0, 160),
       venueName: (input.venueName ?? order.operational?.venueName ?? '').slice(0, 160),
+      venueAddress: nextVenueAddress,
       listOrTableName: (input.listOrTableName ?? order.operational?.listOrTableName ?? '').slice(0, 160),
       arrivalTime: (input.arrivalTime ?? order.operational?.arrivalTime ?? '').slice(0, 60),
       ...(Number.isFinite(guests) && guests > 0 ? { guestCount: guests } : order.operational?.guestCount ? { guestCount: order.operational.guestCount } : {}),
@@ -865,20 +885,177 @@ export async function setOrderArrival(
   });
 }
 
-/** Valori per i modelli di messaggio ricavati dall'ordine. */
-export function templateValuesForOrder(order: SinglePassOrder | null, fullName: string): Record<string, string> {
+const DATE_LOCALE_BY_LANG: Record<CrmTemplateLang, string> = {
+  it: 'it-IT',
+  en: 'en-US',
+  fr: 'fr-FR',
+  de: 'de-DE',
+  es: 'es-ES',
+  pt: 'pt-PT',
+  ru: 'ru-RU',
+  ar: 'ar',
+  ro: 'ro-RO',
+};
+
+const PURE_CONCIERGE_FEE_ITEM_RE =
+  /\b(?:servizio\s+di\s+conciergerie|concierge(?:rie)?\s*(?:&|and)\s*transa(?:ction|zione)|transaction\s+fees?)\b/i;
+
+const INTERNAL_STAFF_MEMO_EVENT_RE =
+  /\b(?:luna\s+di\s+miele|sollecit\w*|da\s+confermare|da\s+richiamare|acconto\s+da|nota\s+interna)\b/i;
+
+const PER_PERSON_SUFFIX_RE = /\s*[-–·]\s*(?:per\s+person|a\s+persona|each)\s*$/i;
+
+const VERBOSE_REF_PREFIX_RE =
+  /^(?:your\s+)?(?:reservation|booking|confirmation|reference|ticket)\s+(?:number|code|id|ref\.?)\s*(?:is|:)\s*/i;
+
+const NON_GUEST_NAME_TOKEN_RE =
+  /\b(?:faloria|cortina|cervinia|courmayeur|campiglio|zangola|milano|garda|gala|dinner|party|table|tavolo|prive|privé|vip|person|persona|pax|fee|fees|service|servizio|concierge|conciergerie|capodanno|nye|rooftop|club|hotel|torre|branca|sempione|duomo|booking|ticket|tickets|bigliett\w*|cena|cenone|aperitivo|spending|minimum|minimo|consumo|pacchetto|package|bronze|silver|gold|platinum)\b/i;
+
+function formatOrderPackageSummary(order: SinglePassOrder | null): string {
+  if (!order || order.items.length === 0) return '';
+  const substantive = order.items.filter((it) => !PURE_CONCIERGE_FEE_ITEM_RE.test(it.title || ''));
+  const chosen = substantive.length > 0 ? substantive : order.items;
+  return chosen.map((it) => `${it.quantity} × ${it.title}`).join(', ');
+}
+
+function resolveCleanEventTitle(order: SinglePassOrder | null): string {
+  if (!order) return '';
+  const opEvent = (order.operational?.eventName || '').trim();
+  if (opEvent && !INTERNAL_STAFF_MEMO_EVENT_RE.test(opEvent)) {
+    return opEvent;
+  }
+  const substantive = order.items.find((it) => !PURE_CONCIERGE_FEE_ITEM_RE.test(it.title || '')) || order.items[0];
+  const rawTitle = (substantive?.title || '').trim();
+  return rawTitle.replace(PER_PERSON_SUFFIX_RE, '').trim() || opEvent;
+}
+
+function isValidProperGuestNameList(candidate: string): boolean {
+  const clean = candidate.trim().replace(/\s+/g, ' ');
+  if (clean.length < 5 || clean.length > 100) return false;
+  if (/[0-9%€$@/:;+_]/.test(clean)) return false;
+  if (NON_GUEST_NAME_TOKEN_RE.test(clean)) return false;
+  const people = clean
+    .split(/\s*(?:,|&|\band\b|\be\b)\s*/i)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (people.length === 0 || people.length > 6) return false;
+  return people.every((person) => {
+    const words = person.split(/\s+/);
+    if (words.length < 2 || words.length > 4) return false;
+    return words.every((w) => /^\p{Lu}[\p{Ll}'’-]{1,24}$/u.test(w));
+  });
+}
+
+function extractThirdPartyGuestNames(
+  order: SinglePassOrder,
+  fullName: string,
+  extraProductHints: readonly string[],
+): string {
+  const meta = order.stripe?.metadata || {};
+  const directCandidates = [meta.ospiti, meta.guests, meta.nome_lista];
+  for (const c of directCandidates) {
+    if (c && isValidProperGuestNameList(c)) {
+      const clean = c.trim().replace(/\s+/g, ' ');
+      if (clean.toLowerCase() !== fullName.trim().toLowerCase()) return clean;
+    }
+  }
+  const textSources = [
+    meta.prodotto || '',
+    ...order.items.flatMap((i) => [i.title || '', i.addedFromTitle || '']),
+    ...extraProductHints,
+  ];
+  for (const src of textSources) {
+    const matches = src.matchAll(/\(([^()]{5,100})\)/g);
+    for (const m of matches) {
+      const inside = (m[1] || '').trim();
+      if (isValidProperGuestNameList(inside) && inside.toLowerCase() !== fullName.trim().toLowerCase()) {
+        return inside.replace(/\s+/g, ' ');
+      }
+    }
+  }
+  return '';
+}
+
+function resolveCleanReservationReference(
+  order: SinglePassOrder | null,
+  fullName: string,
+  extraProductHints: readonly string[],
+): string {
+  if (!order) return fullName;
+  const listName = (order.operational?.listOrTableName || '').trim();
+  const rawExt = (order.fulfillment?.externalReference || '').trim();
+  const cleanExt = rawExt
+    ? VERBOSE_REF_PREFIX_RE.test(rawExt)
+      ? `Ref. ${rawExt.replace(VERBOSE_REF_PREFIX_RE, '').trim()}`
+      : rawExt
+    : '';
+  const extractedGuests = extractThirdPartyGuestNames(order, fullName, extraProductHints);
+
+  if (listName) {
+    if (cleanExt && !listName.toLowerCase().includes(cleanExt.replace(/^Ref\.\s*/i, '').toLowerCase())) {
+      return `${listName} · ${cleanExt}`;
+    }
+    return listName;
+  }
+  if (extractedGuests && cleanExt) {
+    return `${extractedGuests} · ${cleanExt}`;
+  }
+  if (cleanExt) {
+    return cleanExt;
+  }
+  if (extractedGuests) {
+    return extractedGuests;
+  }
+  return fullName;
+}
+
+/** Suggerimenti di descrizione prodotto salvati sul profilo Concierge WhatsApp per quell'ordine. */
+export function conciergeProductHintsForOrder(
+  order: SinglePassOrder | null,
+  profile: CrmCustomerProfile | null | undefined,
+): string[] {
+  const links = profile?.conciergeLead?.stripeLinks;
+  if (!order || !Array.isArray(links) || links.length === 0) return [];
+  const sessionUrl = order.stripe?.linkUrl || '';
+  const paymentLinkId = order.stripe?.paymentLinkId || '';
+  const checkoutSessionId = order.stripe?.checkoutSessionId || '';
+  const out: string[] = [];
+  for (const l of links) {
+    if (!l?.product) continue;
+    const amountMatches = typeof l.amountCents === 'number' && l.amountCents === order.totalCents;
+    const urlMatches = Boolean(sessionUrl && l.url && l.url === sessionUrl);
+    const idMatches = Boolean(l.id && (l.id === paymentLinkId || l.id === checkoutSessionId));
+    if (idMatches || urlMatches || amountMatches || links.length === 1) {
+      out.push(l.product);
+    }
+  }
+  return out;
+}
+
+/** Valori per i modelli di messaggio ricavati dall'ordine, localizzati nella lingua del modello. */
+export function templateValuesForOrder(
+  order: SinglePassOrder | null,
+  fullName: string,
+  lang: CrmTemplateLang = 'it',
+  extraProductHints: readonly string[] = [],
+): Record<string, string> {
   const date = order ? orderEventDate(order) : null;
+  const dateLocale = DATE_LOCALE_BY_LANG[lang] || 'en-US';
   const dateText = date
-    ? new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${date}T12:00:00Z`))
+    ? new Intl.DateTimeFormat(dateLocale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
+        new Date(`${date}T12:00:00Z`),
+      )
     : '';
   return {
     nome: fullName.split(' ')[0] || fullName,
-    evento: order ? order.operational?.eventName || order.items[0]?.title || '' : '',
-    locale: order ? order.operational?.venueName || order.items[0]?.venueName || '' : '',
+    evento: resolveCleanEventTitle(order),
+    locale: resolveOrderVenueDisplayName(order),
+    indirizzo: resolveOrderVenueAddress(order),
+    pacchetto: formatOrderPackageSummary(order),
     data: dateText,
     orario: order ? order.operational?.arrivalTime || order.items[0]?.arrivalTime || '' : '',
     persone: order ? String(order.operational?.guestCount || order.totalHeadcount || '') : '',
-    lista: order?.operational?.listOrTableName || order?.fulfillment?.externalReference || fullName,
+    lista: resolveCleanReservationReference(order, fullName, extraProductHints),
     ordine: order?.id || '',
     importo: order ? formatOrderAmountForCustomer(order) : '',
     documenti: '{documenti}',
@@ -922,24 +1099,35 @@ export type SendCommunicationInput = {
   markSent: boolean;
   /** Conferma esplicita dell'operatore per scrivere a un recapito segnato «mai contattare». */
   confirmBlocked?: boolean;
+  /** Chiave idempotenza deterministica per evitare doppi invii email sui retry automatici. */
+  idempotencyKeyOverride?: string;
+  /** Scheda cliente già caricata dal chiamante per evitare scansioni ripetute del workspace. */
+  preloadedCustomer?: Customer360 | null;
 };
 
 const DO_NOT_CONTACT_ERROR =
   'Contatto segnato «mai contattare»: per inviare serve la conferma esplicita (messaggio di servizio)';
 
+const CONFIRMATION_TEMPLATES: ReadonlySet<CrmTemplateKind> = new Set<CrmTemplateKind>([
+  'prenotazione_confermata',
+  'biglietti',
+  'tavolo',
+]);
+
 export async function sendCustomerCommunication(
   input: SendCommunicationInput,
 ): Promise<{ ok: boolean; outcome: CrmCommunication['outcome']; error?: string; needsConfirmBlocked?: boolean }> {
-  const { customer } = await loadCustomer360(input.customerId);
+  const customer =
+    input.preloadedCustomer !== undefined ? input.preloadedCustomer : (await loadCustomer360(input.customerId)).customer;
   if (!customer) return { ok: false, outcome: 'failed', error: 'Cliente non trovato' };
-  const order = input.orderId ? customer.orders.find((o) => o.id === input.orderId) || null : null;
+  const order = input.orderId ? (await getOrderById(input.orderId)) || customer.orders.find((o) => o.id === input.orderId) || null : null;
   const template: CrmTemplateKind = isTemplateKind(input.template) ? input.template : 'libero';
 
   const docs = (await Promise.all(input.docIds.slice(0, 10).map((id) => readDocumentMeta(id)))).filter(
-    (d): d is CrmOrderDocumentMeta => d !== null && customer.orders.some((o) => o.id === d.orderId),
+    (d): d is CrmOrderDocumentMeta => d !== null && (d.orderId === order?.id || customer.orders.some((o) => o.id === d.orderId)),
   );
   const links = docs.map((d) => ({ label: `Apri ${d.filename}`, url: signedDocumentUrl(d.id) }));
-  const body = fillTemplate(input.body, { documenti: links.map((l) => l.url).join('\n') }).slice(0, 6000);
+  const body = resolveTemplateDocuments(input.body, links.map((l) => l.url).join('\n')).slice(0, 6000);
   const subject = input.subject.trim().slice(0, 200) || 'Nightlife Milan';
   const commId = `com_${crypto.randomBytes(8).toString('hex')}`;
   let outcome: CrmCommunication['outcome'] = 'failed';
@@ -978,12 +1166,12 @@ export async function sendCustomerCommunication(
       const res = await sendAttendeeEmail({
         to,
         subject,
-        text: `${body}\n${links.map((l) => `${l.label}: ${l.url}`).join('\n')}`,
+        text: links.length > 0 ? `${body}\n${links.map((l) => `${l.label}: ${l.url}`).join('\n')}` : body,
         html: emailHtml(body, links),
         attachments,
         from: CUSTOMER_EMAIL_FROM,
         replyTo: CUSTOMER_EMAIL_REPLY_TO,
-        idempotencyKey: commId,
+        idempotencyKey: input.idempotencyKeyOverride || commId,
       });
       outcome = res.outcome;
       error = res.error || null;
@@ -1030,20 +1218,23 @@ export async function sendCustomerCommunication(
       outcome,
       error,
     });
-    if (delivered && input.markSent && template === 'biglietti') {
+    if (delivered && input.markSent && CONFIRMATION_TEMPLATES.has(template)) {
       p.leadStage = 'confermato_evaso';
       p.leadStageManual = true;
       p.leadStageUpdatedAt = new Date().toISOString();
     }
   });
-  if (delivered && input.markSent && template === 'biglietti' && order) {
+  if (delivered && input.markSent && CONFIRMATION_TEMPLATES.has(template) && order) {
     const nowIso = new Date().toISOString();
+    const nextStatus: OrderFulfillmentStatus =
+      order.fulfillment?.status === 'prenotazione_confermata' ? 'prenotazione_confermata' : 'inviato_cliente';
     await saveOrder({
       ...order,
       fulfillment: {
         ...(order.fulfillment || { updatedAt: nowIso }),
-        status: 'inviato_cliente',
-        sentToCustomerAt: nowIso,
+        status: nextStatus,
+        sentToCustomerAt: order.fulfillment?.sentToCustomerAt || nowIso,
+        autoDispatchError: null,
         updatedAt: nowIso,
       },
       updatedAt: nowIso,
@@ -1067,22 +1258,47 @@ export type AutoDispatchResult = {
   error?: string;
 };
 
+const AUTO_DISPATCH_LOCK_PREFIX = 'crm/v1/auto-dispatch-lock/';
+const AUTO_DISPATCH_LOCK_TTL_MS = 60_000;
+
+async function acquireAutoDispatchLock(orderId: string): Promise<string | null> {
+  const lockPath = `${AUTO_DISPATCH_LOCK_PREFIX}${orderId}.json`;
+  const nowIso = new Date().toISOString();
+  if (await createCrmBlobJsonIfAbsent(lockPath, { at: nowIso })) return lockPath;
+  const existing = await readCrmBlobJson<{ at?: string }>(lockPath).catch(() => null);
+  const ageMs = existing?.at ? Date.now() - Date.parse(existing.at) : Number.NaN;
+  if (Number.isFinite(ageMs) && ageMs > AUTO_DISPATCH_LOCK_TTL_MS) {
+    await deleteCrmBlob(lockPath).catch(() => {});
+    if (await createCrmBlobJsonIfAbsent(lockPath, { at: nowIso })) return lockPath;
+  }
+  return null;
+}
+
 async function markOrderConfirmedAndFulfilled(
   customerId: string,
   order: SinglePassOrder,
   lang: CrmTemplateLang,
+  opts?: DecideAutoDispatchOptions,
 ): Promise<void> {
   const nowIso = new Date().toISOString();
   const fresh = (await getOrderById(order.id)) || order;
-  // Una sola prenotazione resta «prenotazione confermata» (il lavoro era la prenotazione, non l'invio
-  // di un biglietto): cambia solo la lavorazione del cliente, che diventa confermato ed evaso.
-  const statoFinale: OrderFulfillmentStatus =
-    fresh.fulfillment?.status === 'prenotazione_confermata' ? 'prenotazione_confermata' : 'inviato_cliente';
+  const resOnly =
+    fresh.fulfillment?.status === 'prenotazione_confermata' || isReservationOnlyOrder(fresh);
+  const statoFinale: OrderFulfillmentStatus = resOnly ? 'prenotazione_confermata' : 'inviato_cliente';
   await saveOrder({
     ...fresh,
     fulfillment: {
       ...(fresh.fulfillment || { status: statoFinale, updatedAt: nowIso }),
       status: statoFinale,
+      ...(resOnly
+        ? {
+            workMode: 'solo_prenotazione' as const,
+            supplierCostCents:
+              typeof fresh.fulfillment?.supplierCostCents === 'number'
+                ? fresh.fulfillment.supplierCostCents
+                : 0,
+          }
+        : {}),
       sentToCustomerAt: fresh.fulfillment?.sentToCustomerAt || nowIso,
       confirmedDoneAt: fresh.fulfillment?.confirmedDoneAt || nowIso,
       autoDispatchAt: fresh.fulfillment?.autoDispatchAt || nowIso,
@@ -1094,7 +1310,7 @@ async function markOrderConfirmedAndFulfilled(
   });
   await updateCustomerProfile(customerId, (p) => {
     p.leadStage = 'confermato_evaso';
-    p.leadStageManual = false;
+    p.leadStageManual = Boolean(p.leadStageManual || opts?.allowWithoutDocuments);
     p.leadStageUpdatedAt = nowIso;
     p.activity.unshift({
       at: nowIso,
@@ -1119,70 +1335,179 @@ async function noteAutoDispatchProblem(order: SinglePassOrder, problema: string)
   });
 }
 
+async function isCustomerGroupBlockedDoNotContact(
+  customer: Customer360 | null | undefined,
+  order: SinglePassOrder,
+): Promise<boolean> {
+  const emails = new Set<string>([
+    ...(customer?.emails || []),
+    ...(order.customer.email ? [order.customer.email.trim().toLowerCase()] : []),
+  ]);
+  const phones = new Set<string>([
+    ...(customer?.phones || []),
+    ...(order.customer.whatsapp ? [normalizeWhatsappDigits(order.customer.whatsapp)] : []),
+  ]);
+  for (const email of emails) {
+    if (email && !isBlockedEmailRecipient(email) && (await readContactBlockLevel({ email })) === 'doNotContact') {
+      return true;
+    }
+  }
+  for (const phone of phones) {
+    if (phone && !isBlockedWhatsappRecipient(phone) && (await readContactBlockLevel({ phone })) === 'doNotContact') {
+      return true;
+    }
+  }
+  return false;
+}
+
 export async function autoDispatchOrderConfirmation(
   groupCustomerId: string,
   orderId: string,
+  opts?: DecideAutoDispatchOptions & { preloadedCustomer?: Customer360 | null },
 ): Promise<AutoDispatchResult> {
-  const order = await getOrderById(orderId);
-  if (!order) return { sent: false, error: 'Ordine non trovato' };
-  const customerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
-  const { customer } = await loadCustomer360(customerId);
-  const status = order.fulfillment?.status || effectiveFulfillmentStatus(order) || 'da_acquistare';
-  const decision = decideAutoDispatch(order, status, customer?.language);
-  if (!decision.send) {
-    if (decision.reason === 'senza_documenti') {
-      await noteAutoDispatchProblem(order, AUTO_DISPATCH_SKIP_LABELS.senza_documenti);
+  const initialOrder = await getOrderById(orderId);
+  if (!initialOrder) return { sent: false, error: 'Ordine non trovato' };
+  const requestedCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(initialOrder);
+  const customer =
+    opts?.preloadedCustomer !== undefined
+      ? opts.preloadedCustomer
+      : (await loadCustomer360(requestedCustomerId)).customer;
+  const canonicalId = customer?.id || requestedCustomerId;
+
+  const lockPath = await acquireAutoDispatchLock(orderId);
+  if (!lockPath) {
+    return { sent: false, error: 'Invio conferma già in corso su questo ordine' };
+  }
+
+  try {
+    const order = (await getOrderById(orderId)) || initialOrder;
+    const status = order.fulfillment?.status || effectiveFulfillmentStatus(order) || 'da_acquistare';
+    const decision = decideAutoDispatch(order, status, customer?.language, opts);
+    if (!decision.send) {
+      if (decision.reason === 'senza_documenti') {
+        await noteAutoDispatchProblem(order, AUTO_DISPATCH_SKIP_LABELS.senza_documenti);
+      }
+      return { sent: false, skipped: decision.reason };
     }
-    return { sent: false, skipped: decision.reason };
+
+    try {
+      if (await isCustomerGroupBlockedDoNotContact(customer, order)) {
+        const msg = 'Contatto segnato «mai contattare»: conferma automatica bloccata';
+        await noteAutoDispatchProblem(order, msg);
+        return { sent: false, error: msg };
+      }
+    } catch {
+      const msg = 'Registro dei blocchi non leggibile: conferma automatica sospesa, riprova tra poco';
+      await noteAutoDispatchProblem(order, msg);
+      return { sent: false, error: msg };
+    }
+
+    const fullProfile = await readMergedCustomerProfile(canonicalId, [
+      ...(customer?.profile?.id ? [customer.profile.id] : []),
+      ...(customer?.profileIds || []),
+      ...(customer?.aliasIds || []),
+    ]).catch(() => null);
+    const extraHints = conciergeProductHintsForOrder(order, fullProfile);
+    const values = templateValuesForOrder(
+      order,
+      fullProfile?.fullName || customer?.fullName || order.customer.fullName || '',
+      decision.lang,
+      extraHints,
+    );
+    const { subject, body } = renderTemplate(decision.kind, decision.lang, values);
+
+    let emailOutcome: CrmCommunication['outcome'] = 'sent';
+    let emailError = '';
+    if (!order.fulfillment?.autoDispatchEmailAt) {
+      const email = await sendCustomerCommunication({
+        customerId: canonicalId,
+        orderId: order.id,
+        channel: 'email',
+        template: decision.kind,
+        subject,
+        body,
+        docIds: decision.docIds,
+        markSent: false,
+        idempotencyKeyOverride: `crm-autodispatch-email-${order.id}`,
+        preloadedCustomer: customer,
+      });
+      emailOutcome = email.outcome;
+      emailError = email.error || '';
+      if (email.outcome === 'sent' || email.outcome === 'queued') {
+        const nowIso = new Date().toISOString();
+        const current = (await getOrderById(order.id)) || order;
+        await saveOrder({
+          ...current,
+          fulfillment: {
+            ...(current.fulfillment || { status, updatedAt: nowIso }),
+            autoDispatchEmailAt: nowIso,
+            updatedAt: nowIso,
+          },
+          updatedAt: nowIso,
+        });
+      }
+    }
+
+    let waOutcome: CrmCommunication['outcome'] = 'queued';
+    let waError = '';
+    let waDeliveredNowOrBefore = Boolean(order.fulfillment?.autoDispatchWhatsappAt);
+    if (!order.fulfillment?.autoDispatchWhatsappAt) {
+      const whatsapp = await sendCustomerCommunication({
+        customerId: canonicalId,
+        orderId: order.id,
+        channel: 'whatsapp',
+        template: decision.kind,
+        subject,
+        body,
+        docIds: decision.docIds,
+        markSent: false,
+        preloadedCustomer: customer,
+      });
+      waOutcome = whatsapp.outcome;
+      waError = whatsapp.error || '';
+      if (whatsapp.ok) {
+        waDeliveredNowOrBefore = true;
+        const nowIso = new Date().toISOString();
+        const current = (await getOrderById(order.id)) || order;
+        await saveOrder({
+          ...current,
+          fulfillment: {
+            ...(current.fulfillment || { status, updatedAt: nowIso }),
+            autoDispatchWhatsappAt: nowIso,
+            updatedAt: nowIso,
+          },
+          updatedAt: nowIso,
+        });
+      }
+    }
+
+    const emailOk = emailOutcome === 'sent' || emailOutcome === 'queued';
+    const emailMissingOnly = /Nessuna email valida/i.test(emailError);
+    const waMissingOnly = /Nessun numero WhatsApp valido/i.test(waError);
+    const waOk = waDeliveredNowOrBefore || waMissingOnly;
+
+    if ((emailOk || (emailMissingOnly && waDeliveredNowOrBefore)) && waOk) {
+      await markOrderConfirmedAndFulfilled(canonicalId, order, decision.lang, opts);
+      return { sent: true, lang: decision.lang, email: emailOutcome, whatsapp: waOutcome };
+    }
+
+    const problema = [
+      emailOk || (emailMissingOnly && waDeliveredNowOrBefore) ? '' : `email: ${emailError || emailOutcome}`,
+      waOk ? '' : `WhatsApp: ${waError || waOutcome}`,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+    await noteAutoDispatchProblem(order, `Conferma automatica non completata (${problema})`);
+    return {
+      sent: false,
+      lang: decision.lang,
+      email: emailOutcome,
+      whatsapp: waOutcome,
+      error: problema,
+    };
+  } finally {
+    await deleteCrmBlob(lockPath).catch(() => {});
   }
-
-  const values = templateValuesForOrder(order, customer?.fullName || order.customer.fullName || '');
-  const { subject, body } = renderTemplate(decision.kind, decision.lang, values);
-
-  const email = await sendCustomerCommunication({
-    customerId,
-    orderId: order.id,
-    channel: 'email',
-    template: decision.kind,
-    subject,
-    body,
-    docIds: decision.docIds,
-    markSent: false,
-  });
-  const whatsapp = await sendCustomerCommunication({
-    customerId,
-    orderId: order.id,
-    channel: 'whatsapp',
-    template: decision.kind,
-    subject,
-    body,
-    docIds: decision.docIds,
-    markSent: false,
-  });
-
-  // L'email è la consegna che conta: senza di lei non si dichiara evaso.
-  // Un cliente senza numero valido non blocca la chiusura; un errore vero sì.
-  const emailOk = email.outcome === 'sent' || email.outcome === 'queued';
-  const waOk = whatsapp.ok || /Nessun numero WhatsApp valido/i.test(whatsapp.error || '');
-  if (emailOk && waOk) {
-    await markOrderConfirmedAndFulfilled(customerId, order, decision.lang);
-    return { sent: true, lang: decision.lang, email: email.outcome, whatsapp: whatsapp.outcome };
-  }
-
-  const problema = [
-    emailOk ? '' : `email: ${email.error || email.outcome}`,
-    waOk ? '' : `WhatsApp: ${whatsapp.error || whatsapp.outcome}`,
-  ]
-    .filter(Boolean)
-    .join(' · ');
-  await noteAutoDispatchProblem(order, `Conferma automatica non completata (${problema})`);
-  return {
-    sent: false,
-    lang: decision.lang,
-    email: email.outcome,
-    whatsapp: whatsapp.outcome,
-    error: problema,
-  };
 }
 
 /** Esito della coda WhatsApp riportato da crm_sync.py nello storico invii del cliente. */
@@ -1702,10 +2027,76 @@ export async function setCustomerContactBlock(
   return { ok: true };
 }
 
+export type UpdatePipelineResult = {
+  dispatchedOrderIds: string[];
+  dispatchErrors: Array<{ orderId: string; error: string }>;
+};
+
 export async function updateCustomerPipeline(
   customerId: string,
   input: { leadStage?: string; followUpAt?: string; followUpReason?: string; tags?: string },
-): Promise<void> {
+): Promise<UpdatePipelineResult> {
+  const dispatchedOrderIds: string[] = [];
+  const dispatchErrors: Array<{ orderId: string; error: string }> = [];
+
+  if (input.leadStage === 'confermato_evaso') {
+    const { customer } = await loadCustomer360(customerId);
+    const canonicalId = customer?.id || customerId;
+    const yesterdayRome = new Date(Date.parse(`${todayInRome()}T12:00:00Z`) - 86_400_000)
+      .toISOString()
+      .slice(0, 10);
+    const recentCutoffMs = Date.now() - 30 * 86_400_000;
+
+    const candidates = (customer?.orders || []).filter((o) => {
+      if (o.status !== 'paid') return false;
+      if ((o.bankTransfer?.balanceDueCents || 0) > 0) return false;
+      if (o.fulfillment?.autoDispatchAt || o.fulfillment?.sentToCustomerAt) return false;
+      const eff = effectiveFulfillmentStatus(o) || 'da_acquistare';
+      if (!PIPELINE_CONFIRMED_ELIGIBLE_STATUSES.has(eff)) return false;
+      const evDate = orderEventDate(o);
+      if (evDate) return evDate >= yesterdayRome;
+      const refMs = Date.parse(o.paidAt || o.createdAt || '');
+      return Number.isFinite(refMs) && refMs >= recentCutoffMs;
+    });
+
+    for (const order of candidates) {
+      const res = await autoDispatchOrderConfirmation(canonicalId, order.id, {
+        allowWithoutDocuments: true,
+        preferBookingConfirmedTemplate: true,
+        preloadedCustomer: customer,
+      });
+      if (res.sent) {
+        dispatchedOrderIds.push(order.id);
+      } else if (res.skipped !== 'gia_inviata') {
+        dispatchErrors.push({ orderId: order.id, error: res.error || res.skipped || 'errore invio' });
+      }
+    }
+
+    const allowStagePromotion =
+      candidates.length === 0 || dispatchedOrderIds.length > 0 || dispatchErrors.length === 0;
+
+    await updateCustomerProfile(canonicalId, (p) => {
+      if (allowStagePromotion) {
+        const wasAlready = p.leadStage === 'confermato_evaso';
+        p.leadStage = 'confermato_evaso';
+        p.leadStageManual = true;
+        p.leadStageUpdatedAt = new Date().toISOString();
+        if (!wasAlready) {
+          p.activity.unshift({
+            at: p.leadStageUpdatedAt,
+            kind: 'lead',
+            text: 'Lavorazione lead: confermato evaso',
+          });
+        }
+      }
+      if (input.followUpAt !== undefined) p.followUpAt = parseEventDateToIso(input.followUpAt) || null;
+      if (input.followUpReason !== undefined) p.followUpReason = input.followUpReason.slice(0, 300);
+      if (input.tags !== undefined) p.tags = input.tags.split(',').map((t) => t.trim()).filter(Boolean);
+    });
+
+    return { dispatchedOrderIds, dispatchErrors };
+  }
+
   await updateCustomerProfile(customerId, (p) => {
     if (input.leadStage && isLeadStage(input.leadStage) && input.leadStage !== p.leadStage) {
       p.leadStage = input.leadStage;
@@ -1717,6 +2108,7 @@ export async function updateCustomerPipeline(
     if (input.followUpReason !== undefined) p.followUpReason = input.followUpReason.slice(0, 300);
     if (input.tags !== undefined) p.tags = input.tags.split(',').map((t) => t.trim()).filter(Boolean);
   });
+  return { dispatchedOrderIds, dispatchErrors };
 }
 
 export function orderLabelForCustomer(order: SinglePassOrder): string {
