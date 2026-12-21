@@ -9,17 +9,17 @@
  * Architettura:
  * 1. `SOLD_OUT_PRICES_VISIBLE_CAPODANNO` è ora vuoto (`size === 0`), così NESSUNA scheda, card, hub, ricerca,
  *    JSON-LD o file `llms*.txt` mostra più il badge `SOLD OUT` o `https://schema.org/SoldOut`.
- * 2. `WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS` contiene tutti i 20 eventi ex-Sold Out (i 17 con listino + i 3
- *    senza listino ex `SOLDOUT_CAPODANNO_SLUGS`: Palace Hotel Como, Tram Storico ATMosfera, Masada):
+ * 2. `WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS` contiene tutti i 21 eventi solo-WhatsApp (i 17 ex-Sold Out con listino + i 3
+ *    senza listino ex `SOLDOUT_CAPODANNO_SLUGS` Palace Hotel Como, Tram Storico ATMosfera, Masada + Pelledoca Milano 21/12):
  *    sulle loro pagine i prezzi restano esposti in tabella, carrello e checkout sono spenti al 100%, e ogni riga
  *    mostra il pulsante verde WhatsApp (#25D366 / testo #050505) verso +39 351 912 7047 più il carosello delle
  *    nostre proposte partner con accordo PR nelle vicinanze.
  * 3. `SOLD_OUT_SINGLE_PASS_VENUE_IDS` / `isSoldOutSinglePassVenue` (= `WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS`
- *    / `isWhatsAppOnlySinglePassVenue`) restano attivi sui 10 `venueId` del catalogo Single Pass per impedire
+ *    / `isWhatsAppOnlySinglePassVenue`) restano attivi sugli 11 `venueId` del catalogo Single Pass per impedire
  *    qualsiasi inserimento nel carrello (`/single-pass`, `localStorage`, guide, API checkout e pay-link).
  */
 
-/** I 20 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
+/** I 21 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
 export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-qc-terme-milano-porta-romana',
@@ -41,6 +41,7 @@ export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new S
   'capodanno-palace-hotel-como',
   'capodanno-tram-storico-milano-atmosfera',
   'capodanno-masada-circolo-amelia-milano',
+  'capodanno-pelledoca-milano',
 ]);
 
 /**
@@ -64,6 +65,7 @@ export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> =
   'bormio-orchidee',
   'tempio-futuro-perduto',
   'rotonda-besana',
+  'pelledoca',
 ]);
 
 /** Locali del catalogo Single Pass sold out (badge SOLD OUT): carrello, checkout e pay-link spenti. */
@@ -85,6 +87,7 @@ export const WHATSAPP_ONLY_REOPENED_SKU_IDS: ReadonlySet<string> = new Set([
   'philipps-nye-grand-gala-silver-1000',
   'philipps-nye-grand-gala-gold-1500',
   'philipps-nye-grand-gala-platinum-2500',
+  'pelledoca-gran-cenone',
 ]);
 
 export const PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
@@ -209,6 +212,11 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
     'capodanno-gate-milano',
     'capodanno-tocqueville-13-milano',
   ],
+  'capodanno-pelledoca-milano': [
+    'capodanno-bischeri-milano',
+    'capodanno-bobino-milano',
+    'capodanno-55-milano',
+  ],
 };
 
 export function getWhatsAppReopenedPartnerAlternativeSlugs(slug: string): readonly string[] {
@@ -257,10 +265,18 @@ const PHILIPPS_PLEIN_NYE_DINNER_RE =
   /\b(philipps-nye-dinner-placee-350|philipps-nye-grand-gala-(?:silver-1000|gold-1500|platinum-2500)|dinner\s*plac[eé]e|gran(?:d)?\s*gala|cenone|\bcena\b|\bdinner\b)\b/i;
 const PHILIPPS_PLEIN_AFTER_DINNER_ONLY_RE = /\b(after[-\s]*dinner|dopocena|post[-\s]*cena)\b/i;
 
+const PELLEDOCA_PAYLINK_VENUE_RE = /\bpelledoca\b/i;
+const PELLEDOCA_AFTER_DINNER_TOKEN_RE = /\b(after[-\s]*dinner|dopocena|post[-\s]*cena)\b/gi;
+const PELLEDOCA_AFTER_DINNER_RE =
+  /\b(after[-\s]*dinner|dopocena|post[-\s]*cena|00[:.]30|tavol[oi]\s+(?:club|discoteca|pista|priv[eé])|(?:club|discoteca|vip|dancefloor|priv[eé])\s+tables?)\b/i;
+const PELLEDOCA_NYE_DINNER_RE =
+  /\b(pelledoca-gran-cenone|gran(?:d)?\s*(?:cenone|gala)|gala\s*dinner|cenone|\bcena\b|\bdinner\b|men[uù]\s*fisso|mare\s*(?:e|\/|&)\s*terra|20[:.]30)\b/i;
+
 /**
  * Blocca l'incasso tardivo su vecchie sessioni Stripe `cs_...` rimaste aperte (<24h)
- * per uno dei 20 eventi Capodanno 31/12 riaperti solo-WhatsApp oppure per le 4 formule
- * CENA di Capodanno al Philipp's / The Plein Hotel (lasciando aperte le formule dopocena/brindisi/tavoli club).
+ * per uno dei 21 eventi Capodanno 31/12 riaperti solo-WhatsApp (per Pelledoca lasciando
+ * permessi eventuali tavoli dopocena dalle 00:30) oppure per le 4 formule CENA di Capodanno
+ * al Philipp's / The Plein Hotel (lasciando aperte le formule dopocena/brindisi/tavoli club).
  */
 export function isExSoldOut3112PayLinkSession(
   metadata: Record<string, string> | undefined | null,
@@ -278,6 +294,18 @@ export function isExSoldOut3112PayLinkSession(
   if (PHILIPPS_PLEIN_PAYLINK_VENUE_RE.test(full)) {
     const cleaned = full.replace(PHILIPPS_PLEIN_AFTER_DINNER_ONLY_RE, ' ');
     if (PHILIPPS_PLEIN_NYE_DINNER_RE.test(cleaned)) return true;
+  }
+  if (PELLEDOCA_PAYLINK_VENUE_RE.test(full)) {
+    const cleanedLines = lineVals.replace(PELLEDOCA_AFTER_DINNER_TOKEN_RE, ' ');
+    const cleanedMeta = metaVals.replace(PELLEDOCA_AFTER_DINNER_TOKEN_RE, ' ');
+    if (
+      PELLEDOCA_AFTER_DINNER_RE.test(lineVals) &&
+      !PELLEDOCA_NYE_DINNER_RE.test(cleanedLines) &&
+      !PELLEDOCA_NYE_DINNER_RE.test(cleanedMeta)
+    ) {
+      return false;
+    }
+    return true;
   }
   return false;
 }
