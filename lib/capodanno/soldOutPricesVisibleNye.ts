@@ -43,8 +43,14 @@ export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new S
   'capodanno-masada-circolo-amelia-milano',
 ]);
 
-/** Nessun evento mostra più il badge SOLD OUT sul sito: tutti i 20 sono riaperti in modalità solo-WhatsApp. */
-export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set<string>([]);
+/**
+ * Eventi col badge SOLD OUT sul sito e listino in vista (zero carrello, alternativa partner proposta).
+ * 21 dic 2026, Luigi: «Cenone cervinia sold out, metti sul sito che è sold out, allinea bot, luis, concierge, tutto».
+ * Super G Cervinia ha una sola formula (Dinner & Party 250€), quindi è sold out l'intero evento.
+ */
+export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set<string>([
+  'capodanno-super-g-cervinia',
+]);
 
 /** Locali del catalogo Single Pass spenti per carrello e checkout diretto (solo-WhatsApp). */
 export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
@@ -60,7 +66,13 @@ export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> =
   'rotonda-besana',
 ]);
 
-export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS;
+/** Locali del catalogo Single Pass sold out (badge SOLD OUT): carrello, checkout e pay-link spenti. */
+export const SOLD_OUT_BADGE_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set(['super-g-cervinia']);
+
+export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
+  ...WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS,
+  ...SOLD_OUT_BADGE_SINGLE_PASS_VENUE_IDS,
+]);
 
 /**
  * Singole formule (SKU) con prezzi esposti sul sito ma senza carrello (pulsante diretto WhatsApp Concierge):
@@ -87,6 +99,11 @@ export const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG = 'capodanno-voya-rooftop-
  * 100% locali dove abbiamo accordo PR (Axel 20%, Conti 20% incl. Aprica e Baita Campanacci, Sammy 20% BG/BS, Super G 15%, Voya 10%).
  */
 const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-super-g-cervinia': [
+    'capodanno-super-g-cortina',
+    'capodanno-super-g-madonna-di-campiglio',
+    'capodanno-the-box-courmayeur',
+  ],
   'capodanno-philipps-milano': [
     'capodanno-justme-milano-torre-branca',
     'capodanno-voya-rooftop-milano',
@@ -175,12 +192,12 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
   'capodanno-bormio-residence-le-orchidee': [
     'capodanno-world-winter-week-aprica',
     'capodanno-chiesa-valmalenco-baita-campanacci',
-    'capodanno-super-g-cervinia',
+    'capodanno-super-g-cortina',
   ],
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': [
     'capodanno-chiesa-valmalenco-baita-campanacci',
-    'capodanno-super-g-cervinia',
     'capodanno-super-g-cortina',
+    'capodanno-super-g-madonna-di-campiglio',
   ],
   'capodanno-tempio-del-futuro-perduto': [
     'capodanno-repvblic-milano',
@@ -227,13 +244,13 @@ export function hasWhatsAppOnlyReopenedSkusForEventSlug(slug: string): boolean {
 }
 
 export function isSoldOutSinglePassVenue(venueId: string | undefined | null): boolean {
-  return isWhatsAppOnlySinglePassVenue(venueId);
+  return Boolean(venueId && SOLD_OUT_SINGLE_PASS_VENUE_IDS.has(venueId));
 }
 
 const NYE_PAYLINK_DATE_RE = /\b(capodanno|31[/. -]12|31\s*dic|new\s*year|nochevieja|silvester|r[eé]veillon|nouvel\s*an|nye\s*2027)\b/i;
 
 const EX_SOLDOUT_3112_PAYLINK_VENUE_RE =
-  /\b(terrazza\s+gallia|excelsior\s+gallia|radio\s+rooftop|rotonda\s+della\s+besana|besana\s+bistrot|qc\s*terme|sheraton\s+milan|patio\s+del\s+gaucho|barchetta\s+excelsior|albergo\s+terminus|bar\s+delle\s+terme|palace\s+hotel\s+como|antica\s+darsena|villa\s+erba|made\s+club\s+como|villa\s+(?:borromeo\s+)?fenaroli|ordinary\s+market|\btom\s+milano\b|residence\s+le\s+orchidee|chalet\s+dei\s+rododendri|baita\s+in\s+motoslitta|tempio\s+del\s+futuro\s+perduto|crocier[ae]\s+(?:di\s+capodanno|lago)|navigazione\s+laghi|tram\s+(?:storico\s+|ristorante\s+)?atmosfera|\bmasada\b)\b/i;
+  /\b(terrazza\s+gallia|excelsior\s+gallia|radio\s+rooftop|rotonda\s+della\s+besana|besana\s+bistrot|qc\s*terme|sheraton\s+milan|patio\s+del\s+gaucho|barchetta\s+excelsior|albergo\s+terminus|bar\s+delle\s+terme|palace\s+hotel\s+como|antica\s+darsena|villa\s+erba|made\s+club\s+como|villa\s+(?:borromeo\s+)?fenaroli|ordinary\s+market|\btom\s+milano\b|residence\s+le\s+orchidee|chalet\s+dei\s+rododendri|baita\s+in\s+motoslitta|tempio\s+del\s+futuro\s+perduto|crocier[ae]\s+(?:di\s+capodanno|lago)|navigazione\s+laghi|tram\s+(?:storico\s+|ristorante\s+)?atmosfera|\bmasada\b|super[-\s]*g[-\s]+(?:meraviglioso\s+)?cervinia|superg-cervinia|super-g-cervinia)\b/i;
 
 const PHILIPPS_PLEIN_PAYLINK_VENUE_RE = /\b(philipp['’]?s|plein\s+hotel|\bplein\b|la\s+jungle)\b/i;
 const PHILIPPS_PLEIN_NYE_DINNER_RE =

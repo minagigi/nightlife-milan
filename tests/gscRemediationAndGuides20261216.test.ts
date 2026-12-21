@@ -233,7 +233,7 @@ test('16 December 2026 Sold Out alignment holds in g-117, g-190..g-193 partner m
     );
 
     // 2. Active partner matrix in Section 6 of g-190..g-193 links zero of the WhatsApp-only reopened ex-Sold Out slugs
-    assert.equal(SOLD_OUT_PRICES_VISIBLE_CAPODANNO.size, 0);
+    assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
     for (const id of NEW_4_GUIDE_IDS) {
       const g = byId.get(id)!;
       const s6Html = g.sections[5].content[loc] || '';

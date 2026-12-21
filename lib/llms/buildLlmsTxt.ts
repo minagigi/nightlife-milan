@@ -27,6 +27,7 @@ import {
   getWhatsAppReopenedPartnerAlternativeSlug,
   hasWhatsAppOnlyReopenedSkusForEventSlug,
   isWhatsAppOnlyReopenedNye,
+  isSoldOutPricesVisibleNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { CAPODANNO_EVENTS, getCapodannoEventBySlug, type CapodannoEventItem } from '@/lib/capodannoEvents';
 import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/routes';
@@ -574,10 +575,10 @@ function capodannoCompactSection(m: Model, l: string, tier = 0): string {
     ''];
   open.forEach((c, i) => {
     const reopenAlt =
-      isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug)
+      isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug) || isSoldOutPricesVisibleNye(c.slug)
         ? getCapodannoEventBySlug(getWhatsAppReopenedPartnerAlternativeSlug(c.slug))
         : undefined;
-    const priceLabel = c.soldOutForNye
+    const priceLabel = c.soldOutForNye || isSoldOutPricesVisibleNye(c.slug)
       ? llmsT(l, 'sold_out')
       : c.priceFromEur > 0
         ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}`
@@ -677,11 +678,12 @@ function alternativeFor(m: Model, o: OtherVenue, l: string): string {
       (c) =>
         !c.closedForNye &&
         !isWhatsAppOnlyReopenedNye(c.slug) &&
+        !isSoldOutPricesVisibleNye(c.slug) &&
         /super-g|zangola|the-box-courmayeur|world-winter-week-aprica|baita-campanacci/i.test(c.slug),
     );
     const pickMountain =
       /cervinia|valtournenche/.test(where)
-        ? prMountain.find((c) => c.slug.includes('cervinia'))
+        ? prMountain.find((c) => c.slug.includes('cervinia')) || prMountain.find((c) => c.slug.includes('courmayeur'))
         : /courmayeur|aosta/.test(where)
           ? prMountain.find((c) => c.slug.includes('courmayeur'))
           : /cortina|faloria|veneto/.test(where)
@@ -885,11 +887,11 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
         const music = l === 'it' ? c.musicAndFormatIt : lc?.musicAndFormat || c.musicAndFormatEn;
         const dress = l === 'it' ? c.dressCodeIt : lc?.dressCode || c.dressCodeEn;
         const reopenAlt =
-          isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug)
+          isWhatsAppOnlyReopenedNye(c.slug) || hasWhatsAppOnlyReopenedSkusForEventSlug(c.slug) || isSoldOutPricesVisibleNye(c.slug)
             ? getCapodannoEventBySlug(getWhatsAppReopenedPartnerAlternativeSlug(c.slug))
             : undefined;
         return [
-          `### ${i + 1}. ${c.venueName} (${c.city})${c.closedForNye ? ` · ${llmsT(l, 'closed_nye', { n: 1 }).replace(/\s*\(1\)/, '')}` : c.soldOutForNye ? ` · ${llmsT(l, 'sold_out')}` : ''}`,
+          `### ${i + 1}. ${c.venueName} (${c.city})${c.closedForNye ? ` · ${llmsT(l, 'closed_nye', { n: 1 }).replace(/\s*\(1\)/, '')}` : c.soldOutForNye || isSoldOutPricesVisibleNye(c.slug) ? ` · ${llmsT(l, 'sold_out')}` : ''}`,
           `- ${capoUrl(c, l)}`,
           `- ${oneLine(title)}. ${oneLine(sub)}`,
           `- ${llmsT(l, 'p_address')}: ${oneLine(c.address)} · ${llmsT(l, 'label_hours')}: ${oneLine(formatCapodannoHours35(c.hours, l))}`,

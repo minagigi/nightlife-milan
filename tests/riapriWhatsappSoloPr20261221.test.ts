@@ -47,7 +47,7 @@ const NOW_DATE = new Date(NOW_MS);
 
 test('20 ex-Sold Out Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
   assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 20);
-  assert.equal(SOLD_OUT_PRICES_VISIBLE_CAPODANNO.size, 0);
+  assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
   assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
 
   const openHub = getCapodannoEventsForMode('capodanno-2027');
@@ -210,7 +210,6 @@ test('Luis voice NYE & weekly catalogs expose strictly certified PR-commission v
     'capodanno-world-winter-week-aprica',
     'capodanno-chiesa-valmalenco-baita-campanacci',
     'capodanno-super-g-cortina',
-    'capodanno-super-g-cervinia',
     'capodanno-zangola-club-madonna-di-campiglio',
     'capodanno-the-box-courmayeur',
   ];
@@ -257,9 +256,12 @@ test('LLMs files stay <= 100 KB, expose zero SOLD OUT on the 20 reopened venues,
   assert.ok(mainEn.bytes <= LLMS_MAX_BYTES, 'llms.txt > 100 KB');
   assert.ok(fullEn.bytes <= LLMS_MAX_BYTES, 'llms-full.txt > 100 KB');
   assert.ok(mainIt.bytes <= LLMS_MAX_BYTES, 'llms/it.txt > 100 KB');
-  assert.doesNotMatch(mainEn.text, /\bSOLD OUT\b/i);
-  assert.doesNotMatch(fullEn.text, /\bSOLD OUT\b/i);
-  assert.doesNotMatch(mainIt.text, /\bSOLD OUT\b/i);
+  // Unico SOLD OUT ammesso: il cenone di Super G Cervinia (21 dic 2026).
+  const soloCervinia = (t: string) => t.split('\n').filter((r) => /\bSOLD OUT\b/i.test(r) && !/cervinia/i.test(r));
+  assert.deepEqual(soloCervinia(mainEn.text), []);
+  assert.deepEqual(soloCervinia(fullEn.text), []);
+  assert.deepEqual(soloCervinia(mainIt.text), []);
+  assert.match(mainEn.text, /Super G[^\n]*Cervinia[^\n]*SOLD OUT/i);
 
   const allPaths = await llmsAllPaths(NOW_DATE);
   for (const loc of ['it', 'en'] as const) {
