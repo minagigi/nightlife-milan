@@ -171,6 +171,29 @@ export function trackEvent(name: AnalyticsEventName, params: Record<string, stri
   }
 }
 
+/**
+ * Conversioni avanzate (21 dic 2026): email e telefono del cliente passano a gtag
+ * come user_data prima del purchase. Google li normalizza e li cifra (SHA-256) nel
+ * browser: servono a Google Ads per abbinare l'acquisto al clic sull'annuncio anche
+ * quando il cliente paga da un altro browser (link mandato su WhatsApp).
+ */
+export function setEnhancedConversionUserData(data: { email?: string; phone?: string }): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const email = (data.email || '').trim().toLowerCase();
+    const digits = (data.phone || '').replace(/[^\d+]/g, '');
+    const phone = digits ? (digits.startsWith('+') ? digits : `+${digits}`) : '';
+    const userData: Record<string, string> = {};
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) userData.email = email;
+    if (/^\+\d{8,15}$/.test(phone)) userData.phone_number = phone;
+    if (!Object.keys(userData).length) return;
+    ensureGoogleAnalyticsLoaded();
+    window.gtag?.('set', 'user_data', userData);
+  } catch {
+    // il tracking non deve mai rompere la UI
+  }
+}
+
 export function trackEcommerceEvent(
   name: EcommerceEventName,
   payload: {

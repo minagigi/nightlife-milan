@@ -10,6 +10,7 @@ import { getPayLinkSession } from '@/lib/single-pass/payLink';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
 import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
 import PayLinkCheckout from '@/components/single-pass/PayLinkCheckout';
+import PayLinkPurchaseTracker from '@/components/single-pass/PayLinkPurchaseTracker';
 
 export const dynamic = 'force-dynamic';
 
@@ -69,6 +70,17 @@ export default async function PayLinkPage({
       <div className={s?.status === 'open' ? 'w-full' : 'mx-auto w-full max-w-xl px-4 pb-16 pt-12'}>
         {s?.status === 'complete' ? (
           <div data-pay-link-thank-you="true">
+            {s.paid && (
+              <PayLinkPurchaseTracker
+                sessionId={s.id}
+                currency={s.currency}
+                amountTotal={s.amountTotal}
+                lines={s.lines.map(({ name, quantity, amount }) => ({ name, quantity, amount }))}
+                email={s.email || m.email}
+                phone={m.whatsapp || phone}
+                eventName={m.evento || m.locale}
+              />
+            )}
             {s.paid && <CheckCircle2 className="h-10 w-10 text-[#25D366]" aria-hidden="true" />}
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight sm:text-5xl">
               {s.paid

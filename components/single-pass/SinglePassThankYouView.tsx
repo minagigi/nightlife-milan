@@ -19,7 +19,7 @@ import {
 import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { fillCopy, type CustomerCopy } from '@/lib/single-pass/customerCopyTypes';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
-import { trackEcommerceEvent } from '@/lib/analytics';
+import { setEnhancedConversionUserData, trackEcommerceEvent } from '@/lib/analytics';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
 type ThankYouOrderView = {
@@ -102,6 +102,10 @@ export default function SinglePassThankYouView({
         }
         setOrder(data.order);
         if (data.order.status === 'paid') {
+          setEnhancedConversionUserData({
+            email: data.order.customer?.email,
+            phone: data.order.customer?.whatsapp,
+          });
           trackEcommerceEvent('purchase', {
             transaction_id: data.order.id,
             currency: 'EUR',
