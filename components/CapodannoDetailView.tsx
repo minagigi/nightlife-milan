@@ -350,7 +350,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                 url: schemaOfferUrl,
                 price: String(priceEur),
                 priceCurrency: 'EUR',
-                availability: offerAvailability,
+                availability: f.soldOut ? 'https://schema.org/SoldOut' : offerAvailability,
                 validFrom: '2026-10-01T00:00:00+02:00',
               };
             })

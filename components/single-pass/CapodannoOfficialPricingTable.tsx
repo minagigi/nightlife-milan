@@ -55,6 +55,7 @@ export default function CapodannoOfficialPricingTable({
   const buyNowLabel = pack.ui.buyNowCta || 'Buy Now';
   const isWhatsAppOnly = Boolean(pack.whatsappOnly);
   const whatsappOnlyLabel = pack.ui.whatsappOnlyCta || `WhatsApp ${SITE_CONTACT.whatsapp.number}`;
+  const soldOutBadgeLabel = pack.ui.soldOutBadgeLabel || 'SOLD OUT';
   const dietaryFormLabel = pack.ui.dietaryFormLabel || 'Menu';
   const dietaryStandardLabel = pack.ui.dietaryStandardOptionLabel || 'Standard Menu';
   const dietaryOptions = pack.ui.dietaryOptions ?? [];
@@ -118,12 +119,14 @@ export default function CapodannoOfficialPricingTable({
               const showDietarySelect = Boolean(formula.requiresDietary && !formula.dietaryPreset);
               const selectedDietary =
                 formula.dietaryPreset || (dietaryChoices[formula.skuId] || undefined);
-              const rowWhatsAppOnly = isWhatsAppOnly || Boolean(formula.whatsappOnly);
+              const rowSoldOut = Boolean(formula.soldOut);
+              const rowWhatsAppOnly = !rowSoldOut && (isWhatsAppOnly || Boolean(formula.whatsappOnly));
 
               return (
                 <tr
                   key={formula.skuId}
                   data-official-sku-row={formula.skuId}
+                  data-official-sku-sold-out={rowSoldOut ? 'true' : undefined}
                   className="block scroll-mt-28 py-6 md:table-row md:py-0"
                 >
                   {/* Left Cell: Thorough Point-by-Point Explanation */}
@@ -135,6 +138,14 @@ export default function CapodannoOfficialPricingTable({
                       <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#5C4415]">
                         {formula.categoryEyebrow}
                       </span>
+                      {rowSoldOut ? (
+                        <span
+                          data-sold-out-sku-badge={formula.skuId}
+                          className="bg-[#B91C1C] px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#FFFFFF]"
+                        >
+                          SOLD OUT · {soldOutBadgeLabel}
+                        </span>
+                      ) : null}
                     </div>
 
                     <h3 className="mt-2 font-display text-xl font-bold leading-snug text-[#050505] sm:text-2xl">
@@ -192,7 +203,41 @@ export default function CapodannoOfficialPricingTable({
                         </p>
                       ) : null}
 
-                      {rowWhatsAppOnly ? (
+                      {rowSoldOut ? (
+                        <>
+                          <p
+                            data-sold-out-sku-status={formula.skuId}
+                            className="mt-2.5 bg-[#B91C1C] px-3 py-1.5 text-center font-mono text-xs font-extrabold uppercase tracking-wider text-[#FFFFFF]"
+                          >
+                            SOLD OUT · {soldOutBadgeLabel}
+                          </p>
+                          <a
+                            href={
+                              pageUrl
+                                ? getConciergeBookingUrl(
+                                    locale,
+                                    `${venueName} · ${formula.title} (31/12/2026)`,
+                                    pageUrl,
+                                  )
+                                : conciergeWhatsAppHref
+                            }
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-sold-out-whatsapp-cta={formula.skuId}
+                            className="mt-3 inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 bg-[#25D366] px-3.5 py-2.5 text-center text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
+                          >
+                            <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                            <span>{whatsappOnlyLabel}</span>
+                          </a>
+                          <p className="mt-3 flex items-start gap-2 border-t border-[#050505]/12 pt-2.5 text-[11px] leading-relaxed text-[#24201B]">
+                            <Mail
+                              className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#050505]"
+                              aria-hidden="true"
+                            />
+                            <span>concierge@nightlifemilan.com · WhatsApp {SITE_CONTACT.whatsapp.number}</span>
+                          </p>
+                        </>
+                      ) : rowWhatsAppOnly ? (
                         <>
                           <a
                             href={

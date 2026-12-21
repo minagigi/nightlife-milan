@@ -1,4 +1,5 @@
 import {
+  isSoldOutSinglePassSku,
   isSoldOutSinglePassVenue,
   isWhatsAppOnlySinglePassSku,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
@@ -8001,7 +8002,11 @@ export function isCheckoutItemAllowed(
       message: 'This venue is temporarily unavailable for online booking.',
     };
   }
-  if (isWhatsAppOnlySinglePassSku(sku.id) || isSoldOutSinglePassVenue(sku.venueId)) {
+  if (
+    isWhatsAppOnlySinglePassSku(sku.id) ||
+    isSoldOutSinglePassSku(sku.id) ||
+    isSoldOutSinglePassVenue(sku.venueId)
+  ) {
     return {
       ok: false,
       code: 'VENUE_DIRECT_CHECKOUT_DISABLED',
@@ -8348,6 +8353,13 @@ export function isConfirmedUpcomingInventoryEvent(
   );
 }
 
+function isSuperGSingleTicketExcludedFromDirectCart(
+  event: Pick<OctoberEventRecord, 'venue'>,
+  offer: Pick<OctoberEventOffer, 'category'>,
+): boolean {
+  return offer.category === 'ticket' && Boolean(event.venue?.id?.startsWith('v-super-g-'));
+}
+
 export function getConfirmedSkusForInventoryEvent(
   eventId: string,
   nowMs = Date.now(),
@@ -8359,6 +8371,7 @@ export function getConfirmedSkusForInventoryEvent(
   event.offers.forEach((offer, idx) => {
     if (offer.availability !== 'available') return;
     if (isTerrazza21SingleTicket(event, offer)) return;
+    if (isSuperGSingleTicketExcludedFromDirectCart(event, offer)) return;
     if (isXceedOnlyTicketOffer(event, offer)) return;
     if (typeof offer.price !== 'number' || offer.price <= 0) return;
 
@@ -8411,6 +8424,7 @@ export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePass
   const offer = event.offers[offerIndex];
   if (!offer || offer.availability !== 'available') return null;
   if (isTerrazza21SingleTicket(event, offer)) return null;
+  if (isSuperGSingleTicketExcludedFromDirectCart(event, offer)) return null;
   if (isXceedOnlyTicketOffer(event, offer)) return null;
   if (typeof offer.price !== 'number' || !Number.isFinite(offer.price) || offer.price <= 0) {
     return null;

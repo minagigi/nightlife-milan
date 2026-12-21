@@ -5,9 +5,13 @@ import { useRouter } from 'next/navigation';
 import { MessageCircle, ShoppingBag, ShieldCheck, Users } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { SITE_CONTACT } from '@/config/contact';
-import { isWhatsAppOnlySinglePassSku } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import {
+  isSoldOutSinglePassSku,
+  isWhatsAppOnlySinglePassSku,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { currentOfferReadbackCopy } from '@/lib/currentOfferReadbackCopy';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
-import { localePrefix } from '@/lib/i18n/locales';
+import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import {
   VENUE_BY_ID,
   formatEurFromCents,
@@ -121,8 +125,30 @@ export default function SinglePassVenueModule({
                     </span>
                   )}
                 </div>
-                <div className="flex flex-wrap gap-2">
-                  {isWhatsAppOnlySinglePassSku(sku.id) ? (
+                <div className="flex flex-wrap items-center gap-2">
+                  {isSoldOutSinglePassSku(sku.id) ? (
+                    <>
+                      <span
+                        data-sold-out-sku-badge={sku.id}
+                        className="inline-flex min-h-[32px] items-center bg-[#B91C1C] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#FFFFFF]"
+                      >
+                        SOLD OUT · {currentOfferReadbackCopy(locale as LocaleCode, '2026-12-31').soldOut}
+                      </span>
+                      <a
+                        href={getConciergeBookingUrl(
+                          locale,
+                          `${venue.name} · ${localizeSinglePassSku(sku, locale, copy, venue.name).title} (31/12/2026)`,
+                        )}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-sold-out-whatsapp-cta={sku.id}
+                        className="inline-flex min-h-[44px] items-center gap-1.5 bg-[#25D366] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
+                      >
+                        <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>WhatsApp {SITE_CONTACT.whatsapp.number}</span>
+                      </a>
+                    </>
+                  ) : isWhatsAppOnlySinglePassSku(sku.id) ? (
                     <a
                       href={getConciergeBookingUrl(
                         locale,

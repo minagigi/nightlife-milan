@@ -3,9 +3,12 @@ import { getCapodannoEventBySlug } from '@/lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
 import {
   isSoldOutPricesVisibleNye,
+  isSoldOutSinglePassSku,
   isWhatsAppOnlyReopenedNye,
   isWhatsAppOnlySinglePassSku,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { currentOfferReadbackCopy } from '@/lib/currentOfferReadbackCopy';
+import type { LocaleCode } from '@/lib/i18n/locales';
 import { isTemporarilyHiddenCapodannoSlug, isTemporarilyHiddenSinglePassVenueId } from '@/lib/temporarilyHiddenVenues';
 import {
   ORTHODOX_NYE_JUSTME_VENUE,
@@ -1958,9 +1961,16 @@ export function buildUniversalStructuredVenuePricing35(
   const officialSkus = getOfficialVenueSkus(venueId);
   if (officialSkus.length === 0) return null;
 
-  const spSkus = isWhatsAppOnly ? [] : getDedicatedSinglePassSkus(venueId);
+  const spSkus = isWhatsAppOnly
+    ? []
+    : getDedicatedSinglePassSkus(venueId).filter((s) => !isSoldOutSinglePassSku(s.id));
   const pricePhaseSignature = [...officialSkus, ...spSkus]
-    .map((s) => `${s.id}:${s.basePriceCents}:${isWhatsAppOnlySinglePassSku(s.id) ? 'wa' : 'c'}`)
+    .map(
+      (s) =>
+        `${s.id}:${s.basePriceCents}:${
+          isSoldOutSinglePassSku(s.id) ? 'so' : isWhatsAppOnlySinglePassSku(s.id) ? 'wa' : 'c'
+        }`,
+    )
     .join('|');
   const cacheKey = `${rawSlug}::${locale}::${isWhatsAppOnly ? 'wa' : 'std'}::${pricePhaseSignature}`;
   const cached = UNIVERSAL_PACK_CACHE.get(cacheKey);
@@ -1985,14 +1995,21 @@ export function buildUniversalStructuredVenuePricing35(
         officialSkus.find(
           (s) =>
             !isWhatsAppOnlySinglePassSku(s.id) &&
+            !isSoldOutSinglePassSku(s.id) &&
             (s.category === 'gala-dinner' || s.category === 'royal-buffet'),
         ) ||
-        officialSkus.find((s) => !isWhatsAppOnlySinglePassSku(s.id) && s.category === 'club-entry')
+        officialSkus.find(
+          (s) =>
+            !isWhatsAppOnlySinglePassSku(s.id) &&
+            !isSoldOutSinglePassSku(s.id) &&
+            s.category === 'club-entry',
+        )
       )?.id ?? null
     : null;
 
   const officialFormulas: OfficialVenueFormulaSpec[] = officialSkus.map((sku) => {
-    const skuWhatsAppOnly = isWhatsAppOnly || isWhatsAppOnlySinglePassSku(sku.id);
+    const skuSoldOut = isSoldOutSinglePassSku(sku.id);
+    const skuWhatsAppOnly = !skuSoldOut && (isWhatsAppOnly || isWhatsAppOnlySinglePassSku(sku.id));
     const localizedSku = localizeSinglePassSku(sku, locale, copy, displayVenueName);
     const cls = classifyFormulaPresentation(sku, pb);
     const dateStr = resolveEventDateLabel(venueId, sku);
@@ -2048,7 +2065,9 @@ export function buildUniversalStructuredVenuePricing35(
       pt3 = fillTemplate(pb.ptRulesStandardTpl, { age: ageRange35, dress: dressCode35 });
     }
 
-    const pt4 = sanitizePublicText(skuWhatsAppOnly ? pb.infoPointConcierge : pb.ptConcierge);
+    const pt4 = sanitizePublicText(
+      skuSoldOut || skuWhatsAppOnly ? pb.infoPointConcierge : pb.ptConcierge,
+    );
     const basePriceCents = sku.basePriceCents;
 
     return {
@@ -2068,6 +2087,7 @@ export function buildUniversalStructuredVenuePricing35(
       dietaryPreset: sku.dietaryPreset,
       requiresDietary: Boolean(sku.requiresDietary),
       ...(skuWhatsAppOnly ? { whatsappOnly: true } : {}),
+      ...(skuSoldOut ? { soldOut: true } : {}),
     };
   });
 
@@ -2186,6 +2206,9 @@ export function buildUniversalStructuredVenuePricing35(
       addToCartCta: copy.addToCartCta,
       buyNowCta: copy.buyNowCta,
       whatsappOnlyCta: sanitizePublicText(pb.infoCtaWhatsapp),
+      soldOutBadgeLabel: sanitizePublicText(
+        currentOfferReadbackCopy(locale as LocaleCode, '2026-12-31').soldOut,
+      ),
       dietaryFormLabel: copy.formDietary,
       dietaryStandardOptionLabel: extras.standardGalaMenuLabel,
       dietaryOptions: DINNER_DIETARY_OPTIONS.map((opt) => ({

@@ -94,6 +94,16 @@ export const PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS: ReadonlySet<string> = new Se
   'capodanno-philipps-milano',
 ]);
 
+/**
+ * Singole formule (SKU) ufficialmente SOLD OUT sul sito (badge rosso SOLD OUT, prezzo esposto,
+ * carrello/checkout/pay-link spenti, pulsante WhatsApp Concierge per alternative o liste):
+ * 21 dic 2026, Luigi: «Zangola è sold out per tavoli il 31/12» (mentre `zangola-nye-standing-100`
+ * Standing Entry + 1 Drink 100 € resta regolarmente acquistabile nel carrello).
+ */
+export const SOLD_OUT_SINGLE_PASS_SKU_IDS: ReadonlySet<string> = new Set([
+  'zangola-nye-table-2000',
+]);
+
 /** Alternativa partner PR predefinita proposta dal Concierge (Voya Rooftop 20° piano). */
 export const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG = 'capodanno-voya-rooftop-milano';
 
@@ -105,6 +115,11 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
   'capodanno-super-g-cervinia': [
     'capodanno-super-g-cortina',
     'capodanno-super-g-madonna-di-campiglio',
+    'capodanno-the-box-courmayeur',
+  ],
+  'capodanno-zangola-club-madonna-di-campiglio': [
+    'capodanno-super-g-madonna-di-campiglio',
+    'capodanno-super-g-cortina',
     'capodanno-the-box-courmayeur',
   ],
   'capodanno-philipps-milano': [
@@ -247,6 +262,10 @@ export function isWhatsAppOnlySinglePassSku(skuId: string | undefined | null): b
   return Boolean(skuId && WHATSAPP_ONLY_REOPENED_SKU_IDS.has(skuId));
 }
 
+export function isSoldOutSinglePassSku(skuId: string | undefined | null): boolean {
+  return Boolean(skuId && SOLD_OUT_SINGLE_PASS_SKU_IDS.has(skuId));
+}
+
 export function hasWhatsAppOnlyReopenedSkusForEventSlug(slug: string): boolean {
   return PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS.has(slug);
 }
@@ -272,11 +291,31 @@ const PELLEDOCA_AFTER_DINNER_RE =
 const PELLEDOCA_NYE_DINNER_RE =
   /\b(pelledoca-gran-cenone|gran(?:d)?\s*(?:cenone|gala)|gala\s*dinner|cenone|\bcena\b|\bdinner\b|men[uù]\s*fisso|mare\s*(?:e|\/|&)\s*terra|20[:.]30)\b/i;
 
+const ZANGOLA_PAYLINK_VENUE_RE = /\b(zangola|zangola-campiglio|v-zangola-campiglio)\b/i;
+const ZANGOLA_NEGATED_TABLE_RE = /\b(?:senza|no|without|hors|ohne|sin)\s+(?:tavol[oi]|tables?|mesas?|tische?)\b/gi;
+const ZANGOLA_NYE_TABLE_RE =
+  /\b(zangola-nye-table-2000|private\s+table|vip\s+(?:bottle\s+)?table|tavol[oi]|tables?|priv[eé])\b/i;
+
+const CAMPIGLIO_SUPERG_PAYLINK_RE =
+  /\b(super[-\s]*g[-\s]+(?:meraviglioso\s+)?(?:madonna\s+di\s+)?campiglio|superg-campiglio|super-g-campiglio|v-super-g-campiglio|\bcampiglio\b)\b/i;
+const CAMPIGLIO_BALCONY_SOLDOUT_DATE_RE =
+  /\b(2026[-/.]12[-/.](?:28|30|31)|(?:28|30|31)[/. -]12(?:[/. -]2026)?|(?:28|30|31)\s*(?:dic(?:embre)?|dec(?:ember)?)|dec(?:ember)?\s*(?:28|30|31))\b/i;
+
+const COURMAYEUR_SUPERG_PAYLINK_RE =
+  /\b(super[-\s]*g[-\s]+courmayeur|superg-courmayeur|v-super-g-courmayeur)\b/i;
+const COURMAYEUR_3012_DATE_RE =
+  /\b(2026[-/.]12[-/.]30|30[/. -]12(?:[/. -]2026)?|30\s*(?:dic(?:embre)?|dec(?:ember)?)|dec(?:ember)?\s*30)\b/i;
+const COURMAYEUR_0101_DATE_RE =
+  /\b(2027[-/.]0?1[-/.]0?1|0?1[/. -]0?1[/. -]2027|0?1\s*(?:gen(?:naio)?|jan(?:uary)?)|jan(?:uary)?\s*0?1)\b/i;
+
 /**
  * Blocca l'incasso tardivo su vecchie sessioni Stripe `cs_...` rimaste aperte (<24h)
- * per uno dei 21 eventi Capodanno 31/12 riaperti solo-WhatsApp (per Pelledoca lasciando
- * permessi eventuali tavoli dopocena dalle 00:30) oppure per le 4 formule CENA di Capodanno
- * al Philipp's / The Plein Hotel (lasciando aperte le formule dopocena/brindisi/tavoli club).
+ * per uno dei 21 eventi Capodanno 31/12 riaperti solo-WhatsApp, per Super G Cervinia cenone 31/12,
+ * per i tavoli Zangola Club del 31/12 (lasciando aperto lo Standing Entry 100 €), per il
+ * Balcony Privé del Super G Madonna di Campiglio del 28/12, 30/12 e 31/12 (lasciando aperti
+ * Arena Privé 1.200 € e Dine & Dance 300 €), per le zone tavolo Super G Courmayeur esaurite
+ * (Happiness Zone 30/12, Smile Zone 01/01), per Pelledoca cena 31/12 e per le 4 formule CENA
+ * al Philipp's / The Plein Hotel.
  */
 export function isExSoldOut3112PayLinkSession(
   metadata: Record<string, string> | undefined | null,
@@ -289,8 +328,46 @@ export function isExSoldOut3112PayLinkSession(
     metadata?.capodanno === 'true' ||
     metadata?.capodanno === '1' ||
     NYE_PAYLINK_DATE_RE.test(full);
+
+  // Super G Madonna di Campiglio: solo il Privé Balcony (800 €) è sold out il 28/12, 30/12 e 31/12
+  // (Arena Privé 1.200 € e Dine & Dance 300 € restano disponibili).
+  if (
+    CAMPIGLIO_SUPERG_PAYLINK_RE.test(full) &&
+    !ZANGOLA_PAYLINK_VENUE_RE.test(full) &&
+    /\bbalcony\b/i.test(full) &&
+    (isNye || CAMPIGLIO_BALCONY_SOLDOUT_DATE_RE.test(full))
+  ) {
+    return true;
+  }
+
+  // Super G Courmayeur: Happiness Zone sold out il 30/12 e Smile Zone sold out il 01/01 su SevenRooms.
+  if (COURMAYEUR_SUPERG_PAYLINK_RE.test(full)) {
+    if (/\bhappiness\s+zone\b/i.test(full) && COURMAYEUR_3012_DATE_RE.test(full)) {
+      return true;
+    }
+    if (/\bsmile\s+zone\b/i.test(full) && COURMAYEUR_0101_DATE_RE.test(full)) {
+      return true;
+    }
+  }
+
   if (!isNye) return false;
   if (EX_SOLDOUT_3112_PAYLINK_VENUE_RE.test(full)) return true;
+
+  // Zangola Club 31/12: tavoli VIP 2.000 € sold out, Standing Entry 100 € aperto.
+  if (ZANGOLA_PAYLINK_VENUE_RE.test(full)) {
+    if (/\bzangola-nye-table-2000\b/i.test(full)) return true;
+    const cleanedZangola = full.replace(ZANGOLA_NEGATED_TABLE_RE, ' ');
+    const prod = (metadata?.prodotto || '').trim();
+    if (
+      (/\bzangola-nye-standing-100\b/i.test(full) ||
+        /^(?:biglietto|ingresso|ticket|standing)$/i.test(prod)) &&
+      !ZANGOLA_NYE_TABLE_RE.test(cleanedZangola)
+    ) {
+      return false;
+    }
+    if (ZANGOLA_NYE_TABLE_RE.test(cleanedZangola)) return true;
+  }
+
   if (PHILIPPS_PLEIN_PAYLINK_VENUE_RE.test(full)) {
     const cleaned = full.replace(PHILIPPS_PLEIN_AFTER_DINNER_ONLY_RE, ' ');
     if (PHILIPPS_PLEIN_NYE_DINNER_RE.test(cleaned)) return true;

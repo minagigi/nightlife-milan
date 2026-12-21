@@ -3198,7 +3198,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "From 01:30 Zangola Club (21+), separate ticket: entry with one drink €100, table for up to 10 guests €2,000. Zangola opens at 01:30"
+              "dish": "From 01:30 Zangola Club (21+), separate ticket: entry with one drink €100, table for up to 10 guests €2,000 (Sold out at the last check). Zangola opens at 01:30"
             },
             {
               "course": "Booking",
@@ -3343,7 +3343,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Dalle 01:30 Zangola Club (21+), biglietto a parte: ingresso con un drink 100 €, tavolo fino a 10 persone 2.000 €. Lo Zangola apre all'01:30"
+              "dish": "Dalle 01:30 Zangola Club (21+), biglietto a parte: ingresso con un drink 100 €, tavolo fino a 10 persone 2.000 € (Esaurito all’ultima verifica). Lo Zangola apre all'01:30"
             },
             {
               "course": "Prenotazione",
@@ -3488,7 +3488,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "A partir de las 01:30 Zangola Club (21+), entrada aparte: acceso con una copa 100 €, mesa hasta 10 personas 2.000 €. El Zangola abre a las 01:30"
+              "dish": "A partir de las 01:30 Zangola Club (21+), entrada aparte: acceso con una copa 100 €, mesa hasta 10 personas 2.000 € (Agotado en la última comprobación). El Zangola abre a las 01:30"
             },
             {
               "course": "Reserva",
@@ -3778,7 +3778,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After-Party",
-              "dish": "Ab 01:30 Zangola Club (21+), Ticket separat: Eintritt mit einem Drink 100 €, Tisch für bis zu 10 Personen 2.000 €. Der Zangola öffnet um 01:30"
+              "dish": "Ab 01:30 Zangola Club (21+), Ticket separat: Eintritt mit einem Drink 100 €, Tisch für bis zu 10 Personen 2.000 € (Bei der letzten Prüfung ausverkauft). Der Zangola öffnet um 01:30"
             },
             {
               "course": "Reservierung",
@@ -3923,7 +3923,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "A partir da 01:30 Zangola Club (21+), bilhete à parte: entrada com uma bebida 100 €, mesa até 10 pessoas 2.000 €. O Zangola abre à 01:30"
+              "dish": "A partir da 01:30 Zangola Club (21+), bilhete à parte: entrada com uma bebida 100 €, mesa até 10 pessoas 2.000 € (Esgotado na última verificação). O Zangola abre à 01:30"
             },
             {
               "course": "Reserva",
@@ -4213,7 +4213,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "Афтепати",
-              "dish": "С 01:30 Zangola Club (21+), билет приобретается отдельно: вход с одним напитком 100 €, стол до 10 человек 2000 €. Zangola открывается в 01:30"
+              "dish": "С 01:30 Zangola Club (21+), билет приобретается отдельно: вход с одним напитком 100 €, стол до 10 человек 2000 €. Zangola открывается в 01:30 (Распродано при последней проверке)"
             },
             {
               "course": "Бронирование",
@@ -4358,7 +4358,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "01:30'dan itibaren Zangola Club (21+), bilet ayrıdır: bir içecekli giriş 100 €, 10 kişiye kadar masa 2.000 €. Zangola 01:30'da açılır"
+              "dish": "01:30'dan itibaren Zangola Club (21+), bilet ayrıdır: bir içecekli giriş 100 €, 10 kişiye kadar masa 2.000 € (Son kontrolde tükenmişti). Zangola 01:30'da açılır"
             },
             {
               "course": "Rezervasyon",
@@ -4503,7 +4503,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "01:30起Zangola Club（21+），门票另售：含一杯饮品入场100欧元，十人以内卡座2000欧元。Zangola于01:30开门"
+              "dish": "01:30起Zangola Club（21+），门票另售：含一杯饮品入场100欧元，十人以内卡座2000欧元。Zangola于01:30开门 (上次核实时已售罄)"
             },
             {
               "course": "预订",
@@ -4648,7 +4648,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "الحفلة بعد العشاء",
-              "dish": "ابتداءً من الساعة 01:30 نادي Zangola Club (21+)، التذكرة منفصلة: الدخول مع مشروب واحد 100 يورو، طاولة حتى 10 أشخاص 2000 يورو. يفتح Zangola أبوابه عند الساعة 01:30"
+              "dish": "ابتداءً من الساعة 01:30 نادي Zangola Club (21+)، التذكرة منفصلة: الدخول مع مشروب واحد 100 يورو، طاولة حتى 10 أشخاص 2000 يورو. يفتح Zangola أبوابه عند الساعة 01:30 (نفد عند آخر تحقق)"
             },
             {
               "course": "الحجز",
@@ -4793,7 +4793,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "От 01:30 Zangola Club (21+), билетът се купува отделно: вход с една напитка 100 €, маса до 10 души 2000 €. Zangola отваря в 01:30"
+              "dish": "От 01:30 Zangola Club (21+), билетът се купува отделно: вход с една напитка 100 €, маса до 10 души 2000 €. Zangola отваря в 01:30 (Изчерпано при последната проверка)"
             },
             {
               "course": "Резервация",
@@ -4938,7 +4938,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), ulaznica se kupuje zasebno: ulaz s jednim pićem 100 €, stol do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), ulaznica se kupuje zasebno: ulaz s jednim pićem 100 €, stol do 10 osoba 2.000 € (Rasprodano pri posljednjoj provjeri). Zangola se otvara u 01:30"
             },
             {
               "course": "Rezervacija",
@@ -5083,7 +5083,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), vstupenka zvlášť: vstup s jedním drinkem 100 €, stůl až pro 10 osob 2 000 €. Zangola se otevírá v 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), vstupenka zvlášť: vstup s jedním drinkem 100 €, stůl až pro 10 osob 2 000 € (Při poslední kontrole vyprodáno). Zangola se otevírá v 01:30"
             },
             {
               "course": "Rezervace",
@@ -5228,7 +5228,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Fra 01:30 Zangola Club (21+), billet købes separat: adgang med én drink 100 €, bord til op til 10 personer 2.000 €. Zangola åbner kl. 01:30"
+              "dish": "Fra 01:30 Zangola Club (21+), billet købes separat: adgang med én drink 100 €, bord til op til 10 personer 2.000 € (Udsolgt ved seneste kontrol). Zangola åbner kl. 01:30"
             },
             {
               "course": "Booking",
@@ -5373,7 +5373,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Alates 01:30 Zangola Club (21+), eraldi pilet: sissepääs ühe joogiga 100 €, laud kuni 10 inimesele 2 000 €. Zangola avatakse kell 01:30"
+              "dish": "Alates 01:30 Zangola Club (21+), eraldi pilet: sissepääs ühe joogiga 100 €, laud kuni 10 inimesele 2 000 € (Viimase kontrolli ajal välja müüdud). Zangola avatakse kell 01:30"
             },
             {
               "course": "Broneerimine",
@@ -5518,7 +5518,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Klo 01:30 alkaen Zangola Club (21+), erillinen pääsylippu: sisäänpääsy ja yksi drinkki 100 €, pöytä enintään 10 hengelle 2 000 €. Zangola avautuu klo 01:30"
+              "dish": "Klo 01:30 alkaen Zangola Club (21+), erillinen pääsylippu: sisäänpääsy ja yksi drinkki 100 €, pöytä enintään 10 hengelle 2 000 € (Loppuunmyyty viime tarkistuksessa). Zangola avautuu klo 01:30"
             },
             {
               "course": "Varaus",
@@ -5663,7 +5663,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Από τη 01:30 Zangola Club (21+), ξεχωριστό εισιτήριο: είσοδος με ένα ποτό 100 €, τραπέζι έως 10 άτομα 2.000 €. Το Zangola ανοίγει στη 01:30"
+              "dish": "Από τη 01:30 Zangola Club (21+), ξεχωριστό εισιτήριο: είσοδος με ένα ποτό 100 €, τραπέζι έως 10 άτομα 2.000 € (Εξαντλήθηκε κατά τον τελευταίο έλεγχο). Το Zangola ανοίγει στη 01:30"
             },
             {
               "course": "Κράτηση",
@@ -5808,7 +5808,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "01:30-tól Zangola Club (21+), külön jegy: belépés egy itallal 100 €, asztal legfeljebb 10 főre 2 000 €. A Zangola 01:30-kor nyit"
+              "dish": "01:30-tól Zangola Club (21+), külön jegy: belépés egy itallal 100 €, asztal legfeljebb 10 főre 2 000 € (A legutóbbi ellenőrzéskor elfogyott). A Zangola 01:30-kor nyit"
             },
             {
               "course": "Foglalás",
@@ -5953,7 +5953,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Ó 01:30 Zangola Club (21+), ticéad ar leith: isteach le deoch amháin €100, bord do suas le 10 gcuairteoir €2,000. Osclaíonn Zangola ag 01:30"
+              "dish": "Ó 01:30 Zangola Club (21+), ticéad ar leith: isteach le deoch amháin €100, bord do suas le 10 gcuairteoir €2,000 (Díolta amach ag an tseiceáil dheireanach). Osclaíonn Zangola ag 01:30"
             },
             {
               "course": "Áirithint",
@@ -6098,7 +6098,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "No 01:30 Zangola Club (21+), biļete atsevišķi: ieeja ar vienu dzērienu 100 €, galds līdz 10 personām 2 000 €. Zangola atveras 01:30"
+              "dish": "No 01:30 Zangola Club (21+), biļete atsevišķi: ieeja ar vienu dzērienu 100 €, galds līdz 10 personām 2 000 € (Pēdējās pārbaudes laikā izpārdots). Zangola atveras 01:30"
             },
             {
               "course": "Rezervācija",
@@ -6243,7 +6243,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Nuo 01:30 Zangola Club (21+), bilietas įsigyjamas atskirai: įėjimas su vienu gėrimu 100 €, staliukas iki 10 asmenų 2 000 €. Zangola atsidaro 01:30"
+              "dish": "Nuo 01:30 Zangola Club (21+), bilietas įsigyjamas atskirai: įėjimas su vienu gėrimu 100 €, staliukas iki 10 asmenų 2 000 € (Per paskutinę patikrą išparduota). Zangola atsidaro 01:30"
             },
             {
               "course": "Rezervacija",
@@ -6388,7 +6388,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Minn 01:30 Zangola Club (21+), tiket separat: dħul b'xarba waħda €100, mejda għal sa 10 persuni €2,000. Zangola jinfetaħ fis-01:30"
+              "dish": "Minn 01:30 Zangola Club (21+), tiket separat: dħul b'xarba waħda €100, mejda għal sa 10 persuni €2,000 (Mibjugħ kollu fl-aħħar verifika). Zangola jinfetaħ fis-01:30"
             },
             {
               "course": "Prenotazzjoni",
@@ -6533,7 +6533,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), bilet osobno: wejście z jednym drinkiem 100 €, stolik do 10 osób 2 000 €. Zangola otwiera się o 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), bilet osobno: wejście z jednym drinkiem 100 €, stolik do 10 osób 2 000 € (Wyprzedane podczas ostatniej kontroli). Zangola otwiera się o 01:30"
             },
             {
               "course": "Rezerwacja",
@@ -6678,7 +6678,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "De la 01:30 Zangola Club (21+), bilet separat: intrare cu o băutură 100 €, masă până la 10 persoane 2.000 €. Zangola se deschide la 01:30"
+              "dish": "De la 01:30 Zangola Club (21+), bilet separat: intrare cu o băutură 100 €, masă până la 10 persoane 2.000 € (Epuizat la ultima verificare). Zangola se deschide la 01:30"
             },
             {
               "course": "Rezervare",
@@ -6823,7 +6823,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), lístok zvlášť: vstup s jedným drinkom 100 €, stôl až pre 10 osôb 2 000 €. Zangola sa otvára o 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), lístok zvlášť: vstup s jedným drinkom 100 €, stôl až pre 10 osôb 2 000 € (Pri poslednej kontrole vypredané). Zangola sa otvára o 01:30"
             },
             {
               "course": "Rezervácia",
@@ -6968,7 +6968,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), vstopnica posebej: vstop s pijačo 100 €, miza do 10 oseb 2.000 €. Zangola odpre ob 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), vstopnica posebej: vstop s pijačo 100 €, miza do 10 oseb 2.000 € (Ob zadnjem preverjanju razprodano). Zangola odpre ob 01:30"
             },
             {
               "course": "Rezervacija",
@@ -7113,7 +7113,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Från 01:30 Zangola Club (21+), separat biljett: inträde med en drink 100 €, bord för upp till 10 personer 2 000 €. Zangola öppnar 01:30"
+              "dish": "Från 01:30 Zangola Club (21+), separat biljett: inträde med en drink 100 €, bord för upp till 10 personer 2 000 € (Slutsålt vid senaste kontrollen). Zangola öppnar 01:30"
             },
             {
               "course": "Bokning",
@@ -7258,7 +7258,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Fra 01:30 Zangola Club (21+), egen billett: inngang med én drink 100 €, bord for opptil 10 personer 2 000 €. Zangola åpner 01:30"
+              "dish": "Fra 01:30 Zangola Club (21+), egen billett: inngang med én drink 100 €, bord for opptil 10 personer 2 000 € (Utsolgt ved siste kontroll). Zangola åpner 01:30"
             },
             {
               "course": "Bestilling",
@@ -7403,7 +7403,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "Eftirpartí",
-              "dish": "Frá 01:30 Zangola Club (21+), miði seldur sér: aðgangur með einum drykk 100 €, borð fyrir allt að 10 manns 2.000 €. Zangola opnar kl. 01:30"
+              "dish": "Frá 01:30 Zangola Club (21+), miði seldur sér: aðgangur með einum drykk 100 €, borð fyrir allt að 10 manns 2.000 € (Uppselt við síðustu athugun). Zangola opnar kl. 01:30"
             },
             {
               "course": "Bókun",
@@ -7548,7 +7548,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "З 01:30 Zangola Club (21+), окремий квиток: вхід з одним напоєм 100 €, стіл до 10 осіб 2 000 €. Zangola відкривається о 01:30"
+              "dish": "З 01:30 Zangola Club (21+), окремий квиток: вхід з одним напоєм 100 €, стіл до 10 осіб 2 000 € (Розпродано під час останньої перевірки). Zangola відкривається о 01:30"
             },
             {
               "course": "Бронювання",
@@ -7693,7 +7693,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Nga ora 01:30 Zangola Club (21+), biletë më vete: hyrje me një pije 100 €, tavolinë deri në 10 persona 2.000 €. Zangola hapet në 01:30"
+              "dish": "Nga ora 01:30 Zangola Club (21+), biletë më vete: hyrje me një pije 100 €, tavolinë deri në 10 persona 2.000 € (I shitur plotësisht në kontrollin e fundit). Zangola hapet në 01:30"
             },
             {
               "course": "Rezervimi",
@@ -7838,7 +7838,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 € (Распродато при последњој провери). Zangola se otvara u 01:30"
             },
             {
               "course": "Rezervacija",
@@ -7983,7 +7983,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 € (Rasprodano pri posljednjoj provjeri). Zangola se otvara u 01:30"
             },
             {
               "course": "Rezervacija",
@@ -8128,7 +8128,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
             },
             {
               "course": "After party",
-              "dish": "Од 01:30 Zangola Club (21+), посебна влезница: влез со еден пијалок 100 €, маса до 10 лица 2.000 €. Zangola отвора во 01:30"
+              "dish": "Од 01:30 Zangola Club (21+), посебна влезница: влез со еден пијалок 100 €, маса до 10 лица 2.000 € (Распродадено при последната проверка). Zangola отвора во 01:30"
             },
             {
               "course": "Резервација",
@@ -8212,10 +8212,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "en": {
       "title": "New Year's Eve 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "New Year's Eve 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 €, Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 €. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
+      "description": "New Year's Eve 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 €, Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 € (Sold out at the last check). Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpine Nightclub Chic & Smart Evening Attire",
-      "priceSummary": "Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 € · Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 € · Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 € (Sold out at the last check) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing Admission with 1 Drink Included (from 01:30 · 21+)",
@@ -8223,15 +8223,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Concierge Service & Transaction Fees (20%) online; Payment link also available on WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Reserved VIP Bottle Table (up to 10 guests · 21+)",
+          "label": "Reserved VIP Bottle Table (up to 10 guests · 21+) · Sold out at the last check",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Concierge Service & Transaction Fees (20%) online; Payment link also available on WhatsApp +39 351 912 7047."
+          "details": "Sold out at the last check · Max 10 pax · 21+ Door Selection · Bottle Service. Concierge Service & Transaction Fees (20%) online; Payment link also available on WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Sold out at the last check",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
@@ -8267,7 +8267,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "What is included in the official published rate?",
-          "a": "Standing Admission with 1 Drink Included (from 01:30 · 21+): 100 € (1 drink) · Reserved VIP Bottle Table (up to 10 guests · 21+): 2.000 € (max 10)."
+          "a": "Standing Admission with 1 Drink Included (from 01:30 · 21+): 100 € (1 drink) · Reserved VIP Bottle Table (up to 10 guests · 21+): 2.000 € (max 10). (Sold out at the last check)."
         }
       ],
       "alternativeSlugs": [
@@ -8280,10 +8280,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "it": {
       "title": "Capodanno 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Capodanno 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 €, Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 €. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
+      "description": "Capodanno 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 €, Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 € (Esaurito all’ultima verifica). Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpine Nightclub Chic & Abito Curato di Capodanno",
-      "priceSummary": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 € · Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 € · Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 € (Esaurito all’ultima verifica) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+)",
@@ -8291,15 +8291,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Servizio di Conciergerie & Transaction Fees (20%) online; Link di pagamento anche via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Tavolo VIP Riservato (max 10 ospiti · 21+)",
+          "label": "Tavolo VIP Riservato (max 10 ospiti · 21+) · Esaurito all’ultima verifica",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Servizio di Conciergerie & Transaction Fees (20%) online; Link di pagamento anche via WhatsApp +39 351 912 7047."
+          "details": "Esaurito all’ultima verifica · Max 10 pax · 21+ Door Selection · Bottle Service. Servizio di Conciergerie & Transaction Fees (20%) online; Link di pagamento anche via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Esaurito all’ultima verifica",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
@@ -8335,7 +8335,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Cosa è incluso nella quota ufficiale pubblicata?",
-          "a": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+): 100 € (1 drink) · Tavolo VIP Riservato (max 10 ospiti · 21+): 2.000 € (max 10)."
+          "a": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+): 100 € (1 drink) · Tavolo VIP Riservato (max 10 ospiti · 21+): 2.000 € (max 10). (Esaurito all’ultima verifica)."
         }
       ],
       "alternativeSlugs": [
@@ -8348,10 +8348,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "es": {
       "title": "Nochevieja 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Nochevieja 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 €, Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 €. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
+      "description": "Nochevieja 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 €, Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 € (Agotado en la última comprobación). Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Elegante de Club Alpino para Fin de Año",
-      "priceSummary": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 € · Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 € · Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 € (Agotado en la última comprobación) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+)",
@@ -8359,15 +8359,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Servicio de Conciergerie y Transaction Fees (20%) online; Enlace de pago también por WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Mesa VIP Reservada con Botellas (máx. 10 personas · 21+)",
+          "label": "Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) · Agotado en la última comprobación",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Servicio de Conciergerie y Transaction Fees (20%) online; Enlace de pago también por WhatsApp +39 351 912 7047."
+          "details": "Agotado en la última comprobación · Max 10 pax · 21+ Door Selection · Bottle Service. Servicio de Conciergerie y Transaction Fees (20%) online; Enlace de pago también por WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Agotado en la última comprobación",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
@@ -8403,7 +8403,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "¿Qué incluye exactamente la tarifa oficial publicada?",
-          "a": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+): 100 € (1 drink) · Mesa VIP Reservada con Botellas (máx. 10 personas · 21+): 2.000 € (max 10)."
+          "a": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+): 100 € (1 drink) · Mesa VIP Reservada con Botellas (máx. 10 personas · 21+): 2.000 € (max 10). (Agotado en la última comprobación)."
         }
       ],
       "alternativeSlugs": [
@@ -8416,10 +8416,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "fr": {
       "title": "Nouvel An 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Nouvel An 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 €, Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 €. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
+      "description": "Nouvel An 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 €, Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 € (Épuisé lors de la dernière vérification). Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Tenue Chic de Club Alpin pour la Saint-Sylvestre",
-      "priceSummary": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 € · Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 € · Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 € (Épuisé lors de la dernière vérification) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+)",
@@ -8427,15 +8427,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Service de Conciergerie & Transaction Fees (20 %) en ligne ; Lien de paiement aussi via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Table VIP Réservée avec Bouteilles (max. 10 convives · 21+)",
+          "label": "Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) · Épuisé lors de la dernière vérification",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Service de Conciergerie & Transaction Fees (20 %) en ligne ; Lien de paiement aussi via WhatsApp +39 351 912 7047."
+          "details": "Épuisé lors de la dernière vérification · Max 10 pax · 21+ Door Selection · Bottle Service. Service de Conciergerie & Transaction Fees (20 %) en ligne ; Lien de paiement aussi via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Épuisé lors de la dernière vérification",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
@@ -8471,7 +8471,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Que comprend exactement le tarif officiel affiché ?",
-          "a": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+): 100 € (1 drink) · Table VIP Réservée avec Bouteilles (max. 10 convives · 21+): 2.000 € (max 10)."
+          "a": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+): 100 € (1 drink) · Table VIP Réservée avec Bouteilles (max. 10 convives · 21+): 2.000 € (max 10). (Épuisé lors de la dernière vérification)."
         }
       ],
       "alternativeSlugs": [
@@ -8484,10 +8484,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "de": {
       "title": "Silvester 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 €, Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 €. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
+      "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 €, Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 € (Bei der letzten Prüfung ausverkauft). Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpiner Club-Chic & Gepflegte Abendkleidung",
-      "priceSummary": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 € · Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 € · Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 € (Bei der letzten Prüfung ausverkauft) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+)",
@@ -8495,15 +8495,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Concierge-Service & Transaktionsgebühren (20 %) online; Zahlungslink auch per WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Reservierter VIP-Tisch (max. 10 Gäste · 21+)",
+          "label": "Reservierter VIP-Tisch (max. 10 Gäste · 21+) · Bei der letzten Prüfung ausverkauft",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Concierge-Service & Transaktionsgebühren (20 %) online; Zahlungslink auch per WhatsApp +39 351 912 7047."
+          "details": "Bei der letzten Prüfung ausverkauft · Max 10 pax · 21+ Door Selection · Bottle Service. Concierge-Service & Transaktionsgebühren (20 %) online; Zahlungslink auch per WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Bei der letzten Prüfung ausverkauft",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
@@ -8539,7 +8539,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Welche Leistungen sind im offiziellen Paketpreis enthalten?",
-          "a": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+): 100 € (1 drink) · Reservierter VIP-Tisch (max. 10 Gäste · 21+): 2.000 € (max 10)."
+          "a": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+): 100 € (1 drink) · Reservierter VIP-Tisch (max. 10 Gäste · 21+): 2.000 € (max 10). (Bei der letzten Prüfung ausverkauft)."
         }
       ],
       "alternativeSlugs": [
@@ -8552,10 +8552,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "pt": {
       "title": "Réveillon 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Réveillon 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 €, Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 €. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
+      "description": "Réveillon 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 €, Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 € (Esgotado na última verificação). Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Traje Elegante de Club Alpino",
-      "priceSummary": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 € · Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 € · Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 € (Esgotado na última verificação) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+)",
@@ -8563,15 +8563,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Serviço de Conciergerie & Transaction Fees (20%) online; Link de pagamento também pelo WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Mesa VIP Reservada (máx. 10 pessoas · 21+)",
+          "label": "Mesa VIP Reservada (máx. 10 pessoas · 21+) · Esgotado na última verificação",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Serviço de Conciergerie & Transaction Fees (20%) online; Link de pagamento também pelo WhatsApp +39 351 912 7047."
+          "details": "Esgotado na última verificação · Max 10 pax · 21+ Door Selection · Bottle Service. Serviço de Conciergerie & Transaction Fees (20%) online; Link de pagamento também pelo WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Esgotado na última verificação",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
@@ -8607,7 +8607,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "O que está incluído no valor oficial publicado?",
-          "a": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+): 100 € (1 drink) · Mesa VIP Reservada (máx. 10 pessoas · 21+): 2.000 € (max 10)."
+          "a": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+): 100 € (1 drink) · Mesa VIP Reservada (máx. 10 pessoas · 21+): 2.000 € (max 10). (Esgotado na última verificação)."
         }
       ],
       "alternativeSlugs": [
@@ -8620,10 +8620,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "nl": {
       "title": "Oud en Nieuw 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Oud en Nieuw 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 €, VIP-tafel (max. 10 pers. · 21+) 2.000 €. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
+      "description": "Oud en Nieuw 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 €, VIP-tafel (max. 10 pers. · 21+) 2.000 € (Uitverkocht bij de laatste controle). Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpine Gala Chic & Feestelijke Avondkleding",
-      "priceSummary": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 € · VIP-tafel (max. 10 pers. · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 € · VIP-tafel (max. 10 pers. · 21+) 2.000 € (Uitverkocht bij de laatste controle) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+)",
@@ -8631,15 +8631,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "VIP-tafel (max. 10 pers. · 21+)",
+          "label": "VIP-tafel (max. 10 pers. · 21+) · Uitverkocht bij de laatste controle",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047."
+          "details": "Uitverkocht bij de laatste controle · Max 10 pax · 21+ Door Selection · Bottle Service. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Uitverkocht bij de laatste controle",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
@@ -8675,7 +8675,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Wat is inbegrepen in het officiële tarief?",
-          "a": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+): 100 € (1 drink) · VIP-tafel (max. 10 pers. · 21+): 2.000 € (max 10)."
+          "a": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+): 100 € (1 drink) · VIP-tafel (max. 10 pers. · 21+): 2.000 € (max 10). (Uitverkocht bij de laatste controle)."
         }
       ],
       "alternativeSlugs": [
@@ -8688,10 +8688,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "ru": {
       "title": "Новый год 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Новый год 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вход Standing + 1 напиток (с 01:30 · 21+) 100 €, VIP-стол с бутылками (до 10 гостей · 21+) 2.000 €. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
+      "description": "Новый год 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вход Standing + 1 напиток (с 01:30 · 21+) 100 €, VIP-стол с бутылками (до 10 гостей · 21+) 2.000 € (Распродано при последней проверке). Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Альпийский вечерний шик / праздничный дресс-код",
-      "priceSummary": "Вход Standing + 1 напиток (с 01:30 · 21+) 100 € · VIP-стол с бутылками (до 10 гостей · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Вход Standing + 1 напиток (с 01:30 · 21+) 100 € · VIP-стол с бутылками (до 10 гостей · 21+) 2.000 € (Распродано при последней проверке) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Вход Standing + 1 напиток (с 01:30 · 21+)",
@@ -8699,15 +8699,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047."
         },
         {
-          "label": "VIP-стол с бутылками (до 10 гостей · 21+)",
+          "label": "VIP-стол с бутылками (до 10 гостей · 21+) · Распродано при последней проверке",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047."
+          "details": "Распродано при последней проверке · Max 10 pax · 21+ Door Selection · Bottle Service. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Распродано при последней проверке",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
@@ -8743,7 +8743,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Что входит в официальную стоимость?",
-          "a": "Вход Standing + 1 напиток (с 01:30 · 21+): 100 € (1 drink) · VIP-стол с бутылками (до 10 гостей · 21+): 2.000 € (max 10)."
+          "a": "Вход Standing + 1 напиток (с 01:30 · 21+): 100 € (1 drink) · VIP-стол с бутылками (до 10 гостей · 21+): 2.000 € (max 10). (Распродано при последней проверке)."
         }
       ],
       "alternativeSlugs": [
@@ -8756,10 +8756,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "tr": {
       "title": "Yılbaşı 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Yılbaşı 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 €, Özel VIP Masa (maks. 10 kişi · 21+) 2.000 €. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
+      "description": "Yılbaşı 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 €, Özel VIP Masa (maks. 10 kişi · 21+) 2.000 € (Son kontrolde tükenmişti). nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
-      "priceSummary": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 € · Özel VIP Masa (maks. 10 kişi · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 € · Özel VIP Masa (maks. 10 kişi · 21+) 2.000 € (Son kontrolde tükenmişti) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+)",
@@ -8767,15 +8767,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Özel VIP Masa (maks. 10 kişi · 21+)",
+          "label": "Özel VIP Masa (maks. 10 kişi · 21+) · Son kontrolde tükenmişti",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047."
+          "details": "Son kontrolde tükenmişti · Max 10 pax · 21+ Door Selection · Bottle Service. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Son kontrolde tükenmişti",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti) veya WhatsApp +39 351 912 7047 üzerinden gönderilen ödeme bağlantısı.",
@@ -8811,7 +8811,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Resmi fiyata neler dahildir?",
-          "a": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+): 100 € (1 drink) · Özel VIP Masa (maks. 10 kişi · 21+): 2.000 € (max 10)."
+          "a": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+): 100 € (1 drink) · Özel VIP Masa (maks. 10 kişi · 21+): 2.000 € (max 10). (Son kontrolde tükenmişti)."
         }
       ],
       "alternativeSlugs": [
@@ -8824,10 +8824,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "zh": {
       "title": "2027 跨年盛典 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "2027 跨年盛典 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 含1杯饮品站票入场（01:30起 · 21+） 100 €, VIP 专属卡座（最多10人 · 21+） 2.000 €. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
+      "description": "2027 跨年盛典 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 含1杯饮品站票入场（01:30起 · 21+） 100 €, VIP 专属卡座（最多10人 · 21+） 2.000 € (上次核实时已售罄). 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · 阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
-      "priceSummary": "含1杯饮品站票入场（01:30起 · 21+） 100 € · VIP 专属卡座（最多10人 · 21+） 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "含1杯饮品站票入场（01:30起 · 21+） 100 € · VIP 专属卡座（最多10人 · 21+） 2.000 € (上次核实时已售罄) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "含1杯饮品站票入场（01:30起 · 21+）",
@@ -8835,15 +8835,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。."
         },
         {
-          "label": "VIP 专属卡座（最多10人 · 21+）",
+          "label": "VIP 专属卡座（最多10人 · 21+） · 上次核实时已售罄",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。."
+          "details": "上次核实时已售罄 · Max 10 pax · 21+ Door Selection · Bottle Service. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · 上次核实时已售罄",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
@@ -8879,7 +8879,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "官方公布价格包含哪些项目？",
-          "a": "含1杯饮品站票入场（01:30起 · 21+）: 100 € (1 drink) · VIP 专属卡座（最多10人 · 21+）: 2.000 € (max 10)."
+          "a": "含1杯饮品站票入场（01:30起 · 21+）: 100 € (1 drink) · VIP 专属卡座（最多10人 · 21+）: 2.000 € (max 10). (上次核实时已售罄)."
         }
       ],
       "alternativeSlugs": [
@@ -8892,10 +8892,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "ar": {
       "title": "رأس السنة 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "رأس السنة 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 €, طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 €. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
+      "description": "رأس السنة 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 €, طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 € (نفد عند آخر تحقق). حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
-      "priceSummary": "تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 € · طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 € · طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 € (نفد عند آخر تحقق) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "تذكرة دخول مع مشروب واحد (من 01:30 · +21)",
@@ -8903,15 +8903,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047."
         },
         {
-          "label": "طاولة VIP محجوزة (حتى 10 ضيوف · +21)",
+          "label": "طاولة VIP محجوزة (حتى 10 ضيوف · +21) · نفد عند آخر تحقق",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047."
+          "details": "نفد عند آخر تحقق · Max 10 pax · 21+ Door Selection · Bottle Service. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · نفد عند آخر تحقق",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
@@ -8947,7 +8947,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "ما الذي يتضمنه السعر الرسمي المعلن؟",
-          "a": "تذكرة دخول مع مشروب واحد (من 01:30 · +21): 100 € (1 drink) · طاولة VIP محجوزة (حتى 10 ضيوف · +21): 2.000 € (max 10)."
+          "a": "تذكرة دخول مع مشروب واحد (من 01:30 · +21): 100 € (1 drink) · طاولة VIP محجوزة (حتى 10 ضيوف · +21): 2.000 € (max 10). (نفد عند آخر تحقق)."
         }
       ],
       "alternativeSlugs": [
@@ -8960,10 +8960,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "bg": {
       "title": "Нова година 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing вход с 1 напитка (от 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 €. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
+      "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing вход с 1 напитка (от 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Изчерпано при последната проверка). Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Елегантен алпийски празничен стил",
-      "priceSummary": "Standing вход с 1 напитка (от 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing вход с 1 напитка (от 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Изчерпано при последната проверка) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing вход с 1 напитка (от 01:30 · 21+)",
@@ -8971,15 +8971,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Резервирана VIP маса (до 10 гости · 21+)",
+          "label": "Резервирана VIP маса (до 10 гости · 21+) · Изчерпано при последната проверка",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047."
+          "details": "Изчерпано при последната проверка · Max 10 pax · 21+ Door Selection · Bottle Service. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Изчерпано при последната проверка",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция) или линк за плащане чрез WhatsApp +39 351 912 7047.",
@@ -9015,7 +9015,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Какво включва официалната публикувана цена?",
-          "a": "Standing вход с 1 напитка (от 01:30 · 21+): 100 € (1 drink) · Резервирана VIP маса (до 10 гости · 21+): 2.000 € (max 10)."
+          "a": "Standing вход с 1 напитка (от 01:30 · 21+): 100 € (1 drink) · Резервирана VIP маса (до 10 гости · 21+): 2.000 € (max 10). (Изчерпано при последната проверка)."
         }
       ],
       "alternativeSlugs": [
@@ -9028,10 +9028,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "hr": {
       "title": "Doček Nove godine 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz + 1 piće (od 01:30 · 21+) 100 €, Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 €. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
+      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz + 1 piće (od 01:30 · 21+) 100 €, Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri). Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpska svečana elegancija za doček",
-      "priceSummary": "Standing ulaz + 1 piće (od 01:30 · 21+) 100 € · Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing ulaz + 1 piće (od 01:30 · 21+) 100 € · Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing ulaz + 1 piće (od 01:30 · 21+)",
@@ -9039,15 +9039,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047."
         },
         {
-          "label": "Rezervirani VIP stol (maks. 10 osoba · 21+)",
+          "label": "Rezervirani VIP stol (maks. 10 osoba · 21+) · Rasprodano pri posljednjoj provjeri",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047."
+          "details": "Rasprodano pri posljednjoj provjeri · Max 10 pax · 21+ Door Selection · Bottle Service. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Rasprodano pri posljednjoj provjeri",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
@@ -9083,7 +9083,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Što je uključeno u službenu cijenu?",
-          "a": "Standing ulaz + 1 piće (od 01:30 · 21+): 100 € (1 drink) · Rezervirani VIP stol (maks. 10 osoba · 21+): 2.000 € (max 10)."
+          "a": "Standing ulaz + 1 piće (od 01:30 · 21+): 100 € (1 drink) · Rezervirani VIP stol (maks. 10 osoba · 21+): 2.000 € (max 10). (Rasprodano pri posljednjoj provjeri)."
         }
       ],
       "alternativeSlugs": [
@@ -9096,10 +9096,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "cs": {
       "title": "Silvestr 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Silvestr 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkem (od 01:30 · 21+) 100 €, Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 €. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
+      "description": "Silvestr 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkem (od 01:30 · 21+) 100 €, Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 € (Při poslední kontrole vyprodáno). Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpská silvestrovská elegance",
-      "priceSummary": "Standing vstup s 1 drinkem (od 01:30 · 21+) 100 € · Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing vstup s 1 drinkem (od 01:30 · 21+) 100 € · Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 € (Při poslední kontrole vyprodáno) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing vstup s 1 drinkem (od 01:30 · 21+)",
@@ -9107,15 +9107,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Rezervovaný VIP stůl (max. 10 osob · 21+)",
+          "label": "Rezervovaný VIP stůl (max. 10 osob · 21+) · Při poslední kontrole vyprodáno",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047."
+          "details": "Při poslední kontrole vyprodáno · Max 10 pax · 21+ Door Selection · Bottle Service. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Při poslední kontrole vyprodáno",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
@@ -9151,7 +9151,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Co vše zahrnuje uvedená oficiální cena?",
-          "a": "Standing vstup s 1 drinkem (od 01:30 · 21+): 100 € (1 drink) · Rezervovaný VIP stůl (max. 10 osob · 21+): 2.000 € (max 10)."
+          "a": "Standing vstup s 1 drinkem (od 01:30 · 21+): 100 € (1 drink) · Rezervovaný VIP stůl (max. 10 osob · 21+): 2.000 € (max 10). (Při poslední kontrole vyprodáno)."
         }
       ],
       "alternativeSlugs": [
@@ -9164,10 +9164,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "da": {
       "title": "Nytårsaften 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Nytårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 €, Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 €. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
+      "description": "Nytårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 €, Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 € (Udsolgt ved seneste kontrol). Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpin nytårsgalla & stilfuldt aftenlook",
-      "priceSummary": "Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 € · Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 € · Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 € (Udsolgt ved seneste kontrol) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-entré inkl. 1 drink (fra 01:30 · 21+)",
@@ -9175,15 +9175,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Reserveret VIP-bord (maks. 10 gæster · 21+)",
+          "label": "Reserveret VIP-bord (maks. 10 gæster · 21+) · Udsolgt ved seneste kontrol",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047."
+          "details": "Udsolgt ved seneste kontrol · Max 10 pax · 21+ Door Selection · Bottle Service. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Udsolgt ved seneste kontrol",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
@@ -9219,7 +9219,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Hvad er inkluderet i den officielle pris?",
-          "a": "Standing-entré inkl. 1 drink (fra 01:30 · 21+): 100 € (1 drink) · Reserveret VIP-bord (maks. 10 gæster · 21+): 2.000 € (max 10)."
+          "a": "Standing-entré inkl. 1 drink (fra 01:30 · 21+): 100 € (1 drink) · Reserveret VIP-bord (maks. 10 gæster · 21+): 2.000 € (max 10). (Udsolgt ved seneste kontrol)."
         }
       ],
       "alternativeSlugs": [
@@ -9232,10 +9232,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "et": {
       "title": "Aastavahetus 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Aastavahetus 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 €, Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 €. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
+      "description": "Aastavahetus 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 €, Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 € (Viimase kontrolli ajal välja müüdud). Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpi pidulik aastavahetuse stiil",
-      "priceSummary": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 € · Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 € · Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 € (Viimase kontrolli ajal välja müüdud) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+)",
@@ -9243,15 +9243,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047."
         },
         {
-          "label": "Reserveeritud VIP-laud (kuni 10 külalist · 21+)",
+          "label": "Reserveeritud VIP-laud (kuni 10 külalist · 21+) · Viimase kontrolli ajal välja müüdud",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047."
+          "details": "Viimase kontrolli ajal välja müüdud · Max 10 pax · 21+ Door Selection · Bottle Service. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Viimase kontrolli ajal välja müüdud",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
@@ -9287,7 +9287,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Mis sisaldub ametlikus hinnas?",
-          "a": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+): 100 € (1 drink) · Reserveeritud VIP-laud (kuni 10 külalist · 21+): 2.000 € (max 10)."
+          "a": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+): 100 € (1 drink) · Reserveeritud VIP-laud (kuni 10 külalist · 21+): 2.000 € (max 10). (Viimase kontrolli ajal välja müüdud)."
         }
       ],
       "alternativeSlugs": [
@@ -9300,10 +9300,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "fi": {
       "title": "Uusivuosi 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Uusivuosi 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 €, Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 €. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
+      "description": "Uusivuosi 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 €, Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 € (Loppuunmyyty viime tarkistuksessa). Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alppien juhlapukeutuminen / tyylikäs ilta-asu",
-      "priceSummary": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 € · Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 € · Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 € (Loppuunmyyty viime tarkistuksessa) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+)",
@@ -9311,15 +9311,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047."
         },
         {
-          "label": "Varattu VIP-pöytä (enint. 10 hlöä · 21+)",
+          "label": "Varattu VIP-pöytä (enint. 10 hlöä · 21+) · Loppuunmyyty viime tarkistuksessa",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047."
+          "details": "Loppuunmyyty viime tarkistuksessa · Max 10 pax · 21+ Door Selection · Bottle Service. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Loppuunmyyty viime tarkistuksessa",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
@@ -9355,7 +9355,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Mitä viralliseen hintaan sisältyy?",
-          "a": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+): 100 € (1 drink) · Varattu VIP-pöytä (enint. 10 hlöä · 21+): 2.000 € (max 10)."
+          "a": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+): 100 € (1 drink) · Varattu VIP-pöytä (enint. 10 hlöä · 21+): 2.000 € (max 10). (Loppuunmyyty viime tarkistuksessa)."
         }
       ],
       "alternativeSlugs": [
@@ -9368,10 +9368,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "el": {
       "title": "Πρωτοχρονιά 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Πρωτοχρονιά 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 €, Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 €. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
+      "description": "Πρωτοχρονιά 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 €, Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 € (Εξαντλήθηκε κατά τον τελευταίο έλεγχο). Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
-      "priceSummary": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 € · Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 € · Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 € (Εξαντλήθηκε κατά τον τελευταίο έλεγχο) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+)",
@@ -9379,15 +9379,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+)",
+          "label": "Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) · Εξαντλήθηκε κατά τον τελευταίο έλεγχο",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047."
+          "details": "Εξαντλήθηκε κατά τον τελευταίο έλεγχο · Max 10 pax · 21+ Door Selection · Bottle Service. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Εξαντλήθηκε κατά τον τελευταίο έλεγχο",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής) ή σύνδεσμος πληρωμής μέσω WhatsApp +39 351 912 7047.",
@@ -9423,7 +9423,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Τι περιλαμβάνεται στην επίσημη τιμή;",
-          "a": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+): 100 € (1 drink) · Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+): 2.000 € (max 10)."
+          "a": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+): 100 € (1 drink) · Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+): 2.000 € (max 10). (Εξαντλήθηκε κατά τον τελευταίο έλεγχο)."
         }
       ],
       "alternativeSlugs": [
@@ -9436,10 +9436,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "hu": {
       "title": "Szilveszter 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Szilveszter 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing belépő 1 itallal (01:30-tól · 21+) 100 €, Foglalt VIP asztal (max. 10 fő · 21+) 2.000 €. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
+      "description": "Szilveszter 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing belépő 1 itallal (01:30-tól · 21+) 100 €, Foglalt VIP asztal (max. 10 fő · 21+) 2.000 € (A legutóbbi ellenőrzéskor elfogyott). Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpesi szilveszteri elegancia",
-      "priceSummary": "Standing belépő 1 itallal (01:30-tól · 21+) 100 € · Foglalt VIP asztal (max. 10 fő · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing belépő 1 itallal (01:30-tól · 21+) 100 € · Foglalt VIP asztal (max. 10 fő · 21+) 2.000 € (A legutóbbi ellenőrzéskor elfogyott) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing belépő 1 itallal (01:30-tól · 21+)",
@@ -9447,15 +9447,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047."
         },
         {
-          "label": "Foglalt VIP asztal (max. 10 fő · 21+)",
+          "label": "Foglalt VIP asztal (max. 10 fő · 21+) · A legutóbbi ellenőrzéskor elfogyott",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047."
+          "details": "A legutóbbi ellenőrzéskor elfogyott · Max 10 pax · 21+ Door Selection · Bottle Service. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · A legutóbbi ellenőrzéskor elfogyott",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
@@ -9491,7 +9491,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Mit tartalmaz a hivatalos csomagár?",
-          "a": "Standing belépő 1 itallal (01:30-tól · 21+): 100 € (1 drink) · Foglalt VIP asztal (max. 10 fő · 21+): 2.000 € (max 10)."
+          "a": "Standing belépő 1 itallal (01:30-tól · 21+): 100 € (1 drink) · Foglalt VIP asztal (max. 10 fő · 21+): 2.000 € (max 10). (A legutóbbi ellenőrzéskor elfogyott)."
         }
       ],
       "alternativeSlugs": [
@@ -9504,10 +9504,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "ga": {
       "title": "Oíche Chinn Bhliana 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Oíche Chinn Bhliana 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 €, Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 €. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
+      "description": "Oíche Chinn Bhliana 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 €, Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 € (Díolta amach ag an tseiceáil dheireanach). Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
-      "priceSummary": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 € · Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 € · Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 € (Díolta amach ag an tseiceáil dheireanach) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+)",
@@ -9515,15 +9515,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Bord VIP in Áirithe (suas le 10 n-aoi · 21+)",
+          "label": "Bord VIP in Áirithe (suas le 10 n-aoi · 21+) · Díolta amach ag an tseiceáil dheireanach",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047."
+          "details": "Díolta amach ag an tseiceáil dheireanach · Max 10 pax · 21+ Door Selection · Bottle Service. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Díolta amach ag an tseiceáil dheireanach",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart) nó nasc íocaíochta trí WhatsApp +39 351 912 7047.",
@@ -9559,7 +9559,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Cad atá san áireamh sa ráta oifigiúil?",
-          "a": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+): 100 € (1 drink) · Bord VIP in Áirithe (suas le 10 n-aoi · 21+): 2.000 € (max 10)."
+          "a": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+): 100 € (1 drink) · Bord VIP in Áirithe (suas le 10 n-aoi · 21+): 2.000 € (max 10). (Díolta amach ag an tseiceáil dheireanach)."
         }
       ],
       "alternativeSlugs": [
@@ -9572,10 +9572,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "lv": {
       "title": "Jaunais gads 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Jaunais gads 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 €, Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 €. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
+      "description": "Jaunais gads 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 €, Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 € (Pēdējās pārbaudes laikā izpārdots). Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpu svētku elegance Vecgada vakaram",
-      "priceSummary": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 € · Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 € · Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 € (Pēdējās pārbaudes laikā izpārdots) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+)",
@@ -9583,15 +9583,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Rezervēts VIP galdiņš (līdz 10 viesiem · 21+)",
+          "label": "Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) · Pēdējās pārbaudes laikā izpārdots",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047."
+          "details": "Pēdējās pārbaudes laikā izpārdots · Max 10 pax · 21+ Door Selection · Bottle Service. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Pēdējās pārbaudes laikā izpārdots",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
@@ -9627,7 +9627,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Kas ir iekļauts oficiālajā cenā?",
-          "a": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+): 100 € (1 drink) · Rezervēts VIP galdiņš (līdz 10 viesiem · 21+): 2.000 € (max 10)."
+          "a": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+): 100 € (1 drink) · Rezervēts VIP galdiņš (līdz 10 viesiem · 21+): 2.000 € (max 10). (Pēdējās pārbaudes laikā izpārdots)."
         }
       ],
       "alternativeSlugs": [
@@ -9640,10 +9640,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "lt": {
       "title": "Naujieji metai 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Naujieji metai 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 €, Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 €. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
+      "description": "Naujieji metai 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 €, Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 € (Per paskutinę patikrą išparduota). Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpių šventinė Naujųjų metų elegancija",
-      "priceSummary": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 € · Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 € · Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 € (Per paskutinę patikrą išparduota) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+)",
@@ -9651,15 +9651,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Rezervuotas VIP staliukas (iki 10 svečių · 21+)",
+          "label": "Rezervuotas VIP staliukas (iki 10 svečių · 21+) · Per paskutinę patikrą išparduota",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047."
+          "details": "Per paskutinę patikrą išparduota · Max 10 pax · 21+ Door Selection · Bottle Service. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Per paskutinę patikrą išparduota",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
@@ -9695,7 +9695,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Kas įskaičiuota į oficialią kainą?",
-          "a": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+): 100 € (1 drink) · Rezervuotas VIP staliukas (iki 10 svečių · 21+): 2.000 € (max 10)."
+          "a": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+): 100 € (1 drink) · Rezervuotas VIP staliukas (iki 10 svečių · 21+): 2.000 € (max 10). (Per paskutinę patikrą išparduota)."
         }
       ],
       "alternativeSlugs": [
@@ -9708,10 +9708,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "mt": {
       "title": "Lejlet l-Ewwel tas-Sena 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Lejlet l-Ewwel tas-Sena 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 €, Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 €. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
+      "description": "Lejlet l-Ewwel tas-Sena 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 €, Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 € (Mibjugħ kollu fl-aħħar verifika). Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
-      "priceSummary": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 € · Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 € · Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 € (Mibjugħ kollu fl-aħħar verifika) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+)",
@@ -9719,15 +9719,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Mejda VIP Riżervata (sa 10 mistednin · 21+)",
+          "label": "Mejda VIP Riżervata (sa 10 mistednin · 21+) · Mibjugħ kollu fl-aħħar verifika",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047."
+          "details": "Mibjugħ kollu fl-aħħar verifika · Max 10 pax · 21+ Door Selection · Bottle Service. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Mibjugħ kollu fl-aħħar verifika",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
@@ -9763,7 +9763,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "X'inhu inkluż fir-rata uffiċjali?",
-          "a": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+): 100 € (1 drink) · Mejda VIP Riżervata (sa 10 mistednin · 21+): 2.000 € (max 10)."
+          "a": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+): 100 € (1 drink) · Mejda VIP Riżervata (sa 10 mistednin · 21+): 2.000 € (max 10). (Mibjugħ kollu fl-aħħar verifika)."
         }
       ],
       "alternativeSlugs": [
@@ -9776,10 +9776,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "pl": {
       "title": "Sylwester 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Sylwester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 €, Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 €. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
+      "description": "Sylwester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 €, Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 € (Wyprzedane podczas ostatniej kontroli). Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpejska elegancja sylwestrowa",
-      "priceSummary": "Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 € · Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 € · Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 € (Wyprzedane podczas ostatniej kontroli) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Wejście Standing z 1 drinkiem (od 01:30 · 21+)",
@@ -9787,15 +9787,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Rezerwowany stolik VIP (maks. 10 osób · 21+)",
+          "label": "Rezerwowany stolik VIP (maks. 10 osób · 21+) · Wyprzedane podczas ostatniej kontroli",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047."
+          "details": "Wyprzedane podczas ostatniej kontroli · Max 10 pax · 21+ Door Selection · Bottle Service. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Wyprzedane podczas ostatniej kontroli",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
@@ -9831,7 +9831,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Co obejmuje oficjalna cena pakietu?",
-          "a": "Wejście Standing z 1 drinkiem (od 01:30 · 21+): 100 € (1 drink) · Rezerwowany stolik VIP (maks. 10 osób · 21+): 2.000 € (max 10)."
+          "a": "Wejście Standing z 1 drinkiem (od 01:30 · 21+): 100 € (1 drink) · Rezerwowany stolik VIP (maks. 10 osób · 21+): 2.000 € (max 10). (Wyprzedane podczas ostatniej kontroli)."
         }
       ],
       "alternativeSlugs": [
@@ -9844,10 +9844,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "ro": {
       "title": "Revelion 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Revelion 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 €, Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 €. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
+      "description": "Revelion 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 €, Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 € (Epuizat la ultima verificare). Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Ținută Elegantă Alpină de Revelion",
-      "priceSummary": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 € · Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 € · Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 € (Epuizat la ultima verificare) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+)",
@@ -9855,15 +9855,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Masă VIP Rezervată (max. 10 persoane · 21+)",
+          "label": "Masă VIP Rezervată (max. 10 persoane · 21+) · Epuizat la ultima verificare",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047."
+          "details": "Epuizat la ultima verificare · Max 10 pax · 21+ Door Selection · Bottle Service. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Epuizat la ultima verificare",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
@@ -9899,7 +9899,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Ce este inclus în tariful oficial afișat?",
-          "a": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+): 100 € (1 drink) · Masă VIP Rezervată (max. 10 persoane · 21+): 2.000 € (max 10)."
+          "a": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+): 100 € (1 drink) · Masă VIP Rezervată (max. 10 persoane · 21+): 2.000 € (max 10). (Epuizat la ultima verificare)."
         }
       ],
       "alternativeSlugs": [
@@ -9912,10 +9912,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "sk": {
       "title": "Silvester 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkom (od 01:30 · 21+) 100 €, Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 €. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
+      "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkom (od 01:30 · 21+) 100 €, Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 € (Pri poslednej kontrole vypredané). Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpská silvestrovská elegancia",
-      "priceSummary": "Standing vstup s 1 drinkom (od 01:30 · 21+) 100 € · Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing vstup s 1 drinkom (od 01:30 · 21+) 100 € · Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 € (Pri poslednej kontrole vypredané) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing vstup s 1 drinkom (od 01:30 · 21+)",
@@ -9923,15 +9923,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Rezervovaný VIP stôl (max. 10 hostí · 21+)",
+          "label": "Rezervovaný VIP stôl (max. 10 hostí · 21+) · Pri poslednej kontrole vypredané",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047."
+          "details": "Pri poslednej kontrole vypredané · Max 10 pax · 21+ Door Selection · Bottle Service. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Pri poslednej kontrole vypredané",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
@@ -9967,7 +9967,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Čo zahŕňa oficiálna cena?",
-          "a": "Standing vstup s 1 drinkom (od 01:30 · 21+): 100 € (1 drink) · Rezervovaný VIP stôl (max. 10 hostí · 21+): 2.000 € (max 10)."
+          "a": "Standing vstup s 1 drinkom (od 01:30 · 21+): 100 € (1 drink) · Rezervovaný VIP stôl (max. 10 hostí · 21+): 2.000 € (max 10). (Pri poslednej kontrole vypredané)."
         }
       ],
       "alternativeSlugs": [
@@ -9980,10 +9980,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "sl": {
       "title": "Silvestrovanje 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Silvestrovanje 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstop z 1 pijačo (od 01:30 · 21+) 100 €, Rezervirana VIP miza (do 10 oseb · 21+) 2.000 €. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
+      "description": "Silvestrovanje 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstop z 1 pijačo (od 01:30 · 21+) 100 €, Rezervirana VIP miza (do 10 oseb · 21+) 2.000 € (Ob zadnjem preverjanju razprodano). Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpska silvestrska eleganca",
-      "priceSummary": "Standing vstop z 1 pijačo (od 01:30 · 21+) 100 € · Rezervirana VIP miza (do 10 oseb · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing vstop z 1 pijačo (od 01:30 · 21+) 100 € · Rezervirana VIP miza (do 10 oseb · 21+) 2.000 € (Ob zadnjem preverjanju razprodano) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing vstop z 1 pijačo (od 01:30 · 21+)",
@@ -9991,15 +9991,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047."
         },
         {
-          "label": "Rezervirana VIP miza (do 10 oseb · 21+)",
+          "label": "Rezervirana VIP miza (do 10 oseb · 21+) · Ob zadnjem preverjanju razprodano",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047."
+          "details": "Ob zadnjem preverjanju razprodano · Max 10 pax · 21+ Door Selection · Bottle Service. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Ob zadnjem preverjanju razprodano",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
@@ -10035,7 +10035,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Kaj vključuje uradna objavljena cena?",
-          "a": "Standing vstop z 1 pijačo (od 01:30 · 21+): 100 € (1 drink) · Rezervirana VIP miza (do 10 oseb · 21+): 2.000 € (max 10)."
+          "a": "Standing vstop z 1 pijačo (od 01:30 · 21+): 100 € (1 drink) · Rezervirana VIP miza (do 10 oseb · 21+): 2.000 € (max 10). (Ob zadnjem preverjanju razprodano)."
         }
       ],
       "alternativeSlugs": [
@@ -10048,10 +10048,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "sv": {
       "title": "Nyårsafton 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Nyårsafton 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 €, Reserverat VIP-bord (max 10 gäster · 21+) 2.000 €. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
+      "description": "Nyårsafton 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 €, Reserverat VIP-bord (max 10 gäster · 21+) 2.000 € (Slutsålt vid senaste kontrollen). Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpin nyårsgala & festlig kvällsklädsel",
-      "priceSummary": "Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 € · Reserverat VIP-bord (max 10 gäster · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 € · Reserverat VIP-bord (max 10 gäster · 21+) 2.000 € (Slutsålt vid senaste kontrollen) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-entré inkl. 1 drink (från 01:30 · 21+)",
@@ -10059,15 +10059,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Reserverat VIP-bord (max 10 gäster · 21+)",
+          "label": "Reserverat VIP-bord (max 10 gäster · 21+) · Slutsålt vid senaste kontrollen",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047."
+          "details": "Slutsålt vid senaste kontrollen · Max 10 pax · 21+ Door Selection · Bottle Service. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Slutsålt vid senaste kontrollen",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
@@ -10103,7 +10103,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Vad ingår i det officiella priset?",
-          "a": "Standing-entré inkl. 1 drink (från 01:30 · 21+): 100 € (1 drink) · Reserverat VIP-bord (max 10 gäster · 21+): 2.000 € (max 10)."
+          "a": "Standing-entré inkl. 1 drink (från 01:30 · 21+): 100 € (1 drink) · Reserverat VIP-bord (max 10 gäster · 21+): 2.000 € (max 10). (Slutsålt vid senaste kontrollen)."
         }
       ],
       "alternativeSlugs": [
@@ -10116,10 +10116,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "no": {
       "title": "Nyttårsaften 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Nyttårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 €, Reservert VIP-bord (maks 10 gjester · 21+) 2.000 €. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
+      "description": "Nyttårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 €, Reservert VIP-bord (maks 10 gjester · 21+) 2.000 € (Utsolgt ved siste kontroll). Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpin nyttårsgalla & pent kveldsantrekk",
-      "priceSummary": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 € · Reservert VIP-bord (maks 10 gjester · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 € · Reservert VIP-bord (maks 10 gjester · 21+) 2.000 € (Utsolgt ved siste kontroll) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+)",
@@ -10127,15 +10127,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Reservert VIP-bord (maks 10 gjester · 21+)",
+          "label": "Reservert VIP-bord (maks 10 gjester · 21+) · Utsolgt ved siste kontroll",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047."
+          "details": "Utsolgt ved siste kontroll · Max 10 pax · 21+ Door Selection · Bottle Service. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Utsolgt ved siste kontroll",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
@@ -10171,7 +10171,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Hva er inkludert i den offisielle prisen?",
-          "a": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+): 100 € (1 drink) · Reservert VIP-bord (maks 10 gjester · 21+): 2.000 € (max 10)."
+          "a": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+): 100 € (1 drink) · Reservert VIP-bord (maks 10 gjester · 21+): 2.000 € (max 10). (Utsolgt ved siste kontroll)."
         }
       ],
       "alternativeSlugs": [
@@ -10184,10 +10184,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "is": {
       "title": "Gamlárskvöld 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Gamlárskvöld 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-miði með 1 drykk (frá 01:30 · 21+) 100 €, Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 €. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
+      "description": "Gamlárskvöld 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-miði með 1 drykk (frá 01:30 · 21+) 100 €, Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 € (Uppselt við síðustu athugun). Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpagæsileiki og hátíðlegur kvöldklæðnaður",
-      "priceSummary": "Standing-miði með 1 drykk (frá 01:30 · 21+) 100 € · Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing-miði með 1 drykk (frá 01:30 · 21+) 100 € · Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 € (Uppselt við síðustu athugun) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing-miði með 1 drykk (frá 01:30 · 21+)",
@@ -10195,15 +10195,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Frátekið VIP-borð (allt að 10 gestir · 21+)",
+          "label": "Frátekið VIP-borð (allt að 10 gestir · 21+) · Uppselt við síðustu athugun",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047."
+          "details": "Uppselt við síðustu athugun · Max 10 pax · 21+ Door Selection · Bottle Service. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Uppselt við síðustu athugun",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
@@ -10239,7 +10239,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Hvað er innifalið í opinbera verðinu?",
-          "a": "Standing-miði með 1 drykk (frá 01:30 · 21+): 100 € (1 drink) · Frátekið VIP-borð (allt að 10 gestir · 21+): 2.000 € (max 10)."
+          "a": "Standing-miði með 1 drykk (frá 01:30 · 21+): 100 € (1 drink) · Frátekið VIP-borð (allt að 10 gestir · 21+): 2.000 € (max 10). (Uppselt við síðustu athugun)."
         }
       ],
       "alternativeSlugs": [
@@ -10252,10 +10252,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "uk": {
       "title": "Новий рік 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Новий рік 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вхід Standing + 1 напій (з 01:30 · 21+) 100 €, Резервований VIP-стіл (до 10 гостей · 21+) 2.000 €. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
+      "description": "Новий рік 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вхід Standing + 1 напій (з 01:30 · 21+) 100 €, Резервований VIP-стіл (до 10 гостей · 21+) 2.000 € (Розпродано під час останньої перевірки). Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Альпійський святковий вечірній стиль",
-      "priceSummary": "Вхід Standing + 1 напій (з 01:30 · 21+) 100 € · Резервований VIP-стіл (до 10 гостей · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Вхід Standing + 1 напій (з 01:30 · 21+) 100 € · Резервований VIP-стіл (до 10 гостей · 21+) 2.000 € (Розпродано під час останньої перевірки) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Вхід Standing + 1 напій (з 01:30 · 21+)",
@@ -10263,15 +10263,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Резервований VIP-стіл (до 10 гостей · 21+)",
+          "label": "Резервований VIP-стіл (до 10 гостей · 21+) · Розпродано під час останньої перевірки",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047."
+          "details": "Розпродано під час останньої перевірки · Max 10 pax · 21+ Door Selection · Bottle Service. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Розпродано під час останньої перевірки",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
@@ -10307,7 +10307,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Що входить в офіційну вартість?",
-          "a": "Вхід Standing + 1 напій (з 01:30 · 21+): 100 € (1 drink) · Резервований VIP-стіл (до 10 гостей · 21+): 2.000 € (max 10)."
+          "a": "Вхід Standing + 1 напій (з 01:30 · 21+): 100 € (1 drink) · Резервований VIP-стіл (до 10 гостей · 21+): 2.000 € (max 10). (Розпродано під час останньої перевірки)."
         }
       ],
       "alternativeSlugs": [
@@ -10320,10 +10320,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "sq": {
       "title": "Viti i Ri 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Viti i Ri 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 €, Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 €. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
+      "description": "Viti i Ri 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 €, Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 € (I shitur plotësisht në kontrollin e fundit). Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Elegancë Alpine për Natën e Vitit të Ri",
-      "priceSummary": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 € · Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 € · Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 € (I shitur plotësisht në kontrollin e fundit) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+)",
@@ -10331,15 +10331,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Tavolinë VIP e Rezervuar (maks. 10 persona · 21+)",
+          "label": "Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) · I shitur plotësisht në kontrollin e fundit",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047."
+          "details": "I shitur plotësisht në kontrollin e fundit · Max 10 pax · 21+ Door Selection · Bottle Service. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · I shitur plotësisht në kontrollin e fundit",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
@@ -10375,7 +10375,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Çfarë përfshihet në çmimin zyrtar?",
-          "a": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+): 100 € (1 drink) · Tavolinë VIP e Rezervuar (maks. 10 persona · 21+): 2.000 € (max 10)."
+          "a": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+): 100 € (1 drink) · Tavolinë VIP e Rezervuar (maks. 10 persona · 21+): 2.000 € (max 10). (I shitur plotësisht në kontrollin e fundit)."
         }
       ],
       "alternativeSlugs": [
@@ -10388,10 +10388,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "sr": {
       "title": "Doček Nove godine 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 €. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
+      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 € (Распродато при последњој провери). Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpska novogodišnja elegancija",
-      "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 € (Распродато при последњој провери) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing ulaz sa 1 pićem (od 01:30 · 21+)",
@@ -10399,15 +10399,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047."
         },
         {
-          "label": "Rezervisan VIP sto (maks. 10 gostiju · 21+)",
+          "label": "Rezervisan VIP sto (maks. 10 gostiju · 21+) · Распродато при последњој провери",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047."
+          "details": "Распродато при последњој провери · Max 10 pax · 21+ Door Selection · Bottle Service. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Распродато при последњој провери",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
@@ -10443,7 +10443,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Šta je uključeno u zvaničnu cenu?",
-          "a": "Standing ulaz sa 1 pićem (od 01:30 · 21+): 100 € (1 drink) · Rezervisan VIP sto (maks. 10 gostiju · 21+): 2.000 € (max 10)."
+          "a": "Standing ulaz sa 1 pićem (od 01:30 · 21+): 100 € (1 drink) · Rezervisan VIP sto (maks. 10 gostiju · 21+): 2.000 € (max 10). (Распродато при последњој провери)."
         }
       ],
       "alternativeSlugs": [
@@ -10456,10 +10456,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "bs": {
       "title": "Doček Nove godine 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 €. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
+      "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri). Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Alpska svečana novogodišnja elegancija",
-      "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing ulaz sa 1 pićem (od 01:30 · 21+)",
@@ -10467,15 +10467,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047."
         },
         {
-          "label": "Rezervisani VIP sto (maks. 10 gostiju · 21+)",
+          "label": "Rezervisani VIP sto (maks. 10 gostiju · 21+) · Rasprodano pri posljednjoj provjeri",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047."
+          "details": "Rasprodano pri posljednjoj provjeri · Max 10 pax · 21+ Door Selection · Bottle Service. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Rasprodano pri posljednjoj provjeri",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
@@ -10511,7 +10511,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Šta je uključeno u zvaničnu cijenu?",
-          "a": "Standing ulaz sa 1 pićem (od 01:30 · 21+): 100 € (1 drink) · Rezervisani VIP sto (maks. 10 gostiju · 21+): 2.000 € (max 10)."
+          "a": "Standing ulaz sa 1 pićem (od 01:30 · 21+): 100 € (1 drink) · Rezervisani VIP sto (maks. 10 gostiju · 21+): 2.000 € (max 10). (Rasprodano pri posljednjoj provjeri)."
         }
       ],
       "alternativeSlugs": [
@@ -10524,10 +10524,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
     "mk": {
       "title": "Нова година 2027 · Zangola Club Madonna di Campiglio: Special Guest MAZAY (21+)",
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
-      "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing влез со 1 пијалок (од 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 €. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
+      "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing влез со 1 пијалок (од 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Распродадено при последната проверка). Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
       "dressCode": "21+ · Алпска празнична елеганција",
-      "priceSummary": "Standing влез со 1 пијалок (од 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € · Guest DJ MAZAY",
+      "priceSummary": "Standing влез со 1 пијалок (од 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Распродадено при последната проверка) · Guest DJ MAZAY",
       "tiers": [
         {
           "label": "Standing влез со 1 пијалок (од 01:30 · 21+)",
@@ -10535,15 +10535,15 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
           "details": "Zangola Club Madonna di Campiglio · 01:30 · 1 drink + DJ MAZAY (21+). Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047."
         },
         {
-          "label": "Резервирана VIP маса (до 10 гости · 21+)",
+          "label": "Резервирана VIP маса (до 10 гости · 21+) · Распродадено при последната проверка",
           "price": "2.000 €",
-          "details": "Max 10 pax · 21+ Door Selection · Bottle Service. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047."
+          "details": "Распродадено при последната проверка · Max 10 pax · 21+ Door Selection · Bottle Service. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047."
         }
       ],
       "highlights": [
         "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN)",
         "01:30 – 05:00 · Door Selection 21+ · Special Guest DJ MAZAY",
-        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10)",
+        "Standing 100 € (1 drink) · VIP Table 2.000 € (max 10) · Распродадено при последната проверка",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
       "sourceBasis": "Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN)) · Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса) или линк за плаќање преку WhatsApp +39 351 912 7047.",
@@ -10579,7 +10579,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         },
         {
           "q": "Што е вклучено во официјалната цена?",
-          "a": "Standing влез со 1 пијалок (од 01:30 · 21+): 100 € (1 drink) · Резервирана VIP маса (до 10 гости · 21+): 2.000 € (max 10)."
+          "a": "Standing влез со 1 пијалок (од 01:30 · 21+): 100 € (1 drink) · Резервирана VIP маса (до 10 гости · 21+): 2.000 € (max 10). (Распродадено при последната проверка)."
         }
       ],
       "alternativeSlugs": [

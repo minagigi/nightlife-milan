@@ -17,6 +17,7 @@ import {
 import Link from '@/components/LocalizedLink';
 import { SITE_CONTACT } from '@/config/contact';
 import { capodannoCategoryPath, capodannoEventPath } from '@/lib/capodanno/routes';
+import { isSoldOutSinglePassSku } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getExpansionSeed35 } from '@/lib/capodanno/expansion4Segments35';
 import { christmasVoyaPath } from '@/lib/christmas/voya35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -157,7 +158,9 @@ export default function SinglePassStorefront({
     return STOREFRONT_VENUES.filter((v) => {
       if (selectedVenue !== 'all' && v.id !== selectedVenue) return false;
       const skus = getDedicatedSinglePassSkus(v.id).filter(
-        (s) => selectedCategory === 'all' || s.category === selectedCategory,
+        (s) =>
+          !isSoldOutSinglePassSku(s.id) &&
+          (selectedCategory === 'all' || s.category === selectedCategory),
       );
       return skus.length > 0;
     });
@@ -171,6 +174,7 @@ export default function SinglePassStorefront({
         (s) =>
           s.venueId === v.id &&
           !s.venueOfficialOnly &&
+          !isSoldOutSinglePassSku(s.id) &&
           (selectedCategory === 'all' || s.category === selectedCategory),
       );
       return skus.length > 0;
@@ -188,6 +192,7 @@ export default function SinglePassStorefront({
         (s) =>
           s.venueId === v.id &&
           !s.venueOfficialOnly &&
+          !isSoldOutSinglePassSku(s.id) &&
           (selectedCategory === 'all' || s.category === selectedCategory),
       );
       return skus.length > 0;
@@ -351,7 +356,9 @@ export default function SinglePassStorefront({
       ? getDedicatedSinglePassSkus(venue.id)
       : SINGLE_PASS_SKUS.filter((s) => s.venueId === venue.id && !s.venueOfficialOnly);
     const skus = baseSkus.filter(
-      (s) => selectedCategory === 'all' || s.category === selectedCategory,
+      (s) =>
+        !isSoldOutSinglePassSku(s.id) &&
+        (selectedCategory === 'all' || s.category === selectedCategory),
     );
     if (skus.length === 0) return null;
     const ageBand = localizeVenueAgeRange35(venue, locale);

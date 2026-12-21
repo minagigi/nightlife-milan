@@ -49080,11 +49080,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 500,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251241,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-campiglio-2026-12-26"
     },
     {
@@ -49138,11 +49152,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 700,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251135,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-courmayeur-2026-12-26"
     },
     {
@@ -49196,11 +49238,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251218,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2026-12-26",
       "imageKind": "programme-artwork"
     },
@@ -50714,7 +50770,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253450,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2026-12-26"
     },
     {
@@ -50782,13 +50838,26 @@
           "category": "ticket",
           "availability": "sold_out",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-cortina-2026-12-27",
       "xceedEventId": 251215,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
-      "admissionStatus": "sold_out"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-alicante-20261227",
@@ -50841,12 +50910,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/ilario-alicante-super-g-campiglio-2026-12-27",
       "xceedEventId": 251163,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "superg-xceed-251137",
@@ -50906,11 +50989,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251137,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/bresh-super-g-courmayeur-2026-12-27"
     },
     {
@@ -51675,7 +51786,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253451,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-zangola-club-campiglio-2026-12-27"
     },
     {
@@ -51729,12 +51840,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-28",
       "xceedEventId": 251164,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "superg-xceed-251143",
@@ -51794,11 +51919,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251143,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-courmayeur-2026-12-28"
     },
     {
@@ -51852,11 +52005,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251216,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-super-g-cortina-2026-12-28"
     },
     {
@@ -52104,7 +52271,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253452,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/club-splendore-zangola-club-campiglio-2026-12-28"
     },
     {
@@ -52158,11 +52325,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251145,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/a-clark-vinny-super-g-courmayeur-2026-12-29"
     },
     {
@@ -52216,11 +52411,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251174,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/kybba-super-g-campiglio-2026-12-29"
     },
     {
@@ -52281,11 +52490,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251219,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/ludwig-super-g-cortina-2026-12-29"
     },
     {
@@ -52876,7 +53099,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253453,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/twish-zangola-club-campiglio-2026-12-29"
     },
     {
@@ -52937,11 +53160,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 2000,
+          "category": "table",
+          "availability": "sold_out",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251146,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/room9-super-g-courmayeur-2026-12-30"
     },
     {
@@ -53002,11 +53253,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251176,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-campiglio-2026-12-30"
     },
     {
@@ -53060,11 +53325,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251220,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-cortina-2026-12-30"
     },
     {
@@ -53786,7 +54065,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253454,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/double-clash-zangola-club-campiglio-2026-12-30"
     },
     {
@@ -53840,12 +54119,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-cortina-2026-12-31",
       "xceedEventId": 251221,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-vidaloca-20261231",
@@ -53906,12 +54199,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/vidaloca-apres-ski-super-g-campiglio-2026-12-31",
       "xceedEventId": 251177,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "superg-xceed-251147",
@@ -53978,11 +54285,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251147,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-31"
     },
     {
@@ -54373,11 +54708,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 2400,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 2600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 2800,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 244898,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/new-year-s-eve-night-apres-ski-super-g-courmayeur-2026-12-31"
     },
     {
@@ -54764,7 +55127,7 @@
       "offers": [
         {
           "name": "NEW YEAR'S EVE @ZANGOLA",
-          "price": 90,
+          "price": 100,
           "category": "ticket",
           "availability": "available",
           "url": null
@@ -54773,13 +55136,13 @@
           "name": "PRIVATE TABLE",
           "price": 2000,
           "category": "table",
-          "availability": "available",
+          "availability": "sold_out",
           "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 244899,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2026-12-31"
     },
     {
@@ -54969,11 +55332,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 700,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251150,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-courmayeur-2027-01-01"
     },
     {
@@ -55034,11 +55425,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251179,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/white-circus-super-g-campiglio-2027-01-01"
     },
     {
@@ -55092,11 +55497,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251222,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/vida-loca-super-g-cortina-2027-01-01"
     },
     {
@@ -55341,12 +55760,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/seth-troxler-super-g-campiglio-2027-01-02",
       "xceedEventId": 251181,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "superg-xceed-251151",
@@ -55413,11 +55846,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 700,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251151,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/voglio-tornare-negli-anni-90-super-g-courmayeur-2027-01-02"
     },
     {
@@ -55478,11 +55939,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251223,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-cortina-2027-01-02"
     },
     {
@@ -55727,7 +56202,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253456,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/dj-a-ninetyfour-andrerrated-zangola-club-campiglio-2027-01-02"
     },
     {
@@ -55781,11 +56256,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 700,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251153,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/giovanni-ursoleo-super-g-courmayeur-2027-01-03"
     },
     {
@@ -55846,11 +56349,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251185,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/ludwig-super-g-campiglio-2027-01-03"
     },
     {
@@ -55904,11 +56421,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251224,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2027-01-03",
       "imageKind": "programme-artwork"
     },
@@ -56073,7 +56604,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253457,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/ale-maestri-guests-zangola-club-campiglio-2027-01-03"
     },
     {
@@ -56141,11 +56672,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1600,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1800,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251154,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-courmayeur-2027-01-04"
     },
     {
@@ -56199,11 +56758,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251227,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/a-clark-vinny-super-g-cortina-2027-01-04"
     },
     {
@@ -56257,11 +56830,25 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251330,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/gemelli-diversi-anni-90-super-g-campiglio-2027-01-04"
     },
     {
@@ -56425,7 +57012,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253459,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2027-01-04"
     },
     {
@@ -56486,12 +57073,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Privé Zone Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Premium Privé Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-cortina-2027-01-05",
       "xceedEventId": 251230,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-tedua-20270105",
@@ -56544,12 +57145,26 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Balcony Privé Table (max 10 guests)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Arena Privé Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/tedua-dj-set-super-g-campiglio-2027-01-05",
       "xceedEventId": 251186,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00"
     },
     {
       "id": "superg-xceed-251157",
@@ -56602,11 +57217,39 @@
           "category": "ticket",
           "availability": "available",
           "url": null
+        },
+        {
+          "name": "Beat Zone Table (max 10 guests)",
+          "price": 700,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Smile Zone Table (max 10 guests)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Love Zone Table (max 10 guests)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "Happiness Zone Table (max 10 guests)",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": null
         }
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 251157,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-super-g-courmayeur-2027-01-05"
     },
     {
@@ -56777,7 +57420,7 @@
       ],
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 253460,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "commercialCheckedAt": "2026-12-21T23:55:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/bollo-zangola-club-campiglio-2027-01-05"
     },
     {
