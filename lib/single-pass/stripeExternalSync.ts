@@ -14,6 +14,7 @@ import {
 import {
   buildExternalOrderFromStripe,
   mergeExternalOrder,
+  shouldIgnoreOtherStripeObject,
   type StripeChargeLike,
   type StripeCheckoutSessionLike,
   type StripeLineItemLike,
@@ -143,6 +144,9 @@ async function persistExternalOrder(
   opts: { silentBackfill?: boolean },
 ): Promise<IngestOutcome> {
   const existing = await getOrderById(fresh.id);
+  if (existing && shouldIgnoreOtherStripeObject(existing, fresh)) {
+    return { orderId: existing.id, action: 'unchanged', becamePaid: false };
+  }
   const merged = mergeExternalOrder(existing, fresh);
   const becamePaid = merged.status === 'paid' && existing?.status !== 'paid';
   const leavingPaid = existing?.status === 'paid' && merged.status !== 'paid';

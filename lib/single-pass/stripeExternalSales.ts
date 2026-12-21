@@ -643,6 +643,51 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
  * pagamento; i campi di lavoro del CRM (biglietto, documenti, campi operativi, note, anagrafica
  * corretta a mano) restano quelli dell'operatore.
  */
+/**
+ * Peso dello stato quando più oggetti Stripe (le sessioni di uno stesso Payment Link) portano allo
+ * stesso ordine: pagato > rimborsato > in attesa > annullato > fallito > scaduto.
+ */
+function externalStatusWeight(order: SinglePassOrder): number {
+  if (order.status === 'paid') return 5;
+  if (order.status === 'cancelled' && (order.paidAt || (order.stripe?.refundedCents || 0) > 0)) return 4;
+  if (order.status === 'awaiting_payment') return 3;
+  if (order.status === 'cancelled') return 2;
+  if (order.status === 'payment_failed') return 1;
+  return 0;
+}
+
+function sameStripeObject(existing: SinglePassOrder, fresh: SinglePassOrder): boolean {
+  const a = existing.stripe;
+  const b = fresh.stripe;
+  if (!a || !b) return false;
+  return Boolean(
+    (b.checkoutSessionId && b.checkoutSessionId === a.checkoutSessionId) ||
+      (b.paymentIntentId && b.paymentIntentId === a.paymentIntentId) ||
+      (b.chargeId && b.chargeId === a.chargeId),
+  );
+}
+
+/**
+ * Vero se la lettura `fresh` viene da un altro oggetto Stripe (un'altra sessione dello stesso link)
+ * e non deve sovrascrivere l'ordine: lo stato più avanzato vince sempre, a parità resta quello già
+ * salvato. Così la sincronizzazione dà lo stesso risultato in qualunque ordine legga le sessioni
+ * (prima un link con una sessione rimborsata e una scaduta cambiava stato a ogni clic).
+ * Lo stesso oggetto Stripe passa sempre: pagato → rimborsato, aperto → scaduto restano possibili.
+ */
+export function shouldIgnoreOtherStripeObject(existing: SinglePassOrder | null, fresh: SinglePassOrder): boolean {
+  if (!existing) return false;
+  if (sameStripeObject(existing, fresh)) return false;
+  const hasStripeObject = Boolean(
+    existing.stripe?.checkoutSessionId || existing.stripe?.paymentIntentId || existing.stripe?.chargeId,
+  );
+  const wExisting = externalStatusWeight(existing);
+  const wFresh = externalStatusWeight(fresh);
+  if (wFresh > wExisting) return false;
+  if (wFresh < wExisting) return true;
+  // Stesso peso: un link mai aperto (nessuna sessione salvata) prende la prima sessione; poi resta fermo.
+  return hasStripeObject;
+}
+
 export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: SinglePassOrder): SinglePassOrder {
   if (!existing) return fresh;
   const keepPaid = existing.status === 'paid' && fresh.status !== 'cancelled';
