@@ -20,16 +20,24 @@ export const STATIC_STRICT_CSP = [
   "connect-src 'self'",
 ].join('; ') + ';';
 
+/**
+ * Domini di Google Ads (22 dic 2026). Il tag G-89JEXSWX80 carica anche la destinazione
+ * AW-18649133400: senza questi host il browser blocca i suoi invii e Google Ads segna il tag
+ * come «Non ancora installato». Host scritti per esteso: i test vietano i caratteri jolly.
+ */
+const GOOGLE_ADS_HOSTS =
+  'https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://ad.doubleclick.net https://www.google.com https://google.com';
+
 const SHARED_CSP_DIRECTIVES = [
   "default-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
   "frame-ancestors 'none'",
-  "frame-src 'self' https://www.google.com https://js.stripe.com https://checkout.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com",
+  "frame-src 'self' https://www.google.com https://js.stripe.com https://checkout.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com https://www.googletagmanager.com https://td.doubleclick.net https://bid.g.doubleclick.net",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://q.stripe.com https://m.stripe.com https://r.stripe.com https://b.stripecdn.com https://files.stripe.com https://www.google.com https://www.google.it https://maps.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://region2.google-analytics.com https://analytics.google.com https://region1.analytics.google.com https://stats.g.doubleclick.net",
+  `img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://q.stripe.com https://m.stripe.com https://r.stripe.com https://b.stripecdn.com https://files.stripe.com https://www.google.com https://www.google.it https://maps.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://region2.google-analytics.com https://analytics.google.com https://region1.analytics.google.com https://stats.g.doubleclick.net ${GOOGLE_ADS_HOSTS}`,
   "font-src 'self' data:",
-  "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com",
+  `connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com ${GOOGLE_ADS_HOSTS}`,
 ];
 
 export function buildPageCspHeader(
@@ -39,7 +47,7 @@ export function buildPageCspHeader(
   const evalDirective = isDev ? " 'unsafe-eval'" : '';
   return [
     ...SHARED_CSP_DIRECTIVES,
-    `script-src 'self' 'nonce-${nonce}'${evalDirective} https://www.googletagmanager.com https://js.stripe.com https://pay.google.com`,
+    `script-src 'self' 'nonce-${nonce}'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com`,
   ].join('; ') + ';';
 }
 
@@ -49,7 +57,7 @@ export function buildCachedPageCspHeader(
   const evalDirective = isDev ? " 'unsafe-eval'" : '';
   return [
     ...SHARED_CSP_DIRECTIVES,
-    `script-src 'self' 'unsafe-inline'${evalDirective} https://www.googletagmanager.com https://js.stripe.com https://pay.google.com`,
+    `script-src 'self' 'unsafe-inline'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com`,
   ].join('; ') + ';';
 }
 

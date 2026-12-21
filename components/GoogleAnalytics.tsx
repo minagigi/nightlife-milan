@@ -6,6 +6,9 @@ import { ensureGoogleAnalyticsLoaded } from '@/lib/analytics';
 
 const IMMEDIATE_LOAD_SEGMENT_RE = /\/(cart|carrello|checkout|cassa|thank-you)(\/|$)/i;
 
+/** Arrivo da un annuncio Google: l'ID clic va letto subito, prima che la navigazione cambi l'URL. */
+const GOOGLE_AD_CLICK_RE = /[?&](gclid|gbraid|wbraid)=/i;
+
 /**
  * Mantiene il caricamento alla prima interazione sulle pagine SEO pubbliche
  * (Lighthouse ~100), ma carica immediatamente gtag.js sulle tappe transazionali
@@ -15,7 +18,10 @@ export default function GoogleAnalytics() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (pathname && IMMEDIATE_LOAD_SEGMENT_RE.test(pathname)) {
+    if (
+      (pathname && IMMEDIATE_LOAD_SEGMENT_RE.test(pathname)) ||
+      GOOGLE_AD_CLICK_RE.test(window.location.search)
+    ) {
       ensureGoogleAnalyticsLoaded();
       return;
     }
