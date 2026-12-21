@@ -12,7 +12,7 @@
  * Prezzo = prezzo del pacchetto + fee del locale (come al checkout, canale
  * «venue»), IVA inclusa, in EUR. Link e testi in italiano (paese di vendita IT).
  */
-import { CAPODANNO_EVENTS, type CapodannoEventItem } from '@/lib/capodannoEvents';
+import { CAPODANNO_EVENTS, type CapodannoEventItem, type CapodannoMusicTag } from '@/lib/capodannoEvents';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import {
   isSoldOutPricesVisibleNye,
@@ -41,12 +41,22 @@ export type MerchantFeedItem = {
   priceCents: number;
   expirationDate: string | null;
   productType: string;
+  genre: string;
   venueId: string;
   category: SinglePassPackageCategory;
   eventSlug: string;
 };
 
 const BRAND = 'Nightlife Milan';
+const MUSIC_GENRE: Record<CapodannoMusicTag, { it: string; en: string }> = {
+  'commerciale-house': { it: 'Commerciale, house e dance', en: 'Commercial, house & dance' },
+  'cena-cantata-live': { it: 'Musica dal vivo, cena cantata e revival', en: 'Live music, sing-along dinner show & revival' },
+  'techno-elettronica': { it: 'Techno e musica elettronica', en: 'Techno & electronic music' },
+  'latino-urban': { it: 'Latino, reggaeton e urban', en: 'Latin, reggaeton & urban' },
+  'rock-indie-90s': { it: 'Rock, indie e anni 90', en: 'Rock, indie & 90s' },
+  'swing-jazz-classica': { it: 'Jazz, swing e classica', en: 'Jazz, swing & classical' },
+};
+
 const GOOGLE_PRODUCT_CATEGORY = 'Arts & Entertainment > Event Tickets';
 
 /** Lingue del feed: italiano per l'Italia, inglese per gli altri paesi europei (19 dic 2026). */
@@ -103,12 +113,13 @@ function stripPromo(value: string): string {
 }
 
 const ALCOHOL_BRANDS =
-  /\b(?:Grey Goose|Gin Mare|Mo[eë]t(?:\s*&\s*Chandon)?(?:\s+(?:Brut|Imp[ée]rial|Ros[ée]))?|Dom P[ée]rignon|Belvedere|Veuve Clicquot|Ruinart|C[iî]roc|Absolut|Hendrick['’]?s|Bombay(?: Sapphire)?|Tanqueray|Jack Daniel['’]?s|Johnnie Walker|Bacardi|Ketel One|Cristal|Krug|Bollinger|Armand de Brignac|Ace of Spades|Ferrari Brut|Ca' del Bosco|Berlucchi|Aperol|Campari|Jägermeister|Jagermeister|Don Julio|Patr[oó]n|Hennessy|Brut)\b/gi;
+  /\b(?:Grey Goose|Gin Mare|Mo[eë]t(?:\s*&\s*Chandon)?(?:\s+(?:Brut|Imp[ée]rial|Ros[ée]))?|Dom P[ée]rignon|Belvedere|Veuve Clicquot|Ruinart|C[iî]roc|Absolut|Hendrick['’]?s|Bombay(?: Sapphire)?|Tanqueray|Jack Daniel['’]?s|Johnnie Walker|Bacardi|Ketel One|Cristal|Krug|Bollinger|Armand de Brignac|Ace of Spades|Ferrari Brut|Ca' del Bosco|Berlucchi|Aperol|Campari|Jägermeister|Jagermeister|Don Julio|Clase Azul|Patr[oó]n|Hennessy|Brut)\b/gi;
 const ALCOHOL_WORDS =
   /\b(?:champagne|prosecco|spumante|sparkling wine|wines?|vodka|gin|rum|whiske?y|tequila|beers?|liquors?|spirits|cocktails?|open bar|mixers?)\b/gi;
 
 function stripAlcohol(value: string): string {
   return value
+    .replace(/\s*\b(?:with\s+)?(?:(?:verified|official)\s+)*bottle (?:list|menu)\s*\([^()]*\)/gi, '')
     .replace(ALCOHOL_BRANDS, '')
     .replace(/\b\d+[.,]\d+\s?L\b/gi, '')
     .replace(/\bmidnight toast\b/gi, 'midnight countdown')
@@ -121,6 +132,7 @@ function stripAlcohol(value: string): string {
     .replace(/\s*\/\s*(?=[/·)])/g, '')
     .replace(/\(\s*(?:[,/·]|\bor\b|\band\b|\s)*\)/gi, '')
     .replace(/,\s*(?=[,)])/g, '')
+    .replace(/\(\s*(?:[,/·]\s*)?€?\s?\d[\d.,]*\s?€?(?:\s*[,/·]\s*(?:€?\s?\d[\d.,]*\s?€?)?)+\s*\)/g, '')
     .replace(/\s{2,}/g, ' ')
     .replace(/\s+([,.;:)])/g, '$1')
     .trim();
@@ -166,6 +178,7 @@ function buildDescription(
   if (lang === 'en') {
     const en = [
       cleanText(sku.descriptionEn || sku.descriptionIt),
+      `Music genre: ${MUSIC_GENRE[ev.musicTag]?.en || 'DJ set & party'}.`,
       `${cleanText(ev.titleEn || ev.titleIt)} – ${cleanText(ev.venueName)}, ${cleanText(ev.address)}. Hours: ${cleanText(ev.hours)}.`,
       sku.arrivalTime ? `Arrival: ${cleanText(sku.arrivalTime)}.` : '',
       sku.guestsPerUnit > 1 ? `Price covers ${sku.guestsPerUnit} guests.` : 'Price per person.',
@@ -176,6 +189,7 @@ function buildDescription(
   }
   const parts = [
     cleanText(sku.descriptionIt),
+    `Genere musicale: ${MUSIC_GENRE[ev.musicTag]?.it || 'DJ set e festa'}.`,
     `${cleanText(ev.titleIt)} – ${cleanText(ev.venueName)}, ${cleanText(ev.address)}. Orario: ${cleanText(ev.hours)}.`,
     sku.arrivalTime ? `Arrivo: ${cleanText(sku.arrivalTime)}.` : '',
     sku.guestsPerUnit > 1 ? `Il prezzo vale per ${sku.guestsPerUnit} persone.` : 'Il prezzo è a persona.',
@@ -238,6 +252,7 @@ export function buildMerchantFeedItems(nowMs = Date.now(), lang: MerchantFeedLan
           lang === 'en'
             ? `New Year's Eve 2027 > ${cleanText(ev.city || 'Milan')} > ${CATEGORY_LABEL_EN[sku.category] || 'Package'}`
             : `Capodanno 2027 > ${cleanText(ev.city || 'Milano')} > ${CATEGORY_LABEL_IT[sku.category] || 'Pacchetto'}`,
+        genre: (lang === 'en' ? MUSIC_GENRE[ev.musicTag]?.en : MUSIC_GENRE[ev.musicTag]?.it) || '',
         venueId,
         category: sku.category,
         eventSlug: ev.slug,
@@ -289,13 +304,22 @@ export function renderMerchantFeedXml(
     ];
     if (item.expirationDate) fields.push(['g:expiration_date', item.expirationDate]);
     const body = fields.map(([tag, value]) => `      <${tag}>${xmlEscape(value)}</${tag}>`).join('\n');
+    const detail = item.genre
+      ? [
+          '      <g:product_detail>',
+          `        <g:section_name>${lang === 'en' ? 'Event' : 'Evento'}</g:section_name>`,
+          `        <g:attribute_name>${lang === 'en' ? 'Genre' : 'Genere'}</g:attribute_name>`,
+          `        <g:attribute_value>${xmlEscape(item.genre)}</g:attribute_value>`,
+          '      </g:product_detail>',
+        ].join('\n') + '\n'
+      : '';
     const shipping = [
       '      <g:shipping>',
       '        <g:service>Digital delivery</g:service>',
       '        <g:price>0.00 EUR</g:price>',
       '      </g:shipping>',
     ].join('\n');
-    return `    <item>\n${body}\n${shipping}\n    </item>`;
+    return `    <item>\n${body}\n${detail}${shipping}\n    </item>`;
   });
 
   return [
