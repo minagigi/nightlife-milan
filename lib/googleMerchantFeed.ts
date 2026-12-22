@@ -45,6 +45,8 @@ export type MerchantFeedItem = {
   venueId: string;
   category: SinglePassPackageCategory;
   eventSlug: string;
+  /** Più offerte della stessa serata: Meta le tratta come varianti. */
+  itemGroupId?: string;
 };
 
 const BRAND = 'Nightlife Milan';
@@ -282,6 +284,7 @@ export function renderMerchantFeedXml(
   items: readonly MerchantFeedItem[],
   nowMs = Date.now(),
   lang: MerchantFeedLang = 'it',
+  channelName?: string,
 ): string {
   const baseUrl = getMerchantFeedBaseUrl();
   const rows = items.map((item) => {
@@ -302,6 +305,7 @@ export function renderMerchantFeedXml(
       ['g:custom_label_1', item.category],
       ['g:custom_label_2', item.eventSlug],
     ];
+    if (item.itemGroupId) fields.push(['g:item_group_id', item.itemGroupId]);
     if (item.expirationDate) fields.push(['g:expiration_date', item.expirationDate]);
     const body = fields.map(([tag, value]) => `      <${tag}>${xmlEscape(value)}</${tag}>`).join('\n');
     const detail = item.genre
@@ -326,9 +330,9 @@ export function renderMerchantFeedXml(
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">',
     '  <channel>',
-    `    <title>${xmlEscape(`${BRAND} – ${lang === 'en' ? "New Year's Eve 2027" : 'Capodanno 2027'}`)}</title>`,
+    `    <title>${xmlEscape(`${BRAND} – ${channelName || (lang === 'en' ? "New Year's Eve 2027" : 'Capodanno 2027')}`)}</title>`,
     `    <link>${xmlEscape(baseUrl)}</link>`,
-    `    <description>${xmlEscape(`Feed prodotti ${BRAND} per Google Merchant Center, generato il ${new Date(nowMs).toISOString()}`)}</description>`,
+    `    <description>${xmlEscape(`Feed prodotti ${BRAND}, generato il ${new Date(nowMs).toISOString()}`)}</description>`,
     ...rows,
     '  </channel>',
     '</rss>',
