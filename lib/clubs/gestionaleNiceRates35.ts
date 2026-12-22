@@ -1,4 +1,5 @@
 import { getLocaleDef, type LocaleCode } from '@/lib/i18n/localeRegistry';
+import { formatBottlePrice, getVenueBottleList } from '@/lib/bottleLists';
 
 export type GestionaleClubId = 'v-mibmilano' | 'v-theclub' | 'v-aria';
 
@@ -150,6 +151,14 @@ export function isGestionaleMatrixVenueId(venueId: string): venueId is Gestional
   return venueId === 'v-mibmilano' || venueId === 'v-theclub' || venueId === 'v-aria';
 }
 
+/** Bottiglie della scheda club: le stesse righe, coi prezzi in pista, di /bottle-prices. */
+function bottleItemsOf(venueId: GestionaleClubId): Array<{ category: string; price: string }> {
+  return (getVenueBottleList(venueId)?.bottles ?? []).map((r) => ({
+    category: r.size ? `${r.name} ${r.size}` : r.name,
+    price: formatBottlePrice(r.floor),
+  }));
+}
+
 export function getClubGestionaleMatrix35(
   venueId: string,
   rawLocale: string,
@@ -176,36 +185,25 @@ export function getClubGestionaleMatrix35(
         },
         {
           formula: ui.rowDinner,
-          midweekThu: '15 - 20 € (Open Wine Mer)',
-          friSatWeekend: '35 € Buffet · 50 - 55 € Servita',
+          midweekThu: '15 - 35 €',
+          friSatWeekend: '35 € Buffet · 50 - 60 €',
           includedNotes: '20:00 - 23:30 Cena Cantata + Club incluso',
         },
         {
           formula: ui.rowDancefloor,
-          midweekThu: '200 - 250 € (5-6 pass)',
-          friSatWeekend: '250 - 300 € (5-6 pass)',
+          midweekThu: '180 € (6 pass)',
+          friSatWeekend: '200 € (6 pass)',
           includedNotes: '100% credito bottiglie + ingresso prioritario',
         },
         {
           formula: ui.rowPrive,
-          midweekThu: '300 - 400 € (8 pass)',
-          friSatWeekend: '400 - 500 € (8-10 pass)',
+          midweekThu: '250 € (6 pass)',
+          friSatWeekend: '300 € (5 pass)',
           includedNotes: 'Privé rialzato Piazza Affari',
-        },
-        {
-          formula: ui.rowConsole,
-          midweekThu: '500 €+ (10 pass)',
-          friSatWeekend: '600 - 1.000 €+ (10-12 pass)',
-          includedNotes: 'Postazione palco / console DJ · 31/12 Cenone 160 €',
         },
       ],
       bottleListHeading: ui.bottleHeading,
-      bottleItems: [
-        { category: 'Distillato Base 0,70L (Vodka / Gin / Rum)', price: '180 - 200 €' },
-        { category: 'Super-Premium 0,70L (Belvedere / Grey Goose / Hendrick’s)', price: '240 - 260 €' },
-        { category: 'Champagne Brut / Rosé (Moët / Veuve Clicquot)', price: '220 - 280 €' },
-        { category: 'Dom Pérignon Luminous / Vodka Magnum 1,75L', price: '550 - 650 €' },
-      ],
+      bottleItems: bottleItemsOf(venueId),
       bookCta: ui.bookCta,
     };
   }
@@ -228,30 +226,25 @@ export function getClubGestionaleMatrix35(
         },
         {
           formula: ui.rowDancefloor,
-          midweekThu: '320 - 400 € (max 10 pass)',
-          friSatWeekend: '400 € (2 bottiglie · max 10-12 pass)',
+          midweekThu: '200 € (6 pass)',
+          friSatWeekend: '200 € (6 pass)',
           includedNotes: 'Pista centrale Corso Garibaldi 97',
         },
         {
-          formula: ui.rowPrive,
-          midweekThu: '400 - 440 € (max 10 pass)',
-          friSatWeekend: '440 - 500 € (2 bottiglie · max 10-12 pass)',
-          includedNotes: 'Privé Lato Consolle rialzato',
+          formula: 'Console Gold',
+          midweekThu: '220 € (6 pass)',
+          friSatWeekend: '220 € (6 pass)',
+          includedNotes: 'Console Gold',
         },
         {
-          formula: ui.rowConsole,
-          midweekThu: '600 €+ (10-12 pass)',
-          friSatWeekend: '600 - 1.200 €+ (10-12 pass)',
-          includedNotes: 'Super VIP Backstage dietro al DJ · 07/12 Sant’Ambrogio attivo',
+          formula: 'Privé White',
+          midweekThu: '600 € (12 pass)',
+          friSatWeekend: '600 € (12 pass)',
+          includedNotes: 'Privé White · Super Privé: WhatsApp',
         },
       ],
       bottleListHeading: ui.bottleHeading,
-      bottleItems: [
-        { category: '2 Bottiglie Distillato Standard (Pacchetto Pista)', price: '400 €' },
-        { category: 'Vodka / Gin / Tequila Super-Premium 0,70L', price: '250 - 300 €' },
-        { category: 'Vodka Magnum 1,75L / Don Julio 1942', price: '550 - 750 €' },
-        { category: 'Dom Pérignon Vintage / Cristal', price: '600 - 950 €' },
-      ],
+      bottleItems: bottleItemsOf(venueId),
       bookCta: ui.bookCta,
     };
   }
@@ -281,24 +274,25 @@ export function getClubGestionaleMatrix35(
       },
       {
         formula: ui.rowDancefloor,
-        midweekThu: '250 - 300 € (6-8 pass)',
-        friSatWeekend: '320 - 400 € (6-8 pass)',
+        midweekThu: '200 € (6 pass)',
+        friSatWeekend: '200 € (6 pass)',
         includedNotes: '100% credito bottiglie arena principale',
       },
       {
-        formula: ui.rowConsole,
-        midweekThu: '500 €+ (8-10 pass)',
-        friSatWeekend: '600 - 1.500 € (10-12 pass)',
-        includedNotes: 'Privé rialzato & Console DJ · Capodanno 31/12 su WhatsApp',
+        formula: 'Privé Aria',
+        midweekThu: '500 € (10 pass)',
+        friSatWeekend: '500 € (10 pass)',
+        includedNotes: 'Privé Aria',
+      },
+      {
+        formula: 'Privé DJ',
+        midweekThu: '600 € (10 pass)',
+        friSatWeekend: '600 € (10 pass)',
+        includedNotes: 'Console DJ',
       },
     ],
     bottleListHeading: ui.bottleHeading,
-    bottleItems: [
-      { category: 'Distillato Base 0,70L (Stagione Open-Air)', price: '180 - 220 €' },
-      { category: 'Vodka / Gin Super-Premium 0,70L', price: '250 - 280 €' },
-      { category: 'Champagne Moët / Veuve Clicquot', price: '240 - 300 €' },
-      { category: 'Dom Pérignon / Formati Magnum 1,75L', price: '600 - 850 €' },
-    ],
+    bottleItems: bottleItemsOf('v-aria'),
     bookCta: ui.bookCta,
   };
 }

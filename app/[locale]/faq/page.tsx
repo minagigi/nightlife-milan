@@ -1,3 +1,4 @@
+import { fillBottleFacts } from '@/lib/bottleLists';
 import { getBookingFeeCopy } from '@/lib/legal/bookingFee35';
 import Image from 'next/image';
 import { Metadata } from 'next';
@@ -96,7 +97,7 @@ export default async function FAQPage({ params }: Props) {
       faqs: [
         {
           q: tr(locale, 'How much does a VIP table cost in Milan?', 'Quanto costa un tavolo VIP a Milano?'),
-          a: tr(locale, 'Prices vary widely by venue. Just Me Milano: from €320 weekdays, from €500 weekends. Pineta Club: from €300. Play Club: from €200. Armani Privé: from €1,000. Voya Rooftop: dinner from €60/person. Prices usually include one or more base bottles.', 'I prezzi variano molto per locale. Just Me Milano: da €320 per la settimana, da €500 il weekend. Pineta Club: da €300. Play Club: da €200. Armani Privé: da €1.000. Voya Rooftop: cena da €60/persona. I prezzi includono di solito una o più bottiglie di base.'),
+          a: fillBottleFacts(tr(locale, 'Starting table at each club, with the number of guests where it is fixed: {tables}. You spend the whole amount on bottles and drinks.', 'Il tavolo di partenza in ogni locale, con il numero di persone dove è fisso: {tables}. L’importo si spende tutto in bottiglie e drink.')),
         },
         {
           q: tr(locale, 'What payment methods do clubs accept?', 'Quali metodi di pagamento accettano i club?'),
@@ -108,7 +109,7 @@ export default async function FAQPage({ params }: Props) {
         },
         {
           q: tr(locale, 'How much do bottles cost in Milan clubs?', 'Quanto costano le bottiglie nei club di Milano?'),
-          a: tr(locale, 'Indicative prices: Standard vodka/rum (e.g. Smirnoff) from €120-180. Premium vodka (Belvedere, Grey Goose) from €180-280. Champagne (Moët) from €200-350. Luxury champagne (Dom Pérignon, Cristal) from €500+. Prices vary widely — contact us for exact quotes.', 'Prezzi indicativi: Vodka/Rum standard (es. Smirnoff) da €120-180. Vodka premium (Belvedere, Grey Goose) da €180-280. Champagne (Moët) da €200-350. Champagne luxury (Dom Pérignon, Cristal) da €500+. I prezzi variano molto per locale — contattaci per preventivi precisi.'),
+          a: fillBottleFacts(tr(locale, 'On the Milan lists below a bottle of Smirnoff costs {smirnoff}, Grey Goose {goose}, Moët Brut {moet} and Dom Pérignon {dom}. Dance floor tables start at {table}. Quotes on WhatsApp: +39 351 912 7047.', 'Nei listini di Milano qui sotto una bottiglia di Smirnoff costa {smirnoff}, Grey Goose {goose}, Moët Brut {moet} e Dom Pérignon {dom}. I tavoli in pista partono da {table}. Preventivi su WhatsApp: +39 351 912 7047.')),
         },
       ],
     },

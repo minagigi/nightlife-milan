@@ -819,12 +819,12 @@ const DESC_SUMMARY_LEAD: Record<HubKey, Record<'en' | 'it' | 'es' | 'fr' | 'de' 
     pt: 'Compare preços de mesas VIP em Milão (250-5.000+ EUR em 100% garrafas): Just Me, Pineta, Aria, 55 Milano, Voya Rooftop e Repvblic.',
   },
   'bottle-prices': {
-    en: 'Updated 2026 bottle price list across Milan clubs: Belvedere, Dom Perignon, Don Julio 1942 and VIP table spend at Just Me, Pineta, Aria, 55 Milano & Voya.',
-    it: 'Listino prezzi bottiglie 2026 nelle discoteche di Milano: Belvedere, Dom Perignon, Don Julio 1942 e tavoli VIP da Just Me, Pineta, Aria, 55 Milano e Voya.',
-    es: 'Lista oficial de precios de botellas 2026 en clubes de Milán: vodka, tequila, champagne y mesas VIP en Just Me, Pineta, Aria, 55 Milano y Voya Rooftop.',
-    fr: 'Carte des prix bouteilles 2026 dans les clubs de Milan : vodka, tequila, champagne et tables VIP chez Just Me, Pineta, Aria, 55 Milano et Voya Rooftop.',
-    de: 'Aktuelle Flaschenpreisliste 2026 in Mailands Clubs: Spirituosen, Champagner & VIP-Mindestverzehr für Just Me, Pineta, Aria, 55 Milano & Voya.',
-    pt: 'Lista de preços de garrafas 2026 nos clubes de Milão: destilados, champagne e mesas VIP em Just Me, Pineta, Aria, 55 Milano e Voya Rooftop.',
+    en: 'Bottle price lists of Milan clubs, dated and compared: Grey Goose, Moët, Dom Perignon, Don Julio 1942 at The Club, MIB, Pineta, Aria and Nomad.',
+    it: 'Listini bottiglie delle discoteche di Milano, con data e confronto: Grey Goose, Moët, Dom Perignon, Don Julio 1942 da The Club, MIB, Pineta, Aria e Nomad.',
+    es: 'Cartas de botellas de los clubes de Milán, con fecha y comparadas: vodka, tequila y champagne en The Club, MIB, Pineta, Aria y Nomad.',
+    fr: 'Cartes des bouteilles des clubs de Milan, datées et comparées : vodka, tequila et champagne au The Club, MIB, Pineta, Aria et Nomad.',
+    de: 'Flaschenpreislisten der Mailänder Clubs, mit Datum und im Vergleich: Wodka, Tequila und Champagner im The Club, MIB, Pineta, Aria und Nomad.',
+    pt: 'Listas de garrafas dos clubes de Milão, com data e comparadas: vodka, tequila e champagne no The Club, MIB, Pineta, Aria e Nomad.',
   },
   'guest-lists': {
     en: 'Join the official Milan club Guest List (Just Me, Pineta, Aria, 55 Milano, Voya Rooftop, Repvblic): cut-off times, reduced entry and free nominal accreditation.',

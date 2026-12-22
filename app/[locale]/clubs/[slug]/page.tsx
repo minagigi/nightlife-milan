@@ -377,10 +377,10 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M1 / M2 Cadorna FN (6 min walk) or M5 / Tram 1 & 10 Arco della Pace / Viale Camoens 2',
       pricingTable: [
         { zone: 'Royal’Aperitivo + Torre Branca Ascent (19:30-22:30)', price: '€25 - €35 / person', details: 'Includes gourmet buffet, 1 drink, reserved lounge seating & panoramic tower ticket' },
-        { zone: 'Dancefloor VIP Table (Mon-Thu / Sun)', price: '€320 - €400 (6-8 guests)', details: '100% bottle credit, skip-the-line hostess escort & central dancefloor sofa' },
-        { zone: 'Dancefloor VIP Table (Fri-Sat & Big Matches)', price: '€500 - €600 (6-8 guests)', details: 'Full bottle service credit in the main Italo Rota crystal pavilion' },
-        { zone: 'Privé Branca Elevated VIP', price: '€800 - €1,200 (8-10 guests)', details: 'Roped-off luxury tier with dedicated security & premium magnum / Dom Pérignon service' },
-        { zone: 'Super Privé DJ Console', price: '€1,500 - €5,000+ (10-15 guests)', details: 'Stage-level tables directly next to international guest DJs & celebrity performers' },
+        { zone: 'Dancefloor VIP Table (Mon-Thu / Sun)', price: 'From €320', details: '100% bottle credit, skip-the-line hostess escort & central dancefloor sofa' },
+        { zone: 'VIP Area Table', price: 'From €640', details: 'Full bottle service credit in the main Italo Rota crystal pavilion' },
+        { zone: 'Privé Branca Elevated VIP', price: '€1,280 - €3,200', details: 'Roped-off luxury tier with dedicated security & premium magnum / Dom Pérignon service' },
+        { zone: 'Super Privé DJ Console', price: 'From €5,000', details: 'Stage-level tables directly next to international guest DJs & celebrity performers' },
       ],
       insiderTips: [
         'Because Just Me is open 7 nights a week from Monday to Sunday, it is the undisputed #1 choice after Tuesday and Wednesday UEFA Champions League nights at San Siro (only 10 minutes away by taxi).',
@@ -420,10 +420,10 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M1 / M2 Cadorna FN (6 min a piedi) oppure M5 / Tram 1 e 10 Arco della Pace - Viale Luigi Camoens 2',
       pricingTable: [
         { zone: 'Royal’Aperitivo + Salita Torre Branca (19:30-22:30)', price: '€25 - €35 / persona', details: 'Include Royal Buffet, 1 drink premium, tavolo d appoggio riservato e salita panoramica' },
-        { zone: 'Tavolo VIP Pista (Lun-Gio e Domenica)', price: '€320 - €400 (6-8 persone)', details: '100% spendibile in bottiglie, ingresso salta-fila con hostess e divanetto centrale' },
-        { zone: 'Tavolo VIP Pista (Venerdi, Sabato e Big Match)', price: '€500 - €600 (6-8 persone)', details: 'Credito interamente convertito in bottiglie premium sotto la cupola di cristallo' },
-        { zone: 'Tavolo Privé Branca Rialzato', price: '€800 - €1.200 (8-10 persone)', details: 'Area VIP transennata con sicurezza dedicata e servizio Magnum / Dom Pérignon' },
-        { zone: 'Super Privé Console DJ', price: '€1.500 - €5.000+ (10-15 persone)', details: 'I tavoli piu esclusivi di Milano a contatto diretto con il DJ e gli ospiti internazionali' },
+        { zone: 'Tavolo VIP Pista (Lun-Gio e Domenica)', price: 'Da €320', details: '100% spendibile in bottiglie, ingresso salta-fila con hostess e divanetto centrale' },
+        { zone: 'Tavolo Area VIP', price: 'Da €640', details: 'Credito interamente convertito in bottiglie premium sotto la cupola di cristallo' },
+        { zone: 'Tavolo Privé Branca Rialzato', price: '€1.280 - €3.200', details: 'Area VIP transennata con sicurezza dedicata e servizio Magnum / Dom Pérignon' },
+        { zone: 'Super Privé Console DJ', price: 'Da €5.000', details: 'I tavoli piu esclusivi di Milano a contatto diretto con il DJ e gli ospiti internazionali' },
       ],
       insiderTips: [
         'Essendo aperto 7 notti su 7 dal lunedi alla domenica, il Just Me e la scelta n.1 assoluta dopo le partite di UEFA Champions League del martedi e mercoledi a San Siro (a soli 10 minuti di taxi).',
@@ -465,9 +465,9 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M5 Purple Line San Siro Ippodromo / San Siro Stadio / Lotto (2 min walk across Piazzale dello Sport 14)',
       pricingTable: [
         { zone: 'Post-Match & Pre-Club Royal’Aperitivo (19:30-22:30)', price: '€20 - €35 / person', details: 'Unlimited gourmet buffet islands, 1 premium cocktail & reserved lounge table' },
-        { zone: 'Dancefloor VIP Table (Thu-Sun)', price: '€250 - €350 (6-8 guests)', details: '100% spendable in premium spirit/champagne bottles right on the main dancefloor' },
-        { zone: 'Elevated Privé Aria Table', price: '€450 - €600 (8-10 guests)', details: 'Elevated VIP terrace overlooking the dancefloor with dedicated table waiter' },
-        { zone: 'Super Privé Console DJ Table', price: '€700 - €1,200 (10-12 guests)', details: 'Prime booth directly next to the DJ console, ideal for Derby & Post-Concert VIP groups' },
+        { zone: 'Dancefloor VIP Table (Thu-Sun)', price: '€200 (6 guests)', details: '100% spendable in premium spirit/champagne bottles right on the main dancefloor' },
+        { zone: 'Elevated Privé Aria Table', price: '€500 (10 guests)', details: 'Elevated VIP terrace overlooking the dancefloor with dedicated table waiter' },
+        { zone: 'Super Privé Console DJ Table', price: '€600 (10 guests)', details: 'Prime booth directly next to the DJ console, ideal for Derby & Post-Concert VIP groups' },
       ],
       insiderTips: [
         'When 75,000 fans leave San Siro after an Inter or AC Milan match or a stadium concert, traffic freezes for 75 minutes. Walk 150 meters across Piazzale dello Sport straight into Aria Club at 22:45 to skip all queues and traffic.',
@@ -503,9 +503,9 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M5 Lilla San Siro Ippodromo / San Siro Stadio / Lotto (2 minuti a piedi in Piazzale dello Sport 14)',
       pricingTable: [
         { zone: 'Royal’Aperitivo & Buffet Post-Partita (19:30-22:30)', price: '€20 - €35 / persona', details: 'Isole buffet gourmet illimitate, 1 drink premium e divanetto riservato' },
-        { zone: 'Tavolo VIP Pista (Dance Floor Table)', price: '€250 - €350 (6-8 persone)', details: '100% convertito in bottiglie premium nel cuore dell’energia della pista' },
-        { zone: 'Tavolo Privé Aria Rialzato', price: '€450 - €600 (8-10 persone)', details: 'Area VIP sopraelevata con visuale dominante sulla sala e cameriere dedicato' },
-        { zone: 'Super Privé Console DJ', price: '€700 - €1.200 (10-12 persone)', details: 'I tavoli piu prestigiosi a fianco della console DJ per Derby, Champions e Dopo-Concerto' },
+        { zone: 'Tavolo VIP Pista (Dance Floor Table)', price: '€200 (6 persone)', details: '100% convertito in bottiglie premium nel cuore dell’energia della pista' },
+        { zone: 'Tavolo Privé Aria Rialzato', price: '€500 (10 persone)', details: 'Area VIP sopraelevata con visuale dominante sulla sala e cameriere dedicato' },
+        { zone: 'Super Privé Console DJ', price: '€600 (10 persone)', details: 'I tavoli piu prestigiosi a fianco della console DJ per Derby, Champions e Dopo-Concerto' },
       ],
       insiderTips: [
         'Quando 75.000 persone escono da San Siro dopo Inter, Milan o un concerto, Piazzale Lotto e la metro M5 restano bloccati per oltre un ora: fai 150 metri a piedi fino a Piazzale dello Sport 14 ed entra subito al tuo Tavolo VIP da Aria Club alle 22:45.',
@@ -923,7 +923,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         { zone: 'NYE 2027 · Early Bird (Dec 31 from 23:00)', price: '€45 / person', details: 'Confirmed NYE admission with midnight countdown flûte + 1 drink included' },
         { zone: 'NYE 2027 · Dancefloor Table Zone', price: '€600 (6 guests)', details: 'Reserved table right in the heart of the party (confirmed Dec 31 rate)' },
         { zone: 'NYE 2027 · Privé Table Zone', price: '€1,200 (10 guests)', details: 'Reserved table in our exclusive VIP Privé area (confirmed Dec 31 rate)' },
-        { zone: 'Weekly VIP Tables & Guest List', price: '€15–€25 Entry · €250–€900 Tables', details: 'Weekly Monday/Weekend admissions and bottle service in Piazza della Repubblica 12' },
+        { zone: 'Weekly VIP Tables & Guest List', price: '€15–€25 Entry · €300–€600 Tables', details: 'Weekly Monday/Weekend admissions and bottle service in Piazza della Repubblica 12' },
       ],
       insiderTips: [
         'For New Year’s Eve (December 31, 2026), doors open at 23:00 with midnight countdown toast, international hits, hip hop, and house until morning.',
@@ -956,7 +956,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         { zone: 'Capodanno 2027 · Early Bird (31 Dic dalle 23:00)', price: '45€ a persona', details: 'Ingresso ufficiale con flûte per il brindisi di mezzanotte e un drink inclusi' },
         { zone: 'Capodanno 2027 · Tavolo Zona Dancefloor', price: '600€ per 6 persone', details: 'Tavolo riservato nel cuore della festa con servizio bottiglie' },
         { zone: 'Capodanno 2027 · Tavolo Zona Privé', price: '1.200€ per 10 persone', details: 'Tavolo riservato nella nostra esclusiva area VIP' },
-        { zone: 'Serate Settimanali (Lista & Tavoli)', price: '15–25€ Lista · 250–900€ Tavoli', details: 'Programmazione Lunedì Dirty Monday e weekend in Piazza della Repubblica 12' },
+        { zone: 'Serate Settimanali (Lista & Tavoli)', price: '15–25€ Lista · 300–600€ Tavoli', details: 'Programmazione Lunedì Dirty Monday e weekend in Piazza della Repubblica 12' },
       ],
       insiderTips: [
         'A Capodanno (31 dicembre), REPVBLIC ti aspetta dalle 23:00 per il countdown, i calici alzati a mezzanotte e poi in pista fino al mattino tra hit internazionali, hip hop e house.',
@@ -1139,13 +1139,13 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M2 Green Line Moscova (120 m, 2 min walk to Corso Garibaldi 97) or M2 Lanza Brera',
       pricingTable: [
         { zone: 'Pre-Sale / Accredited Entry (23:30-01:00)', price: '€15 Woman / €20 - €25 Man', details: 'Includes 1 drink; confirm weekly or holiday entry options via WhatsApp Concierge' },
-        { zone: 'Dancefloor VIP Table (Pista)', price: 'From €400 (max 10-12 guests)', details: 'Includes 2 standard spirit bottles with mixers & priority skip-the-line admission' },
-        { zone: 'Privé Lato Consolle Table', price: 'From €440 - €500 (max 10-12 guests)', details: 'Elevated console-side booth with 2 bottles included & dedicated table service' },
-        { zone: 'Super VIP Backstage / Console', price: 'From €600 - €1,200', details: 'Prime stage-level booth right behind the DJ for Magnum & Champagne bottle parades' },
+        { zone: 'Dancefloor VIP Table (Pista)', price: '€200 (6 guests)', details: 'Includes 1 standard bottle with mixers & priority skip-the-line admission' },
+        { zone: 'Console Gold Table', price: '€220 (6 guests)', details: 'Elevated console-side booth with 1 bottle included & dedicated table service' },
+        { zone: 'Privé White', price: '€600 (12 guests)', details: 'Reserved area for larger groups, spent in full on bottles; Super Privé on request' },
       ],
       insiderTips: [
         'Wednesday ONE TWO and Sunday SUPERBE are Milan’s two longest-running urban/hip-hop benchmarks, while Thursday ATLANTA draws the largest international student and model crowd in Brera.',
-        'For groups of men on Friday (First Class), Saturday (Girls Republic), or Monday Dec 7 (Sant’Ambrogio), booking a €400-€440 table guarantees fast-track entry.',
+        'For groups of men on Friday (First Class), Saturday (Girls Republic), or Monday Dec 7 (Sant’Ambrogio), booking a €200-€220 table gives you fast-track entry.',
       ],
       faqs: [
         {
@@ -1154,7 +1154,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         },
         {
           q: 'How much does a VIP table cost at The Club Milano in 2026/2027?',
-          a: 'Verified table packages start at €400 on the Dancefloor (2 bottles included, up to 10-12 guests), €440 in Privé Lato Consolle (2 bottles), and €600-€1,200 in the Super VIP Console zone.',
+          a: 'A dance floor table costs €200 for 6 people with 1 bottle, Console Gold €220 for 6 and Privé White €600 for 12. The Super Privé is quoted on request.',
         },
       ],
     },
@@ -1172,13 +1172,13 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M2 Verde Moscova (120 m, 2 min a piedi fino a Corso Garibaldi 97) oppure M2 Lanza Brera',
       pricingTable: [
         { zone: 'Ingresso Ridotto / Prevendita (23:30-01:00)', price: '15€ Donna / 20€ - 25€ Uomo', details: 'Con 1 drink incluso; verifica formula della serata su WhatsApp +39 351 912 7047' },
-        { zone: 'Tavolo Pista (Dancefloor)', price: 'Da 400€ (max 10-12 ospiti)', details: 'Include 2 bottiglie di distillato base, soft drink e ingresso salta-fila prioritario' },
-        { zone: 'Tavolo Privé Lato Consolle', price: 'Da 440€ - 500€ (max 10-12 ospiti)', details: 'Postazione rialzata lato console con 2 bottiglie incluse e cameriere dedicato' },
-        { zone: 'Tavolo Super VIP Consolle', price: 'Da 600€ - 1.200€', details: 'I tavoli più esclusivi dietro al DJ per formati Magnum e Champagne' },
+        { zone: 'Tavolo Pista (Dancefloor)', price: '200€ (6 ospiti)', details: 'Include 1 bottiglia base, soft drink e ingresso salta-fila prioritario' },
+        { zone: 'Tavolo Console Gold', price: '220€ (6 ospiti)', details: 'Postazione rialzata lato console con 1 bottiglia inclusa e cameriere dedicato' },
+        { zone: 'Privé White', price: '600€ (12 ospiti)', details: 'Area riservata per gruppi più grandi, importo tutto in bottiglie; Super Privé su richiesta' },
       ],
       insiderTips: [
         'Il mercoledì ONE TWO e la domenica SUPERBE sono i due format Hip-Hop/Urban più longevi di Milano, mentre il giovedì ATLANTA riunisce dal 2005 il pubblico internazionale di Brera.',
-        'Per gruppi di soli ragazzi il venerdì, sabato o nella notte di Sant’Ambrogio (7 dicembre), prenotare un tavolo da 400-440€ garantisce ingresso prioritario.',
+        'Per gruppi di soli ragazzi il venerdì, sabato o nella notte di Sant’Ambrogio (7 dicembre), prenotare un tavolo da 200-220€ dà diritto all’ingresso prioritario.',
       ],
       faqs: [
         {
@@ -1187,7 +1187,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         },
         {
           q: 'Quanto costa un Tavolo VIP al The Club Milano nel 2026/2027?',
-          a: 'I tavoli Pista partono da 400€ (2 bottiglie incluse, fino a 10-12 persone), il Privé Lato Consolle parte da 440€ (2 bottiglie) e il Super VIP Consolle va da 600€ a 1.200€.',
+          a: 'Il tavolo Pista costa 200€ per 6 persone con 1 bottiglia, il Console Gold 220€ per 6 e il Privé White 600€ per 12. Il Super Privé è su richiesta.',
         },
       ],
     },
@@ -1209,7 +1209,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         { zone: 'Wednesday Open Wine Bar & International Week (from 20:30)', price: '€15 - €20 / person', details: 'Aperitivo with open wine bar followed by international clubbing till 05:00' },
         { zone: 'Thursday JUSTICE Urban Night (from 23:00)', price: '€1 before 01:00 · €15W / €20M after 01:00', details: 'Pre-sale entry with 1 drink after 01:00; Hip-Hop, Reggaeton, Trap & R&B' },
         { zone: 'Fri BILLIONS & Sat LOVE AFFAIR Singing Dinner Show (20:00)', price: '€35 - €55 / person', details: 'Royal Dinner Buffet or Seated Singing Dinner with live performers + full club access' },
-        { zone: 'Club VIP Bottle Table (Wed-Sat & Holidays)', price: '€250 - €800 (6-10 guests)', details: '100% bottle spending credit in Dancefloor or Console Privé with skip-the-line entry' },
+        { zone: 'Club VIP Bottle Table (Wed-Sat & Holidays)', price: 'Dance floor €180 - €200 (6 guests) · Privé €250 - €300 (5-6 guests)', details: '100% bottle spending credit in Dancefloor or Console Privé with skip-the-line entry' },
       ],
       insiderTips: [
         'Want to dine, sing at your table, and dance steps from Piazza Duomo without moving cars at midnight? Book Saturday LOVE AFFAIR or Friday BILLIONS at 20:30.',
@@ -1242,7 +1242,7 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
         { zone: 'Mercoledì Open Wine Bar & International Week (dalle 20:30)', price: '15€ - 20€ / persona', details: 'Aperitivo con formula Open Wine seguito da serata internazionale fino alle 05:00' },
         { zone: 'Giovedì JUSTICE x Fastlife (dalle 23:00)', price: '1€ entro 01:00 · 15€ D / 20€ U dopo 01:00', details: 'Dopo le 01:00 include 1 drink; selezione Hip-Hop, Reggaeton, Trap e R&B' },
         { zone: 'Ven BILLIONS & Sab LOVE AFFAIR Cena Cantata (ore 20:00)', price: '35€ - 55€ / persona', details: 'Royal Buffet riservato o Cena Servita Cantata con live show e discoteca inclusa' },
-        { zone: 'Tavolo VIP Dopocena (Pista & Privé Consolle)', price: '250€ - 800€ (6-10 ospiti)', details: '100% credito bottiglie con ingresso prioritario salta-fila in Piazza Affari' },
+        { zone: 'Tavolo VIP Dopocena (Pista & Privé Consolle)', price: 'Pista 180€ - 200€ (6 ospiti) · Privé 250€ - 300€ (5-6 ospiti)', details: '100% credito bottiglie con ingresso prioritario salta-fila in Piazza Affari' },
       ],
       insiderTips: [
         'Per festeggiare compleanni, lauree o addii al nubilato in pieno centro senza spostare le auto a mezzanotte, prenota il sabato LOVE AFFAIR o il venerdì BILLIONS dalle 20:30.',

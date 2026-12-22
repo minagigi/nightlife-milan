@@ -4,6 +4,7 @@
  * - Setai Club: «Saturday / Winter 2026», prezzo del tavolo = bottiglia scelta, con gli ingressi indicati (PDF del 30/11).
  * - Capogiro (con Feel Party Restaurant ed Elysium Privé): ingressi, cena + serata, tavoli (testo del 3/12) e programma di dicembre (immagine del 3/12).
  * - Number One: listino bottiglie «Winter Season 2026-2027» (immagine del 3/12).
+ * - Hype Club: listino bottiglie e mappa in PDF del locale (ottobre 2026), ricontrollato il 22/12/2026.
  * Voci senza prezzo nel listino (es. «su richiesta») non sono riportate. Il nome del referente non si scrive nei contenuti pubblici.
  */
 import type { BergamoBresciaVenueId } from './clubsSeed';
@@ -228,7 +229,7 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
           items: [
             b('Triplete Azul (3× Clase Azul + All or Nothing Show)', 1000),
             b('Triplete Dompe (3× Dom Pérignon + All or Nothing Show)', 1000),
-            b('Hustler (Dom Pérignon + Clase Azul + Don Julio 1942 + Show)', 1000),
+            b('Hustler (3× Au Vodka + Dom Pérignon + Clase Azul)', 1000),
           ],
         },
       ],
@@ -239,34 +240,29 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
         {
           name: 'Champagne & Sparkling',
           items: [
-            b('Bellavista Franciacorta', 80),
-            b('Moët & Chandon Brut', 150),
-            b('Moët & Chandon Ice Impérial', 180),
-            b('Moët & Chandon Nectar Impérial Rosé (Nir)', 200),
-            b('Moët & Chandon Magnum 1,5 L', 320),
-            b('Ruinart Blanc de Blancs', 220),
-            b('Dom Pérignon Vintage', 400),
-            b('Dom Pérignon Luminous', 450),
-            b('Armand de Brignac Ace of Spades', 550),
-            b('Cristal Louis Roederer', 600),
+            b('Luminous Wine Hype', 80),
+            b('Moët & Chandon', 120),
+            b('Moët & Chandon Ice', 160),
+            b('Moët & Chandon Nir', 180),
+            b('Moët & Chandon Ice 1,5 L', 400),
+            b('Moët & Chandon Nir 1,5 L', 400),
+            b('Dom Pérignon Vintage', 450),
+            b('Armand de Brignac', 500),
           ],
         },
         {
           name: 'Vodka, Gin & Tequila',
           items: [
-            b('Skyy / Eristoff Base', 120),
-            b('Bombay Sapphire / Tanqueray Base', 120),
-            b('Havana Club 7 / Jack Daniel’s', 130),
-            b('Grey Goose 0,70 L', 150),
-            b('Belvedere Pure 0,70 L', 150),
-            b('Belvedere Luminous 1,75 L', 350),
-            b('Grey Goose Magnum 1,5 L', 320),
-            b('Gin Mare / Hendrick’s 0,70 L', 150),
-            b('Malfy Rosa / Pompelmo 0,70 L', 140),
-            b('Patrón Silver 0,70 L', 180),
-            b('Don Julio Blanco 0,70 L', 200),
-            b('Don Julio 1942', 400),
-            b('Clase Azul Reposado', 450),
+            b('Absolut 0,70 L', 110),
+            b('Jack Daniel’s / Havana / Jägermeister / Montenegro / Malibu', 110),
+            b('Au Vodka 0,70 L', 130),
+            b('Hype Gin / Hendrick’s / Cubical Kiss', 130),
+            b('Grey Goose 0,70 L', 140),
+            b('Tequila Te Quiero', 140),
+            b('Gin Mare', 150),
+            b('Au Vodka / Grey Goose 1,5 L', 300),
+            b('Clase Azul', 500),
+            b('Au Vodka / Grey Goose 3 L', 600),
           ],
         },
       ],

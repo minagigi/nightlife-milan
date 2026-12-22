@@ -86,9 +86,9 @@ const TIERS: Record<
       : '1. Just Me (Torre Branca) · Armani/Privé · Gattopardo',
     basePrices: {
       'aperitivo-table': 250,
-      'dancefloor-vip': 500,
-      'prive-balcony': 900,
-      'super-prive-console': 1600,
+      'dancefloor-vip': 320,
+      'prive-balcony': 640,
+      'super-prive-console': 1280,
     },
   },
   'dinner-show-chic': {
@@ -98,9 +98,9 @@ const TIERS: Record<
     venuesEn: '2. Pineta Club · 3. Aria Club · 4. 55 Milano · Tocqueville 13 · 11Clubroom',
     basePrices: {
       'aperitivo-table': 180,
-      'dancefloor-vip': 320,
-      'prive-balcony': 600,
-      'super-prive-console': 1100,
+      'dancefloor-vip': 250,
+      'prive-balcony': 500,
+      'super-prive-console': 750,
     },
   },
   'rooftop-skyline': {
@@ -126,9 +126,9 @@ const TIERS: Record<
     venuesEn: '6. Repvblic · Tocqueville 13 · Volt Club · Magazzini Generali · Hollywood · The Club',
     basePrices: {
       'aperitivo-table': 150,
-      'dancefloor-vip': 250,
-      'prive-balcony': 450,
-      'super-prive-console': 850,
+      'dancefloor-vip': 200,
+      'prive-balcony': 600,
+      'super-prive-console': 1000,
     },
   },
 };
@@ -199,8 +199,8 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
           </h2>
           <p className="text-[#C2B9AA] text-sm sm:text-base mt-2 max-w-2xl">
             {isIt
-              ? 'Calcola in 5 secondi il minimum spend reale (100% convertito in bottiglie) e la quota a persona nei migliori club di Milano, poi invia il brief su WhatsApp per ricevere le mappe tavoli in 10 minuti.'
-              : 'Calculate in 5 seconds the real minimum spend (100% converted into bottles) and per-person share across Milan’s top clubs, then send your brief via WhatsApp to receive floorplans within 10 minutes.'}
+              ? 'Calcola in 5 secondi il minimum spend indicativo (100% convertito in bottiglie) e la quota a persona nei migliori club di Milano, poi invia il brief su WhatsApp per ricevere le mappe tavoli in 10 minuti.'
+              : 'Calculate in 5 seconds the estimated minimum spend (100% converted into bottles) and per-person share across Milan’s top clubs, then send your brief via WhatsApp to receive floorplans within 10 minutes.'}
           </p>
         </div>
         <div className="flex items-center gap-3 text-sm text-[#EAE3D5] bg-[#141311] px-4 py-2.5 shrink-0">
