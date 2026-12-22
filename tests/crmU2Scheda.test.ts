@@ -38,14 +38,14 @@ stubModule('../lib/crmAuthVault', {
 });
 
 type Action = (form: FormData) => Promise<void>;
-type BankState = import('../app/[locale]/crm/customer/actions').BankTransferFormState;
-const customerActions = require('../app/[locale]/crm/customer/actions') as Record<string, Action> & {
+type BankState = import('../app/(crm)/[locale]/crm/customer/actions').BankTransferFormState;
+const customerActions = require('../app/(crm)/[locale]/crm/customer/actions') as Record<string, Action> & {
   recordBankTransferFormAction: (prev: BankState, form: FormData) => Promise<BankState>;
 };
-const extraActions = require('../app/[locale]/crm/customer/profile-extra-actions') as Record<string, Action>;
-const listActions = require('../app/[locale]/crm/actions') as Record<string, Action>;
+const extraActions = require('../app/(crm)/[locale]/crm/customer/profile-extra-actions') as Record<string, Action>;
+const listActions = require('../app/(crm)/[locale]/crm/actions') as Record<string, Action>;
 const uploadRoute = require('../app/api/crm/documents/upload/route') as { POST: (r: Request) => Promise<Response> };
-const sections = require('../app/[locale]/crm/customer/[id]/CustomerContactSections') as typeof import('../app/[locale]/crm/customer/[id]/CustomerContactSections');
+const sections = require('../app/(crm)/[locale]/crm/customer/[id]/CustomerContactSections') as typeof import('../app/(crm)/[locale]/crm/customer/[id]/CustomerContactSections');
 const recovery = require('../lib/crmAbandonedRecovery') as typeof import('../lib/crmAbandonedRecovery');
 const consent = require('../lib/crmConsent') as typeof import('../lib/crmConsent');
 const c360 = require('../lib/crmCustomer360') as typeof import('../lib/crmCustomer360');

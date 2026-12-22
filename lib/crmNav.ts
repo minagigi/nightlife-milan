@@ -32,7 +32,7 @@ export function crmNavKeyForHome(q: Query): CrmNavKey {
   return 'ordini';
 }
 
-// ---------- Indirizzi della lista ordini (spostati da app/[locale]/crm/page.tsx) ----------
+// ---------- Indirizzi della lista ordini (spostati da app/(crm)/[locale]/crm/page.tsx) ----------
 
 export type CrmVistaTab = 'ecommerce' | 'paid' | 'fees' | 'failed' | 'abandoned' | 'unrecoverable' | 'contacts';
 

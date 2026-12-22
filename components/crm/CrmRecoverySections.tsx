@@ -24,7 +24,7 @@ import {
   markCheckoutUnrecoverableAction,
   runAbandonedRecoveryNowAction,
   toggleRecoveryFlowPauseAction,
-} from '@/app/[locale]/crm/actions';
+} from '@/app/(crm)/[locale]/crm/actions';
 
 function fmtDateTime(value: string | null | undefined): string {
   if (!value) return '-';

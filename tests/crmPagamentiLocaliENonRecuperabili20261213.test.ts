@@ -81,8 +81,8 @@ stubModule('../lib/crmAuthVault', {
 });
 
 type Action = (form: FormData) => Promise<void>;
-const customerActions = require('../app/[locale]/crm/customer/actions') as Record<string, Action>;
-const ecommerceExportRoute = require('../app/[locale]/crm/ecommerce-export/route') as {
+const customerActions = require('../app/(crm)/[locale]/crm/customer/actions') as Record<string, Action>;
+const ecommerceExportRoute = require('../app/(crm)/[locale]/crm/ecommerce-export/route') as {
   GET: (req: Request, ctx: { params: Promise<{ locale: string }> }) => Promise<Response>;
 };
 

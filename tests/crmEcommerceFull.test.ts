@@ -3,7 +3,7 @@ import test from 'node:test';
 import { POST as cartSyncPost } from '../app/api/single-pass/cart-sync/route';
 import { POST as paymentFailedPost } from '../app/api/single-pass/orders/[orderId]/payment-failed/route';
 import { POST as payOrderPost } from '../app/api/single-pass/orders/[orderId]/pay/route';
-import { GET as ecommerceExportGet } from '../app/[locale]/crm/ecommerce-export/route';
+import { GET as ecommerceExportGet } from '../app/(crm)/[locale]/crm/ecommerce-export/route';
 import {
   createOrderResumeToken,
   verifyOrderResumeToken,

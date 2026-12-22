@@ -334,6 +334,12 @@ test('cambio pagina veloce solo tra pagine del CRM nella stessa lingua', () => {
 test('il profitto del diario toglie le trattenute Stripe sui bonifici come le altre pagine', () => {
   const diary = fs.readFileSync(path.join(process.cwd(), 'components/crm/CrmDiaryHome.tsx'), 'utf8');
   assert.match(diary, /summarizeFeeEarnings\(data\.orders, payoutsSnapshot, now\)/);
-  const page = fs.readFileSync(path.join(process.cwd(), 'app/[locale]/crm/page.tsx'), 'utf8');
+  const page = fs.readFileSync(path.join(process.cwd(), 'app/(crm)/[locale]/crm/page.tsx'), 'utf8');
   assert.match(page, /payoutsSnapshot=\{payoutsSnapshot\}/);
+});
+
+test('la struttura del CRM non carica quella del sito pubblico (120 MB di codice a ogni accensione)', () => {
+  const layout = fs.readFileSync(path.join(process.cwd(), 'app/(crm)/[locale]/layout.tsx'), 'utf8');
+  assert.doesNotMatch(layout, /from '@\/components\/(SiteShell|Header|Footer|Providers)'/);
+  assert.equal(fs.existsSync(path.join(process.cwd(), 'app/[locale]/crm')), false);
 });

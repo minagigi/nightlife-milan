@@ -4,7 +4,7 @@ import { useActionState } from 'react';
 import {
   recordBankTransferFormAction,
   type BankTransferFormState,
-} from '@/app/[locale]/crm/customer/actions';
+} from '@/app/(crm)/[locale]/crm/customer/actions';
 import CrmSubmitButton from './CrmSubmitButton';
 
 /**

@@ -6,7 +6,7 @@ import {
   setPrVenuePartnerAction,
   togglePrCommissionCollectedAction,
   updatePrOrderCommissionAction,
-} from '@/app/[locale]/crm/actions';
+} from '@/app/(crm)/[locale]/crm/actions';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import {
   PR_PARTNERS,

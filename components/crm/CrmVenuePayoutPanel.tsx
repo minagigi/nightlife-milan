@@ -4,7 +4,7 @@ import { buildTabHref, type CrmVistaTab } from '@/lib/crmNav';
 import type { VenuePayoutBreakdownRow, VenuePayoutSummary } from '@/lib/crmVenuePayout';
 import { formatEurFromCents } from '@/lib/single-pass/catalog';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
-import { addVenuePartialPaymentAction, removeVenuePartialPaymentAction } from '@/app/[locale]/crm/customer/actions';
+import { addVenuePartialPaymentAction, removeVenuePartialPaymentAction } from '@/app/(crm)/[locale]/crm/customer/actions';
 
 export default function CrmVenuePayoutPanel({
   summary,

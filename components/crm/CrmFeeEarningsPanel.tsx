@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowRightLeft, Banknote, CheckCircle2, Clock, Coins, Download, RefreshCw, Wallet } from 'lucide-react';
-import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
+import { reconcileCrmEcommerceAction } from '@/app/(crm)/[locale]/crm/actions';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import {
   formatSettlementMinorCurrency,

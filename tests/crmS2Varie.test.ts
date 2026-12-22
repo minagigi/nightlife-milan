@@ -28,7 +28,7 @@ const { profileExtra } = require('../lib/crmProfileExtra') as typeof import('../
 const outbox = require('../lib/crmWhatsappOutbox') as typeof import('../lib/crmWhatsappOutbox');
 const store = require('../lib/single-pass/store') as typeof import('../lib/single-pass/store');
 const stripeSync = require('../lib/single-pass/stripeExternalSync') as typeof import('../lib/single-pass/stripeExternalSync');
-const exportRoute = require('../app/[locale]/crm/export/route') as { GET: (r: Request) => Promise<Response> };
+const exportRoute = require('../app/(crm)/[locale]/crm/export/route') as { GET: (r: Request) => Promise<Response> };
 
 type Order = import('../lib/single-pass/types').SinglePassOrder;
 type OutboxItem = import('../lib/crmWhatsappOutbox').WhatsappOutboxItem;

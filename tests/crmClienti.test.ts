@@ -42,7 +42,7 @@ stubModule('../lib/crmAuthVault', {
 });
 
 type Action = (form: FormData) => Promise<void>;
-const clientActions = require('../app/[locale]/crm/clienti/actions') as Record<string, Action>;
+const clientActions = require('../app/(crm)/[locale]/crm/clienti/actions') as Record<string, Action>;
 const list = require('../lib/crmClientList') as typeof import('../lib/crmClientList');
 const c360 = require('../lib/crmCustomer360') as typeof import('../lib/crmCustomer360');
 const diary = require('../lib/crmDiary') as typeof import('../lib/crmDiary');
@@ -693,9 +693,9 @@ test('Storico: ogni voce della cronologia di prima ha il suo fatto nel diario de
 test('pagine e azioni nuove: nessun link tel:', () => {
   const root = path.join(__dirname, '..');
   for (const file of [
-    'app/[locale]/crm/clienti/page.tsx',
-    'app/[locale]/crm/clienti/actions.ts',
-    'app/[locale]/crm/customer/[id]/page.tsx',
+    'app/(crm)/[locale]/crm/clienti/page.tsx',
+    'app/(crm)/[locale]/crm/clienti/actions.ts',
+    'app/(crm)/[locale]/crm/customer/[id]/page.tsx',
     'lib/crmClientList.ts',
     'components/crm/CrmDiaryHome.tsx',
   ]) {
@@ -728,6 +728,6 @@ test('un recapito che tiene unite due schede o il numero della chat del Concierg
 });
 
 test('removeContactAction senza la conferma non toglie nulla', async () => {
-  const src = fs.readFileSync(path.join(process.cwd(), 'app/[locale]/crm/clienti/actions.ts'), 'utf8');
+  const src = fs.readFileSync(path.join(process.cwd(), 'app/(crm)/[locale]/crm/clienti/actions.ts'), 'utf8');
   assert.match(src, /confirmDelete'\) !== '1'\) finish\(form, id, 'Recapito non tolto: serve la conferma\.'/);
 });

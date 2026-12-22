@@ -7,7 +7,7 @@ import {
 import CrmNav from '@/components/crm/CrmNav';
 import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
-import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
+import { reconcileCrmEcommerceAction } from '@/app/(crm)/[locale]/crm/actions';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { countDueFollowUps } from '@/lib/crmClientList';
 import { summarizeFeeEarnings, summarizeVenuePayouts } from '@/lib/crmFulfillment';

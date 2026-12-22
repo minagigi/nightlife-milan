@@ -46,8 +46,8 @@ import { isDiaryHome } from '../lib/crmDiary';
 import { buildTabHref, crmListBaseParams, crmNavItems, crmNavKeyForHome, listHref } from '../lib/crmNav';
 
 type Action = (form: FormData) => Promise<void>;
-const listActions = require('../app/[locale]/crm/actions') as Record<string, Action>;
-const customerActions = require('../app/[locale]/crm/customer/actions') as Record<string, Action>;
+const listActions = require('../app/(crm)/[locale]/crm/actions') as Record<string, Action>;
+const customerActions = require('../app/(crm)/[locale]/crm/customer/actions') as Record<string, Action>;
 
 function form(fields: Record<string, string>): FormData {
   const fd = new FormData();

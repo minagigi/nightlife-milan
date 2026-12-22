@@ -482,7 +482,7 @@ test('CRM headings use loaded sans font at weight 600 without Impact, Big Should
   const path = await import('node:path');
   const root = path.resolve(__dirname, '..');
 
-  const crmCss = fs.readFileSync(path.join(root, 'app/[locale]/crm/crm.css'), 'utf8');
+  const crmCss = fs.readFileSync(path.join(root, 'app/(crm)/[locale]/crm/crm.css'), 'utf8');
   assert.equal(/Impact|Big Shoulders/i.test(crmCss), false, 'crm.css must never fall back to Impact or Big Shoulders');
   assert.equal(/font-weight:\s*800/.test(crmCss), false, 'crm.css must not use font-weight: 800');
   assert.match(crmCss, /\.c360-display\s*\{[\s\S]*?var\(--font-sans\)/);
@@ -496,10 +496,10 @@ test('CRM headings use loaded sans font at weight 600 without Impact, Big Should
   assert.equal(board.includes('c360-display c360-alert-title'), true);
 
   for (const rel of [
-    'app/[locale]/crm/page.tsx',
-    'app/[locale]/crm/single-pass/page.tsx',
-    'app/[locale]/crm/contact/[id]/page.tsx',
-    'app/[locale]/crm/customer/[id]/page.tsx',
+    'app/(crm)/[locale]/crm/page.tsx',
+    'app/(crm)/[locale]/crm/single-pass/page.tsx',
+    'app/(crm)/[locale]/crm/contact/[id]/page.tsx',
+    'app/(crm)/[locale]/crm/customer/[id]/page.tsx',
   ]) {
     const src = fs.readFileSync(path.join(root, rel), 'utf8');
     assert.equal(src.includes('font-extrabold'), false, `${rel} must not use font-extrabold`);

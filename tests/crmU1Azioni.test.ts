@@ -41,8 +41,8 @@ const realAuth = require('../lib/crmAuthVault') as Record<string, unknown>;
 stubModule('../lib/crmAuthVault', { ...realAuth, requireCrmActionSession: async () => ({ sub: 'test' }) });
 
 type Action = (form: FormData) => Promise<void>;
-const listActions = require('../app/[locale]/crm/actions') as Record<string, Action>;
-const singlePassActions = require('../app/[locale]/crm/single-pass/actions') as Record<string, Action>;
+const listActions = require('../app/(crm)/[locale]/crm/actions') as Record<string, Action>;
+const singlePassActions = require('../app/(crm)/[locale]/crm/single-pass/actions') as Record<string, Action>;
 
 function form(fields: Record<string, string>): FormData {
   const fd = new FormData();

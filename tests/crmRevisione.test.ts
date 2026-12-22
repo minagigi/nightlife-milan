@@ -105,7 +105,7 @@ const ops = require('../lib/crmOperations') as typeof import('../lib/crmOperatio
 const fulfillment = require('../lib/crmFulfillment') as typeof import('../lib/crmFulfillment');
 const recovery = require('../lib/crmAbandonedRecovery') as typeof import('../lib/crmAbandonedRecovery');
 const sync = require('../lib/single-pass/stripeExternalSync') as typeof import('../lib/single-pass/stripeExternalSync');
-const listActions = require('../app/[locale]/crm/actions') as Record<string, (form: FormData) => Promise<void>>;
+const listActions = require('../app/(crm)/[locale]/crm/actions') as Record<string, (form: FormData) => Promise<void>>;
 const conciergeRoute = require('../app/api/crm/concierge-sync/route') as { POST: (r: Request) => Promise<Response> };
 
 const sha = (value: string) => crypto.createHash('sha256').update(value).digest('hex');

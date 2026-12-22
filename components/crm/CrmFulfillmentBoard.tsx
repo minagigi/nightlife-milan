@@ -26,7 +26,7 @@ import {
   savePipelineAction,
   syncAllStripeSalesAction,
   toggleOrderVenuePayoutAction,
-} from '@/app/[locale]/crm/customer/actions';
+} from '@/app/(crm)/[locale]/crm/customer/actions';
 
 export type CrmCoda = 'tutti' | 'da_acquistare' | 'da_inviare' | 'completati' | 'pipeline';
 
