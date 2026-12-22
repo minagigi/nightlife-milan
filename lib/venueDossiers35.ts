@@ -936,8 +936,8 @@ export function getVenueCelebrations(venue: Venue, locale: string): CelebrationO
       {
         id: 'compleanno',
         title: 'Compleanni (18°, 25°, 30°, 40° e 50° Anno)',
-        formula: 'Aperitivo Riservato, Cena Cantata o Tavolo Privé',
-        priceIndication: 'Da 20€ in aperitivo · Tavoli dopocena da 200–300€ (100% in bottiglie)',
+        formula: venue.id === 'v-hype-club-bergamo' ? 'Tavolo Pista, Privé o Backstage' : 'Aperitivo Riservato, Cena Cantata o Tavolo Privé',
+        priceIndication: venue.id === 'v-hype-club-bergamo' ? 'Sabato: tavoli da 30€ a persona, 10€ di ingresso compresi (min. 5 persone)' : 'Da 20€ in aperitivo · Tavoli dopocena da 200–300€ (100% in bottiglie)',
         details: `Zona riservata con divanetti per tutta la sera, servizio torta artigianale con certificazione HACCP o pasticceria convenzionata, bottiglie di spumante/champagne per il brindisi di mezzanotte.`,
         whatsappText: `Ciao Nightlife Milan, vorrei organizzare una Festa di Compleanno da ${vName}`,
       },
@@ -987,8 +987,8 @@ export function getVenueCelebrations(venue: Venue, locale: string): CelebrationO
     {
       id: 'compleanno',
       title: 'Milestone Birthdays (18th, 25th, 30th, 40th & 50th)',
-      formula: 'Reserved Aperitivo Lounge, Singing Dinner or VIP Table',
-      priceIndication: 'From €20 aperitivo · Club VIP Tables from €200–€300 (100% bottle credit)',
+      formula: venue.id === 'v-hype-club-bergamo' ? 'Pista, Privé or Backstage Table' : 'Reserved Aperitivo Lounge, Singing Dinner or VIP Table',
+      priceIndication: venue.id === 'v-hype-club-bergamo' ? 'Saturday: tables from €30 per person, €10 entry included (min. 5 guests)' : 'From €20 aperitivo · Club VIP Tables from €200–€300 (100% bottle credit)',
       details: `Private sofa island, certified HACCP pastry cake service, custom sparkler presentation, and seamless transition from aperitivo/dinner to the dancefloor.`,
       whatsappText: `Hi Nightlife Milan, I'd like to book a Birthday Celebration at ${vName}`,
     },
