@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { beforeEach, test } from 'node:test';
 import {
   clearBlobCollectionsForTests,
@@ -327,4 +329,11 @@ test('cambio pagina veloce solo tra pagine del CRM nella stessa lingua', () => {
     'https://example.com/it/crm',
     'mailto:prova',
   ]) assert.equal(soft(to), null, to);
+});
+
+test('il profitto del diario toglie le trattenute Stripe sui bonifici come le altre pagine', () => {
+  const diary = fs.readFileSync(path.join(process.cwd(), 'components/crm/CrmDiaryHome.tsx'), 'utf8');
+  assert.match(diary, /summarizeFeeEarnings\(data\.orders, payoutsSnapshot, now\)/);
+  const page = fs.readFileSync(path.join(process.cwd(), 'app/[locale]/crm/page.tsx'), 'utf8');
+  assert.match(page, /payoutsSnapshot=\{payoutsSnapshot\}/);
 });

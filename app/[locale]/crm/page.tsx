@@ -490,9 +490,22 @@ export default async function CrmPage({
     const diaryPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
     const { tipo, giorni } = parseDiaryParams(queryParams);
     const now = new Date();
-    const [data, prState] = await Promise.all([loadDiaryHome({ giorni, tipo, now }), readPrCommissionState()]);
+    const [data, prState, payoutsSnapshot] = await Promise.all([
+      loadDiaryHome({ giorni, tipo, now }),
+      readPrCommissionState(),
+      readStripePayoutsSnapshot().catch(() => null),
+    ]);
     return (
-      <CrmDiaryHome crmPath={diaryPath} locale={locale} tipo={tipo} giorni={giorni} data={data} now={now} prState={prState} />
+      <CrmDiaryHome
+        crmPath={diaryPath}
+        locale={locale}
+        tipo={tipo}
+        giorni={giorni}
+        data={data}
+        now={now}
+        prState={prState}
+        payoutsSnapshot={payoutsSnapshot}
+      />
     );
   }
 

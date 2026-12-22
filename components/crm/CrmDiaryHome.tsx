@@ -25,6 +25,7 @@ import {
 } from '@/lib/crmDiary';
 import type { DiaryHomeData } from '@/lib/crmDiaryData';
 import { todayInRome } from '@/lib/eventDateParse';
+import type { StripePayoutsSnapshot } from '@/lib/single-pass/types';
 
 /**
  * Home del CRM: i fatti in ordine di tempo, dal più recente, divisi per giorno.
@@ -38,6 +39,7 @@ export default function CrmDiaryHome({
   data,
   now = new Date(),
   prState,
+  payoutsSnapshot,
 }: {
   crmPath: string;
   locale: string;
@@ -47,12 +49,14 @@ export default function CrmDiaryHome({
   now?: Date;
   /** Commissioni PR riservate (16 dic 2026). */
   prState?: PrCommissionState;
+  /** Trattenute Stripe sui bonifici: senza, il profitto totale è diverso da quello delle altre pagine. */
+  payoutsSnapshot: StripePayoutsSnapshot | null;
 }) {
   const authCopy = getCrmAuthCopy(locale);
   const currentHref = diaryHref(crmPath, { tipo, giorni });
   const { toBuy, toSend } = fulfillmentQueues(data.orders, now);
   const venueSummary = summarizeVenuePayouts(data.orders);
-  const feeSummary = summarizeFeeEarnings(data.orders, null, now);
+  const feeSummary = summarizeFeeEarnings(data.orders, payoutsSnapshot, now);
   const prSummary = summarizePrCommissions(data.orders, prState || emptyPrCommissionState());
   const totalProfit = computeTotalProfit(feeSummary, prSummary);
   const eur = (cents: number) =>
