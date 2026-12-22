@@ -33,12 +33,15 @@ import {
   SINGLE_PASS_SKUS,
   SPECIAL_HOLIDAY_STOREFRONT_VENUES,
   STOREFRONT_VENUES,
+  computeSinglePassPrice,
   formatEurFromCents,
+  getSkuFeeRate,
   getDedicatedSinglePassSkus,
   getCourmayeurDatedStorefrontEvents,
 } from '@/lib/single-pass/catalog';
 import type { SupportedCurrency } from '@/lib/single-pass/currency';
 import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import {
   getSinglePassPageExtras35,
   localizeDietaryOptionLabel35,
@@ -141,6 +144,7 @@ export default function SinglePassStorefront({
   }, []);
 
   const copy = getSinglePassCopy(locale);
+  const mandate = getMandateCopy35(locale);
   const extras = getSinglePassPageExtras35(locale);
   const tabCopy = getStorefrontTabsCopy35(locale);
   const expSeed = getExpansionSeed35(locale);
@@ -247,6 +251,12 @@ export default function SinglePassStorefront({
       venueName,
     );
     const selectedMenu = menuChoices[sku.id] || sku.dietaryPreset || '';
+    // Stesso conto e stessa quantità che i due pulsanti mettono nel carrello.
+    const price = computeSinglePassPrice(
+      sku.basePriceCents,
+      orderQty,
+      getSkuFeeRate(sku, 'single-pass'),
+    );
 
     return (
       <article
@@ -299,20 +309,32 @@ export default function SinglePassStorefront({
 
         <div className="mt-5 border-t border-[#050505]/15 pt-4">
           <div className="font-mono text-xs">
-            <div className="flex items-baseline justify-between pt-1 text-base font-extrabold text-[#050505]">
-              <span>{copy.basePriceLabel}</span>
-              <span>
-                {formatEurFromCents(sku.basePriceCents, locale)}
+            <div className="space-y-1 text-[#24201B]">
+              <div className="flex items-baseline justify-between gap-3">
+                <span>{mandate.venuePriceLabel}</span>
+                <span dir="ltr" className="shrink-0 font-bold">
+                  {orderQty > 1 ? `${orderQty} × ` : ''}
+                  {formatEurFromCents(price.unitBaseCents, locale)}
+                </span>
+              </div>
+              <div className="flex items-baseline justify-between gap-3">
+                <span>{mandate.bookingFeeLabel}</span>
+                <span dir="ltr" className="shrink-0 font-bold">
+                  +{formatEurFromCents(price.lineFeeCents, locale)}
+                </span>
+              </div>
+            </div>
+            <div className="mt-2 flex items-baseline justify-between gap-3 border-t border-[#050505]/15 pt-2 text-base font-extrabold text-[#050505]">
+              <span>{mandate.totalLabel}</span>
+              <span dir="ltr" data-sku-total-cents={price.lineTotalCents} className="shrink-0">
+                {formatEurFromCents(price.lineTotalCents, locale)}
                 {mounted && currency !== 'EUR' && (
                   <span className="ml-1.5 text-xs font-semibold text-[#5C4415]">
-                    (~{formatConvertedEurCents(sku.basePriceCents)})
+                    (~{formatConvertedEurCents(price.lineTotalCents)})
                   </span>
                 )}
               </span>
             </div>
-            <p className="mt-1 font-sans text-[11px] text-[#5C4415]">
-              {copy.feeCalculatedAtCheckoutNote}
-            </p>
             {activePreset === 'social-duo' && (
               <p
                 data-social-duo-qty-badge="2"

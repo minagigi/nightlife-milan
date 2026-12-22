@@ -116,7 +116,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Il servizio per partecipare da soli è attivo anche nelle serate settimanali ordinarie?',
     a6: 'No. Il servizio Single Pass per partecipare da soli è attivo esclusivamente per gli eventi occasionali e le ricorrenze speciali in calendario come Capodanno 2027, non per le serate settimanali ordinarie.',
     shopBoxHeading: 'Nightlife Milan · E-Commerce Ufficiale a Quote Confermate',
-    shopBoxBodyTpl: 'Festeggiare San Silvestro a Milano da soli o in due amici richiede formule ufficiali confermate (servizio riservato agli eventi speciali in calendario, escluse le serate settimanali ordinarie). Ogni scheda mostra la quota ufficiale di listino del locale in Euro, convertibile nella tua valuta al checkout dove si applica il {fee}. Assistenza 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Festeggiare San Silvestro a Milano da soli o in due amici richiede formule ufficiali confermate (servizio riservato agli eventi speciali in calendario, escluse le serate settimanali ordinarie). Ogni scheda mostra il prezzo completo: quota ufficiale di listino del locale in Euro, {fee} e totale, convertibile nella tua valuta al checkout. Assistenza 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   en: {
     home: 'Home',
@@ -158,7 +158,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Is the solo-attendee service active on regular weekly club nights?',
     a6: 'No. The Single Pass solo-attendee service runs exclusively on flagship occasional dates such as New Year’s Eve 2027, not during regular weekly club nights.',
     shopBoxHeading: 'Nightlife Milan · Official Confirmed-Rate E-Commerce',
-    shopBoxBodyTpl: 'Celebrating New Year’s Eve in Milan solo or with a friend relies on verified official club packages (service active exclusively on flagship calendar dates, excluding regular weekly nights). Each card displays the official Euro venue rate, convertible live at checkout where the {fee} applies. 24/7 support: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Celebrating New Year’s Eve in Milan solo or with a friend relies on verified official club packages (service active exclusively on flagship calendar dates, excluding regular weekly nights). Each card shows the full price: official venue rate in euros, {fee} and total, convertible into your currency at checkout. 24/7 support: {wa} · concierge@nightlifemilan.com.',
   },
   es: {
     home: 'Inicio',
@@ -200,7 +200,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: '¿Está disponible el servicio para ir solo en las fiestas semanales habituales?',
     a6: 'No. El servicio Single Pass funciona únicamente en fechas especiales señaladas como Nochevieja 2027, nunca en noches semanales ordinarias.',
     shopBoxHeading: 'Nightlife Milan · Tienda Oficial con Tarifas Confirmadas',
-    shopBoxBodyTpl: 'Cada tarjeta muestra la tarifa oficial del club en euros, convertible en el checkout donde se aplica el {fee} (servicio exclusivo para eventos especiales, excluidas las noches semanales). Asistencia 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Cada tarjeta muestra el precio completo: tarifa oficial del club en euros, {fee} y total (servicio exclusivo para eventos especiales, excluidas las noches semanales). Asistencia 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   fr: {
     home: 'Accueil',
@@ -242,7 +242,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Ce service solo est-il proposé lors des soirées hebdomadaires classiques ?',
     a6: 'Non. Le service Single Pass est réservé aux grands événements ponctuels comme le Réveillon 2027 et n’est pas actif lors des soirées hebdomadaires ordinaires.',
     shopBoxHeading: 'Nightlife Milan · Boutique Officielle à Tarifs Confirmés',
-    shopBoxBodyTpl: 'Chaque fiche indique le tarif officiel du club en euros, convertible au checkout où s’applique le {fee} (service réservé aux dates spéciales). Assistance 24/7 : {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Chaque fiche indique le prix complet : tarif officiel du club en euros, {fee} et total (service réservé aux dates spéciales). Assistance 24/7 : {wa} · concierge@nightlifemilan.com.',
   },
   de: {
     home: 'Startseite',
@@ -284,7 +284,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Gilt der Einzelgast-Service auch an regulären Wochenendabenden?',
     a6: 'Nein. Der Single-Pass-Service gilt ausschließlich für besondere Termine wie Silvester 2027, nicht für reguläre Clubnächte.',
     shopBoxHeading: 'Nightlife Milan · Offizieller Shop mit Bestätigten Clubtarifen',
-    shopBoxBodyTpl: 'Jede Karte zeigt den offiziellen Euro-Clubtarif, umrechenbar im Checkout zuzüglich {fee} (nur für Sonderveranstaltungen). 24/7-Support: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Jede Karte zeigt den vollständigen Preis: offizieller Euro-Clubtarif, {fee} und Gesamtbetrag (nur für Sonderveranstaltungen). 24/7-Support: {wa} · concierge@nightlifemilan.com.',
   },
   pt: {
     home: 'Início',
@@ -326,7 +326,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'O serviço para ir sozinho funciona nas noites semanais normais?',
     a6: 'Não. O Single Pass aplica-se apenas a datas especiais como o Réveillon 2027, nunca às noites semanais habituais.',
     shopBoxHeading: 'Nightlife Milan · Loja Oficial com Tarifas Confirmadas',
-    shopBoxBodyTpl: 'Cada pacote apresenta a tarifa oficial do clube em euros, convertível no checkout onde acresce o {fee}. Apoio 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Cada pacote apresenta o preço completo: tarifa oficial do clube em euros, {fee} e total. Apoio 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   nl: {
     home: 'Home',
@@ -368,7 +368,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Is de soloservice ook beschikbaar op gewone clubavonden?',
     a6: 'Nee. De Single Pass-service geldt uitsluitend voor speciale evenementen zoals Oud & Nieuw 2027, niet voor reguliere weekavonden.',
     shopBoxHeading: 'Nightlife Milan · Officiële Webshop met Bevestigde Tarieven',
-    shopBoxBodyTpl: 'Elke kaart toont het officiële clubtarief in euro, omrekenbaar bij het afrekenen waar de {fee} geldt. 24/7 hulp: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Elke kaart toont de volledige prijs: officieel clubtarief in euro, {fee} en totaal. 24/7 hulp: {wa} · concierge@nightlifemilan.com.',
   },
   ru: {
     home: 'Главная',
@@ -410,7 +410,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Доступен ли формат Single Pass на обычных еженедельных вечеринках?',
     a6: 'Нет. Сервис Single Pass действует только на специальных праздничных событиях, таких как Новый год 2027.',
     shopBoxHeading: 'Nightlife Milan · Официальный магазин с подтвержденными тарифами',
-    shopBoxBodyTpl: 'На каждой карточке указан официальный тариф клуба в евро; при оплате на сайте рассчитывается {fee}. Поддержка 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'На каждой карточке указана полная стоимость: официальный тариф клуба в евро, {fee} и итоговая сумма. Поддержка 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   tr: {
     home: 'Ana Sayfa',
@@ -452,7 +452,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Tek katılımcı hizmeti normal haftalık kulüp gecelerinde geçerli mi?',
     a6: 'Hayır. Single Pass hizmeti yalnızca Yılbaşı 2027 gibi özel takvim etkinliklerinde geçerlidir.',
     shopBoxHeading: 'Nightlife Milan · Onaylı Fiyatlı Resmi Mağaza',
-    shopBoxBodyTpl: 'Her kartta kulübün resmi Euro liste fiyatı yer alır; ödeme adımında {fee} uygulanır. 7/24 destek: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Her kartta fiyatın tamamı yer alır: kulübün resmi Euro liste fiyatı, {fee} ve toplam. 7/24 destek: {wa} · concierge@nightlifemilan.com.',
   },
   zh: {
     home: '首页',
@@ -494,7 +494,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: '平时周末夜店也有单人拼桌服务吗？',
     a6: '没有。Single Pass 单人参与服务仅在2027跨年等特别节庆活动开放，平时常规夜店之夜不提供。',
     shopBoxHeading: 'Nightlife Milan · 官方确认标价商城',
-    shopBoxBodyTpl: '每张卡片均展示场地官方欧元标价，结账时支持多币种转换并计入 {fee}。全天候客服：{wa} · concierge@nightlifemilan.com。',
+    shopBoxBodyTpl: '每张卡片均展示完整价格：场地官方欧元标价、{fee} 及总计。全天候客服：{wa} · concierge@nightlifemilan.com。',
   },
   ar: {
     home: 'الرئيسية',
@@ -536,7 +536,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'هل تتوفر خدمة الحضور الفردي في السهرات الأسبوعية العادية؟',
     a6: 'لا. تتوفر خدمة Single Pass حصرياً في المناسبات الخاصة الكبرى مثل رأس السنة 2027 وليست متاحة في الليالي الأسبوعية المعتادة.',
     shopBoxHeading: 'Nightlife Milan · المتجر الرسمي بالأسعار المؤكدة',
-    shopBoxBodyTpl: 'تعرض كل بطاقة سعر النادي الرسمي باليورو مع إمكانية اختيار عملة أخرى عند الدفع حيث يُضاف {fee}. دعم على مدار الساعة: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'تعرض كل بطاقة السعر الكامل: سعر النادي الرسمي باليورو، {fee}، والإجمالي. دعم على مدار الساعة: {wa} · concierge@nightlifemilan.com.',
   },
   bg: {
     home: 'Начало',
@@ -578,7 +578,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Предлага ли се услугата за редовните седмични партита?',
     a6: 'Не. Услугата Single Pass е активна само за специални празнични дати като Нова година 2027.',
     shopBoxHeading: 'Nightlife Milan · Официален магазин с потвърдени тарифи',
-    shopBoxBodyTpl: 'Всяка карта показва официалната цена на клуба в евро, а при плащане се добавя {fee}. Поддръжка 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Всяка карта показва пълната цена: официална цена на клуба в евро, {fee} и обща сума. Поддръжка 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   hr: {
     home: 'Početna',
@@ -620,7 +620,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Vrijedi li ova usluga i za redovne tjedne izlaske?',
     a6: 'Ne. Usluga Single Pass dostupna je isključivo za posebne događaje poput Nove godine 2027.',
     shopBoxHeading: 'Nightlife Milan · Službena trgovina s potvrđenim cijenama',
-    shopBoxBodyTpl: 'Svaka kartica prikazuje službenu cijenu kluba u eurima, uz obračun {fee} na blagajni. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Svaka kartica prikazuje punu cijenu: službena cijena kluba u eurima, {fee} i ukupan iznos. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   cs: {
     home: 'Domů',
@@ -662,7 +662,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Platí služba pro jednotlivce i na běžné týdenní párty?',
     a6: 'Ne. Služba Single Pass je aktivní výhradně pro mimořádné události, jako je Silvestr 2027.',
     shopBoxHeading: 'Nightlife Milan · Oficiální e-shop s potvrzenými cenami',
-    shopBoxBodyTpl: 'Každá karta uvádí oficiální cenu klubu v eurech; v pokladně se uplatní {fee}. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Každá karta uvádí úplnou cenu: oficiální cena klubu v eurech, {fee} a celková částka. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   da: {
     home: 'Forside',
@@ -704,7 +704,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Gælder solotjenesten også på almindelige ugentlige klubaftener?',
     a6: 'Nej. Single Pass gælder udelukkende til særlige mærkedage som nytårsaften 2027.',
     shopBoxHeading: 'Nightlife Milan · Officiel Webshop med Bekræftede Priser',
-    shopBoxBodyTpl: 'Hvert kort viser klubbens officielle europris, som kan omregnes ved checkout hvor {fee} pålægges. 24/7 support: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Hvert kort viser den fulde pris: klubbens officielle europris, {fee} og samlet beløb. 24/7 support: {wa} · concierge@nightlifemilan.com.',
   },
   et: {
     home: 'Avaleht',
@@ -746,7 +746,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Kas üksinda osalemise teenus kehtib ka tavalistel nädalavahetustel?',
     a6: 'Ei. Single Pass kehtib ainult erisündmustel nagu aastavahetus 2027.',
     shopBoxHeading: 'Nightlife Milan · Ametlik Kinnitatud Hindadega E-pood',
-    shopBoxBodyTpl: 'Igal kaardil on toodud klubi ametlik eurohind; kassas lisandub {fee}. 24/7 tugi: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Igal kaardil on toodud täishind: klubi ametlik eurohind, {fee} ja kogusumma. 24/7 tugi: {wa} · concierge@nightlifemilan.com.',
   },
   fi: {
     home: 'Etusivu',
@@ -788,7 +788,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Onko yksin osallistuvien palvelu käytössä tavallisina klubi-iltoina?',
     a6: 'Ei. Single Pass on käytössä vain erityistapahtumissa kuten uutenavuotena 2027.',
     shopBoxHeading: 'Nightlife Milan · Virallinen Vahvistettujen Hintojen Verkkokauppa',
-    shopBoxBodyTpl: 'Jokaisessa kortissa näkyy klubin virallinen eurohinta, ja kassalla lisätään {fee}. 24/7 tuki: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Jokaisessa kortissa näkyy koko hinta: klubin virallinen eurohinta, {fee} ja loppusumma. 24/7 tuki: {wa} · concierge@nightlifemilan.com.',
   },
   el: {
     home: 'Αρχική',
@@ -830,7 +830,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Ισχύει η υπηρεσία μεμονωμένης συμμετοχής στις κανονικές εβδομαδιαίες βραδιές;',
     a6: 'Όχι. Το Single Pass ισχύει αποκλειστικά για ειδικές εκδηλώσεις όπως η Πρωτοχρονιά 2027.',
     shopBoxHeading: 'Nightlife Milan · Επίσημο E-Shop Επιβεβαιωμένων Τιμών',
-    shopBoxBodyTpl: 'Κάθε κάρτα εμφανίζει την επίσημη τιμή του κλαμπ σε ευρώ, ενώ στο ταμείο εφαρμόζεται η {fee}. Υποστήριξη 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Κάθε κάρτα εμφανίζει την πλήρη τιμή: επίσημη τιμή του κλαμπ σε ευρώ, {fee} και σύνολο. Υποστήριξη 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   hu: {
     home: 'Kezdőlap',
@@ -872,7 +872,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Elérhető az egyéni részvételi szolgáltatás a szokásos heti bulikon is?',
     a6: 'Nem. A Single Pass kizárólag kiemelt alkalmakkor, például 2027 szilveszterén érhető el.',
     shopBoxHeading: 'Nightlife Milan · Hivatalos Webáruház Megerősített Árakkal',
-    shopBoxBodyTpl: 'Minden kártyán a klub hivatalos eurós listaára szerepel; a pénztárnál {fee} kerül felszámításra. 0–24 ügyfélszolgálat: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Minden kártyán a teljes ár szerepel: a klub hivatalos eurós listaára, {fee} és végösszeg. 0–24 ügyfélszolgálat: {wa} · concierge@nightlifemilan.com.',
   },
   ga: {
     home: 'Baile',
@@ -914,7 +914,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'An mbíonn an tseirbhís aonarach ar fáil ar ghnáthoícheanta seachtainiúla?',
     a6: 'Ní bhíonn. Feidhmíonn Single Pass go heisiach ar ócáidí speisialta ar nós Oíche Chinn Bhliana 2027.',
     shopBoxHeading: 'Nightlife Milan · Siopa Oifigiúil le Rátaí Deimhnithe',
-    shopBoxBodyTpl: 'Taispeánann gach cárta ráta oifigiúil Euro an chlub, agus cuirtear {fee} leis ag an tseiceáil amach. Tacaíocht 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Taispeánann gach cárta an praghas iomlán: ráta oifigiúil Euro an chlub, {fee} agus an t-iomlán. Tacaíocht 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   lv: {
     home: 'Sākums',
@@ -956,7 +956,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Vai šis pakalpojums darbojas arī parastajos iknedēļas klubos?',
     a6: 'Nē. Single Pass ir aktīvs tikai īpašos pasākumos, piemēram, Jaungada naktī 2027.',
     shopBoxHeading: 'Nightlife Milan · Oficiālais Veikals ar Apstiprinātām Cenām',
-    shopBoxBodyTpl: 'Katrā kartītē norādīta kluba oficiālā eiro cena; pie apmaksas tiek piemērots {fee}. 24/7 atbalsts: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Katrā kartītē norādīta pilna cena: kluba oficiālā eiro cena, {fee} un kopsumma. 24/7 atbalsts: {wa} · concierge@nightlifemilan.com.',
   },
   lt: {
     home: 'Pradžia',
@@ -998,7 +998,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Ar ši paslauga galioja įprastais savaitiniais vakarėliais?',
     a6: 'Ne. Single Pass paslauga teikiama tik išskirtinėmis progomis, tokiomis kaip Naujieji metai 2027.',
     shopBoxHeading: 'Nightlife Milan · Oficiali Patvirtintų Kainų Parduotuvė',
-    shopBoxBodyTpl: 'Kiekvienoje kortelėje nurodyta oficiali klubo kaina eurais; atsiskaitant taikomas {fee}. Pagalba 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Kiekvienoje kortelėje nurodyta visa kaina: oficiali klubo kaina eurais, {fee} ir bendra suma. Pagalba 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   mt: {
     home: 'Paġna Ewlenija',
@@ -1040,7 +1040,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Is-servizz huwa attiv ukoll fis-serati normali ta’ kull ġimgħa?',
     a6: 'Le. Is-Single Pass jaħdem biss f’avvenimenti speċjali bħall-Ewwel tas-Sena 2027.',
     shopBoxHeading: 'Nightlife Milan · Ħanut Uffiċjali bi Prezzijiet Ikkonfermati',
-    shopBoxBodyTpl: 'Kull skeda turi l-prezz uffiċjali tal-klabb f’Ewro, u fiċ-checkout jiżdied is-{fee}. Sapport 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Kull skeda turi l-prezz sħiħ: il-prezz uffiċjali tal-klabb f’Ewro, {fee} u t-total. Sapport 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   pl: {
     home: 'Strona główna',
@@ -1082,7 +1082,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Czy usługa dla singli działa również podczas zwykłych cotygodniowych imprez?',
     a6: 'Nie. Usługa Single Pass jest dostępna wyłącznie na wydarzenia specjalne, takie jak Sylwester 2027.',
     shopBoxHeading: 'Nightlife Milan · Oficjalny Sklep z Potwierdzonymi Cenami',
-    shopBoxBodyTpl: 'Każda karta pokazuje oficjalną cenę klubu w euro; przy kasie doliczana jest {fee}. Wsparcie 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Każda karta pokazuje pełną cenę: oficjalna cena klubu w euro, {fee} i suma. Wsparcie 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   ro: {
     home: 'Acasă',
@@ -1124,7 +1124,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Serviciul pentru participanți solo este activ și la petrecerile săptămânale obișnuite?',
     a6: 'Nu. Serviciul Single Pass este dedicat exclusiv evenimentelor speciale precum Revelion 2027.',
     shopBoxHeading: 'Nightlife Milan · Magazin Oficial cu Tarife Confirmate',
-    shopBoxBodyTpl: 'Fiecare card afișează tariful oficial al clubului în euro, convertibil la checkout unde se aplică {fee}. Asistență 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Fiecare card afișează prețul complet: tariful oficial al clubului în euro, {fee} și totalul. Asistență 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   sk: {
     home: 'Domov',
@@ -1166,7 +1166,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Platí služba aj na bežné týždenné párty?',
     a6: 'Nie. Single Pass je aktívny iba pre špeciálne udalosti ako Silvester 2027.',
     shopBoxHeading: 'Nightlife Milan · Oficiálny E-shop s Potvrdenými Cenami',
-    shopBoxBodyTpl: 'Každá karta uvádza oficiálnu cenu klubu v eurách; pri platbe sa uplatní {fee}. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Každá karta uvádza úplnú cenu: oficiálna cena klubu v eurách, {fee} a celková suma. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   sl: {
     home: 'Domov',
@@ -1208,7 +1208,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Ali je storitev na voljo tudi na običajnih tedenskih zabavah?',
     a6: 'Ne. Single Pass velja izključno za posebne dogodke, kot je silvestrovo 2027.',
     shopBoxHeading: 'Nightlife Milan · Uradna Trgovina s Potrjenimi Cenami',
-    shopBoxBodyTpl: 'Vsaka kartica prikazuje uradno ceno kluba v evrih, na blagajni pa se obračuna {fee}. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Vsaka kartica prikazuje polno ceno: uradna cena kluba v evrih, {fee} in skupni znesek. Podpora 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   sv: {
     home: 'Hem',
@@ -1250,7 +1250,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Gäller solotjänsten även på vanliga klubbkvällar varje vecka?',
     a6: 'Nej. Single Pass gäller uteslutande vid särskilda högtider som nyårsafton 2027.',
     shopBoxHeading: 'Nightlife Milan · Officiell Webbutik med Bekräftade Priser',
-    shopBoxBodyTpl: 'Varje kort visar klubbens officiella europris, omräkningsbart i kassan där {fee} tillkommer. Support 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Varje kort visar hela priset: klubbens officiella europris, {fee} och totalsumma. Support 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   no: {
     home: 'Hjem',
@@ -1292,7 +1292,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Gjelder solotjenesten også på vanlige ukentlige klubbkvelder?',
     a6: 'Nei. Single Pass gjelder kun ved spesielle anledninger som nyttårsaften 2027.',
     shopBoxHeading: 'Nightlife Milan · Offisiell Nettbutikk med Bekreftede Priser',
-    shopBoxBodyTpl: 'Hvert kort viser klubbens offisielle europris, som kan omregnes i kassen der {fee} tilkommer. 24/7 hjelp: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Hvert kort viser hele prisen: klubbens offisielle europris, {fee} og totalsum. 24/7 hjelp: {wa} · concierge@nightlifemilan.com.',
   },
   is: {
     home: 'Forsíða',
@@ -1334,7 +1334,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Gildir einstaklingsþjónustan líka á venjulegum vikulegum klúbbakvöldum?',
     a6: 'Nei. Single Pass gildir eingöngu á sérviðburðum eins og gamlárskvöldi 2027.',
     shopBoxHeading: 'Nightlife Milan · Opinber Vefverslun með Staðfestum Verðum',
-    shopBoxBodyTpl: 'Hvert spjald sýnir opinbert evruverð klúbbsins og við greiðslu reiknast {fee}. Aðstoð 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Hvert spjald sýnir fullt verð: opinbert evruverð klúbbsins, {fee} og samtals. Aðstoð 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   uk: {
     home: 'Головна',
@@ -1376,7 +1376,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Чи діє сервіс Single Pass на звичайних щотижневих вечірках?',
     a6: 'Ні. Сервіс Single Pass працює виключно на спеціальних святкових подіях, таких як Новий рік 2027.',
     shopBoxHeading: 'Nightlife Milan · Офіційний магазин із підтвердженими тарифами',
-    shopBoxBodyTpl: 'Кожна картка показує офіційний тариф клубу в євро; під час оформлення розраховується {fee}. Підтримка 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Кожна картка показує повну вартість: офіційний тариф клубу в євро, {fee} та загальна сума. Підтримка 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   sq: {
     home: 'Ballina',
@@ -1418,7 +1418,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'A është aktiv ky shërbim edhe në mbrëmjet e zakonshme javore?',
     a6: 'Jo. Shërbimi Single Pass funksionon vetëm për evente speciale si Viti i Ri 2027.',
     shopBoxHeading: 'Nightlife Milan · Dyqani Zyrtar me Çmime të Konfirmuara',
-    shopBoxBodyTpl: 'Çdo skedë tregon çmimin zyrtar të klubit në euro, ndërsa në arkë aplikohet {fee}. Asistencë 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Çdo skedë tregon çmimin e plotë: çmimi zyrtar i klubit në euro, {fee} dhe totali. Asistencë 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   sr: {
     home: 'Početna',
@@ -1460,7 +1460,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Da li ova usluga važi i za redovne nedeljne žurke?',
     a6: 'Ne. Single Pass je aktivan isključivo za specijalne datume kao što je Doček 2027.',
     shopBoxHeading: 'Nightlife Milan · Zvanična Prodavnica sa Potvrđenim Cenama',
-    shopBoxBodyTpl: 'Svaka kartica prikazuje zvaničnu cenu kluba u evrima, uz obračun {fee} na naplati. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Svaka kartica prikazuje punu cenu: zvanična cena kluba u evrima, {fee} i ukupan iznos. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   bs: {
     home: 'Početna',
@@ -1502,7 +1502,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Da li je solo usluga dostupna i na redovnim sedmičnim zabavama?',
     a6: 'Ne. Single Pass važi isključivo za specijalne događaje poput Nove godine 2027.',
     shopBoxHeading: 'Nightlife Milan · Zvanična Prodavnica sa Potvrđenim Cijenama',
-    shopBoxBodyTpl: 'Svaka kartica prikazuje zvaničnu cijenu kluba u eurima, a na naplati se obračunava {fee}. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Svaka kartica prikazuje punu cijenu: zvanična cijena kluba u eurima, {fee} i ukupan iznos. Podrška 24/7: {wa} · concierge@nightlifemilan.com.',
   },
   mk: {
     home: 'Почетна',
@@ -1544,7 +1544,7 @@ const SEEDS_35: Record<LocaleCode, LocalePageSeed> = {
     q6: 'Дали услугата за соло гости важи и за редовните неделни забави?',
     a6: 'Не. Услугата Single Pass е активна исклучиво за специјални настани како Нова година 2027.',
     shopBoxHeading: 'Nightlife Milan · Официјална Продавница со Потврдени Цени',
-    shopBoxBodyTpl: 'Секоја картичка ја прикажува официјалната цена на клубот во евра, а при наплата се пресметува {fee}. Поддршка 24/7: {wa} · concierge@nightlifemilan.com.',
+    shopBoxBodyTpl: 'Секоја картичка ја прикажува целосната цена: официјална цена на клубот во евра, {fee} и вкупен износ. Поддршка 24/7: {wa} · concierge@nightlifemilan.com.',
   },
 };
 
