@@ -30,6 +30,8 @@ import { getEventDiscoveryItems } from '@/lib/eventDiscovery';
 import { VipQuoteCalculator, EntryFormulaMatrix, SanSiroMatchAfterpartyFinder } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PhilippsRestaurantMenuSection from '@/components/PhilippsRestaurantMenuSection';
+import SuperGListinoSection from '@/components/SuperGListinoSection';
+import { getSuperGListinoVenueId } from '@/lib/superGListini';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import { getPhilippsMenuUi35 } from '@/lib/philippsMenu35';
@@ -2209,6 +2211,19 @@ export default async function ClubPage({ params }: Props) {
               nyeHref={openCapEvent ? capodannoEventPath(openCapEvent.slug, locCode) : undefined}
             />
           )}
+
+          {(() => {
+            const sgListinoId = getSuperGListinoVenueId(venue.id);
+            return sgListinoId ? (
+              <SuperGListinoSection
+                locale={locCode}
+                listinoVenueId={sgListinoId}
+                venueName={name}
+                bookingHref={waLink}
+                zangolaFirst={venue.id === 'v-zangola-campiglio'}
+              />
+            ) : null;
+          })()}
 
           {editorial && (
             <section className="space-y-8 p-6 sm:p-8 bg-[#0B0A09]">

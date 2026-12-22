@@ -1,0 +1,667 @@
+{
+  "en": {
+    "mapEyebrow": "Official VIP table floorplan · highlighted table positions",
+    "mapHeading": "{venue} VIP table map: zones and table codes",
+    "mapSubtitle": "Click or tap the floorplan to zoom in full-screen HD. Each VIP table hosts up to 10 guests with 100% bottle credit; rates vary by date and guest DJ.",
+    "mapZoomHint": "Click or tap the map to open full-screen HD zoom",
+    "max10Label": "Up to 10 guests · 100% bottle credit",
+    "zones": {
+      "campiglio_arena": "Central VIP island built around the DJ booth in the heart of the Après-Ski Arena (A8-A11 facing the dancefloor, A12-A14 and A5-A7 beside the DJ console, A1-A4 south row).",
+      "campiglio_balcony": "Elevated L-shaped panoramic balcony along the left and lower perimeter (P1-P2 bar-side wing, P3-P6 raised terrace overlooking the entire Arena and DJ booth).",
+      "cortina_premium": "Front-row U-shaped VIP ring right in front of the DJ booth and Drinks bar (A4-A2 inner left, A1 and A8 center front pair, A5-A7 inner right).",
+      "cortina_prive": "Two reserved lateral VIP wings flanking the central lounge: P1-P4 above the entrance stairs on the left and P5-P8 facing the Après-Ski terrace on the right.",
+      "courmayeur_happiness": "Most exclusive spot in the venue: 2 Super-VIP booths (1H and 3H) set directly on the DJ console stage at the far right of the terrace.",
+      "courmayeur_love": "Raised VIP deck immediately next to the DJ stage (upper row 6L, 4L, 2L and lower row 5L, 3L, 1L).",
+      "courmayeur_smile": "Two private booths along the upper wall beside the Drinks bar (2S and 1S), overlooking the central Après-Ski corridor.",
+      "courmayeur_beat": "Panoramic front-row line of 11 tables along the lower Après-Ski terrace edge, from 11B near the entrance up to 1B next to Love Zone.",
+      "courmayeur_yellow": "Four round tables (1Y-4Y) at the west terrace entrance right above the main staircase and cashier desk.",
+      "cervinia_prive": "Elevated VIP deck featuring 6 private booths in a row (P1-P6 top to bottom), located between the Igloo lounge on the left and the central Après-Ski terrace on the right."
+    }
+  },
+  "it": {
+    "mapEyebrow": "Mappa ufficiale tavoli VIP · posizioni evidenziate",
+    "mapHeading": "Mappa dei tavoli VIP {venue}: settori e codici tavolo",
+    "mapSubtitle": "Tocca o clicca la mappa per ingrandirla a pieno schermo in HD. Ogni tavolo VIP accoglie fino a 10 ospiti con importo 100% spendibile in bottiglie; la tariffa varia per data e DJ guest.",
+    "mapZoomHint": "Tocca o clicca la mappa per aprirla a pieno schermo in HD",
+    "max10Label": "Max 10 ospiti · 100% spendibile in bottiglie",
+    "zones": {
+      "campiglio_arena": "Isola VIP centrale costruita attorno alla Consolle DJ nel cuore dell'Après-Ski Arena (A8-A11 fronte pista, A12-A14 e A5-A7 attaccate alla Consolle DJ, A1-A4 fila sud).",
+      "campiglio_balcony": "Balconata panoramica sopraelevata a L lungo il perimetro sinistro e inferiore (P1-P2 braccio laterale vicino al bar, P3-P6 terrazza rialzata con vista su tutta l'Arena e Consolle).",
+      "cortina_premium": "Ferro di cavallo centrale in prima fila assoluta davanti alla Consolle DJ e al banco Drinks (A4-A2 lato sinistro interno, A1 e A8 coppia centrale frontale, A5-A7 lato destro interno).",
+      "cortina_prive": "Due ali VIP riservate ai lati del salotto centrale: P1-P4 sull'ala sinistra sopra la scalinata d'ingresso e P5-P8 sull'ala destra affacciata sulla terrazza Après-Ski.",
+      "courmayeur_happiness": "Posizione più esclusiva del locale: 2 salotti Super-VIP (1H e 3H) direttamente sul palco della Consolle DJ all'estremità destra della terrazza.",
+      "courmayeur_love": "Pedana VIP rialzata immediatamente adiacente al palco Consolle DJ (fila superiore 6L, 4L, 2L e fila inferiore 5L, 3L, 1L).",
+      "courmayeur_smile": "Due salotti riservati sulla parete superiore accanto al banco Drinks (2S e 1S), affacciati sul cuore dell'Après-Ski.",
+      "courmayeur_beat": "Fila panoramica di 11 tavoli lungo la balaustra frontale della terrazza Après-Ski, da 11B lato ingresso fino a 1B vicino alla Love Zone.",
+      "courmayeur_yellow": "Quattro tavoli rotondi (1Y-4Y) all'ingresso ovest della terrazza principale sopra la scalinata e accanto alla cassa.",
+      "cervinia_prive": "Pedana VIP sopraelevata con 6 salotti riservati in linea (P1-P6 dall'alto verso il basso), situata tra l'area Igloo a sinistra e la terrazza centrale Après-Ski a destra."
+    }
+  },
+  "es": {
+    "mapEyebrow": "Plano oficial de mesas VIP · ubicaciones destacadas",
+    "mapHeading": "Mapa de mesas VIP de {venue}: zonas y códigos",
+    "mapSubtitle": "Toca o haz clic en el plano para ampliarlo en HD a pantalla completa. Cada mesa VIP admite hasta 10 personas con el 100 % del importe en botellas; la tarifa varía según la fecha y el DJ invitado.",
+    "mapZoomHint": "Toca el plano para abrir el zoom HD a pantalla completa",
+    "max10Label": "Máx. 10 personas · 100 % en botellas",
+    "zones": {
+      "campiglio_arena": "Isla VIP central alrededor de la cabina del DJ en pleno Après-Ski Arena (A8-A11 frente a la pista, A12-A14 y A5-A7 junto a la cabina DJ, A1-A4 fila sur).",
+      "campiglio_balcony": "Balcón panorámico elevado en forma de L en el borde izquierdo e inferior (P1-P2 ala lateral junto al bar, P3-P6 terraza elevada con vistas a toda la Arena y al DJ).",
+      "cortina_premium": "Herradura VIP en primera fila justo frente a la cabina del DJ y la barra Drinks (A4-A2 interior izquierdo, A1 y A8 pareja central frontal, A5-A7 interior derecho).",
+      "cortina_prive": "Dos alas VIP laterales a ambos lados del salón central: P1-P4 sobre la escalera de entrada a la izquierda y P5-P8 junto a la terraza Après-Ski a la derecha.",
+      "courmayeur_happiness": "La ubicación más exclusiva del club: 2 reservados Super-VIP (1H y 3H) directamente en el escenario de la cabina del DJ.",
+      "courmayeur_love": "Tarima VIP elevada justo al lado del escenario del DJ (fila superior 6L, 4L, 2L y fila inferior 5L, 3L, 1L).",
+      "courmayeur_smile": "Dos reservados junto a la barra superior Drinks (2S y 1S), con vistas al pasillo central del Après-Ski.",
+      "courmayeur_beat": "Primera línea panorámica de 11 mesas a lo largo de la terraza Après-Ski, desde 11B junto a la entrada hasta 1B junto a Love Zone.",
+      "courmayeur_yellow": "Cuatro mesas redondas (1Y-4Y) en la entrada oeste de la terraza, sobre la escalera principal.",
+      "cervinia_prive": "Tarima VIP elevada con 6 reservados alineados (P1-P6 de arriba abajo), situada entre la zona Igloo a la izquierda y la terraza central Après-Ski a la derecha."
+    }
+  },
+  "fr": {
+    "mapEyebrow": "Plan officiel des tables VIP · emplacements mis en évidence",
+    "mapHeading": "Plan des tables VIP {venue} : zones et numéros",
+    "mapSubtitle": "Touchez ou cliquez sur le plan pour l’agrandir en plein écran HD. Chaque table VIP accueille jusqu’à 10 convives avec 100 % du montant en bouteilles ; le tarif varie selon la date et le DJ invité.",
+    "mapZoomHint": "Touchez le plan pour l’afficher en plein écran HD",
+    "max10Label": "Max. 10 personnes · 100 % crédit bouteilles",
+    "zones": {
+      "campiglio_arena": "Îlot VIP central autour de la cabine DJ au cœur de l’Après-Ski Arena (A8-A11 face à la piste, A12-A14 et A5-A7 contre la console DJ, A1-A4 rangée sud).",
+      "campiglio_balcony": "Balcon panoramique surélevé en L sur le pourtour gauche et inférieur (P1-P2 aile latérale côté bar, P3-P6 terrasse haute dominant toute l’Arena et le DJ).",
+      "cortina_premium": "Carré VIP en U au premier rang face à la cabine DJ et au bar Drinks (A4-A2 côté gauche intérieur, A1 et A8 duo central face au DJ, A5-A7 côté droit intérieur).",
+      "cortina_prive": "Deux ailes VIP latérales encadrant le salon central : P1-P4 à gauche au-dessus de l’escalier d’entrée et P5-P8 à droite côté terrasse Après-Ski.",
+      "courmayeur_happiness": "Emplacement le plus exclusif : 2 salons Super-VIP (1H et 3H) installés directement sur la scène de la cabine DJ à l’extrémité droite.",
+      "courmayeur_love": "Estrade VIP surélevée juste à côté de la scène DJ (rangée haute 6L, 4L, 2L et rangée basse 5L, 3L, 1L).",
+      "courmayeur_smile": "Deux salons privés sur le mur supérieur à côté du bar Drinks (2S et 1S), donnant sur le cœur de l’Après-Ski.",
+      "courmayeur_beat": "Ligne panoramique de 11 tables le long de la balustrade avant de la terrasse Après-Ski, de 11B côté entrée jusqu’à 1B près de la Love Zone.",
+      "courmayeur_yellow": "Quatre tables rondes (1Y-4Y) à l’entrée ouest de la terrasse, au sommet de l’escalier principal.",
+      "cervinia_prive": "Estrade VIP surélevée alignant 6 salons privés (P1-P6 du haut vers le bas), située entre l’espace Igloo à gauche et la terrasse centrale Après-Ski à droite."
+    }
+  },
+  "de": {
+    "mapEyebrow": "Offizieller VIP-Tischplan · markierte Tischpositionen",
+    "mapHeading": "VIP-Tischplan {venue}: Zonen und Tischnummern",
+    "mapSubtitle": "Tippe oder klicke auf den Plan für die HD-Vollbildansicht. Jeder VIP-Tisch bietet Platz für bis zu 10 Gäste mit 100 % Flaschenguthaben; die Preise variieren je nach Datum und Gast-DJ.",
+    "mapZoomHint": "Plan antippen für HD-Vollbildzoom",
+    "max10Label": "Bis zu 10 Gäste · 100 % Flaschenguthaben",
+    "zones": {
+      "campiglio_arena": "Zentrale VIP-Insel rund um das DJ-Pult mitten in der Après-Ski Arena (A8-A11 zur Tanzfläche, A12-A14 und A5-A7 direkt am DJ-Pult, A1-A4 Südreihe).",
+      "campiglio_balcony": "Erhöhter L-förmiger Panoramabalkon am linken und unteren Rand (P1-P2 Seitenflügel nahe der Bar, P3-P6 Hochterrasse mit Blick über Arena und DJ).",
+      "cortina_premium": "U-förmiger VIP-Bereich in erster Reihe direkt vor DJ-Pult und Drinks-Bar (A4-A2 innen links, A1 und A8 frontal in der Mitte, A5-A7 innen rechts).",
+      "cortina_prive": "Zwei seitliche VIP-Flügel neben der zentralen Lounge: P1-P4 links über der Eingangstreppe und P5-P8 rechts an der Après-Ski-Terrasse.",
+      "courmayeur_happiness": "Exklusivste Lage des Clubs: 2 Super-VIP-Lounges (1H und 3H) direkt auf der DJ-Bühne ganz rechts auf der Terrasse.",
+      "courmayeur_love": "Erhöhtes VIP-Podest direkt neben der DJ-Bühne (obere Reihe 6L, 4L, 2L und untere Reihe 5L, 3L, 1L).",
+      "courmayeur_smile": "Zwei reservierte Lounges an der oberen Wand neben der Drinks-Bar (2S und 1S) mit Blick auf den Après-Ski-Bereich.",
+      "courmayeur_beat": "Panoramareihe mit 11 Tischen entlang der vorderen Terrassenbrüstung, von 11B am Eingang bis 1B neben der Love Zone.",
+      "courmayeur_yellow": "Vier runde Tische (1Y-4Y) am westlichen Terrasseneingang direkt oberhalb der Haupttreppe.",
+      "cervinia_prive": "Erhöhtes VIP-Podest mit 6 privaten Lounges in einer Reihe (P1-P6 von oben nach unten) zwischen dem Igloo-Bereich links und der Après-Ski-Terrasse rechts."
+    }
+  },
+  "pt": {
+    "mapEyebrow": "Mapa oficial de mesas VIP · posições destacadas",
+    "mapHeading": "Mapa de mesas VIP {venue}: zonas e códigos",
+    "mapSubtitle": "Toque ou clique na planta para ampliar em ecrã inteiro HD. Cada mesa VIP recebe até 10 convidados com 100% do valor convertido em garrafas; a tarifa varia consoante a data e o DJ convidado.",
+    "mapZoomHint": "Toque no mapa para abrir o zoom HD em ecrã inteiro",
+    "max10Label": "Até 10 pessoas · 100% em garrafas",
+    "zones": {
+      "campiglio_arena": "Ilha VIP central em redor da cabine do DJ no coração da Après-Ski Arena (A8-A11 frente pista, A12-A14 e A5-A7 junto ao DJ, A1-A4 fila sul).",
+      "campiglio_balcony": "Varanda panorâmica elevada em L na lateral esquerda e inferior (P1-P2 ala junto ao bar, P3-P6 terraço elevado com vista para a Arena e DJ).",
+      "cortina_premium": "Anel VIP em U na primeira fila em frente à cabine do DJ e ao bar Drinks (A4-A2 interior esquerdo, A1 e A8 par central frontal, A5-A7 interior direito).",
+      "cortina_prive": "Duas alas VIP laterais: P1-P4 à esquerda sobre a escadaria de entrada e P5-P8 à direita voltada para o terraço Après-Ski.",
+      "courmayeur_happiness": "Posição mais exclusiva da casa: 2 camarotes Super-VIP (1H e 3H) diretamente no palco da cabine do DJ.",
+      "courmayeur_love": "Plataforma VIP elevada ao lado do palco do DJ (fila superior 6L, 4L, 2L e fila inferior 5L, 3L, 1L).",
+      "courmayeur_smile": "Dois camarotes junto ao bar Drinks superior (2S e 1S), com vista sobre o corredor central do Après-Ski.",
+      "courmayeur_beat": "Fila panorâmica de 11 mesas ao longo da varanda frontal do terraço Après-Ski, de 11B na entrada até 1B junto à Love Zone.",
+      "courmayeur_yellow": "Quatro mesas redondas (1Y-4Y) na entrada oeste do terraço, acima da escadaria principal.",
+      "cervinia_prive": "Plataforma VIP elevada com 6 camarotes alinhados (P1-P6 de cima para baixo), entre a área Igloo à esquerda e o terraço central Après-Ski à direita."
+    }
+  },
+  "nl": {
+    "mapEyebrow": "Officiële VIP-tafelplattegrond · gemarkeerde posities",
+    "mapHeading": "VIP-tafelkaart {venue}: zones en tafelnummers",
+    "mapSubtitle": "Tik of klik op de plattegrond voor volledig scherm in HD. Elke VIP-tafel biedt plaats aan maximaal 10 gasten met 100% flestegoed; tarieven wisselen per datum en gast-DJ.",
+    "mapZoomHint": "Tik op de kaart voor volledig scherm in HD",
+    "max10Label": "Max. 10 gasten · 100% flestegoed",
+    "zones": {
+      "campiglio_arena": "Centraal VIP-eiland rondom de DJ-booth midden in de Après-Ski Arena (A8-A11 aan de dansvloer, A12-A14 en A5-A7 direct bij de DJ, A1-A4 zuidzijde).",
+      "campiglio_balcony": "Verhoogd L-vormig panoramabalkon langs de linker- en onderzijde (P1-P2 vleugel bij de bar, P3-P6 verhoogd terras met zicht op Arena en DJ).",
+      "cortina_premium": "U-vormige VIP-ring op de eerste rij recht voor de DJ-booth en Drinks-bar (A4-A2 linksbinnen, A1 en A8 midden vooraan, A5-A7 rechtsbinnen).",
+      "cortina_prive": "Twee gereserveerde VIP-zijvleugels: P1-P4 links boven de entree en P5-P8 rechts aan het Après-Ski-terras.",
+      "courmayeur_happiness": "Meest exclusieve plek van de club: 2 Super-VIP-booths (1H en 3H) direct op het DJ-podium helemaal rechts.",
+      "courmayeur_love": "Verhoogd VIP-deck direct naast het DJ-podium (bovenste rij 6L, 4L, 2L en onderste rij 5L, 3L, 1L).",
+      "courmayeur_smile": "Twee privébooths aan de bovenwand naast de Drinks-bar (2S en 1S), met uitzicht op het Après-Ski-terras.",
+      "courmayeur_beat": "Panoramische rij van 11 tafels langs de voorste terrasrand, van 11B bij de ingang tot 1B naast de Love Zone.",
+      "courmayeur_yellow": "Vier ronde tafels (1Y-4Y) bij de westelijke terrasingang bovenaan de trap.",
+      "cervinia_prive": "Verhoogd VIP-deck met 6 privébooths op rij (P1-P6 van boven naar beneden), tussen de Igloo links en het Après-Ski-terras rechts."
+    }
+  },
+  "ru": {
+    "mapEyebrow": "Официальная схема VIP-столов · выделенные позиции",
+    "mapHeading": "Карта VIP-столов {venue}: зоны и номера столов",
+    "mapSubtitle": "Нажмите на схему, чтобы открыть её в полном разрешении HD. Каждый VIP-стол рассчитан максимум на 10 гостей со 100% депозитом на бутылки; стоимость зависит от даты и приглашённого DJ.",
+    "mapZoomHint": "Нажмите на схему для увеличения в HD",
+    "max10Label": "До 10 гостей · 100% депозит на бутылки",
+    "zones": {
+      "campiglio_arena": "Центральный VIP-остров вокруг пульта DJ в сердце Après-Ski Arena (A8-A11 у танцпола, A12-A14 и A5-A7 рядом с пультом DJ, A1-A4 южный ряд).",
+      "campiglio_balcony": "Приподнятый панорамный Г-образный балкон слева и снизу (P1-P2 у бара, P3-P6 верхняя терраса с видом на всю арену и DJ).",
+      "cortina_premium": "Первый ряд VIP в форме подковы прямо перед пультом DJ и баром Drinks (A4-A2 слева внутри, A1 и A8 центральная пара, A5-A7 справа внутри).",
+      "cortina_prive": "Два боковых VIP-крыла: P1-P4 слева над входной лестницей и P5-P8 справа у террасы Après-Ski.",
+      "courmayeur_happiness": "Самая эксклюзивная точка клуба: 2 ложи Super-VIP (1H и 3H) прямо на сцене пульта DJ в правой части террасы.",
+      "courmayeur_love": "Приподнятый VIP-подиум рядом со сценой DJ (верхний ряд 6L, 4L, 2L и нижний ряд 5L, 3L, 1L).",
+      "courmayeur_smile": "Две приватные ложи у верхней стены рядом с баром Drinks (2S и 1S) с видом на центр Après-Ski.",
+      "courmayeur_beat": "Панорамный первый ряд из 11 столов вдоль края террасы Après-Ski: от 11B у входа до 1B рядом с Love Zone.",
+      "courmayeur_yellow": "Четыре круглых стола (1Y-4Y) у западного входа на террасу над главной лестницей.",
+      "cervinia_prive": "Приподнятый VIP-подиум с 6 приватными ложами в ряд (P1-P6 сверху вниз) между зоной Igloo слева и центральной террасой Après-Ski справа."
+    }
+  },
+  "tr": {
+    "mapEyebrow": "Resmi VIP masa planı · işaretlenmiş masa konumları",
+    "mapHeading": "{venue} VIP masa haritası: bölgeler ve masa kodları",
+    "mapSubtitle": "Tam ekran HD yakınlaştırma için haritaya dokunun veya tıklayın. Her VIP masa en fazla 10 kişiliktir ve tutarın %100'ü şişe siparişinde kullanılır; fiyatlar tarihe ve konuk DJ'e göre değişir.",
+    "mapZoomHint": "Tam ekran HD görünüm için haritaya dokunun",
+    "max10Label": "Maks. 10 kişi · %100 şişe kredisi",
+    "zones": {
+      "campiglio_arena": "Après-Ski Arena'nın kalbinde DJ kabini etrafına kurulu merkezi VIP adası (A8-A11 pist önü, A12-A14 ve A5-A7 DJ kabini yanı, A1-A4 güney sırası).",
+      "campiglio_balcony": "Sol ve alt kenar boyunca yükseltilmiş L şeklinde panoramik balkon (P1-P2 bar tarafı, P3-P6 tüm Arena ve DJ manzaralı üst teras).",
+      "cortina_premium": "DJ kabini ve Drinks barının hemen önünde ilk sıra U şeklinde VIP alanı (A4-A2 sol iç, A1 ve A8 orta ön ikili, A5-A7 sağ iç).",
+      "cortina_prive": "Merkezi salonun iki yanındaki özel VIP kanatları: solda giriş merdiveni üstünde P1-P4, sağda Après-Ski terası yanında P5-P8.",
+      "courmayeur_happiness": "Mekanın en ayrıcalıklı noktası: terasın en sağında doğrudan DJ sahnesi üzerindeki 2 Super-VIP loca (1H ve 3H).",
+      "courmayeur_love": "DJ sahnesinin hemen yanındaki yükseltilmiş VIP platformu (üst sıra 6L, 4L, 2L ve alt sıra 5L, 3L, 1L).",
+      "courmayeur_smile": "Drinks barının yanındaki üst duvarda yer alan ve Après-Ski alanına bakan 2 özel loca (2S ve 1S).",
+      "courmayeur_beat": "Après-Ski terasının ön korkuluğu boyunca uzanan 11 panoramik masa (giriş tarafındaki 11B'den Love Zone yanındaki 1B'ye kadar).",
+      "courmayeur_yellow": "Ana merdivenin hemen üstünde, batı teras girişindeki 4 yuvarlak masa (1Y-4Y).",
+      "cervinia_prive": "Soldaki Igloo alanı ile sağdaki merkezi Après-Ski terası arasında yer alan, yukarıdan aşağıya sıralı 6 özel VIP locası (P1-P6)."
+    }
+  },
+  "zh": {
+    "mapEyebrow": "官方 VIP 卡座平面图 · 桌位高亮标注",
+    "mapHeading": "{venue} VIP 卡座地图：分区与桌号",
+    "mapSubtitle": "点击平面图即可开启全屏高清缩放。每张 VIP 卡座最多容纳 10 位宾客，消费额 100% 可用于点选酒水；具体价格随日期及特邀 DJ 浮动。",
+    "mapZoomHint": "点击地图查看全屏高清大图",
+    "max10Label": "最多 10 位宾客 · 100% 酒水抵扣",
+    "zones": {
+      "campiglio_arena": "位于 Après-Ski Arena 核心区、环绕 DJ 台打造的中央 VIP 岛区（A8-A11 面向舞池，A12-A14 与 A5-A7 紧邻 DJ 台，A1-A4 为南侧排）。",
+      "campiglio_balcony": "沿左侧及下方边缘延伸的 L 形挑高全景看台（P1-P2 靠近吧台侧翼，P3-P6 俯瞰整个舞池与 DJ 台）。",
+      "cortina_premium": "正对 DJ 台与饮品吧台的第一排 U 形核心 VIP 区（A4-A2 左侧内排，A1 与 A8 正中前排，A5-A7 右侧内排）。",
+      "cortina_prive": "中央酒廊两侧的专属 VIP 翼区：左侧入口楼梯上方的 P1-P4，以及右侧紧邻 Après-Ski 露台的 P5-P8。",
+      "courmayeur_happiness": "全场最尊贵位置：直接设于露台最右侧 DJ 舞台上的 2 个 Super-VIP 卡座（1H 与 3H）。",
+      "courmayeur_love": "紧邻 DJ 舞台的挑高 VIP 专区（上排 6L、4L、2L，下排 5L、3L、1L）。",
+      "courmayeur_smile": "位于上层吧台旁的两个私享卡座（2S 与 1S），俯瞰 Après-Ski 中央走廊。",
+      "courmayeur_beat": "沿 Après-Ski 露台前排栏杆一字排开的 11 张全景桌位，从入口侧 11B 延伸至 Love Zone 旁的 1B。",
+      "courmayeur_yellow": "位于主楼梯上方、西侧露台入口处的 4 张圆桌（1Y-4Y）。",
+      "cervinia_prive": "位于左侧冰屋区（Igloo）与右侧中央 Après-Ski 露台之间的挑高 VIP 看台，由上至下排列 6 个私密卡座（P1-P6）。"
+    }
+  },
+  "ar": {
+    "mapEyebrow": "الخريطة الرسمية لطاولات VIP · مواقع الطاولات موضحة",
+    "mapHeading": "خريطة طاولات VIP في {venue}: المناطق وأرقام الطاولات",
+    "mapSubtitle": "اضغط على الخريطة لتكبيرها بملء الشاشة بدقة HD. تتسع كل طاولة VIP لغاية 10 ضيوف مع رصيد 100% للزجاجات، وتختلف الأسعار حسب التاريخ والـ DJ الضيف.",
+    "mapZoomHint": "اضغط على الخريطة لفتح التكبير بدقة HD",
+    "max10Label": "حتى 10 ضيوف · رصيد 100% للزجاجات",
+    "zones": {
+      "campiglio_arena": "جزيرة VIP مركزية تحيط بمنصة الـ DJ في قلب ساحة Après-Ski (الطاولات A8-A11 أمام الساحة، وA12-A14 وA5-A7 ملاصقة للـ DJ، وA1-A4 في الصف الجنوبي).",
+      "campiglio_balcony": "شرفة بانورامية مرتفعة على شكل حرف L على طول الجانب الأيسر والسفلي (P1-P2 بجانب البار، وP3-P6 شرفة مطلة على كامل الساحة ومنصة الـ DJ).",
+      "cortina_premium": "منطقة VIP بالصف الأول على شكل حرف U مباشرة أمام منصة الـ DJ وبار المشروبات (A4-A2 يسار داخلي، A1 وA8 في المقدمة الوسطى، A5-A7 يمين داخلي).",
+      "cortina_prive": "جناحان جانبيان لطاولات VIP: من اليسار P1-P4 فوق درج المدخل، ومن اليمين P5-P8 بمحاذاة شرفة Après-Ski.",
+      "courmayeur_happiness": "الموقع الأكثر حصرية في المكان: مقصورتا Super-VIP ‏(1H و3H) مباشرة فوق مسرح منصة الـ DJ في أقصى اليمين.",
+      "courmayeur_love": "منصة VIP مرتفعة ملاصقة مباشرة لمسرح الـ DJ (الصف العلوي 6L و4L و2L، والصف السفلي 5L و3L و1L).",
+      "courmayeur_smile": "مقصورتان خاصتان بجوار بار المشروبات العلوي (2S و1S) بإطلالة على ممر Après-Ski الرئيسي.",
+      "courmayeur_beat": "صف بانورامي أمامي يضم 11 طاولة على طول حافة التراس من 11B جهة المدخل حتى 1B بجوار منطقة Love.",
+      "courmayeur_yellow": "أربع طاولات دائرية (1Y-4Y) عند مدخل التراس الغربي أعلى الدرج الرئيسي.",
+      "cervinia_prive": "منصة VIP مرتفعة تضم 6 مقصورات خاصة مصطفة (P1-P6 من الأعلى إلى الأسفل) بين منطقة Igloo يساراً وتراس Après-Ski الأوسط يميناً."
+    }
+  },
+  "bg": {
+    "mapEyebrow": "Официална схема на VIP масите · отбелязани позиции",
+    "mapHeading": "Карта на VIP масите в {venue}: зони и кодове",
+    "mapSubtitle": "Докоснете или кликнете върху схемата за цял екран в HD. Всяка VIP маса е за до 10 гости със 100% консумация в бутилки; цената варира според датата и гост DJ-я.",
+    "mapZoomHint": "Натиснете картата за HD увеличение на цял екран",
+    "max10Label": "До 10 гости · 100% в бутилки",
+    "zones": {
+      "campiglio_arena": "Централен VIP остров около DJ пулта в сърцето на Après-Ski Arena (A8-A11 към дансинга, A12-A14 и A5-A7 до DJ пулта, A1-A4 южен ред).",
+      "campiglio_balcony": "Повдигнат панорамен Г-образен балкон отляво и отдолу (P1-P2 до бара, P3-P6 висока тераса с гледка към цялата Арена и DJ-я).",
+      "cortina_premium": "Първи ред П-образна VIP зона точно пред DJ пулта и бара Drinks (A4-A2 вътрешно ляво, A1 и A8 централно отпред, A5-A7 вътрешно дясно).",
+      "cortina_prive": "Две странични VIP крила: P1-P4 вляво над входното стълбище и P5-P8 вдясно до Après-Ski терасата.",
+      "courmayeur_happiness": "Най-ексклузивната точка: 2 Super-VIP сепарета (1H и 3H) директно на сцената при DJ пулта.",
+      "courmayeur_love": "Повдигната VIP платформа непосредствено до сцената на DJ-я (горен ред 6L, 4L, 2L и долен ред 5L, 3L, 1L).",
+      "courmayeur_smile": "Две сепарета до горния бар Drinks (2S и 1S) с изглед към централната част на Après-Ski.",
+      "courmayeur_beat": "Панорамна редица от 11 маси по предния ръб на терасата, от 11B при входа до 1B до Love Zone.",
+      "courmayeur_yellow": "Четири кръгли маси (1Y-4Y) на западния вход на терасата над стълбите.",
+      "cervinia_prive": "Повдигната VIP платформа с 6 сепарета в редица (P1-P6 отгоре надолу) между зона Igloo вляво и централната Après-Ski тераса вдясно."
+    }
+  },
+  "hr": {
+    "mapEyebrow": "Službeni tlocrt VIP stolova · označene pozicije",
+    "mapHeading": "Karta VIP stolova {venue}: zone i oznake stolova",
+    "mapSubtitle": "Dodirnite ili kliknite tlocrt za HD prikaz preko cijelog zaslona. Svaki VIP stol prima do 10 gostiju uz 100% iznosa za boce; cijena ovisi o datumu i gostujućem DJ-u.",
+    "mapZoomHint": "Dodirnite kartu za HD prikaz preko cijelog zaslona",
+    "max10Label": "Maks. 10 gostiju · 100% za boce",
+    "zones": {
+      "campiglio_arena": "Središnji VIP otok oko DJ pulta u srcu Après-Ski Arene (A8-A11 prema podiju, A12-A14 i A5-A7 uz DJ pult, A1-A4 južni red).",
+      "campiglio_balcony": "Povišeni panoramski balkon u obliku slova L uz lijevi i donji rub (P1-P2 uz šank, P3-P6 povišena terasa s pogledom na Arenu i DJ-a).",
+      "cortina_premium": "Prvi red VIP-a u obliku slova U izravno ispred DJ pulta i bara Drinks (A4-A2 lijevo unutarnji, A1 i A8 središnji par, A5-A7 desno unutarnji).",
+      "cortina_prive": "Dva bočna VIP krila: P1-P4 lijevo iznad ulaznih stepenica i P5-P8 desno uz Après-Ski terasu.",
+      "courmayeur_happiness": "Najekskluzivnija pozicija: 2 Super-VIP separea (1H i 3H) izravno na pozornici uz DJ pult.",
+      "courmayeur_love": "Povišeni VIP podij odmah uz DJ pozornicu (gornji red 6L, 4L, 2L i donji red 5L, 3L, 1L).",
+      "courmayeur_smile": "Dva separea uz gornji bar Drinks (2S i 1S) s pogledom na središnji Après-Ski prostor.",
+      "courmayeur_beat": "Panoramski prvi red od 11 stolova uz prednju ogradu terase, od 11B kod ulaza do 1B pokraj Love Zone.",
+      "courmayeur_yellow": "Četiri okrugla stola (1Y-4Y) na zapadnom ulazu na terasu iznad glavnog stubišta.",
+      "cervinia_prive": "Povišena VIP terasa sa 6 separea u nizu (P1-P6 odozgo prema dolje), smještena između Igloo zone lijevo i središnje Après-Ski terase desno."
+    }
+  },
+  "cs": {
+    "mapEyebrow": "Oficiální plánek VIP stolů · zvýrazněné pozice",
+    "mapHeading": "Mapa VIP stolů {venue}: zóny a kódy stolů",
+    "mapSubtitle": "Klepnutím na plánek otevřete celoobrazovkové HD přiblížení. Každý VIP stůl je až pro 10 hostů se 100% kreditem na lahve; cena se mění podle data a hostujícího DJe.",
+    "mapZoomHint": "Klepněte na mapu pro HD zvětšení na celou obrazovku",
+    "max10Label": "Max. 10 hostů · 100 % na lahve",
+    "zones": {
+      "campiglio_arena": "Centrální VIP ostrov kolem DJ pultu v srdci Après-Ski Areny (A8-A11 čelem k parketu, A12-A14 a A5-A7 přímo u DJ pultu, A1-A4 jižní řada).",
+      "campiglio_balcony": "Vyvýšený panoramatický balkon ve tvaru L podél levého a spodního okraje (P1-P2 u baru, P3-P6 terasa s výhledem na celou Arenu a DJe).",
+      "cortina_premium": "První řada VIP ve tvaru U přímo před DJ pultem a barem Drinks (A4-A2 vlevo uvnitř, A1 a A8 čelní dvojice uprostřed, A5-A7 vpravo uvnitř).",
+      "cortina_prive": "Dvě boční VIP křídla: P1-P4 vlevo nad vstupním schodištěm a P5-P8 vpravo u Après-Ski terasy.",
+      "courmayeur_happiness": "Nejexkluzivnější místo v klubu: 2 Super-VIP boxy (1H a 3H) přímo na pódiu DJ pultu zcela vpravo.",
+      "courmayeur_love": "Vyvýšená VIP zóna hned vedle pódia DJe (horní řada 6L, 4L, 2L a dolní řada 5L, 3L, 1L).",
+      "courmayeur_smile": "Dva privátní boxy u horní stěny vedle baru Drinks (2S a 1S) s výhledem na Après-Ski.",
+      "courmayeur_beat": "Panoramatická řada 11 stolů podél předního zábradlí terasy, od 11B u vstupu až po 1B vedle Love Zone.",
+      "courmayeur_yellow": "Čtyři kulaté stoly (1Y-4Y) u západního vstupu na terasu nad hlavním schodištěm.",
+      "cervinia_prive": "Vyvýšená VIP terasa se 6 privátními boxy v řadě (P1-P6 shora dolů) mezi zónou Igloo vlevo a centrální Après-Ski terasou vpravo."
+    }
+  },
+  "da": {
+    "mapEyebrow": "Officielt VIP-bordkort · fremhævede placeringer",
+    "mapHeading": "VIP-bordkort for {venue}: zoner og bordnumre",
+    "mapSubtitle": "Tryk eller klik på kortet for fuldskærms-HD. Hvert VIP-bord rummer op til 10 gæster med 100 % flaskekredit; prisen varierer efter dato og gæste-DJ.",
+    "mapZoomHint": "Tryk på kortet for fuldskærms-HD-zoom",
+    "max10Label": "Op til 10 gæster · 100 % flaskekredit",
+    "zones": {
+      "campiglio_arena": "Central VIP-ø omkring DJ-pulten midt i Après-Ski Arena (A8-A11 mod dansegulvet, A12-A14 og A5-A7 lige ved DJ-pulten, A1-A4 sydrække).",
+      "campiglio_balcony": "Hævet L-formet panoramabalkon langs venstre og nederste kant (P1-P2 ved baren, P3-P6 hævet terrasse med udsigt over Arena og DJ).",
+      "cortina_premium": "U-formet VIP-zone på første række direkte foran DJ-pulten og Drinks-baren (A4-A2 indvendigt til venstre, A1 og A8 centralt foran, A5-A7 indvendigt til højre).",
+      "cortina_prive": "To separate VIP-sidefløje: P1-P4 til venstre over indgangstrappen og P5-P8 til højre mod Après-Ski-terrassen.",
+      "courmayeur_happiness": "Klubbens mest eksklusive placering: 2 Super-VIP-båse (1H og 3H) direkte på DJ-scenen længst til højre.",
+      "courmayeur_love": "Hævet VIP-terrasse lige ved siden af DJ-scenen (øverste række 6L, 4L, 2L og nederste række 5L, 3L, 1L).",
+      "courmayeur_smile": "To private båse ved bagvæggen nær Drinks-baren (2S og 1S) med udsigt over Après-Ski-området.",
+      "courmayeur_beat": "Panoramarække med 11 borde langs terrassens forkant, fra 11B ved indgangen til 1B ved Love Zone.",
+      "courmayeur_yellow": "Fire runde borde (1Y-4Y) ved terrassens vestlige indgang over hovedtrappen.",
+      "cervinia_prive": "Hævet VIP-terrasse med 6 private båse på række (P1-P6 oppefra og ned) mellem Igloo-området til venstre og Après-Ski-terrassen til højre."
+    }
+  },
+  "et": {
+    "mapEyebrow": "Ametlik VIP-laudade plaan · esiletõstetud asukohad",
+    "mapHeading": "{venue} VIP-laudade kaart: tsoonid ja lauakoodid",
+    "mapSubtitle": "Puuduta või klõpsa plaani täisekraanil HD-suurenduseks. Iga VIP-laud mahutab kuni 10 külalist ning 100% summast kehtib pudelikrediidina; hind sõltub kuupäevast ja külalis-DJst.",
+    "mapZoomHint": "Puuduta kaarti täisekraanil HD-vaate avamiseks",
+    "max10Label": "Kuni 10 külalist · 100% pudelikrediit",
+    "zones": {
+      "campiglio_arena": "Keskne VIP-saar DJ-puldi ümber Après-Ski Arena südames (A8-A11 tantsupõranda poole, A12-A14 ja A5-A7 DJ-puldi kõrval, A1-A4 lõunarida).",
+      "campiglio_balcony": "Kõrgendatud L-kujuline panoraamrõdu vasakul ja allservas (P1-P2 baari tiib, P3-P6 tõstetud terrass vaatega kogu Arenale ja DJ-le).",
+      "cortina_premium": "Esirea U-kujuline VIP-ala otse DJ-puldi ja Drinks-baari ees (A4-A2 vasakul sees, A1 ja A8 keskel ees, A5-A7 paremal sees).",
+      "cortina_prive": "Kaks külgmist VIP-tiiba: P1-P4 vasakul sissepääsutrepi kohal ja P5-P8 paremal Après-Ski terrassi ääres.",
+      "courmayeur_happiness": "Klubi kõige eksklusiivsem koht: 2 Super-VIP boksi (1H ja 3H) otse DJ-laval terrassi paremas servas.",
+      "courmayeur_love": "Kõrgendatud VIP-platvorm kohe DJ-lava kõrval (ülemine rida 6L, 4L, 2L ja alumine rida 5L, 3L, 1L).",
+      "courmayeur_smile": "Kaks privaatset boksi ülemise seina ääres Drinks-baari kõrval (2S ja 1S) vaatega Après-Ski alale.",
+      "courmayeur_beat": "11 lauaga panoraamrida piki terrassi esiserva, alates 11B-st sissepääsu juures kuni 1B-ni Love Zone'i kõrval.",
+      "courmayeur_yellow": "Neli ümarlauda (1Y-4Y) terrassi läänesissepääsu juures peatrepi kohal.",
+      "cervinia_prive": "Kõrgendatud VIP-terrass 6 järjestikuse privaatboksiga (P1-P6 ülalt alla), vasakul asuva Igloo ala ja paremal paikneva Après-Ski terrassi vahel."
+    }
+  },
+  "fi": {
+    "mapEyebrow": "Virallinen VIP-pöytäkartta · korostetut pöytäpaikat",
+    "mapHeading": "{venue} VIP-pöytäkartta: alueet ja pöytäkoodit",
+    "mapSubtitle": "Napauta tai klikkaa karttaa avataksesi koko näytön HD-näkymän. Jokaiseen VIP-pöytään mahtuu enintään 10 vierasta ja koko summa käytetään pulloihin; hinta vaihtelee päivän ja vierailevan DJ:n mukaan.",
+    "mapZoomHint": "Napauta karttaa koko näytön HD-suurennokseen",
+    "max10Label": "Enintään 10 vierasta · 100 % pullosaldona",
+    "zones": {
+      "campiglio_arena": "Keskeinen VIP-saareke DJ-kopin ympärillä Après-Ski Arenan sydämessä (A8-A11 tanssilattialle päin, A12-A14 ja A5-A7 DJ-kopin vieressä, A1-A4 etelärivi).",
+      "campiglio_balcony": "Korotettu L-muotoinen näköalaparvi vasemmalla ja alareunassa (P1-P2 baarin puolella, P3-P6 korotettu terassi näkymällä koko Arenalle ja DJ:lle).",
+      "cortina_premium": "Eturivin U-muotoinen VIP-alue suoraan DJ-kopin ja Drinks-baarin edessä (A4-A2 sisävasen, A1 ja A8 keskellä edessä, A5-A7 sisäoikea).",
+      "cortina_prive": "Kaksi sivuttaista VIP-siipeä: P1-P4 vasemmalla sisäänkäyntiportaiden yläpuolella ja P5-P8 oikealla Après-Ski-terassin vieressä.",
+      "courmayeur_happiness": "Klubin eksklusiivisin paikka: 2 Super-VIP-loosia (1H ja 3H) suoraan DJ-lavalla terassin oikeassa päädyssä.",
+      "courmayeur_love": "Korotettu VIP-tasanne aivan DJ-lavan vieressä (ylärivi 6L, 4L, 2L ja alarivi 5L, 3L, 1L).",
+      "courmayeur_smile": "Kaksi yksityisloosia yläseinustalla Drinks-baarin vieressä (2S ja 1S) näkymällä Après-Ski-käytävälle.",
+      "courmayeur_beat": "11 pöydän panoraamarivi Après-Ski-terassin etukaiteen varrella, sisäänkäynnin 11B:stä Love Zonen vieressä olevaan 1B:hen.",
+      "courmayeur_yellow": "Neljä pyöreää pöytää (1Y-4Y) terassin länsisisäänkäynnillä pääportaikon yläpuolella.",
+      "cervinia_prive": "Korotettu VIP-terassi, jossa on 6 yksityisloosia rivissä (P1-P6 ylhäältä alas) vasemman Igloo-alueen ja oikean Après-Ski-terassin välissä."
+    }
+  },
+  "el": {
+    "mapEyebrow": "Επίσημο σχεδιάγραμμα τραπεζιών VIP · επισημασμένες θέσεις",
+    "mapHeading": "Χάρτης τραπεζιών VIP {venue}: ζώνες και κωδικοί",
+    "mapSubtitle": "Πατήστε στον χάρτη για μεγέθυνση πλήρους οθόνης σε HD. Κάθε τραπέζι VIP φιλοξενεί έως 10 άτομα με το 100% του ποσού σε φιάλες· η τιμή διαμορφώνεται ανάλογα με την ημερομηνία και τον guest DJ.",
+    "mapZoomHint": "Πατήστε τον χάρτη για μεγέθυνση πλήρους οθόνης HD",
+    "max10Label": "Έως 10 άτομα · 100% κατανάλωση σε φιάλες",
+    "zones": {
+      "campiglio_arena": "Κεντρική νησίδα VIP γύρω από το booth του DJ στην καρδιά της Après-Ski Arena (A8-A11 μπροστά στην πίστα, A12-A14 και A5-A7 δίπλα στον DJ, A1-A4 νότια σειρά).",
+      "campiglio_balcony": "Υπερυψωμένος πανοραμικός εξώστης σε σχήμα L στην αριστερή και κάτω πλευρά (P1-P2 δίπλα στο μπαρ, P3-P6 βεράντα με θέα σε όλη την Arena και τον DJ).",
+      "cortina_premium": "Πρώτη σειρά VIP σε σχήμα U ακριβώς μπροστά από τον DJ και το μπαρ Drinks (A4-A2 αριστερά εσωτερικά, A1 και A8 κεντρικό ζεύγος, A5-A7 δεξιά εσωτερικά).",
+      "cortina_prive": "Δύο πλευρικές πτέρυγες VIP: P1-P4 αριστερά πάνω από τη σκάλα εισόδου και P5-P8 δεξιά προς τη βεράντα Après-Ski.",
+      "courmayeur_happiness": "Το πιο αποκλειστικό σημείο του κλαμπ: 2 καναπέδες Super-VIP (1H και 3H) απευθείας πάνω στη σκηνή του DJ.",
+      "courmayeur_love": "Υπερυψωμένη εξέδρα VIP ακριβώς δίπλα στη σκηνή του DJ (πάνω σειρά 6L, 4L, 2L και κάτω σειρά 5L, 3L, 1L).",
+      "courmayeur_smile": "Δύο πριβέ καναπέδες δίπλα στο επάνω μπαρ Drinks (2S και 1S) με θέα στον κεντρικό χώρο Après-Ski.",
+      "courmayeur_beat": "Πανοραμική πρώτη σειρά 11 τραπεζιών κατά μήκος της βεράντας, από το 11B στην είσοδο έως το 1B δίπλα στη Love Zone.",
+      "courmayeur_yellow": "Τέσσερα ροτόντα τραπέζια (1Y-4Y) στη δυτική είσοδο της βεράντας πάνω από την κεντρική σκάλα.",
+      "cervinia_prive": "Υπερυψωμένη εξέδρα VIP με 6 πριβέ σαλόνια στη σειρά (P1-P6 από πάνω προς τα κάτω), ανάμεσα στο Igloo αριστερά και την κεντρική βεράντα Après-Ski δεξιά."
+    }
+  },
+  "hu": {
+    "mapEyebrow": "Hivatalos VIP-asztaltérkép · kiemelt asztalpozíciók",
+    "mapHeading": "{venue} VIP-asztaltérkép: zónák és asztalkódok",
+    "mapSubtitle": "Koppintson vagy kattintson a térképre a teljes képernyős HD nagyításhoz. Minden VIP-asztal legfeljebb 10 főt fogad 100%-ban palackokra lefogyasztható kerettel; az ár dátumtól és vendég DJ-től függ.",
+    "mapZoomHint": "Koppintson a térképre a teljes képernyős HD nézethez",
+    "max10Label": "Max. 10 fő · 100% palackfogyasztás",
+    "zones": {
+      "campiglio_arena": "Központi VIP-sziget a DJ-pult körül az Après-Ski Arena szívében (A8-A11 a tánctér felé, A12-A14 és A5-A7 közvetlenül a DJ-pultnál, A1-A4 déli sor).",
+      "campiglio_balcony": "Emelt, L alakú panorámakarzat a bal és az alsó szélen (P1-P2 a bár mellett, P3-P6 emelt terasz rálátással az egész Arénára és a DJ-re).",
+      "cortina_premium": "Első soros, U alakú VIP-zóna közvetlenül a DJ-pult és a Drinks bár előtt (A4-A2 bal belső, A1 és A8 középső első pár, A5-A7 jobb belső).",
+      "cortina_prive": "Két oldalsó VIP-szárny: balra a bejárati lépcső felett P1-P4, jobbra az Après-Ski terasz mellett P5-P8.",
+      "courmayeur_happiness": "A hely legexkluzívabb pontja: 2 Super-VIP boksz (1H és 3H) közvetlenül a DJ-színpadon, a terasz jobb szélén.",
+      "courmayeur_love": "Emelt VIP-pódium közvetlenül a DJ-színpad mellett (felső sor 6L, 4L, 2L és alsó sor 5L, 3L, 1L).",
+      "courmayeur_smile": "Két privát boksz a felső falnál a Drinks bár mellett (2S és 1S), kilátással az Après-Ski központjára.",
+      "courmayeur_beat": "11 asztalból álló panorámasor a terasz első korlátja mentén, a bejárat melletti 11B-től a Love Zone melletti 1B-ig.",
+      "courmayeur_yellow": "Négy körasztal (1Y-4Y) a nyugati teraszbejáratnál, a főlépcső felett.",
+      "cervinia_prive": "Emelt VIP-terasz 6 egymás alatti privát boksszal (P1-P6 fentről lefelé), balra az Igloo zóna és jobbra a központi Après-Ski terasz között."
+    }
+  },
+  "ga": {
+    "mapEyebrow": "Plean urláir oifigiúil na mbord VIP · suíomhanna marcáilte",
+    "mapHeading": "Léarscáil bhoird VIP {venue}: criosanna agus cóid",
+    "mapSubtitle": "Tapáil nó cliceáil ar an léarscáil chun í a oscailt i lánscáileán HD. Freastalaíonn gach bord VIP ar suas le 10 n-aoi le 100% creidmheas buidéal; athraíonn an praghas de réir dáta agus aoi-DJ.",
+    "mapZoomHint": "Tapáil an léarscáil le haghaidh súmáil HD lánscáileáin",
+    "max10Label": "Suas le 10 n-aoi · 100% creidmheas buidéal",
+    "zones": {
+      "campiglio_arena": "Oileán lárnach VIP timpeall bhoth an DJ i gcroílár an Après-Ski Arena (A8-A11 os comhair an urláir, A12-A14 agus A5-A7 in aice leis an DJ, A1-A4 an tsraith theas).",
+      "campiglio_balcony": "Balcóin lánléargais ardaithe i gcruth L ar an imeall clé agus íochtarach (P1-P2 taobh an bheáir, P3-P6 ardán le radharc ar an Arena agus ar an DJ).",
+      "cortina_premium": "Crios VIP sa chéad sraith i gcruth U díreach os comhair an DJ agus bheár Drinks (A4-A2 istigh ar chlé, A1 agus A8 sa lár chun tosaigh, A5-A7 istigh ar dheis).",
+      "cortina_prive": "Dhá sciathán VIP ar na taobhanna: P1-P4 ar chlé os cionn staighre an bhealaigh isteach agus P5-P8 ar dheis cois ardán Après-Ski.",
+      "courmayeur_happiness": "An suíomh is eisiach sa chlub: 2 bhoth Super-VIP (1H agus 3H) díreach ar ardán an DJ ar an taobh deas.",
+      "courmayeur_love": "Ardán VIP ardaithe díreach taobh le stáitse an DJ (sraith uachtarach 6L, 4L, 2L agus sraith íochtarach 5L, 3L, 1L).",
+      "courmayeur_smile": "Dhá bhoth phríobháideacha in aice leis an mbeár Drinks uachtarach (2S agus 1S) ag breathnú amach ar an Après-Ski.",
+      "courmayeur_beat": "Sraith lánléargais de 11 bhord feadh imeall tosaigh an ardáin, ó 11B ag an mbealach isteach go 1B in aice le Love Zone.",
+      "courmayeur_yellow": "Ceithre bhord chruinne (1Y-4Y) ag bealach isteach thiar an ardáin os cionn an phríomhstaighre.",
+      "cervinia_prive": "Ardán VIP ardaithe le 6 bhoth phríobháideacha i líne (P1-P6 ó bharr go bun) idir limistéar an Igloo ar chlé agus ardán Après-Ski ar dheis."
+    }
+  },
+  "lv": {
+    "mapEyebrow": "Oficiālais VIP galdiņu plāns · izceltas pozīcijas",
+    "mapHeading": "{venue} VIP galdiņu karte: zonas un galdiņu kodi",
+    "mapSubtitle": "Pieskarieties vai noklikšķiniet uz plāna pilnekrāna HD skatam. Katrs VIP galdiņš paredzēts līdz 10 viesiem ar 100% pudeļu depozītu; cena mainās atkarībā no datuma un viesu DJ.",
+    "mapZoomHint": "Pieskarieties kartei pilnekrāna HD palielinājumam",
+    "max10Label": "Līdz 10 viesiem · 100% pudeļu depozīts",
+    "zones": {
+      "campiglio_arena": "Centrālā VIP sala ap DJ pulti Après-Ski Arena sirdī (A8-A11 pret deju grīdu, A12-A14 un A5-A7 blakus DJ pultij, A1-A4 dienvidu rinda).",
+      "campiglio_balcony": "Paaugstināts L veida panorāmas balkons kreisajā un apakšējā malā (P1-P2 pie bāra, P3-P6 paaugstināta terase ar skatu uz Arēnu un DJ).",
+      "cortina_premium": "Pirmās rindas U veida VIP zona tieši pretī DJ pultij un Drinks bāram (A4-A2 kreisā iekšpuse, A1 un A8 centrālais pāris, A5-A7 labā iekšpuse).",
+      "cortina_prive": "Divi sānu VIP spārni: P1-P4 pa kreisi virs ieejas kāpnēm un P5-P8 pa labi pie Après-Ski terases.",
+      "courmayeur_happiness": "Ekskluzīvākā vieta klubā: 2 Super-VIP ložas (1H un 3H) tieši uz DJ skatuves terases labajā galā.",
+      "courmayeur_love": "Paaugstināta VIP platforma tieši blakus DJ skatuvei (augšējā rinda 6L, 4L, 2L un apakšējā rinda 5L, 3L, 1L).",
+      "courmayeur_smile": "Divas privātas ložas pie augšējās sienas blakus Drinks bāram (2S un 1S) ar skatu uz Après-Ski centru.",
+      "courmayeur_beat": "Panorāmas rinda ar 11 galdiņiem gar terases priekšējo malu no 11B pie ieejas līdz 1B blakus Love Zone.",
+      "courmayeur_yellow": "Četri apaļie galdiņi (1Y-4Y) terases rietumu ieejā virs galvenajām kāpnēm.",
+      "cervinia_prive": "Paaugstināta VIP terase ar 6 privātām ložām rindā (P1-P6 no augšas uz leju) starp Igloo zonu pa kreisi un Après-Ski terasi pa labi."
+    }
+  },
+  "lt": {
+    "mapEyebrow": "Oficialus VIP staliukų planas · pažymėtos vietos",
+    "mapHeading": "{venue} VIP staliukų žemėlapis: zonos ir kodai",
+    "mapSubtitle": "Spustelėkite planą, kad atidarytumėte viso ekrano HD vaizdą. Kiekvienas VIP staliukas skirtas iki 10 svečių su 100 % gėrimų buteliais kreditu; kaina priklauso nuo datos ir kviestinio DJ.",
+    "mapZoomHint": "Spustelėkite žemėlapį viso ekrano HD priartinimui",
+    "max10Label": "Iki 10 svečių · 100 % butelių kreditas",
+    "zones": {
+      "campiglio_arena": "Centrinė VIP sala aplink DJ pultą pačioje Après-Ski Arena širdyje (A8-A11 priešais aikštelę, A12-A14 ir A5-A7 prie DJ pulto, A1-A4 pietinė eilė).",
+      "campiglio_balcony": "Pakeltas L formos panoraminis balkonas kairiajame ir apatiniame krašte (P1-P2 prie baro, P3-P6 pakelta terasa su vaizdu į visą Areną ir DJ).",
+      "cortina_premium": "Pirmos eilės U formos VIP zona tiesiai priešais DJ pultą ir Drinks barą (A4-A2 kairė vidinė pusė, A1 ir A8 centrinė pora, A5-A7 dešinė vidinė pusė).",
+      "cortina_prive": "Du šoniniai VIP sparnai: P1-P4 kairėje virš įėjimo laiptų ir P5-P8 dešinėje prie Après-Ski terasos.",
+      "courmayeur_happiness": "Išskirtiniausia vieta klube: 2 Super-VIP ložės (1H ir 3H) tiesiai ant DJ scenos dešiniajame terasos gale.",
+      "courmayeur_love": "Pakelta VIP pakyla šalia DJ scenos (viršutinė eilė 6L, 4L, 2L ir apatinė eilė 5L, 3L, 1L).",
+      "courmayeur_smile": "Dvi privačios ložės prie viršutinės sienos šalia Drinks baro (2S ir 1S) su vaizdu į Après-Ski erdvę.",
+      "courmayeur_beat": "Panoraminė 11 staliukų eilė palei priekinį terasos kraštą nuo 11B prie įėjimo iki 1B šalia Love Zone.",
+      "courmayeur_yellow": "Keturi apvalūs staliukai (1Y-4Y) vakariniame terasos įėjime virš pagrindinių laiptų.",
+      "cervinia_prive": "Pakelta VIP terasa su 6 privačiomis ložėmis eilėje (P1-P6 iš viršaus į apačią) tarp Igloo zonos kairėje ir Après-Ski terasos dešinėje."
+    }
+  },
+  "mt": {
+    "mapEyebrow": "Pjanta uffiċjali tal-imwejjed VIP · pożizzjonijiet immarkati",
+    "mapHeading": "Mappa tal-imwejjed VIP ta' {venue}: żoni u kodiċijiet",
+    "mapSubtitle": "Agħfas fuq il-mappa biex tkabbarha full-screen f'HD. Kull mejda VIP tilqa' sa 10 mistednin b'100% tal-ammont fi fliexken; ir-rata tvarja skont id-data u d-DJ mistieden.",
+    "mapZoomHint": "Agħfas il-mappa għal zoom HD full-screen",
+    "max10Label": "Sa 10 mistednin · 100% kreditu fi fliexken",
+    "zones": {
+      "campiglio_arena": "Gżira VIP ċentrali madwar il-kabina tad-DJ fil-qalba tal-Après-Ski Arena (A8-A11 faċċata taż-żfin, A12-A14 u A5-A7 maġenb id-DJ, A1-A4 ringiela t'isfel).",
+      "campiglio_balcony": "Gallarija panoramika mgħollija f'forma ta' L fuq ix-xellug u t-tarf t'isfel (P1-P2 ħdejn il-bar, P3-P6 terrazzin b'veduta tal-Arena u d-DJ).",
+      "cortina_premium": "Żona VIP fl-ewwel ringiela f'forma ta' U eżatt quddiem id-DJ u l-bar Drinks (A4-A2 ġewwa xellug, A1 u A8 fiċ-ċentru quddiem, A5-A7 ġewwa lemin).",
+      "cortina_prive": "Żewġ ġwienaħ VIP fil-ġnub: P1-P4 fuq ix-xellug fuq it-taraġ tad-dħul u P5-P8 fuq il-lemin maġenb it-terrazzin Après-Ski.",
+      "courmayeur_happiness": "L-aktar post esklussiv: 2 lounges Super-VIP (1H u 3H) direttament fuq il-palk tad-DJ fit-tarf tal-lemin.",
+      "courmayeur_love": "Pjattaforma VIP mgħollija eżatt maġenb il-palk tad-DJ (ringiela ta' fuq 6L, 4L, 2L u ringiela t'isfel 5L, 3L, 1L).",
+      "courmayeur_smile": "Żewġ lounges privati ħdejn il-bar Drinks ta' fuq (2S u 1S) li jħarsu fuq l-Après-Ski.",
+      "courmayeur_beat": "Ringiela panoramika ta' 11-il mejda matul il-faċċata tat-terrazzin, minn 11B fid-dħul sa 1B ħdejn Love Zone.",
+      "courmayeur_yellow": "Erba' mwejjed tondi (1Y-4Y) fid-daħla tal-punent tat-terrazzin fuq it-taraġ prinċipali.",
+      "cervinia_prive": "Terrazzin VIP mgħolli b'6 lounges privati f'ringiela (P1-P6 minn fuq s'isfel) bejn iż-żona Igloo fuq ix-xellug u t-terrazzin Après-Ski fuq il-lemin."
+    }
+  },
+  "pl": {
+    "mapEyebrow": "Oficjalny plan stolików VIP · zaznaczone pozycje",
+    "mapHeading": "Mapa stolików VIP {venue}: strefy i numery",
+    "mapSubtitle": "Dotknij lub kliknij mapę, aby powiększyć ją na pełny ekran w jakości HD. Każdy stolik VIP mieści do 10 osób ze 100% kwoty do wykorzystania na butelki; cena zależy od daty i gościnnego DJ-a.",
+    "mapZoomHint": "Kliknij mapę, aby otworzyć pełny ekran HD",
+    "max10Label": "Maks. 10 gości · 100% do wykorzystania na butelki",
+    "zones": {
+      "campiglio_arena": "Centralna wyspa VIP wokół konsoli DJ-a w sercu Après-Ski Arena (A8-A11 od strony parkietu, A12-A14 oraz A5-A7 tuż przy DJ-u, A1-A4 rząd południowy).",
+      "campiglio_balcony": "Podwyższony, panoramiczny balkon w kształcie litery L wzdłuż lewej i dolnej krawędzi (P1-P2 przy barze, P3-P6 taras z widokiem na całą Arenę i DJ-a).",
+      "cortina_premium": "Pierwszy rząd VIP w kształcie litery U bezpośrednio przed konsolą DJ-a i barem Drinks (A4-A2 lewa strona wewnętrzna, A1 i A8 centralna para z przodu, A5-A7 prawa strona wewnętrzna).",
+      "cortina_prive": "Dwa boczne skrzydła VIP: P1-P4 po lewej nad schodami wejściowymi oraz P5-P8 po prawej przy tarasie Après-Ski.",
+      "courmayeur_happiness": "Najbardziej ekskluzywne miejsce w lokalu: 2 loże Super-VIP (1H i 3H) bezpośrednio na scenie DJ-a po prawej stronie tarasu.",
+      "courmayeur_love": "Podwyższony podest VIP tuż obok sceny DJ-a (górny rząd 6L, 4L, 2L oraz dolny rząd 5L, 3L, 1L).",
+      "courmayeur_smile": "Dwie kameralne loże przy górnej ścianie obok baru Drinks (2S i 1S) z widokiem na centrum Après-Ski.",
+      "courmayeur_beat": "Panoramiczny pierwszy rząd 11 stolików wzdłuż balustrady tarasu, od 11B przy wejściu do 1B obok strefy Love.",
+      "courmayeur_yellow": "Cztery okrągłe stoliki (1Y-4Y) przy zachodnim wejściu na taras nad głównymi schodami.",
+      "cervinia_prive": "Podwyższony taras VIP z 6 lożami w jednej linii (P1-P6 od góry do dołu), położony między strefą Igloo po lewej a głównym tarasem Après-Ski po prawej."
+    }
+  },
+  "ro": {
+    "mapEyebrow": "Planul oficial al meselor VIP · poziții evidențiate",
+    "mapHeading": "Harta meselor VIP {venue}: zone și coduri de masă",
+    "mapSubtitle": "Atinge sau dă clic pe plan pentru mărire HD pe tot ecranul. Fiecare masă VIP găzduiește până la 10 invitați cu 100% credit în sticle; tariful variază în funcție de dată și de DJ-ul invitat.",
+    "mapZoomHint": "Atinge harta pentru zoom HD pe tot ecranul",
+    "max10Label": "Max. 10 invitați · 100% consumație în sticle",
+    "zones": {
+      "campiglio_arena": "Insulă VIP centrală în jurul pupitrului DJ în inima Après-Ski Arena (A8-A11 spre ring, A12-A14 și A5-A7 lângă pupitrul DJ, A1-A4 rândul sudic).",
+      "campiglio_balcony": "Balcon panoramic înălțat în formă de L pe latura stângă și inferioară (P1-P2 lângă bar, P3-P6 terasă înălțată cu vedere spre toată Arena și DJ).",
+      "cortina_premium": "Zonă VIP în primul rând, în formă de U, chiar în fața pupitrului DJ și a barului Drinks (A4-A2 interior stânga, A1 și A8 perechea centrală frontală, A5-A7 interior dreapta).",
+      "cortina_prive": "Două aripi VIP laterale: P1-P4 în stânga deasupra scărilor de intrare și P5-P8 în dreapta lângă terasa Après-Ski.",
+      "courmayeur_happiness": "Cea mai exclusivistă poziție din club: 2 separeuri Super-VIP (1H și 3H) chiar pe scena pupitrului DJ, în capătul drept al terasei.",
+      "courmayeur_love": "Platformă VIP înălțată imediat lângă scena DJ (rândul de sus 6L, 4L, 2L și rândul de jos 5L, 3L, 1L).",
+      "courmayeur_smile": "Două separeuri private lângă barul superior Drinks (2S și 1S), cu vedere spre zona centrală Après-Ski.",
+      "courmayeur_beat": "Rând panoramic de 11 mese de-a lungul balustradei frontale a terasei, de la 11B lângă intrare până la 1B lângă Love Zone.",
+      "courmayeur_yellow": "Patru mese rotunde (1Y-4Y) la intrarea vestică pe terasă, deasupra scării principale.",
+      "cervinia_prive": "Platformă VIP înălțată cu 6 separeuri aliniate (P1-P6 de sus în jos), situată între zona Igloo în stânga și terasa centrală Après-Ski în dreapta."
+    }
+  },
+  "sk": {
+    "mapEyebrow": "Oficiálny plánik VIP stolov · zvýraznené pozície",
+    "mapHeading": "Mapa VIP stolov {venue}: zóny a kódy stolov",
+    "mapSubtitle": "Ťuknutím na plánik otvoríte HD priblíženie na celú obrazovku. Každý VIP stôl je až pre 10 hostí so 100 % kreditom na fľaše; cena sa mení podľa dátumu a hosťujúceho DJ-a.",
+    "mapZoomHint": "Ťuknite na mapu pre HD zobrazenie na celú obrazovku",
+    "max10Label": "Max. 10 hostí · 100 % kredit na fľaše",
+    "zones": {
+      "campiglio_arena": "Centrálny VIP ostrov okolo DJ pultu v srdci Après-Ski Areny (A8-A11 čelom k parketu, A12-A14 a A5-A7 priamo pri DJ pulte, A1-A4 južný rad).",
+      "campiglio_balcony": "Vyvýšený panoramatický balkón v tvare L pozdĺž ľavého a spodného okraja (P1-P2 pri bare, P3-P6 terasa s výhľadom na celú Arénu a DJ-a).",
+      "cortina_premium": "Prvý rad VIP v tvare U priamo pred DJ pultom a barom Drinks (A4-A2 vľavo vnútri, A1 a A8 čelná dvojica v strede, A5-A7 vpravo vnútri).",
+      "cortina_prive": "Dve bočné VIP krídla: P1-P4 vľavo nad vstupným schodiskom a P5-P8 vpravo pri Après-Ski terase.",
+      "courmayeur_happiness": "Najexkluzívnejšie miesto v klube: 2 Super-VIP boxy (1H a 3H) priamo na pódiu DJ pultu úplne vpravo.",
+      "courmayeur_love": "Vyvýšená VIP zóna hneď vedľa pódia DJ-a (horný rad 6L, 4L, 2L a dolný rad 5L, 3L, 1L).",
+      "courmayeur_smile": "Dva privátne boxy pri hornej stene vedľa baru Drinks (2S a 1S) s výhľadom na Après-Ski.",
+      "courmayeur_beat": "Panoramatický rad 11 stolov pozdĺž predného zábradlia terasy, od 11B pri vstupe až po 1B vedľa Love Zone.",
+      "courmayeur_yellow": "Štyri okrúhle stoly (1Y-4Y) pri západnom vstupe na terasu nad hlavným schodiskom.",
+      "cervinia_prive": "Vyvýšená VIP terasa so 6 privátnymi boxmi v rade (P1-P6 zhora nadol) medzi zónou Igloo vľavo a centrálnou Après-Ski terasou vpravo."
+    }
+  },
+  "sl": {
+    "mapEyebrow": "Uradni tloris VIP miz · označene pozicije",
+    "mapHeading": "Zemljevid VIP miz {venue}: cone in oznake miz",
+    "mapSubtitle": "Dotaknite se tlorisa za celozaslonski HD prikaz. Vsaka VIP miza sprejme do 10 gostov s 100 % dobroimetjem za steklenice; cena je odvisna od datuma in gostujočega DJ-ja.",
+    "mapZoomHint": "Kliknite zemljevid za celozaslonsko HD povečavo",
+    "max10Label": "Do 10 gostov · 100 % v steklenicah",
+    "zones": {
+      "campiglio_arena": "Osrednji VIP otok okoli DJ pulta v središču Après-Ski Arene (A8-A11 proti plesišču, A12-A14 in A5-A7 tik ob DJ pultu, A1-A4 južna vrsta).",
+      "campiglio_balcony": "Dvignjen panoramski balkon v obliki črke L ob levem in spodnjem robu (P1-P2 ob baru, P3-P6 dvignjena terasa s pogledom na Areno in DJ-ja).",
+      "cortina_premium": "Prva vrsta VIP v obliki črke U neposredno pred DJ pultom in barom Drinks (A4-A2 levo znotraj, A1 in A8 osrednji par spredaj, A5-A7 desno znotraj).",
+      "cortina_prive": "Dve stranski VIP krili: P1-P4 levo nad vhodnim stopniščem in P5-P8 desno ob terasi Après-Ski.",
+      "courmayeur_happiness": "Najbolj ekskluzivna točka kluba: 2 Super-VIP separeja (1H in 3H) neposredno na odru DJ-ja skrajno desno.",
+      "courmayeur_love": "Dvignjen VIP podest tik ob DJ odru (zgornja vrsta 6L, 4L, 2L in spodnja vrsta 5L, 3L, 1L).",
+      "courmayeur_smile": "Dva zasebna separeja ob zgornjem baru Drinks (2S in 1S) s pogledom na osrednji Après-Ski prostor.",
+      "courmayeur_beat": "Panoramska prva vrsta 11 miz ob sprednji ograji terase, od 11B pri vhodu do 1B ob coni Love.",
+      "courmayeur_yellow": "Štiri okrogle mize (1Y-4Y) pri zahodnem vhodu na teraso nad glavnim stopniščem.",
+      "cervinia_prive": "Dvignjena VIP terasa s 6 zasebnimi separeji v vrsti (P1-P6 od zgoraj navzdol) med območjem Igloo levo in osrednjo teraso Après-Ski desno."
+    }
+  },
+  "sv": {
+    "mapEyebrow": "Officiell VIP-bordskarta · markerade bordsplaceringar",
+    "mapHeading": "VIP-bordskarta för {venue}: zoner och bordsnummer",
+    "mapSubtitle": "Tryck eller klicka på kartan för helskärm i HD. Varje VIP-bord rymmer upp till 10 gäster med 100 % flaskkredit; priset varierar beroende på datum och gäst-DJ.",
+    "mapZoomHint": "Tryck på kartan för HD-zoom i helskärm",
+    "max10Label": "Upp till 10 gäster · 100 % flaskkredit",
+    "zones": {
+      "campiglio_arena": "Central VIP-ö runt DJ-båset mitt i Après-Ski Arena (A8-A11 mot dansgolvet, A12-A14 och A5-A7 precis vid DJ-båset, A1-A4 södra raden).",
+      "campiglio_balcony": "Upphöjd L-formad panoramabalkong längs vänstra och nedre kanten (P1-P2 vid baren, P3-P6 upphöjd terrass med utsikt över Arena och DJ).",
+      "cortina_premium": "U-formad VIP-zon på första parkett direkt framför DJ-båset och Drinks-baren (A4-A2 inre vänster, A1 och A8 centralt längst fram, A5-A7 inre höger).",
+      "cortina_prive": "Två separata VIP-sidoflyglar: P1-P4 till vänster ovanför entrétrappan och P5-P8 till höger vid Après-Ski-terrassen.",
+      "courmayeur_happiness": "Klubbens mest exklusiva plats: 2 Super-VIP-soffor (1H och 3H) direkt på DJ-scenen längst till höger.",
+      "courmayeur_love": "Upphöjd VIP-terrass precis intill DJ-scenen (övre raden 6L, 4L, 2L och nedre raden 5L, 3L, 1L).",
+      "courmayeur_smile": "Två privata soffgrupper vid övre väggen bredvid Drinks-baren (2S och 1S) med vy över Après-Ski.",
+      "courmayeur_beat": "Panoramarad med 11 bord längs terrassens framkant, från 11B vid entrén till 1B intill Love Zone.",
+      "courmayeur_yellow": "Fyra runda bord (1Y-4Y) vid terrassens västra entré ovanför huvudtrappan.",
+      "cervinia_prive": "Upphöjd VIP-terrass med 6 privata soffgrupper i rad (P1-P6 uppifrån och ned) mellan Igloo-området till vänster och Après-Ski-terrassen till höger."
+    }
+  },
+  "no": {
+    "mapEyebrow": "Offisielt VIP-bordkart · markerte bordplasseringer",
+    "mapHeading": "VIP-bordkart for {venue}: soner og bordkoder",
+    "mapSubtitle": "Trykk eller klikk på kartet for fullskjerms-HD. Hvert VIP-bord har plass til opptil 10 gjester med 100 % flaskekreditt; prisen varierer etter dato og gjeste-DJ.",
+    "mapZoomHint": "Trykk på kartet for fullskjerms HD-zoom",
+    "max10Label": "Opptil 10 gjester · 100 % flaskekreditt",
+    "zones": {
+      "campiglio_arena": "Sentral VIP-øy rundt DJ-boksen midt i Après-Ski Arena (A8-A11 mot dansegulvet, A12-A14 og A5-A7 rett ved DJ-boksen, A1-A4 sørlige rad).",
+      "campiglio_balcony": "Opphøyd L-formet panoramabalkong langs venstre og nedre kant (P1-P2 ved baren, P3-P6 hevet terrasse med utsikt over hele Arena og DJ).",
+      "cortina_premium": "U-formet VIP-sone på første rad rett foran DJ-boksen og Drinks-baren (A4-A2 indre venstre, A1 og A8 sentralt i front, A5-A7 indre høyre).",
+      "cortina_prive": "To separate VIP-sidefløyer: P1-P4 til venstre over inngangstrappen og P5-P8 til høyre mot Après-Ski-terrassen.",
+      "courmayeur_happiness": "Klubbens mest eksklusive plassering: 2 Super-VIP-lounger (1H og 3H) direkte på DJ-scenen lengst til høyre.",
+      "courmayeur_love": "Opphøyd VIP-platå rett ved siden av DJ-scenen (øvre rad 6L, 4L, 2L og nedre rad 5L, 3L, 1L).",
+      "courmayeur_smile": "To private lounger ved bakveggen nær Drinks-baren (2S og 1S) med utsikt over Après-Ski-området.",
+      "courmayeur_beat": "Panoramarekke med 11 bord langs terrassens forkant, fra 11B ved inngangen til 1B ved Love Zone.",
+      "courmayeur_yellow": "Fire runde bord (1Y-4Y) ved den vestlige terrasseinngangen over hovedtrappen.",
+      "cervinia_prive": "Opphøyd VIP-terrasse med 6 private lounger på rekke (P1-P6 ovenfra og ned) mellom Igloo-området til venstre og Après-Ski-terrassen til høyre."
+    }
+  },
+  "is": {
+    "mapEyebrow": "Opinbert VIP-borðakort · merktar staðsetningar",
+    "mapHeading": "VIP-borðakort {venue}: svæði og borðanúmer",
+    "mapSubtitle": "Smelltu á kortið til að opna HD-skjá í fullri stærð. Hvert VIP-borð rúmar allt að 10 gesti með 100% inneign í flöskum; verð fer eftir dagsetningu og gesta-DJ.",
+    "mapZoomHint": "Smelltu á kortið fyrir HD-stækkun á allan skjáinn",
+    "max10Label": "Allt að 10 gestir · 100% flöskuinneign",
+    "zones": {
+      "campiglio_arena": "Miðlæg VIP-eyja í kringum DJ-búrið í miðri Après-Ski Arena (A8-A11 að dansgólfi, A12-A14 og A5-A7 við DJ-búrið, A1-A4 suðurröð).",
+      "campiglio_balcony": "Upphækkaðar L-laga útsýnissvalir meðfram vinstri og neðri brún (P1-P2 við barinn, P3-P6 pallur með útsýni yfir Arena og DJ).",
+      "cortina_premium": "U-laga VIP-svæði í fremstu röð beint fyrir framan DJ og Drinks-barinn (A4-A2 vinstra megin, A1 og A8 fremst í miðju, A5-A7 hægra megin).",
+      "cortina_prive": "Tveir VIP-hliðarvængir: P1-P4 vinstra megin ofan við inngangsstigann og P5-P8 hægra megin við Après-Ski veröndina.",
+      "courmayeur_happiness": "Glæsilegasta staðsetning staðarins: 2 Super-VIP básar (1H og 3H) beint á DJ-sviðinu lengst til hægri.",
+      "courmayeur_love": "Upphækkaður VIP-pallur rétt við hlið DJ-sviðsins (efri röð 6L, 4L, 2L og neðri röð 5L, 3L, 1L).",
+      "courmayeur_smile": "Tveir einkabásar við efri vegginn hjá Drinks-barnum (2S og 1S) með útsýni yfir Après-Ski.",
+      "courmayeur_beat": "Útsýnisröð með 11 borðum meðfram frambrún verandarinnar, frá 11B við inngang að 1B hjá Love Zone.",
+      "courmayeur_yellow": "Fjögur hringborð (1Y-4Y) við vesturinngang verandarinnar ofan við aðalstigann.",
+      "cervinia_prive": "Upphækkaður VIP-pallur með 6 einkabásum í röð (P1-P6 ofan frá og niður) á milli Igloo-svæðisins vinstra megin og Après-Ski verandarinnar hægra megin."
+    }
+  },
+  "uk": {
+    "mapEyebrow": "Офіційна схема VIP-столів · виділені позиції",
+    "mapHeading": "Карта VIP-столів {venue}: зони та номери столів",
+    "mapSubtitle": "Натисніть на схему, щоб відкрити її на весь екран у HD. Кожен VIP-стіл розрахований максимум на 10 гостей зі 100% депозитом на пляшки; тариф залежить від дати та запрошеного DJ.",
+    "mapZoomHint": "Натисніть на карту для повноекранного HD-масштабу",
+    "max10Label": "До 10 гостей · 100% депозит на пляшки",
+    "zones": {
+      "campiglio_arena": "Центральний VIP-острів навколо пульта DJ у серці Après-Ski Arena (A8-A11 біля танцполу, A12-A14 та A5-A7 поруч із пультом DJ, A1-A4 південний ряд).",
+      "campiglio_balcony": "Піднятий панорамний Г-подібний балкон ліворуч і знизу (P1-P2 біля бару, P3-P6 верхня тераса з видом на всю Арену та DJ).",
+      "cortina_premium": "Перший ряд VIP у формі підкови прямо перед пультом DJ і баром Drinks (A4-A2 ліворуч усередині, A1 і A8 центральна пара, A5-A7 праворуч усередині).",
+      "cortina_prive": "Два бічні VIP-крила: P1-P4 ліворуч над вхідними сходами та P5-P8 праворуч біля тераси Après-Ski.",
+      "courmayeur_happiness": "Найексклюзивніша локація клубу: 2 ложі Super-VIP (1H і 3H) безпосередньо на сцені пульта DJ праворуч.",
+      "courmayeur_love": "Піднятий VIP-подіум одразу поруч зі сценою DJ (верхній ряд 6L, 4L, 2L і нижній ряд 5L, 3L, 1L).",
+      "courmayeur_smile": "Дві приватні ложі біля верхньої стіни поруч із баром Drinks (2S і 1S) з видом на центр Après-Ski.",
+      "courmayeur_beat": "Панорамний перший ряд із 11 столів уздовж краю тераси Après-Ski: від 11B біля входу до 1B поруч із Love Zone.",
+      "courmayeur_yellow": "Чотири круглі столи (1Y-4Y) біля західного входу на терасу над головними сходами.",
+      "cervinia_prive": "Піднята VIP-тераса з 6 приватними ложами в ряд (P1-P6 згори донизу) між зоною Igloo ліворуч і центральною терасою Après-Ski праворуч."
+    }
+  },
+  "sq": {
+    "mapEyebrow": "Planimetria zyrtare e tavolinave VIP · pozicionet e theksuara",
+    "mapHeading": "Harta e tavolinave VIP {venue}: zonat dhe kodet",
+    "mapSubtitle": "Prekni ose klikoni hartën për ta zmadhuar në ekran të plotë HD. Çdo tavolinë VIP pret deri në 10 të ftuar me 100% kredi në shishe; çmimi ndryshon sipas datës dhe DJ-t të ftuar.",
+    "mapZoomHint": "Prekni hartën për zmadhim HD në ekran të plotë",
+    "max10Label": "Max 10 persona · 100% e shpenzueshme në shishe",
+    "zones": {
+      "campiglio_arena": "Ishulli qendror VIP rreth kabinës së DJ-t në zemër të Après-Ski Arena (A8-A11 përballë pistës, A12-A14 dhe A5-A7 ngjitur me DJ-n, A1-A4 rreshti jugor).",
+      "campiglio_balcony": "Ballkon panoramik i ngritur në formë L-je përgjatë krahut të majtë dhe të poshtëm (P1-P2 pranë barit, P3-P6 tarracë e ngritur me pamje mbi gjithë Arenën dhe DJ-n).",
+      "cortina_premium": "Zona VIP në rreshtin e parë në formë U-je fiks përballë kabinës së DJ-t dhe barit Drinks (A4-A2 brenda majtas, A1 dhe A8 dyshe ballore në qendër, A5-A7 brenda djathtas).",
+      "cortina_prive": "Dy krahë anësorë VIP: P1-P4 majtas mbi shkallët e hyrjes dhe P5-P8 djathtas pranë tarracës Après-Ski.",
+      "courmayeur_happiness": "Pozicioni më ekskluziv i lokalit: 2 llozhe Super-VIP (1H dhe 3H) drejtpërdrejt mbi skenën e DJ-t në skajin e djathtë.",
+      "courmayeur_love": "Platformë VIP e ngritur ngjitur me skenën e DJ-t (rreshti i sipërm 6L, 4L, 2L dhe rreshti i poshtëm 5L, 3L, 1L).",
+      "courmayeur_smile": "Dy llozhe private pranë barit të sipërm Drinks (2S dhe 1S) me pamje nga zemra e Après-Ski.",
+      "courmayeur_beat": "Rresht panoramik me 11 tavolina përgjatë parmakut ballor të tarracës, nga 11B te hyrja deri te 1B pranë Love Zone.",
+      "courmayeur_yellow": "Katër tavolina të rrumbullakëta (1Y-4Y) në hyrjen perëndimore të tarracës mbi shkallët kryesore.",
+      "cervinia_prive": "Platformë VIP e ngritur me 6 llozhe private në rresht (P1-P6 nga lart poshtë), midis zonës Igloo majtas dhe tarracës qendrore Après-Ski djathtas."
+    }
+  },
+  "sr": {
+    "mapEyebrow": "Званични план VIP столова · означене позиције",
+    "mapHeading": "Мапа VIP столова {venue}: зоне и ознаке столова",
+    "mapSubtitle": "Додирните или кликните на план за HD приказ преко целог екрана. Сваки VIP сто прима до 10 гостију уз 100% износа за флаше; цена зависи од датума и гостујућег DJ-а.",
+    "mapZoomHint": "Додирните мапу за HD увећање преко целог екрана",
+    "max10Label": "Макс. 10 гостију · 100% у флашама",
+    "zones": {
+      "campiglio_arena": "Централно VIP острво око DJ пулта у срцу Après-Ski Arene (A8-A11 ка подијуму, A12-A14 и A5-A7 уз DJ пулт, A1-A4 јужни ред).",
+      "campiglio_balcony": "Издигнути панорамски балкон у облику слова L уз леву и доњу ивицу (P1-P2 код бара, P3-P6 тераса са погледом на целу Арену и DJ-а).",
+      "cortina_premium": "Први ред VIP зоне у облику слова U директно испред DJ пулта и бара Drinks (A4-A2 лево унутра, A1 и A8 централни пар, A5-A7 десно унутра).",
+      "cortina_prive": "Два бочна VIP крила: P1-P4 лево изнад улазног степеништа и P5-P8 десно уз Après-Ski терасу.",
+      "courmayeur_happiness": "Најексклузивнија тачка клуба: 2 Super-VIP сепареа (1H и 3H) директно на бини поред DJ пулта.",
+      "courmayeur_love": "Издигнути VIP подијум одмах поред DJ бине (горњи ред 6L, 4L, 2L и доњи ред 5L, 3L, 1L).",
+      "courmayeur_smile": "Два приватна сепареа уз горњи бар Drinks (2S и 1S) са погледом на централни Après-Ski простор.",
+      "courmayeur_beat": "Панорамски први ред од 11 столова уз предњу ограду терасе, од 11B код улаза до 1B поред Love Zone.",
+      "courmayeur_yellow": "Четири округла стола (1Y-4Y) на западном улазу на терасу изнад главног степеништа.",
+      "cervinia_prive": "Издигнута VIP тераса са 6 сепареа у низу (P1-P6 одозго надоле) између Igloo зоне лево и централне Après-Ski терасе десно."
+    }
+  },
+  "bs": {
+    "mapEyebrow": "Zvanični tlocrt VIP stolova · označene pozicije",
+    "mapHeading": "Mapa VIP stolova {venue}: zone i oznake stolova",
+    "mapSubtitle": "Dodirnite ili kliknite tlocrt za HD prikaz preko cijelog ekrana. Svaki VIP sto prima do 10 gostiju uz 100% iznosa za flaše; cijena zavisi od datuma i gostujućeg DJ-a.",
+    "mapZoomHint": "Dodirnite mapu za HD uvećanje preko cijelog ekrana",
+    "max10Label": "Maks. 10 gostiju · 100% za flaše",
+    "zones": {
+      "campiglio_arena": "Centralno VIP ostrvo oko DJ pulta u srcu Après-Ski Arene (A8-A11 prema podiju, A12-A14 i A5-A7 uz DJ pult, A1-A4 južni red).",
+      "campiglio_balcony": "Povišeni panoramski balkon u obliku slova L uz lijevu i donju ivicu (P1-P2 uz šank, P3-P6 terasa s pogledom na cijelu Arenu i DJ-a).",
+      "cortina_premium": "Prvi red VIP zone u obliku slova U direktno ispred DJ pulta i bara Drinks (A4-A2 lijevo unutra, A1 i A8 centralni par, A5-A7 desno unutra).",
+      "cortina_prive": "Dva bočna VIP krila: P1-P4 lijevo iznad ulaznih stepenica i P5-P8 desno uz Après-Ski terasu.",
+      "courmayeur_happiness": "Najekskluzivnija pozicija u klubu: 2 Super-VIP separea (1H i 3H) direktno na bini uz DJ pult.",
+      "courmayeur_love": "Povišeni VIP podij odmah pored DJ bine (gornji red 6L, 4L, 2L i donji red 5L, 3L, 1L).",
+      "courmayeur_smile": "Dva privatna separea uz gornji bar Drinks (2S i 1S) s pogledom na centralni Après-Ski prostor.",
+      "courmayeur_beat": "Panoramski prvi red od 11 stolova uz prednju ogradu terase, od 11B kod ulaza do 1B pored Love Zone.",
+      "courmayeur_yellow": "Četiri okrugla stola (1Y-4Y) na zapadnom ulazu na terasu iznad glavnog stepeništa.",
+      "cervinia_prive": "Povišena VIP terasa sa 6 separea u nizu (P1-P6 odozgo prema dolje) između Igloo zone lijevo i centralne Après-Ski terase desno."
+    }
+  },
+  "mk": {
+    "mapEyebrow": "Официјален план на VIP маси · означени позиции",
+    "mapHeading": "Мапа на VIP маси во {venue}: зони и ознаки",
+    "mapSubtitle": "Допрете или кликнете на планот за HD приказ на цел екран. Секоја VIP маса собира до 10 гости со 100% износ за шишиња; цената варира според датумот и гостинот DJ.",
+    "mapZoomHint": "Допрете ја мапата за HD зголемување на цел екран",
+    "max10Label": "Макс. 10 гости · 100% во шишиња",
+    "zones": {
+      "campiglio_arena": "Централен VIP остров околу DJ пултот во срцето на Après-Ski Arena (A8-A11 кон подиумот, A12-A14 и A5-A7 до DJ пултот, A1-A4 јужен ред).",
+      "campiglio_balcony": "Издигнат панорамски балкон во форма на L по левиот и долниот раб (P1-P2 до шанкот, P3-P6 тераса со поглед на целата Арена и DJ-от).",
+      "cortina_premium": "Прв ред VIP зона во форма на U директно пред DJ пултот и барот Drinks (A4-A2 лево внатре, A1 и A8 централен пар, A5-A7 десно внатре).",
+      "cortina_prive": "Две странични VIP крила: P1-P4 лево над влезните скали и P5-P8 десно до Après-Ski терасата.",
+      "courmayeur_happiness": "Најексклузивната точка во клубот: 2 Super-VIP сепариња (1H и 3H) директно на бината до DJ пултот.",
+      "courmayeur_love": "Издигната VIP платформа веднаш до DJ бината (горен ред 6L, 4L, 2L и долен ред 5L, 3L, 1L).",
+      "courmayeur_smile": "Две приватни сепариња до горниот бар Drinks (2S и 1S) со поглед кон централниот Après-Ski простор.",
+      "courmayeur_beat": "Панорамски прв ред од 11 маси по предната ограда на терасата, од 11B кај влезот до 1B до Love Zone.",
+      "courmayeur_yellow": "Четири тркалезни маси (1Y-4Y) на западниот влез на терасата над главните скали.",
+      "cervinia_prive": "Издигната VIP тераса со 6 приватни сепариња во низа (P1-P6 од горе надолу) меѓу Igloo зоната лево и централната Après-Ski тераса десно."
+    }
+  }
+}

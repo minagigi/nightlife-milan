@@ -8,6 +8,7 @@
  */
 import LISTINI_JSON from '@/lib/superg/listini.json';
 import CATEGORIE_35 from '@/lib/superg/categorie35.json';
+import MAPPE_35 from '@/lib/superg/mappe35.json';
 
 export const SUPER_G_LISTINO_CHECKED = '2026-12-04';
 
@@ -753,6 +754,14 @@ export function superGCategoryName(name: string, locale: string): string {
 export function superGListinoPlainLines(venueId: string): string[] {
   const copy = getSuperGListinoCopy35('en');
   const lines: string[] = [];
+  const tableMap = getSuperGTableMap(venueId);
+  if (tableMap) {
+    const mapCopy = getSuperGMapCopy35('en');
+    lines.push(`- Official VIP Table Floorplan (${tableMap.src}):`);
+    for (const z of tableMap.zones) {
+      lines.push(`  - ${z.name} (${z.codes}, ${mapCopy.max10Label}): ${mapCopy.zones[z.descKey]}`);
+    }
+  }
   for (const g of SUPER_G_LISTINI[venueId] || []) {
     lines.push(`- ${copy.groups[g.key]}:`);
     for (const c of g.categories) {
@@ -763,4 +772,177 @@ export function superGListinoPlainLines(venueId: string): string[] {
     }
   }
   return lines;
+}
+
+export type SuperGMapZoneKey =
+  | 'campiglio_arena'
+  | 'campiglio_balcony'
+  | 'cortina_premium'
+  | 'cortina_prive'
+  | 'courmayeur_happiness'
+  | 'courmayeur_love'
+  | 'courmayeur_smile'
+  | 'courmayeur_beat'
+  | 'courmayeur_yellow'
+  | 'cervinia_prive';
+
+export type SuperGMapCopy35 = {
+  mapEyebrow: string;
+  mapHeading: string;
+  mapSubtitle: string;
+  mapZoomHint: string;
+  max10Label: string;
+  zones: Record<SuperGMapZoneKey, string>;
+};
+
+export type SuperGTableZoneDef = {
+  id: string;
+  name: string;
+  codes: string;
+  badgeBg: string;
+  badgeBorder: string;
+  accentText: string;
+  descKey: SuperGMapZoneKey;
+};
+
+export type SuperGTableMapDef = {
+  venueId: string;
+  src: string;
+  width: 2048;
+  height: 1536;
+  zones: ReadonlyArray<SuperGTableZoneDef>;
+};
+
+export const SUPER_G_TABLE_MAPS: Record<string, SuperGTableMapDef> = {
+  'v-super-g-campiglio': {
+    venueId: 'v-super-g-campiglio',
+    src: '/images/venues/super-g-maps/mappa-tavoli-super-g-campiglio.webp',
+    width: 2048,
+    height: 1536,
+    zones: [
+      {
+        id: 'arena',
+        name: 'Arena Privé',
+        codes: 'A1 - A14 (14 VIP Tables)',
+        badgeBg: '#E11D48',
+        badgeBorder: '#FDA4AF',
+        accentText: '#FB7185',
+        descKey: 'campiglio_arena',
+      },
+      {
+        id: 'balcony',
+        name: 'Balcony Privé',
+        codes: 'P1 - P6 (6 VIP Tables)',
+        badgeBg: '#0284C7',
+        badgeBorder: '#BAE6FD',
+        accentText: '#38BDF8',
+        descKey: 'campiglio_balcony',
+      },
+    ],
+  },
+  'v-super-g-cortina': {
+    venueId: 'v-super-g-cortina',
+    src: '/images/venues/super-g-maps/mappa-tavoli-super-g-cortina.webp',
+    width: 2048,
+    height: 1536,
+    zones: [
+      {
+        id: 'premium',
+        name: 'Premium Privé Zone',
+        codes: 'A1 - A8 (8 VIP Tables)',
+        badgeBg: '#E11D48',
+        badgeBorder: '#FDA4AF',
+        accentText: '#FB7185',
+        descKey: 'cortina_premium',
+      },
+      {
+        id: 'prive',
+        name: 'Privé Zone',
+        codes: 'P1 - P8 (8 VIP Tables)',
+        badgeBg: '#0284C7',
+        badgeBorder: '#BAE6FD',
+        accentText: '#38BDF8',
+        descKey: 'cortina_prive',
+      },
+    ],
+  },
+  'v-super-g-courmayeur': {
+    venueId: 'v-super-g-courmayeur',
+    src: '/images/venues/super-g-maps/mappa-tavoli-super-g-courmayeur.webp',
+    width: 2048,
+    height: 1536,
+    zones: [
+      {
+        id: 'happiness',
+        name: 'Happiness Zone',
+        codes: '1H, 3H (2 DJ Stage Booths)',
+        badgeBg: '#E11D48',
+        badgeBorder: '#FDA4AF',
+        accentText: '#FB7185',
+        descKey: 'courmayeur_happiness',
+      },
+      {
+        id: 'love',
+        name: 'Love Zone',
+        codes: '1L - 6L (6 VIP Tables)',
+        badgeBg: '#9333EA',
+        badgeBorder: '#E9D5FF',
+        accentText: '#D8B4FE',
+        descKey: 'courmayeur_love',
+      },
+      {
+        id: 'smile',
+        name: 'Smile Zone',
+        codes: '1S, 2S (2 VIP Booths)',
+        badgeBg: '#059669',
+        badgeBorder: '#A7F3D0',
+        accentText: '#34D399',
+        descKey: 'courmayeur_smile',
+      },
+      {
+        id: 'beat',
+        name: 'Beat Zone',
+        codes: '1B - 11B (11 Terrace Tables)',
+        badgeBg: '#EA580C',
+        badgeBorder: '#FED7AA',
+        accentText: '#FDBA74',
+        descKey: 'courmayeur_beat',
+      },
+      {
+        id: 'yellow',
+        name: 'Yellow Zone',
+        codes: '1Y - 4Y (4 Round Tables)',
+        badgeBg: '#CA8A04',
+        badgeBorder: '#FEF08A',
+        accentText: '#FACC15',
+        descKey: 'courmayeur_yellow',
+      },
+    ],
+  },
+  'v-super-g-cervinia': {
+    venueId: 'v-super-g-cervinia',
+    src: '/images/venues/super-g-maps/mappa-tavoli-super-g-cervinia.webp',
+    width: 2048,
+    height: 1536,
+    zones: [
+      {
+        id: 'prive',
+        name: 'Privé Zone',
+        codes: 'P1 - P6 (6 VIP Booths)',
+        badgeBg: '#E11D48',
+        badgeBorder: '#FDA4AF',
+        accentText: '#FB7185',
+        descKey: 'cervinia_prive',
+      },
+    ],
+  },
+};
+
+export function getSuperGTableMap(venueId: string): SuperGTableMapDef | null {
+  return SUPER_G_TABLE_MAPS[venueId] || null;
+}
+
+export function getSuperGMapCopy35(locale: string): SuperGMapCopy35 {
+  const dict = MAPPE_35 as unknown as Record<string, SuperGMapCopy35>;
+  return dict[locale] || dict.en;
 }
