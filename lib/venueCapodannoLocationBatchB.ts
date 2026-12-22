@@ -1734,8 +1734,8 @@ const ALL_B: Venue[] = [
         it: 'The Box è una discoteca in Rue des Forges 5, nel centro di Courmayeur, e si presenta come punto di riferimento della notte in Valle d’Aosta. Ospita DJ set, feste private ed eventi aziendali, e per Capodanno propone cena, musica e champagne. Sopra il paese c’è il Monte Bianco.',
       },
       dressCode: {
-        en: 'Smart; elegant for New Year’s Eve.',
-        it: 'Curato; elegante per Capodanno.',
+        en: 'No fixed dress code, New Year’s Eve included: comfortable and warm.',
+        it: 'Nessun dress code fisso, nemmeno a Capodanno: comodo e caldo.',
       },
       altTextImg: {
         en: 'The Box in Courmayeur, club room during a DJ set, image recreated with AI from real photos of the venue.',
