@@ -77,6 +77,7 @@ test('voci della barra per /crm e /it/crm, Clienti sempre presente', () => {
       ['commissioni', 'Commissioni e profitto', '/it/crm?vista=fees#commissioni-pr'],
       ['recupero', 'Recupero carrelli', '/it/crm?vista=abandoned'],
       ['percorso', 'Percorso lead', '/it/crm?coda=pipeline'],
+      ['ingressi', 'Ingressi QR', '/it/crm/ingressi'],
       ['analisi', 'Analisi', '/it/crm/single-pass'],
     ],
   );

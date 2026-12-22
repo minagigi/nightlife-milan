@@ -239,6 +239,14 @@ const nextConfig: NextConfig = {
           { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
         ],
       })),
+      // Controllo ingressi: la fotocamera legge i QR solo qui.
+      ...['/ingressi', '/:locale([a-z]{2})/ingressi'].map((source) => ({
+        source,
+        headers: [
+          { key: 'Permissions-Policy', value: 'camera=(self), microphone=(), geolocation=()' },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
+        ],
+      })),
       {
         source: '/:path*',
         has: [{ type: 'host', value: '(?:.+\\.)?vercel\\.app' }],
