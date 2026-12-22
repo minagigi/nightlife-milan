@@ -3,11 +3,12 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { ensureGoogleAnalyticsLoaded } from '@/lib/analytics';
+import { ensureMetaPixelLoaded } from '@/lib/metaPixel';
 
 const IMMEDIATE_LOAD_SEGMENT_RE = /\/(cart|carrello|checkout|cassa|thank-you)(\/|$)/i;
 
-/** Arrivo da un annuncio Google: l'ID clic va letto subito, prima che la navigazione cambi l'URL. */
-const GOOGLE_AD_CLICK_RE = /[?&](gclid|gbraid|wbraid)=/i;
+/** Arrivo da un annuncio Google o Meta: l'ID clic va letto subito, prima che la navigazione cambi l'URL. */
+const AD_CLICK_RE = /[?&](gclid|gbraid|wbraid|fbclid)=/i;
 
 /**
  * Mantiene il caricamento alla prima interazione sulle pagine SEO pubbliche
@@ -20,9 +21,10 @@ export default function GoogleAnalytics() {
   useEffect(() => {
     if (
       (pathname && IMMEDIATE_LOAD_SEGMENT_RE.test(pathname)) ||
-      GOOGLE_AD_CLICK_RE.test(window.location.search)
+      AD_CLICK_RE.test(window.location.search)
     ) {
       ensureGoogleAnalyticsLoaded();
+      ensureMetaPixelLoaded();
       return;
     }
 
@@ -32,6 +34,7 @@ export default function GoogleAnalytics() {
     function onInteract() {
       cleanup();
       ensureGoogleAnalyticsLoaded();
+      ensureMetaPixelLoaded();
     }
 
     events.forEach((e) => window.addEventListener(e, onInteract, { once: true, passive: true }));

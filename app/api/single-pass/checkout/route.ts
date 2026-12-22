@@ -66,6 +66,7 @@ import type {
   SinglePassSku,
 } from '@/lib/single-pass/types';
 import { clientIpHashFromRequest } from '@/lib/clientIp';
+import { cleanFbCookie } from '@/lib/metaCapi';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -463,6 +464,12 @@ export async function POST(request: Request) {
     ? 'mobile'
     : 'desktop';
 
+  const cookieValue = (name: string) =>
+    (request.headers.get('cookie') || '').match(new RegExp(`(?:^|;\\s*)${name}=([^;]+)`))?.[1];
+  const metaOptOut = request.headers.get('sec-gpc') === '1';
+  const fbp = metaOptOut ? undefined : cleanFbCookie(cookieValue('_fbp'));
+  const fbc = metaOptOut ? undefined : cleanFbCookie(cookieValue('_fbc'));
+
   const attribution: OrderAttribution = {
     firstLandingPath: String(rawAttr.firstLandingPath || addedFromPaths[0] || `/${locale}`).slice(0, 200),
     firstLandingAt: String(rawAttr.firstLandingAt || new Date(nowMs).toISOString()).slice(0, 60),
@@ -482,6 +489,9 @@ export async function POST(request: Request) {
     ...(ipCity ? { ipCity: decodeURIComponent(ipCity).slice(0, 80) } : {}),
     ...(ua ? { userAgent: ua.slice(0, 200) } : {}),
     ...(clientIpHash ? { clientIpHash } : {}),
+    ...(metaOptOut ? { metaOptOut } : {}),
+    ...(fbp ? { fbp } : {}),
+    ...(fbc ? { fbc } : {}),
     deviceType,
     ...(rawAttr.browserLanguage ? { browserLanguage: String(rawAttr.browserLanguage).slice(0, 40) } : {}),
   };

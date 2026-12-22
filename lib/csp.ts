@@ -28,6 +28,9 @@ export const STATIC_STRICT_CSP = [
 const GOOGLE_ADS_HOSTS =
   'https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://ad.doubleclick.net https://www.google.com https://google.com';
 
+/** Pixel Meta (22 dic 2026): script da connect.facebook.net, invii a www.facebook.com. */
+const META_HOSTS = 'https://connect.facebook.net https://www.facebook.com';
+
 const SHARED_CSP_DIRECTIVES = [
   "default-src 'self'",
   "object-src 'none'",
@@ -35,9 +38,9 @@ const SHARED_CSP_DIRECTIVES = [
   "frame-ancestors 'none'",
   "frame-src 'self' https://www.google.com https://js.stripe.com https://checkout.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com https://www.googletagmanager.com https://td.doubleclick.net https://bid.g.doubleclick.net",
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://q.stripe.com https://m.stripe.com https://r.stripe.com https://b.stripecdn.com https://files.stripe.com https://www.google.com https://www.google.it https://maps.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://region2.google-analytics.com https://analytics.google.com https://region1.analytics.google.com https://stats.g.doubleclick.net ${GOOGLE_ADS_HOSTS}`,
+  `img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://q.stripe.com https://m.stripe.com https://r.stripe.com https://b.stripecdn.com https://files.stripe.com https://www.google.com https://www.google.it https://maps.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://region2.google-analytics.com https://analytics.google.com https://region1.analytics.google.com https://stats.g.doubleclick.net ${GOOGLE_ADS_HOSTS} ${META_HOSTS}`,
   "font-src 'self' data:",
-  `connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com ${GOOGLE_ADS_HOSTS}`,
+  `connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com ${GOOGLE_ADS_HOSTS} ${META_HOSTS}`,
 ];
 
 export function buildPageCspHeader(
@@ -47,7 +50,7 @@ export function buildPageCspHeader(
   const evalDirective = isDev ? " 'unsafe-eval'" : '';
   return [
     ...SHARED_CSP_DIRECTIVES,
-    `script-src 'self' 'nonce-${nonce}'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com`,
+    `script-src 'self' 'nonce-${nonce}'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com https://connect.facebook.net`,
   ].join('; ') + ';';
 }
 
@@ -57,7 +60,7 @@ export function buildCachedPageCspHeader(
   const evalDirective = isDev ? " 'unsafe-eval'" : '';
   return [
     ...SHARED_CSP_DIRECTIVES,
-    `script-src 'self' 'unsafe-inline'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com`,
+    `script-src 'self' 'unsafe-inline'${evalDirective} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://js.stripe.com https://pay.google.com https://connect.facebook.net`,
   ].join('; ') + ';';
 }
 

@@ -465,6 +465,11 @@ export type OrderAttribution = {
   ipCity?: string;
   /** Impronta dell'IP del browser, scritta solo dal server (mai dal client). */
   clientIpHash?: string;
+  /** Cookie del pixel Meta, letti solo dal server al checkout: servono all'API Conversions. */
+  fbp?: string;
+  /** Global Privacy Control attivo al checkout: niente invio a Meta. */
+  metaOptOut?: boolean;
+  fbc?: string;
   userAgent?: string;
   deviceType?: 'mobile' | 'desktop';
   browserLanguage?: string;

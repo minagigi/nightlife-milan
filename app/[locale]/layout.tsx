@@ -293,6 +293,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       'og:locale:alternate': ENABLED_LOCALES.filter((item) => item.code !== localeDef.code)
         .slice(0, 8)
         .map((item) => item.ogLocale),
+      // Verifica dominio Meta (Business Manager Axel MilanoDisco).
+      'facebook-domain-verification': 'japmad01bkncmr4arpy3cho87uwlss',
       // Verifica dominio Pinterest: stampata solo se la variabile d'ambiente e' valorizzata.
       ...(PINTEREST_DOMAIN_VERIFY ? { 'p:domain_verify': PINTEREST_DOMAIN_VERIFY } : {}),
     },

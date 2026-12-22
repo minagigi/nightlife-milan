@@ -30,7 +30,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
     metaDescriptions: {
       terms: `Termini e Condizioni di Nightlife Milan (Magister Mida LLC, EIN ${LEGAL_EIN_CODE}): natura del servizio di concierge, incarico di acquisto in nome e per conto del cliente e regole dei locali.`,
       privacy: `Informativa sul trattamento dei dati personali di Nightlife Milan. Titolare del trattamento: Magister Mida LLC, ${LEGAL_ADDRESS_FULL}.`,
-      cookies: `Informativa sui cookie tecnici di Nightlife Milan. Titolare del trattamento: Magister Mida LLC, ${LEGAL_ADDRESS_FULL}.`,
+      cookies: `Informativa sui cookie di Nightlife Milan. Titolare del trattamento: Magister Mida LLC, ${LEGAL_ADDRESS_FULL}.`,
       refund: `Politica di rimborso per gli incarichi di prenotazione e acquisto gestiti da Magister Mida LLC (Nightlife Milan).`,
     },
     termsSections: [

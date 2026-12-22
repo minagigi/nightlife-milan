@@ -1,6 +1,7 @@
 'use client';
 
 import { isAnalyticsAllowed } from './analyticsBotGuard';
+import { trackMetaSiteEvent } from './metaPixel';
 
 /**
  * Tracking eventi lato client per Nightlife Milan:
@@ -158,6 +159,11 @@ export function trackEvent(name: AnalyticsEventName, params: Record<string, stri
         ...params,
         transport_type: 'beacon',
       });
+      const place = params.venue || params.event_slug || params.source;
+      trackMetaSiteEvent(name, {
+        content_category: window.location.pathname.split('/')[2] || 'home',
+        ...(place ? { content_name: String(place) } : {}),
+      });
     }
 
     const body = JSON.stringify({ name, params, path: window.location.pathname });
@@ -225,6 +231,19 @@ export function trackEcommerceEvent(
       ...(typeof payload.item_count === 'number' ? { item_count: payload.item_count } : {}),
       ...(payload.items ? { items: payload.items } : {}),
       transport_type: 'beacon',
+    });
+    // Meta: purchase non è nella mappa, parte dal server quando l'ordine risulta pagato.
+    trackMetaSiteEvent(name, {
+      value: Number((Number(payload.value) || 0).toFixed(2)),
+      currency: payload.currency || 'EUR',
+      ...(typeof payload.item_count === 'number' ? { num_items: payload.item_count } : {}),
+      ...(payload.items?.length
+        ? {
+            content_type: 'product' as const,
+            content_ids: payload.items.map((i) => i.item_id),
+            contents: payload.items.map((i) => ({ id: i.item_id, quantity: i.quantity, item_price: i.price })),
+          }
+        : {}),
     });
   } catch {
     // il tracking non deve mai rompere la UI

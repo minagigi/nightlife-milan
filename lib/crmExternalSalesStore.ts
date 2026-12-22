@@ -2,6 +2,7 @@
 import { buildExternalSaleOrder, switchExternalSaleToVenue, validateExternalSale, type ExternalSaleInput } from '@/lib/crmExternalSales';
 import { updateCustomerProfile } from '@/lib/crmCustomer360';
 import { customerIdForOrder } from '@/lib/crmIdentity';
+import { sendGa4OfflinePurchase, sendMetaPurchase } from '@/lib/metaCapi';
 import { getOrderById, saveOrder } from '@/lib/single-pass/store';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 
@@ -15,6 +16,8 @@ export async function recordExternalSale(
   const existing = await getOrderById(order.id);
   if (existing) return { ok: true, order: existing, customerId: customerIdForOrder(existing), duplicate: true };
   const saved = await saveOrder(order);
+  // Conversioni offline: vendita chiusa fuori dal sito, mai vista dal browser.
+  await Promise.all([sendMetaPurchase(saved, { now, manual: true }), sendGa4OfflinePurchase(saved, now)]);
   const customerId = customerIdForOrder(saved);
   const euro = `${(saved.totalCents / 100).toFixed(2).replace('.', ',')} €`;
   const how = input.channel === 'xceed' ? 'pagata su Xceed' : input.channel === 'locale' ? 'pagata in serata al locale' : 'pagata con bonifico';

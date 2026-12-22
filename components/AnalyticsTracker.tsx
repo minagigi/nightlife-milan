@@ -3,6 +3,7 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { trackEvent } from '@/lib/analytics';
+import { trackMetaPageView } from '@/lib/metaPixel';
 import {
   isSiteWhatsAppUrl,
   normalizeWhatsAppHrefForPage,
@@ -89,6 +90,7 @@ export default function AnalyticsTracker() {
 
   useEffect(() => {
     if (!pathname || pathname.includes('/analytics')) return;
+    trackMetaPageView();
     trackEvent('pageview', {
       page_path: pathname,
       referrer: document.referrer ? new URL(document.referrer).hostname : undefined,

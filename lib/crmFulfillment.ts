@@ -4,6 +4,7 @@ import { sendDirectAdminEmail } from '@/lib/emailTransport';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import { customerIdForOrder } from '@/lib/crmIdentity';
 import { enqueueWhatsappOutboxItem } from '@/lib/crmWhatsappOutbox';
+import { scheduleMetaPurchase } from '@/lib/metaCapi';
 import { createCrmBlobJsonIfAbsent, saveOrder } from '@/lib/single-pass/store';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import type {
@@ -336,10 +337,13 @@ function siteOrigin(): string {
  */
 export async function onOrderPaid(
   order: SinglePassOrder,
-  opts: { silentBackfill?: boolean; now?: Date } = {},
+  opts: { silentBackfill?: boolean; skipMeta?: boolean; now?: Date } = {},
 ): Promise<SinglePassOrder> {
   const now = opts.now || new Date();
   const nowIso = now.toISOString();
+  // Anche in modalità silenziosa: il bot registra così i pagamenti dei suoi link. I doppioni li ferma
+  // Meta (stesso event_id entro 48 ore) e buildPurchaseEvent scarta gli incassi più vecchi di 47 ore.
+  if (!opts.skipMeta) await scheduleMetaPurchase(order, now);
   let current = order;
   if (!current.fulfillment) {
     const status = effectiveFulfillmentStatus(current, now) || 'da_acquistare';

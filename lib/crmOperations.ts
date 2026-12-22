@@ -52,6 +52,7 @@ import {
   orderHeadline,
   resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
+import { sendGa4OfflinePurchase, sendMetaPurchase } from '@/lib/metaCapi';
 import {
   AUTO_DISPATCH_SKIP_LABELS,
   PIPELINE_CONFIRMED_ELIGIBLE_STATUSES,
@@ -1657,7 +1658,11 @@ export async function recordBankTransferPayment(input: {
     if (nonceMarker) await deleteCrmBlob(nonceMarker).catch(() => {});
     throw error;
   }
-  const withFulfillment = await onOrderPaid(saved, { silentBackfill: true, now });
+  // Conversione offline al primo incasso; il saldo di un ordine già pagato non è una seconda vendita.
+  if (order.status !== 'paid') {
+    await Promise.all([sendMetaPurchase(saved, { now, manual: true }), sendGa4OfflinePurchase(saved, now)]);
+  }
+  const withFulfillment = await onOrderPaid(saved, { silentBackfill: true, skipMeta: true, now });
   const effectiveCustomerId = isCustomerId(input.customerId) ? input.customerId : customerIdForOrder(order);
   const euro = (c: number) => `${(c / 100).toFixed(2).replace('.', ',')} €`;
   await logActivity(
