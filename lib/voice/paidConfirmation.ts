@@ -3,6 +3,7 @@ import { sendAttendeeEmail } from '@/lib/emailTransport';
 import { enqueueWhatsappOutboxItem, normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import { OWNER_WHATSAPP_DIGITS } from '@/lib/crmFulfillment';
 import { formatEurFromCents } from '@/lib/single-pass/catalog';
+import { orderChatDigits } from '@/lib/single-pass/stripeExternalSales';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 
 /** Marca dei link creati da Luis in chiamata: solo questi ricevono la conferma da qui (il bot conferma i suoi). */
@@ -70,7 +71,8 @@ export async function sendVoicePaidConfirmation(orderId: string): Promise<boolea
       idempotencyKey: `voice-paid-${order.id}`,
     }).catch(() => null);
   }
-  const digits = normalizeWhatsappDigits(order.customer.whatsapp);
+  // La conferma torna nella chat o al numero della chiamata, come scritto nella pagina di ringraziamento.
+  const digits = normalizeWhatsappDigits(orderChatDigits(order) || order.customer.whatsapp);
   if (digits) {
     await enqueueWhatsappOutboxItem({ kind: 'customer_message', toDigits: digits, device: 'secondo', text, orderId: order.id }).catch(
       () => null,

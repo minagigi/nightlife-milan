@@ -55,6 +55,7 @@ import {
   readIndexedOrderSummariesOnly,
   writeCrmBlobJson,
 } from '@/lib/single-pass/store';
+import { orderChatDigits } from '@/lib/single-pass/stripeExternalSales';
 import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
 
 export type { RecoveryStepId };
@@ -629,8 +630,11 @@ export function classifyEcommerceRecovery(input: {
     const em = normalizeCustomerEmail(o.customer?.email);
     const ph = normalizeWhatsappDigits(o.customer?.whatsapp);
     if (em && !paidOrderByEmail.has(em)) paidOrderByEmail.set(em, o.id);
-    if (ph && !isBlockedWhatsappRecipient(ph) && !paidOrderByPhone.has(ph)) {
-      paidOrderByPhone.set(ph, o.id);
+    // Anche la chat da cui è partito il pagamento: chi paga può avere un numero suo (un amico).
+    for (const digits of [ph, normalizeWhatsappDigits(orderChatDigits(o))]) {
+      if (digits && !isBlockedWhatsappRecipient(digits) && !paidOrderByPhone.has(digits)) {
+        paidOrderByPhone.set(digits, o.id);
+      }
     }
   }
 
@@ -669,7 +673,8 @@ export function classifyEcommerceRecovery(input: {
   for (const g of identityGroups) {
     for (const em of g.emails) if (em && !input.noMergeTokens?.has(`e:${em}`)) groupByToken.set(`e:${em}`, g);
     for (const ph of g.phones) if (ph && !input.noMergeTokens?.has(`p:${ph}`)) groupByToken.set(`p:${ph}`, g);
-    const paidId = g.orderIds.find((id) => paidOrdersById.has(id));
+    const paidId =
+      g.orderIds.find((id) => paidOrdersById.has(id)) || g.phones.map((ph) => paidOrderByPhone.get(ph)).find(Boolean);
     if (paidId) paidOrderByGroup.set(g, paidId);
   }
   const identityFacts = (
@@ -1387,7 +1392,9 @@ export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => P
       }
       const paid = rows.filter((r) => r.status === 'paid');
       return {
-        paidPhones: new Set(paid.map((r) => normalizeWhatsappDigits(r.whatsapp)).filter(Boolean)),
+        paidPhones: new Set(
+          paid.flatMap((r) => [r.whatsapp, r.chatWhatsapp]).map((ph) => normalizeWhatsappDigits(ph)).filter(Boolean),
+        ),
         groupByPhone,
         paidOrderIds: new Set(paid.map((r) => r.id)),
       };
@@ -1428,6 +1435,7 @@ export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => P
     }
     if (ids.paidPhones.has(item.toDigits)) return 'skipped_already_paid';
     if (group?.orderIds.some((id) => ids.paidOrderIds.has(id))) return 'skipped_already_paid';
+    if (group?.phones.some((ph) => ids.paidPhones.has(ph))) return 'skipped_already_paid';
     return null;
   };
 }

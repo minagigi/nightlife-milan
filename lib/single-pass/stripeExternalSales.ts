@@ -316,6 +316,36 @@ function resolveStatus(input: BuildInput, charge: StripeChargeLike | null): Sing
   return 'awaiting_payment';
 }
 
+/** Telefono scritto al checkout, solo se ha il prefisso internazionale: senza prefisso non è affidabile. */
+function internationalPhoneDigits(raw: string | null | undefined): string {
+  const clean = (raw || '').trim();
+  if (!/^(\+|00)/.test(clean)) return '';
+  const digits = clean.replace(/\D/g, '').replace(/^00/, '');
+  return /^[1-9]\d{7,14}$/.test(digits) ? digits : '';
+}
+
+/**
+ * Numero del cliente sull'ordine. `metadata.whatsapp` è la chat da cui è nato il link, `metadata.telefono`
+ * è quello scritto da chi paga: se è di un'altra persona vale il suo, altrimenti due amici che pagano
+ * dalla stessa chat finiscono in una scheda sola. Solo a pagamento fatto: su un link ancora aperto resta
+ * la chat, così solleciti e blocchi continuano a guardare il numero giusto.
+ */
+export function resolveExternalOrderPhone(
+  metadata: Record<string, string>,
+  paid: boolean,
+  stripePhone?: string | null,
+): string {
+  const chat = (metadata.whatsapp || '').replace(/\D/g, '');
+  if (!chat) return (stripePhone || '').trim();
+  const own = paid ? internationalPhoneDigits(metadata.telefono) : '';
+  return own && own.slice(-9) !== chat.slice(-9) ? `+${own}` : `+${chat}`;
+}
+
+/** Chat WhatsApp da cui è nato il link dell'ordine (può essere di un'altra persona); vuota se non c'è. */
+export function orderChatDigits(order: Pick<SinglePassOrder, 'stripe'>): string {
+  return (order.stripe?.metadata?.whatsapp || '').replace(/\D/g, '');
+}
+
 /**
  * Costruisce l'ordine CRM da oggetti Stripe già espansi. Restituisce null se non c'è nulla
  * da registrare (es. sessione del checkout del sito, che ha già il suo ordine).
@@ -515,8 +545,12 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
     'Cliente Stripe';
   const realEmail = (details?.email || session?.customer_email || billing?.email || pi?.receipt_email || '').trim();
   const email = realEmail || `no-email-${orderId.toLowerCase()}@concierge.nightlifemilan.local`;
-  const whatsappDigits = (metadata.whatsapp || '').replace(/\D/g, '');
-  const whatsapp = whatsappDigits ? `+${whatsappDigits}` : (details?.phone || billing?.phone || '').trim();
+  const status = resolveStatus(input, charge);
+  const whatsapp = resolveExternalOrderPhone(
+    metadata,
+    status === 'paid' || Boolean(charge?.refunded),
+    details?.phone || billing?.phone,
+  );
   const country = (details?.address?.country || billing?.address?.country || '').toUpperCase() || undefined;
   const normalizedMetaLang = normalizeSpokenLanguageToIso(metadata.lingua);
   const languageRaw = (
@@ -527,7 +561,6 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
   ).slice(0, 2).toLowerCase();
   const locale = (SUPPORTED_ORDER_LOCALES.has(languageRaw) ? languageRaw : 'en') as LocaleCode;
 
-  const status = resolveStatus(input, charge);
   const method = describePaymentMethod(charge);
   const livemode = Boolean(session?.livemode ?? pi?.livemode ?? true);
   const piId = pi?.id || idOf(session?.payment_intent as string | null) || null;

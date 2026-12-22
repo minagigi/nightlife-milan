@@ -586,6 +586,8 @@ export type SinglePassOrderSummary = {
   email: string;
   fullName: string;
   whatsapp: string;
+  /** Chat da cui è nato il link, solo se diversa dal numero del cliente. */
+  chatWhatsapp?: string;
   age: number;
   country?: string;
   spokenLanguages: string[];

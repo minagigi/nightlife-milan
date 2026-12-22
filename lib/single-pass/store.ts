@@ -386,11 +386,16 @@ export function toOrderSummary(order: SinglePassOrder): SinglePassOrderSummary {
           0,
         );
 
+  const chatDigits = (order.stripe?.metadata?.whatsapp || '').replace(/\D/g, '');
+
   return {
     id: order.id,
     email: normalizeEmail(order.customer.email),
     fullName: order.customer.fullName,
     whatsapp: order.customer.whatsapp,
+    ...(chatDigits && chatDigits !== (order.customer.whatsapp || '').replace(/\D/g, '')
+      ? { chatWhatsapp: `+${chatDigits}` }
+      : {}),
     age: order.customer.age,
     ...(order.customer.country ? { country: order.customer.country } : {}),
     spokenLanguages: order.customer.spokenLanguages,

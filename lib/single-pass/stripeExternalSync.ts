@@ -171,7 +171,8 @@ async function persistExternalOrder(
     existing.stripe?.refundedCents === merged.stripe?.refundedCents &&
     existing.stripe?.settlement?.balanceTransactionId === merged.stripe?.settlement?.balanceTransactionId &&
     existing.stripe?.settlement?.balanceStatus === merged.stripe?.settlement?.balanceStatus &&
-    existing.customer.fullName === merged.customer.fullName;
+    existing.customer.fullName === merged.customer.fullName &&
+    existing.customer.whatsapp === merged.customer.whatsapp;
   if (unchanged && !(merged.status === 'paid' && !existing?.fulfillment)) {
     // Già pagato (bonifico o lettura silenziosa) ma lo staff non è mai stato avvisato: l'avviso parte ora,
     // con le stesse regole di un pagamento normale. Al cliente non va nulla.
