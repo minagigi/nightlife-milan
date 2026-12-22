@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { emptyProfile } from '../lib/crmCustomer360';
-import { applyFormLead, fetchFormLeads, parseMetaLead, syncMetaLeads } from '../lib/metaLeads';
+import { applyFormLead, fetchFormLeads, fetchLiveLeads, parseMetaLead, syncMetaLeads } from '../lib/metaLeads';
 
 const FORM = 'Aston x Circle Madison 26-12-2026 · Lista e biglietti IT';
 const row = {
@@ -95,5 +95,27 @@ test('moduli corti tradotti: nome, telefono ed email in ogni lingua', () => {
     );
     assert.deepEqual([l.email, l.name, l.whatsapp], ['a@example.com', 'Anna Prova', '393330000001']);
     assert.ok(l.tags.includes('Aston Madison 26/12'));
+  }
+});
+
+test('lettura veloce: una sola chiamata per giro dopo la prima, numeri non validi fuori', async () => {
+  const original = globalThis.fetch;
+  const urls: string[] = [];
+  process.env.META_LEADS_TOKEN = 'segreto-di-prova';
+  globalThis.fetch = (async (input: RequestInfo | URL) => {
+    const url = String(input);
+    urls.push(url);
+    if (!url.includes('/leads')) return Response.json({ access_token: 'pagina' });
+    return Response.json({ data: [row, { ...row, id: '903', field_data: [{ name: 'phone_number', values: ['12'] }] }] });
+  }) as typeof fetch;
+  try {
+    const first = await fetchLiveLeads();
+    await fetchLiveLeads();
+    assert.deepEqual(first.leads.map((l) => l.id), ['900']);
+    assert.equal(urls.length, 3);
+    assert.ok(urls.every((u) => !u.includes('segreto-di-prova')));
+  } finally {
+    globalThis.fetch = original;
+    delete process.env.META_LEADS_TOKEN;
   }
 });

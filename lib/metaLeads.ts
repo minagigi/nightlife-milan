@@ -15,7 +15,8 @@ import { readIndexedOrderSummariesOnly, updateCrmBlobJson } from '@/lib/single-p
 
 /**
  * Contatti dei moduli lead di Facebook e Instagram verso il CRM (22 dic 2026).
- * Chi compila entra come «Nuovo lead» con etichetta «Interessato». Da qui non parte nessun messaggio.
+ * Chi compila entra come «Nuovo lead» con etichetta «Interessato». Da qui non parte nessun messaggio:
+ * il primo saluto su WhatsApp lo manda il Concierge (lead_veloce.py), che legge fetchLiveLeads.
  * Il token (permesso leads_retrieval) sta solo in META_LEADS_TOKEN su Vercel: senza, non si legge nulla.
  */
 const GRAPH = 'https://graph.facebook.com/v25.0';
@@ -158,6 +159,38 @@ export async function fetchFormLeads(token: string, sinceMs: number): Promise<Fo
     ).map((row) => parseMetaLead(row, form.name || '')),
   );
   return rows.flat().sort((a, b) => a.createdAt.localeCompare(b.createdAt));
+}
+
+/** Modulo della campagna Aston: letto di continuo dal Concierge, che scrive a chi l'ha appena compilato. */
+const LIVE_FORM = { id: '1146748391568901', name: 'Aston x Circle Madison 26-12-2026 · Veloce IT' };
+const LIVE_LOOKBACK_MS = 30 * 60_000;
+let livePageToken: { value: string; until: number } | null = null;
+
+/** Solo i contatti dell'ultima mezz'ora, senza toccare il CRM: una chiamata a Meta per lettura. */
+export async function fetchLiveLeads(now = Date.now()): Promise<{ configured: boolean; leads: FormLead[] }> {
+  const token = (process.env.META_LEADS_TOKEN || '').trim();
+  if (!token) return { configured: false, leads: [] };
+  if (!livePageToken || livePageToken.until < now) {
+    const page = await graphGet<{ access_token?: string }>(NIGHTLIFE_PAGE_ID, { fields: 'access_token' }, token);
+    livePageToken = { value: page.access_token || token, until: now + 30 * 60_000 };
+  }
+  const since = Math.floor((now - LIVE_LOOKBACK_MS) / 1000);
+  try {
+    const rows = await graphAll<MetaLeadRow>(
+      `${LIVE_FORM.id}/leads`,
+      {
+        fields: 'id,created_time,field_data,ad_name',
+        limit: '100',
+        filtering: JSON.stringify([{ field: 'time_created', operator: 'GREATER_THAN', value: since }]),
+      },
+      livePageToken.value,
+    );
+    const leads = rows.map((row) => parseMetaLead(row, LIVE_FORM.name));
+    return { configured: true, leads: leads.filter((l) => l.whatsapp && !isBlockedWhatsappRecipient(l.whatsapp)) };
+  } catch (error) {
+    livePageToken = null;
+    throw error;
+  }
 }
 
 export type MetaLeadsSyncResult = {
