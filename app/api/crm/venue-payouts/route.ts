@@ -24,7 +24,7 @@ import { promoteToPurchasedAfterVenuePaid } from '@/lib/crmOperations';
 import {
   getOrderById,
   listAllCartDrafts,
-  listAllOrders,
+  listAllOrdersStrict,
   readStripePayoutsSnapshot,
   saveOrder,
 } from '@/lib/single-pass/store';
@@ -57,7 +57,7 @@ export async function GET(request: Request) {
   if (denied) return denied;
 
   const [allOrders, allCarts, customerIndex, noMergeTokens, payoutsSnapshot] = await Promise.all([
-    listAllOrders(1000),
+    listAllOrdersStrict(1000),
     listAllCartDrafts(500),
     listCustomerIndex(),
     loadNoMergeTokens(),

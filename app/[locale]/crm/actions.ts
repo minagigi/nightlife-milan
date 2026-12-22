@@ -57,7 +57,8 @@ export async function updateCrmEmailPermission(formData: FormData): Promise<void
   if (!/^(?:[a-f0-9]{64}|eventbrite-[A-Za-z0-9_-]+)$/.test(contactId)) return;
   if (!PERMISSION_STATUSES.has(status)) return;
   await setCrmEmailMarketingStatus(contactId, status);
-  revalidatePath('/', 'layout');
+  // Solo le pagine del CRM: prima si svuotava la cache di tutto il sito pubblico.
+  revalidatePath('/[locale]/crm', 'layout');
   // Riscontro solo se il modulo dichiara la lingua: i moduli che non la mandano restano sulla pagina com'è oggi.
   const locale = String(formData.get('locale') || '').trim();
   if (locale) {

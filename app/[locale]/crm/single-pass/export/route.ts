@@ -8,7 +8,7 @@ import {
 } from '@/lib/crmFulfillment';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import { listAllOrdersStrict, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -35,7 +35,7 @@ export async function GET(request: Request) {
   const vista = (url.searchParams.get('vista') || 'all').trim();
 
   const [orders, payoutsSnapshot] = await Promise.all([
-    listAllOrders(1000),
+    listAllOrdersStrict(1000),
     readStripePayoutsSnapshot().catch(() => null),
   ]);
   const filtered = orders.filter((o) => {

@@ -1,6 +1,14 @@
 import crypto from 'node:crypto';
-import { del, get, list, put } from '@vercel/blob';
-import { mapWithConcurrency, readPrivateBlobJson } from '@/lib/blobPrivateRead';
+import { BlobPreconditionFailedError, del, get, list, put } from '@vercel/blob';
+import {
+  BlobBundleNotDroppedError,
+  clearBlobCollectionsForTests,
+  dropBlobBundleFor,
+  loadBlobCollection,
+  noteBlobWritten,
+} from '@/lib/blobCollection';
+import { BlobWriteConflictError, guardedUpdate, type BlobWriteCondition } from '@/lib/blobGuardedUpdate';
+import { mapWithConcurrency, readPrivateBlobJson, readPrivateBlobTextWithEtag } from '@/lib/blobPrivateRead';
 import { resolveOrderChannels } from './catalog';
 import type {
   AbandonedCartRecord,
@@ -113,6 +121,7 @@ export function singlePassBlobConfigured(): boolean {
 export function clearMemoryStoreForTests(): void {
   memoryBlobs.clear();
   memoryBinaryBlobs.clear();
+  clearBlobCollectionsForTests();
   orderCache.clear();
   recoveredOrderSummaries.clear();
   ordersSummariesCache = null;
@@ -174,13 +183,67 @@ async function writePrivateJson(pathname: string, value: unknown): Promise<void>
     return;
   }
   const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
-  await put(pathname, serialized, {
-    access: 'private',
-    addRandomSuffix: false,
-    allowOverwrite: true,
-    contentType: 'application/json',
-    token,
-  });
+  try {
+    await put(pathname, serialized, {
+      access: 'private',
+      addRandomSuffix: false,
+      allowOverwrite: true,
+      contentType: 'application/json',
+      token,
+    });
+  } finally {
+    // Anche in errore: la scrittura può essere arrivata lo stesso.
+    noteBlobWritten(pathname);
+  }
+}
+
+async function putConditional(pathname: string, value: unknown, condition: BlobWriteCondition): Promise<void> {
+  if ('unconditional' in condition) return writePrivateJson(pathname, value);
+  try {
+    await put(pathname, JSON.stringify(value), {
+      access: 'private',
+      addRandomSuffix: false,
+      ...('ifMatch' in condition
+        ? { allowOverwrite: true, ifMatch: condition.ifMatch }
+        : { allowOverwrite: false }),
+      contentType: 'application/json',
+      token: (process.env.BLOB_READ_WRITE_TOKEN || '').trim(),
+    });
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    if (error instanceof BlobPreconditionFailedError) throw new BlobWriteConflictError();
+    if (!('ifMatch' in condition) && /already exists|overwrite|conflict|409/i.test(message)) throw new BlobWriteConflictError();
+    throw error;
+  } finally {
+    noteBlobWritten(pathname);
+  }
+}
+
+/**
+ * Leggi, modifica e scrivi un documento del CRM senza coprire una modifica arrivata nel frattempo.
+ * `mutate` torna il documento nuovo o null per non scrivere; può girare più volte.
+ */
+export async function updateCrmBlobJson<T>(
+  pathname: string,
+  mutate: (current: T | null) => T | null,
+): Promise<T | null> {
+  if (!singlePassBlobConfigured()) {
+    const next = mutate(await readPrivateJson<T>(pathname));
+    if (next !== null) await writePrivateJson(pathname, next);
+    return next;
+  }
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  return guardedUpdate<T>(
+    {
+      async read() {
+        const got = await readPrivateBlobTextWithEtag(pathname, { token, useCache: false });
+        return got?.text ? { value: JSON.parse(got.text) as T, etag: got.etag } : { value: null, etag: got?.etag || '' };
+      },
+      write: (value, condition) => putConditional(pathname, value, condition),
+    },
+    mutate,
+    { label: pathname.split('/').slice(0, 3).join('/') },
+  );
 }
 
 async function deletePrivateBlob(pathname: string): Promise<void> {
@@ -193,9 +256,11 @@ async function deletePrivateBlob(pathname: string): Promise<void> {
     await del(pathname, { token });
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    if (/not found|404|BlobNotFoundError/i.test(message)) return;
-    throw error;
+    if (!/not found|404|BlobNotFoundError/i.test(message)) throw error;
+  } finally {
+    noteBlobWritten(pathname);
   }
+  await dropBlobBundleFor(pathname);
 }
 
 const cachedVaultMasterKeys = new Map<string, Buffer>();
@@ -565,7 +630,12 @@ export async function deleteOrderById(orderId: string): Promise<boolean> {
   if (!cleanId) return false;
 
   const existingOrder = await getOrderById(cleanId);
-  await deletePrivateBlob(orderStorageKey(cleanId));
+  // File cancellato ma copia veloce no: si completa la pulizia (indice, profilo, carrello) e poi si segnala.
+  let bundleError: unknown = null;
+  await deletePrivateBlob(orderStorageKey(cleanId)).catch((error) => {
+    if (!(error instanceof BlobBundleNotDroppedError)) throw error;
+    bundleError = error;
+  });
   orderCache.delete(cleanId);
   recoveredOrderSummaries.delete(cleanId);
   ordersSummariesCache = null;
@@ -595,6 +665,7 @@ export async function deleteOrderById(orderId: string): Promise<boolean> {
     await deleteCartDraftById(existingOrder.cartSessionId);
   }
 
+  if (bundleError) throw bundleError;
   return Boolean(existingOrder) || Boolean(current);
 }
 
@@ -844,16 +915,84 @@ async function readOrderForList(summary: SinglePassOrderSummary): Promise<Single
   return order;
 }
 
-export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
+const byCreatedDesc = (a: { createdAt: string }, b: { createdAt: string }) => b.createdAt.localeCompare(a.createdAt);
+
+/**
+ * Unisce i file letti dalla cartella con l'indice. L'indice serve da controllo: se conosce una versione più
+ * nuova di un ordine, o un ordine che la lista dei file non mostra ancora, quel file si legge dal vero.
+ */
+export async function mergeOrdersWithIndex(
+  summaries: SinglePassOrderSummary[],
+  files: Map<string, SinglePassOrder>,
+  readOrder: (id: string) => Promise<SinglePassOrder | null>,
+  skipIds: ReadonlySet<string> = new Set(),
+): Promise<{ orders: SinglePassOrder[]; unread: string[] }> {
+  const byId = new Map<string, SinglePassOrder>();
+  for (const order of files.values()) if (order?.id) byId.set(normalizeOrderIdKey(order.id), order);
+  const toCheck = summaries.filter((s) => {
+    const key = normalizeOrderIdKey(s.id);
+    if (skipIds.has(key)) return false;
+    const order = byId.get(key);
+    return !order || Boolean(s.updatedAt && s.updatedAt > (order.updatedAt || ''));
+  });
+  const unread: string[] = [];
+  await mapWithConcurrency(
+    toCheck,
+    32,
+    async (s) => {
+      const fresh = await readOrder(s.id);
+      if (fresh) byId.set(normalizeOrderIdKey(s.id), fresh);
+      // Nell'indice ma senza file: ordine cancellato, la voce orfana la toglie il recupero.
+      else byId.delete(normalizeOrderIdKey(s.id));
+    },
+    (_error, s) => unread.push(s.id),
+  );
+  return { orders: [...byId.values()].filter((o) => !isExcludedPreNov1Order(o)).sort(byCreatedDesc), unread };
+}
+
+/** Gli ordini più recenti e gli ID presenti ma non letti (archivio in errore): chi mostra totali lo deve dire. */
+export async function listAllOrdersDetailed(
+  limit = 500,
+): Promise<{ orders: SinglePassOrder[]; unread: string[] }> {
+  if (singlePassBlobConfigured()) {
+    const [summaries, files] = await Promise.all([
+      listAllOrderSummaries(),
+      loadBlobCollection<SinglePassOrder>(ORDERS_PREFIX).catch((error) => {
+        console.error('[orders] lista dei file non letta, uso l\'indice', error instanceof Error ? error.message : error);
+        return null;
+      }),
+    ]);
+    if (files) {
+      const failedIds = files.failed.map((p) => normalizeOrderIdKey(p.slice(ORDERS_PREFIX.length, -5)));
+      const merged = await mergeOrdersWithIndex(summaries, files.entries, getOrderById, new Set(failedIds));
+      return { orders: merged.orders.slice(0, limit), unread: [...failedIds, ...merged.unread] };
+    }
+  }
   const summaries = await listAllOrderSummaries();
+  const unread: string[] = [];
   const orders = await mapWithConcurrency(
     summaries.slice(0, limit),
     32,
     (s) => readOrderForList(s),
+    (_error, s) => unread.push(s.id),
   );
-  return orders
-    .filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o))
-    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  return {
+    orders: orders.filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o)).sort(byCreatedDesc),
+    unread,
+  };
+}
+
+export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
+  const { orders, unread } = await listAllOrdersDetailed(limit);
+  if (unread.length > 0) console.error(`[orders] ${unread.length} ordini non letti`);
+  return orders;
+}
+
+/** Per conti, pagamenti ed export: meglio un errore che un totale a cui manca un ordine. */
+export async function listAllOrdersStrict(limit = 500): Promise<SinglePassOrder[]> {
+  const { orders, unread } = await listAllOrdersDetailed(limit);
+  if (unread.length > 0) throw new Error(`${unread.length} ordini non letti dall'archivio: riprova tra poco`);
+  return orders;
 }
 
 /** Toglie dall'indice le voci senza file (best effort: un errore qui non ferma chi legge). */

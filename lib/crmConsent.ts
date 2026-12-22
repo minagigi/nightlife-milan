@@ -2,6 +2,7 @@
 // Lo leggono il recupero carrelli, la coda WhatsApp, gli invii manuali e l'export contatti.
 // Modulo senza dipendenze dagli altri moduli CRM (lo importa anche la coda WhatsApp).
 import crypto from 'node:crypto';
+import { loadBlobCollection } from '@/lib/blobCollection';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import {
   deleteCrmBlob,
@@ -126,6 +127,15 @@ function validDoc(doc: ContactBlockDoc | null): doc is ContactBlockDoc {
   return Boolean(doc && (doc.kind === 'phone' || doc.kind === 'email') && doc.value && Array.isArray(doc.sources));
 }
 
+function blocksFromDocs(docs: Array<ContactBlockDoc | null>): ContactBlocks {
+  const blocks: ContactBlocks = { phones: new Map(), emails: new Map() };
+  for (const doc of docs) {
+    if (!validDoc(doc)) continue;
+    (doc.kind === 'phone' ? blocks.phones : blocks.emails).set(doc.value, doc);
+  }
+  return blocks;
+}
+
 const CACHE_TTL_MS = 60_000;
 let cache: { at: number; blocks: ContactBlocks } | null = null;
 
@@ -140,6 +150,14 @@ export function resetContactBlocksCacheForTests(): void {
 export async function loadContactBlocks(opts: { fresh?: boolean } = {}): Promise<ContactBlocks> {
   const useCache = singlePassBlobConfigured() && !opts.fresh;
   if (useCache && cache && Date.now() - cache.at < CACHE_TTL_MS) return cache.blocks;
+  if (useCache) {
+    // Per mostrare le pagine: si rileggono solo i file cambiati. Gli invii passano `fresh` e leggono tutto.
+    const { entries, failed } = await loadBlobCollection<ContactBlockDoc>(CONTACT_BLOCK_PREFIX);
+    if (failed.length > 0) throw new Error('Registro dei blocchi non leggibile');
+    const blocks = blocksFromDocs([...entries.values()]);
+    cache = { at: Date.now(), blocks };
+    return blocks;
+  }
   const paths = new Set((await listCrmBlobPaths(CONTACT_BLOCK_PREFIX, 5000)).filter((p) => p.endsWith('.json')));
   // mapWithConcurrency scarta in silenzio le letture fallite: qui un blocco perso vorrebbe dire
   // scrivere a chi non va contattato, quindi un errore ferma tutto.
@@ -153,11 +171,7 @@ export async function loadContactBlocks(opts: { fresh?: boolean } = {}): Promise
     },
   );
   if (readError) throw new Error('Registro dei blocchi non leggibile');
-  const blocks: ContactBlocks = { phones: new Map(), emails: new Map() };
-  for (const doc of docs) {
-    if (!validDoc(doc)) continue;
-    (doc.kind === 'phone' ? blocks.phones : blocks.emails).set(doc.value, doc);
-  }
+  const blocks = blocksFromDocs(docs);
   if (singlePassBlobConfigured()) cache = { at: Date.now(), blocks };
   return blocks;
 }

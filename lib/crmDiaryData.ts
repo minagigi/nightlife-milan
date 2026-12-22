@@ -23,7 +23,7 @@ import {
   type DiaryEvent,
   type DiaryFilter,
 } from '@/lib/crmDiary';
-import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrdersDetailed } from '@/lib/single-pass/store';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 
 export type DiaryHomeData = {
@@ -34,6 +34,8 @@ export type DiaryHomeData = {
   profilesCapped: boolean;
   /** Almeno un profilo non si è letto: note e messaggi possono mancare. */
   partial: boolean;
+  /** Ordini presenti ma non letti: i totali della pagina non sono completi. */
+  unreadOrders: number;
   ordersCapped: boolean;
   /** Oltre `DIARY_MAX_EVENTS` righe: restano i giorni più recenti che ci stanno. */
   eventsCapped: boolean;
@@ -42,8 +44,8 @@ export type DiaryHomeData = {
 export async function loadDiaryHome(opts: { giorni: number; tipo: DiaryFilter; now?: Date }): Promise<DiaryHomeData> {
   const now = opts.now || new Date();
   const sinceIso = diaryWindowStart(now, opts.giorni);
-  const [orders, carts, index, recoveryState, noMergeTokens, contactBlocks] = await Promise.all([
-    listAllOrders(1000),
+  const [{ orders, unread }, carts, index, recoveryState, noMergeTokens, contactBlocks] = await Promise.all([
+    listAllOrdersDetailed(1000),
     listAllCartDrafts(500),
     listCustomerIndex(),
     readAbandonedRecoveryState(),
@@ -59,7 +61,7 @@ export async function loadDiaryHome(opts: { giorni: number; tipo: DiaryFilter; n
   if (diaryFilterNeedsProfiles(opts.tipo)) {
     const chosen = selectDiaryProfileIds(index, sinceIso, DIARY_PROFILE_CAP);
     profilesCapped = chosen.capped;
-    const read = await mapWithConcurrency(chosen.ids, 8, (id) => readCustomerProfile(id), () => {
+    const read = await mapWithConcurrency(chosen.ids, DIARY_PROFILE_CAP, (id) => readCustomerProfile(id), () => {
       partial = true;
     });
     profiles = read.filter((p): p is CrmCustomerProfile => p !== null);
@@ -91,6 +93,7 @@ export async function loadDiaryHome(opts: { giorni: number; tipo: DiaryFilter; n
     orders,
     profilesCapped,
     partial,
+    unreadOrders: unread.length,
     ordersCapped: orders.length >= 1000,
     eventsCapped: capped.capped,
   };

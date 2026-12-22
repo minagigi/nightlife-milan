@@ -5,6 +5,7 @@ import type { ReactNode } from 'react';
 import '../../crm.css';
 import CrmBackLink from '@/components/crm/CrmBackLink';
 import CrmNav from '@/components/crm/CrmNav';
+import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import CrmDocumentUploadFields from '@/components/crm/CrmDocumentUploadFields';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
@@ -19,7 +20,6 @@ import { followUpDay, followUpLabel, followUpStateOf, removableContacts } from '
 import { loadContactBlocks } from '@/lib/crmConsent';
 import {
   LEAD_STAGES,
-  loadNoMergeTokens,
   readCustomerProfile,
   readMergedCustomerProfile,
   type CrmCustomerProfile,
@@ -1024,13 +1024,30 @@ export default async function Customer360Page({
 }) {
   const [{ locale, id }, query] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
+  // Ciò che non dipende dal cliente si legge insieme all'elenco: una sola attesa invece di quattro in fila.
+  const independent = Promise.all([
+    // Solo per lo Storico: se non si leggono, la scheda si apre lo stesso senza solleciti e blocchi nello Storico.
+    readAbandonedRecoveryState().catch(() => null),
+    loadContactBlocks().catch(() => null),
+    readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
+    readStripePayoutsSnapshot().catch(() => null),
+  ]);
   const { workspace, customer } = await loadCustomer360(id);
   if (!customer) notFound();
+  const noMergeTokens = workspace.noMergeTokens || new Set<string>();
 
-  const profile: CrmCustomerProfile | null = await readMergedCustomerProfile(
-    customer.profile?.id || customer.id,
-    [customer.id, ...(customer.profileIds || []), ...customer.aliasIds],
-  );
+  const holderIds = [...new Set([customer.id, ...(customer.profileIds || [])])];
+  const [profile, holderRead, blockView, [recoveryState, contactBlocks, crmDb, payoutsSnapshot]] = await Promise.all([
+    readMergedCustomerProfile(customer.profile?.id || customer.id, [
+      customer.id,
+      ...(customer.profileIds || []),
+      ...customer.aliasIds,
+    ]),
+    Promise.all(holderIds.map((pid) => readCustomerProfile(pid).catch(() => null))),
+    loadContactBlockView(customer),
+    independent,
+  ]);
+  const holderProfiles = holderRead.filter((p): p is CrmCustomerProfile => Boolean(p));
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const langParam = typeof query.lingua === 'string' ? query.lingua : '';
   const lang: CrmTemplateLang = isTemplateLang(langParam)
@@ -1045,15 +1062,6 @@ export default async function Customer360Page({
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
   const back = safeCrmBackHref(query.back, crmPath);
-  const [blockView, noMergeTokens, recoveryState, contactBlocks, crmDb, payoutsSnapshot] = await Promise.all([
-    loadContactBlockView(customer),
-    loadNoMergeTokens().catch(() => new Set<string>()),
-    // Solo per lo Storico: se non si leggono, la scheda si apre lo stesso senza solleciti e blocchi nello Storico.
-    readAbandonedRecoveryState().catch(() => null),
-    loadContactBlocks().catch(() => null),
-    readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
-    readStripePayoutsSnapshot().catch(() => null),
-  ]);
   // Registro non leggibile: si mostra comunque la casella di conferma, il server decide.
   const doNotContact = !blockView || blockView.level === 'doNotContact';
   const keep = { customerId: customer.id, locale, back, lingua };
@@ -1065,10 +1073,6 @@ export default async function Customer360Page({
   const followUpReason = followUpAt ? (followSource?.followUpReason || '').trim() : '';
   const followState = followUpStateOf(followUpAt, todayInRome(now));
 
-  const holderIds = [...new Set([customer.id, ...(customer.profileIds || [])])];
-  const holderProfiles = (await Promise.all(holderIds.map((pid) => readCustomerProfile(pid).catch(() => null)))).filter(
-    (p): p is CrmCustomerProfile => Boolean(p),
-  );
   const contactRows = removableContacts(
     customer,
     holderProfiles.map((p) => ({ id: p.id, emails: p.emails, phones: p.phones, fromConcierge: Boolean(p.conciergeLead) })),
@@ -1110,6 +1114,7 @@ export default async function Customer360Page({
     <main className="crm-shell c360 c360-page">
       <div className="c360-wrap c360-scheda">
         <CrmNav crmPath={crmPath} active="clienti" />
+        <CrmUnreadNotice count={workspace.unreadOrders || 0} />
         <CrmUrlCleaner keys={['esito', 'upload']} />
         <nav className="c360-row" aria-label="Navigazione CRM">
           <CrmBackLink className="c360-btn c360-btn--ghost" crmPath={crmPath} back={back} />

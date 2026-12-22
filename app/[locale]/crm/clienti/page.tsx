@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import CrmNav from '@/components/crm/CrmNav';
+import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
@@ -23,7 +24,7 @@ import { loadContactBlocks } from '@/lib/crmConsent';
 import { LEAD_STAGES, buildCustomer360List, listCustomerIndex, loadNoMergeTokens } from '@/lib/crmCustomer360';
 import { CRM_VIP_LABELS, paginateRows } from '@/lib/crmListParams';
 import { todayInRome } from '@/lib/eventDateParse';
-import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrdersDetailed } from '@/lib/single-pass/store';
 import { completeFollowUpAction, createClientAction, setFollowUpAction } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -78,8 +79,8 @@ export default async function CrmClientiPage({
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const now = new Date();
 
-  const [orders, carts, index, noMergeTokens, blocks] = await Promise.all([
-    listAllOrders(1000),
+  const [{ orders, unread: unreadOrders }, carts, index, noMergeTokens, blocks] = await Promise.all([
+    listAllOrdersDetailed(1000),
     listAllCartDrafts(500),
     listCustomerIndex(),
     loadNoMergeTokens(),
@@ -123,6 +124,7 @@ export default async function CrmClientiPage({
       <CrmUrlCleaner keys={['esito', 'nuovo']} rememberList />
       <div className="c360-wrap c360-clienti">
         <CrmNav crmPath={crmPath} active="clienti" />
+        <CrmUnreadNotice count={unreadOrders.length} />
 
         <header className="crm-diary-head">
           <h1 className="c360-display">Clienti ({allRows.length})</h1>

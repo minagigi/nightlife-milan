@@ -30,7 +30,7 @@ import { readCrmDatabase } from '@/lib/crmStore';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { resolveOrderChannels } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrdersStrict, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import type { AbandonedCartRecord, SinglePassOrder, StripePayoutsSnapshot } from '@/lib/single-pass/types';
 
 export const runtime = 'nodejs';
@@ -151,7 +151,7 @@ export async function GET(request: Request) {
 
   const [orders, carts, crmDb, recoveryState, payoutsSnapshot, customerIndex, noMergeTokens, contactBlocks] =
     await Promise.all([
-      listAllOrders(1000),
+      listAllOrdersStrict(1000),
       listAllCartDrafts(500),
       readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
       readAbandonedRecoveryState(),

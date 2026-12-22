@@ -1,6 +1,7 @@
 // Scheda Cliente 360: un cliente = tutte le sue vendite (sito, Concierge Stripe, link), carrelli,
 // lead WhatsApp, note, invii e documenti. Identità unita per email normalizzata e WhatsApp in cifre.
 import crypto from 'node:crypto';
+import { BlobWriteConflictError } from '@/lib/blobGuardedUpdate';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import {
@@ -19,6 +20,7 @@ import {
   listCrmBlobPaths,
   readCrmBlobJson,
   singlePassBlobConfigured,
+  updateCrmBlobJson,
   writeCrmBlobJson,
 } from '@/lib/single-pass/store';
 import type {
@@ -317,21 +319,28 @@ export async function insertMissingCustomerIndexEntries(candidates: CrmCustomerI
   ).filter((e): e is CrmCustomerIndexEntry => Boolean(e));
   if (verified.length === 0) return;
 
-  const latest = (await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH)) || doc;
-  const latestIds = new Set(latest.customers.map((c) => c.id));
-  const toInsert = verified.filter((e) => !latestIds.has(e.id));
-  if (toInsert.length === 0) return;
+  const saved = await updateCustomerIndex((customers) => {
+    const present = new Set(customers.map((c) => c.id));
+    const toInsert = verified.filter((e) => !present.has(e.id));
+    return toInsert.length > 0 ? [...toInsert, ...customers] : null;
+  });
+  if (saved) for (const e of verified) recoveredProfiles.delete(e.id);
+}
 
-  const customers = [...toInsert, ...latest.customers];
-  await writeCrmBlobJson(PROFILES_INDEX_PATH, {
-    version: 1,
-    updatedAt: new Date().toISOString(),
-    customers,
-  } satisfies ProfilesIndexDoc);
-  for (const e of toInsert) recoveredProfiles.delete(e.id);
-  if (singlePassBlobConfigured()) {
-    customerIndexCache = { at: Date.now(), entries: customers };
-  }
+/**
+ * Unico punto che riscrive l'indice clienti: se un'altra richiesta (bot, chiamate, seconda scheda) lo cambia
+ * nel frattempo, si rilegge e si riapplica la modifica. Torna false se non c'era nulla da scrivere.
+ */
+async function updateCustomerIndex(
+  change: (customers: CrmCustomerIndexEntry[]) => CrmCustomerIndexEntry[] | null,
+): Promise<boolean> {
+  const saved = await updateCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH, (doc) => {
+    const customers = change(doc?.customers || []);
+    return customers ? { version: 1 as const, updatedAt: new Date().toISOString(), customers } : null;
+  });
+  if (!saved) return false;
+  if (singlePassBlobConfigured()) customerIndexCache = { at: Date.now(), entries: saved.customers };
+  return true;
 }
 
 async function runProfileSweepOnce(knownIds?: { has(key: string): boolean }): Promise<void> {
@@ -432,20 +441,20 @@ export function resetCustomerIndexSweepForTests(): void {
 
 export async function upsertIndexEntries(entries: CrmCustomerIndexEntry[]): Promise<void> {
   if (entries.length === 0) return;
-  const doc = (await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH)) || {
-    version: 1 as const,
-    updatedAt: '',
-    customers: [],
-  };
-  const ids = new Set(entries.map((e) => e.id));
-  const customers = [...entries, ...doc.customers.filter((c) => !ids.has(c.id))];
-  await writeCrmBlobJson(PROFILES_INDEX_PATH, {
-    version: 1,
-    updatedAt: new Date().toISOString(),
-    customers,
-  } satisfies ProfilesIndexDoc);
-  if (singlePassBlobConfigured()) {
-    customerIndexCache = { at: Date.now(), entries: customers };
+  try {
+    await updateCustomerIndex((customers) => {
+      const current = new Map(customers.map((c) => [c.id, c]));
+      // Una voce già più recente (altra richiesta arrivata prima) non torna indietro.
+      const newer = entries.filter((e) => (current.get(e.id)?.updatedAt || '') <= (e.updatedAt || ''));
+      if (newer.length === 0) return null;
+      const ids = new Set(newer.map((e) => e.id));
+      return [...newer, ...customers.filter((c) => !ids.has(c.id))];
+    });
+  } catch (error) {
+    if (!(error instanceof BlobWriteConflictError)) throw error;
+    // I profili sono già salvi: l'elenco si riallinea alla modifica successiva, senza far ripetere l'azione.
+    customerIndexCache = null;
+    console.error('[customers-index] voci non aggiornate', entries.length);
   }
 }
 
@@ -453,21 +462,11 @@ export async function removeCustomerFromIndex(id: string): Promise<void> {
   if (isCustomerId(id)) {
     await deleteCrmBlob(profilePath(id));
   }
-  const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
   recoveredProfiles.delete(id);
-  if (!doc) {
-    customerIndexCache = null;
-    return;
-  }
-  const remaining = doc.customers.filter((c) => c.id !== id);
-  await writeCrmBlobJson(PROFILES_INDEX_PATH, {
-    ...doc,
-    updatedAt: new Date().toISOString(),
-    customers: remaining,
-  });
-  if (singlePassBlobConfigured()) {
-    customerIndexCache = { at: Date.now(), entries: remaining };
-  }
+  customerIndexCache = null;
+  await updateCustomerIndex((customers) =>
+    customers.some((c) => c.id === id) ? customers.filter((c) => c.id !== id) : null,
+  );
 }
 
 function hasConciergeLeadData(lead?: CrmConciergeLead): boolean {
@@ -567,11 +566,7 @@ export async function purgeOrphanPreNov1CustomerProfiles(
 
   if (deletedIds.length > 0 && doc) {
     const delSet = new Set(deletedIds);
-    await writeCrmBlobJson(PROFILES_INDEX_PATH, {
-      version: 1,
-      updatedAt: new Date().toISOString(),
-      customers: doc.customers.filter((c) => !delSet.has(c.id)),
-    } satisfies ProfilesIndexDoc);
+    await updateCustomerIndex((customers) => customers.filter((c) => !delSet.has(c.id)));
   }
 
   return deletedIds;
@@ -584,17 +579,24 @@ export async function updateCustomerProfile(
   opts: { skipIndex?: boolean } = {},
 ): Promise<CrmCustomerProfile> {
   if (!isCustomerId(id)) throw new Error('ID cliente non valido');
-  const nowIso = new Date().toISOString();
-  const profile = (await readCustomerProfile(id)) || emptyProfile(id, nowIso);
-  mutate(profile);
-  profile.updatedAt = nowIso;
-  profile.emails = [...new Set(profile.emails.map(normalizeCustomerEmail).filter(Boolean))];
-  profile.phones = [...new Set(profile.phones.map(normalizeWhatsappDigits).filter(Boolean))];
-  profile.tags = [...new Set(profile.tags.map((t) => t.trim()).filter(Boolean))].slice(0, 20);
-  profile.notes = profile.notes.slice(0, 300);
-  profile.communications = profile.communications.slice(0, 300);
-  profile.activity = profile.activity.slice(0, 500);
-  await writeCrmBlobJson(profilePath(id), profile);
+  // Bot, chiamate e operatore scrivono sullo stesso profilo: se cambia nel frattempo si riparte da quello nuovo.
+  const saved = await updateCrmBlobJson<CrmCustomerProfile>(profilePath(id), (current) => {
+    const startIso = new Date().toISOString();
+    const profile = current || emptyProfile(id, startIso);
+    const previous = Date.parse(current?.updatedAt || '') || 0;
+    mutate(profile);
+    // Sempre dopo la versione riletta, altrimenti l'indice terrebbe la voce dell'altra scrittura.
+    profile.updatedAt = new Date(Math.max(Date.parse(startIso), previous + 1)).toISOString();
+    profile.emails = [...new Set(profile.emails.map(normalizeCustomerEmail).filter(Boolean))];
+    profile.phones = [...new Set(profile.phones.map(normalizeWhatsappDigits).filter(Boolean))];
+    profile.tags = [...new Set(profile.tags.map((t) => t.trim()).filter(Boolean))].slice(0, 20);
+    profile.notes = profile.notes.slice(0, 300);
+    profile.communications = profile.communications.slice(0, 300);
+    profile.activity = profile.activity.slice(0, 500);
+    return profile;
+  });
+  if (!saved) throw new Error('Profilo cliente non salvato');
+  const profile = saved;
   if (!opts.skipIndex) await upsertIndexEntries([toIndexEntry(profile)]);
   return profile;
 }

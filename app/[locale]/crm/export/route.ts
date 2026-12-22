@@ -38,7 +38,8 @@ export async function GET(request: Request) {
   const vip = parseVipFilter(url.searchParams.get('vip'));
   const [database, blocks, workspace] = await Promise.all([
     readCrmDatabase(),
-    loadContactBlocks(),
+    // Un file che esce dal CRM: i blocchi si leggono dal vero, mai dalla copia.
+    loadContactBlocks({ fresh: true }),
     all || vip !== 'all' ? loadCrmWorkspace() : Promise.resolve(null),
   ]);
   const contacts = filterCrmContacts(database, {

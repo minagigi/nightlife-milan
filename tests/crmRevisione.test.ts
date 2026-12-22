@@ -48,6 +48,12 @@ stubModule('../lib/single-pass/store', {
     await store.writeCrmBlobJson(pathname, value);
     await hooks.afterWrite?.(pathname, value);
   },
+  // I profili passano dalla scrittura protetta (22 dic 2026): conta come una scrittura.
+  updateCrmBlobJson: async <T>(pathname: string, mutate: (current: T | null) => T | null) => {
+    const saved = await store.updateCrmBlobJson<T>(pathname, mutate);
+    if (saved !== null) writes.push(pathname);
+    return saved;
+  },
   listAllOrdersWithStats: (limit?: number, deps?: Parameters<Store['listAllOrdersWithStats']>[1]) =>
     store.listAllOrdersWithStats(limit, hooks.readOrder ? { readOrder: hooks.readOrder } : deps),
 });

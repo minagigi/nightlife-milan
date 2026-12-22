@@ -5,6 +5,7 @@ import {
   type PrCommissionState,
 } from '@/lib/crmPrCommissions';
 import CrmNav from '@/components/crm/CrmNav';
+import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
@@ -27,7 +28,7 @@ import { todayInRome } from '@/lib/eventDateParse';
 
 /**
  * Home del CRM: i fatti in ordine di tempo, dal più recente, divisi per giorno.
- * Pagina chiara `c360`; nessuno script nel browser.
+ * Pagina chiara `c360`; i link restano normali, il cambio pagina veloce sta in CrmSoftNav (layout).
  */
 export default function CrmDiaryHome({
   crmPath,
@@ -68,6 +69,7 @@ export default function CrmDiaryHome({
     <main className="crm-shell c360 c360-page">
       <div className="c360-wrap">
         <CrmNav crmPath={crmPath} active="diario" />
+        <CrmUnreadNotice count={data.unreadOrders} />
 
         <header className="crm-diary-head">
           <h1 className="c360-display">Diario</h1>

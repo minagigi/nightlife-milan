@@ -33,11 +33,12 @@ import { computeTotalProfit, summarizePrCommissions } from '@/lib/crmPrCommissio
 import { readPrCommissionState } from '@/lib/crmPrCommissionsStore';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmNav from '@/components/crm/CrmNav';
+import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { localePrefix } from '@/lib/i18n/locales';
 import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrdersDetailed, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import { getStripeCredentialStatus } from '@/lib/single-pass/stripe';
 import {
   deleteOrderAction,
@@ -109,7 +110,7 @@ export default async function CrmSinglePassPage({
   const [{ locale }, sp] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
   const [
-    allOrders,
+    { orders: allOrders, unread: unreadOrders },
     allCartDrafts,
     gatewayStatus,
     database,
@@ -119,7 +120,7 @@ export default async function CrmSinglePassPage({
     payoutsSnapshot,
     prCommissionState,
   ] = await Promise.all([
-    listAllOrders(1000),
+    listAllOrdersDetailed(1000),
     listAllCartDrafts(500),
     getStripeCredentialStatus(),
     readCrmDatabase({ allowCachedFallbackOn5xx: true }),
@@ -319,6 +320,7 @@ export default async function CrmSinglePassPage({
       <CrmUrlCleaner keys={['esito']} />
       <div className="mx-auto max-w-7xl space-y-8">
         <CrmNav crmPath={locale === 'en' ? '/crm' : `/${locale}/crm`} active="analisi" />
+        <CrmUnreadNotice count={unreadOrders.length} />
         {/* Header & Quick Nav */}
         <header className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
           <div>

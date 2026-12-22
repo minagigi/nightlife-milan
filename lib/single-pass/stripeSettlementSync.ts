@@ -10,7 +10,7 @@ import {
 import {
   NLM_CRM_MIN_ORDER_UNIX,
   getOrderById,
-  listAllOrders,
+  listAllOrdersStrict,
   patchOrderStripeAccounting,
   readStripePayoutsSnapshot,
   readStripeVaultConfig,
@@ -499,7 +499,7 @@ export async function syncStripeSettlementsAndPayouts(opts: {
   await writeStripePayoutsSnapshot(nextSnapshot);
 
   // 3. Backfill / refresh ordini pagati e rimborsati (scritture sequenziali con rilettura atomica)
-  const allOrders = await listAllOrders(1000);
+  const allOrders = await listAllOrdersStrict(1000);
   const candidates = allOrders.filter(
     (o) => o.status === 'paid' || (o.status === 'cancelled' && Boolean(o.paidAt)),
   );

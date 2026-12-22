@@ -5,7 +5,7 @@ import { markExternalSalePaidToVenue, recordExternalSale } from '@/lib/crmExtern
 import type { ExternalSaleInput } from '@/lib/crmExternalSales';
 import { summarizePrCommissions, type PrOrderCommissionOverride } from '@/lib/crmPrCommissions';
 import { patchPrOrderCommission, readPrCommissionState } from '@/lib/crmPrCommissionsStore';
-import { listAllOrders } from '@/lib/single-pass/store';
+import { listAllOrdersStrict } from '@/lib/single-pass/store';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -13,7 +13,7 @@ export const dynamic = 'force-dynamic';
 export async function GET(request: Request) {
   const denied = await requireCrmApiAccess(request, { allowMachine: true, mutating: false });
   if (denied) return denied;
-  const [orders, state] = await Promise.all([listAllOrders(1000), readPrCommissionState()]);
+  const [orders, state] = await Promise.all([listAllOrdersStrict(1000), readPrCommissionState()]);
   const summary = summarizePrCommissions(orders, state);
   return privateJson({ ok: true, summary, state }, 200);
 }

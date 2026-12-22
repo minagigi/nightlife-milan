@@ -53,6 +53,14 @@ export async function readPrivateBlobText(
   pathname: string,
   options: ReadPrivateBlobOptions = {},
 ): Promise<string | null> {
+  return (await readPrivateBlobTextWithEtag(pathname, options))?.text ?? null;
+}
+
+/** Testo e versione del file: la versione serve a scrivere solo se nel frattempo non è cambiato. */
+export async function readPrivateBlobTextWithEtag(
+  pathname: string,
+  options: ReadPrivateBlobOptions = {},
+): Promise<{ text: string; etag: string } | null> {
   const token = (options.token ?? process.env.BLOB_READ_WRITE_TOKEN ?? '').trim();
   if (!token) return null;
 
@@ -79,7 +87,8 @@ export async function readPrivateBlobText(
         return null;
       }
       // Consume the body inside the retry loop so mid-stream resets are also retried
-      return await new Response(result.stream).text();
+      const text = await new Response(result.stream).text();
+      return { text, etag: (result.blob?.etag || '').replace(/^W\//, '') };
     } catch (error) {
       if (isBlobNotFoundError(error)) {
         return null;

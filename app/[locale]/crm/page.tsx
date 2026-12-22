@@ -71,6 +71,7 @@ import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import CrmDiaryHome from '@/components/crm/CrmDiaryHome';
 import CrmNav from '@/components/crm/CrmNav';
+import CrmUnreadNotice from '@/components/crm/CrmUnreadNotice';
 import { isDiaryHome, parseDiaryParams } from '@/lib/crmDiary';
 import { loadDiaryHome } from '@/lib/crmDiaryData';
 import {
@@ -110,7 +111,7 @@ import {
   resolveOrderChannels,
 } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrdersDetailed, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import { getStripeCredentialStatus } from '@/lib/single-pass/stripe';
 import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
 import {
@@ -497,7 +498,7 @@ export default async function CrmPage({
 
   const [
     database,
-    allOrders,
+    { orders: allOrders, unread: unreadOrders },
     allCartDrafts,
     gatewayStatus,
     customerIndex,
@@ -508,7 +509,7 @@ export default async function CrmPage({
     prCommissionState,
   ] = await Promise.all([
     readCrmDatabase({ allowCachedFallbackOn5xx: true }),
-    listAllOrders(1000),
+    listAllOrdersDetailed(1000),
     listAllCartDrafts(500),
     getStripeCredentialStatus(),
     listCustomerIndex(),
@@ -559,6 +560,7 @@ export default async function CrmPage({
         <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList />
         <div className="c360-wrap">
           <CrmNav crmPath={crmPath} active={crmNavKeyForHome(queryParams)} />
+          <CrmUnreadNotice count={unreadOrders.length} />
           <header className="c360-row" style={{ justifyContent: 'space-between' }}>
             <h1 className="c360-display">CRM Nightlife Milan</h1>
             <a className="c360-btn c360-btn--ghost" href={`${crmPath}?vista=ecommerce`}>
@@ -1061,6 +1063,7 @@ export default async function CrmPage({
       <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList ensure={{ vista: 'ecommerce' }} />
       <div className="mx-auto max-w-[1540px] space-y-6">
         <CrmNav crmPath={crmPath} active={crmNavKeyForHome(normalizedQueryParams)} />
+        <CrmUnreadNotice count={unreadOrders.length} />
         {/* Top Header */}
         <header className="flex flex-col gap-5 border-b border-white/15 pb-6 xl:flex-row xl:items-end xl:justify-between">
           <div>

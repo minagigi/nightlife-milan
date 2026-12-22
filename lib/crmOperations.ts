@@ -89,7 +89,7 @@ import {
   deleteCrmBlob,
   getOrderById,
   listAllCartDrafts,
-  listAllOrders,
+  listAllOrdersDetailed,
   readCrmBlobBinary,
   readCrmBlobJson,
   writeCrmBlobJson,
@@ -125,6 +125,8 @@ const VENUE_PAYOUT_STATUSES = new Set<VenuePayoutStatus>(['to_pay', 'paid', 'not
 
 export type CrmWorkspace = {
   orders: SinglePassOrder[];
+  /** Ordini presenti ma non letti dall'archivio. */
+  unreadOrders?: number;
   carts: AbandonedCartRecord[];
   customers: Customer360[];
   profiles: CrmCustomerIndexEntry[];
@@ -132,14 +134,15 @@ export type CrmWorkspace = {
 };
 
 export async function loadCrmWorkspace(): Promise<CrmWorkspace> {
-  const [orders, carts, profiles, noMergeTokens] = await Promise.all([
-    listAllOrders(1000),
+  const [{ orders, unread }, carts, profiles, noMergeTokens] = await Promise.all([
+    listAllOrdersDetailed(1000),
     listAllCartDrafts(500),
     listCustomerIndex(),
     loadNoMergeTokens(),
   ]);
   return {
     orders,
+    unreadOrders: unread.length,
     carts,
     profiles,
     noMergeTokens,
