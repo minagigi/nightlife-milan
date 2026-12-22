@@ -22,6 +22,7 @@ import {
   STOREFRONT_VENUES,
 } from '@/lib/single-pass/catalog';
 import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
+import { singlePassOfferPrice } from '@/lib/single-pass/offerPrice';
 import {
   getSinglePassPageExtras35,
   localizeVenueAgeRange35,
@@ -120,7 +121,7 @@ export default async function SinglePassPage({
       offers: {
         '@type': 'Offer',
         url: skuUrl,
-        price: (sku.basePriceCents / 100).toFixed(2),
+        price: singlePassOfferPrice(sku),
         priceCurrency: 'EUR',
         priceValidUntil: '2026-12-31',
         itemCondition: 'https://schema.org/NewCondition',
