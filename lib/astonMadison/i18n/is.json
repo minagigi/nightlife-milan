@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle á Madison Milano: urban- og reggaetonkvöld, laugardaginn 26. desember",
     "shortDescription": "Aðfaranótt sunnudagsins 27. desember, frá 00:00 til 05:00, opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: reggaeton, dembow og urban með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Bókað og staðfest eingöngu á WhatsApp +39 351 912 7047.",
-    "seoSummary": "Aston × Circle er urban- og reggaetonkvöldið á Madison Milano (Via Giovanni da Udine 28) aðfaranótt sunnudagsins 27. desember 2026, frá 00:00 til 05:00. Við plötuspilarana eru Willy El Coyote og Racca, sérstakur skipuleggjandi er Tonino Glory. Aðgangur fyrir konur frír með drykk, fyrir karla 15 € með drykk; borð Pista 250 € (5 manns), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tony Montana 10.000 € (15). Hver bókun gildir aðeins eftir staðfestingu á WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle er urban- og reggaetonkvöldið á Madison Milano (Via Giovanni da Udine 28) aðfaranótt sunnudagsins 27. desember 2026, frá 00:00 til 05:00. Við plötuspilarana eru Willy El Coyote og Racca, sérstakur skipuleggjandi er Tonino Glory. Aðgangur fyrir konur frír með drykk, fyrir karla 15 € með drykk; borð Pista 250 € (5 manns), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tonino 10.000 € (15). Hver bókun gildir aðeins eftir staðfestingu á WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Nóttina eftir jól skiptir Madison um ham",
     "intro_p1": "Madison við Via Giovanni da Udine 28 er rótgróinn dansstaður í norðvesturhluta Mílanó, með tvo stóra sali, svalir úr smíðajárni og upplýstan gosbrunn. Aðfaranótt sunnudagsins 27. desember tekur Aston, latin- og urbankvöldin, staðinn yfir ásamt Circle-hópnum. Dansað er frá 00:00 til 05:00: reggaeton, dembow, trap og urban frá fyrsta lagi til þess síðasta.",
-    "intro_p2": "Í eina nótt verður Madison klúbbur í Vice City, eins og beint úr GTA VI: bleik og túrkísblá neonljós, pálmar, speglar og gull, gosbrunnurinn endurgerður í Tony Montana-stíl og borð til að poppa kampavín allt í kringum dansgólfið. Sérstakur skipuleggjandi kvöldsins er áhrifavaldurinn Tonino Glory.",
+    "intro_p2": "Í eina nótt verður Madison klúbbur í Vice City, eins og beint úr GTA VI: bleik og túrkísblá neonljós, pálmar, speglar og gull, gosbrunnurinn endurgerður í gulli og borð til að poppa kampavín allt í kringum dansgólfið. Sérstakur skipuleggjandi kvöldsins er áhrifavaldurinn Tonino Glory.",
     "h2_lineup": "Hver spilar og hver skipuleggur",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton og dembow sem fyllir dansgólfið.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hipphopp og ítalskt trap.",
@@ -22,7 +22,7 @@
     "row_prive": "Borð Privé",
     "row_superprive": "Borð Super Privé, með gestum kvöldsins",
     "row_elite": "Borð Elite",
-    "row_tony": "Borð Tony Montana, það er aðeins eitt",
+    "row_tonino": "Borð Tonino, það er aðeins eitt",
     "people_one": "1 manneskja",
     "people_n": "{n} manns",
     "free": "Frítt",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Tveir salir opnir, með reggaeton, dembow og urban til 05:00.",
       "Sýning með dönsurum og dansstúlkum á pöllunum og sviðinu.",
-      "Myndakassi í GTA VI- og Scarface-stíl fyrir Tony Montana-mynd, fyrir stelpur og stráka.",
+      "Myndakassi í GTA VI-stíl, fyrir stelpur og stráka.",
       "Super Privé í kringum gosbrunn Madison, endurgerðan í gulli, með gestum kvöldsins.",
       "Borð með flöskum og stjörnuljósum allt í kringum dansgólfið."
     ],
@@ -68,7 +68,7 @@
       "Opinbert plakat Aston × Circle á Madison Milano, laugardaginn 26. desember frá 00:00, guest DJ Willy El Coyote og Racca",
       "Privé á Madison í kringum gosbrunninn endurgerðan í gulli, með borðum, kampavíni og logandi stjörnuljósum",
       "Dansarar á sviðinu á Madison fyrir framan Aston-merkið á LED-veggnum, gestir taka þær upp á símann",
-      "Myndakassi í GTA VI- og Scarface-stíl á Madison, strákar og stelpur stilla sér upp við LED-vegg með pálmum",
+      "Myndakassi í GTA VI-stíl á Madison, strákar og stelpur stilla sér upp við LED-vegg með pálmum",
       "Plötusnúður við spilarana á Madison með risastóru Aston-merki og fullu dansgólfi með hendur á lofti"
     ],
     "h2_venue": "Staðurinn: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Hvað kosta borðin og fyrir hve marga eru þau?",
-        "Pista 250 € fyrir 5 manns, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tony Montana 10.000 € fyrir 15. Við verðið bætist Concierge-þjónusta og færslugjöld (20%)."
+        "Pista 250 € fyrir 5 manns, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Við verðið bætist Concierge-þjónusta og færslugjöld (20%)."
       ],
       [
         "Get ég bókað beint á vefnum?",
@@ -116,7 +116,7 @@
     "rooms_p1": "Aðalsalurinn er með gljáandi og breitt dansgólf, gylltar súlur, ljósagrindur og diskókúlu í miðjunni. Innst er sviðið. Meðfram annarri hliðinni liggja svalir með handriði úr smíðajárni og rauðum hægindastólum: þaðan sérðu allt dansgólfið ofan frá, og það er besti staðurinn fyrir þá sem vilja sitja án þess að missa af neinu.",
     "rooms_p2": "Seinni salurinn er minni og notalegri, með annað svið, eigin ljósagrindur og ljósaturna og bar upplýstan með bleikum LED-ljósum. Þegar báðir salirnir eru í gangi ferðu á milli tónlistarstefna á nokkrum skrefum án þess að fara út af staðnum.",
     "h3_fountain": "Gosbrunnurinn",
-    "fountain_p": "Það sem allir taka mynd af er gosbrunnurinn: gegnsær turn á mörgum hæðum, lýstur upp neðan frá, í miðju rauða teppinu. Á Aston × Circle-kvöldinu verður hann hjarta Super Privé, endurgerður í gulli í Tony Montana-stíl.",
+    "fountain_p": "Það sem allir taka mynd af er gosbrunnurinn: gegnsær turn á mörgum hæðum, lýstur upp neðan frá, í miðju rauða teppinu. Á Aston × Circle-kvöldinu verður hann hjarta Super Privé, endurgerður í gulli.",
     "h3_prive": "Privé og borðin",
     "prive_p": "Í privé eru raðir af lágum sófum og hvítum smáborðum milli rauðu súlnanna, auk svæðis með handriði og háum borðum. Þar er líka pallur með handriði fyrir dansara. Á borðakvöldum koma flöskurnar á borðið og sætum er úthlutað eftir bókun.",
     "h3_style": "Stíllinn",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Okkar tillaga 26. desember: Aston × Circle á Madison",
-    "p": "Nóttina eftir jól mælum við með Aston × Circle á Madison Milano, við Via Giovanni da Udine 28: laugardaginn 26. desember frá 00:00 til 05:00, reggaeton, dembow og perreo með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Stelpur fá frítt inn með drykk, strákar borga 15 € með drykk; borðin eru frá Pista á 250 € fyrir 5 manns upp í Tony Montana á 10.000 € fyrir 15. Bókað og staðfest eingöngu á WhatsApp í +39 351 912 7047.",
+    "p": "Nóttina eftir jól mælum við með Aston × Circle á Madison Milano, við Via Giovanni da Udine 28: laugardaginn 26. desember frá 00:00 til 05:00, reggaeton, dembow og perreo með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Stelpur fá frítt inn með drykk, strákar borga 15 € með drykk; borðin eru frá Pista á 250 € fyrir 5 manns upp í Tonino á 10.000 € fyrir 15. Bókað og staðfest eingöngu á WhatsApp í +39 351 912 7047.",
     "cta_event": "Aston × Circle á Madison, 26. desember",
     "cta_venue": "Um Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "Í Mílanó er «urban» orðið yfir það sem tvítugir hlusta í raun á: reggaeton og dembow, ítalskt trap, bandarískt hipphopp, R&B og afrobeats. Þetta er ekki einn staður og ekki eitt kvöld. Þetta er hringur nafna sem breytist viku frá viku, með gestum á aldrinum 18 til 30 ára sem flakka á milli klúbba eftir degi, plötusnúð og því hver situr í privé.",
     "s1_p2": "Þeir sem koma annars staðar frá leita oft að laugardegi og finna popp-kvöld. Raunverulega urbannóttin í Mílanó er fyrst og fremst á fimmtudögum og sunnudögum. Á laugardögum eru stóru opnanirnar, sérkvöldin og viðburðirnir með gestum. Í þessum leiðarvísi finnurðu kvöldin sem eru raunverulega til, klúbb fyrir klúbb, og hvernig þú bókar án þess að standa í röð.",
     "s1_h3_proposal": "Okkar tillaga 26. desember: Aston × Circle á Madison",
-    "s1_proposal_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: frá 00:00 til 05:00 reggaeton, dembow, trap og urban með Willy El Coyote, guest DJ, og Racca, og áhrifavaldinn Tonino Glory sem sérstakan skipuleggjanda. Staðurinn klæðir sig sem klúbbur í Vice City, eins og beint úr GTA VI, með borðin allt í kringum dansgólfið og Super Privé í kringum gosbrunninn. Stelpur frítt inn með drykk, strákar 15 € með drykk. Borð Pista 250 € fyrir 5, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tony Montana 10.000 € fyrir 15. Bókunin gildir aðeins eftir staðfestingu á WhatsApp.",
+    "s1_proposal_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: frá 00:00 til 05:00 reggaeton, dembow, trap og urban með Willy El Coyote, guest DJ, og Racca, og áhrifavaldinn Tonino Glory sem sérstakan skipuleggjanda. Staðurinn klæðir sig sem klúbbur í Vice City, eins og beint úr GTA VI, með borðin allt í kringum dansgólfið og Super Privé í kringum gosbrunninn. Stelpur frítt inn með drykk, strákar 15 € með drykk. Borð Pista 250 € fyrir 5, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Bókunin gildir aðeins eftir staðfestingu á WhatsApp.",
     "s1_proposal_cta": "Verð og bókun fyrir Aston × Circle á Madison",
     "s1_venue_cta": "Svona er Madison",
     "h2_s2": "Fimmtudagur er urbannótt Mílanó",

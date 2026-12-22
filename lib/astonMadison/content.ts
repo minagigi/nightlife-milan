@@ -45,7 +45,7 @@ export interface AstonMadisonCopy {
     h2_intro: string; intro_p1: string; intro_p2: string;
     h2_lineup: string; lineup_willy: string; lineup_racca: string; lineup_tonino: string; lineup_note: string;
     h2_prices: string; th_formula: string; th_people: string; th_price: string;
-    row_donna: string; row_uomo: string; row_pista: string; row_prive: string; row_superprive: string; row_elite: string; row_tony: string;
+    row_donna: string; row_uomo: string; row_pista: string; row_prive: string; row_superprive: string; row_elite: string; row_tonino: string;
     people_one: string; people_n: string; free: string; prices_note: string;
     h2_whatsapp: string; wa_p: string; wa_steps: string[]; wa_cta: string; wa_warning: string;
     h2_bottles: string; bottles_p: string;
@@ -149,7 +149,7 @@ export const ASTON_MADISON_PRICES = [
   { key: 'row_prive', people: 6, eur: 600 },
   { key: 'row_superprive', people: 6, eur: 900 },
   { key: 'row_elite', people: 10, eur: 3000 },
-  { key: 'row_tony', people: 15, eur: 10000 },
+  { key: 'row_tonino', people: 15, eur: 10000 },
 ] as const;
 
 /** Aston Bottle List, listino della serata del 21 dic 2026. */

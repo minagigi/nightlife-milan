@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle al Madison Milano: notte urban e reggaeton, sabato 26 dicembre",
     "shortDescription": "La notte tra sabato 26 e domenica 27 dicembre, dalle 00:00 alle 05:00, il Madison di Via Giovanni da Udine 28 riapre con Aston × Circle: reggaeton, dembow e urban con Willy El Coyote e Racca, organizzatore speciale Tonino Glory. Donne gratis con drink, uomini 15 € con drink, tavoli da 250 € a 10.000 €. Si prenota e si conferma solo su WhatsApp +39 351 912 7047.",
-    "seoSummary": "Aston × Circle è la serata urban e reggaeton del Madison Milano (Via Giovanni da Udine 28) nella notte tra sabato 26 e domenica 27 dicembre 2026, dalle 00:00 alle 05:00. In console Willy El Coyote e Racca, organizzatore speciale Tonino Glory. Ingresso donna gratis con un drink, uomo 15 € con un drink; tavoli Pista 250 € (5 persone), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tony Montana 10.000 € (15). Ogni prenotazione è valida solo dopo la conferma su WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle è la serata urban e reggaeton del Madison Milano (Via Giovanni da Udine 28) nella notte tra sabato 26 e domenica 27 dicembre 2026, dalle 00:00 alle 05:00. In console Willy El Coyote e Racca, organizzatore speciale Tonino Glory. Ingresso donna gratis con un drink, uomo 15 € con un drink; tavoli Pista 250 € (5 persone), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tavolo Tonino 10.000 € (15). Ogni prenotazione è valida solo dopo la conferma su WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "La notte dopo Natale il Madison cambia pelle",
     "intro_p1": "Il Madison di Via Giovanni da Udine 28 è un locale da ballo storico del nord-ovest di Milano, con due sale grandi, una balconata in ferro battuto e la sua fontana illuminata. La notte tra sabato 26 e domenica 27 dicembre lo prende Aston, il format latin e urban, insieme alla community di Circle. Si balla dalle 00:00 alle 05:00: reggaeton, dembow, trap e urban, dalla prima canzone all'ultima.",
-    "intro_p2": "Per una notte il Madison diventa un club di Vice City, come uscito da GTA VI: neon rosa e turchese, palme, specchi e oro, la fontana rifatta in stile Tony Montana e i tavoli per sbocciare tutti attorno alla pista. Organizzatore speciale della serata è l'influencer Tonino Glory.",
+    "intro_p2": "Per una notte il Madison diventa un club di Vice City, come uscito da GTA VI: neon rosa e turchese, palme, specchi e oro, la fontana rifatta in oro e i tavoli per sbocciare tutti attorno alla pista. Organizzatore speciale della serata è l'influencer Tonino Glory.",
     "h2_lineup": "Chi suona e chi organizza",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton e dembow da pista piena.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop e trap italiana.",
@@ -22,7 +22,7 @@
     "row_prive": "Tavolo Privé",
     "row_superprive": "Tavolo Super Privé, con gli ospiti della serata",
     "row_elite": "Tavolo Elite",
-    "row_tony": "Tavolo Tony Montana, ce n'è uno solo",
+    "row_tonino": "Tavolo Tonino, ce n'è uno solo",
     "people_one": "1 persona",
     "people_n": "{n} persone",
     "free": "Gratis",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Due sale aperte, con reggaeton, dembow e urban fino alle 05:00.",
       "Animazione con ballerine e ragazze immagine sui cubi e sul palco.",
-      "Photo booth in stile GTA VI e Scarface per la foto da Tony Montana, per ragazze e ragazzi.",
+      "Photo booth in stile GTA VI, per ragazze e ragazzi.",
       "Super Privé attorno alla fontana del Madison, rifatta in oro, con gli ospiti della serata.",
       "Tavoli con bottiglie e fontanelle tutto attorno alla pista."
     ],
@@ -68,7 +68,7 @@
       "Locandina ufficiale Aston × Circle al Madison Milano, sabato 26 dicembre dalle 00:00, guest DJ Willy El Coyote e Racca",
       "Il privé del Madison attorno alla fontana rifatta in oro, con tavoli, champagne e fontanelle accese",
       "Ballerine sul palco del Madison davanti al logo Aston sul ledwall, con la pista che le riprende col telefono",
-      "Photo booth in stile GTA VI e Scarface al Madison, ragazzi e ragazze in posa davanti al ledwall con le palme",
+      "Photo booth in stile GTA VI al Madison, ragazzi e ragazze in posa davanti al ledwall con le palme",
       "DJ in consolle al Madison con il logo Aston gigante e la pista piena di ragazzi con le mani in alto"
     ],
     "h2_venue": "Il locale: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Quanto costano i tavoli e quante persone entrano?",
-        "Pista 250 € per 5 persone, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tony Montana 10.000 € per 15. Al prezzo si aggiunge il Servizio di Conciergerie & Transaction Fees (20%)."
+        "Pista 250 € per 5 persone, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tavolo Tonino 10.000 € per 15. Al prezzo si aggiunge il Servizio di Conciergerie & Transaction Fees (20%)."
       ],
       [
         "Posso prenotare direttamente sul sito?",
@@ -116,7 +116,7 @@
     "rooms_p1": "La sala principale ha una pista lucida e larga, le colonne dorate, le americane con le luci e la palla specchiata al centro. In fondo c'è il palco. Su un lato corre una balconata con la ringhiera in ferro battuto e le poltrone rosse: da lì si guarda tutta la pista dall'alto, ed è il punto migliore per chi vuole stare seduto senza perdersi niente.",
     "rooms_p2": "La seconda sala è più raccolta, con un altro palco, le sue americane e le torri luci, e un bancone illuminato di LED rosa. Quando le sale lavorano insieme, si passa da una musica all'altra in pochi passi senza uscire dal locale.",
     "h3_fountain": "La fontana",
-    "fountain_p": "Il pezzo che tutti fotografano è la fontana: una torre trasparente a più piani, illuminata dal basso, al centro della moquette rossa. Per la notte di Aston × Circle diventa il cuore del Super Privé, rifatta in oro in stile Tony Montana.",
+    "fountain_p": "Il pezzo che tutti fotografano è la fontana: una torre trasparente a più piani, illuminata dal basso, al centro della moquette rossa. Per la notte di Aston × Circle diventa il cuore del Super Privé, rifatta in oro.",
     "h3_prive": "Il privé e i tavoli",
     "prive_p": "Il privé ha file di divani bassi e tavolini bianchi tra le colonne rosse, più una zona con la ringhiera e i tavolini alti. C'è anche un cubo con ringhiera per l'animazione. Nelle serate con tavoli, le bottiglie arrivano al tavolo e i posti si assegnano con la prenotazione.",
     "h3_style": "Lo stile",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "La proposta del 26 dicembre: Aston × Circle al Madison",
-    "p": "Per la notte dopo Natale la nostra proposta è Aston × Circle al Madison Milano, in Via Giovanni da Udine 28: sabato 26 dicembre dalle 00:00 alle 05:00, reggaeton, dembow e perreo con Willy El Coyote e Racca, organizzatore speciale Tonino Glory. Le ragazze entrano gratis con un drink, i ragazzi pagano 15 € con un drink; i tavoli vanno dal Pista da 250 € per 5 persone al Tony Montana da 10.000 € per 15. Si prenota e si conferma solo su WhatsApp al +39 351 912 7047.",
+    "p": "Per la notte dopo Natale la nostra proposta è Aston × Circle al Madison Milano, in Via Giovanni da Udine 28: sabato 26 dicembre dalle 00:00 alle 05:00, reggaeton, dembow e perreo con Willy El Coyote e Racca, organizzatore speciale Tonino Glory. Le ragazze entrano gratis con un drink, i ragazzi pagano 15 € con un drink; i tavoli vanno dal Pista da 250 € per 5 persone al tavolo Tonino da 10.000 € per 15. Si prenota e si conferma solo su WhatsApp al +39 351 912 7047.",
     "cta_event": "Aston × Circle al Madison, 26 dicembre",
     "cta_venue": "Scheda del Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "A Milano «urban» è la parola che mette insieme quello che i ventenni ascoltano davvero: reggaeton e dembow, trap italiana, hip hop americano, R&B e afrobeats. Non è un locale e non è una sola serata. È un giro di nomi che cambiano di settimana in settimana, con un pubblico tra i 18 e i 30 anni che si sposta da un club all'altro a seconda del giorno, del DJ e di chi c'è nel privé.",
     "s1_p2": "Chi arriva da fuori spesso cerca il sabato e trova serate commerciali. La notte urban vera, a Milano, è soprattutto il giovedì e la domenica. Il sabato restano le grandi aperture, le serate speciali e gli eventi con gli ospiti. In questa guida trovi le serate che esistono davvero, locale per locale, e come prenotare senza fare la fila.",
     "s1_h3_proposal": "La proposta del 26 dicembre: Aston × Circle al Madison",
-    "s1_proposal_p": "La notte tra sabato 26 e domenica 27 dicembre il Madison di Via Giovanni da Udine 28 riapre con Aston × Circle: dalle 00:00 alle 05:00 reggaeton, dembow, trap e urban con Willy El Coyote, guest DJ, e Racca, con l'influencer Tonino Glory come organizzatore speciale. Il locale si veste da club di Vice City, come uscito da GTA VI, con i tavoli tutti attorno alla pista e il Super Privé intorno alla fontana. Ragazze gratis con un drink, ragazzi 15 € con un drink. Tavoli Pista 250 € per 5, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tony Montana 10.000 € per 15. La prenotazione è valida solo dopo la conferma su WhatsApp.",
+    "s1_proposal_p": "La notte tra sabato 26 e domenica 27 dicembre il Madison di Via Giovanni da Udine 28 riapre con Aston × Circle: dalle 00:00 alle 05:00 reggaeton, dembow, trap e urban con Willy El Coyote, guest DJ, e Racca, con l'influencer Tonino Glory come organizzatore speciale. Il locale si veste da club di Vice City, come uscito da GTA VI, con i tavoli tutti attorno alla pista e il Super Privé intorno alla fontana. Ragazze gratis con un drink, ragazzi 15 € con un drink. Tavoli Pista 250 € per 5, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tavolo Tonino 10.000 € per 15. La prenotazione è valida solo dopo la conferma su WhatsApp.",
     "s1_proposal_cta": "Prezzi e prenotazione di Aston × Circle al Madison",
     "s1_venue_cta": "Com'è fatto il Madison",
     "h2_s2": "Il giovedì è la notte urban di Milano",

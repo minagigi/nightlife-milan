@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle a Madison Milanóban: urban és reggaeton buli, december 26., szombat",
     "shortDescription": "December 26-án, szombatról vasárnapra virradó éjjel 00:00-tól 05:00-ig a Via Giovanni da Udine 28. alatti Madison újra nyit az Aston × Circle bulival: reggaeton, dembow és urban Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. Lányoknak ingyenes belépő itallal, fiúknak 15 € itallal, asztalok 250 €-tól 10 000 €-ig. Foglalni és visszaigazolást kérni csak WhatsAppon lehet: +39 351 912 7047.",
-    "seoSummary": "Az Aston × Circle a Madison Milano (Via Giovanni da Udine 28) urban és reggaeton bulija 2026. december 26-án, szombatról vasárnapra virradó éjjel, 00:00-tól 05:00-ig. A pultnál Willy El Coyote és Racca, a különleges szervező Tonino Glory. Női belépő ingyenes egy itallal, férfi belépő 15 € egy itallal. Asztalok: Pista 250 € (5 fő), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tony Montana 10 000 € (15). Minden foglalás csak a WhatsAppos visszaigazolás után érvényes: +39 351 912 7047.",
+    "seoSummary": "Az Aston × Circle a Madison Milano (Via Giovanni da Udine 28) urban és reggaeton bulija 2026. december 26-án, szombatról vasárnapra virradó éjjel, 00:00-tól 05:00-ig. A pultnál Willy El Coyote és Racca, a különleges szervező Tonino Glory. Női belépő ingyenes egy itallal, férfi belépő 15 € egy itallal. Asztalok: Pista 250 € (5 fő), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tonino 10 000 € (15). Minden foglalás csak a WhatsAppos visszaigazolás után érvényes: +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Karácsony után a Madison új arcát mutatja",
     "intro_p1": "A Via Giovanni da Udine 28. alatti Madison Milánó északnyugati részének régi, legendás táncterme: két nagy terem, kovácsoltvas korlátos galéria és a kivilágított szökőkút. December 26-án, szombatról vasárnapra virradó éjjel az Aston, a latin és urban formátum veszi át a Circle közösségével együtt. 00:00-tól 05:00-ig tánc: reggaeton, dembow, trap és urban, az első számtól az utolsóig.",
-    "intro_p2": "Egy éjszakára a Madison Vice City-i klubbá válik, mintha a GTA VI-ból lépett volna elő: rózsaszín és türkiz neon, pálmafák, tükrök és arany, Tony Montana-stílusban újragondolt szökőkút, és asztalok pezsgőbontáshoz a táncparkett körül. Az este különleges szervezője az influenszer Tonino Glory.",
+    "intro_p2": "Egy éjszakára a Madison Vice City-i klubbá válik, mintha a GTA VI-ból lépett volna elő: rózsaszín és türkiz neon, pálmafák, tükrök és arany, aranyba öltöztetett szökőkút, és asztalok pezsgőbontáshoz a táncparkett körül. Az este különleges szervezője az influenszer Tonino Glory.",
     "h2_lineup": "Ki zenél és ki szervez",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton és dembow, amitől megtelik a parkett.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop és olasz trap.",
@@ -22,7 +22,7 @@
     "row_prive": "Privé asztal",
     "row_superprive": "Super Privé asztal, az este vendégeivel",
     "row_elite": "Elite asztal",
-    "row_tony": "Tony Montana asztal, csak egy van belőle",
+    "row_tonino": "Tonino asztal, csak egy van belőle",
     "people_one": "1 fő",
     "people_n": "{n} fő",
     "free": "Ingyenes",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Két nyitott terem, reggaetonnal, dembow-val és urbannal 05:00-ig.",
       "Show táncosokkal és hostesslányokkal a podesteken és a színpadon.",
-      "GTA VI- és Scarface-stílusú photo booth a Tony Montana-fotóhoz, lányoknak és fiúknak.",
+      "GTA VI-stílusú photo booth lányoknak és fiúknak.",
       "Super Privé a Madison aranyba öltöztetett szökőkútja körül, az este vendégeivel.",
       "Asztalok üvegekkel és tűzijáték-gyertyákkal körös-körül a parkett mellett."
     ],
@@ -68,7 +68,7 @@
       "Az Aston × Circle hivatalos plakátja a Madison Milanóban, december 26., szombat 00:00-tól, guest DJ Willy El Coyote és Racca",
       "A Madison privéja az aranyba öltöztetett szökőkút körül, asztalokkal, pezsgővel és égő tűzijáték-gyertyákkal",
       "Táncosok a Madison színpadán a ledfalon látható Aston-logó előtt, a közönség telefonnal veszi őket",
-      "GTA VI- és Scarface-stílusú photo booth a Madisonban, fiúk és lányok pózolnak a pálmafás ledfal előtt",
+      "GTA VI-stílusú photo booth a Madisonban, fiúk és lányok pózolnak a pálmafás ledfal előtt",
       "DJ a pultnál a Madisonban óriási Aston-logóval és tele parkettel, feltartott kezekkel"
     ],
     "h2_venue": "A hely: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Mennyibe kerülnek az asztalok, és hány fő fér el?",
-        "Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tony Montana 10 000 € 15 főre. Az árhoz hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%)."
+        "Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tonino 10 000 € 15 főre. Az árhoz hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%)."
       ],
       [
         "Foglalhatok közvetlenül az oldalon?",
@@ -116,7 +116,7 @@
     "rooms_p1": "A nagyteremben széles, fényes parkett, aranyszínű oszlopok, fénytraverzek és középen tükörgömb van. A végében a színpad. Az egyik oldalon kovácsoltvas korlátos galéria fut vörös fotelekkel: onnan felülről látod az egész parkettet, ez a legjobb hely annak, aki ülni szeretne úgy, hogy semmiről ne maradjon le.",
     "rooms_p2": "A második terem meghittebb, saját színpaddal, traverzekkel és fénytornyokkal, meg egy rózsaszín LED-del megvilágított bárpulttal. Amikor mindkét terem megy, pár lépéssel átjutsz egyik zenéből a másikba, ki sem kell menni a klubból.",
     "h3_fountain": "A szökőkút",
-    "fountain_p": "Amit mindenki lefotóz, az a szökőkút: átlátszó, többszintes torony, alulról megvilágítva, a vörös padlószőnyeg közepén. Az Aston × Circle éjszakáján ez lesz a Super Privé szíve, aranyba öltöztetve, Tony Montana-stílusban.",
+    "fountain_p": "Amit mindenki lefotóz, az a szökőkút: átlátszó, többszintes torony, alulról megvilágítva, a vörös padlószőnyeg közepén. Az Aston × Circle éjszakáján ez lesz a Super Privé szíve, aranyba öltöztetve.",
     "h3_prive": "A privé és az asztalok",
     "prive_p": "A privében alacsony kanapék és fehér asztalkák sorakoznak a vörös oszlopok között, és van egy korlátos rész magas asztalokkal. Van egy korlátos podeszt is a show-hoz. Az asztalos estéken az üvegeket az asztalhoz viszik, a helyeket a foglalás szerint osztják ki.",
     "h3_style": "A stílus",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "December 26-i ajánlatunk: Aston × Circle a Madisonban",
-    "p": "Karácsony utáni éjszakára az Aston × Circle-t ajánljuk a Madison Milanóban, a Via Giovanni da Udine 28. alatt: december 26., szombat, 00:00-tól 05:00-ig, reggaeton, dembow és perreo Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. A lányok ingyen jönnek be egy itallal, a fiúk 15 €-t fizetnek egy itallal. Az asztalok az 5 fős, 250 €-s Pistától a 15 fős, 10 000 €-s Tony Montanáig terjednek. Foglalni és visszaigazolást kérni csak WhatsAppon lehet: +39 351 912 7047.",
+    "p": "Karácsony utáni éjszakára az Aston × Circle-t ajánljuk a Madison Milanóban, a Via Giovanni da Udine 28. alatt: december 26., szombat, 00:00-tól 05:00-ig, reggaeton, dembow és perreo Willy El Coyote és Racca keverésében, a különleges szervező Tonino Glory. A lányok ingyen jönnek be egy itallal, a fiúk 15 €-t fizetnek egy itallal. Az asztalok az 5 fős, 250 €-s Pistától a 15 fős, 10 000 €-s Toninóig terjednek. Foglalni és visszaigazolást kérni csak WhatsAppon lehet: +39 351 912 7047.",
     "cta_event": "Aston × Circle a Madisonban, december 26.",
     "cta_venue": "A Madison Milano adatlapja",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "Milánóban az „urban” szó fogja össze azt, amit a huszonévesek tényleg hallgatnak: reggaeton és dembow, olasz trap, amerikai hip hop, R&B és afrobeats. Nem egy klub és nem egyetlen buli. Hétről hétre változó nevek köre, 18 és 30 év közötti közönséggel, amely napról napra, DJ-ről DJ-re és aszerint vándorol klubról klubra, hogy ki ül a privében.",
     "s1_p2": "Aki kívülről érkezik, általában szombatra keres, és kommersz bulikba fut bele. Az igazi urban éjszaka Milánóban főleg csütörtökön és vasárnap van. Szombatra a nagy nyitóbulik, a különleges estek és a vendégfellépős események maradnak. Ebben az útmutatóban a ténylegesen létező bulikat találod klubonként, és azt, hogyan foglalj sorban állás nélkül.",
     "s1_h3_proposal": "A december 26-i ajánlat: Aston × Circle a Madisonban",
-    "s1_proposal_p": "December 26-án, szombatról vasárnapra virradó éjjel a Via Giovanni da Udine 28. alatti Madison újra nyit az Aston × Circle bulival: 00:00-tól 05:00-ig reggaeton, dembow, trap és urban Willy El Coyote guest DJ-vel és Raccával, a különleges szervező az influenszer Tonino Glory. A hely Vice City-i klubbá alakul, mintha a GTA VI-ból lépett volna elő, az asztalok a parkett körül, a Super Privé a szökőkút körül. Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal. Asztalok: Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tony Montana 10 000 € 15 főre. A foglalás csak a WhatsAppos visszaigazolás után érvényes.",
+    "s1_proposal_p": "December 26-án, szombatról vasárnapra virradó éjjel a Via Giovanni da Udine 28. alatti Madison újra nyit az Aston × Circle bulival: 00:00-tól 05:00-ig reggaeton, dembow, trap és urban Willy El Coyote guest DJ-vel és Raccával, a különleges szervező az influenszer Tonino Glory. A hely Vice City-i klubbá alakul, mintha a GTA VI-ból lépett volna elő, az asztalok a parkett körül, a Super Privé a szökőkút körül. Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal. Asztalok: Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tonino 10 000 € 15 főre. A foglalás csak a WhatsAppos visszaigazolás után érvényes.",
     "s1_proposal_cta": "Az Aston × Circle árai és foglalás a Madisonban",
     "s1_venue_cta": "Milyen a Madison",
     "h2_s2": "A csütörtök Milánó urban éjszakája",

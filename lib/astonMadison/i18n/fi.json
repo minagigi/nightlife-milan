@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle Madison Milanossa: urbania ja reggaetonia, lauantaina 26.12.",
     "shortDescription": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00 Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi drinkin kanssa, miehet 15 € drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
-    "seoSummary": "Aston × Circle on Madison Milanon (Via Giovanni da Udine 28) urban- ja reggaetonbileet lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä klo 00:00-05:00. Dj-kopissa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naisille sisäänpääsy ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa; pöydät Pista 250 € (5 henkeä), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tony Montana 10 000 € (15). Jokainen varaus on voimassa vasta, kun se on vahvistettu WhatsAppissa +39 351 912 7047.",
+    "seoSummary": "Aston × Circle on Madison Milanon (Via Giovanni da Udine 28) urban- ja reggaetonbileet lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä klo 00:00-05:00. Dj-kopissa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naisille sisäänpääsy ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa; pöydät Pista 250 € (5 henkeä), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tonino 10 000 € (15). Jokainen varaus on voimassa vasta, kun se on vahvistettu WhatsAppissa +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Joulun jälkeisenä yönä Madison vaihtaa nahkaa",
     "intro_p1": "Madison osoitteessa Via Giovanni da Udine 28 on Milanon luoteisosan legendaarinen tanssipaikka: kaksi isoa salia, takorautainen parveke ja valaistu suihkulähde. Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä sen ottaa haltuun Aston, latin- ja urbankonsepti, yhdessä Circle-yhteisön kanssa. Tanssitaan klo 00:00-05:00: reggaetonia, dembow'ta, trapia ja urbania ensimmäisestä biisistä viimeiseen.",
-    "intro_p2": "Yhdeksi yöksi Madison muuttuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä: pinkkiä ja turkoosia neonia, palmuja, peilejä ja kultaa, Tony Montana -tyyliin uusittu suihkulähde ja pullopöydät koko tanssilattian ympärillä. Illan erikoisjärjestäjä on vaikuttaja Tonino Glory.",
+    "intro_p2": "Yhdeksi yöksi Madison muuttuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä: pinkkiä ja turkoosia neonia, palmuja, peilejä ja kultaa, kullaksi muutettu suihkulähde ja pullopöydät koko tanssilattian ympärillä. Illan erikoisjärjestäjä on vaikuttaja Tonino Glory.",
     "h2_lineup": "Kuka soittaa ja kuka järjestää",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaetonia ja dembow'ta täydelle tanssilattialle.",
     "lineup_racca": "Racca (Gabriele Raccanello): urbania, hiphopia ja italialaista trapia.",
@@ -22,7 +22,7 @@
     "row_prive": "Pöytä Privé",
     "row_superprive": "Pöytä Super Privé, illan vieraiden luona",
     "row_elite": "Pöytä Elite",
-    "row_tony": "Pöytä Tony Montana, niitä on vain yksi",
+    "row_tonino": "Pöytä Tonino, niitä on vain yksi",
     "people_one": "1 henkilö",
     "people_n": "{n} henkeä",
     "free": "Ilmainen",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Kaksi salia auki, reggaetonia, dembow'ta ja urbania klo 05:00 asti.",
       "Show, jossa tanssijat ja hostessit esiintyvät korokkeilla ja lavalla.",
-      "GTA VI- ja Scarface-henkinen photo booth Tony Montana -kuvaa varten, tytöille ja pojille.",
+      "GTA VI -henkinen photo booth tytöille ja pojille.",
       "Super Privé Madisonin kullaksi muutetun suihkulähteen ympärillä, illan vieraiden kanssa.",
       "Pöydät pulloineen ja tähtisädetikkuineen koko tanssilattian ympärillä."
     ],
@@ -68,7 +68,7 @@
       "Aston × Circlen virallinen juliste, Madison Milano, lauantai 26. joulukuuta klo 00:00 alkaen, guest DJ Willy El Coyote ja Racca",
       "Madisonin privé kullaksi muutetun suihkulähteen ympärillä, pöytiä, samppanjaa ja palavia tähtisädetikkuja",
       "Tanssijat Madisonin lavalla Astonin logon edessä LED-seinällä, yleisö kuvaa heitä puhelimilla",
-      "GTA VI- ja Scarface-henkinen photo booth Madisonissa, pojat ja tytöt poseeraavat palmujen koristaman LED-seinän edessä",
+      "GTA VI -henkinen photo booth Madisonissa, pojat ja tytöt poseeraavat palmujen koristaman LED-seinän edessä",
       "DJ Madisonin dj-kopissa jättimäisen Aston-logon edessä, täysi tanssilattia kädet ilmassa"
     ],
     "h2_venue": "Paikka: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Paljonko pöydät maksavat ja montako niihin mahtuu?",
-        "Pista 250 € 5 hengelle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tony Montana 10 000 € 15:lle. Hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%)."
+        "Pista 250 € 5 hengelle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%)."
       ],
       [
         "Voinko varata suoraan sivustolta?",
@@ -116,7 +116,7 @@
     "rooms_p1": "Pääsalissa on leveä kiiltävä tanssilattia, kultaiset pylväät, valotrussit ja keskellä peilipallo. Perällä on lava. Toisella sivulla kulkee parveke, jossa on takorautakaide ja punaiset nojatuolit: sieltä näkee koko tanssilattian ylhäältä, ja se on paras paikka, jos haluaa istua ja silti nähdä kaiken.",
     "rooms_p2": "Toinen sali on intiimimpi: siinä on toinen lava, omat trussit ja valotornit sekä pinkeillä LED-valoilla valaistu baaritiski. Kun salit ovat auki yhtä aikaa, musiikista toiseen siirtyy muutamalla askeleella lähtemättä klubilta.",
     "h3_fountain": "Suihkulähde",
-    "fountain_p": "Se, mitä kaikki kuvaavat, on suihkulähde: läpinäkyvä monikerroksinen torni, alhaalta valaistu, keskellä punaista kokolattiamattoa. Aston × Circlen yönä siitä tulee Super Privén sydän, kullaksi muutettuna Tony Montana -tyyliin.",
+    "fountain_p": "Se, mitä kaikki kuvaavat, on suihkulähde: läpinäkyvä monikerroksinen torni, alhaalta valaistu, keskellä punaista kokolattiamattoa. Aston × Circlen yönä siitä tulee Super Privén sydän, kullaksi muutettuna.",
     "h3_prive": "Privé ja pöydät",
     "prive_p": "Privéssä on punaisten pylväiden välissä rivejä matalia sohvia ja valkoisia pikkupöytiä sekä kaiteellinen alue korkeine pöytineen. Siellä on myös kaiteellinen koroke showta varten. Pöytäilloissa pullot tuodaan pöytään ja paikat jaetaan varausten mukaan.",
     "h3_style": "Tyyli",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
-    "p": "Joulun jälkeiseksi yöksi vinkkimme on Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28: lauantaina 26. joulukuuta klo 00:00-05:00 reggaetonia, dembow'ta ja perreota, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Tytöt pääsevät sisään ilmaiseksi yhden drinkin kanssa, pojat maksavat 15 € yhden drinkin kanssa; pöydät alkavat 250 euron Pistasta 5 hengelle ja ulottuvat 10 000 euron Tony Montanaan 15 hengelle. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
+    "p": "Joulun jälkeiseksi yöksi vinkkimme on Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28: lauantaina 26. joulukuuta klo 00:00-05:00 reggaetonia, dembow'ta ja perreota, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Tytöt pääsevät sisään ilmaiseksi yhden drinkin kanssa, pojat maksavat 15 € yhden drinkin kanssa; pöydät alkavat 250 euron Pistasta 5 hengelle ja ulottuvat 10 000 euron Toninoon 15 hengelle. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
     "cta_event": "Aston × Circle Madisonissa, 26. joulukuuta",
     "cta_venue": "Madison Milanon sivu",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "Milanossa ”urban” on sana, joka kokoaa yhteen sen, mitä parikymppiset oikeasti kuuntelevat: reggaetonin ja dembow'n, italialaisen trapin, amerikkalaisen hiphopin, R&B:n ja afrobeatsin. Se ei ole yksi klubi eikä yhdet bileet. Se on nimien kierros, joka vaihtuu viikosta toiseen, ja 18-30-vuotias yleisö siirtyy klubilta toiselle päivän, DJ:n ja sen mukaan, kuka istuu privéssä.",
     "s1_p2": "Muualta tuleva etsii usein lauantaita ja päätyy kaupallisiin bileisiin. Oikea urbanyö on Milanossa ennen kaikkea torstaina ja sunnuntaina. Lauantaisin on isoja avajaisia, erikoisiltoja ja tapahtumia vieraineen. Tästä oppaasta löydät bileet, jotka oikeasti ovat olemassa, klubi kerrallaan, ja tiedät, miten varata jonottamatta.",
     "s1_h3_proposal": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
-    "s1_proposal_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: klo 00:00-05:00 reggaetonia, dembow'ta, trapia ja urbania, soittamassa Willy El Coyote, guest DJ, ja Racca, ja erikoisjärjestäjänä vaikuttaja Tonino Glory. Klubi pukeutuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä, pöydät koko tanssilattian ympärillä ja Super Privé suihkulähteen ympärillä. Tytöt ilmaiseksi yhden drinkin kanssa, pojat 15 € yhden drinkin kanssa. Pöydät Pista 250 € 5:lle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tony Montana 10 000 € 15:lle. Varaus on voimassa vasta WhatsApp-vahvistuksen jälkeen.",
+    "s1_proposal_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: klo 00:00-05:00 reggaetonia, dembow'ta, trapia ja urbania, soittamassa Willy El Coyote, guest DJ, ja Racca, ja erikoisjärjestäjänä vaikuttaja Tonino Glory. Klubi pukeutuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä, pöydät koko tanssilattian ympärillä ja Super Privé suihkulähteen ympärillä. Tytöt ilmaiseksi yhden drinkin kanssa, pojat 15 € yhden drinkin kanssa. Pöydät Pista 250 € 5:lle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Varaus on voimassa vasta WhatsApp-vahvistuksen jälkeen.",
     "s1_proposal_cta": "Aston × Circle Madisonissa: hinnat ja varaus",
     "s1_venue_cta": "Millainen Madison on",
     "h2_s2": "Torstai on Milanon urbanyö",

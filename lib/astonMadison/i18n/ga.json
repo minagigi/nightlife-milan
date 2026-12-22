@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle sa Madison Milano: oíche urban agus reggaeton, Dé Sathairn 26 Nollaig",
     "shortDescription": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig, ó 00:00 go 05:00, osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: reggaeton, dembow agus urban le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Mná saor in aisce le deoch, fir €15 le deoch, boird ó €250 go €10,000. Ní dhéantar áirithint agus deimhniú ach ar WhatsApp +39 351 912 7047.",
-    "seoSummary": "Is é Aston × Circle oíche urban agus reggaeton an Madison Milano (Via Giovanni da Udine 28) oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig 2026, ó 00:00 go 05:00. Ag na deics: Willy El Coyote agus Racca, le Tonino Glory mar eagraí speisialta. Iontráil do mhná saor in aisce le deoch amháin, d'fhir €15 le deoch amháin. Boird: Pista €250 (5 dhuine), Privé €600 (6), Super Privé €900 (6), Elite €3,000 (10), Tony Montana €10,000 (15). Ní bhíonn áirithint bailí go dtí go ndeimhnítear í ar WhatsApp +39 351 912 7047.",
+    "seoSummary": "Is é Aston × Circle oíche urban agus reggaeton an Madison Milano (Via Giovanni da Udine 28) oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig 2026, ó 00:00 go 05:00. Ag na deics: Willy El Coyote agus Racca, le Tonino Glory mar eagraí speisialta. Iontráil do mhná saor in aisce le deoch amháin, d'fhir €15 le deoch amháin. Boird: Pista €250 (5 dhuine), Privé €600 (6), Super Privé €900 (6), Elite €3,000 (10), Tonino €10,000 (15). Ní bhíonn áirithint bailí go dtí go ndeimhnítear í ar WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "An oíche i ndiaidh na Nollag, cuma nua ar an Madison",
     "intro_p1": "Halla damhsa stairiúil in iarthuaisceart Milano is ea an Madison ag Via Giovanni da Udine 28, le dhá sheomra mhóra, balcóin le ráillí iarainn shaoirsithe agus a scairdeán soilsithe. Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig, glacann Aston, an formáid latin agus urban, seilbh air in éineacht le pobal Circle. Damhsa ó 00:00 go 05:00: reggaeton, dembow, trap agus urban, ón gcéad amhrán go dtí an ceann deireanach.",
-    "intro_p2": "Ar feadh oíche amháin, is club de chuid Vice City é an Madison, amhail is dá dtiocfadh sé díreach as GTA VI: neon bándearg agus turcaid, crainn phailme, scátháin agus ór, an scairdeán athdhéanta i stíl Tony Montana agus boird do bhuidéil timpeall an urláir damhsa. Is é an tionchaire Tonino Glory eagraí speisialta na hoíche.",
+    "intro_p2": "Ar feadh oíche amháin, is club de chuid Vice City é an Madison, amhail is dá dtiocfadh sé díreach as GTA VI: neon bándearg agus turcaid, crainn phailme, scátháin agus ór, an scairdeán athdhéanta in ór agus boird do bhuidéil timpeall an urláir damhsa. Is é an tionchaire Tonino Glory eagraí speisialta na hoíche.",
     "h2_lineup": "Cé atá ag seinm agus cé atá á eagrú",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton agus dembow a líonann an t-urlár.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop agus trap Iodálach.",
@@ -22,7 +22,7 @@
     "row_prive": "Bord Privé",
     "row_superprive": "Bord Super Privé, le haíonna na hoíche",
     "row_elite": "Bord Elite",
-    "row_tony": "Bord Tony Montana, níl ach ceann amháin ann",
+    "row_tonino": "Bord Tonino, níl ach ceann amháin ann",
     "people_one": "1 duine",
     "people_n": "{n} duine",
     "free": "Saor in aisce",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Dhá sheomra ar oscailt, le reggaeton, dembow agus urban go 05:00.",
       "Seó le damhsóirí agus cailíní óstacha ar na podiamaí agus ar an stáitse.",
-      "Photo booth i stíl GTA VI agus Scarface don ghrianghraf Tony Montana, do chailíní agus do bhuachaillí.",
+      "Photo booth i stíl GTA VI, do chailíní agus do bhuachaillí.",
       "Super Privé timpeall scairdeán an Madison, athdhéanta in ór, le haíonna na hoíche.",
       "Boird le buidéil agus sparklers timpeall an urláir damhsa ar fad."
     ],
@@ -68,7 +68,7 @@
       "Póstaer oifigiúil Aston × Circle sa Madison Milano, Dé Sathairn 26 Nollaig ó 00:00, guest DJ Willy El Coyote agus Racca",
       "Privé an Madison timpeall an scairdeáin órga, le boird, seaimpéin agus sparklers lasta",
       "Damhsóirí ar stáitse an Madison os comhair lógó Aston ar an ledwall, agus an slua á dtaifeadadh ar a bhfóin",
-      "Photo booth i stíl GTA VI agus Scarface sa Madison, buachaillí agus cailíní ag déanamh poist os comhair an ledwall le crainn phailme",
+      "Photo booth i stíl GTA VI sa Madison, buachaillí agus cailíní ag déanamh poist os comhair an ledwall le crainn phailme",
       "DJ ag na deics sa Madison le lógó ollmhór Aston agus urlár lán le lámha san aer"
     ],
     "h2_venue": "An club: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Cé mhéad a chosnaíonn na boird agus cé mhéad duine a théann orthu?",
-        "Pista €250 do 5 dhuine, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tony Montana €10,000 do 15. Cuirtear Seirbhís Concierge agus Táillí Idirbhirt (20%) leis an bpraghas."
+        "Pista €250 do 5 dhuine, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Cuirtear Seirbhís Concierge agus Táillí Idirbhirt (20%) leis an bpraghas."
       ],
       [
         "An féidir liom áirithint a dhéanamh go díreach ar an suíomh?",
@@ -116,7 +116,7 @@
     "rooms_p1": "Sa phríomhsheomra tá urlár leathan snasta, colúin órga, trusanna soilse agus liathróid scátháin sa lár. Ag an gcúl tá an stáitse. Ar thaobh amháin ritheann balcóin le ráille iarainn shaoirsithe agus cathaoireacha uilleach dearga: as sin feiceann tú an t-urlár ar fad ó thuas, agus is é an áit is fearr é do dhuine ar mian leis suí síos gan aon rud a chailleadh.",
     "rooms_p2": "Tá an dara seomra níos lú agus níos teolaí, le stáitse eile, a thrusanna féin agus túir soilse, agus beár soilsithe le LED bándearg. Nuair a bhíonn an dá sheomra ar siúl le chéile, téann tú ó cheol amháin go ceol eile i gcúpla coiscéim gan an club a fhágáil.",
     "h3_fountain": "An scairdeán",
-    "fountain_p": "An rud a ghlacann gach duine grianghraf de ná an scairdeán: túr trédhearcach ilstórach, soilsithe ó bhun, i lár an chairpéid dheirg. Oíche Aston × Circle is é croí an Super Privé é, athdhéanta in ór i stíl Tony Montana.",
+    "fountain_p": "An rud a ghlacann gach duine grianghraf de ná an scairdeán: túr trédhearcach ilstórach, soilsithe ó bhun, i lár an chairpéid dheirg. Oíche Aston × Circle is é croí an Super Privé é, athdhéanta in ór.",
     "h3_prive": "An privé agus na boird",
     "prive_p": "Sa privé tá sraitheanna de tholga ísle agus boird bheaga bhána idir na colúin dhearga, chomh maith le limistéar le ráille agus boird arda. Tá podiam le ráille ann freisin don seó. Ar oícheanta le boird, tagann na buidéil chuig an mbord agus dáiltear na suíocháin de réir na háirithinte.",
     "h3_style": "An stíl",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Ár moladh don 26 Nollaig: Aston × Circle sa Madison",
-    "p": "Don oíche i ndiaidh na Nollag molaimid Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28: Dé Sathairn 26 Nollaig ó 00:00 go 05:00, reggaeton, dembow agus perreo le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Téann cailíní isteach saor in aisce le deoch amháin, íocann buachaillí €15 le deoch amháin. Téann na boird ón Pista ar €250 do 5 dhuine go dtí an Tony Montana ar €10,000 do 15. Ní dhéantar áirithint agus deimhniú ach ar WhatsApp ag +39 351 912 7047.",
+    "p": "Don oíche i ndiaidh na Nollag molaimid Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28: Dé Sathairn 26 Nollaig ó 00:00 go 05:00, reggaeton, dembow agus perreo le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Téann cailíní isteach saor in aisce le deoch amháin, íocann buachaillí €15 le deoch amháin. Téann na boird ón Pista ar €250 do 5 dhuine go dtí an Tonino ar €10,000 do 15. Ní dhéantar áirithint agus deimhniú ach ar WhatsApp ag +39 351 912 7047.",
     "cta_event": "Aston × Circle sa Madison, 26 Nollaig",
     "cta_venue": "Leathanach an Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "I Milano, is é an focal “urban” a chuireann le chéile an rud a éisteann daoine ina bhfichidí leis i ndáiríre: reggaeton agus dembow, trap Iodálach, hip hop Meiriceánach, R&B agus afrobeats. Ní club amháin é agus ní oíche amháin é. Is ciorcad ainmneacha é a athraíonn ó sheachtain go seachtain, le slua idir 18 agus 30 bliain d'aois a bhogann ó chlub go club de réir an lae, an DJ agus cé atá sa privé.",
     "s1_p2": "Is minic a lorgaíonn cuairteoirí oíche Shathairn agus go bhfaigheann siad oícheanta tráchtála. Is ar an Déardaoin agus ar an Domhnach go príomha atá an fíoroíche urban i Milano. Fágtar na hoscailtí móra, na hoícheanta speisialta agus na himeachtaí le haíonna don Satharn. Sa treoir seo gheobhaidh tú na hoícheanta atá ann i ndáiríre, club ar chlub, agus conas áirithint a dhéanamh gan scuaine.",
     "s1_h3_proposal": "Moladh an 26 Nollaig: Aston × Circle sa Madison",
-    "s1_proposal_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: ó 00:00 go 05:00 reggaeton, dembow, trap agus urban le Willy El Coyote, guest DJ, agus Racca, agus an tionchaire Tonino Glory mar eagraí speisialta. Gléastar an club mar chlub de chuid Vice City, amhail is dá dtiocfadh sé as GTA VI, leis na boird timpeall an urláir agus an Super Privé timpeall an scairdeáin. Cailíní saor in aisce le deoch amháin, buachaillí €15 le deoch amháin. Boird: Pista €250 do 5, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tony Montana €10,000 do 15. Ní bhíonn an áirithint bailí ach tar éis deimhniú ar WhatsApp.",
+    "s1_proposal_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: ó 00:00 go 05:00 reggaeton, dembow, trap agus urban le Willy El Coyote, guest DJ, agus Racca, agus an tionchaire Tonino Glory mar eagraí speisialta. Gléastar an club mar chlub de chuid Vice City, amhail is dá dtiocfadh sé as GTA VI, leis na boird timpeall an urláir agus an Super Privé timpeall an scairdeáin. Cailíní saor in aisce le deoch amháin, buachaillí €15 le deoch amháin. Boird: Pista €250 do 5, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Ní bhíonn an áirithint bailí ach tar éis deimhniú ar WhatsApp.",
     "s1_proposal_cta": "Praghsanna agus áirithint do Aston × Circle sa Madison",
     "s1_venue_cta": "Cén chuma atá ar an Madison",
     "h2_s2": "Is í an Déardaoin oíche urban Milano",

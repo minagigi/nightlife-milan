@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle 登陆 Madison Milano：Urban 与雷鬼顿之夜，12 月 26 日周六",
     "shortDescription": "12 月 26 日周六至 27 日周日的夜里，00:00 到 05:00，位于 Via Giovanni da Udine 28 的 Madison 以 Aston × Circle 重新开场：Willy El Coyote 和 Racca 带来雷鬼顿、Dembow 和 Urban，特邀主理人 Tonino Glory。女生免费入场含一杯酒，男生 15 欧元含一杯酒，卡座 250 欧元至 10,000 欧元。预订和确认只通过 WhatsApp：+39 351 912 7047。",
-    "seoSummary": "Aston × Circle 是 Madison Milano（Via Giovanni da Udine 28）的 Urban 与雷鬼顿之夜，时间为 2026 年 12 月 26 日周六至 27 日周日的夜里，00:00 到 05:00。打碟的是 Willy El Coyote 和 Racca，特邀主理人 Tonino Glory。女生入场免费含一杯酒，男生 15 欧元含一杯酒；卡座 Pista 250 欧元（5 人）、Privé 600 欧元（6 人）、Super Privé 900 欧元（6 人）、Elite 3,000 欧元（10 人）、Tony Montana 10,000 欧元（15 人）。所有预订须经 WhatsApp +39 351 912 7047 确认后方才有效。",
+    "seoSummary": "Aston × Circle 是 Madison Milano（Via Giovanni da Udine 28）的 Urban 与雷鬼顿之夜，时间为 2026 年 12 月 26 日周六至 27 日周日的夜里，00:00 到 05:00。打碟的是 Willy El Coyote 和 Racca，特邀主理人 Tonino Glory。女生入场免费含一杯酒，男生 15 欧元含一杯酒；卡座 Pista 250 欧元（5 人）、Privé 600 欧元（6 人）、Super Privé 900 欧元（6 人）、Elite 3,000 欧元（10 人）、Tonino 10,000 欧元（15 人）。所有预订须经 WhatsApp +39 351 912 7047 确认后方才有效。",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "圣诞后的这一夜，Madison 换了模样",
     "intro_p1": "Via Giovanni da Udine 28 的 Madison 是米兰西北部的老牌舞厅，有两个大厅、一圈铁艺栏杆的挑台，还有那座会发光的喷泉。12 月 26 日周六至 27 日周日的夜里，拉丁与 Urban 品牌 Aston 联手 Circle 社群接管这里。00:00 跳到 05:00：雷鬼顿、Dembow、Trap 和 Urban，从第一首到最后一首。",
-    "intro_p2": "这一夜，Madison 变成 Vice City 的俱乐部，就像从 GTA VI 里走出来：粉色和青绿色霓虹、棕榈树、镜面与金色，喷泉改成 Tony Montana 风格，开酒的卡座围满整个舞池。当晚的特邀主理人是网红 Tonino Glory。",
+    "intro_p2": "这一夜，Madison 变成 Vice City 的俱乐部，就像从 GTA VI 里走出来：粉色和青绿色霓虹、棕榈树、镜面与金色，喷泉换上金色，开酒的卡座围满整个舞池。当晚的特邀主理人是网红 Tonino Glory。",
     "h2_lineup": "谁打碟，谁主理",
     "lineup_willy": "Willy El Coyote，guest DJ：让舞池爆满的雷鬼顿和 Dembow。",
     "lineup_racca": "Racca（Gabriele Raccanello）：Urban、Hip Hop 和意大利 Trap。",
@@ -22,7 +22,7 @@
     "row_prive": "Privé 卡座",
     "row_superprive": "Super Privé 卡座，与当晚嘉宾同区",
     "row_elite": "Elite 卡座",
-    "row_tony": "Tony Montana 卡座，全场只有一个",
+    "row_tonino": "Tonino 卡座，全场只有一个",
     "people_one": "1 人",
     "people_n": "{n} 人",
     "free": "免费",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "两个大厅同时开放，雷鬼顿、Dembow 和 Urban 一直到 05:00。",
       "舞者和气氛女郎在舞台和跳舞台上表演。",
-      "GTA VI 和 Scarface 风格拍照区，男生女生都能拍一张 Tony Montana 大片。",
+      "GTA VI 风格拍照区，男生女生都能来拍。",
       "Super Privé 围着改成金色的 Madison 喷泉，当晚嘉宾都在这里。",
       "开酒卡座和冷焰火围绕整个舞池。"
     ],
@@ -68,7 +68,7 @@
       "Madison Milano 的 Aston × Circle 官方海报，12 月 26 日周六 00:00 起，guest DJ Willy El Coyote 和 Racca",
       "Madison 的 VIP 区围着改成金色的喷泉，卡座上摆着香槟，冷焰火正亮",
       "舞者在 Madison 舞台上，身后 LED 屏是 Aston 标志，台下的人举着手机拍",
-      "Madison 的 GTA VI 和 Scarface 风格拍照区，男生女生在棕榈树 LED 屏前摆拍",
+      "Madison 的 GTA VI 风格拍照区，男生女生在棕榈树 LED 屏前摆拍",
       "Madison 打碟台上的 DJ，背后是巨大的 Aston 标志，舞池挤满举手的年轻人"
     ],
     "h2_venue": "场地：Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "卡座多少钱，能坐几个人？",
-        "Pista 250 欧元 5 人，Privé 600 欧元 6 人，Super Privé 900 欧元 6 人，Elite 3,000 欧元 10 人，Tony Montana 10,000 欧元 15 人。价格另加礼宾服务及交易手续费 (20%)。"
+        "Pista 250 欧元 5 人，Privé 600 欧元 6 人，Super Privé 900 欧元 6 人，Elite 3,000 欧元 10 人，Tonino 10,000 欧元 15 人。价格另加礼宾服务及交易手续费 (20%)。"
       ],
       [
         "可以直接在网站上预订吗？",
@@ -116,7 +116,7 @@
     "rooms_p1": "主厅的舞池又宽又亮，金色柱子，灯光桁架，正中挂着镜面球。最里面是舞台。一侧是铁艺栏杆的挑台，摆着红色扶手椅：从上面能看到整个舞池，想坐着又不想错过任何东西，这里是最好的位置。",
     "rooms_p2": "第二个厅小一些，有自己的舞台、桁架和灯光塔，还有一个粉色 LED 灯的吧台。两个厅一起开的时候，走几步就能从一种音乐换到另一种，不用出门。",
     "h3_fountain": "喷泉",
-    "fountain_p": "所有人都要拍的是那座喷泉：红地毯中央一座透明的多层塔，灯光从底部打上来。Aston × Circle 这一夜，它改成 Tony Montana 风格的金色，成为 Super Privé 的中心。",
+    "fountain_p": "所有人都要拍的是那座喷泉：红地毯中央一座透明的多层塔，灯光从底部打上来。Aston × Circle 这一夜，它换上金色，成为 Super Privé 的中心。",
     "h3_prive": "VIP 区和卡座",
     "prive_p": "VIP 区在红柱子之间排着矮沙发和白色小桌，另有一块带栏杆和高桌的区域。还有一个带栏杆的跳舞台用来表演。有卡座的夜晚，酒直接送到桌上，座位按预订分配。",
     "h3_style": "风格",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "12 月 26 日推荐：Madison 的 Aston × Circle",
-    "p": "圣诞后的这一夜，我们推荐 Madison Milano（Via Giovanni da Udine 28）的 Aston × Circle：12 月 26 日周六 00:00 到 05:00，Willy El Coyote 和 Racca 带来雷鬼顿、Dembow 和 Perreo，特邀主理人 Tonino Glory。女生免费入场含一杯酒，男生 15 欧元含一杯酒；卡座从 5 人 250 欧元的 Pista 到 15 人 10,000 欧元的 Tony Montana。预订和确认只通过 WhatsApp +39 351 912 7047。",
+    "p": "圣诞后的这一夜，我们推荐 Madison Milano（Via Giovanni da Udine 28）的 Aston × Circle：12 月 26 日周六 00:00 到 05:00，Willy El Coyote 和 Racca 带来雷鬼顿、Dembow 和 Perreo，特邀主理人 Tonino Glory。女生免费入场含一杯酒，男生 15 欧元含一杯酒；卡座从 5 人 250 欧元的 Pista 到 15 人 10,000 欧元的 Tonino。预订和确认只通过 WhatsApp +39 351 912 7047。",
     "cta_event": "Madison 的 Aston × Circle，12 月 26 日",
     "cta_venue": "Madison Milano 场地页面",
     "row_district": "Via Giovanni da Udine 28（Villapizzone）",
@@ -196,7 +196,7 @@
     "s1_p1": "在米兰，“Urban”把二十岁上下的人真正在听的音乐放在一起：雷鬼顿和 Dembow、意大利 Trap、美国 Hip Hop、R&B 和 Afrobeats。它不是一家店，也不是一场派对，而是一圈每周都在变的名字。18 到 30 岁的人群根据星期几、DJ 和 VIP 区里坐着谁，从一家俱乐部换到另一家。",
     "s1_p2": "外地来的人常常找周六，结果碰上商业派对。米兰真正的 Urban 之夜主要在周四和周日。周六留给大型开幕、特别场和有嘉宾的活动。这份指南列出真实存在的派对，一家一家讲清楚，还告诉你怎么预订不用排队。",
     "s1_h3_proposal": "12 月 26 日推荐：Madison 的 Aston × Circle",
-    "s1_proposal_p": "12 月 26 日周六至 27 日周日的夜里，Via Giovanni da Udine 28 的 Madison 以 Aston × Circle 重新开场：00:00 到 05:00，guest DJ Willy El Coyote 和 Racca 带来雷鬼顿、Dembow、Trap 和 Urban，网红 Tonino Glory 担任特邀主理人。场地布置成 Vice City 俱乐部，就像从 GTA VI 里走出来，卡座围着舞池，Super Privé 围着喷泉。女生免费含一杯酒，男生 15 欧元含一杯酒。卡座 Pista 250 欧元 5 人，Privé 600 欧元 6 人，Super Privé 900 欧元 6 人，Elite 3,000 欧元 10 人，Tony Montana 10,000 欧元 15 人。预订须经 WhatsApp 确认后才有效。",
+    "s1_proposal_p": "12 月 26 日周六至 27 日周日的夜里，Via Giovanni da Udine 28 的 Madison 以 Aston × Circle 重新开场：00:00 到 05:00，guest DJ Willy El Coyote 和 Racca 带来雷鬼顿、Dembow、Trap 和 Urban，网红 Tonino Glory 担任特邀主理人。场地布置成 Vice City 俱乐部，就像从 GTA VI 里走出来，卡座围着舞池，Super Privé 围着喷泉。女生免费含一杯酒，男生 15 欧元含一杯酒。卡座 Pista 250 欧元 5 人，Privé 600 欧元 6 人，Super Privé 900 欧元 6 人，Elite 3,000 欧元 10 人，Tonino 10,000 欧元 15 人。预订须经 WhatsApp 确认后才有效。",
     "s1_proposal_cta": "Madison 的 Aston × Circle 价格与预订",
     "s1_venue_cta": "Madison 里面是什么样",
     "h2_s2": "周四是米兰的 Urban 之夜",

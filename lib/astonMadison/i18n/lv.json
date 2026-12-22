@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle klubā Madison Milano: urban un reggaeton ballīte, sestdiena, 26. decembris",
     "shortDescription": "Naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, no 00:00 līdz 05:00 Madison klubs Via Giovanni da Udine 28 atkal ver durvis ar Aston × Circle: reggaeton, dembow un urban kopā ar Willy El Coyote un Racca, īpašais organizators Tonino Glory. Meitenēm ieeja bez maksas ar dzērienu, puišiem 15 € ar dzērienu, galdiņi no 250 € līdz 10 000 €. Rezervācija un apstiprinājums tikai WhatsApp: +39 351 912 7047.",
-    "seoSummary": "Aston × Circle ir Madison Milano (Via Giovanni da Udine 28) urban un reggaeton ballīte naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, 2026. gadā, no 00:00 līdz 05:00. Pie pults Willy El Coyote un Racca, īpašais organizators Tonino Glory. Ieeja meitenēm bez maksas ar vienu dzērienu, puišiem 15 € ar vienu dzērienu. Galdiņi: Pista 250 € (5 personas), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tony Montana 10 000 € (15). Katra rezervācija ir derīga tikai pēc apstiprinājuma WhatsApp: +39 351 912 7047.",
+    "seoSummary": "Aston × Circle ir Madison Milano (Via Giovanni da Udine 28) urban un reggaeton ballīte naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, 2026. gadā, no 00:00 līdz 05:00. Pie pults Willy El Coyote un Racca, īpašais organizators Tonino Glory. Ieeja meitenēm bez maksas ar vienu dzērienu, puišiem 15 € ar vienu dzērienu. Galdiņi: Pista 250 € (5 personas), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tonino 10 000 € (15). Katra rezervācija ir derīga tikai pēc apstiprinājuma WhatsApp: +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Naktī pēc Ziemassvētkiem Madison maina seju",
     "intro_p1": "Madison klubs Via Giovanni da Udine 28 ir vēsturiska deju zāle Milānas ziemeļrietumos ar divām lielām zālēm, kalta dzelzs balkonu un izgaismotu strūklaku. Naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, to pārņem Aston, latin un urban formāts, kopā ar Circle kopienu. Dejas no 00:00 līdz 05:00: reggaeton, dembow, trap un urban no pirmās dziesmas līdz pēdējai.",
-    "intro_p2": "Uz vienu nakti Madison kļūst par Vice City klubu, it kā izkāpušu no GTA VI: rozā un tirkīza neons, palmas, spoguļi un zelts, strūklaka pārtaisīta Tony Montana stilā un galdiņi pudeļu atvēršanai visapkārt deju grīdai. Vakara īpašais organizators ir influenceris Tonino Glory.",
+    "intro_p2": "Uz vienu nakti Madison kļūst par Vice City klubu, it kā izkāpušu no GTA VI: rozā un tirkīza neons, palmas, spoguļi un zelts, strūklaka pārtaisīta zeltā un galdiņi pudeļu atvēršanai visapkārt deju grīdai. Vakara īpašais organizators ir influenceris Tonino Glory.",
     "h2_lineup": "Kas spēlē un kas organizē",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton un dembow, kas piepilda deju grīdu.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop un itāļu trap.",
@@ -22,7 +22,7 @@
     "row_prive": "Galdiņš Privé",
     "row_superprive": "Galdiņš Super Privé, kopā ar vakara viesiem",
     "row_elite": "Galdiņš Elite",
-    "row_tony": "Galdiņš Tony Montana, tāds ir tikai viens",
+    "row_tonino": "Galdiņš Tonino, tāds ir tikai viens",
     "people_one": "1 persona",
     "people_n": "{n} personas",
     "free": "Bez maksas",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Divas atvērtas zāles ar reggaeton, dembow un urban līdz 05:00.",
       "Šovs ar dejotājām un hostesēm uz podestiem un skatuves.",
-      "GTA VI un Scarface stila foto stūrītis Tony Montana bildei, meitenēm un puišiem.",
+      "GTA VI stila foto stūrītis meitenēm un puišiem.",
       "Super Privé ap Madison strūklaku, kas pārtaisīta zeltā, kopā ar vakara viesiem.",
       "Galdiņi ar pudelēm un dzirkstelēm visapkārt deju grīdai."
     ],
@@ -68,7 +68,7 @@
       "Oficiālais Aston × Circle plakāts klubā Madison Milano, sestdiena, 26. decembris no 00:00, guest DJ Willy El Coyote un Racca",
       "Madison privé ap zeltā pārtaisīto strūklaku ar galdiņiem, šampanieti un degošām dzirkstelēm",
       "Dejotājas uz Madison skatuves pie Aston logo uz ledwall, publika viņas filmē ar telefoniem",
-      "GTA VI un Scarface stila foto stūrītis klubā Madison, puiši un meitenes pozē pie ledwall ar palmām",
+      "GTA VI stila foto stūrītis klubā Madison, puiši un meitenes pozē pie ledwall ar palmām",
       "DJ pie pults klubā Madison ar milzīgu Aston logo un pilnu deju grīdu ar paceltām rokām"
     ],
     "h2_venue": "Klubs: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Cik maksā galdiņi un cik cilvēku pie tiem var sēdēt?",
-        "Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tony Montana 10 000 € 15 personām. Cenai klāt nāk Concierge pakalpojums un darījumu maksas (20%)."
+        "Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tonino 10 000 € 15 personām. Cenai klāt nāk Concierge pakalpojums un darījumu maksas (20%)."
       ],
       [
         "Vai varu rezervēt tieši vietnē?",
@@ -116,7 +116,7 @@
     "rooms_p1": "Galvenajā zālē ir plata, spīdīga deju grīda, zeltītas kolonnas, gaismas fermas un spoguļbumba centrā. Zāles galā ir skatuve. Gar vienu malu stiepjas balkons ar kalta dzelzs margām un sarkaniem atzveltnes krēsliem: no turienes visa deju grīda redzama no augšas, un tā ir labākā vieta tiem, kas grib sēdēt un neko nepalaist garām.",
     "rooms_p2": "Otrā zāle ir mājīgāka, ar savu skatuvi, fermām un gaismas torņiem, kā arī ar rozā LED izgaismotu bāru. Kad strādā abas zāles, no vienas mūzikas uz otru var pāriet pāris soļos, neizejot no kluba.",
     "h3_fountain": "Strūklaka",
-    "fountain_p": "Visi fotografē strūklaku: caurspīdīgu vairākstāvu torni, izgaismotu no apakšas, sarkanā paklāja vidū. Aston × Circle naktī tā kļūst par Super Privé sirdi, pārtaisīta zeltā Tony Montana stilā.",
+    "fountain_p": "Visi fotografē strūklaku: caurspīdīgu vairākstāvu torni, izgaismotu no apakšas, sarkanā paklāja vidū. Aston × Circle naktī tā kļūst par Super Privé sirdi, pārtaisīta zeltā.",
     "h3_prive": "Privé un galdiņi",
     "prive_p": "Privé ir zemu dīvānu rindas un balti galdiņi starp sarkanajām kolonnām, kā arī zona ar margām un augstiem galdiņiem. Ir arī podests ar margām šovam. Vakaros ar galdiņiem pudeles atnes pie galdiņa, un vietas piešķir pēc rezervācijas.",
     "h3_style": "Stils",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Mūsu ieteikums 26. decembrim: Aston × Circle klubā Madison",
-    "p": "Naktij pēc Ziemassvētkiem iesakām Aston × Circle klubā Madison Milano, Via Giovanni da Udine 28: sestdiena, 26. decembris, no 00:00 līdz 05:00, reggaeton, dembow un perreo kopā ar Willy El Coyote un Racca, īpašais organizators Tonino Glory. Meitenes tiek iekšā bez maksas ar vienu dzērienu, puiši maksā 15 € ar vienu dzērienu. Galdiņi ir no Pista par 250 € 5 personām līdz Tony Montana par 10 000 € 15 personām. Rezervācija un apstiprinājums tikai WhatsApp: +39 351 912 7047.",
+    "p": "Naktij pēc Ziemassvētkiem iesakām Aston × Circle klubā Madison Milano, Via Giovanni da Udine 28: sestdiena, 26. decembris, no 00:00 līdz 05:00, reggaeton, dembow un perreo kopā ar Willy El Coyote un Racca, īpašais organizators Tonino Glory. Meitenes tiek iekšā bez maksas ar vienu dzērienu, puiši maksā 15 € ar vienu dzērienu. Galdiņi ir no Pista par 250 € 5 personām līdz Tonino par 10 000 € 15 personām. Rezervācija un apstiprinājums tikai WhatsApp: +39 351 912 7047.",
     "cta_event": "Aston × Circle klubā Madison, 26. decembris",
     "cta_venue": "Madison Milano lapa",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "Milānā vārds „urban” apvieno to, ko divdesmitgadnieki tiešām klausās: reggaeton un dembow, itāļu trap, amerikāņu hip hop, R&B un afrobeats. Tas nav viens klubs un nav viena ballīte. Tas ir nosaukumu loks, kas mainās katru nedēļu, ar publiku no 18 līdz 30 gadiem, kas pārvietojas no kluba uz klubu atkarībā no dienas, DJ un tā, kurš sēž privé.",
     "s1_p2": "Kas atbrauc no malas, parasti meklē sestdienu un trāpa uz komerciālām ballītēm. Īstā urban nakts Milānā galvenokārt ir ceturtdiena un svētdiena. Sestdienai paliek lielās atklāšanas, īpašie vakari un pasākumi ar viesiem. Šajā ceļvedī atradīsi ballītes, kas tiešām notiek, klubu pa klubam, un to, kā rezervēt bez rindas.",
     "s1_h3_proposal": "26. decembra ieteikums: Aston × Circle klubā Madison",
-    "s1_proposal_p": "Naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, Madison klubs Via Giovanni da Udine 28 atkal ver durvis ar Aston × Circle: no 00:00 līdz 05:00 reggaeton, dembow, trap un urban kopā ar Willy El Coyote, guest DJ, un Racca, īpašais organizators influenceris Tonino Glory. Klubs pārtop par Vice City klubu, it kā izkāpušu no GTA VI, ar galdiņiem visapkārt deju grīdai un Super Privé ap strūklaku. Meitenēm bez maksas ar vienu dzērienu, puišiem 15 € ar vienu dzērienu. Galdiņi: Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tony Montana 10 000 € 15 personām. Rezervācija ir derīga tikai pēc apstiprinājuma WhatsApp.",
+    "s1_proposal_p": "Naktī no sestdienas, 26. decembra, uz svētdienu, 27. decembri, Madison klubs Via Giovanni da Udine 28 atkal ver durvis ar Aston × Circle: no 00:00 līdz 05:00 reggaeton, dembow, trap un urban kopā ar Willy El Coyote, guest DJ, un Racca, īpašais organizators influenceris Tonino Glory. Klubs pārtop par Vice City klubu, it kā izkāpušu no GTA VI, ar galdiņiem visapkārt deju grīdai un Super Privé ap strūklaku. Meitenēm bez maksas ar vienu dzērienu, puišiem 15 € ar vienu dzērienu. Galdiņi: Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tonino 10 000 € 15 personām. Rezervācija ir derīga tikai pēc apstiprinājuma WhatsApp.",
     "s1_proposal_cta": "Aston × Circle cenas un rezervācija klubā Madison",
     "s1_venue_cta": "Kāds ir Madison",
     "h2_s2": "Ceturtdiena ir Milānas urban nakts",

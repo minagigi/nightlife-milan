@@ -1836,7 +1836,7 @@ export default function GlobalSearch({
             ? 97
             : matchTokensScore(
                 `${astonTitle} Aston Circle Madison`,
-                'aston circle madison milano willy el coyote racca tonino glory reggaeton perreo dembow urban latino trap gta vi scarface tony montana 26 dicembre december 2026 via giovanni da udine villapizzone',
+                'aston circle madison milano willy el coyote racca tonino glory reggaeton perreo dembow urban latino trap gta vi tavolo tonino 26 dicembre december 2026 via giovanni da udine villapizzone',
                 qTokens,
                 fullQuery,
               ),

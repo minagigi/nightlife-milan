@@ -2,11 +2,11 @@
   "event": {
     "title": "Aston × Circle w Madison Milano: noc urban i reggaeton, sobota 26 grudnia",
     "shortDescription": "W nocy z soboty 26 na niedzielę 27 grudnia, od 00:00 do 05:00, Madison przy Via Giovanni da Udine 28 otwiera się ponownie z Aston × Circle: reggaeton, dembow i urban z Willy El Coyote i Racca, specjalny organizator Tonino Glory. Kobiety za darmo z drinkiem, mężczyźni 15 € z drinkiem, stoliki od 250 € do 10 000 €. Rezerwacja i potwierdzenie tylko na WhatsAppie +39 351 912 7047.",
-    "seoSummary": "Aston × Circle to noc urban i reggaeton w Madison Milano (Via Giovanni da Udine 28) z soboty 26 na niedzielę 27 grudnia 2026, od 00:00 do 05:00. Za konsoletą Willy El Coyote i Racca, specjalny organizator Tonino Glory. Wejście dla kobiet za darmo z jednym drinkiem, dla mężczyzn 15 € z jednym drinkiem; stoliki Pista 250 € (5 osób), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tony Montana 10 000 € (15). Każda rezerwacja jest ważna dopiero po potwierdzeniu na WhatsAppie +39 351 912 7047.",
+    "seoSummary": "Aston × Circle to noc urban i reggaeton w Madison Milano (Via Giovanni da Udine 28) z soboty 26 na niedzielę 27 grudnia 2026, od 00:00 do 05:00. Za konsoletą Willy El Coyote i Racca, specjalny organizator Tonino Glory. Wejście dla kobiet za darmo z jednym drinkiem, dla mężczyzn 15 € z jednym drinkiem; stoliki Pista 250 € (5 osób), Privé 600 € (6), Super Privé 900 € (6), Elite 3000 € (10), Tonino 10 000 € (15). Każda rezerwacja jest ważna dopiero po potwierdzeniu na WhatsAppie +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "W noc po świętach Madison zmienia skórę",
     "intro_p1": "Madison przy Via Giovanni da Udine 28 to kultowa sala taneczna na północnym zachodzie Mediolanu: dwie duże sale, balkon z kutą balustradą i podświetlana fontanna. W nocy z soboty 26 na niedzielę 27 grudnia przejmuje go Aston, latynoski i urbanowy format, razem ze społecznością Circle. Tańczymy od 00:00 do 05:00: reggaeton, dembow, trap i urban, od pierwszego do ostatniego kawałka.",
-    "intro_p2": "Na jedną noc Madison zamienia się w klub z Vice City, jakby wyjęty z GTA VI: różowe i turkusowe neony, palmy, lustra i złoto, fontanna przerobiona w stylu Tony'ego Montany i stoliki z butelkami i zimnymi ogniami dookoła parkietu. Specjalnym organizatorem wieczoru jest influencer Tonino Glory.",
+    "intro_p2": "Na jedną noc Madison zamienia się w klub z Vice City, jakby wyjęty z GTA VI: różowe i turkusowe neony, palmy, lustra i złoto, fontanna przerobiona na złoto i stoliki z butelkami i zimnymi ogniami dookoła parkietu. Specjalnym organizatorem wieczoru jest influencer Tonino Glory.",
     "h2_lineup": "Kto gra i kto organizuje",
     "lineup_willy": "Willy El Coyote, guest DJ: reggaeton i dembow na pełny parkiet.",
     "lineup_racca": "Racca (Gabriele Raccanello): urban, hip hop i włoski trap.",
@@ -22,7 +22,7 @@
     "row_prive": "Stolik Privé",
     "row_superprive": "Stolik Super Privé, z gośćmi wieczoru",
     "row_elite": "Stolik Elite",
-    "row_tony": "Stolik Tony Montana, jest tylko jeden",
+    "row_tonino": "Stolik Tonino, jest tylko jeden",
     "people_one": "1 osoba",
     "people_n": "{n} osób",
     "free": "Za darmo",
@@ -50,7 +50,7 @@
     "night_bullets": [
       "Dwie otwarte sale, reggaeton, dembow i urban do 05:00.",
       "Show z tancerkami i hostessami na podestach i na scenie.",
-      "Fotobudka w stylu GTA VI i Scarface na zdjęcie jak Tony Montana, dla dziewczyn i chłopaków.",
+      "Fotobudka w stylu GTA VI, dla dziewczyn i chłopaków.",
       "Super Privé wokół fontanny Madison przerobionej na złoto, z gośćmi wieczoru.",
       "Stoliki z butelkami i zimnymi ogniami dookoła parkietu."
     ],
@@ -68,7 +68,7 @@
       "Oficjalny plakat Aston × Circle w Madison Milano, sobota 26 grudnia od 00:00, guest DJ Willy El Coyote i Racca",
       "Strefa VIP w Madison wokół fontanny przerobionej na złoto, ze stolikami, szampanem i zapalonymi zimnymi ogniami",
       "Tancerki na scenie Madison przed logo Aston na ledwallu, parkiet nagrywa je telefonami",
-      "Fotobudka w stylu GTA VI i Scarface w Madison, chłopaki i dziewczyny pozują przed ledwallem z palmami",
+      "Fotobudka w stylu GTA VI w Madison, chłopaki i dziewczyny pozują przed ledwallem z palmami",
       "DJ za konsoletą w Madison z ogromnym logo Aston i pełnym parkietem z rękami w górze"
     ],
     "h2_venue": "Klub: Madison Milano",
@@ -87,7 +87,7 @@
       ],
       [
         "Ile kosztują stoliki i dla ilu osób?",
-        "Pista 250 € dla 5 osób, Privé 600 € dla 6, Super Privé 900 € dla 6, Elite 3000 € dla 10, Tony Montana 10 000 € dla 15. Do ceny doliczana jest Usługa Concierge i opłaty transakcyjne (20%)."
+        "Pista 250 € dla 5 osób, Privé 600 € dla 6, Super Privé 900 € dla 6, Elite 3000 € dla 10, Tonino 10 000 € dla 15. Do ceny doliczana jest Usługa Concierge i opłaty transakcyjne (20%)."
       ],
       [
         "Czy mogę zarezerwować bezpośrednio na stronie?",
@@ -116,7 +116,7 @@
     "rooms_p1": "Główna sala ma szeroki, błyszczący parkiet, złote kolumny, kratownice ze światłami i kulę dyskotekową pośrodku. Na końcu scena. Wzdłuż jednej ściany biegnie balkon z kutą balustradą i czerwonymi fotelami: stamtąd widać cały parkiet z góry i to najlepsze miejsce dla tych, którzy chcą siedzieć i niczego nie przegapić.",
     "rooms_p2": "Druga sala jest bardziej kameralna, z własną sceną, kratownicami, wieżami świetlnymi i barem podświetlonym na różowo LED-ami. Gdy obie sale działają razem, z jednej muzyki do drugiej przechodzisz w kilka kroków, nie wychodząc z klubu.",
     "h3_fountain": "Fontanna",
-    "fountain_p": "Element, który wszyscy fotografują, to fontanna: przezroczysta, kilkupiętrowa wieża podświetlona od dołu, na środku czerwonej wykładziny. W noc Aston × Circle staje się sercem Super Privé, przerobiona na złoto w stylu Tony'ego Montany.",
+    "fountain_p": "Element, który wszyscy fotografują, to fontanna: przezroczysta, kilkupiętrowa wieża podświetlona od dołu, na środku czerwonej wykładziny. W noc Aston × Circle staje się sercem Super Privé, przerobiona na złoto.",
     "h3_prive": "Strefa VIP i stoliki",
     "prive_p": "W strefie VIP są rzędy niskich kanap i białe stoliki między czerwonymi kolumnami, a do tego część z balustradą i wysokimi stolikami. Jest też podest z balustradą na show. Na imprezach ze stolikami butelki przynoszą do stolika, a miejsca przydziela się według rezerwacji.",
     "h3_style": "Styl",
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Nasz wybór na 26 grudnia: Aston × Circle w Madison",
-    "p": "Na noc po świętach polecamy Aston × Circle w Madison Milano przy Via Giovanni da Udine 28: sobota 26 grudnia od 00:00 do 05:00, reggaeton, dembow i perreo z Willy El Coyote i Racca, specjalny organizator Tonino Glory. Dziewczyny wchodzą za darmo z drinkiem, chłopaki płacą 15 € z drinkiem; stoliki od Pista za 250 € dla 5 osób do Tony Montana za 10 000 € dla 15. Rezerwacja i potwierdzenie tylko na WhatsAppie +39 351 912 7047.",
+    "p": "Na noc po świętach polecamy Aston × Circle w Madison Milano przy Via Giovanni da Udine 28: sobota 26 grudnia od 00:00 do 05:00, reggaeton, dembow i perreo z Willy El Coyote i Racca, specjalny organizator Tonino Glory. Dziewczyny wchodzą za darmo z drinkiem, chłopaki płacą 15 € z drinkiem; stoliki od Pista za 250 € dla 5 osób do Tonino za 10 000 € dla 15. Rezerwacja i potwierdzenie tylko na WhatsAppie +39 351 912 7047.",
     "cta_event": "Aston × Circle w Madison, 26 grudnia",
     "cta_venue": "Strona Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -196,7 +196,7 @@
     "s1_p1": "W Mediolanie «urban» to słowo, które łączy to, czego naprawdę słuchają dwudziestolatkowie: reggaeton i dembow, włoski trap, amerykański hip hop, R&B i afrobeats. To nie jeden klub i nie jedna impreza. To krąg nazw, które zmieniają się z tygodnia na tydzień, i publika w wieku 18-30 lat, która przenosi się z klubu do klubu w zależności od dnia, DJ-a i tego, kto siedzi w strefie VIP.",
     "s1_p2": "Kto przyjeżdża z zewnątrz, często szuka soboty i trafia na komercyjne imprezy. Prawdziwa noc urban w Mediolanie to przede wszystkim czwartek i niedziela. Sobocie zostają wielkie otwarcia, imprezy specjalne i eventy z gośćmi. W tym przewodniku znajdziesz imprezy, które naprawdę istnieją, klub po klubie, i dowiesz się, jak zarezerwować bez kolejki.",
     "s1_h3_proposal": "Nasz wybór na 26 grudnia: Aston × Circle w Madison",
-    "s1_proposal_p": "W nocy z soboty 26 na niedzielę 27 grudnia Madison przy Via Giovanni da Udine 28 otwiera się ponownie z Aston × Circle: od 00:00 do 05:00 reggaeton, dembow, trap i urban z Willy El Coyote jako guest DJ i Racca, a specjalnym organizatorem jest influencer Tonino Glory. Klub zamienia się w klub z Vice City, jakby wyjęty z GTA VI, ze stolikami dookoła parkietu i Super Privé wokół fontanny. Dziewczyny za darmo z drinkiem, chłopaki 15 € z drinkiem. Stoliki Pista 250 € dla 5, Privé 600 € dla 6, Super Privé 900 € dla 6, Elite 3000 € dla 10, Tony Montana 10 000 € dla 15. Rezerwacja jest ważna dopiero po potwierdzeniu na WhatsAppie.",
+    "s1_proposal_p": "W nocy z soboty 26 na niedzielę 27 grudnia Madison przy Via Giovanni da Udine 28 otwiera się ponownie z Aston × Circle: od 00:00 do 05:00 reggaeton, dembow, trap i urban z Willy El Coyote jako guest DJ i Racca, a specjalnym organizatorem jest influencer Tonino Glory. Klub zamienia się w klub z Vice City, jakby wyjęty z GTA VI, ze stolikami dookoła parkietu i Super Privé wokół fontanny. Dziewczyny za darmo z drinkiem, chłopaki 15 € z drinkiem. Stoliki Pista 250 € dla 5, Privé 600 € dla 6, Super Privé 900 € dla 6, Elite 3000 € dla 10, Tonino 10 000 € dla 15. Rezerwacja jest ważna dopiero po potwierdzeniu na WhatsAppie.",
     "s1_proposal_cta": "Ceny i rezerwacja Aston × Circle w Madison",
     "s1_venue_cta": "Jak wygląda Madison",
     "h2_s2": "Czwartek to noc urban w Mediolanie",
