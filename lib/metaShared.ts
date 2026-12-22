@@ -6,6 +6,7 @@ export const META_PIXEL_ID = '1530072455683852';
 
 /** Eventi che il browser può specchiare sul server. Purchase non c'è: parte solo dal server. */
 export const META_MIRRORED_EVENTS = [
+  'PageView',
   'Contact',
   'Lead',
   'XceedClick',
@@ -17,6 +18,7 @@ export const META_MIRRORED_EVENTS = [
 export type MetaMirroredEvent = (typeof META_MIRRORED_EVENTS)[number];
 
 const STANDARD_EVENTS: ReadonlySet<string> = new Set([
+  'PageView',
   'Contact',
   'Lead',
   'AddToCart',
@@ -49,7 +51,24 @@ export type MetaCustomData = {
 
 const SENSITIVE_PATH_RE =
   /(^|\/)(thank-you|account|crm|analytics|checkout\/pay|booking\/success)(\/|$)/i;
-const SAFE_QUERY_RE = /^(utm_[a-z_]+|fbclid|gclid|gbraid|wbraid|gad_source|gad_campaignid|srsltid|ttclid)$/i;
+const SAFE_QUERY_RE = /^(utm_[a-z_]+|fbclid|gclid|gbraid|wbraid|gad_source|gad_campaignid|srsltid|ttclid|_gl|(campaign|adset|ad)_id|placement|site_source_name|igshid|igsh|mibextid)$/i;
+
+/** I cookie _fbp e _fbc durano 90 giorni, come quelli scritti da fbq. */
+export const META_COOKIE_MAX_AGE = 90 * 24 * 60 * 60;
+const FB_COOKIE_RE = /^fb\.\d\.\d{10,16}\.[A-Za-z0-9_-]{1,500}(\.[A-Za-z0-9_-]{1,20})?$/;
+export function cleanFbCookie(raw?: string | null): string | undefined {
+  return raw && FB_COOKIE_RE.test(raw) ? raw : undefined;
+}
+
+/**
+ * Valore di _fbc per un arrivo da un'inserzione Meta, o undefined se non c'è nulla da scrivere.
+ * Stesso clic = stesso valore (la data è quella del primo arrivo). fbclid va tenuto com'è, maiuscole comprese.
+ */
+export function buildFbc(search: string, current: string | undefined, nowMs: number): string | undefined {
+  const fbclid = new URLSearchParams(search || '').get('fbclid');
+  if (!fbclid || cleanFbCookie(current)?.split('.')[3] === fbclid) return undefined;
+  return cleanFbCookie(`fb.1.${nowMs}.${fbclid}`);
+}
 
 /** Pagine il cui indirizzo può contenere id ordine o segreti di pagamento: fbq non deve vederle. */
 export function isMetaSensitivePath(pathname: string): boolean {

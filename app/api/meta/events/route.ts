@@ -2,7 +2,7 @@ import { NextRequest, NextResponse, after } from 'next/server';
 import { clientIpFromRequest } from '@/lib/clientIp';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { cleanFbCookie, sendMetaEvents } from '@/lib/metaCapi';
-import { META_MIRRORED_EVENTS, isMetaSensitivePath, type MetaCustomData } from '@/lib/metaShared';
+import { META_COOKIE_MAX_AGE, META_MIRRORED_EVENTS, isMetaSensitivePath, type MetaCustomData } from '@/lib/metaShared';
 
 export const runtime = 'nodejs';
 
@@ -73,6 +73,20 @@ export async function POST(request: NextRequest) {
       custom_data: cleanData(body.data),
     };
     after(() => sendMetaEvents([event]));
+    // Safari accorcia i cookie scritti da JavaScript dopo un clic pubblicitario: li riscrive il server.
+    const res = done();
+    for (const [name, value] of [['_fbp', fbp], ['_fbc', fbc]] as const) {
+      if (value) {
+        res.cookies.set(name, value, {
+          domain: '.nightlifemilan.com',
+          path: '/',
+          maxAge: META_COOKIE_MAX_AGE,
+          sameSite: 'lax',
+          secure: true,
+        });
+      }
+    }
+    return res;
   } catch {
     // tracciamento best-effort: mai propagare errori al client
   }

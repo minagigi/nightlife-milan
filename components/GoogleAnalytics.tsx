@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { ensureGoogleAnalyticsLoaded } from '@/lib/analytics';
-import { ensureMetaPixelLoaded } from '@/lib/metaPixel';
+import { captureMetaAdClick, ensureMetaPixelLoaded } from '@/lib/metaPixel';
 
 const IMMEDIATE_LOAD_SEGMENT_RE = /\/(cart|carrello|checkout|cassa|thank-you)(\/|$)/i;
 
@@ -19,6 +19,7 @@ export default function GoogleAnalytics() {
   const pathname = usePathname();
 
   useEffect(() => {
+    captureMetaAdClick();
     if (
       (pathname && IMMEDIATE_LOAD_SEGMENT_RE.test(pathname)) ||
       AD_CLICK_RE.test(window.location.search)

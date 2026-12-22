@@ -11,7 +11,7 @@ import {
   normalizePhone,
   sha256,
 } from '../lib/metaCapi';
-import { META_EVENT_BY_SITE_EVENT, isMetaBrowserSafeUrl, isMetaSafeReferrer } from '../lib/metaShared';
+import { META_EVENT_BY_SITE_EVENT, buildFbc, isMetaBrowserSafeUrl, isMetaSafeReferrer } from '../lib/metaShared';
 import { buildExternalSaleOrder } from '../lib/crmExternalSales';
 import type { SinglePassOrder } from '../lib/single-pass/types';
 
@@ -94,6 +94,19 @@ test('mappa eventi: WhatsApp è Contact, purchase non parte dal browser', () => 
   assert.equal(META_EVENT_BY_SITE_EVENT.purchase, undefined);
   assert.equal(cleanFbCookie('fb.1.1766400000000.AbC-_123'), 'fb.1.1766400000000.AbC-_123');
   assert.equal(cleanFbCookie('<script>'), undefined);
+});
+
+test('fbc: il clic sull\'inserzione si salva una volta, maiuscole intatte', () => {
+  const id = 'IwAR0AbC-dEf_123';
+  const first = buildFbc(`?utm_source=fb&fbclid=${id}`, undefined, 1766400000000);
+  assert.equal(first, `fb.1.1766400000000.${id}`);
+  assert.equal(cleanFbCookie(first), first);
+  assert.equal(buildFbc(`?fbclid=${id}`, first, 1766500000000), undefined);
+  assert.equal(buildFbc('?fbclid=Nuovo1', first, 1766500000000), 'fb.1.1766500000000.Nuovo1');
+  assert.equal(buildFbc('?utm_source=fb', first, 1766500000000), undefined);
+  assert.equal(buildFbc('?fbclid=a%3Bb%3D1', undefined, 1766500000000), undefined);
+  assert.equal(isMetaBrowserSafeUrl('/it', '?fbclid=x&campaign_id=1&adset_id=2&ad_id=3&placement=feed'), true);
+  assert.equal(isMetaBrowserSafeUrl('/it', '?fbclid=x&order=1'), false);
 });
 
 test('CSP autorizza il pixel Meta', () => {

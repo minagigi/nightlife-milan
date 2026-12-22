@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import { after } from 'next/server';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
-import { META_PIXEL_ID, type MetaCustomData } from '@/lib/metaShared';
+import { META_PIXEL_ID, cleanFbCookie, type MetaCustomData } from '@/lib/metaShared';
 
 /**
  * API Conversions di Meta e vendite offline verso GA4 (22 dic 2026).
@@ -59,10 +59,7 @@ export function buildCustomerData(customer: {
   return out;
 }
 
-const FB_COOKIE_RE = /^fb\.\d\.\d{10,16}\.[A-Za-z0-9_-]{1,500}(\.[A-Za-z0-9_-]{1,20})?$/;
-export function cleanFbCookie(raw?: string | null): string | undefined {
-  return raw && FB_COOKIE_RE.test(raw) ? raw : undefined;
-}
+export { cleanFbCookie };
 
 export async function sendMetaEvents(events: MetaServerEvent[]): Promise<boolean> {
   const token = (process.env.META_CAPI_TOKEN || '').trim();
