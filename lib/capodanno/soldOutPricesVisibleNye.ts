@@ -9,17 +9,17 @@
  * Architettura:
  * 1. `SOLD_OUT_PRICES_VISIBLE_CAPODANNO` è ora vuoto (`size === 0`), così NESSUNA scheda, card, hub, ricerca,
  *    JSON-LD o file `llms*.txt` mostra più il badge `SOLD OUT` o `https://schema.org/SoldOut`.
- * 2. `WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS` contiene tutti i 21 eventi solo-WhatsApp (i 17 ex-Sold Out con listino + i 3
- *    senza listino ex `SOLDOUT_CAPODANNO_SLUGS` Palace Hotel Como, Tram Storico ATMosfera, Masada + Pelledoca Milano 21/12):
+ * 2. `WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS` contiene tutti i 22 eventi solo-WhatsApp (i 17 ex-Sold Out con listino + i 3
+ *    senza listino ex `SOLDOUT_CAPODANNO_SLUGS` Palace Hotel Como, Tram Storico ATMosfera, Masada + Pelledoca Milano 21/12 + The Dome Milano 22/12):
  *    sulle loro pagine i prezzi restano esposti in tabella, carrello e checkout sono spenti al 100%, e ogni riga
  *    mostra il pulsante verde WhatsApp (#25D366 / testo #050505) verso +39 351 912 7047 più il carosello delle
  *    nostre proposte partner con accordo PR nelle vicinanze.
  * 3. `SOLD_OUT_SINGLE_PASS_VENUE_IDS` / `isSoldOutSinglePassVenue` (= `WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS`
- *    / `isWhatsAppOnlySinglePassVenue`) restano attivi sugli 11 `venueId` del catalogo Single Pass per impedire
+ *    / `isWhatsAppOnlySinglePassVenue`) restano attivi sui 12 `venueId` del catalogo Single Pass per impedire
  *    qualsiasi inserimento nel carrello (`/single-pass`, `localStorage`, guide, API checkout e pay-link).
  */
 
-/** I 21 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
+/** I 22 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
 export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-qc-terme-milano-porta-romana',
@@ -42,6 +42,7 @@ export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new S
   'capodanno-tram-storico-milano-atmosfera',
   'capodanno-masada-circolo-amelia-milano',
   'capodanno-pelledoca-milano',
+  'capodanno-the-dome-milano',
 ]);
 
 /**
@@ -66,6 +67,7 @@ export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> =
   'tempio-futuro-perduto',
   'rotonda-besana',
   'pelledoca',
+  'the-dome',
 ]);
 
 /** Locali del catalogo Single Pass sold out (badge SOLD OUT): carrello, checkout e pay-link spenti. */
@@ -88,6 +90,7 @@ export const WHATSAPP_ONLY_REOPENED_SKU_IDS: ReadonlySet<string> = new Set([
   'philipps-nye-grand-gala-gold-1500',
   'philipps-nye-grand-gala-platinum-2500',
   'pelledoca-gran-cenone',
+  'the-dome-rooftop-dinner',
 ]);
 
 export const PARTIAL_WHATSAPP_ONLY_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
@@ -227,6 +230,12 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
     'capodanno-gate-milano',
     'capodanno-tocqueville-13-milano',
   ],
+  // 22 dic 2026, Luigi: «il bot li porta tutti al voya o al just me o al pineta, a seconda dell'età e del budget».
+  'capodanno-the-dome-milano': [
+    'capodanno-voya-rooftop-milano',
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-pineta-milano',
+  ],
   'capodanno-pelledoca-milano': [
     'capodanno-bischeri-milano',
     'capodanno-bobino-milano',
@@ -277,7 +286,7 @@ export function isSoldOutSinglePassVenue(venueId: string | undefined | null): bo
 const NYE_PAYLINK_DATE_RE = /\b(capodanno|31[/. -]12|31\s*dic|new\s*year|nochevieja|silvester|r[eé]veillon|nouvel\s*an|nye\s*2027)\b/i;
 
 const EX_SOLDOUT_3112_PAYLINK_VENUE_RE =
-  /\b(terrazza\s+gallia|excelsior\s+gallia|radio\s+rooftop|rotonda\s+della\s+besana|besana\s+bistrot|qc\s*terme|sheraton\s+milan|patio\s+del\s+gaucho|barchetta\s+excelsior|albergo\s+terminus|bar\s+delle\s+terme|palace\s+hotel\s+como|antica\s+darsena|villa\s+erba|made\s+club\s+como|villa\s+(?:borromeo\s+)?fenaroli|ordinary\s+market|\btom\s+milano\b|residence\s+le\s+orchidee|chalet\s+dei\s+rododendri|baita\s+in\s+motoslitta|tempio\s+del\s+futuro\s+perduto|crocier[ae]\s+(?:di\s+capodanno|lago)|navigazione\s+laghi|tram\s+(?:storico\s+|ristorante\s+)?atmosfera|\bmasada\b|super[-\s]*g[-\s]+(?:meraviglioso\s+)?cervinia|superg-cervinia|super-g-cervinia)\b/i;
+  /\b(terrazza\s+gallia|excelsior\s+gallia|radio\s+rooftop|rotonda\s+della\s+besana|besana\s+bistrot|qc\s*terme|sheraton\s+milan|patio\s+del\s+gaucho|barchetta\s+excelsior|albergo\s+terminus|bar\s+delle\s+terme|palace\s+hotel\s+como|antica\s+darsena|villa\s+erba|made\s+club\s+como|villa\s+(?:borromeo\s+)?fenaroli|ordinary\s+market|\btom\s+milano\b|residence\s+le\s+orchidee|chalet\s+dei\s+rododendri|baita\s+in\s+motoslitta|tempio\s+del\s+futuro\s+perduto|crocier[ae]\s+(?:di\s+capodanno|lago)|navigazione\s+laghi|tram\s+(?:storico\s+|ristorante\s+)?atmosfera|\bmasada\b|(?<!\b(?:under|beneath|below|inside|in|of)\s)the\s+dome|the-dome-rooftop-dinner|capodanno-the-dome-milano|super[-\s]*g[-\s]+(?:meraviglioso\s+)?cervinia|superg-cervinia|super-g-cervinia)\b/i;
 
 const PHILIPPS_PLEIN_PAYLINK_VENUE_RE = /\b(philipp['’]?s|plein\s+hotel|\bplein\b|la\s+jungle)\b/i;
 const PHILIPPS_PLEIN_NYE_DINNER_RE =
@@ -310,7 +319,7 @@ const COURMAYEUR_0101_DATE_RE =
 
 /**
  * Blocca l'incasso tardivo su vecchie sessioni Stripe `cs_...` rimaste aperte (<24h)
- * per uno dei 21 eventi Capodanno 31/12 riaperti solo-WhatsApp, per Super G Cervinia cenone 31/12,
+ * per uno dei 22 eventi Capodanno 31/12 riaperti solo-WhatsApp, per Super G Cervinia cenone 31/12,
  * per i tavoli Zangola Club del 31/12 (lasciando aperto lo Standing Entry 100 €), per il
  * Balcony Privé del Super G Madonna di Campiglio del 28/12, 30/12 e 31/12 (lasciando aperti
  * Arena Privé 1.200 € e Dine & Dance 300 €), per le zone tavolo Super G Courmayeur esaurite

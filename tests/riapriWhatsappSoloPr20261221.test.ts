@@ -45,8 +45,8 @@ import { buildVoiceWeeklyCatalog } from '../lib/voice/weeklyCatalog';
 const NOW_MS = Date.parse('2026-12-21T12:00:00+01:00');
 const NOW_DATE = new Date(NOW_MS);
 
-test('21 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 21);
+test('22 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
+  assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 22);
   assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
   assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
 
@@ -82,8 +82,8 @@ test('21 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges
   }
 });
 
-test('11 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size, 11);
+test('12 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
+  assert.equal(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size, 12);
 
   const storefrontIds = new Set([
     ...STOREFRONT_VENUES.map((v) => v.id),
@@ -130,7 +130,7 @@ test('11 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded 
   }
 });
 
-test('isExSoldOut3112PayLinkSession blocks stale Stripe pay-link sessions on all 21 WhatsApp-only 31/12 venues while allowing PR venues and regular nights', () => {
+test('isExSoldOut3112PayLinkSession blocks stale Stripe pay-link sessions on all 22 WhatsApp-only 31/12 venues while allowing PR venues and regular nights', () => {
   const blockedSamples: Array<{ meta: Record<string, string>; lines: Array<{ name?: string; description?: string }> }> = [
     { meta: { venue: 'Terrazza Gallia Milano', capodanno: 'true' }, lines: [] },
     { meta: { venue: 'Radio Rooftop Milan', date: '31/12/2026' }, lines: [] },
@@ -250,7 +250,7 @@ test('Luis voice NYE & weekly catalogs expose strictly certified PR-commission v
   }
 });
 
-test('LLMs files stay <= 100 KB, expose zero SOLD OUT on the 21 reopened venues, include WhatsApp Concierge + PR partner pick, and recommend only PR partners in other-clubs', async () => {
+test('LLMs files stay <= 100 KB, expose zero SOLD OUT on the 22 reopened venues, include WhatsApp Concierge + PR partner pick, and recommend only PR partners in other-clubs', async () => {
   const mainEn = await buildLlmsMain('en', NOW_DATE);
   const fullEn = await buildLlmsFull('en', NOW_DATE);
   const mainIt = await buildLlmsMain('it', NOW_DATE);
@@ -320,7 +320,7 @@ test("The Plein Hotel / Philipp's Milano NYE 2027: 4 dinner SKUs are WhatsApp-on
     'philipps-nye-table-vip-stage-8p-10000',
   ];
 
-  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 5);
+  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 6);
   assert.equal(hasWhatsAppOnlyReopenedSkusForEventSlug('capodanno-philipps-milano'), true);
   assert.equal(isWhatsAppOnlyReopenedNye('capodanno-philipps-milano'), false);
   assert.equal(isSoldOutPricesVisibleNye('capodanno-philipps-milano'), false);

@@ -345,8 +345,8 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'The Dome Milano (7F · Duomo)',
       'Duomo · Via Giuseppe Mazzini 2',
       'Skyline Dinner & Live Music',
-      `300 EUR (360 EUR ${lx.online20Short})`,
-      linkTag(capodannoEventPath('capodanno-the-dome-milano', locale), tl.statusConfirmed, locale),
+      '300 EUR',
+      linkTag(capodannoEventPath('capodanno-the-dome-milano', locale), 'WhatsApp +39 351 912 7047', locale),
     ],
     [
       'Just Me Milano · Torre Branca',
@@ -843,7 +843,7 @@ function renderPanoramicRooftopsNye2027Guide(
       [
         'The Dome Milano · 7F Piazza Duomo',
         lx.r87_row_dome,
-        `300 EUR (360 EUR ${lx.online20Short})`,
+        '300 EUR',
         'Via Giuseppe Mazzini 2 · Duomo M1/M3',
         `${linkTag(domeNye, lx.r87_dome_anc, locale)} · ${linkTag(domeClub, 'The Dome Milano', locale)}`,
       ],
