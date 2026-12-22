@@ -408,7 +408,7 @@ export default async function CrmSinglePassPage({
         )}
 
         {/* Riquadri numerici */}
-        <section className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4 2xl:grid-cols-7">
+        <section className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           <div className="border border-white/10 bg-white/[0.03] p-4">
             <p className="text-[11px] uppercase text-white/50">Ordini Confermati</p>
             <p className="mt-1 font-mono text-2xl font-bold text-emerald-300">{paidOrders.length}</p>
