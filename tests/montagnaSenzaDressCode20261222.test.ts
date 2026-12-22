@@ -6,6 +6,8 @@ import { MOUNTAIN_NO_DRESS_CODE_35, MOUNTAIN_NYE_NO_DRESS_CODE_SLUGS } from '../
 import { getAlpineWinterHubCopy35 } from '../lib/alpine-winter/hubCopy35';
 import { getEventLayoutSectionsCopy35 } from '../lib/i18n/eventLayoutSections35';
 import { LOCALES } from '../lib/i18n/localeRegistry';
+import { mockVenues } from '../lib/data';
+import { getVenueTargetProfile } from '../lib/venueDossiers35';
 import { buildSeoEventImagePack } from '../lib/seoEventImages';
 import { SINGLE_PASS_VENUES } from '../lib/single-pass/catalog';
 import { localizeVenueDressCode35 } from '../lib/single-pass/pageCopy35';
@@ -48,6 +50,16 @@ test('Zangola resta 21+; Single Pass e pagina Alpi allineati', () => {
   assert.ok(venues.length >= 7);
   for (const v of venues) for (const l of LOCS) assert.ok(localizeVenueDressCode35(v, l).endsWith(MOUNTAIN_NO_DRESS_CODE_35[l]));
   for (const l of LOCS) assert.doesNotMatch(JSON.stringify(getAlpineWinterHubCopy35(l)), ELEGANT, l);
+});
+
+test('Schede dei locali di montagna: nessun abito richiesto', () => {
+  for (const id of ['v-super-g-cortina', 'v-super-g-campiglio', 'v-super-g-cervinia', 'v-zangola-campiglio']) {
+    const v = mockVenues.find((x) => x.id === id)!;
+    for (const l of LOCS) {
+      assert.equal(getVenueTargetProfile(v, l).dressCode, MOUNTAIN_NO_DRESS_CODE_35[l]);
+      assert.doesNotMatch(JSON.stringify(v.localizedContent.dressCode), /smart|elegan|chic|curato/i);
+    }
+  }
 });
 
 test('In città il dress code resta quello del locale', () => {

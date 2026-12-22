@@ -137,3 +137,12 @@ export function getMountainEntryCondition35(locale: string): string {
   const stop = loc === 'zh' ? '。' : '.';
   return `${MOUNTAIN_ENTRY_ID_35[loc]}${stop}${loc === 'zh' ? '' : ' '}${MOUNTAIN_NO_DRESS_CODE_35[loc]}${stop}`;
 }
+
+/** Schede dei locali di montagna (pagina /clubs). */
+export const MOUNTAIN_VENUE_NO_DRESS_CODE_IDS: ReadonlySet<string> = new Set([
+  'v-the-box-courmayeur',
+  'v-super-g-cortina',
+  'v-super-g-campiglio',
+  'v-super-g-cervinia',
+  'v-zangola-campiglio',
+]);

@@ -1,3 +1,4 @@
+import { MOUNTAIN_NO_DRESS_CODE_35, MOUNTAIN_VENUE_NO_DRESS_CODE_IDS } from '@/lib/capodanno/mountainNoDressCode35';
 import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/locales';
 import { isEnabledLocale, localePrefix } from './i18n/locales';
@@ -885,6 +886,10 @@ export function getVenueTargetProfile(venue: Venue, locale: string): VenueTarget
     const gen = isIt
       ? { ageRange: '21–45 anni', dressCode: 'Smart Elegant / Casual Chic curato (selezione all’ingresso)', openingSchedule: 'Orari della serata nella pagina dell’evento', priceSummary: `Fascia prezzo ${venue.priceRange || '$$'}` }
       : { ageRange: '21–45 years', dressCode: 'Smart Elegant / Cocktail Chic (door selection applies)', openingSchedule: 'Times of the night on the event page', priceSummary: `Price tier ${venue.priceRange || '$$'}` };
+    // Locali di montagna: nessun abito richiesto, comodo e caldo (22 dic 2026).
+    if (MOUNTAIN_VENUE_NO_DRESS_CODE_IDS.has(venue.id)) {
+      gen.dressCode = MOUNTAIN_NO_DRESS_CODE_35[locale as LocaleCode] || MOUNTAIN_NO_DRESS_CODE_35.en;
+    }
     return { ...gen, musicStyle: (venue.tags || ['House', 'Commercial', 'Open Format']).join(' · '), ...(preset && isIt ? preset : {}), ...base };
   }
   if (preset && isIt) return preset;
