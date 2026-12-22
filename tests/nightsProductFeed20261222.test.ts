@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { buildMerchantFeedItems, renderMerchantFeedXml } from '../lib/googleMerchantFeed';
-import { buildNightsFeedItems, firstEuro, weeklyPrice } from '../lib/nightsProductFeed';
+import { buildCapodannoCatalogItems, buildNightsFeedItems, firstEuro, weeklyPrice } from '../lib/nightsProductFeed';
 import { resolveCatalogSku } from '../lib/single-pass/catalog';
 
 const NOW = Date.parse('2026-12-22T19:00:00+01:00');
@@ -50,4 +50,16 @@ test('XML valido con gruppo per serata', () => {
   const xml = renderMerchantFeedXml(items.slice(0, 3), NOW, 'it', 'Serate');
   assert.match(xml, /Nightlife Milan – Serate/);
   assert.equal((xml.match(/<g:item_group_id>/g) || []).length, 3);
+});
+
+test('catalogo Capodanno: pacchetti del sito più Super G e Pre-NYE The Box, senza doppioni', () => {
+  const base = buildMerchantFeedItems(NOW);
+  const all = buildCapodannoCatalogItems(NOW);
+  const extra = all.slice(base.length);
+  assert.equal(new Set(all.map((i) => i.id)).size, all.length);
+  assert.ok(extra.some((i) => /Super G Courmayeur/.test(i.title)));
+  assert.ok(extra.some((i) => i.eventSlug === 'alessandro-thebox-20261230'));
+  assert.ok(extra.every((i) => /Super G|The Box/.test(i.title)));
+  const nights = new Set(items.map((i) => i.id));
+  assert.equal(all.some((i) => nights.has(i.id)), false);
 });

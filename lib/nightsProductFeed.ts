@@ -10,7 +10,7 @@
  * Prezzo = totale con la fee del 20%; solo i biglietti venduti su Xceed restano al prezzo di Xceed.
  */
 import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
-import { getMerchantFeedBaseUrl, type MerchantFeedItem } from '@/lib/googleMerchantFeed';
+import { buildMerchantFeedItems, getMerchantFeedBaseUrl, type MerchantFeedItem } from '@/lib/googleMerchantFeed';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedEventSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { localePrefix } from '@/lib/i18n/locales';
@@ -101,7 +101,12 @@ export function weeklyPrice(pricing: WeeklyEvent['pricing']): Price | null {
 /** Luigi: 55 Milano si propone solo il sabato (e a Capodanno, che ha il suo catalogo). */
 const only55Saturday = (key: string, weekday: number): boolean => key === '55milano' && weekday !== 6;
 
-export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
+/** Righe degli eventi con data scelti da `include`; `covered` = locale e giorno della settimana già presenti. */
+function datedItems(
+  nowMs: number,
+  section: string,
+  include: (event: OctoberEventRecord) => boolean,
+): { items: MerchantFeedItem[]; covered: Set<string> } {
   const base = getMerchantFeedBaseUrl();
   const items: MerchantFeedItem[] = [];
   const covered = new Set<string>();
@@ -109,7 +114,7 @@ export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
   for (const event of OCTOBER_EVENTS_INVENTORY.events) {
     const endMs = Date.parse(event.endISO || '') || Date.parse(event.startISO) + 8 * 3600_000;
     if (endMs <= nowMs || event.excluded || event.sourceConflict || event.admissionStatus === 'sold_out') continue;
-    if (isCapodannoInventoryEvent(event) || isTemporarilyHiddenEventRecord(event)) continue;
+    if (!include(event) || isTemporarilyHiddenEventRecord(event)) continue;
     if (OPEN_WINE_RE.test(`${event.officialName} ${event.shortName || ''}`)) continue;
 
     const day = romeDay(event.startISO);
@@ -145,7 +150,7 @@ export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
         title: clip(`${head} – ${from.label}`, 150),
         description: clip(`${about} ${from.label} a partire da questo prezzo.`, 5000),
         priceCents: from.cents,
-        productType: `Serate > ${event.venue.name} > ${from.label}`,
+        productType: `${section} > ${event.venue.name} > ${from.label}`,
         category: from.table ? 'vip-table-full' : 'club-entry',
       });
     }
@@ -158,11 +163,30 @@ export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
         title: clip(`${head} – ${offerName}`, 150),
         description: clip(`${about} ${label}: ${offerName}. Prezzo comprensivo della fee di servizio Nightlife Milan.`, 5000),
         priceCents: computeSinglePassPrice(sku.basePriceCents, 1, getSkuFeeRate(sku)).unitTotalCents,
-        productType: `Serate > ${event.venue.name} > ${label}`,
+        productType: `${section} > ${event.venue.name} > ${label}`,
         category: sku.category,
       });
     }
   }
+  return { items, covered };
+}
+
+/**
+ * Feste di Capodanno che esistono solo come eventi con data (après-ski del 31/12 dei Super G, Pre-NYE di The Box):
+ * gli altri Capodanno hanno già i loro pacchetti nel feed di `lib/googleMerchantFeed.ts`.
+ */
+const isDatedOnlyNye = (event: OctoberEventRecord): boolean =>
+  isCapodannoInventoryEvent(event) &&
+  (event.venue.id.startsWith('v-super-g-') || event.id === 'alessandro-thebox-20261230');
+
+/** Catalogo Meta «Nightlife Milan - Capodanno»: pacchetti del Merchant Center più le feste con data. */
+export function buildCapodannoCatalogItems(nowMs = Date.now()): MerchantFeedItem[] {
+  return [...buildMerchantFeedItems(nowMs), ...datedItems(nowMs, 'Capodanno 2027', isDatedOnlyNye).items];
+}
+
+export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
+  const base = getMerchantFeedBaseUrl();
+  const { items, covered } = datedItems(nowMs, 'Serate', (event) => !isCapodannoInventoryEvent(event));
 
   const summer = SUMMER_MONTHS.has(new Date(nowMs).getMonth());
   for (const ev of weeklyEvents) {
