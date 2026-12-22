@@ -79,3 +79,21 @@ test('senza token non si legge nulla', async () => {
   delete process.env.META_LEADS_TOKEN;
   assert.deepEqual(await syncMetaLeads(), { configured: false, read: 0, saved: 0, skipped: 0, failed: 0, leads: [] });
 });
+
+test('moduli corti tradotti: nome, telefono ed email in ogni lingua', () => {
+  const forms: [string, string, string][] = [
+    ['correo_electrónico', 'nombre_y_apellidos', 'número_de_teléfono'],
+    ['email_address', 'full_name', 'phone_number'],
+    ['e-mail', 'nome_e_cognome', 'numero_di_telefono'],
+  ];
+  for (const [email, name, phone] of forms) {
+    const l = parseMetaLead(
+      { id: '2', created_time: row.created_time, field_data: [
+        { name: email, values: ['a@example.com'] }, { name, values: ['Anna Prova'] }, { name: phone, values: ['+393330000001'] },
+      ] },
+      'Aston x Circle Madison 26-12-2026 · Veloce',
+    );
+    assert.deepEqual([l.email, l.name, l.whatsapp], ['a@example.com', 'Anna Prova', '393330000001']);
+    assert.ok(l.tags.includes('Aston Madison 26/12'));
+  }
+});

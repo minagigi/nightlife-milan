@@ -59,8 +59,12 @@ const REQUEST_LABELS: Record<string, string> = {
 
 const clean = (v: string | undefined, max: number): string => (v || '').replace(/\s+/g, ' ').trim().slice(0, max);
 
+/** I moduli tradotti chiamano i campi nella loro lingua («número_de_teléfono», «e-mail»): qui diventano una chiave sola. */
+const fieldKey = (name: string): string =>
+  name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+
 export function parseMetaLead(row: MetaLeadRow, formName: string): FormLead {
-  const fields = new Map((row.field_data || []).map((f) => [f.name.toLowerCase(), (f.values || []).join(', ')]));
+  const fields = new Map((row.field_data || []).map((f) => [fieldKey(f.name), (f.values || []).join(', ')]));
   const get = (...names: string[]) => names.map((n) => fields.get(n)).find(Boolean) || '';
   const requestKey = clean(get('richiesta'), 80);
   const created = Date.parse(row.created_time);
@@ -68,9 +72,9 @@ export function parseMetaLead(row: MetaLeadRow, formName: string): FormLead {
     id: row.id,
     createdAt: new Date(Number.isFinite(created) ? created : Date.now()).toISOString(),
     formName: clean(formName, 120),
-    name: clean(get('full_name', 'nome_e_cognome') || `${get('first_name')} ${get('last_name')}`, 120),
-    whatsapp: normalizeWhatsappDigits(get('phone_number', 'numero_di_telefono')),
-    email: normalizeEmail(get('email')),
+    name: clean(get('full_name', 'nome_e_cognome', 'nombre_y_apellidos') || `${get('first_name')} ${get('last_name')}`, 120),
+    whatsapp: normalizeWhatsappDigits(get('phone_number', 'numero_di_telefono', 'numero_de_telefono')),
+    email: normalizeEmail(get('email', 'e_mail', 'email_address', 'correo_electronico')),
     request: REQUEST_LABELS[requestKey] || requestKey,
     people: clean(get('persone'), 40),
     participants: clean(get('partecipanti'), 1000),
