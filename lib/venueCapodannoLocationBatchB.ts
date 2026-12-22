@@ -591,8 +591,8 @@ const ALL_B: Venue[] = [
         it: 'Il Super G Faloria Mountain Club è sul Monte Faloria, all’arrivo della funivia che sale da Cortina d’Ampezzo, dove c’è il Rifugio Faloria. Dalla terrazza après-ski con il DJ si guardano le Dolomiti: Tofane, Cristallo e Pomagagnon. Dentro ci sono il ristorante Meraviglioso, il bar e due sale private, la Wine Cellar Room e la Tuscany Room, con i vini Frescobaldi. Durante le Olimpiadi invernali 2026 è stato uno dei palchi della festa a Cortina. Il Capodanno 2027 è Dinner & Party a 300 € a persona, funivia compresa.',
       },
       dressCode: {
-        en: 'Mountain chic: warm layers for the terrace, smart for dinner; Alpine gala chic on New Year’s Eve.',
-        it: 'Mountain chic: strati caldi per la terrazza, curato per la cena; gala alpino a Capodanno.',
+        en: 'No fixed dress code, New Year’s Eve included: comfortable and warm, with layers for the terrace.',
+        it: 'Nessun dress code fisso, nemmeno a Capodanno: comodo e caldo, a strati per la terrazza.',
       },
       altTextImg: {
         en: 'Super G Faloria in Cortina, the mountain club lit at blue hour under the Dolomites, real photos of the place and images recreated with AI from them.',
@@ -631,8 +631,8 @@ const ALL_B: Venue[] = [
         it: 'Il Super G Campiglio è nella Piana di Nambino, a Madonna di Campiglio, tra i boschi di abeti e larici davanti alle Dolomiti di Brenta. L’Apres-Ski Arena ha palco, DJ e musica dal vivo; accanto c’è il Meraviglioso, l’Italian Singing Restaurant del gruppo. Lo Zangola, il club della stessa famiglia, è a circa 250 metri. Per Capodanno 2027 il Meraviglioso propone Dine & Dance con Rosario Rannisi dal vivo, DJ Lori B e champagne a mezzanotte, a 300 € a persona.',
       },
       dressCode: {
-        en: 'Mountain chic; smart for the Meraviglioso dinner.',
-        it: 'Mountain chic; curato per la cena al Meraviglioso.',
+        en: 'No fixed dress code: comfortable and warm.',
+        it: 'Nessun dress code fisso: comodo e caldo.',
       },
       altTextImg: {
         en: 'Super G Campiglio winter après-ski arena in the snowy Piana di Nambino, among firs, larches and snowy peaks, a real photo of the place.',
@@ -670,8 +670,8 @@ const ALL_B: Venue[] = [
         it: 'Il Super G Cervinia è a Plan Torrette, a 2.450 metri accanto alla seggiovia Pancheron, con il Cervino sempre davanti alla terrazza. Di giorno ci si arriva solo con gli sci, dalle piste del Cervino Ski Paradise. Ha la terrazza après-ski con il DJ, il bar, un angolo fast food e il Meraviglioso, l’Italian Singing Restaurant del gruppo con pizza e bollicine. L’après-ski c’è ogni pomeriggio, più o meno dalle 12 alle 16:30. Il Capodanno 2027 è Dinner & Party a 250 € a persona, con la salita in gatto delle nevi da Cretaz.',
       },
       dressCode: {
-        en: 'Ski gear in the daytime; warm and smart for the New Year’s Eve dinner at altitude.',
-        it: 'Tenuta da sci di giorno; caldo ma curato per il cenone di Capodanno in quota.',
+        en: 'No fixed dress code, New Year’s Eve dinner included: comfortable and warm.',
+        it: 'Nessun dress code fisso, nemmeno al cenone di Capodanno: comodo e caldo.',
       },
       altTextImg: {
         en: 'Super G Cervinia at Plan Torrette with the Matterhorn behind the terrace, real photos of the place and images recreated with AI from them.',
@@ -709,8 +709,8 @@ const ALL_B: Venue[] = [
         it: 'Lo Zangola è il club del gruppo Super G a Madonna di Campiglio, in Via Nambino 17, a circa 250 metri dall’arena del Super G. Dopo la riqualificazione non è più solo una discoteca: ci sono la cena, il dopocena, gli eventi con DJ set e la musica dal vivo, in una sala unica di pietra e legno con volumi scolpiti, tagli di luce, palco e impianto audio e video. In stagione apre tutte le sere e si riempie soprattutto il sabato e nei festivi. A Capodanno 2027 la festa comincia dopo mezzanotte, dall’1:30, con MAZAY ospite alla consolle.',
       },
       dressCode: {
-        en: 'Alpine nightclub chic; strict 21+ door selection on New Year’s Eve.',
-        it: 'Elegante da club alpino; a Capodanno solo maggiori di 21 anni, con selezione alla porta.',
+        en: 'No fixed dress code: comfortable and warm; strictly 21+ on New Year’s Eve.',
+        it: 'Nessun dress code fisso: comodo e caldo; a Capodanno solo maggiori di 21 anni.',
       },
       altTextImg: {
         en: 'Zangola in Madonna di Campiglio at dusk: the lit CAMPIGLIO sign above the stage, performers in white and the crowd in ski jackets, a real photo of a Zangola party.',

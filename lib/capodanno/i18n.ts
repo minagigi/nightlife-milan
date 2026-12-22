@@ -30,6 +30,7 @@ import { getCapodannoAMilanoEventContent35 } from '@/lib/capodanno/capodannoAMil
 import { getMoneyClubNyeContent } from '@/lib/capodanno/moneyClubNye35';
 import { getTocquevilleNyeContent } from '@/lib/capodanno/tocqueville35';
 import { getAutodromoMonzaNyeContent } from '@/lib/capodanno/autodromoMonzaNye35';
+import { getMountainEntryCondition35, getMountainNoDressCode35 } from '@/lib/capodanno/mountainNoDressCode35';
 import { getAlessandroMountainNyeContent } from '@/lib/capodanno/alessandroMountainNye35';
 import {
   buildFallbackLocalizedEventContent35,
@@ -821,6 +822,27 @@ function enrichCapodannoWithJustMeStandard35(
 }
 
 export function getCapodannoLocalizedEventContent(
+  event: CapodannoEventItem,
+  locale: string,
+): CapodannoLocalizedEventContent {
+  const content = resolveCapodannoLocalizedEventContent(event, locale);
+  const mountainDress = getMountainNoDressCode35(event.slug, locale);
+  if (!mountainDress) return content;
+  const eveningAttire = getEventLayoutSectionsCopy35(locale).s17.nyeConditions[1];
+  return {
+    ...content,
+    dressCode: mountainDress,
+    ...(content.conditions
+      ? {
+          conditions: content.conditions.map((cond) =>
+            cond === eveningAttire ? getMountainEntryCondition35(locale) : cond,
+          ),
+        }
+      : {}),
+  };
+}
+
+function resolveCapodannoLocalizedEventContent(
   event: CapodannoEventItem,
   locale: string,
 ): CapodannoLocalizedEventContent {

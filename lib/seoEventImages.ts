@@ -1,4 +1,5 @@
 import { CAPODANNO_NAVIGATION } from '@/lib/capodanno/routes';
+import { getMountainNoDressCode35, MOUNTAIN_GALLERY_HEADING, stripAttireFromShot } from '@/lib/capodanno/mountainNoDressCode35';
 import { FOTO_MASTER_BOCCIATE } from '@/lib/capodanno/fotoBocciate';
 import { SITE_CONTACT } from '@/config/contact';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -1331,7 +1332,22 @@ export function buildSeoEventImagePack(params: {
   /** Nessuna foto verificata di quel locale: galleria vuota, nello schema solo la locandina. */
   hideGallery?: boolean;
 }): SeoEventImagePack {
-  const pack = getSeoLocalePack(params.locale);
+  const basePack = getSeoLocalePack(params.locale);
+  // Capodanno in montagna: nessun abito richiesto, né nei testi né nei titoli della galleria (22 dic 2026).
+  const mountainDress = getMountainNoDressCode35(params.eventSlug, params.locale);
+  const pack: SeoLocalePack = mountainDress
+    ? {
+        ...basePack,
+        galleryEyebrow: basePack.galleryEyebrow.split(' · ')[0],
+        galleryHeadingTpl:
+          MOUNTAIN_GALLERY_HEADING[params.locale as LocaleCode] || `{venue} — ${basePack.targetPrefix}`,
+        gallerySubTpl: '{venue}: {target} · {outfit}.',
+        outfitPrefix: 'Dress code',
+        shots: basePack.shots.map(stripAttireFromShot) as SeoLocalePack['shots'],
+        posterDescTpl: `{h1} · {venue}: ${basePack.officialPosterBadge}. {target} · {outfit}. WhatsApp {phone}.`,
+        shotDescTpl: '{shot} — {h1} · {venue}: {target}.',
+      }
+    : basePack;
   const shots = params.shotLabels || pack.shots;
   const { target, outfit } = inferTargetAndOutfit({
     slug: params.eventSlug,
@@ -1346,7 +1362,7 @@ export function buildSeoEventImagePack(params: {
   const targetLabel = isPineta
     ? pack.targets[target].replace(/\d{2}\s?[–-]\s?\d{2}/, '18–29')
     : pack.targets[target];
-  const outfitLabel = pack.outfits[outfit];
+  const outfitLabel = mountainDress || pack.outfits[outfit];
   const phone = SITE_CONTACT.whatsapp.number;
 
   const h2A = params.h2List[0] || params.h1;
@@ -1365,7 +1381,8 @@ export function buildSeoEventImagePack(params: {
   const posterTitle = h1HasVenue
     ? `${params.h1} — ${pack.officialPosterBadge}`
     : `${params.h1} — ${pack.officialPosterBadge} · ${params.venueName}`;
-  const posterAlt = `${posterTitle} · ${outfitLabel}`;
+  const altSuffix = mountainDress ? '' : ` · ${outfitLabel}`;
+  const posterAlt = `${posterTitle}${altSuffix}`;
   const posterDesc = pack.posterDescTpl
     .replace('{h1}', params.h1)
     .replace('{venue}', params.venueName)
@@ -1377,15 +1394,15 @@ export function buildSeoEventImagePack(params: {
     const anchorHeading = anchors[idx] || params.h1;
     const shotLabel = shots[idx] || shots[0];
     const seoFileSlug = slugifySeoSegment(
-      `${params.h1}-${anchorHeading}-${params.venueName}-${targetLabel.split('(')[0]}-${outfitLabel.split('&')[0]}`,
+      `${params.h1}-${anchorHeading}-${params.venueName}-${targetLabel.split('(')[0]}-${pack.outfits[outfit].split('&')[0]}`, // indirizzo delle foto invariato
       82,
     );
     const src = `/images/seo-events/${params.locale}/${assetKey}--${seoFileSlug}.webp`;
     const cleanHeading = anchorHeading && anchorHeading !== params.h1 ? anchorHeading : '';
     const title = `${shotLabel} · ${params.h1}`;
     const alt = cleanHeading
-      ? `${shotLabel} — ${params.h1} (${cleanHeading}) · ${outfitLabel}`
-      : `${shotLabel} — ${params.h1} · ${outfitLabel}`;
+      ? `${shotLabel} — ${params.h1} (${cleanHeading})${altSuffix}`
+      : `${shotLabel} — ${params.h1}${altSuffix}`;
     const description = pack.shotDescTpl
       .replace('{h1}', params.h1)
       .replace('{heading}', anchorHeading)

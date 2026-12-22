@@ -7,7 +7,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "December 30, 2026 (14:00) - January 3, 2027 (10:00) · Corso Roma, Aprica (Valtellina Alps) · From €399 (4 Nights)",
     "description": "Spend five days and four nights in Aprica, right in the heart of the Valtellina Alps (Sondrio province), from December 30, 2026 to January 3, 2027: World Winter Week is Italy's flagship New Year's Eve mountain festival built for young adults aged 18 to 26, friend groups, and solo travelers. By day you get 50 km of connected Alpine slopes across Baradello, Palabione, and Magnolta, sun-drenched mountain chalets, and free daily slope après-ski sessions; by night your official wristband unlocks free World Winter Week evening parties with resident DJs and entertainment staff, plus complimentary admission on January 1, 2027 at Aprica's iconic Charlie Disco Club. You do not need to ski or snowboard to join: plenty of guests come purely for panoramic gondola rides, snow walks, daily après-ski, and mountain nightlife. Choose between Residence Apartments (Gold €399 or Platinum €419 adding 2 daily drinks and Fast Check-In) and 3-star Hotel B&B with daily breakfast (Gold €399 or Platinum €419 adding 2 daily drinks, Fast Check-In, and the Priority VIP Titanium wristband at Charlie Disco Club), plus optional Hotel Half Board (+€60 for 4 dinners) and Round-Trip Coach Transfer (+€50, 100% refundable up to 7 days before departure if minimum group seats are not reached). Book directly online on nightlifemilan.com with Concierge Service & Transaction Fees calculated at final checkout, or message our 24/7 WhatsApp Concierge at +39 351 912 7047.",
     "musicAndFormat": "5 Days / 4 Nights (Dec 30 - Jan 3) · Free Daily Slope Après-Ski · Free Nightly WWW Parties · Free Jan 1 Admission at Charlie Disco Club (Commercial, House, Reggaeton & Club Hits)",
-    "dressCode": "Ski & snow gear for daytime slope après-ski · Smart casual / Mountain Clubwear for night parties and Charlie Disco Club",
+    "dressCode": "No fixed dress code: comfortable and warm",
     "priceSummary": "Gold Apartment €399 · Platinum Apartment €419 · Gold Hotel B&B €399 · Platinum Hotel B&B €419 · Hotel Half Board +€60 · Coach A/R +€50",
     "tiers": [
       {
@@ -180,7 +180,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 Dicembre 2026 (14:00) - 3 Gennaio 2027 (10:00) · Corso Roma, Aprica (Valtellina SO) · Da 399€ (4 Notti)",
     "description": "Cinque giorni e quattro notti ad Aprica, nel cuore della Valtellina (provincia di Sondrio), dal 30 dicembre 2026 al 3 gennaio 2027: World Winter Week è la settimana bianca di Capodanno pensata per giovani dai 18 ai 26 anni, gruppi di amici e viaggiatori singoli. Di giorno ti aspettano 50 km di piste collegate tra Baradello, Palabione e Magnolta, terrazze solarium ad alta quota e gli après-ski gratuiti ogni pomeriggio direttamente sulla neve; la sera il bracciale ufficiale apre le porte dei party gratuiti World Winter Week con DJ set e staff di animazione, oltre all'ingresso gratuito la notte dell'1 gennaio 2027 al celebre Charlie Disco Club di Aprica. Non occorre saper sciare: tantissimi partecipanti salgono in quota per gli après-ski panoramici, le passeggiate sulla neve e la vita notturna in paese. Puoi scegliere tra Residence/Appartamento (Gold 399€ o Platinum 419€ con 2 drink al giorno e Fast Check-In) e Hotel 3 stelle in formula B&B con colazione inclusa (Gold 399€ o Platinum 419€ con 2 drink al giorno, Fast Check-In e bracciale Priority VIP Titanium al Charlie Disco Club), aggiungendo se vuoi la Mezza Pensione Hotel (+60€ per 4 cene) e il Viaggio in Pullman A/R (+50€, rimborsabile al 100% fino a 7 giorni prima se non si raggiunge il minimo di adesioni). Prenoti direttamente online su nightlifemilan.com con Servizio di Conciergerie & Transaction Fees calcolato al checkout sull'intero pacchetto oppure con assistenza dedicata del Concierge WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Giorni / 4 Notti (30/12 - 03/01) · Après-Ski Gratuiti ogni Giorno sulle Piste · Party Serali WWW Gratuiti · Ingresso Omaggio Notte 01/01 al Charlie Disco Club (Commerciale, House, Reggaeton & Hits)",
-    "dressCode": "Abbigliamento da neve e après-ski di giorno · Casual curato / Mountain Clubwear per i party serali e il Charlie Disco Club",
+    "dressCode": "Nessun dress code fisso: comodo e caldo",
     "priceSummary": "Appartamento Gold 399€ · Appartamento Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · Mezza Pensione Hotel +60€ · Pullman A/R +50€",
     "tiers": [
       {
@@ -353,7 +353,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 diciembre 2026 (14:00) - 3 enero 2027 (10:00) · Corso Roma, Aprica (Valtellina, Alpes Italianos) · Desde 399€ (4 noches)",
     "description": "Cinco días y cuatro noches en Aprica, en pleno valle alpino de Valtellina (provincia de Sondrio), del 30 de diciembre de 2026 al 3 de enero de 2027: World Winter Week es el festival universitario y juvenil de nieve (18-26 años) con 50 km de pistas entre Baradello, Palabione y Magnolta, après-ski gratuitos cada tarde en pistas, fiestas nocturnas gratuitas WWW todas las noches y entrada gratuita la noche del 1 de enero de 2027 en Charlie Disco Club. No hace falta saber esquiar. Elige entre Apartamento Gold (399€), Apartamento Platinum (419€ con 2 copas/día y Fast Check-In), Hotel Gold B&B con desayuno (399€) u Hotel Platinum B&B (419€ con 2 copas/día, Fast Check-In y pulsera Priority VIP Titanium en Charlie Disco Club), más Media Pensión Hotel (+60€, 4 cenas) y Autobús I/V (+50€, reembolsable al 100% hasta 7 días antes si no se alcanza el mínimo de plazas). Reserva directa en nightlifemilan.com o WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Días / 4 Noches (30/12 - 03/01) · Après-Ski Gratuitos en Pistas · Fiestas Nocturnas WWW Gratuitas · Entrada Gratis 01/01 en Charlie Disco Club",
-    "dressCode": "Ropa de nieve y après-ski de día · Estilo casual cuidado / Mountain Clubwear por la noche",
+    "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
     "priceSummary": "Apartamento Gold 399€ · Apartamento Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · Media Pensión +60€ · Autobús I/V +50€",
     "tiers": [
       {
@@ -525,7 +525,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 décembre 2026 (14h00) - 3 janvier 2027 (10h00) · Corso Roma, Aprica (Alpes de Valteline) · Dès 399€ (4 nuits)",
     "description": "Cinq jours et quatre nuits à Aprica, au cœur des Alpes italiennes de Valteline (province de Sondrio), du 30 décembre 2026 au 3 janvier 2027 : World Winter Week réunit les 18-26 ans, groupes d'amis et voyageurs solo autour de 50 km de pistes (Baradello, Palabione, Magnolta), d'après-ski gratuits chaque après-midi sur la neige, de soirées gratuites WWW tous les soirs et d'une entrée gratuite la nuit du 1er janvier 2027 au célèbre Charlie Disco Club. Pas besoin de savoir skier ! Choisissez entre Appartement Gold (399€), Appartement Platinum (419€ avec 2 boissons/jour + Fast Check-In), Hôtel 3 étoiles Gold B&B petit-déjeuner inclus (399€) ou Hôtel Platinum B&B (419€ avec 2 boissons/jour + Fast Check-In + bracelet Priority VIP Titanium au Charlie Disco Club), avec options Demi-Pension Hôtel (+60€, 4 dîners) et Bus A/R (+50€, remboursable à 100% jusqu'à 7 jours avant le départ si le quota minimal n'est pas atteint). Réservation directe sur nightlifemilan.com ou Conciergerie WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Jours / 4 Nuits (30/12 - 03/01) · Après-Ski Gratuits sur les Pistes · Soirées WWW Gratuites · Entrée Offerte le 01/01 au Charlie Disco Club",
-    "dressCode": "Tenue de ski et après-ski en journée · Tenue club montagne soignée le soir",
+    "dressCode": "Pas de dress code imposé : confortable et chaud",
     "priceSummary": "Appartement Gold 399€ · Appartement Platinum 419€ · Hôtel Gold B&B 399€ · Hôtel Platinum B&B 419€ · Demi-Pension +60€ · Bus A/R +50€",
     "tiers": [
       {
@@ -697,7 +697,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. Dezember 2026 (14:00) - 3. Januar 2027 (10:00) · Corso Roma, Aprica (Valtellina Alpen) · Ab 399€ (4 Nächte)",
     "description": "Fünf Tage und vier Nächte in Aprica in den lombardischen Alpen (Valtellina, Provinz Sondrio) vom 30. Dezember 2026 bis 3. Januar 2027: World Winter Week ist das große Silvester-Schneefestival für junge Leute (18-26 Jahre), Freundesgruppen und Alleinreisende mit 50 Pistenkilometern (Baradello, Palabione, Magnolta), täglichem Gratis-Après-Ski auf der Piste, kostenlosen WWW-Abendpartys und freiem Eintritt in der Nacht vom 1. Januar 2027 im Charlie Disco Club. Skifahren ist keine Pflicht! Zur Wahl stehen Apartment Gold (399€), Apartment Platinum (419€ inkl. 2 Drinks/Tag & Fast Check-In), 3-Sterne-Hotel Gold B&B inkl. Frühstück (399€) und Hotel Platinum B&B (419€ inkl. 2 Drinks/Tag, Fast Check-In & Priority VIP Titanium Band im Charlie Disco Club) sowie optional Hotel-Halbpension (+60€ für 4 Abendessen) und Hin-/Rückfahrt im Reisebus (+50€, zu 100% erstattbar bis 7 Tage vor Abreise bei Nichterreichen der Mindestteilnehmerzahl). Direktbuchung auf nightlifemilan.com oder per WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Tage / 4 Nächte (30.12. - 03.01.) · Täglich Gratis-Après-Ski · Jeden Abend Gratis-WWW-Partys · Freier Eintritt am 01.01. im Charlie Disco Club",
-    "dressCode": "Ski- & Après-Ski-Outfit tagsüber · Gepflegter Mountain-Clubwear-Look am Abend",
+    "dressCode": "Kein fester Dresscode: bequem und warm",
     "priceSummary": "Apartment Gold 399€ · Apartment Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · Halbpension +60€ · Reisebus H/R +50€",
     "tiers": [
       {
@@ -869,7 +869,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 de dezembro de 2026 (14:00) - 3 de janeiro de 2027 (10:00) · Corso Roma, Aprica (Alpes Valtellina) · 399€ - 419€",
     "description": "Cinco dias e quatro noites em Aprica, nos Alpes italianos da Valtellina (Sondrio), de 30/12/2026 a 03/01/2027: World Winter Week reúne jovens dos 18 aos 26 anos com 50 km de pistas, après-ski gratuitos todas as tardes na neve, festas noturnas gratuitas WWW todas as noites e entrada gratuita na noite de 01/01/2027 no Charlie Disco Club (não é preciso saber esquiar). No local no check-in: seguro obrigatório 12€ + taxa turística 6€ (1,50€ x 4 noites) + caução 50€ (em apartamento 10€ retidos para consumos/higienização e 40€ devolvidos; em hotel 50€ devolvidos). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dias / 4 Noites (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Roupa de neve de dia · Visual casual elegante / club de montanha à noite",
+    "dressCode": "Sem dress code fixo: roupa confortável e quente",
     "priceSummary": "Apartamento Gold 399€ · Apartamento Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1041,7 +1041,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 december 2026 (14:00) - 3 januari 2027 (10:00) · Corso Roma, Aprica (Valtellina Alpen) · 399€ - 419€",
     "description": "Vijf dagen en vier nachten in Aprica in de Italiaanse Alpen (Valtellina, provincie Sondrio) van 30/12/2026 tot 03/01/2027: World Winter Week voor jongeren (18-26 jaar) met 50 km pistes, elke middag gratis après-ski op de piste, elke avond gratis WWW-feesten en gratis toegang in de nacht van 01/01/2027 bij Charlie Disco Club (ski-ervaring niet vereist). Ter plaatse bij check-in te voldoen: verplichte verzekering 12€ + toeristenbelasting 6€ (1,50€ x 4 nachten) + borg 50€ (in appartement 10€ ingehouden voor verbruik/hygiëne en 40€ retour; in hotel 50€ retour). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dagen / 4 Nachten (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Ski- en après-ski-kleding overdag · Verzorgde mountain clubwear in de avond",
+    "dressCode": "Geen vaste dresscode: comfortabel en warm",
     "priceSummary": "Appartement Gold 399€ · Appartement Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1213,7 +1213,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 декабря 2026 (14:00) - 3 января 2027 (10:00) · Корсо Рома, Априка (Альпы Вальтеллина) · 399€ - 419€",
     "description": "Пять дней и четыре ночи в альпийском курорте Априка (Вальтеллина, провинция Сондрио) с 30.12.2026 по 03.01.2027: зимний фестиваль World Winter Week для молодёжи 18-26 лет, компаний друзей и соло-путешественников. Вас ждут 50 км трасс, ежедневные бесплатные après-ski на склонах, бесплатные вечерние вечеринки WWW каждый день и бесплатный вход в ночь на 1 января 2027 в Charlie Disco Club (уметь кататься на лыжах не обязательно). Оплачивается на месте при заселении: обязательная страховка 12€ + турналог 6€ (1,50€ x 4 ночи) + залог 50€ (в апартаментах 10€ удерживаются за коммунальные услуги и санобработку, 40€ возвращаются; в отеле возвращаются 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 дней / 4 ночи (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Горнолыжный стиль днём · Клубный стиль Mountain Clubwear вечером",
+    "dressCode": "Без строгого дресс-кода: удобно и тепло",
     "priceSummary": "Апартаменты Gold 399€ · Апартаменты Platinum 419€ · Отель Gold B&B 399€ · Отель Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1386,7 +1386,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 Aralık 2026 (14:00) - 3 Ocak 2027 (10:00) · Corso Roma, Aprica (Valtellina Alpleri) · 399€ - 419€",
     "description": "30 Aralık 2026 - 3 Ocak 2027 tarihleri arasında İtalyan Alpleri Valtellina'daki Aprica'da 5 gün 4 gece: World Winter Week, 18-26 yaş gençler için 50 km pist, her öğleden sonra pistte ücretsiz après-ski, her akşam ücretsiz WWW partileri ve 1 Ocak 2027 gecesi Charlie Disco Club'a ücretsiz giriş sunar (kayak bilmek şart değildir). Check-in sırasında tesiste ödenir: zorunlu sigorta 12€ + konaklama vergisi 6€ (1,50€ x 4 gece) + depozito 50€ (dairede enerji/hijyen için 10€ kesilir, 40€ iade edilir; otelde 50€ iade edilir). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Gün / 4 Gece (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Gündüz kar ve après-ski kıyafeti · Gece şık dağ kulübü stili",
+    "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
     "priceSummary": "Gold Rezidans Daire 399€ · Platinum Rezidans Daire 419€ · Gold Otel B&B 399€ · Platinum Otel B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1558,7 +1558,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "2026年12月30日 (14:00) - 2027年1月3日 (10:00) · Corso Roma, Aprica (瓦尔泰利纳阿尔卑斯山) · 399€ - 419€",
     "description": "2026年12月30日至2027年1月3日，在意大利阿尔卑斯山瓦尔泰利纳腹地的阿普里卡（Aprica）度过5天4晚：World Winter Week 专为18-26岁青年、好友结伴与单人旅行者打造，畅享50公里雪道、每日免费雪道 Après-Ski 派对、每晚免费 WWW 主题派对，以及 2027年1月1日 Charlie Disco Club 免费入场（不会滑雪也可尽情参与）。 办理入住时现场支付：强制保险 12€ + 城市住宿税 6€（1.50€ x 4晚）+ 押金 50€（公寓扣除 10€ 水电与消毒费后退还 40€；酒店无损坏全额退还 50€）。 nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5天4晚 (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "日间滑雪与雪地休闲装 · 夜间时尚高山派对穿搭",
+    "dressCode": "无固定着装要求：舒适保暖即可",
     "priceSummary": "Gold 公寓套餐 399€ · Platinum 公寓套餐 419€ · Gold 酒店含早套餐 (B&B) 399€ · Platinum 酒店含早套餐 (B&B) 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1730,7 +1730,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 ديسمبر 2026 (14:00) - 3 يناير 2027 (10:00) · كورسو روما، أبريكا (جبال الألب فالتيلينا) · 399€ - 419€",
     "description": "خمسة أيام وأربع ليالٍ في أبريكا بقلب جبال الألب الإيطالية (فالتيلينا، مقاطعة سوندريو) من 30 ديسمبر 2026 إلى 3 يناير 2027: مهرجان World Winter Week للشباب (18-26 عاماً) مع 50 كم من المنحدرات الثلجية، حفلات Après-Ski مجانية يومياً على الثلج، سهرات WWW مسائية مجانية كل ليلة ودخول مجاني ليلة 1 يناير 2027 إلى نادي Charlie Disco Club (لا يُشترط إتقان التزلج). تُدفع في الموقع عند تسجيل الوصول: تأمين إلزامي 12€ + ضريبة إقامة 6€ (1.50€ × 4 ليالٍ) + تأمين مسترد 50€ (في الشقق يُخصم 10€ للاستهلاك والتعقيم ويُسترد 40€؛ وفي الفندق يُسترد 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 أيام / 4 ليالٍ (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "ملابس ثلج نهاراً · إطلالة سهرة جبلية أنيقة ليلاً",
+    "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
     "priceSummary": "باقة شقة Gold 399€ · باقة شقة Platinum 419€ · باقة فندق Gold B&B 399€ · باقة فندق Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -1902,7 +1902,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 декември 2026 (14:00) - 3 януари 2027 (10:00) · Corso Roma, Aprica (Алпи Валтелина) · 399€ - 419€",
     "description": "Пет дни и четири нощувки в алпийския курорт Априка (Валтелина, провинция Сондрио) от 30.12.2026 до 03.01.2027: World Winter Week за младежи 18-26 г. с 50 км писти, безплатни ежедневни après-ski партита на снега, безплатни вечерни WWW партита и безплатен вход в нощта на 01.01.2027 в Charlie Disco Club (умения за ски не са задължителни). Заплаща се на място при настаняване: задължителна застраховка 12€ + туристическа такса 6€ (1,50€ x 4 нощувки) + депозит 50€ (в апартамент 10€ се удържат за консумативи/дезинфекция и 40€ се връщат; в хотел се връщат 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Дни / 4 Нощувки (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Зимна екипировка през деня · Елегантен планински клубен стил вечер",
+    "dressCode": "Без задължителен дрескод: удобно и топло",
     "priceSummary": "Пакет Апартамент Gold 399€ · Пакет Апартамент Platinum 419€ · Пакет Хотел Gold B&B 399€ · Пакет Хотел Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2075,7 +2075,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. prosinca 2026. (14:00) - 3. siječnja 2027. (10:00) · Corso Roma, Aprica (Alpe Valtellina) · 399€ - 419€",
     "description": "Pet dana i četiri noćenja u talijanskim Alpama u Aprici (Valtellina, pokrajina Sondrio) od 30.12.2026. do 03.01.2027.: World Winter Week za mlade 18-26 godina donosi 50 km staza, besplatne dnevne après-ski zabave na snijegu, besplatne večernje WWW zabave svake večeri i besplatan ulaz u noći 01.01.2027. u Charlie Disco Club (znanje skijanja nije potrebno). Plaćanje na licu mjesta pri prijavi: obvezno osiguranje 12€ + boravišna pristojba 6€ (1,50€ x 4 noćenja) + polog 50€ (u apartmanu se zadržava 10€ za režije/dezinfekciju i vraća 40€; u hotelu se vraća 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dana / 4 Noćenja (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimska i après-ski oprema danju · Planinski klupski stil navečer",
+    "dressCode": "Nema propisanog dress codea: udobno i toplo",
     "priceSummary": "Paket Apartman Gold 399€ · Paket Apartman Platinum 419€ · Paket Hotel Gold B&B 399€ · Paket Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2248,7 +2248,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. prosince 2026 (14:00) - 3. ledna 2027 (10:00) · Corso Roma, Aprica (Alpy Valtellina) · 399€ - 419€",
     "description": "Pět dní a čtyři noci v alpském středisku Aprica (Valtellina, provincie Sondrio) od 30. 12. 2026 do 3. 1. 2027: World Winter Week pro mladé 18-26 let nabízí 50 km sjezdovek, každodenní après-ski zdarma na svahu, večerní WWW party zdarma a volný vstup v noci 1. 1. 2027 do Charlie Disco Clubu (umět lyžovat není nutné). Platba na místě při check-inu: povinné pojištění 12€ + pobytová taxa 6€ (1,50€ x 4 noci) + kauce 50€ (v apartmánu 10€ spotřeba/dezinfekce a 40€ vratných; v hotelu 50€ vratných). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dní / 4 Noci (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimní oblečení na svah přes den · Stylový klubový outfit večer",
+    "dressCode": "Bez pevného dress codu: pohodlně a teple",
     "priceSummary": "Apartmán Gold 399€ · Apartmán Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2421,7 +2421,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. december 2026 (14:00) - 3. januar 2027 (10:00) · Corso Roma, Aprica (Valtellina-alperne) · 399€ - 419€",
     "description": "Fem dage og fire nætter i Aprica i de italienske Valtellina-alper (Sondrio) fra 30/12/2026 til 03/01/2027: World Winter Week for unge (18-26 år) med 50 km pister, gratis daglig après-ski på pisten, gratis WWW-aftenfester hver aften og gratis entré natten den 01/01/2027 på Charlie Disco Club (det er ikke et krav at kunne stå på ski). Betales lokalt ved check-in: obligatorisk forsikring 12€ + turistskat 6€ (1,50€ x 4 nætter) + depositum 50€ (i lejlighed tilbageholdes 10€ til forbrug/rengøring og 40€ refunderes; på hotel refunderes 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dage / 4 Nætter (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Skitøj og après-ski om dagen · Smart mountain clubwear om aftenen",
+    "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
     "priceSummary": "Gold Lejlighedspakke 399€ · Platinum Lejlighedspakke 419€ · Gold Hotel B&B Pakke 399€ · Platinum Hotel B&B Pakke 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2593,7 +2593,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. detsember 2026 (14:00) - 3. jaanuar 2027 (10:00) · Corso Roma, Aprica (Valtellina Alpid) · 399€ - 419€",
     "description": "Viis päeva ja neli ööd Itaalia Alpides Apricas (Valtellina, Sondrio provints) 30.12.2026 - 03.01.2027: noorte (18-26 a) World Winter Week pakub 50 km nõlvu, igapäevaseid tasuta après-ski pidusid mäel, igal õhtul tasuta WWW pidusid ning tasuta sissepääsu 01.01.2027 ööl Charlie Disco Clubi (suusatamisoskus pole vajalik). Tasutakse kohapeal sisseregistreerimisel: kohustuslik kindlustus 12€ + turismimaks 6€ (1,50€ x 4 ööd) + tagatisraha 50€ (korteris peetakse kinni 10€ kulude/desinfitseerimise eest ja tagastatakse 40€; hotellis tagastatakse 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Päeva / 4 Ööd (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Päeval suusa- ja talveriietus · Õhtul viisakas mäeklubi stiil",
+    "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
     "priceSummary": "Gold Korteripakett 399€ · Platinum Korteripakett 419€ · Gold Hotell B&B Pakett 399€ · Platinum Hotell B&B Pakett 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2766,7 +2766,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. joulukuuta 2026 (14:00) - 3. tammikuuta 2027 (10:00) · Corso Roma, Aprica (Valtellinan Alpit) · 399€ - 419€",
     "description": "Viisi päivää ja neljä yötä Italian Alpeilla Apricassa (Valtellina, Sondrion maakunta) 30.12.2026 - 03.01.2027: nuorten (18-26 v.) World Winter Week tarjoaa 50 km rinteitä, ilmaiset päivittäiset rinne-après-skit, ilmaiset WWW-iltabileet joka ilta ja ilmaisen sisäänpääsyn 01.01.2027 yönä Charlie Disco Clubiin (laskettelutaitoa ei vaadita). Maksetaan paikan päällä sisäänkirjautuessa: pakollinen vakuutus 12€ + majoitusvero 6€ (1,50€ x 4 yötä) + vakuusmaksu 50€ (huoneistossa 10€ pidätetään kuluihin/desinfiointiin ja 40€ palautetaan; hotellissa 50€ palautetaan). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Päivää / 4 Yötä (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Päivällä laskettelu- ja talvivarustus · Illalla siisti mountain clubwear",
+    "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
     "priceSummary": "Gold Huoneistopaketti 399€ · Platinum Huoneistopaketti 419€ · Gold Hotelli B&B -paketti 399€ · Platinum Hotelli B&B -paketti 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -2938,7 +2938,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 Δεκεμβρίου 2026 (14:00) - 3 Ιανουαρίου 2027 (10:00) · Corso Roma, Aprica (Άλπεις Valtellina) · 399€ - 419€",
     "description": "Πέντε ημέρες και τέσσερις νύχτες στην Aprica των ιταλικών Άλπεων (Valtellina, επαρχία Sondrio) από 30/12/2026 έως 03/01/2027: το World Winter Week για νέους 18-26 ετών προσφέρει 50 χλμ. πιστών, δωρεάν καθημερινά après-ski στο χιόνι, δωρεάν βραδινά πάρτι WWW κάθε βράδυ και δωρεάν είσοδο τη νύχτα 01/01/2027 στο Charlie Disco Club (δεν απαιτείται γνώση σκι). Πληρωτέα επιτόπου στο check-in: υποχρεωτική ασφάλιση 12€ + δημοτικός φόρος 6€ (1,50€ x 4 νύχτες) + εγγύηση 50€ (στο διαμέρισμα παρακρατούνται 10€ για κατανάλωση/απολύμανση και επιστρέφονται 40€· στο ξενοδοχείο επιστρέφονται 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Ημέρες / 4 Διανυκτερεύσεις (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Εξοπλισμός χιονιού την ημέρα · Προσεγμένο mountain clubwear το βράδυ",
+    "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
     "priceSummary": "Πακέτο Διαμέρισμα Gold 399€ · Πακέτο Διαμέρισμα Platinum 419€ · Πακέτο Ξενοδοχείο Gold B&B 399€ · Πακέτο Ξενοδοχείο Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3110,7 +3110,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "2026. december 30. (14:00) - 2027. január 3. (10:00) · Corso Roma, Aprica (Valtellina Alpok) · 399€ - 419€",
     "description": "Öt nap és négy éjszaka az olasz Alpokban fekvő Apricában (Valtellina, Sondrio megye) 2026.12.30. és 2027.01.03. között: a World Winter Week 18-26 éves fiataloknak kínál 50 km sípályát, napi ingyenes pályaszállási après-ski bulikat, ingyenes esti WWW partikat és ingyenes belépést 2027.01.01. éjjelén a Charlie Disco Clubba (sítudás nem szükséges). Helyszínen fizetendő bejelentkezéskor: kötelező biztosítás 12€ + idegenforgalmi adó 6€ (1,50€ x 4 éj) + kaució 50€ (apartmanban 10€ rezsi/fertőtlenítés levonása után 40€ visszajár; hotelben 50€ visszajár). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Nap / 4 Éj (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Nappal téli és après-ski öltözet · Este igényes hegyi klubviselet",
+    "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
     "priceSummary": "Gold Apartman Csomag 399€ · Platinum Apartman Csomag 419€ · Gold Hotel B&B Csomag 399€ · Platinum Hotel B&B Csomag 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3282,7 +3282,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 Nollaig 2026 (14:00) - 3 Eanáir 2027 (10:00) · Corso Roma, Aprica (Alpa Valtellina) · 399€ - 419€",
     "description": "Cúig lá agus ceithre oíche in Aprica in Alpa na hIodáile (Valtellina, cúige Sondrio) ó 30/12/2026 go 03/01/2027: World Winter Week do dhaoine óga 18-26 bliana le 50 km fánaí sciála, cóisirí après-ski saor in aisce gach tráthnóna, cóisirí oíche WWW saor in aisce agus cead isteach saor in aisce oíche 01/01/2027 ag Charlie Disco Club (ní gá scileanna sciála). Iníoctha ar an láthair ag seiceáil isteach: árachas éigeantach 12€ + cáin turasóireachta 6€ (1,50€ x 4 oíche) + éarlais 50€ (in árasán coinnítear 10€ ar fhóntais/díghalrú agus aisíoctar 40€; in óstán aisíoctar 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Lá / 4 Oíche (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Feisteas sneachta i rith an lae · Éadaí club sléibhe san oíche",
+    "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
     "priceSummary": "Pacáiste Árasáin Gold 399€ · Pacáiste Árasáin Platinum 419€ · Pacáiste Óstáin Gold B&B 399€ · Pacáiste Óstáin Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3454,7 +3454,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "2026. gada 30. decembris (14:00) - 2027. gada 3. janvāris (10:00) · Corso Roma, Aprica (Valtellina Alpi) · 399€ - 419€",
     "description": "Piecas dienas un četras naktis Itālijas Alpos Aprikā (Valtellina, Sondrio province) no 30.12.2026. līdz 03.01.2027.: jauniešu (18-26 g.) festivāls World Winter Week ar 50 km trasēm, bezmaksas ikdienas après-ski uz kalna, bezmaksas vakara WWW ballītēm un bezmaksas ieeju 01.01.2027. naktī klubā Charlie Disco Club (prasme slēpot nav obligāta). Jāmaksā uz vietas reģistrējoties: obligātā apdrošināšana 12€ + tūrisma nodoklis 6€ (1,50€ x 4 naktis) + drošības nauda 50€ (apartamentos 10€ ietur par komunālajiem/dezinfekciju un 40€ atdod; viesnīcā atdod 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dienas / 4 Naktis (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Ziemas un slēpošanas apģērbs dienā · Kopts kalnu kluba stils vakarā",
+    "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
     "priceSummary": "Gold Apartamentu Komplekts 399€ · Platinum Apartamentu Komplekts 419€ · Gold Viesnīcas B&B Komplekts 399€ · Platinum Viesnīcas B&B Komplekts 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3627,7 +3627,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "2026 m. gruodžio 30 d. (14:00) - 2027 m. sausio 3 d. (10:00) · Corso Roma, Aprica (Valtelinos Alpės) · 399€ - 419€",
     "description": "Penkios dienos ir keturios naktys Italijos Alpėse Aprikoje (Valtelina, Sondrijo provincija) nuo 2026-12-30 iki 2027-01-03: jaunimo (18-26 m.) festivalis World Winter Week su 50 km trasų, nemokamais kasdieniais après-ski ant kalno, nemokamais vakariniais WWW vakarėliais ir nemokamu įėjimu 2027-01-01 naktį į Charlie Disco Club (mokėti slidinėti nebūtina). Mokama vietoje atvykus: privalomas draudimas 12€ + kurorto mokestis 6€ (1,50€ x 4 naktys) + užstatas 50€ (apartamentuose 10€ išskaičiuojama už komunalines/dezinfekciją ir 40€ grąžinama; viešbutyje grąžinama 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dienos / 4 Naktys (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Dieną slidinėjimo apranga · Vakare tvarkingas kalnų klubo stilius",
+    "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
     "priceSummary": "Gold Apartamentų Paketas 399€ · Platinum Apartamentų Paketas 419€ · Gold Viešbučio B&B Paketas 399€ · Platinum Viešbučio B&B Paketas 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3800,7 +3800,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 ta' Diċembru 2026 (14:00) - 3 ta' Jannar 2027 (10:00) · Corso Roma, Aprica (Alpi Valtellina) · 399€ - 419€",
     "description": "Ħamest ijiem u erbat iljieli f'Aprica fl-Alpi Taljani ta' Valtellina (provinċja ta' Sondrio) mit-30/12/2026 sat-03/01/2027: World Winter Week għaż-żgħażagħ 18-26 sena b'50 km ta' pistes, après-ski b'xejn kull waranofsinhar fuq il-borra, parties ta' filgħaxija WWW b'xejn u dħul b'xejn fil-lejl ta' 01/01/2027 f'Charlie Disco Club (mhux meħtieġ tkun taf tiskija). Jitħallsu fuq il-post fiċ-check-in: assigurazzjoni obbligatorja 12€ + taxxa tat-turiżmu 6€ (1,50€ x 4 iljieli) + depożitu 50€ (fl-appartament jinżammu 10€ għall-konsum/sanitizzazzjoni u jingħataw lura 40€; fil-lukanda jingħataw lura 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Ijiem / 4 Iljieli (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Ħwejjeġ tal-borra bi nhar · Ilbies smart casual tal-klabb filgħaxija",
+    "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
     "priceSummary": "Pakkett Appartament Gold 399€ · Pakkett Appartament Platinum 419€ · Pakkett Lukanda Gold B&B 399€ · Pakkett Lukanda Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -3972,7 +3972,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 grudnia 2026 (14:00) - 3 stycznia 2027 (10:00) · Corso Roma, Aprica (Alpy Valtellina) · 399€ - 419€",
     "description": "Pięć dni i cztery noce w Aprice we włoskich Alpach (Valtellina, prowincja Sondrio) od 30.12.2026 do 03.01.2027: World Winter Week dla młodych (18-26 lat) z 50 km tras narciarskich, codziennym darmowym après-ski na stoku, darmowymi wieczornymi imprezami WWW oraz darmowym wejściem w noc 01.01.2027 do Charlie Disco Club (umiejętność jazdy na nartach nie jest wymagana). Płatne na miejscu przy zameldowaniu: obowiązkowe ubezpieczenie 12€ + taksa klimatyczna 6€ (1,50€ x 4 noce) + kaucja 50€ (w apartamencie 10€ potrącane za media/dezynfekcję, 40€ zwracane; w hotelu 50€ zwracane). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dni / 4 Noce (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Odzież zimowa i après-ski w dzień · Styl klubowy mountain casual wieczorem",
+    "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
     "priceSummary": "Pakiet Apartament Gold 399€ · Pakiet Apartament Platinum 419€ · Pakiet Hotel Gold B&B 399€ · Pakiet Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -4145,7 +4145,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 decembrie 2026 (14:00) - 3 ianuarie 2027 (10:00) · Corso Roma, Aprica (Alpii Valtellina) · 399€ - 419€",
     "description": "Cinci zile și patru nopți în Aprica, în Alpii italieni Valtellina (provincia Sondrio), între 30.12.2026 și 03.01.2027: World Winter Week dedicat tinerilor (18-26 ani) cu 50 km de pârtii, après-ski gratuite în fiecare după-amiază pe zăpadă, petreceri de seară WWW gratuite și intrare gratuită în noaptea de 01.01.2027 la Charlie Disco Club (nu este obligatoriu să știi să schiezi). De achitat la fața locului la check-in: asigurare obligatorie 12€ + taxă de stațiune 6€ (1,50€ x 4 nopți) + garanție 50€ (în apartament se rețin 10€ pentru utilități/igienizare și se restituie 40€; la hotel se restituie 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Zile / 4 Nopți (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Echipament de iarnă și après-ski ziua · Ținută smart casual de club seara",
+    "dressCode": "Fără dress code impus: haine comode și călduroase",
     "priceSummary": "Pachet Apartament Gold 399€ · Pachet Apartament Platinum 419€ · Pachet Hotel Gold B&B 399€ · Pachet Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -4317,7 +4317,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. decembra 2026 (14:00) - 3. januára 2027 (10:00) · Corso Roma, Aprica (Alpy Valtellina) · 399€ - 419€",
     "description": "Päť dní a štyri noci v alpskom stredisku Aprica (Valtellina, provincia Sondrio) od 30. 12. 2026 do 3. 1. 2027: World Winter Week pre mladých 18-26 rokov prináša 50 km zjazdoviek, každodenné bezplatné après-ski na svahu, bezplatné večerné WWW párty a bezplatný vstup v noci 1. 1. 2027 do Charlie Disco Clubu (vedieť lyžovať nie je podmienkou). Platba na mieste pri registrácii: povinné poistenie 12€ + miestna daň 6€ (1,50€ x 4 noci) + kaucia 50€ (v apartmáne sa zadrží 10€ za energie/dezinfekciu a vráti 40€; v hoteli sa vráti 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dní / 4 Noci (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimné oblečenie na svah cez deň · Štýlové klubové oblečenie večer",
+    "dressCode": "Bez pevného dress codu: pohodlne a teplo",
     "priceSummary": "Apartmán Gold 399€ · Apartmán Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -4489,7 +4489,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. december 2026 (14:00) - 3. januar 2027 (10:00) · Corso Roma, Aprica (Alpe Valtellina) · 399€ - 419€",
     "description": "Pet dni in štiri nočitve v italijanskih Alpah v Aprici (Valtellina, pokrajina Sondrio) od 30. 12. 2026 do 3. 1. 2027: World Winter Week za mlade 18-26 let s 50 km prog, brezplačnimi dnevnimi après-ski zabavami na snegu, brezplačnimi večernimi WWW zabavami in brezplačnim vstopom v noči 01. 01. 2027 v Charlie Disco Club (znanje smučanja ni obvezno). Plačilo na kraju samem ob prijavi: obvezno zavarovanje 12€ + turistična taksa 6€ (1,50€ x 4 nočitve) + kavcija 50€ (v apartmaju se zadrži 10€ za stroške/razkuževanje in vrne 40€; v hotelu se vrne 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dni / 4 Nočitve (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimska in smučarska oprema podnevi · Urejen gorski klubski slog zvečer",
+    "dressCode": "Brez predpisanega dress coda: udobno in toplo",
     "priceSummary": "Paket Apartma Gold 399€ · Paket Apartma Platinum 419€ · Paket Hotel Gold B&B 399€ · Paket Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -4662,7 +4662,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 december 2026 (14:00) - 3 januari 2027 (10:00) · Corso Roma, Aprica (Valtellina-alperna) · 399€ - 419€",
     "description": "Fem dagar och fyra nätter i Aprica i italienska Valtellina-alperna (Sondrio) 30/12 2026 - 03/01 2027: World Winter Week för unga (18-26 år) med 50 km pister, gratis daglig après-ski i backen, gratis WWW-kvällsfester varje kväll och fri entré natten 01/01 2027 på Charlie Disco Club (du behöver inte kunna åka skidor). Betalas på plats vid incheckning: obligatorisk försäkring 12€ + turistskatt 6€ (1,50€ x 4 nätter) + deposition 50€ (i lägenhet behålls 10€ för drift/sanering och 40€ återbetalas; på hotell återbetalas 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dagar / 4 Nätter (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Skidkläder och après-ski dagtid · Snygg mountain clubwear på kvällen",
+    "dressCode": "Ingen fast klädkod: bekvämt och varmt",
     "priceSummary": "Lägenhetspaket Gold 399€ · Lägenhetspaket Platinum 419€ · Hotellpaket Gold B&B 399€ · Hotellpaket Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -4834,7 +4834,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. desember 2026 (14:00) - 3. januar 2027 (10:00) · Corso Roma, Aprica (Valtellina-alpene) · 399€ - 419€",
     "description": "Fem dager og fire netter i Aprica i de italienske Valtellina-alpene (Sondrio) fra 30/12/2026 til 03/01/2027: World Winter Week for unge (18-26 år) med 50 km løyper, gratis daglig après-ski i bakken, gratis WWW-kveldsfester hver kveld og gratis inngang natt til 2. januar (01/01/2027) på Charlie Disco Club (du trenger ikke kunne stå på ski). Betales lokalt ved innsjekk: obligatorisk forsikring 12€ + turistskatt 6€ (1,50€ x 4 netter) + depositum 50€ (i leilighet holdes 10€ igjen for strøm/rens og 40€ refunderes; på hotell refunderes 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dager / 4 Netter (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Ski- og vinterklær på dagtid · Pent mountain clubwear om kvelden",
+    "dressCode": "Ingen fast kleskode: behagelig og varmt",
     "priceSummary": "Leilighetspakke Gold 399€ · Leilighetspakke Platinum 419€ · Hotellpakke Gold B&B 399€ · Hotellpakke Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5006,7 +5006,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. desember 2026 (14:00) - 3. janúar 2027 (10:00) · Corso Roma, Aprica (Valtellina-alparnir) · 399€ - 419€",
     "description": "Fimm dagar og fjórar nætur í Aprica í ítölsku Valtellina-ölpunum (Sondrio) 30.12.2026 - 03.01.2027: World Winter Week fyrir ungt fólk (18-26 ára) með 50 km skíðabrekkum, ókeypis daglegu après-ski í brekkunum, ókeypis WWW-kvöldpartíum á hverju kvöldi og ókeypis aðgangi aðfaranótt 2. janúar (01.01.2027) á Charlie Disco Club (ekki þarf að kunna á skíði). Greiðist á staðnum við innritun: skyldutrygging 12€ + gistináttaskattur 6€ (1,50€ x 4 nætur) + tryggingargjald 50€ (í íbúð haldið eftir 10€ vegna reksturs/sótthreinsunar og 40€ endurgreitt; á hóteli 50€ endurgreitt). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dagar / 4 Nætur (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Skíða- og vetrarfatnaður á daginn · Snyrtilegur fjallaklúbbsfatnaður á kvöldin",
+    "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
     "priceSummary": "Gold Íbúðarpakki 399€ · Platinum Íbúðarpakki 419€ · Gold Hótel B&B Pakki 399€ · Platinum Hótel B&B Pakki 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5178,7 +5178,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 грудня 2026 (14:00) - 3 січня 2027 (10:00) · Corso Roma, Aprica (Альпи Вальтелліна) · 399€ - 419€",
     "description": "П'ять днів і чотири ночі в італійських Альпах на курорті Апріка (Вальтелліна, провінція Сондріо) з 30.12.2026 до 03.01.2027: зимовий фестиваль World Winter Week для молоді 18-26 років із 50 км трас, щоденними безкоштовними après-ski на схилах, безкоштовними вечірніми WWW-паті та безкоштовним входом у ніч на 01.01.2027 до Charlie Disco Club (вміти кататися на лижах не обов'язково). Оплачується на місці під час заселення: обов'язкове страхування 12€ + туристичний збір 6€ (1,50€ x 4 ночі) + застава 50€ (в апартаментах 10€ утримується за комунальні послуги та дезінфекцію, 40€ повертається; у готелі повертається 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Днів / 4 Ночі (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Гірськолижний одяг удень · Стильний клубний образ увечері",
+    "dressCode": "Без суворого дрес-коду: зручно й тепло",
     "priceSummary": "Пакет Апартаменти Gold 399€ · Пакет Апартаменти Platinum 419€ · Пакет Готель Gold B&B 399€ · Пакет Готель Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5351,7 +5351,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 dhjetor 2026 (14:00) - 3 janar 2027 (10:00) · Corso Roma, Aprica (Alpet Valtellina) · 399€ - 419€",
     "description": "Pesë ditë dhe katër net në Aprica në Alpet italiane të Valtellinës (provinca Sondrio) nga 30.12.2026 deri më 03.01.2027: World Winter Week për të rinj 18-26 vjeç me 50 km pista, festa après-ski falas çdo pasdite në dëborë, festa mbrëmjeje WWW falas çdo natë dhe hyrje falas natën e 01.01.2027 në Charlie Disco Club (nuk kërkohet të dini ski). Paguhen në vend gjatë check-in: sigurim i detyrueshëm 12€ + taksë qëndrimi 6€ (1,50€ x 4 net) + garanci 50€ (në apartament mbahen 10€ për konsum/dezinfektim dhe kthehen 40€; në hotel kthehen 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Ditë / 4 Net (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Veshje dëbore ditën · Stil klubi malor në mbrëmje",
+    "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
     "priceSummary": "Paketa Apartament Gold 399€ · Paketa Apartament Platinum 419€ · Paketa Hotel Gold B&B 399€ · Paketa Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5523,7 +5523,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. decembar 2026. (14:00) - 3. januar 2027. (10:00) · Corso Roma, Aprica (Alpi Valtellina) · 399€ - 419€",
     "description": "Pet dana i četiri noćenja u italijanskim Alpima u Aprici (Valtellina, okrug Sondrio) od 30.12.2026. do 03.01.2027.: World Winter Week za mlade 18-26 godina sa 50 km staza, besplatnim dnevnim après-ski žurkama na snegu, besplatnim večernjim WWW žurkama i besplatnim ulazom u noći 01.01.2027. u Charlie Disco Club (znanje skijanja nije obavezno). Plaćanje na licu mesta pri prijavi: obavezno osiguranje 12€ + boravišna taksa 6€ (1,50€ x 4 noćenja) + depozit 50€ (u apartmanu se zadržava 10€ za troškove/dezinfekciju i vraća 40€; u hotelu se vraća 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dana / 4 Noćenja (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimska i après-ski oprema danju · Planinski klupski stil uveče",
+    "dressCode": "Bez propisanog dress coda: udobno i toplo",
     "priceSummary": "Paket Apartman Gold 399€ · Paket Apartman Platinum 419€ · Paket Hotel Gold B&B 399€ · Paket Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5696,7 +5696,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30. decembar 2026. (14:00) - 3. januar 2027. (10:00) · Corso Roma, Aprica (Alpe Valtellina) · 399€ - 419€",
     "description": "Pet dana i četiri noćenja u italijanskim Alpama u Aprici (Valtellina, provincija Sondrio) od 30.12.2026. do 03.01.2027.: World Winter Week za mlade 18-26 godina uz 50 km staza, besplatne dnevne après-ski zabave na snijegu, besplatne večernje WWW zabave i besplatan ulaz u noći 01.01.2027. u Charlie Disco Club (znanje skijanja nije obavezno). Plaćanje na licu mjesta pri prijavi: obavezno osiguranje 12€ + boravišna taksa 6€ (1,50€ x 4 noćenja) + depozit 50€ (u apartmanu se zadržava 10€ za troškove/dezinfekciju i vraća 40€; u hotelu se vraća 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Dana / 4 Noćenja (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Zimska i après-ski oprema danju · Planinski klupski stil navečer",
+    "dressCode": "Bez propisanog dress codea: udobno i toplo",
     "priceSummary": "Paket Apartman Gold 399€ · Paket Apartman Platinum 419€ · Paket Hotel Gold B&B 399€ · Paket Hotel Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {
@@ -5869,7 +5869,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     "subtitle": "30 декември 2026 (14:00) - 3 јануари 2027 (10:00) · Corso Roma, Aprica (Алпи Валтелина) · 399€ - 419€",
     "description": "Пет дена и четири ноќевања во италијанските Алпи во Априка (Валтелина, провинција Сондрио) од 30.12.2026 до 03.01.2027: World Winter Week за млади 18-26 години со 50 км патеки, бесплатни дневни après-ski забави на снег, бесплатни вечерни WWW забави и бесплатен влез во ноќта на 01.01.2027 во Charlie Disco Club (знаење скијање не е задолжително). Се плаќа на лице место при пријавување: задолжително осигурување 12€ + туристичка такса 6€ (1,50€ x 4 ноќевања) + депозит 50€ (во апартман се задржуваат 10€ за трошоци/дезинфекција и се враќаат 40€; во хотел се враќаат 50€). nightlifemilan.com · WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Дена / 4 Ноќевања (30/12 - 03/01) · Après-Ski · WWW Parties · 01/01 Charlie Disco Club",
-    "dressCode": "Зимска опрема преку ден · Планински клубски стил навечер",
+    "dressCode": "Без задолжителен дрес-код: удобно и топло",
     "priceSummary": "Пакет Апартман Gold 399€ · Пакет Апартман Platinum 419€ · Пакет Хотел Gold B&B 399€ · Пакет Хотел Platinum B&B 419€ · +60€ / +50€",
     "tiers": [
       {

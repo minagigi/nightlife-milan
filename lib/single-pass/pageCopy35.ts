@@ -1,3 +1,4 @@
+import { getMountainNoDressCode35 } from '@/lib/capodanno/mountainNoDressCode35';
 import { SITE_CONTACT } from '@/config/contact';
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
@@ -1643,6 +1644,8 @@ export function localizeVenueDressCode35(venue: SinglePassVenueSpec, locale: str
   const loc = resolveLocaleCode(locale);
   if (loc === 'it') return venue.dressCodeIt;
   if (loc === 'en') return venue.dressCodeEn;
+  const mountain = getMountainNoDressCode35(venue.eventSlug, loc);
+  if (mountain) return mountain;
   const seed = SEEDS_35[loc] || SEEDS_35.en;
 
   if (venue.id === 'justme' || venue.id === 'voya') {

@@ -20,7 +20,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Thursday, December 31, 2026 (23:30 – 05:00)",
       "description": "New Year's Eve 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Official Pre-Sale Admission €100, Door Admission (subject to remaining capacity) €150, Dancefloor VIP Table (up to 10 guests) €2,000, Privé VIP Table (up to 10 guests) €2,500, Super Privé VIP Table (up to 10 guests, subject to availability) €3,000. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpine Nightclub Chic & Smart Evening Attire",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Official Pre-Sale Admission 100 € · Door Admission (subject to remaining capacity) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -109,7 +109,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Giovedì 31 Dicembre 2026 (23:30 – 05:00)",
       "description": "Capodanno 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO), 23:30 – 05:00): \"The Night Starts Inside\" ai piedi del Monte Bianco / Mont Blanc. Ingresso Prevendita Ufficiale 100 €, Ingresso alla Porta (su capienza residua) 150 €, Tavolo VIP Pista (max 10 ospiti) 2.000 €, Tavolo VIP Privé (max 10 ospiti) 2.500 €, Tavolo Super Privé VIP (max 10 ospiti, su disponibilità) 3.000 €. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpine Nightclub Chic & Abito Curato di Capodanno",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Ingresso Prevendita Ufficiale 100 € · Ingresso alla Porta (su capienza residua) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -198,7 +198,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Jueves 31 de diciembre de 2026 (23:30 – 05:00)",
       "description": "Nochevieja 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Entrada Anticipada Oficial €100, Entrada en Taquilla (según aforo disponible) €150, Mesa VIP Pista (máx. 10 personas) €2,000, Mesa VIP Privé (máx. 10 personas) €2,500, Mesa Super Privé VIP (máx. 10 personas, bajo disponibilidad) €3,000. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Elegante de Club Alpino para Fin de Año",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Entrada Anticipada Oficial 100 € · Entrada en Taquilla (según aforo disponible) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -287,7 +287,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Jeudi 31 décembre 2026 (23:30 – 05:00)",
       "description": "Nouvel An 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Prévente Officielle Soirée €100, Entrée sur Place (selon capacité restante) €150, Table VIP Piste (max. 10 convives) €2,000, Table Carré Privé VIP (max. 10 convives) €2,500, Table Super Privé VIP (max. 10 convives, selon disponibilité) €3,000. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Tenue Chic de Club Alpin pour la Saint-Sylvestre",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Prévente Officielle Soirée 100 € · Entrée sur Place (selon capacité restante) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -376,7 +376,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Donnerstag, 31. Dezember 2026 (23:30 – 05:00)",
       "description": "Silvester 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Offizielles Vorverkaufsticket €100, Abendkasse (je nach Restkapazität) €150, VIP-Tisch Tanzfläche (max. 10 Gäste) €2,000, VIP-Privé-Tisch (max. 10 Gäste) €2,500, Super-Privé-VIP-Tisch (max. 10 Gäste, nach Verfügbarkeit) €3,000. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpiner Club-Chic & Gepflegte Abendkleidung",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Offizielles Vorverkaufsticket 100 € · Abendkasse (je nach Restkapazität) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -465,7 +465,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Quinta-feira, 31 de dezembro de 2026 (23:30 – 05:00)",
       "description": "Réveillon 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Ingresso Antecipado Oficial €100, Entrada na Porta (sujeita à lotação) €150, Mesa VIP Pista (máx. 10 pessoas) €2,000, Mesa VIP Privé (máx. 10 pessoas) €2,500, Mesa Super Privé VIP (máx. 10 pessoas, mediante disponibilidade) €3,000. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Traje Elegante de Club Alpino",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Ingresso Antecipado Oficial 100 € · Entrada na Porta (sujeita à lotação) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -554,7 +554,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Donderdag 31 december 2026 (23:30 – 05:00)",
       "description": "Oud en Nieuw 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Officieel Voorverkoopticket €100, Deurverkoop (indien beschikbaar) €150, VIP-tafel Dansvloer (max. 10 pers.) €2,000, VIP Privé-tafel (max. 10 pers.) €2,500, Super Privé VIP-tafel (max. 10 pers.) €3,000. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Officieel Voorverkoopticket 100 € · Deurverkoop (indien beschikbaar) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -643,7 +643,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Четверг, 31 декабря 2026 (23:30 – 05:00)",
       "description": "Новый год 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Официальный предпродажный билет €100, Вход на месте (при наличии мест) €150, VIP-стол у танцпола (до 10 гостей) €2,000, VIP-стол Privé (до 10 гостей) €2,500, Стол Super Privé VIP (до 10 гостей) €3,000. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Официальный предпродажный билет 100 € · Вход на месте (при наличии мест) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -732,7 +732,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · 31 Aralık 2026 Perşembe (23:30 – 05:00)",
       "description": "Yılbaşı 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Resmi Ön Satış Giriş Bileti €100, Kapıda Giriş (kontenjan dahilinde) €150, Pist VIP Masa (maks. 10 kişi) €2,000, Privé VIP Masa (maks. 10 kişi) €2,500, Super Privé VIP Masa (maks. 10 kişi) €3,000. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "Resmi Ön Satış Giriş Bileti 100 € · Kapıda Giriş (kontenjan dahilinde) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -821,7 +821,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · 2026年12月31日 星期四 (23:30 – 05:00)",
       "description": "2027 跨年盛典 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). 官方预售入场票 €100, 现场购票（视剩余名额而定） €150, 舞池 VIP 卡座（最多10人） €2,000, Privé 尊享卡座（最多10人） €2,500, Super Privé 至尊卡座（最多10人） €3,000. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "官方预售入场票 100 € · 现场购票（视剩余名额而定） 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -910,7 +910,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · الخميس 31 ديسمبر 2026 (23:30 – 05:00)",
       "description": "رأس السنة 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). تذكرة الدخول المبكر الرسمية €100, الدخول عند الباب (حسب السعة المتبقية) €150, طاولة VIP ساحة الرقص (حتى 10 ضيوف) €2,000, طاولة VIP Privé (حتى 10 ضيوف) €2,500, طاولة Super Privé VIP (حتى 10 ضيوف) €3,000. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "تذكرة الدخول المبكر الرسمية 100 € · الدخول عند الباب (حسب السعة المتبقية) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -999,7 +999,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Четвъртък, 31 декември 2026 г. (23:30 – 05:00)",
       "description": "Нова година 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Официален билет на предварителна продажба €100, Вход на място (според наличния капацитет) €150, VIP маса Дансинг (до 10 гости) €2,000, VIP маса Privé (до 10 гости) €2,500, Super Privé VIP маса (до 10 гости) €3,000. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Официален билет на предварителна продажба 100 € · Вход на място (според наличния капацитет) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1088,7 +1088,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Četvrtak, 31. prosinca 2026. (23:30 – 05:00)",
       "description": "Doček Nove godine 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Službena pretprodajna ulaznica €100, Ulaz na vratima (ovisno o kapacitetu) €150, VIP stol uz podij (maks. 10 osoba) €2,000, VIP Privé stol (maks. 10 osoba) €2,500, Super Privé VIP stol (maks. 10 osoba) €3,000. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Službena pretprodajna ulaznica 100 € · Ulaz na vratima (ovisno o kapacitetu) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1177,7 +1177,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Čtvrtek 31. prosince 2026 (23:30 – 05:00)",
       "description": "Silvestr 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Oficiální vstupenka v předprodeji €100, Vstup na místě (dle volné kapacity) €150, VIP stůl u parketu (max. 10 osob) €2,000, VIP Privé stůl (max. 10 osob) €2,500, Super Privé VIP stůl (max. 10 osob) €3,000. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Oficiální vstupenka v předprodeji 100 € · Vstup na místě (dle volné kapacity) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1266,7 +1266,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Torsdag den 31. december 2026 (23:30 – 05:00)",
       "description": "Nytårsaften 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Officiel forsalgsbillet €100, Entré i døren (afhængigt af kapacitet) €150, VIP-bord ved dansegulvet (maks. 10 gæster) €2,000, VIP Privé-bord (maks. 10 gæster) €2,500, Super Privé VIP-bord (maks. 10 gæster) €3,000. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Officiel forsalgsbillet 100 € · Entré i døren (afhængigt af kapacitet) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1355,7 +1355,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Neljapäev, 31. detsember 2026 (23:30 – 05:00)",
       "description": "Aastavahetus 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Ametlik eelmüügipilet €100, Pilet ukselt (vabade kohtade olemasolul) €150, VIP-laud tantsupõranda ääres (kuni 10 külalist) €2,000, VIP Privé laud (kuni 10 külalist) €2,500, Super Privé VIP-laud (kuni 10 külalist) €3,000. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Ametlik eelmüügipilet 100 € · Pilet ukselt (vabade kohtade olemasolul) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1444,7 +1444,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Torstai 31. joulukuuta 2026 (23:30 – 05:00)",
       "description": "Uusivuosi 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Virallinen ennakkolippu €100, Ovilippu (paikkatilanteen mukaan) €150, VIP-pöytä tanssilattian vieressä (enint. 10 hlöä) €2,000, VIP Privé -pöytä (enint. 10 hlöä) €2,500, Super Privé VIP -pöytä (enint. 10 hlöä) €3,000. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Virallinen ennakkolippu 100 € · Ovilippu (paikkatilanteen mukaan) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1533,7 +1533,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Πέμπτη 31 Δεκεμβρίου 2026 (23:30 – 05:00)",
       "description": "Πρωτοχρονιά 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Επίσημο Εισιτήριο Προπώλησης €100, Είσοδος στην Πόρτα (βάσει διαθεσιμότητας) €150, Τραπέζι VIP Πίστα (έως 10 άτομα) €2,000, Τραπέζι VIP Privé (έως 10 άτομα) €2,500, Τραπέζι Super Privé VIP (έως 10 άτομα) €3,000. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Επίσημο Εισιτήριο Προπώλησης 100 € · Είσοδος στην Πόρτα (βάσει διαθεσιμότητας) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1622,7 +1622,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · 2026. december 31., csütörtök (23:30 – 05:00)",
       "description": "Szilveszter 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Hivatalos elővételes belépő €100, Helyszíni belépő (a szabad kapacitás függvényében) €150, Tánctéri VIP asztal (max. 10 fő) €2,000, VIP Privé asztal (max. 10 fő) €2,500, Super Privé VIP asztal (max. 10 fő) €3,000. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Hivatalos elővételes belépő 100 € · Helyszíni belépő (a szabad kapacitás függvényében) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1711,7 +1711,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Déardaoin, 31 Nollaig 2026 (23:30 – 05:00)",
       "description": "Oíche Chinn Bhliana 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Ticéad Réamhdhíola Oifigiúil €100, Cead Isteach ag an Doras (de réir acmhainne) €150, Bord VIP Urlár Rince (suas le 10 n-aoi) €2,000, Bord VIP Privé (suas le 10 n-aoi) €2,500, Bord Super Privé VIP (suas le 10 n-aoi) €3,000. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Ticéad Réamhdhíola Oifigiúil 100 € · Cead Isteach ag an Doras (de réir acmhainne) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1800,7 +1800,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Ceturtdiena, 2026. gada 31. decembris (23:30 – 05:00)",
       "description": "Jaunais gads 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Oficiālā iepriekšpārdošanas biļete €100, Ieeja pie durvīm (atkarībā no brīvajām vietām) €150, VIP galdiņš pie deju grīdas (līdz 10 viesiem) €2,000, VIP Privé galdiņš (līdz 10 viesiem) €2,500, Super Privé VIP galdiņš (līdz 10 viesiem) €3,000. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Oficiālā iepriekšpārdošanas biļete 100 € · Ieeja pie durvīm (atkarībā no brīvajām vietām) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1889,7 +1889,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Ketvirtadienis, 2026 m. gruodžio 31 d. (23:30 – 05:00)",
       "description": "Naujieji metai 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Oficialus išankstinis bilietas €100, Bilietas prie durų (esant laisvų vietų) €150, VIP staliukas prie šokių aikštelės (iki 10 svečių) €2,000, VIP Privé staliukas (iki 10 svečių) €2,500, Super Privé VIP staliukas (iki 10 svečių) €3,000. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Oficialus išankstinis bilietas 100 € · Bilietas prie durų (esant laisvų vietų) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -1978,7 +1978,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Il-Ħamis, 31 ta' Diċembru 2026 (23:30 – 05:00)",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Biljett Uffiċjali minn Qabel €100, Dħul mal-Bieb (skont il-postijiet disponibbli) €150, Mejda VIP Dancefloor (sa 10 mistednin) €2,000, Mejda VIP Privé (sa 10 mistednin) €2,500, Mejda Super Privé VIP (sa 10 mistednin) €3,000. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Biljett Uffiċjali minn Qabel 100 € · Dħul mal-Bieb (skont il-postijiet disponibbli) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2067,7 +2067,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Czwartek, 31 grudnia 2026 (23:30 – 05:00)",
       "description": "Sylwester 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Oficjalna wejściówka w przedsprzedaży €100, Wejście na bramce (w miarę wolnych miejsc) €150, Stolik VIP przy parkiecie (maks. 10 osób) €2,000, Stolik VIP Privé (maks. 10 osób) €2,500, Stolik Super Privé VIP (maks. 10 osób) €3,000. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Oficjalna wejściówka w przedsprzedaży 100 € · Wejście na bramce (w miarę wolnych miejsc) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2156,7 +2156,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Joi, 31 decembrie 2026 (23:30 – 05:00)",
       "description": "Revelion 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Bilet Oficial în Avans €100, Intrare la Ușă (în limita locurilor) €150, Masă VIP Ring (max. 10 persoane) €2,000, Masă VIP Privé (max. 10 persoane) €2,500, Masă Super Privé VIP (max. 10 persoane) €3,000. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Bilet Oficial în Avans 100 € · Intrare la Ușă (în limita locurilor) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2245,7 +2245,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Štvrtok 31. decembra 2026 (23:30 – 05:00)",
       "description": "Silvester 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Oficiálna vstupenka v predpredaji €100, Vstup na mieste (podľa voľnej kapacity) €150, VIP stôl pri parkete (max. 10 hostí) €2,000, VIP Privé stôl (max. 10 hostí) €2,500, Super Privé VIP stôl (max. 10 hostí) €3,000. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Oficiálna vstupenka v predpredaji 100 € · Vstup na mieste (podľa voľnej kapacity) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2334,7 +2334,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Četrtek, 31. december 2026 (23:30 – 05:00)",
       "description": "Silvestrovanje 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Uradna vstopnica v predprodaji €100, Vstop na vratih (glede na proste kapacitete) €150, VIP miza ob plesišču (do 10 oseb) €2,000, VIP Privé miza (do 10 oseb) €2,500, Super Privé VIP miza (do 10 oseb) €3,000. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Uradna vstopnica v predprodaji 100 € · Vstop na vratih (glede na proste kapacitete) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2423,7 +2423,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Torsdag 31 december 2026 (23:30 – 05:00)",
       "description": "Nyårsafton 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Officiell förköpsbiljett €100, Entré i dörren (i mån av plats) €150, VIP-bord vid dansgolvet (max 10 gäster) €2,000, VIP Privé-bord (max 10 gäster) €2,500, Super Privé VIP-bord (max 10 gäster) €3,000. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Officiell förköpsbiljett 100 € · Entré i dörren (i mån av plats) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2512,7 +2512,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Torsdag 31. desember 2026 (23:30 – 05:00)",
       "description": "Nyttårsaften 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Offisiell forhåndsbillett €100, Inngang i døren (ved ledig kapasitet) €150, VIP-bord ved dansegulvet (maks 10 gjester) €2,000, VIP Privé-bord (maks 10 gjester) €2,500, Super Privé VIP-bord (maks 10 gjester) €3,000. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Offisiell forhåndsbillett 100 € · Inngang i døren (ved ledig kapasitet) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2601,7 +2601,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Fimmtudagur 31. desember 2026 (23:30 – 05:00)",
       "description": "Gamlárskvöld 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Opinber forsölumiði €100, Aðgangur við dyr (eftir lausu rými) €150, VIP-borð við dansgólf (allt að 10 gestir) €2,000, VIP Privé-borð (allt að 10 gestir) €2,500, Super Privé VIP-borð (allt að 10 gestir) €3,000. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Opinber forsölumiði 100 € · Aðgangur við dyr (eftir lausu rými) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2690,7 +2690,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Четвер, 31 грудня 2026 (23:30 – 05:00)",
       "description": "Новий рік 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Офіційний квиток у передпродажі €100, Вхід на місці (за наявності місць) €150, VIP-стіл біля танцполу (до 10 гостей) €2,000, VIP-стіл Privé (до 10 гостей) €2,500, Стіл Super Privé VIP (до 10 гостей) €3,000. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Офіційний квиток у передпродажі 100 € · Вхід на місці (за наявності місць) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2779,7 +2779,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · E enjte, 31 Dhjetor 2026 (23:30 – 05:00)",
       "description": "Viti i Ri 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Biletë Zyrtare me Parashitje €100, Hyrje në Derë (sipas kapacitetit) €150, Tavolinë VIP Pistë (maks. 10 persona) €2,000, Tavolinë VIP Privé (maks. 10 persona) €2,500, Tavolinë Super Privé VIP (maks. 10 persona) €3,000. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Biletë Zyrtare me Parashitje 100 € · Hyrje në Derë (sipas kapacitetit) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2868,7 +2868,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Četvrtak, 31. decembar 2026. (23:30 – 05:00)",
       "description": "Doček Nove godine 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Zvanična ulaznica u pretprodaji €100, Ulaz na vratima (u zavisnosti od kapaciteta) €150, VIP sto uz podijum (maks. 10 gostiju) €2,000, VIP Privé sto (maks. 10 gostiju) €2,500, Super Privé VIP sto (maks. 10 gostiju) €3,000. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Zvanična ulaznica u pretprodaji 100 € · Ulaz na vratima (u zavisnosti od kapaciteta) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -2957,7 +2957,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Četvrtak, 31. decembar 2026. (23:30 – 05:00)",
       "description": "Doček Nove godine 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Zvanična pretprodajna ulaznica €100, Ulaz na vratima (prema raspoloživom kapacitetu) €150, VIP sto uz podij (maks. 10 gostiju) €2,000, VIP Privé sto (maks. 10 gostiju) €2,500, Super Privé VIP sto (maks. 10 gostiju) €3,000. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Zvanična pretprodajna ulaznica 100 € · Ulaz na vratima (prema raspoloživom kapacitetu) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -3046,7 +3046,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "The Box Courmayeur · Via Des Forges 5, 11013 Courmayeur (AO) · Четврток, 31 декември 2026 (23:30 – 05:00)",
       "description": "Нова година 2027 @ The Box Courmayeur (Via Des Forges 5, 11013 Courmayeur (AO) · 23:30 – 05:00): \"The Night Starts Inside\" (Mont Blanc). Официјална влезница во претпродажба €100, Влез на врата (според слободен капацитет) €150, VIP маса Подиум (до 10 гости) €2,000, VIP Privé маса (до 10 гости) €2,500, Super Privé VIP маса (до 10 гости) €3,000. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "The Night Starts Inside · House, Commercial & Alpine Clubbing (23:30 – 05:00)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Официјална влезница во претпродажба 100 € · Влез на врата (според слободен капацитет) 150 € · VIP 2.000 € / 2.500 € / 3.000 € (max 10)",
       "tiers": [
         {
@@ -3137,7 +3137,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Thursday, December 31, 2026 (20:30 – 01:30) · 300 €",
       "description": "New Year's Eve 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Gala Dinner Show & Midnight Champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Arrival by car with dedicated parking available (Zangola entry from 01:30 separate). Midnight Champagne toast included; dinner beverages excluded. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpine New Year Gala Chic & Tailored Eveningwear",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -3282,7 +3282,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Giovedì 31 Dicembre 2026 (20:30 – 01:30) · 300 €",
       "description": "Capodanno 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Cenone Spettacolo & Brindisi Champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Arrivo in auto con parcheggio dedicato disponibile (accesso Zangola dalle 01:30 separato). Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Eleganza Alpina di San Silvestro / Mountain Gala Chic",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -3427,7 +3427,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Jueves 31 de diciembre de 2026 (20:30 – 01:30) · 300 €",
       "description": "Nochevieja 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Cena de Gala con Espectáculo y Champán (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Llegada en coche con aparcamiento disponible (acceso a Zangola desde las 01:30 por separado). Copa de Champán de medianoche incluida; bebidas de la cena no incluidas. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Gala Alpina Elegante de Nochevieja",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -3572,7 +3572,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Jeudi 31 décembre 2026 (20:30 – 01:30) · 300 €",
       "description": "Nouvel An 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Dîner-Spectacle & Coupe de Champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Arrivée en voiture avec parking disponible (accès Zangola dès 01h30 séparé). Coupe de Champagne de minuit incluse ; boissons du dîner en supplément. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Tenue de Gala Alpine Chic du Réveillon",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -3717,7 +3717,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Donnerstag, 31. Dezember 2026 (20:30 – 01:30) · 300 €",
       "description": "Silvester 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Silvester-Galadinner & Mitternachts-Champagner (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Anreise mit dem Auto, Parkplätze vorhanden (Zangola-Einlass ab 01:30 Uhr separat). Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpen-Gala-Chic & Elegante Silvestergarderobe",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -3862,7 +3862,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Quinta-feira, 31 de dezembro de 2026 (20:30 – 01:30) · 300 €",
       "description": "Réveillon 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Ceia de Gala com Show e Champanhe (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Chegada de carro com estacionamento disponível (acesso ao Zangola às 01:30 separado). Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Gala Alpina Elegante de Réveillon",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4007,7 +4007,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Donderdag 31 december 2026 (20:30 – 01:30) · 300 €",
       "description": "Oud en Nieuw 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Galadiner, Live Muziek & Champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Bereikbaar per auto met parkeerplaats (Zangola vanaf 01:30 apart). Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4152,7 +4152,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Четверг, 31 декабря 2026 (20:30 – 01:30) · 300 €",
       "description": "Новый год 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Праздничный ужин, живая музыка и шампанское (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Прибытие на автомобиле, есть парковка (вход в Zangola с 01:30 отдельно). Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4297,7 +4297,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · 31 Aralık 2026 Perşembe (20:30 – 01:30) · 300 €",
       "description": "Yılbaşı 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Araçla ulaşım ve otopark mevcuttur (01:30 sonrası Zangola girişi ayrıdır). Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4442,7 +4442,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · 2026年12月31日 星期四 (20:30 – 01:30) · 300 €",
       "description": "2027 跨年盛典 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟 (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. 可自驾前往并提供停车位（01:30后 Zangola 俱乐部入场需单独购票）. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4587,7 +4587,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · الخميس 31 ديسمبر 2026 (20:30 – 01:30) · 300 €",
       "description": "رأس السنة 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. الوصول بالسيارة مع توفر موقف سيارات (دخول Zangola من 01:30 منفصل). تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4732,7 +4732,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Четвъртък, 31 декември 2026 г. (20:30 – 01:30) · 300 €",
       "description": "Нова година 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Празнична вечеря, музика на живо и шампанско (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Пристигане с автомобил и наличен паркинг (входът за Zangola от 01:30 е отделен). Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -4877,7 +4877,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Četvrtak, 31. prosinca 2026. (20:30 – 01:30) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Svečana večera, glazba uživo i šampanjac (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Dolazak automobilom uz osiguran parking (ulaz u Zangolu od 01:30 zaseban). Ponoćni šampanjac uključen; pića uz večeru nisu uključena. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5022,7 +5022,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Čtvrtek 31. prosince 2026 (20:30 – 01:30) · 300 €",
       "description": "Silvestr 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Příjezd autem s parkováním (vstup do klubu Zangola od 01:30 zvlášť). Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5167,7 +5167,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Torsdag den 31. december 2026 (20:30 – 01:30) · 300 €",
       "description": "Nytårsaften 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Nytårsmiddag, livemusik & champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Ankomst i bil med parkering (Zangola-adgang fra 01:30 separat). Midnatschampagne inkluderet; drikkevarer under middagen eksklusive. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5312,7 +5312,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Neljapäev, 31. detsember 2026 (20:30 – 01:30) · 300 €",
       "description": "Aastavahetus 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Saabumine autoga, parkimine olemas (Zangola sissepääs alates 01:30 eraldi). Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5457,7 +5457,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Torstai 31. joulukuuta 2026 (20:30 – 01:30) · 300 €",
       "description": "Uusivuosi 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Saapuminen autolla, pysäköinti saatavilla (Zangola klo 01:30 alkaen erikseen). Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5602,7 +5602,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Πέμπτη 31 Δεκεμβρίου 2026 (20:30 – 01:30) · 300 €",
       "description": "Πρωτοχρονιά 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Άφιξη με αυτοκίνητο και διαθέσιμο πάρκινγκ (η είσοδος στο Zangola από 01:30 είναι ξεχωριστή). Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5747,7 +5747,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · 2026. december 31., csütörtök (20:30 – 01:30) · 300 €",
       "description": "Szilveszter 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Érkezés autóval, parkolási lehetőséggel (a Zangola belépés 01:30-tól külön). Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -5892,7 +5892,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Déardaoin, 31 Nollaig 2026 (20:30 – 01:30) · 300 €",
       "description": "Oíche Chinn Bhliana 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Teacht i gcarr le páirceáil ar fáil (cead isteach Zangola ó 01:30 ar leithligh). Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6037,7 +6037,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Ceturtdiena, 2026. gada 31. decembris (20:30 – 01:30) · 300 €",
       "description": "Jaunais gads 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Ierašanās ar auto, pieejama stāvvieta (ieeja Zangola no 01:30 atsevišķi). Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6182,7 +6182,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Ketvirtadienis, 2026 m. gruodžio 31 d. (20:30 – 01:30) · 300 €",
       "description": "Naujieji metai 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Atvykimas automobiliu, yra stovėjimo aikštelė (įėjimas į Zangola nuo 01:30 atskirai). Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6327,7 +6327,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Il-Ħamis, 31 ta' Diċembru 2026 (20:30 – 01:30) · 300 €",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Ikla Gala, Mużika Live u Xampanja (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Wasla bil-karozza b'parkeġġ disponibbli (dħul f'Zangola mis-01:30 separat). Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6472,7 +6472,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Czwartek, 31 grudnia 2026 (20:30 – 01:30) · 300 €",
       "description": "Sylwester 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Dojazd samochodem z dostępnym parkingiem (wejście do Zangola od 01:30 płatne osobno). Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6617,7 +6617,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Joi, 31 decembrie 2026 (20:30 – 01:30) · 300 €",
       "description": "Revelion 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Cină Festivă, Muzică Live și Șampanie (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Sosire cu mașina și parcare disponibilă (accesul în Zangola de la 01:30 separat). Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6762,7 +6762,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Štvrtok 31. decembra 2026 (20:30 – 01:30) · 300 €",
       "description": "Silvester 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Silvestrovská večera, živá hudba a šampanské (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Príchod autom s parkovaním (vstup do Zangola od 01:30 osobitne). Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -6907,7 +6907,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Četrtek, 31. december 2026 (20:30 – 01:30) · 300 €",
       "description": "Silvestrovanje 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Prihod z avtomobilom in parkirišče na voljo (vstop v Zangolo od 01:30 ločeno). Polnočni šampanjec vključen; pijača ob večerji ni vključena. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7052,7 +7052,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Torsdag 31 december 2026 (20:30 – 01:30) · 300 €",
       "description": "Nyårsafton 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Nyårsmiddag, livemusik & champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Ankomst med bil och parkering finns (inträde till Zangola från 01:30 separat). Champagne vid tolvslaget ingår; måltidsdrycker ingår ej. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7197,7 +7197,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Torsdag 31. desember 2026 (20:30 – 01:30) · 300 €",
       "description": "Nyttårsaften 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Nyttårsmiddag, livemusikk & champagne (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Ankomst med bil og parkering tilgjengelig (Zangola fra 01:30 separat). Midnattschampagne inkludert; drikke til middagen er ikke inkludert. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7342,7 +7342,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Fimmtudagur 31. desember 2026 (20:30 – 01:30) · 300 €",
       "description": "Gamlárskvöld 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Koma á bíl með bílastæði (aðgangur að Zangola frá 01:30 sér). Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7487,7 +7487,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Четвер, 31 грудня 2026 (20:30 – 01:30) · 300 €",
       "description": "Новий рік 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Святкова вечеря, жива музика та шампанське (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Прибуття автомобілем, є парковка (вхід до Zangola з 01:30 окремо). Келих шампанського опівночі включено; напої під час вечері оплачуються окремо. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7632,7 +7632,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · E enjte, 31 Dhjetor 2026 (20:30 – 01:30) · 300 €",
       "description": "Viti i Ri 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Mbërritje me makinë me parkim në dispozicion (hyrja në Zangola nga 01:30 veçmas). Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7777,7 +7777,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Četvrtak, 31. decembar 2026. (20:30 – 01:30) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Svečana večera, muzika uživo i šampanjac (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Dolazak automobilom uz obezbeđen parking (ulaz u Zangolu od 01:30 odvojeno). Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -7922,7 +7922,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Četvrtak, 31. decembar 2026. (20:30 – 01:30) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Svečana večera, muzika uživo i šampanjac (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Dolazak automobilom uz parking (ulaz u Zangolu od 01:30 zasebno). Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -8067,7 +8067,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Madonna di Campiglio · Четврток, 31 декември 2026 (20:30 – 01:30) · 300 €",
       "description": "Нова година 2027 @ Super G · Meraviglioso Madonna di Campiglio (Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio (TN), 20:30 – 01:30): Dine & Dance · Свечена вечера, музика во живо и шампањ (300 €) · Live Music Rosario Rannisi & DJ Set Lori B. Пристигнување со автомобил и достапен паркинг (влез во Zangola од 01:30 одделно). Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dine & Dance · Live Music Rosario Rannisi & DJ Set Lori B + Champagne 00:00 (20:30 – 01:30)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Dine & Dance 300 € · Rosario Rannisi Live & DJ Lori B + Champagne 00:00",
       "tiers": [
         {
@@ -8214,7 +8214,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "New Year's Eve 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 €, Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 € (Sold out at the last check). Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpine Nightclub Chic & Smart Evening Attire",
+      "dressCode": "21+ · No fixed dress code: comfortable and warm",
       "priceSummary": "Standing Admission with 1 Drink Included (from 01:30 · 21+) 100 € · Reserved VIP Bottle Table (up to 10 guests · 21+) 2.000 € (Sold out at the last check) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8282,7 +8282,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Capodanno 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 €, Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 € (Esaurito all’ultima verifica). Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpine Nightclub Chic & Abito Curato di Capodanno",
+      "dressCode": "21+ · Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Standing Entry con 1 Drink Incluso (dalle 01:30 · 21+) 100 € · Tavolo VIP Riservato (max 10 ospiti · 21+) 2.000 € (Esaurito all’ultima verifica) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8350,7 +8350,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Nochevieja 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 €, Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 € (Agotado en la última comprobación). Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Elegante de Club Alpino para Fin de Año",
+      "dressCode": "21+ · Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Entrada Standing con 1 Copa Incluida (desde las 01:30 · 21+) 100 € · Mesa VIP Reservada con Botellas (máx. 10 personas · 21+) 2.000 € (Agotado en la última comprobación) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8418,7 +8418,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Nouvel An 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 €, Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 € (Épuisé lors de la dernière vérification). Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Tenue Chic de Club Alpin pour la Saint-Sylvestre",
+      "dressCode": "21+ · Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Entrée Standing avec 1 Consommation Incluse (dès 01h30 · 21+) 100 € · Table VIP Réservée avec Bouteilles (max. 10 convives · 21+) 2.000 € (Épuisé lors de la dernière vérification) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8486,7 +8486,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 €, Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 € (Bei der letzten Prüfung ausverkauft). Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpiner Club-Chic & Gepflegte Abendkleidung",
+      "dressCode": "21+ · Kein fester Dresscode: bequem und warm",
       "priceSummary": "Standing-Ticket inkl. 1 Drink (ab 01:30 Uhr · 21+) 100 € · Reservierter VIP-Tisch (max. 10 Gäste · 21+) 2.000 € (Bei der letzten Prüfung ausverkauft) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8554,7 +8554,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Réveillon 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 €, Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 € (Esgotado na última verificação). Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Traje Elegante de Club Alpino",
+      "dressCode": "21+ · Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Entrada Standing com 1 Drink Incluso (a partir das 01:30 · 21+) 100 € · Mesa VIP Reservada (máx. 10 pessoas · 21+) 2.000 € (Esgotado na última verificação) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8622,7 +8622,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Oud en Nieuw 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 €, VIP-tafel (max. 10 pers. · 21+) 2.000 € (Uitverkocht bij de laatste controle). Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "21+ · Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Standing Ticket incl. 1 drankje (vanaf 01:30 · 21+) 100 € · VIP-tafel (max. 10 pers. · 21+) 2.000 € (Uitverkocht bij de laatste controle) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8690,7 +8690,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Новый год 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вход Standing + 1 напиток (с 01:30 · 21+) 100 €, VIP-стол с бутылками (до 10 гостей · 21+) 2.000 € (Распродано при последней проверке). Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "21+ · Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Вход Standing + 1 напиток (с 01:30 · 21+) 100 € · VIP-стол с бутылками (до 10 гостей · 21+) 2.000 € (Распродано при последней проверке) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8758,7 +8758,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Yılbaşı 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 €, Özel VIP Masa (maks. 10 kişi · 21+) 2.000 € (Son kontrolde tükenmişti). nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "21+ · Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "1 İçecek Dahil Ayakta Giriş (01:30'dan itibaren · 21+) 100 € · Özel VIP Masa (maks. 10 kişi · 21+) 2.000 € (Son kontrolde tükenmişti) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8826,7 +8826,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "2027 跨年盛典 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. 含1杯饮品站票入场（01:30起 · 21+） 100 €, VIP 专属卡座（最多10人 · 21+） 2.000 € (上次核实时已售罄). 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · 阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "21+ · 无固定着装要求：舒适保暖即可",
       "priceSummary": "含1杯饮品站票入场（01:30起 · 21+） 100 € · VIP 专属卡座（最多10人 · 21+） 2.000 € (上次核实时已售罄) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8894,7 +8894,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "رأس السنة 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 €, طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 € (نفد عند آخر تحقق). حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "21+ · لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "تذكرة دخول مع مشروب واحد (من 01:30 · +21) 100 € · طاولة VIP محجوزة (حتى 10 ضيوف · +21) 2.000 € (نفد عند آخر تحقق) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -8962,7 +8962,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing вход с 1 напитка (от 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Изчерпано при последната проверка). Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Елегантен алпийски празничен стил",
+      "dressCode": "21+ · Без задължителен дрескод: удобно и топло",
       "priceSummary": "Standing вход с 1 напитка (от 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Изчерпано при последната проверка) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9030,7 +9030,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz + 1 piće (od 01:30 · 21+) 100 €, Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri). Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpska svečana elegancija za doček",
+      "dressCode": "21+ · Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Standing ulaz + 1 piće (od 01:30 · 21+) 100 € · Rezervirani VIP stol (maks. 10 osoba · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9098,7 +9098,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Silvestr 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkem (od 01:30 · 21+) 100 €, Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 € (Při poslední kontrole vyprodáno). Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpská silvestrovská elegance",
+      "dressCode": "21+ · Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Standing vstup s 1 drinkem (od 01:30 · 21+) 100 € · Rezervovaný VIP stůl (max. 10 osob · 21+) 2.000 € (Při poslední kontrole vyprodáno) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9166,7 +9166,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Nytårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 €, Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 € (Udsolgt ved seneste kontrol). Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "21+ · Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Standing-entré inkl. 1 drink (fra 01:30 · 21+) 100 € · Reserveret VIP-bord (maks. 10 gæster · 21+) 2.000 € (Udsolgt ved seneste kontrol) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9234,7 +9234,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Aastavahetus 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 €, Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 € (Viimase kontrolli ajal välja müüdud). Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpi pidulik aastavahetuse stiil",
+      "dressCode": "21+ · Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Standing sissepääs koos 1 joogiga (alates 01:30 · 21+) 100 € · Reserveeritud VIP-laud (kuni 10 külalist · 21+) 2.000 € (Viimase kontrolli ajal välja müüdud) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9302,7 +9302,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Uusivuosi 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 €, Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 € (Loppuunmyyty viime tarkistuksessa). Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "21+ · Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Standing-sisäänpääsy sis. 1 juoman (klo 01:30 alkaen · 21+) 100 € · Varattu VIP-pöytä (enint. 10 hlöä · 21+) 2.000 € (Loppuunmyyty viime tarkistuksessa) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9370,7 +9370,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Πρωτοχρονιά 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 €, Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 € (Εξαντλήθηκε κατά τον τελευταίο έλεγχο). Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "21+ · Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Είσοδος Standing με 1 ποτό (από 01:30 · 21+) 100 € · Κρατημένο Τραπέζι VIP (έως 10 άτομα · 21+) 2.000 € (Εξαντλήθηκε κατά τον τελευταίο έλεγχο) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9438,7 +9438,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Szilveszter 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing belépő 1 itallal (01:30-tól · 21+) 100 €, Foglalt VIP asztal (max. 10 fő · 21+) 2.000 € (A legutóbbi ellenőrzéskor elfogyott). Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpesi szilveszteri elegancia",
+      "dressCode": "21+ · Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Standing belépő 1 itallal (01:30-tól · 21+) 100 € · Foglalt VIP asztal (max. 10 fő · 21+) 2.000 € (A legutóbbi ellenőrzéskor elfogyott) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9506,7 +9506,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Oíche Chinn Bhliana 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 €, Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 € (Díolta amach ag an tseiceáil dheireanach). Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "21+ · Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Ticéad Standing le 1 Deoch (ó 01:30 · 21+) 100 € · Bord VIP in Áirithe (suas le 10 n-aoi · 21+) 2.000 € (Díolta amach ag an tseiceáil dheireanach) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9574,7 +9574,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Jaunais gads 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 €, Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 € (Pēdējās pārbaudes laikā izpārdots). Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "21+ · Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Standing ieeja ar 1 dzērienu (no 01:30 · 21+) 100 € · Rezervēts VIP galdiņš (līdz 10 viesiem · 21+) 2.000 € (Pēdējās pārbaudes laikā izpārdots) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9642,7 +9642,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Naujieji metai 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 €, Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 € (Per paskutinę patikrą išparduota). Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "21+ · Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Standing įėjimas su 1 gėrimu (nuo 01:30 · 21+) 100 € · Rezervuotas VIP staliukas (iki 10 svečių · 21+) 2.000 € (Per paskutinę patikrą išparduota) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9710,7 +9710,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 €, Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 € (Mibjugħ kollu fl-aħħar verifika). Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "21+ · Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Dħul Standing b'Drink Wieħed (mis-01:30 · 21+) 100 € · Mejda VIP Riżervata (sa 10 mistednin · 21+) 2.000 € (Mibjugħ kollu fl-aħħar verifika) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9778,7 +9778,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Sylwester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 €, Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 € (Wyprzedane podczas ostatniej kontroli). Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpejska elegancja sylwestrowa",
+      "dressCode": "21+ · Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Wejście Standing z 1 drinkiem (od 01:30 · 21+) 100 € · Rezerwowany stolik VIP (maks. 10 osób · 21+) 2.000 € (Wyprzedane podczas ostatniej kontroli) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9846,7 +9846,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Revelion 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 €, Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 € (Epuizat la ultima verificare). Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Ținută Elegantă Alpină de Revelion",
+      "dressCode": "21+ · Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Intrare Standing cu 1 Băutură Inclusă (de la 01:30 · 21+) 100 € · Masă VIP Rezervată (max. 10 persoane · 21+) 2.000 € (Epuizat la ultima verificare) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9914,7 +9914,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Silvester 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstup s 1 drinkom (od 01:30 · 21+) 100 €, Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 € (Pri poslednej kontrole vypredané). Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpská silvestrovská elegancia",
+      "dressCode": "21+ · Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Standing vstup s 1 drinkom (od 01:30 · 21+) 100 € · Rezervovaný VIP stôl (max. 10 hostí · 21+) 2.000 € (Pri poslednej kontrole vypredané) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -9982,7 +9982,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Silvestrovanje 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing vstop z 1 pijačo (od 01:30 · 21+) 100 €, Rezervirana VIP miza (do 10 oseb · 21+) 2.000 € (Ob zadnjem preverjanju razprodano). Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpska silvestrska eleganca",
+      "dressCode": "21+ · Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Standing vstop z 1 pijačo (od 01:30 · 21+) 100 € · Rezervirana VIP miza (do 10 oseb · 21+) 2.000 € (Ob zadnjem preverjanju razprodano) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10050,7 +10050,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Nyårsafton 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 €, Reserverat VIP-bord (max 10 gäster · 21+) 2.000 € (Slutsålt vid senaste kontrollen). Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "21+ · Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Standing-entré inkl. 1 drink (från 01:30 · 21+) 100 € · Reserverat VIP-bord (max 10 gäster · 21+) 2.000 € (Slutsålt vid senaste kontrollen) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10118,7 +10118,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Nyttårsaften 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 €, Reservert VIP-bord (maks 10 gjester · 21+) 2.000 € (Utsolgt ved siste kontroll). Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "21+ · Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Standing-inngang inkl. 1 drink (fra 01:30 · 21+) 100 € · Reservert VIP-bord (maks 10 gjester · 21+) 2.000 € (Utsolgt ved siste kontroll) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10186,7 +10186,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Gamlárskvöld 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing-miði með 1 drykk (frá 01:30 · 21+) 100 €, Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 € (Uppselt við síðustu athugun). Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "21+ · Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Standing-miði með 1 drykk (frá 01:30 · 21+) 100 € · Frátekið VIP-borð (allt að 10 gestir · 21+) 2.000 € (Uppselt við síðustu athugun) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10254,7 +10254,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Новий рік 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Вхід Standing + 1 напій (з 01:30 · 21+) 100 €, Резервований VIP-стіл (до 10 гостей · 21+) 2.000 € (Розпродано під час останньої перевірки). Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Альпійський святковий вечірній стиль",
+      "dressCode": "21+ · Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Вхід Standing + 1 напій (з 01:30 · 21+) 100 € · Резервований VIP-стіл (до 10 гостей · 21+) 2.000 € (Розпродано під час останньої перевірки) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10322,7 +10322,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Viti i Ri 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 €, Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 € (I shitur plotësisht në kontrollin e fundit). Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "21+ · Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Hyrje Standing me 1 Pije të Përfshirë (nga 01:30 · 21+) 100 € · Tavolinë VIP e Rezervuar (maks. 10 persona · 21+) 2.000 € (I shitur plotësisht në kontrollin e fundit) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10390,7 +10390,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 € (Распродато при последњој провери). Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpska novogodišnja elegancija",
+      "dressCode": "21+ · Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisan VIP sto (maks. 10 gostiju · 21+) 2.000 € (Распродато при последњој провери) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10458,7 +10458,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Doček Nove godine 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 €, Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri). Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Alpska svečana novogodišnja elegancija",
+      "dressCode": "21+ · Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Standing ulaz sa 1 pićem (od 01:30 · 21+) 100 € · Rezervisani VIP sto (maks. 10 gostiju · 21+) 2.000 € (Rasprodano pri posljednjoj provjeri) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10526,7 +10526,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Zangola Club Madonna di Campiglio · Via Nambino 17, 38086 Madonna di Campiglio (TN) · 01:30 – 05:00 · 21+",
       "description": "Нова година 2027 @ Zangola Club Madonna di Campiglio (Via Nambino 17, 38086 Madonna di Campiglio (TN), 01:30 – 05:00, 21+): Special Guest DJ MAZAY. Standing влез со 1 пијалок (од 01:30 · 21+) 100 €, Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Распродадено при последната проверка). Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "After-Midnight Club Party from 01:30 · Special Guest DJ MAZAY · Door Selection 21+",
-      "dressCode": "21+ · Алпска празнична елеганција",
+      "dressCode": "21+ · Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Standing влез со 1 пијалок (од 01:30 · 21+) 100 € · Резервирана VIP маса (до 10 гости · 21+) 2.000 € (Распродадено при последната проверка) · Guest DJ MAZAY",
       "tiers": [
         {
@@ -10596,7 +10596,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Thursday, December 31, 2026 (19:30 – 02:00) · 250 €",
       "description": "New Year's Eve 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): High-Altitude Dinner & Party + Midnight Champagne (250 €). Snowcat Experience ride included departing from Cretaz cableway. Midnight Champagne toast included; dinner beverages excluded. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpine New Year Gala Chic & Tailored Eveningwear",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Dinner & Party 250 € · Snowcat Experience ride included departing from Cretaz cableway + Champagne 00:00",
       "tiers": [
         {
@@ -10737,7 +10737,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Giovedì 31 Dicembre 2026 (19:30 – 02:00) · 250 €",
       "description": "Capodanno 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Dinner & Party in Quota & Brindisi Champagne (250 €). Trasferimento in gatto delle nevi (Snowcat Experience) incluso da Funivia Cretaz. Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Eleganza Alpina di San Silvestro / Mountain Gala Chic",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Dinner & Party 250 € · Trasferimento in gatto delle nevi (Snowcat Experience) incluso da Funivia Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -10878,7 +10878,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Jueves 31 de diciembre de 2026 (19:30 – 02:00) · 250 €",
       "description": "Nochevieja 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Cena y Fiesta de Altura + Brindis con Champán (250 €). Subida en máquina pisanieves (Snowcat Experience) incluida desde el teleférico Cretaz. Copa de Champán de medianoche incluida; bebidas de la cena no incluidas. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Gala Alpina Elegante de Nochevieja",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Dinner & Party 250 € · Subida en máquina pisanieves (Snowcat Experience) incluida desde el teleférico Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -11019,7 +11019,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Jeudi 31 décembre 2026 (19:30 – 02:00) · 250 €",
       "description": "Nouvel An 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Dîner & Soirée d'Altitude + Champagne à Minuit (250 €). Montée en dameuse (Snowcat Experience) incluse au départ du téléphérique Cretaz. Coupe de Champagne de minuit incluse ; boissons du dîner en supplément. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Tenue de Gala Alpine Chic du Réveillon",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Dinner & Party 250 € · Montée en dameuse (Snowcat Experience) incluse au départ du téléphérique Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -11160,7 +11160,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Donnerstag, 31. Dezember 2026 (19:30 – 02:00) · 250 €",
       "description": "Silvester 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Berg-Galadinner & Party + Mitternachts-Champagner (250 €). Auffahrt mit der Pistenraupe (Snowcat Experience) ab Seilbahn Cretaz inklusive. Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpen-Gala-Chic & Elegante Silvestergarderobe",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Dinner & Party 250 € · Auffahrt mit der Pistenraupe (Snowcat Experience) ab Seilbahn Cretaz inklusive + Champagne 00:00",
       "tiers": [
         {
@@ -11301,7 +11301,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Quinta-feira, 31 de dezembro de 2026 (19:30 – 02:00) · 250 €",
       "description": "Réveillon 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Ceia & Festa na Montanha + Champanhe na Virada (250 €). Subida em gato das neves (Snowcat Experience) incluída a partir do teleférico Cretaz. Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Gala Alpina Elegante de Réveillon",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Dinner & Party 250 € · Subida em gato das neves (Snowcat Experience) incluída a partir do teleférico Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -11442,7 +11442,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Donderdag 31 december 2026 (19:30 – 02:00) · 250 €",
       "description": "Oud en Nieuw 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Diner & Feest op Hoogte + Champagne om Middernacht (250 €). Sneeuwkat-transfer (Snowcat Experience) vanaf Cretaz-kabelbaan inbegrepen. Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Dinner & Party 250 € · Sneeuwkat-transfer (Snowcat Experience) vanaf Cretaz-kabelbaan inbegrepen + Champagne 00:00",
       "tiers": [
         {
@@ -11583,7 +11583,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Четверг, 31 декабря 2026 (19:30 – 02:00) · 250 €",
       "description": "Новый год 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Ужин и вечеринка в горах + шампанское в полночь (250 €). Подъем на ратраке (Snowcat Experience) от канатной дороги Cretaz включен. Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Dinner & Party 250 € · Подъем на ратраке (Snowcat Experience) от канатной дороги Cretaz включен + Champagne 00:00",
       "tiers": [
         {
@@ -11724,7 +11724,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · 31 Aralık 2026 Perşembe (19:30 – 02:00) · 250 €",
       "description": "Yılbaşı 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Zirvede Akşam Yemeği & Parti + Gece Yarısı Şampanyası (250 €). Cretaz teleferiğinden kar aracı (Snowcat Experience) transferi dahildir. Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "Dinner & Party 250 € · Cretaz teleferiğinden kar aracı (Snowcat Experience) transferi dahildir + Champagne 00:00",
       "tiers": [
         {
@@ -11865,7 +11865,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · 2026年12月31日 星期四 (19:30 – 02:00) · 250 €",
       "description": "2027 跨年盛典 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): 高山跨年晚宴与派对 + 午夜香槟祝酒 (250 €). 含从 Cretaz 缆车站出发的雪地履带车（Snowcat Experience）接送. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "Dinner & Party 250 € · 含从 Cretaz 缆车站出发的雪地履带车（Snowcat Experience）接送 + Champagne 00:00",
       "tiers": [
         {
@@ -12006,7 +12006,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · الخميس 31 ديسمبر 2026 (19:30 – 02:00) · 250 €",
       "description": "رأس السنة 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): عشاء وسهرة جبلية + نخب الشامبانيا عند منتصف الليل (250 €). تشمل تجربة الصعود بعربة الثلج (Snowcat Experience) من محطة تلفريك Cretaz. تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "Dinner & Party 250 € · تشمل تجربة الصعود بعربة الثلج (Snowcat Experience) من محطة تلفريك Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -12147,7 +12147,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Четвъртък, 31 декември 2026 г. (19:30 – 02:00) · 250 €",
       "description": "Нова година 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Планинска вечеря и парти + шампанско в полунощ (250 €). Включено изкачване с ратрак (Snowcat Experience) от кабинковия лифт Cretaz. Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Dinner & Party 250 € · Включено изкачване с ратрак (Snowcat Experience) от кабинковия лифт Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -12288,7 +12288,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Četvrtak, 31. prosinca 2026. (19:30 – 02:00) · 250 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Večera i zabava na planini + ponoćni šampanjac (250 €). Uključena vožnja ratrakom (Snowcat Experience) od žičare Cretaz. Ponoćni šampanjac uključen; pića uz večeru nisu uključena. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Dinner & Party 250 € · Uključena vožnja ratrakom (Snowcat Experience) od žičare Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -12429,7 +12429,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Čtvrtek 31. prosince 2026 (19:30 – 02:00) · 250 €",
       "description": "Silvestr 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Horská večeře a party + půlnoční šampaňské (250 €). Jízda rolbou (Snowcat Experience) od lanovky Cretaz v ceně. Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Dinner & Party 250 € · Jízda rolbou (Snowcat Experience) od lanovky Cretaz v ceně + Champagne 00:00",
       "tiers": [
         {
@@ -12570,7 +12570,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Torsdag den 31. december 2026 (19:30 – 02:00) · 250 €",
       "description": "Nytårsaften 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Middag & fest på bjerget + midnatschampagne (250 €). Kørsel med pistemaskine (Snowcat Experience) fra Cretaz-liften inkluderet. Midnatschampagne inkluderet; drikkevarer under middagen eksklusive. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Dinner & Party 250 € · Kørsel med pistemaskine (Snowcat Experience) fra Cretaz-liften inkluderet + Champagne 00:00",
       "tiers": [
         {
@@ -12711,7 +12711,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Neljapäev, 31. detsember 2026 (19:30 – 02:00) · 250 €",
       "description": "Aastavahetus 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Mägiõhtusöök ja pidu + südaöine šampanja (250 €). Lumetraktori sõit (Snowcat Experience) Cretazi tõstukist hinna sees. Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Dinner & Party 250 € · Lumetraktori sõit (Snowcat Experience) Cretazi tõstukist hinna sees + Champagne 00:00",
       "tiers": [
         {
@@ -12852,7 +12852,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Torstai 31. joulukuuta 2026 (19:30 – 02:00) · 250 €",
       "description": "Uusivuosi 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Illallinen ja juhlat tuntureilla + keskiyön samppanja (250 €). Lumikissakyyti (Snowcat Experience) Cretazin hissiltä sisältyy hintaan. Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Dinner & Party 250 € · Lumikissakyyti (Snowcat Experience) Cretazin hissiltä sisältyy hintaan + Champagne 00:00",
       "tiers": [
         {
@@ -12993,7 +12993,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Πέμπτη 31 Δεκεμβρίου 2026 (19:30 – 02:00) · 250 €",
       "description": "Πρωτοχρονιά 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Δείπνο & Πάρτι στο Βουνό + Σαμπάνια τα Μεσάνυχτα (250 €). Περιλαμβάνεται ανάβαση με ερπυστριοφόρο χιονιού (Snowcat Experience) από το τελεφερίκ Cretaz. Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Dinner & Party 250 € · Περιλαμβάνεται ανάβαση με ερπυστριοφόρο χιονιού (Snowcat Experience) από το τελεφερίκ Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -13134,7 +13134,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · 2026. december 31., csütörtök (19:30 – 02:00) · 250 €",
       "description": "Szilveszter 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Hegyi vacsora és party + éjféli pezsgő (250 €). Hómacska-transzfer (Snowcat Experience) a Cretaz felvonótól az árban. Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Dinner & Party 250 € · Hómacska-transzfer (Snowcat Experience) a Cretaz felvonótól az árban + Champagne 00:00",
       "tiers": [
         {
@@ -13275,7 +13275,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Déardaoin, 31 Nollaig 2026 (19:30 – 02:00) · 250 €",
       "description": "Oíche Chinn Bhliana 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Dinnéar & Cóisir Sléibhe + Seaimpéin Meán Oíche (250 €). Turas feithicle sneachta (Snowcat Experience) ó chábla-bhealach Cretaz san áireamh. Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Dinner & Party 250 € · Turas feithicle sneachta (Snowcat Experience) ó chábla-bhealach Cretaz san áireamh + Champagne 00:00",
       "tiers": [
         {
@@ -13416,7 +13416,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Ceturtdiena, 2026. gada 31. decembris (19:30 – 02:00) · 250 €",
       "description": "Jaunais gads 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Vakariņas un ballīte kalnos + pusnakts šampanietis (250 €). Brauciens ar sniega traktoru (Snowcat Experience) no Cretaz pacēlāja iekļauts cenā. Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Dinner & Party 250 € · Brauciens ar sniega traktoru (Snowcat Experience) no Cretaz pacēlāja iekļauts cenā + Champagne 00:00",
       "tiers": [
         {
@@ -13557,7 +13557,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Ketvirtadienis, 2026 m. gruodžio 31 d. (19:30 – 02:00) · 250 €",
       "description": "Naujieji metai 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Vakarienė ir vakarėlis kalnuose + vidurnakčio šampanas (250 €). Kilimas sniego retraku (Snowcat Experience) nuo Cretaz keltuvo įskaičiuotas. Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Dinner & Party 250 € · Kilimas sniego retraku (Snowcat Experience) nuo Cretaz keltuvo įskaičiuotas + Champagne 00:00",
       "tiers": [
         {
@@ -13698,7 +13698,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Il-Ħamis, 31 ta' Diċembru 2026 (19:30 – 02:00) · 250 €",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Ikla u Party fil-Muntanji + Xampanja f'Nofsillejl (250 €). Vjaġġ bis-Snowcat mill-cableway ta' Cretaz inkluż. Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Dinner & Party 250 € · Vjaġġ bis-Snowcat mill-cableway ta' Cretaz inkluż + Champagne 00:00",
       "tiers": [
         {
@@ -13839,7 +13839,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Czwartek, 31 grudnia 2026 (19:30 – 02:00) · 250 €",
       "description": "Sylwester 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Kolacja i impreza w górach + szampan o północy (250 €). Wjazd ratrakiem (Snowcat Experience) od kolejki Cretaz w cenie. Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Dinner & Party 250 € · Wjazd ratrakiem (Snowcat Experience) od kolejki Cretaz w cenie + Champagne 00:00",
       "tiers": [
         {
@@ -13980,7 +13980,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Joi, 31 decembrie 2026 (19:30 – 02:00) · 250 €",
       "description": "Revelion 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Cină & Petrecere la Altitudine + Șampanie la Miezul Nopții (250 €). Urcare cu snowcat-ul (Snowcat Experience) de la telecabina Cretaz inclusă. Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Dinner & Party 250 € · Urcare cu snowcat-ul (Snowcat Experience) de la telecabina Cretaz inclusă + Champagne 00:00",
       "tiers": [
         {
@@ -14121,7 +14121,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Štvrtok 31. decembra 2026 (19:30 – 02:00) · 250 €",
       "description": "Silvester 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Horská večera a párty + polnočné šampanské (250 €). Jazda ratrakom (Snowcat Experience) od lanovky Cretaz v cene. Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Dinner & Party 250 € · Jazda ratrakom (Snowcat Experience) od lanovky Cretaz v cene + Champagne 00:00",
       "tiers": [
         {
@@ -14262,7 +14262,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Četrtek, 31. december 2026 (19:30 – 02:00) · 250 €",
       "description": "Silvestrovanje 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Gorska večerja in zabava + polnočni šampanjec (250 €). Vožnja s teptalcem snega (Snowcat Experience) od žičnice Cretaz vključena. Polnočni šampanjec vključen; pijača ob večerji ni vključena. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Dinner & Party 250 € · Vožnja s teptalcem snega (Snowcat Experience) od žičnice Cretaz vključena + Champagne 00:00",
       "tiers": [
         {
@@ -14403,7 +14403,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Torsdag 31 december 2026 (19:30 – 02:00) · 250 €",
       "description": "Nyårsafton 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Middag & fest på fjället + midnattschampagne (250 €). Pistmaskinstransfer (Snowcat Experience) från Cretaz-liften ingår. Champagne vid tolvslaget ingår; måltidsdrycker ingår ej. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Dinner & Party 250 € · Pistmaskinstransfer (Snowcat Experience) från Cretaz-liften ingår + Champagne 00:00",
       "tiers": [
         {
@@ -14544,7 +14544,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Torsdag 31. desember 2026 (19:30 – 02:00) · 250 €",
       "description": "Nyttårsaften 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Middag & fest i høyden + midnattschampagne (250 €). Transport med tråkkemaskin (Snowcat Experience) fra Cretaz-heisen inkludert. Midnattschampagne inkludert; drikke til middagen er ikke inkludert. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Dinner & Party 250 € · Transport med tråkkemaskin (Snowcat Experience) fra Cretaz-heisen inkludert + Champagne 00:00",
       "tiers": [
         {
@@ -14685,7 +14685,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Fimmtudagur 31. desember 2026 (19:30 – 02:00) · 250 €",
       "description": "Gamlárskvöld 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Kvöldverður & fjallaveisla + miðnæturkampavín (250 €). Ferð með snjótroðara (Snowcat Experience) frá Cretaz-kláfferju innifalin. Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Dinner & Party 250 € · Ferð með snjótroðara (Snowcat Experience) frá Cretaz-kláfferju innifalin + Champagne 00:00",
       "tiers": [
         {
@@ -14826,7 +14826,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Четвер, 31 грудня 2026 (19:30 – 02:00) · 250 €",
       "description": "Новий рік 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Вечеря та вечірка в горах + шампанське опівночі (250 €). Підйом на ратраку (Snowcat Experience) від канатної дороги Cretaz включено. Келих шампанського опівночі включено; напої під час вечері оплачуються окремо. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Dinner & Party 250 € · Підйом на ратраку (Snowcat Experience) від канатної дороги Cretaz включено + Champagne 00:00",
       "tiers": [
         {
@@ -14967,7 +14967,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · E enjte, 31 Dhjetor 2026 (19:30 – 02:00) · 250 €",
       "description": "Viti i Ri 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Darkë & Festë në Mal + Shampanjë në Mesnatë (250 €). Ngjitja me mjet bore (Snowcat Experience) nga teleferiku Cretaz e përfshirë. Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Dinner & Party 250 € · Ngjitja me mjet bore (Snowcat Experience) nga teleferiku Cretaz e përfshirë + Champagne 00:00",
       "tiers": [
         {
@@ -15108,7 +15108,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Četvrtak, 31. decembar 2026. (19:30 – 02:00) · 250 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Planinska večera i žurka + ponoćni šampanjac (250 €). Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cenu. Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Dinner & Party 250 € · Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cenu + Champagne 00:00",
       "tiers": [
         {
@@ -15249,7 +15249,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Četvrtak, 31. decembar 2026. (19:30 – 02:00) · 250 €",
       "description": "Doček Nove godine 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Večera i zabava na planini + ponoćni šampanjac (250 €). Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cijenu. Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Dinner & Party 250 € · Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cijenu + Champagne 00:00",
       "tiers": [
         {
@@ -15390,7 +15390,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Meraviglioso Cervinia · Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO) · Четврток, 31 декември 2026 (19:30 – 02:00) · 250 €",
       "description": "Нова година 2027 @ Super G · Meraviglioso Cervinia (Partenza Funivia Cretaz, 11021 Breuil-Cervinia (AO), 19:30 – 02:00): Планинска вечера и забава + полноќен шампањ (250 €). Вклучено искачување со ратрак (Snowcat Experience) од жичарницата Cretaz. Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party + Snowcat Experience (Cretaz) + DJ Set & Champagne 00:00 (19:30 – 02:00)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Dinner & Party 250 € · Вклучено искачување со ратрак (Snowcat Experience) од жичарницата Cretaz + Champagne 00:00",
       "tiers": [
         {
@@ -15533,7 +15533,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Thursday, December 31, 2026 (20:30 – 02:00) · 300 €",
       "description": "New Year's Eve 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): High-Altitude Dinner & Party + Midnight Champagne (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Round-trip cableway ticket included in the package. Midnight Champagne toast included; dinner beverages excluded. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpine New Year Gala Chic & Tailored Eveningwear",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Dinner & Party 300 € · Round-trip cableway ticket included in the package + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -15674,7 +15674,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Giovedì 31 Dicembre 2026 (20:30 – 02:00) · 300 €",
       "description": "Capodanno 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Dinner & Party in Quota & Brindisi Champagne (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Biglietto funivia A/R incluso nel prezzo. Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Eleganza Alpina di San Silvestro / Mountain Gala Chic",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Dinner & Party 300 € · Biglietto funivia A/R incluso nel prezzo + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -15815,7 +15815,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Jueves 31 de diciembre de 2026 (20:30 – 02:00) · 300 €",
       "description": "Nochevieja 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Cena y Fiesta de Altura + Brindis con Champán (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Billete de teleférico ida y vuelta incluido en la tarifa. Copa de Champán de medianoche incluida; bebidas de la cena no incluidas. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Gala Alpina Elegante de Nochevieja",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Dinner & Party 300 € · Billete de teleférico ida y vuelta incluido en la tarifa + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -15956,7 +15956,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Jeudi 31 décembre 2026 (20:30 – 02:00) · 300 €",
       "description": "Nouvel An 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Dîner & Soirée d'Altitude + Champagne à Minuit (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Billet aller-retour en téléphérique inclus dans le tarif. Coupe de Champagne de minuit incluse ; boissons du dîner en supplément. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Tenue de Gala Alpine Chic du Réveillon",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Dinner & Party 300 € · Billet aller-retour en téléphérique inclus dans le tarif + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16097,7 +16097,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Donnerstag, 31. Dezember 2026 (20:30 – 02:00) · 300 €",
       "description": "Silvester 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Berg-Galadinner & Party + Mitternachts-Champagner (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Hin- und Rückfahrkarte der Bergbahn im Preis inbegriffen. Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpen-Gala-Chic & Elegante Silvestergarderobe",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Dinner & Party 300 € · Hin- und Rückfahrkarte der Bergbahn im Preis inbegriffen + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16238,7 +16238,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Quinta-feira, 31 de dezembro de 2026 (20:30 – 02:00) · 300 €",
       "description": "Réveillon 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Ceia & Festa na Montanha + Champanhe na Virada (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Bilhete de teleférico ida e volta incluído no valor. Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Gala Alpina Elegante de Réveillon",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Dinner & Party 300 € · Bilhete de teleférico ida e volta incluído no valor + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16379,7 +16379,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Donderdag 31 december 2026 (20:30 – 02:00) · 300 €",
       "description": "Oud en Nieuw 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Diner & Feest op Hoogte + Champagne om Middernacht (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Retourtickets kabelbaan inbegrepen. Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Dinner & Party 300 € · Retourtickets kabelbaan inbegrepen + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16520,7 +16520,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Четверг, 31 декабря 2026 (20:30 – 02:00) · 300 €",
       "description": "Новый год 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Ужин и вечеринка в горах + шампанское в полночь (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Билет на канатную дорогу туда-обратно включен. Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Dinner & Party 300 € · Билет на канатную дорогу туда-обратно включен + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16661,7 +16661,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · 31 Aralık 2026 Perşembe (20:30 – 02:00) · 300 €",
       "description": "Yılbaşı 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Zirvede Akşam Yemeği & Parti + Gece Yarısı Şampanyası (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Gidiş-dönüş teleferik bileti fiyata dahildir. Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "Dinner & Party 300 € · Gidiş-dönüş teleferik bileti fiyata dahildir + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16802,7 +16802,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · 2026年12月31日 星期四 (20:30 – 02:00) · 300 €",
       "description": "2027 跨年盛典 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): 高山跨年晚宴与派对 + 午夜香槟祝酒 (300 €) · Live Music Lorenzo Zambianchi & DJ Set. 票价已含往返缆车票. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "Dinner & Party 300 € · 票价已含往返缆车票 + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -16943,7 +16943,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · الخميس 31 ديسمبر 2026 (20:30 – 02:00) · 300 €",
       "description": "رأس السنة 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): عشاء وسهرة جبلية + نخب الشامبانيا عند منتصف الليل (300 €) · Live Music Lorenzo Zambianchi & DJ Set. تشمل تذكرة التلفريك ذهاباً وإياباً. تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "Dinner & Party 300 € · تشمل تذكرة التلفريك ذهاباً وإياباً + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17084,7 +17084,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Четвъртък, 31 декември 2026 г. (20:30 – 02:00) · 300 €",
       "description": "Нова година 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Планинска вечеря и парти + шампанско в полунощ (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Двупосочен билет за лифт, включен в цената. Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Dinner & Party 300 € · Двупосочен билет за лифт, включен в цената + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17225,7 +17225,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Četvrtak, 31. prosinca 2026. (20:30 – 02:00) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Večera i zabava na planini + ponoćni šampanjac (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Povratna karta za žičaru uključena u cijenu. Ponoćni šampanjac uključen; pića uz večeru nisu uključena. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Dinner & Party 300 € · Povratna karta za žičaru uključena u cijenu + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17366,7 +17366,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Čtvrtek 31. prosince 2026 (20:30 – 02:00) · 300 €",
       "description": "Silvestr 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Horská večeře a party + půlnoční šampaňské (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Zpáteční jízdenka lanovkou v ceně. Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Dinner & Party 300 € · Zpáteční jízdenka lanovkou v ceně + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17507,7 +17507,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Torsdag den 31. december 2026 (20:30 – 02:00) · 300 €",
       "description": "Nytårsaften 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Middag & fest på bjerget + midnatschampagne (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Returbillet til svævebane inkluderet i prisen. Midnatschampagne inkluderet; drikkevarer under middagen eksklusive. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Dinner & Party 300 € · Returbillet til svævebane inkluderet i prisen + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17648,7 +17648,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Neljapäev, 31. detsember 2026 (20:30 – 02:00) · 300 €",
       "description": "Aastavahetus 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Mägiõhtusöök ja pidu + südaöine šampanja (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Edasi-tagasi köisraudtee pilet hinna sees. Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Dinner & Party 300 € · Edasi-tagasi köisraudtee pilet hinna sees + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17789,7 +17789,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Torstai 31. joulukuuta 2026 (20:30 – 02:00) · 300 €",
       "description": "Uusivuosi 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Illallinen ja juhlat tuntureilla + keskiyön samppanja (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Edestakainen köysiratalippu sisältyy hintaan. Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Dinner & Party 300 € · Edestakainen köysiratalippu sisältyy hintaan + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -17930,7 +17930,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Πέμπτη 31 Δεκεμβρίου 2026 (20:30 – 02:00) · 300 €",
       "description": "Πρωτοχρονιά 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Δείπνο & Πάρτι στο Βουνό + Σαμπάνια τα Μεσάνυχτα (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Περιλαμβάνεται εισιτήριο τελεφερίκ μετ' επιστροφής. Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Dinner & Party 300 € · Περιλαμβάνεται εισιτήριο τελεφερίκ μετ' επιστροφής + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18071,7 +18071,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · 2026. december 31., csütörtök (20:30 – 02:00) · 300 €",
       "description": "Szilveszter 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Hegyi vacsora és party + éjféli pezsgő (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Oda-vissza felvonójegy az árban. Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Dinner & Party 300 € · Oda-vissza felvonójegy az árban + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18212,7 +18212,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Déardaoin, 31 Nollaig 2026 (20:30 – 02:00) · 300 €",
       "description": "Oíche Chinn Bhliana 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Dinnéar & Cóisir Sléibhe + Seaimpéin Meán Oíche (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Ticéad fillte cábla-bhealaigh san áireamh. Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Dinner & Party 300 € · Ticéad fillte cábla-bhealaigh san áireamh + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18353,7 +18353,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Ceturtdiena, 2026. gada 31. decembris (20:30 – 02:00) · 300 €",
       "description": "Jaunais gads 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Vakariņas un ballīte kalnos + pusnakts šampanietis (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Turp-atpakaļ trošu vagoniņa biļete iekļauta cenā. Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Dinner & Party 300 € · Turp-atpakaļ trošu vagoniņa biļete iekļauta cenā + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18494,7 +18494,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Ketvirtadienis, 2026 m. gruodžio 31 d. (20:30 – 02:00) · 300 €",
       "description": "Naujieji metai 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Vakarienė ir vakarėlis kalnuose + vidurnakčio šampanas (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Keltuvo bilietas pirmyn ir atgal įskaičiuotas į kainą. Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Dinner & Party 300 € · Keltuvo bilietas pirmyn ir atgal įskaičiuotas į kainą + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18635,7 +18635,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Il-Ħamis, 31 ta' Diċembru 2026 (20:30 – 02:00) · 300 €",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Ikla u Party fil-Muntanji + Xampanja f'Nofsillejl (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Biljett bir-ritorn tal-cableway inkluż fil-prezz. Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Dinner & Party 300 € · Biljett bir-ritorn tal-cableway inkluż fil-prezz + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18776,7 +18776,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Czwartek, 31 grudnia 2026 (20:30 – 02:00) · 300 €",
       "description": "Sylwester 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Kolacja i impreza w górach + szampan o północy (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Bilet na kolejkę linową w obie strony w cenie. Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Dinner & Party 300 € · Bilet na kolejkę linową w obie strony w cenie + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -18917,7 +18917,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Joi, 31 decembrie 2026 (20:30 – 02:00) · 300 €",
       "description": "Revelion 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Cină & Petrecere la Altitudine + Șampanie la Miezul Nopții (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Bilet telecabină dus-întors inclus în tarif. Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Dinner & Party 300 € · Bilet telecabină dus-întors inclus în tarif + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19058,7 +19058,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Štvrtok 31. decembra 2026 (20:30 – 02:00) · 300 €",
       "description": "Silvester 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Horská večera a párty + polnočné šampanské (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Obojsmerný lístok na lanovku v cene. Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Dinner & Party 300 € · Obojsmerný lístok na lanovku v cene + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19199,7 +19199,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Četrtek, 31. december 2026 (20:30 – 02:00) · 300 €",
       "description": "Silvestrovanje 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Gorska večerja in zabava + polnočni šampanjec (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Povratna vozovnica za nihalko vključena v ceno. Polnočni šampanjec vključen; pijača ob večerji ni vključena. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Dinner & Party 300 € · Povratna vozovnica za nihalko vključena v ceno + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19340,7 +19340,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Torsdag 31 december 2026 (20:30 – 02:00) · 300 €",
       "description": "Nyårsafton 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Middag & fest på fjället + midnattschampagne (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Tur-och-retur-biljett till kabinbanan ingår. Champagne vid tolvslaget ingår; måltidsdrycker ingår ej. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Dinner & Party 300 € · Tur-och-retur-biljett till kabinbanan ingår + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19481,7 +19481,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Torsdag 31. desember 2026 (20:30 – 02:00) · 300 €",
       "description": "Nyttårsaften 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Middag & fest i høyden + midnattschampagne (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Tur-retur-billett til gondolbane inkludert. Midnattschampagne inkludert; drikke til middagen er ikke inkludert. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Dinner & Party 300 € · Tur-retur-billett til gondolbane inkludert + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19622,7 +19622,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Fimmtudagur 31. desember 2026 (20:30 – 02:00) · 300 €",
       "description": "Gamlárskvöld 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Kvöldverður & fjallaveisla + miðnæturkampavín (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Kláfferjumiði fram og til baka innifalinn. Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Dinner & Party 300 € · Kláfferjumiði fram og til baka innifalinn + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19763,7 +19763,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Четвер, 31 грудня 2026 (20:30 – 02:00) · 300 €",
       "description": "Новий рік 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Вечеря та вечірка в горах + шампанське опівночі (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Квиток на канатну дорогу в обидва боки включено. Келих шампанського опівночі включено; напої під час вечері оплачуються окремо. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Dinner & Party 300 € · Квиток на канатну дорогу в обидва боки включено + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -19904,7 +19904,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · E enjte, 31 Dhjetor 2026 (20:30 – 02:00) · 300 €",
       "description": "Viti i Ri 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Darkë & Festë në Mal + Shampanjë në Mesnatë (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Bileta vajtje-ardhje e teleferikut e përfshirë në çmim. Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Dinner & Party 300 € · Bileta vajtje-ardhje e teleferikut e përfshirë në çmim + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -20045,7 +20045,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Četvrtak, 31. decembar 2026. (20:30 – 02:00) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Planinska večera i žurka + ponoćni šampanjac (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Povratna karta za žičaru uključena u cenu. Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Dinner & Party 300 € · Povratna karta za žičaru uključena u cenu + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -20186,7 +20186,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Četvrtak, 31. decembar 2026. (20:30 – 02:00) · 300 €",
       "description": "Doček Nove godine 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Večera i zabava na planini + ponoćni šampanjac (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Povratna karta za žičaru uključena u cijenu. Ponoćni šampanjac uključen; piće tokom večere nije uključeno. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Dinner & Party 300 € · Povratna karta za žičaru uključena u cijenu + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -20327,7 +20327,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Super G · Faloria Cortina d'Ampezzo · Четврток, 31 декември 2026 (20:30 – 02:00) · 300 €",
       "description": "Нова година 2027 @ Super G · Faloria Cortina d'Ampezzo (Rifugio Faloria, 32043 Cortina d'Ampezzo (BL), 20:30 – 02:00): Планинска вечера и забава + полноќен шампањ (300 €) · Live Music Lorenzo Zambianchi & DJ Set. Повратен билет за жичарница вклучен во цената. Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Dinner & Party · Live Music Lorenzo Zambianchi & DJ Set + Funivia Faloria (20:30 – 02:00)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Dinner & Party 300 € · Повратен билет за жичарница вклучен во цената + Live Lorenzo Zambianchi & Champagne",
       "tiers": [
         {
@@ -20470,7 +20470,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · December 28, 2026 - January 2, 2027 (5 Nights) · 450 €",
       "description": "New Year's Eve 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), December 28, 2026 - January 2, 2027 (5 Nights)): 5 nights at Residence Le Orchidee Bormio in comfortable 2-to-8-guest apartments steps from ski lifts and thermal baths. 450 €. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "December 28, 2026 - January 2, 2027 (5 Nights) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Warm Alpine layers and insulated winter snow footwear",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Apartment Bed Spot (2-8 Guests) · 5 Nights (Dec 28 - Jan 2): 450 €",
       "tiers": [
         {
@@ -20536,7 +20536,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 Dicembre 2026 - 2 Gennaio 2027 (5 Notti) · 450 €",
       "description": "Capodanno 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 Dicembre 2026 - 2 Gennaio 2027 (5 Notti)): 5 notti al Residence Le Orchidee di Bormio in appartamenti confortevoli da 2 a 8 persone vicino agli impianti sciistici e ai centri termali. 450 €. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 Dicembre 2026 - 2 Gennaio 2027 (5 Notti) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Abbigliamento caldo da montagna e calzature invernali da neve",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Posto Letto in Appartamento 2-8 Ospiti · 5 Notti (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20602,7 +20602,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 de diciembre de 2026 - 2 de enero de 2027 (5 noches) · 450 €",
       "description": "Nochevieja 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 de diciembre de 2026 - 2 de enero de 2027 (5 noches)): 5 noches en Residence Le Orchidee Bormio en cómodos apartamentos de 2 a 8 plazas junto a las pistas de esquí y las termas. 450 €. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 de diciembre de 2026 - 2 de enero de 2027 (5 noches) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Ropa térmica de montaña y calzado impermeable para nieve",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Plaza en Apartamento de 2 a 8 Personas · 5 Noches (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20668,7 +20668,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 décembre 2026 - 2 janvier 2027 (5 nuits) · 450 €",
       "description": "Nouvel An 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 décembre 2026 - 2 janvier 2027 (5 nuits)): 5 nuits à la Residence Le Orchidee Bormio en appartements tout confort (2 à 8 personnes) près des remontées mécaniques et des thermes. 450 €. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 décembre 2026 - 2 janvier 2027 (5 nuits) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Tenue chaude de montagne et chaussures d'hiver adaptées à la neige",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Place en Appartement 2 à 8 Personnes · 5 Nuits (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20734,7 +20734,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. Dezember 2026 - 2. Januar 2027 (5 Nächte) · 450 €",
       "description": "Silvester 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. Dezember 2026 - 2. Januar 2027 (5 Nächte)): 5 Nächte in der Residence Le Orchidee Bormio in komfortablen Apartments (2-8 Personen) nahe Skiliften und Thermen. 450 €. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. Dezember 2026 - 2. Januar 2027 (5 Nächte) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Warme Winter- und Schneekleidung mit rutschfestem Winterschuhwerk",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Apartmentplatz für 2 bis 8 Gäste · 5 Nächte (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -20800,7 +20800,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 de dezembro de 2026 - 2 de janeiro de 2027 (5 noites) · 450 €",
       "description": "Réveillon 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 de dezembro de 2026 - 2 de janeiro de 2027 (5 noites)): 5 noites no Residence Le Orchidee Bormio em apartamentos confortáveis (2 a 8 hóspedes) perto dos teleféricos e das termas. 450 €. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 de dezembro de 2026 - 2 de janeiro de 2027 (5 noites) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Agasalho térmico de neve e calçado invernal impermeável",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Vaga em Apartamento 2 a 8 Pessoas · 5 Noites (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20866,7 +20866,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 dec 2026 - 2 jan 2027 (5 nachten) · 450 €",
       "description": "Oud en Nieuw 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 dec 2026 - 2 jan 2027 (5 nachten)): 5 nachten in Residence Le Orchidee Bormio vlak bij skiliften en thermen. 450 €. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 dec 2026 - 2 jan 2027 (5 nachten) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Appartementsplaats 2-8 pers. · 5 Nachten (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20932,7 +20932,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 декабря 2026 - 2 января 2027 (5 ночей) · 450 €",
       "description": "Новый год 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 декабря 2026 - 2 января 2027 (5 ночей)): 5 ночей в Residence Le Orchidee Bormio рядом с подъемниками и термами. 450 €. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 декабря 2026 - 2 января 2027 (5 ночей) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Место в апартаментах 2-8 чел. · 5 ночей (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -20998,7 +20998,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 Aralık 2026 - 2 Ocak 2027 (5 Gece) · 450 €",
       "description": "Yılbaşı 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 Aralık 2026 - 2 Ocak 2027 (5 Gece)): Residence Le Orchidee Bormio'da kayak pistleri ve termallere yakın 5 gece konaklama. 450 €. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 Aralık 2026 - 2 Ocak 2027 (5 Gece) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "2-8 Kişilik Dairede Konaklama · 5 Gece (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21064,7 +21064,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 2026年12月28日 - 2027年1月2日（5晚） · 450 €",
       "description": "2027 跨年盛典 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 2026年12月28日 - 2027年1月2日（5晚）): 入住博尔米奥 Residence Le Orchidee 公寓5晚，紧邻滑雪缆车与温泉中心。 450 €. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "2026年12月28日 - 2027年1月2日（5晚） · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "2-8人公寓床位套餐 · 5晚（12月28日 - 1月2日）: 450 €",
       "tiers": [
         {
@@ -21130,7 +21130,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 ديسمبر 2026 - 2 يناير 2027 (5 ليالٍ) · 450 €",
       "description": "رأس السنة 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 ديسمبر 2026 - 2 يناير 2027 (5 ليالٍ)): 5 ليالٍ في Residence Le Orchidee Bormio بالقرب من مصاعد التزلج والينابيع الحارة. 450 €. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "28 ديسمبر 2026 - 2 يناير 2027 (5 ليالٍ) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "إقامة في شقة من 2 إلى 8 أشخاص · 5 ليالٍ (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21196,7 +21196,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 декември 2026 - 2 януари 2027 (5 нощувки) · 450 €",
       "description": "Нова година 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 декември 2026 - 2 януари 2027 (5 нощувки)): 5 нощувки в Residence Le Orchidee Bormio близо до ски лифтовете и минералните бани. 450 €. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 декември 2026 - 2 януари 2027 (5 нощувки) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Място в апартамент 2-8 души · 5 нощувки (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21262,7 +21262,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. prosinca 2026. - 2. siječnja 2027. (5 noćenja) · 450 €",
       "description": "Doček Nove godine 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. prosinca 2026. - 2. siječnja 2027. (5 noćenja)): 5 noćenja u Residence Le Orchidee Bormio blizu skijališta i termi. 450 €. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "28. prosinca 2026. - 2. siječnja 2027. (5 noćenja) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Smještaj u apartmanu za 2-8 osoba · 5 noćenja (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -21328,7 +21328,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. prosince 2026 - 2. ledna 2027 (5 nocí) · 450 €",
       "description": "Silvestr 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. prosince 2026 - 2. ledna 2027 (5 nocí)): 5 nocí v Residence Le Orchidee Bormio poblíž sjezdovek a termálních lázní. 450 €. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. prosince 2026 - 2. ledna 2027 (5 nocí) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Místo v apartmánu pro 2-8 osob · 5 nocí (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -21394,7 +21394,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. december 2026 - 2. januar 2027 (5 nætter) · 450 €",
       "description": "Nytårsaften 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. december 2026 - 2. januar 2027 (5 nætter)): 5 nætter på Residence Le Orchidee Bormio tæt på skilifte og termiske bade. 450 €. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. december 2026 - 2. januar 2027 (5 nætter) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Lejlighedsplads 2-8 personer · 5 nætter (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21460,7 +21460,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. detsember 2026 - 2. jaanuar 2027 (5 ööd) · 450 €",
       "description": "Aastavahetus 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. detsember 2026 - 2. jaanuar 2027 (5 ööd)): 5 ööd Residence Le Orchidee Bormio korterites suusatõstukite ja termide lähedal. 450 €. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "28. detsember 2026 - 2. jaanuar 2027 (5 ööd) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Majutus korteris 2-8 inimesele · 5 ööd (28.12 - 02.01): 450 €",
       "tiers": [
         {
@@ -21526,7 +21526,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28.12.2026 - 2.1.2027 (5 yötä) · 450 €",
       "description": "Uusivuosi 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28.12.2026 - 2.1.2027 (5 yötä)): 5 yötä Residence Le Orchidee Bormiossa lähellä hiihtohissejä ja kylpylöitä. 450 €. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "28.12.2026 - 2.1.2027 (5 yötä) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Huoneistopaikka 2-8 hengelle · 5 yötä (28.12. - 2.1.): 450 €",
       "tiers": [
         {
@@ -21592,7 +21592,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 Δεκεμβρίου 2026 - 2 Ιανουαρίου 2027 (5 διανυκτερεύσεις) · 450 €",
       "description": "Πρωτοχρονιά 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 Δεκεμβρίου 2026 - 2 Ιανουαρίου 2027 (5 διανυκτερεύσεις)): 5 διανυκτερεύσεις στο Residence Le Orchidee Bormio δίπλα στα λιφτ και τα ιαματικά λουτρά. 450 €. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 Δεκεμβρίου 2026 - 2 Ιανουαρίου 2027 (5 διανυκτερεύσεις) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Θέση σε Διαμέρισμα 2-8 ατόμων · 5 Νύχτες (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21658,7 +21658,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 2026. december 28. - 2027. január 2. (5 éjszaka) · 450 €",
       "description": "Szilveszter 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 2026. december 28. - 2027. január 2. (5 éjszaka)): 5 éjszaka a Residence Le Orchidee Bormio apartmanjaiban a síliftek és a termálfürdők közelében. 450 €. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "2026. december 28. - 2027. január 2. (5 éjszaka) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Apartmanhely 2-8 fő részére · 5 éjszaka (12.28. - 01.02.): 450 €",
       "tiers": [
         {
@@ -21724,7 +21724,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 Nollaig 2026 - 2 Eanáir 2027 (5 Oíche) · 450 €",
       "description": "Oíche Chinn Bhliana 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 Nollaig 2026 - 2 Eanáir 2027 (5 Oíche)): 5 oíche ag Residence Le Orchidee Bormio in aice leis na hardaitheoirí sciála agus na folcadáin theirmeacha. 450 €. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 Nollaig 2026 - 2 Eanáir 2027 (5 Oíche) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Áit Árasáin 2-8 Duine · 5 Oíche (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21790,7 +21790,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 2026. gada 28. decembris - 2027. gada 2. janvāris (5 naktis) · 450 €",
       "description": "Jaunais gads 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 2026. gada 28. decembris - 2027. gada 2. janvāris (5 naktis)): 5 naktis Residence Le Orchidee Bormio netālu no slēpošanas pacēlājiem un termām. 450 €. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "2026. gada 28. decembris - 2027. gada 2. janvāris (5 naktis) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Vieta apartamentā 2-8 personām · 5 naktis (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -21856,7 +21856,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 2026 m. gruodžio 28 d. - 2027 m. sausio 2 d. (5 naktys) · 450 €",
       "description": "Naujieji metai 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 2026 m. gruodžio 28 d. - 2027 m. sausio 2 d. (5 naktys)): 5 naktys Residence Le Orchidee Bormio šalia slidinėjimo keltuvų ir terminių pirčių. 450 €. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "2026 m. gruodžio 28 d. - 2027 m. sausio 2 d. (5 naktys) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Vieta apartamentuose 2-8 asm. · 5 naktys (12-28 - 01-02): 450 €",
       "tiers": [
         {
@@ -21922,7 +21922,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 ta' Diċembru 2026 - 2 ta' Jannar 2027 (5 Iljieli) · 450 €",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 ta' Diċembru 2026 - 2 ta' Jannar 2027 (5 Iljieli)): 5 iljieli f'Residence Le Orchidee Bormio qrib is-ski lifts u l-banjijiet termali. 450 €. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 ta' Diċembru 2026 - 2 ta' Jannar 2027 (5 Iljieli) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Post f'Appartament 2-8 Persuni · 5 Iljieli (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -21988,7 +21988,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 grudnia 2026 - 2 stycznia 2027 (5 nocy) · 450 €",
       "description": "Sylwester 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 grudnia 2026 - 2 stycznia 2027 (5 nocy)): 5 nocy w Residence Le Orchidee Bormio blisko wyciągów narciarskich i term. 450 €. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 grudnia 2026 - 2 stycznia 2027 (5 nocy) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Miejsce w apartamencie 2-8 os. · 5 nocy (28.12 - 02.01): 450 €",
       "tiers": [
         {
@@ -22054,7 +22054,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 decembrie 2026 - 2 ianuarie 2027 (5 nopți) · 450 €",
       "description": "Revelion 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 decembrie 2026 - 2 ianuarie 2027 (5 nopți)): 5 nopți la Residence Le Orchidee Bormio lângă instalațiile de schi și băile termale. 450 €. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 decembrie 2026 - 2 ianuarie 2027 (5 nopți) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Loc în Apartament 2-8 Persoane · 5 Nopți (28.12 - 02.01): 450 €",
       "tiers": [
         {
@@ -22120,7 +22120,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. decembra 2026 - 2. januára 2027 (5 nocí) · 450 €",
       "description": "Silvester 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. decembra 2026 - 2. januára 2027 (5 nocí)): 5 nocí v Residence Le Orchidee Bormio blízko vlekov a termálnych kúpeľov. 450 €. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. decembra 2026 - 2. januára 2027 (5 nocí) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Miesto v apartmáne pre 2-8 osôb · 5 nocí (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -22186,7 +22186,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. december 2026 - 2. januar 2027 (5 nočitev) · 450 €",
       "description": "Silvestrovanje 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. december 2026 - 2. januar 2027 (5 nočitev)): 5 nočitev v Residence Le Orchidee Bormio blizu smučišč in term. 450 €. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "28. december 2026 - 2. januar 2027 (5 nočitev) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Mesto v apartmaju za 2-8 oseb · 5 nočitev (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -22252,7 +22252,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 december 2026 - 2 januari 2027 (5 nätter) · 450 €",
       "description": "Nyårsafton 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 december 2026 - 2 januari 2027 (5 nätter)): 5 nätter på Residence Le Orchidee Bormio nära skidliftar och termalbad. 450 €. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 december 2026 - 2 januari 2027 (5 nätter) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Lägenhetsplats 2-8 personer · 5 nätter (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -22318,7 +22318,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. desember 2026 - 2. januar 2027 (5 netter) · 450 €",
       "description": "Nyttårsaften 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. desember 2026 - 2. januar 2027 (5 netter)): 5 netter på Residence Le Orchidee Bormio nær skiheiser og termalbad. 450 €. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. desember 2026 - 2. januar 2027 (5 netter) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Leilighetsplass 2-8 personer · 5 netter (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -22384,7 +22384,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. desember 2026 - 2. janúar 2027 (5 nætur) · 450 €",
       "description": "Gamlárskvöld 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. desember 2026 - 2. janúar 2027 (5 nætur)): 5 nætur á Residence Le Orchidee Bormio nálægt skíðalyftum og heilsulindum. 450 €. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28. desember 2026 - 2. janúar 2027 (5 nætur) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Íbúðarrými fyrir 2-8 manns · 5 nætur (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -22450,7 +22450,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 грудня 2026 - 2 січня 2027 (5 ночей) · 450 €",
       "description": "Новий рік 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 грудня 2026 - 2 січня 2027 (5 ночей)): 5 ночей у Residence Le Orchidee Bormio поруч із витягами та термами. 450 €. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 грудня 2026 - 2 січня 2027 (5 ночей) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Місце в апартаментах 2-8 осіб · 5 ночей (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -22516,7 +22516,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 Dhjetor 2026 - 2 Janar 2027 (5 Netë) · 450 €",
       "description": "Viti i Ri 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 Dhjetor 2026 - 2 Janar 2027 (5 Netë)): 5 netë në Residence Le Orchidee Bormio pranë pistave të skive dhe banjave termale. 450 €. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 Dhjetor 2026 - 2 Janar 2027 (5 Netë) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Vend në Apartament 2-8 Persona · 5 Netë (28/12 - 02/01): 450 €",
       "tiers": [
         {
@@ -22582,7 +22582,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. decembar 2026. - 2. januar 2027. (5 noćenja) · 450 €",
       "description": "Doček Nove godine 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. decembar 2026. - 2. januar 2027. (5 noćenja)): 5 noćenja u Residence Le Orchidee Bormio blizu ski-liftova i termalnih banja. 450 €. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "28. decembar 2026. - 2. januar 2027. (5 noćenja) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Mesto u apartmanu za 2-8 osoba · 5 noćenja (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -22648,7 +22648,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28. decembar 2026. - 2. januar 2027. (5 noćenja) · 450 €",
       "description": "Doček Nove godine 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28. decembar 2026. - 2. januar 2027. (5 noćenja)): 5 noćenja u Residence Le Orchidee Bormio blizu skijališta i termi. 450 €. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "28. decembar 2026. - 2. januar 2027. (5 noćenja) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Smještaj u apartmanu za 2-8 osoba · 5 noćenja (28.12. - 02.01.): 450 €",
       "tiers": [
         {
@@ -22714,7 +22714,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Residence Le Orchidee Bormio · Zona Impianti e Terme, 23032 Bormio (SO) · 28 декември 2026 - 2 јануари 2027 (5 ноќевања) · 450 €",
       "description": "Нова година 2027 @ Residence Le Orchidee Bormio (Zona Impianti e Terme, 23032 Bormio (SO), 28 декември 2026 - 2 јануари 2027 (5 ноќевања)): 5 ноќевања во Residence Le Orchidee Bormio близу ски-лифтовите и термалните бањи. 450 €. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "28 декември 2026 - 2 јануари 2027 (5 ноќевања) · Ski, Après-Ski & Terme Bormio (2-8 pax)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Место во апартман за 2-8 лица · 5 ноќевања (28.12 - 02.01): 450 €",
       "tiers": [
         {
@@ -22782,7 +22782,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Thursday, December 31, 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "New Year's Eve 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Round-trip cableway + Open Spritz welcome aperitif + Singing mountain dinner with Open Wine + Prize Tombolone + Midnight snow toast + DJ set till 03:00 (no overnight stay). Round-Trip Coach Transfer from Milan & Lombardy +44 €, Optional Cancellation Protection +15 €. Instant online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or a payment link sent by our WhatsApp Concierge +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Warm Alpine layers and insulated winter snow footwear",
+      "dressCode": "No fixed dress code: comfortable and warm",
       "priceSummary": "Full Baita Campanacci 2,000m Package (Ages 18-25) 149 € · Round-Trip Coach Transfer from Milan & Lombardy +44 € · Optional Cancellation Protection +15 €",
       "tiers": [
         {
@@ -22864,7 +22864,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Giovedì 31 Dicembre 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Capodanno 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Funivia A/R + Aperitivo di benvenuto Open Spritz + Cenone cantato tipico con Open Wine + Gran Tombolone + Brindisi di mezzanotte sulla neve + Party DJ set fino alle 03:00 (senza pernottamento). Supplemento Navetta Bus A/R dalla Lombardia +44 €, Opzione Garanzia Annullamento +15 €. Acquisto online diretto su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) oppure con link di pagamento inviato su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Abbigliamento caldo da montagna e calzature invernali da neve",
+      "dressCode": "Nessun dress code fisso: comodo e caldo",
       "priceSummary": "Pacchetto Completo Baita Campanacci 2.000m (18-25 anni) 149 € · Supplemento Navetta Bus A/R dalla Lombardia +44 € · Opzione Garanzia Annullamento +15 €",
       "tiers": [
         {
@@ -22946,7 +22946,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Jueves 31 de diciembre de 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Nochevieja 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Teleférico I/V + Aperitivo Open Spritz + Cena cantada con Open Wine + Gran Tombolone + Brindis de medianoche en la nieve + Fiesta DJ hasta las 03:00 (sin alojamiento). Suplemento Autobús I/V desde Milán y Lombardía +44 €, Opción Garantía de Cancelación +15 €. Compra online inmediata en nightlifemilan.com (+20% Servicio de Conciergerie y Transaction Fees) o enlace de pago enviado por WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Ropa térmica de montaña y calzado impermeable para nieve",
+      "dressCode": "Sin dress code fijo: ropa cómoda y de abrigo",
       "priceSummary": "Paquete Completo Baita Campanacci 2.000m (18-25 años) 149 € · Suplemento Autobús I/V desde Milán y Lombardía +44 € · Opción Garantía de Cancelación +15 €",
       "tiers": [
         {
@@ -23028,7 +23028,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Jeudi 31 décembre 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Nouvel An 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Téléphérique A/R + Apéritif Open Spritz + Dîner chantant avec Open Wine + Grand Tombolone + Toast de minuit sur la neige + Soirée DJ jusqu'à 03h00 (sans hébergement). Supplément Navette Bus A/R depuis Milan et la Lombardie +44 €, Option Garantie Annulation +15 €. Réservation directe en ligne sur nightlifemilan.com (+20 % Service de Conciergerie & Transaction Fees) ou lien de paiement via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Tenue chaude de montagne et chaussures d'hiver adaptées à la neige",
+      "dressCode": "Pas de dress code imposé : confortable et chaud",
       "priceSummary": "Forfait Complet Baita Campanacci 2 000 m (18-25 ans) 149 € · Supplément Navette Bus A/R depuis Milan et la Lombardie +44 € · Option Garantie Annulation +15 €",
       "tiers": [
         {
@@ -23110,7 +23110,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Donnerstag, 31. Dezember 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Silvester 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Seilbahn Hin/Rück + Open-Spritz-Empfang + Singendes Hüttendinner mit Open Wine + Preis-Tombola + Mitternachtstoast im Schnee + DJ-Party bis 03:00 Uhr (ohne Übernachtung). Zuschlag Hin- & Rückfahrt im Reisebus ab Mailand & Lombardei +44 €, Optionale Stornoschutz-Garantie +15 €. Direktbuchung online auf nightlifemilan.com (+20 % Concierge-Service & Transaktionsgebühren) oder Zahlungslink über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Warme Winter- und Schneekleidung mit rutschfestem Winterschuhwerk",
+      "dressCode": "Kein fester Dresscode: bequem und warm",
       "priceSummary": "Komplettpaket Baita Campanacci 2.000 m (18-25 Jahre) 149 € · Zuschlag Hin- & Rückfahrt im Reisebus ab Mailand & Lombardei +44 € · Optionale Stornoschutz-Garantie +15 €",
       "tiers": [
         {
@@ -23192,7 +23192,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Quinta-feira, 31 de dezembro de 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Réveillon 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Teleférico I/V + Aperitivo Open Spritz + Ceia cantada com Open Wine + Tombolone com prêmios + Brinde na neve + Festa DJ até às 03:00 (sem pernoite). Suplemento Ônibus I/V saindo de Milão e Lombardia +44 €, Opção Garantia de Cancelamento +15 €. Compra online direta em nightlifemilan.com (+20% Serviço de Conciergerie & Transaction Fees) ou link de pagamento pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Agasalho térmico de neve e calçado invernal impermeável",
+      "dressCode": "Sem dress code fixo: roupa confortável e quente",
       "priceSummary": "Pacote Completo Baita Campanacci 2.000m (18-25 anos) 149 € · Suplemento Ônibus I/V saindo de Milão e Lombardia +44 € · Opção Garantia de Cancelamento +15 €",
       "tiers": [
         {
@@ -23274,7 +23274,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Donderdag 31 december 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Oud en Nieuw 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Kabelbaan H/T + Open Spritz + Zingend diner met Open Wine + Tombola + Middernachttoost + DJ-feest tot 03:00 (zonder overnachting). Bustransfer H/T vanuit Milaan & Lombardije +44 €, Optionele Annuleringsgarantie +15 €. Direct online boeken op nightlifemilan.com (+20% Concierge Service & Transactiekosten) of een betaallink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpine Gala Chic & Feestelijke Avondkleding",
+      "dressCode": "Geen vaste dresscode: comfortabel en warm",
       "priceSummary": "Compleet Chaletpakket Baita Campanacci 2.000m (18-25 jaar) 149 € · Bustransfer H/T vanuit Milaan & Lombardije +44 € · Optionele Annuleringsgarantie +15 €",
       "tiers": [
         {
@@ -23356,7 +23356,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Четверг, 31 декабря 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Новый год 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Канатная дорога туда-обратно + Open Spritz + поющий ужин с Open Wine + лотерея + тост на снегу + DJ-сет до 03:00 (без ночевки). Трансфер на автобусе туда-обратно из Милана и Ломбардии +44 €, Опция гарантии отмены +15 €. Онлайн-оплата на nightlifemilan.com (+20% сервисный сбор Conciergerie); по вопросам пишите в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Альпийский вечерний шик / праздничный дресс-код",
+      "dressCode": "Без строгого дресс-кода: удобно и тепло",
       "priceSummary": "Полный пакет Baita Campanacci 2000 м (18-25 лет) 149 € · Трансфер на автобусе туда-обратно из Милана и Ломбардии +44 € · Опция гарантии отмены +15 €",
       "tiers": [
         {
@@ -23438,7 +23438,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · 31 Aralık 2026 Perşembe (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Yılbaşı 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Gidiş-dönüş teleferik + Open Spritz + Open Wine eşliğinde şarkılı akşam yemeği + çekiliş + karda kutlama + 03:00'e kadar DJ parti (konaklamasız). Milano ve Lombardiya Gidiş-Dönüş Otobüs Transferi +44 €, İsteğe Bağlı İptal Güvencesi +15 €. nightlifemilan.com üzerinden anında online ödeme (+%20 Conciergerie Hizmet & İşlem Ücreti); destek için WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alp Gala Şıklığı ve Yılbaşı Gece Kıyafeti",
+      "dressCode": "Belirli bir kıyafet kuralı yok: rahat ve sıcak tutan giysiler",
       "priceSummary": "Baita Campanacci 2.000m Tam Paket (18-25 yaş) 149 € · Milano ve Lombardiya Gidiş-Dönüş Otobüs Transferi +44 € · İsteğe Bağlı İptal Güvencesi +15 €",
       "tiers": [
         {
@@ -23520,7 +23520,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · 2026年12月31日 星期四 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "2027 跨年盛典 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): 往返缆车 + Open Spritz 迎宾酒 + Open Wine 欢唱晚宴 + 抽奖活动 + 雪地跨年祝酒 + DJ派对至03:00（不含住宿）。 米兰及伦巴第大区往返大巴接送 +44 €, 可选退改保障服务 +15 €. 如需协助请联系 WhatsApp +39 351 912 7047；在线预订请直接访问 nightlifemilan.com（+20% 礼宾服务与交易费）。",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "阿尔卑斯跨年晚宴雅致礼服 / 时尚派对穿搭",
+      "dressCode": "无固定着装要求：舒适保暖即可",
       "priceSummary": "Baita Campanacci 2000米高山木屋全包套票（18-25岁） 149 € · 米兰及伦巴第大区往返大巴接送 +44 € · 可选退改保障服务 +15 €",
       "tiers": [
         {
@@ -23602,7 +23602,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · الخميس 31 ديسمبر 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "رأس السنة 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): تلفريك ذهاب وعودة + ضيافة Open Spritz + عشاء غنائي مع Open Wine + سحب جوائز + نخب منتصف الليل على الثلج + حفل DJ حتى 03:00 (بدون مبيت). حافلة ذهاب وعودة من ميلانو ولومبارديا +44 €, خيار ضمان الإلغاء الاختياري +15 €. حجز فوري عبر الإنترنت على nightlifemilan.com (+20% رسوم خدمة الكونسيرج والمعاملات)، وللمساعدة تواصل معنا عبر واتساب +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "إطلالة سهرة جبلية أنيقة لليلة رأس السنة",
+      "dressCode": "لا يوجد زي محدد: ملابس مريحة ودافئة",
       "priceSummary": "باقة شاليه Baita Campanacci على ارتفاع 2000 متر (18-25 سنة) 149 € · حافلة ذهاب وعودة من ميلانو ولومبارديا +44 € · خيار ضمان الإلغاء الاختياري +15 €",
       "tiers": [
         {
@@ -23684,7 +23684,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Четвъртък, 31 декември 2026 г. (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Нова година 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Двупосочен лифт + Open Spritz + пееща вечеря с Open Wine + томбола + наздравица на снега + DJ парти до 03:00 (без нощувка). Двупосочен автобусен трансфер от Милано и Ломбардия +44 €, Опция гаранция при анулация +15 €. Директна онлайн резервация на nightlifemilan.com (+20% такса Conciergerie & транзакция); за съдействие пишете в WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Елегантен алпийски празничен стил",
+      "dressCode": "Без задължителен дрескод: удобно и топло",
       "priceSummary": "Пълен пакет хижа Baita Campanacci 2000 м (18-25 г.) 149 € · Двупосочен автобусен трансфер от Милано и Ломбардия +44 € · Опция гаранция при анулация +15 €",
       "tiers": [
         {
@@ -23766,7 +23766,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Četvrtak, 31. prosinca 2026. (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Doček Nove godine 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Žičara povratno + Open Spritz + raspjevana večera uz Open Wine + tombola + ponoćna zdravica na snijegu + DJ party do 03:00 (bez noćenja). Povratni autobusni prijevoz iz Milana i Lombardije +44 €, Opcija jamstva otkaza +15 €. Izravna online kupnja na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili poveznica za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpska svečana elegancija za doček",
+      "dressCode": "Nema propisanog dress codea: udobno i toplo",
       "priceSummary": "Kompletan paket Baita Campanacci 2.000 m (18-25 god.) 149 € · Povratni autobusni prijevoz iz Milana i Lombardije +44 € · Opcija jamstva otkaza +15 €",
       "tiers": [
         {
@@ -23848,7 +23848,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Čtvrtek 31. prosince 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Silvestr 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Zpáteční lanovka + Open Spritz + zpívaná večeře s Open Wine + tombola + půlnoční přípitek na sněhu + DJ party do 03:00 (bez ubytování). Zpáteční autobus z Milána a Lombardie +44 €, Volitelné pojištění storna +15 €. Okamžitý online nákup na nightlifemilan.com (+20 % Conciergerie a transakční poplatek) nebo platební odkaz přes WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpská silvestrovská elegance",
+      "dressCode": "Bez pevného dress codu: pohodlně a teple",
       "priceSummary": "Kompletní balíček Baita Campanacci 2 000 m (18-25 let) 149 € · Zpáteční autobus z Milána a Lombardie +44 € · Volitelné pojištění storna +15 €",
       "tiers": [
         {
@@ -23930,7 +23930,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Torsdag den 31. december 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Nytårsaften 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Svævebane T/R + Open Spritz + syngende middag med Open Wine + tombola + midnatsskål i sneen + DJ-fest til 03:00 (uden overnatning). Bustransfer T/R fra Milano og Lombardiet +44 €, Valgfri afbestillingsbeskyttelse +15 €. Direkte online booking på nightlifemilan.com (+20% Conciergerie & transaktionsgebyr) eller betalingslink via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpin nytårsgalla & stilfuldt aftenlook",
+      "dressCode": "Ingen fast dresscode: behageligt og varmt tøj",
       "priceSummary": "Komplet hyttepakke Baita Campanacci 2.000 m (18-25 år) 149 € · Bustransfer T/R fra Milano og Lombardiet +44 € · Valgfri afbestillingsbeskyttelse +15 €",
       "tiers": [
         {
@@ -24012,7 +24012,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Neljapäev, 31. detsember 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Aastavahetus 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Köisraudtee edasi-tagasi + Open Spritz + lauluga õhtusöök ja Open Wine + loosimine + südaöine toost lumel + DJ-pidu kuni 03:00 (ilma ööbimiseta). Edasi-tagasi bussitransfeer Milanost ja Lombardiast +44 €, Valikuline tühistamiskaitse +15 €. Kohene broneerimine lehel nightlifemilan.com (+20% Conciergerie ja tehingutasu) või makselink WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpi pidulik aastavahetuse stiil",
+      "dressCode": "Kindlat riietusstiili ei nõuta: mugavalt ja soojalt",
       "priceSummary": "Täispakett Baita Campanacci 2000 m (18-25 a) 149 € · Edasi-tagasi bussitransfeer Milanost ja Lombardiast +44 € · Valikuline tühistamiskaitse +15 €",
       "tiers": [
         {
@@ -24094,7 +24094,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Torstai 31. joulukuuta 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Uusivuosi 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Köysirata meno-paluu + Open Spritz + lauluillallinen ja Open Wine + arpajaiset + keskiyön malja lumella + DJ-juhlat klo 03:00 asti (ei yöpymistä). Meno-paluubussi Milanosta ja Lombardiasta +44 €, Valinnainen peruutusturva +15 €. Suora verkko-osto osoitteessa nightlifemilan.com (+20 % Conciergerie- ja palvelumaksu) tai maksulinkki WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alppien juhlapukeutuminen / tyylikäs ilta-asu",
+      "dressCode": "Ei tiettyä pukukoodia: mukavasti ja lämpimästi",
       "priceSummary": "Täyspaketti Baita Campanacci 2 000 m (18-25-vuotiaille) 149 € · Meno-paluubussi Milanosta ja Lombardiasta +44 € · Valinnainen peruutusturva +15 €",
       "tiers": [
         {
@@ -24176,7 +24176,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Πέμπτη 31 Δεκεμβρίου 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Πρωτοχρονιά 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Τελεφερίκ μετ' επιστροφής + Open Spritz + δείπνο με τραγούδι και Open Wine + κλήρωση δώρων + πρόποση στο χιόνι + DJ πάρτι έως τις 03:00 (χωρίς διανυκτέρευση). Λεωφορείο μετ' επιστροφής από Μιλάνο και Λομβαρδία +44 €, Προαιρετική Εγγύηση Ακύρωσης +15 €. Άμεση online κράτηση στο nightlifemilan.com (+20% Υπηρεσία Conciergerie & τέλη συναλλαγής)· για βοήθεια, στείλτε μας στο WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Αλπική Επίσημη Εμφάνιση Ρεβεγιόν",
+      "dressCode": "Χωρίς συγκεκριμένο dress code: άνετα και ζεστά ρούχα",
       "priceSummary": "Πλήρες Πακέτο Σαλέ Baita Campanacci 2.000μ (18-25 ετών) 149 € · Λεωφορείο μετ' επιστροφής από Μιλάνο και Λομβαρδία +44 € · Προαιρετική Εγγύηση Ακύρωσης +15 €",
       "tiers": [
         {
@@ -24258,7 +24258,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · 2026. december 31., csütörtök (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Szilveszter 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Oda-vissza felvonó + Open Spritz + énekes vacsora Open Wine itallal + tombola + éjféli koccintás a havon + DJ party 03:00-ig (szállás nélkül). Oda-vissza busztranszfer Milánóból és Lombardiából +44 €, Opcionális lemondási garancia +15 €. Azonnali online foglalás a nightlifemilan.com oldalon (+20% Conciergerie és tranzakciós díj) vagy fizetési link WhatsAppon: +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpesi szilveszteri elegancia",
+      "dressCode": "Nincs kötött dress code: kényelmes, meleg ruha",
       "priceSummary": "Teljes Baita Campanacci 2000 m csomag (18-25 éveseknek) 149 € · Oda-vissza busztranszfer Milánóból és Lombardiából +44 € · Opcionális lemondási garancia +15 €",
       "tiers": [
         {
@@ -24340,7 +24340,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Déardaoin, 31 Nollaig 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Oíche Chinn Bhliana 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Cábla-bhealach fillte + Open Spritz + dinnéar ceoil le Open Wine + crannchur + sláinte sa sneachta + cóisir DJ go 03:00 (gan lóistín). Bus Fillte ó Mhíleán agus ón Lombaird +44 €, Ráthaíocht Chealaithe Roghnach +15 €. Áirithint dhíreach ar líne ag nightlifemilan.com (+20% Táille Seirbhíse Conciergerie & Idirbheart); tá cúnamh ar fáil ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Feisteas Galánta Alpach d'Oíche Chinn Bhliana",
+      "dressCode": "Gan cód éadaigh socraithe: éadaí compordacha teo",
       "priceSummary": "Pacáiste Iomlán Baita Campanacci 2,000m (18-25 bliain) 149 € · Bus Fillte ó Mhíleán agus ón Lombaird +44 € · Ráthaíocht Chealaithe Roghnach +15 €",
       "tiers": [
         {
@@ -24422,7 +24422,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Ceturtdiena, 2026. gada 31. decembris (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Jaunais gads 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Pacēlājs turp-atpakaļ + Open Spritz + dziedošās vakariņas ar Open Wine + loterija + pusnakts tosts sniegā + DJ ballīte līdz 03:00 (bez nakšņošanas). Autobusa трансfērs turp-atpakaļ no Milānas un Lombardijas +44 €, Papildu atcelšanas garantija +15 €. Tiešsaistes pirkums vietnē nightlifemilan.com (+20% Conciergerie un darījuma maksa) vai maksājuma saite WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpu svētku elegance Vecgada vakaram",
+      "dressCode": "Nav noteikta ģērbšanās stila: ērti un silti",
       "priceSummary": "Pilns komplekts Baita Campanacci 2000 m (18-25 g.) 149 € · Autobusa трансfērs turp-atpakaļ no Milānas un Lombardijas +44 € · Papildu atcelšanas garantija +15 €",
       "tiers": [
         {
@@ -24504,7 +24504,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Ketvirtadienis, 2026 m. gruodžio 31 d. (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Naujieji metai 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Keltuvas pirmyn-atgal + Open Spritz + dainuojanti vakarienė su Open Wine + loterija + vidurnakčio tostas sniege + DJ vakarėlis iki 03:00 (be nakvynės). Autobuso pervežimas pirmyn-atgal iš Milano ir Lombardijos +44 €, Pasirenkama atšaukimo garantija +15 €. Tiesioginis užsakymas internetu nightlifemilan.com (+20 % Conciergerie ir operacijos mokestis) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpių šventinė Naujųjų metų elegancija",
+      "dressCode": "Griežto aprangos kodo nėra: patogiai ir šiltai",
       "priceSummary": "Pilnas paketas Baita Campanacci 2 000 m (18-25 m.) 149 € · Autobuso pervežimas pirmyn-atgal iš Milano ir Lombardijos +44 € · Pasirenkama atšaukimo garantija +15 €",
       "tiers": [
         {
@@ -24586,7 +24586,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Il-Ħamis, 31 ta' Diċembru 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Lejlet l-Ewwel tas-Sena 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Cableway bir-ritorn + Open Spritz + ikla kantata b'Open Wine + tombla + brindisi fuq il-borra + DJ party sat-03:00 (mingħajr akkomodazzjoni). Trasferiment bil-Kowċ bir-Ritorn minn Milan u l-Lombardija +44 €, Garanzija ta' Kanċellazzjoni Fakultattiva +15 €. Booking dirett online fuq nightlifemilan.com (+20% Servizz Conciergerie u Transaction Fees) jew link tal-ħlas permezz ta' WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Ilbies Eleganti Alpin għal Lejlet l-Ewwel tas-Sena",
+      "dressCode": "Mingħajr dress code fiss: ilbies komdu u sħun",
       "priceSummary": "Pakkett Sħiħ Baita Campanacci 2,000m (18-25 sena) 149 € · Trasferiment bil-Kowċ bir-Ritorn minn Milan u l-Lombardija +44 € · Garanzija ta' Kanċellazzjoni Fakultattiva +15 €",
       "tiers": [
         {
@@ -24668,7 +24668,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Czwartek, 31 grudnia 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Sylwester 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Kolejka linowa w obie strony + Open Spritz + śpiewana kolacja z Open Wine + loteria + toast na śniegu + DJ set do 03:00 (bez noclegu). Autokar w obie strony z Mediolanu i Lombardii +44 €, Opcjonalna gwarancja rezygnacji +15 €. Bezpośredni zakup online na nightlifemilan.com (+20% opłaty Conciergerie & Transaction Fees) lub link do płatności przez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpejska elegancja sylwestrowa",
+      "dressCode": "Brak ustalonego dress code’u: wygodnie i ciepło",
       "priceSummary": "Pełny pakiet Baita Campanacci 2000 m (18-25 lat) 149 € · Autokar w obie strony z Mediolanu i Lombardii +44 € · Opcjonalna gwarancja rezygnacji +15 €",
       "tiers": [
         {
@@ -24750,7 +24750,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Joi, 31 decembrie 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Revelion 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Telecabină dus-întors + Open Spritz + cină cântată cu Open Wine + tombolă + toast pe zăpadă + petrecere DJ până la 03:00 (fără cazare). Supliment Autocar Dus-Întors din Milano și Lombardia +44 €, Opțiune Garanție de Anulare +15 €. Rezervare directă online pe nightlifemilan.com (+20% Serviciu Conciergerie & Transaction Fees) sau link de plată prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Ținută Elegantă Alpină de Revelion",
+      "dressCode": "Fără dress code impus: haine comode și călduroase",
       "priceSummary": "Pachet Complet Cabana Baita Campanacci 2.000 m (18-25 ani) 149 € · Supliment Autocar Dus-Întors din Milano și Lombardia +44 € · Opțiune Garanție de Anulare +15 €",
       "tiers": [
         {
@@ -24832,7 +24832,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Štvrtok 31. decembra 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Silvester 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Spiatočná lanovka + Open Spritz + spievaná večera s Open Wine + tombola + polnočný prípitok na snehu + DJ párty do 03:00 (bez ubytovania). Spiatočný autobus z Milána a Lombardie +44 €, Voliteľná záruka storna +15 €. Priamy online nákup na nightlifemilan.com (+20 % Conciergerie a transakčný poplatok) alebo platobný odkaz cez WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpská silvestrovská elegancia",
+      "dressCode": "Bez pevného dress codu: pohodlne a teplo",
       "priceSummary": "Kompletný balík Baita Campanacci 2 000 m (18-25 rokov) 149 € · Spiatočný autobus z Milána a Lombardie +44 € · Voliteľná záruka storna +15 €",
       "tiers": [
         {
@@ -24914,7 +24914,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Četrtek, 31. december 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Silvestrovanje 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Povratna žičnica + Open Spritz +pojoča večerja z Open Wine + tombola + polnočna zdravica na snegu + DJ zabava do 03:00 (brez nočitve). Povratni avtobusni prevoz iz Milana in Lombardije +44 €, Opcijsko jamstvo odpovedi +15 €. Neposredni spletni nakup na nightlifemilan.com (+20 % storitev Conciergerie in transakcijski stroški) ali povezava za plačilo prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpska silvestrska eleganca",
+      "dressCode": "Brez predpisanega dress coda: udobno in toplo",
       "priceSummary": "Celoten paket koča Baita Campanacci 2.000 m (18-25 let) 149 € · Povratni avtobusni prevoz iz Milana in Lombardije +44 € · Opcijsko jamstvo odpovedi +15 €",
       "tiers": [
         {
@@ -24996,7 +24996,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Torsdag 31 december 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Nyårsafton 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Kabinbana T/R + Open Spritz + sjungande middag med Open Wine + lotteri + tolvslagsskål i snön + DJ-fest till 03:00 (utan övernattning). Busstransfer T/R från Milano och Lombardiet +44 €, Valfritt avbokningsskydd +15 €. Direktbokning online på nightlifemilan.com (+20 % Conciergerie & transaktionsavgift) eller betallänk via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpin nyårsgala & festlig kvällsklädsel",
+      "dressCode": "Ingen fast klädkod: bekvämt och varmt",
       "priceSummary": "Komplett stugpaket Baita Campanacci 2 000 m (18-25 år) 149 € · Busstransfer T/R från Milano och Lombardiet +44 € · Valfritt avbokningsskydd +15 €",
       "tiers": [
         {
@@ -25078,7 +25078,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Torsdag 31. desember 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Nyttårsaften 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Gondol T/R + Open Spritz + syngende middag med Open Wine + lotteri + midnattsskål i snøen + DJ-fest til 03:00 (uten overnatting). Busstransport T/R fra Milano og Lombardia +44 €, Valgfri avbestillingsforsikring +15 €. Direkte nettbestilling på nightlifemilan.com (+20 % Conciergerie & transaksjonsgebyr) eller betalingslenke via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpin nyttårsgalla & pent kveldsantrekk",
+      "dressCode": "Ingen fast kleskode: behagelig og varmt",
       "priceSummary": "Komplett hyttepakke Baita Campanacci 2 000 m (18-25 år) 149 € · Busstransport T/R fra Milano og Lombardia +44 € · Valgfri avbestillingsforsikring +15 €",
       "tiers": [
         {
@@ -25160,7 +25160,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Fimmtudagur 31. desember 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Gamlárskvöld 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Kláfferja fram og til baka + Open Spritz + syngjandi kvöldverður með Open Wine + happdrætti + miðnæturskál í snjónum + DJ-veisla til 03:00 (án gistingar). Rútuferð fram og til baka frá Mílanó og Langbarðalandi +44 €, Valfrjáls afbókunarvernd +15 €. Bein netbókun á nightlifemilan.com (+20% Conciergerie og færslugjald) eða greiðslutengill í gegnum WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpagæsileiki og hátíðlegur kvöldklæðnaður",
+      "dressCode": "Enginn fastur klæðaburður: þægilegt og hlýtt",
       "priceSummary": "Heildarpakki í Baita Campanacci 2.000 m (18-25 ára) 149 € · Rútuferð fram og til baka frá Mílanó og Langbarðalandi +44 € · Valfrjáls afbókunarvernd +15 €",
       "tiers": [
         {
@@ -25242,7 +25242,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Четвер, 31 грудня 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Новий рік 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Канатна дорога туди-назад + Open Spritz + співоча вечеря з Open Wine + лотерея + опівнічний тост на снігу + DJ-вечірка до 03:00 (без ночівлі). Автобусний трансфер туди-назад із Мілана та Ломбардії +44 €, Опція гарантії скасування +15 €. Онлайн-бронювання на nightlifemilan.com (+20% сервісний збір Conciergerie); з питань пишіть у WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Альпійський святковий вечірній стиль",
+      "dressCode": "Без суворого дрес-коду: зручно й тепло",
       "priceSummary": "Повний пакет Baita Campanacci 2000 м (18-25 років) 149 € · Автобусний трансфер туди-назад із Мілана та Ломбардії +44 € · Опція гарантії скасування +15 €",
       "tiers": [
         {
@@ -25324,7 +25324,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · E enjte, 31 Dhjetor 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Viti i Ri 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Teleferik vajtje-ardhje + Open Spritz + darkë e kënduar me Open Wine + lotari + dolli në borë + festë DJ deri në 03:00 (pa fjetje). Autobus Vajtje-Ardhje nga Milano dhe Lombardia +44 €, Opsion Garancie Anulimi +15 €. Blerje direkte online në nightlifemilan.com (+20% Shërbim Conciergerie & tarifa transaksioni) ose lidhje pagese në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Elegancë Alpine për Natën e Vitit të Ri",
+      "dressCode": "Pa kod të caktuar veshjeje: rehat dhe ngrohtë",
       "priceSummary": "Paketa e Plotë Baita Campanacci 2.000m (18-25 vjeç) 149 € · Autobus Vajtje-Ardhje nga Milano dhe Lombardia +44 € · Opsion Garancie Anulimi +15 €",
       "tiers": [
         {
@@ -25406,7 +25406,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Četvrtak, 31. decembar 2026. (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Doček Nove godine 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Povratna žičara + Open Spritz + raspevana večera uz Open Wine + tombola + ponoćna zdravica na snegu + DJ žurka do 03:00 (bez noćenja). Povratni autobuski prevoz iz Milana i Lombardije +44 €, Opcija garancije otkazivanja +15 €. Direktna online kupovina na nightlifemilan.com (+20% usluga Conciergerie i transakciona naknada) ili link za plaćanje putem WhatsApp-a +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpska novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress coda: udobno i toplo",
       "priceSummary": "Kompletan paket Baita Campanacci 2.000 m (18-25 god.) 149 € · Povratni autobuski prevoz iz Milana i Lombardije +44 € · Opcija garancije otkazivanja +15 €",
       "tiers": [
         {
@@ -25488,7 +25488,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Četvrtak, 31. decembar 2026. (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Doček Nove godine 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Povratna žičara + Open Spritz + raspjevana večera uz Open Wine + tombola + ponoćna zdravica na snijegu + DJ party do 03:00 (bez noćenja). Povratni autobuski prevoz iz Milana i Lombardije +44 €, Opcija garancije otkazivanja +15 €. Direktna online kupovina na nightlifemilan.com (+20% Conciergerie usluga i transakcijska naknada) ili link za plaćanje putem WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Alpska svečana novogodišnja elegancija",
+      "dressCode": "Bez propisanog dress codea: udobno i toplo",
       "priceSummary": "Kompletan paket Baita Campanacci 2.000 m (18-25 god.) 149 € · Povratni autobuski prevoz iz Milana i Lombardije +44 € · Opcija garancije otkazivanja +15 €",
       "tiers": [
         {
@@ -25570,7 +25570,7 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "subtitle": "Baita Campanacci 2000m · Capodanno OneShot · Четврток, 31 декември 2026 (18:45 – 03:00) · 18-25 · 149 €",
       "description": "Нова година 2027 @ Baita Campanacci 2000m · Capodanno OneShot (Alpe Palù (2.000m) / Funivia Snow Eagle, 23023 Chiesa in Valmalenco (SO), 18:45 – 03:00): Повратна жичарница + Open Spritz + распеана вечера со Open Wine + томбола + полноќна наздравица на снег + DJ забава до 03:00 (без ноќевање). Повратен автобуски превоз од Милано и Ломбардија +44 €, Опција гаранција за откажување +15 €. Директна онлајн резервација на nightlifemilan.com (+20% услуга Conciergerie и трансакциска такса); за помош пишете ни на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Funivia Snow Eagle A/R + Open Spritz + Cenone Cantato Open Wine + Tombolone + DJ Set (18:45 – 03:00 · 18-25)",
-      "dressCode": "Алпска празнична елеганција",
+      "dressCode": "Без задолжителен дрес-код: удобно и топло",
       "priceSummary": "Комплетен пакет колиба Baita Campanacci 2.000 м (18-25 год.) 149 € · Повратен автобуски превоз од Милано и Ломбардија +44 € · Опција гаранција за откажување +15 €",
       "tiers": [
         {
