@@ -217,7 +217,7 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
       key: 'tables',
       categories: [
         {
-          name: 'Hype Club · VIP Tables (100% bottle credit)',
+          name: 'Hype Club · VIP Tables',
           items: [
             { key: 'hypeTablePista', price: 30, details: [{ kind: 'perPerson' }, { kind: 'minGuests', n: 5 }] },
             { key: 'hypeTablePrive', price: 40, details: [{ kind: 'perPerson' }, { kind: 'minGuests', n: 5 }] },

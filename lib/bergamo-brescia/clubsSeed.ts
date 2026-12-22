@@ -486,8 +486,8 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'Hype Club Cortenuova Bergamo pista principale palco LED e tavoli VIP Privé backstage',
       },
       insiderTip: {
-        en: 'Groups of 5 or more friends get 100% of their €30/€40/€50 per-person table spend converted into bottles from Hype Club’s 23-label champagne and spirits list.',
-        it: 'I gruppi da almeno 5 amici convertono il 100% della quota tavolo (30€ Pista, 40€ Privé, 50€ Backstage a persona) in bottiglie dal listino ufficiale di 23 etichette.',
+        en: 'Tables start at 5 guests. The per-person price (€30 Pista, €40 Privé, €50 Backstage) includes €10 entry; the remaining €20, €30 or €40 goes towards bottles from the club’s list.',
+        it: 'I tavoli partono da 5 persone. La quota a testa (30€ Pista, 40€ Privé, 50€ Backstage) comprende 10€ di ingresso; gli altri 20, 30 o 40€ si spendono in bottiglie dal listino del locale.',
       },
     },
     image: '/images/venues/bergamo-brescia/hype-club-cortenuova-bergamo.webp',

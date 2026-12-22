@@ -4184,8 +4184,8 @@ const VENUE_AUTHORITY_33_ALL: Readonly<Record<string, VenueAuthoritySpec>> = {
     soundIt: 'Urban, Reggaeton, Hip-Hop, Trap, Hit Commerciali e Bottle Show Scenografici All or Nothing',
     vipZonesEn: 'Dancefloor VIP Tables (€30/pax), Elevated Privé (€40/pax) & DJ Console Backstage (€50/pax, min. 5 guests)',
     vipZonesIt: 'Tavoli Pista (30€/persona), Area Privé Rialzata (40€/persona) e Backstage Consolle DJ (50€/persona, min. 5 pax)',
-    minSpendEn: 'VIP Tables €30 Pista / €40 Privé / €50 Backstage per guest (min. 5 pax, 100% bottle credit) · €1,000 Triplete Azul / Dompe / Hustler Combos',
-    minSpendIt: 'Tavoli VIP 30€ Pista / 40€ Privé / 50€ Backstage a persona (min. 5 pax, 100% in bottiglie) · Combo 1.000€ Triplete Azul / Dompe / Hustler',
+    minSpendEn: 'VIP Tables €30 Pista / €40 Privé / €50 Backstage per guest (min. 5 pax, €10 entry included, the rest goes towards bottles) · €1,000 Triplete Azul / Dompe / Hustler Combos',
+    minSpendIt: 'Tavoli VIP 30€ Pista / 40€ Privé / 50€ Backstage a persona (min. 5 pax, 10€ di ingresso compresi, il resto in bottiglie) · Combo 1.000€ Triplete Azul / Dompe / Hustler',
     entryFormulaEn: 'Reserved VIP Bottle Tables (min. 5 guests) & Official Saturday / NYE 2027 Table Packages',
     entryFormulaIt: 'Tavoli VIP Riservati con Bottiglie (min. 5 ospiti) e Pacchetti Sabato Notte / Capodanno 2027',
     preClubEn: 'Fast arrival from Milan East, Treviglio, Romano di Lombardia, and Bergamo via A35 BreBeMi before 23:00 doors',
@@ -4290,7 +4290,7 @@ export function buildVenueAuthorityFaqs(
           },
           {
             q: `Quanto costa un Tavolo VIP o l’ingresso da ${localizedVenueName} nel 2026/2027?`,
-            a: `Listino indicativo ${localizedVenueName}: ${spec.minSpendIt} (100% convertito in bottiglie dal menu con ingresso prioritario salta-fila). Formule aperitivo/ingresso: ${spec.entryFormulaIt}. Richiedi mappa tavoli e disponibilita in tempo reale su WhatsApp al +39 351 912 7047.`,
+            a: `Listino indicativo ${localizedVenueName}: ${spec.minSpendIt} (${venue.id === 'v-hype-club-bergamo' ? 'con' : '100% convertito in bottiglie dal menu con'} ingresso prioritario salta-fila). Formule aperitivo/ingresso: ${spec.entryFormulaIt}. Richiedi mappa tavoli e disponibilita in tempo reale su WhatsApp al +39 351 912 7047.`,
           },
           {
             q: `Qual e il dress code e come funziona la selezione all’ingresso di ${localizedVenueName}?`,
@@ -4313,7 +4313,7 @@ export function buildVenueAuthorityFaqs(
             },
             {
               q: `How much are VIP tables, bottle service, and entry at ${localizedVenueName} in 2026/2027?`,
-              a: `Official ${localizedVenueName} table tiers: ${spec.minSpendEn} (100% credited toward bottles from the menu with skip-the-line hostess escort). Entry & aperitivo formulas: ${spec.entryFormulaEn}. Confirm live availability on WhatsApp at +39 351 912 7047.`,
+              a: `Official ${localizedVenueName} table tiers: ${spec.minSpendEn} (${venue.id === 'v-hype-club-bergamo' ? 'with' : '100% credited toward bottles from the menu with'} skip-the-line hostess escort). Entry & aperitivo formulas: ${spec.entryFormulaEn}. Confirm live availability on WhatsApp at +39 351 912 7047.`,
             },
             {
               q: `What is the dress code and door policy at ${localizedVenueName}?`,
