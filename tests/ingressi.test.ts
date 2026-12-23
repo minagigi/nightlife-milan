@@ -6,7 +6,7 @@ delete process.env.BLOB_READ_WRITE_TOKEN;
 
 import {
   cancelTicket, checkIn, doorPin, doorToken, findEvent, ingressiStats, isDoorPin, isDoorToken,
-  issueTickets, loadIngressi, readCode, readIssueInput, searchDoor, undoCheckIn,
+  issueTickets, loadIngressi, peopleTotals, readCode, readIssueInput, searchDoor, undoCheckIn, type Ticket,
 } from '../lib/ingressi';
 
 const event = findEvent('aston-madison-26-12-2026')!;
@@ -133,4 +133,63 @@ test('due uomini, uno alla porta: il pagamento copre chi ha pagato; il solo nume
   const a = { phone: '393330000012' };
   await issueTickets(event, input({ ...a, people: [{ name: 'Andrea Neri', sex: 'U', door: true }] }));
   assert.equal((await issueTickets(event, input({ ...a, people: [{ name: 'Andrea Neri', sex: 'D' }] })))[0].door, undefined);
+});
+
+test('invito a chi tace: un QR solo per numero, neutro alla porta, e chi risponde non si conta due volte', async () => {
+  const mine = async (phone: string) => (await loadIngressi(event)).tickets.filter((x) => x.phone === phone && x.status !== 'annullato');
+  const invite = (phone: string, name: string, sex = '') => issueTickets(event, input({ phone, referent: name, invite: true, people: [{ name, sex, door: sex !== 'D' }] }));
+  const z = { phone: '393340000001', referent: 'Zineb' };
+  const [a] = await invite(z.phone, 'Zineb');
+  assert.deepEqual([a.status, a.sex, a.door, a.invite], ['valido', '', true, true]);
+  assert.equal((await invite(z.phone, 'Zineb'))[0].code, a.code);
+  const neutral = await checkIn(a.code, '', night);
+  assert.deepEqual([neutral.outcome, neutral.door, neutral.sex, neutral.late], ['entra', true, '', false]);
+  await undoCheckIn(a.code);
+  // risponde solo coi nomi delle amiche: il suo QR resta suo
+  await issueTickets(event, input({ ...z, party: 3, people: [{ name: 'Sofia Neri', sex: 'D' }] }));
+  assert.deepEqual((await mine(z.phone)).map((t) => [t.name, t.invite, t.party]), [['Zineb', undefined, 3], ['Sofia Neri', undefined, 3]]);
+  assert.deepEqual(await invite(z.phone, 'Zineb'), []);
+  // nome completato o corretto: stesso codice, sesso noto, niente cassa per la donna
+  const y = { phone: '393340000002', referent: 'Andre' };
+  const [b] = await invite(y.phone, 'Andre');
+  const [full] = await issueTickets(event, input({ ...y, people: [{ name: 'Andrea Riva', sex: 'D' }] }));
+  assert.deepEqual([full.code, full.name, full.sex, full.door], [b.code, 'Andrea Riva', 'D', undefined]);
+  const m = { phone: '393340000003', referent: 'Momo' };
+  const [c] = await invite(m.phone, 'Momo');
+  const [ali] = await issueTickets(event, input({ ...m, people: [{ name: 'Mohamed Ali', sex: 'U', door: true, replaces: 'momo' }] }));
+  assert.deepEqual([ali.code, ali.name, ali.door, (await mine(m.phone)).length], [c.code, 'Mohamed Ali', true, 1]);
+  // stesso cognome, altra persona: due biglietti diversi
+  const s = { phone: '393340000004', referent: 'Simone Conti' };
+  const [d] = await invite(s.phone, 'Simone Conti');
+  const [bro] = await issueTickets(event, input({ ...s, people: [{ name: 'Luca Conti', sex: 'U' }] }));
+  assert.notEqual(bro.code, d.code);
+  // compra due ingressi col solo nome dell'amico: coperto anche lui, nessun «Ospite» in più
+  await issueTickets(event, input({ ...s, people: [{ name: 'Luca Conti', sex: 'U' }], payment: 'cs_20', seats: 2 }));
+  assert.deepEqual((await mine(s.phone)).map((t) => [t.name, t.payment, t.door]), [['Simone Conti', 'cs_20', undefined], ['Luca Conti', 'cs_20', undefined]]);
+  // invito da un'inserzione per donne, ma è un uomo: alla porta paga
+  const w = { phone: '393340000005', referent: 'Noa Sala' };
+  await invite(w.phone, 'Noa Sala', 'D');
+  assert.equal((await issueTickets(event, input({ ...w, people: [{ name: 'Noa Sala', sex: 'U' }] })))[0].door, true);
+  // già in lista dal telefono di un'amica, o annullata nel CRM: nessun invito
+  assert.deepEqual(await invite('393340000006', 'Sofia Neri'), []);
+  await cancelTicket(a.code);
+  assert.deepEqual(await invite(z.phone, 'Zineb'), []);
+  assert.equal(readIssueInput({ phone: '393340000007', invite: true, people: [{ name: 'Al Bo', sex: 'U' }] }), null);
+});
+
+test('un «Ospite» già pagato prende il nome vero senza un secondo QR da pagare', async () => {
+  const p = { phone: '393340000010', referent: 'Luca Gallo' };
+  const paid = await issueTickets(event, input({ ...p, people: [{ name: 'Luca Gallo', sex: 'U' }], payment: 'cs_30', seats: 2 }));
+  const [marco] = await issueTickets(event, input({ ...p, people: [{ name: 'Marco Riva', sex: 'U', door: true }] }));
+  assert.deepEqual([marco.code, marco.name, marco.payment, marco.door], [paid[1].code, 'Marco Riva', 'cs_30', undefined]);
+  const [eva] = await issueTickets(event, input({ ...p, people: [{ name: 'Ivo Sala', sex: 'U', door: true }] }));
+  assert.deepEqual([eva.payment, eva.door], ['', true]);
+});
+
+test('totale persone: il maggiore tra persone dette e nomi, inviti a parte, annullati fuori', () => {
+  const t = (phone: string, o: Partial<Ticket> = {}) => ({ code: phone, name: 'x', sex: 'U', table: '', status: 'valido', phone, referent: '', payment: '', createdAt: '', ...o }) as Ticket;
+  const list = [t('1', { party: 4 }), t('1', { party: 4 }), t('2', { party: 1 }), t('2', { party: 1 }), t('3', { invite: true, sex: '', door: true }), t('4', { status: 'annullato', party: 9 }), t('5', { status: 'da_pagare' })];
+  assert.deepEqual(peopleTotals(list), { totale: 8, confermate: 7, invitate: 1, senzaNome: 2, prenotazioni: 4 });
+  const s = ingressiStats(list, {});
+  assert.deepEqual([s.totale.attesi, s.uomini.attesi, s.daDefinire.attesi, s.daPagare], [5, 4, 1, 1]);
 });

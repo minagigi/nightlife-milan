@@ -15,13 +15,15 @@ const FILTERS = [
   ['tutti', 'Tutti'],
   ['venuti', 'Venuti'],
   ['non-venuti', 'Non venuti'],
+  ['invitati', 'Invitati, non hanno risposto'],
   ['alla-porta', 'Pagano all’ingresso'],
   ['da-pagare', 'Da pagare online'],
   ['annullati', 'Annullati'],
 ] as const;
 const PAGE = 200;
 
-const kind = (t: Ticket) => t.table || (t.sex === 'D' ? 'Donna, gratis con drink' : t.sex === 'U' ? 'Uomo' : 'Ingresso');
+const kind = (t: Ticket) => t.table || (t.sex === 'D' ? 'Donna, gratis con drink' : t.sex === 'U' ? 'Uomo' : t.payment ? 'Ingresso' : 'Donna o uomo da definire');
+const persone = (n: number) => `${n} ${n === 1 ? 'persona' : 'persone'}`;
 
 export default async function IngressiPage({
   params,
@@ -46,6 +48,7 @@ export default async function IngressiPage({
       const inside = Boolean(entries[t.code]);
       if (filter === 'venuti' && !inside) return false;
       if (filter === 'non-venuti' && (inside || t.status !== 'valido')) return false;
+      if (filter === 'invitati' && !t.invite) return false;
       if (filter === 'alla-porta' && !t.door) return false;
       if (filter === 'da-pagare' && t.status !== 'da_pagare') return false;
       if (filter === 'annullati' ? t.status !== 'annullato' : t.status === 'annullato') return false;
@@ -57,10 +60,11 @@ export default async function IngressiPage({
   const time = (iso: string) =>
     new Date(iso).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
   const cards = [
-    ['In totale', stats.totale],
-    ['Donne in lista', stats.donne],
-    ['Uomini col QR', stats.uomini],
-    ['Di cui pagano all’ingresso', stats.allaPorta],
+    ['Col QR, in tutto', stats.totale],
+    ['Donne', stats.donne],
+    ['Uomini', stats.uomini],
+    ...(stats.daDefinire.attesi ? [['Donna o uomo da definire', stats.daDefinire] as const] : []),
+    ['Pagano all’ingresso', stats.allaPorta],
     ['Ai tavoli', stats.tavoli],
   ] as const;
 
@@ -71,6 +75,15 @@ export default async function IngressiPage({
         <h1 className="c360-display">Ingressi QR</h1>
         <p className="c360-muted">{event.name}</p>
 
+        <section className="c360-card ing-tot" aria-label="Persone in lista">
+          <p><strong>{stats.persone.totale}</strong> {stats.persone.totale === 1 ? 'persona' : 'persone'} in lista in tutto</p>
+          <ul>
+            <li>{persone(stats.persone.confermate)} di chi ci ha scritto</li>
+            <li>{persone(stats.persone.invitate)} col QR d’invito, non hanno ancora risposto</li>
+            {stats.persone.senzaNome > 0 && <li>{persone(stats.persone.senzaNome)} di cui manca ancora il nome</li>}
+          </ul>
+        </section>
+
         <section className="c360-card ing-cards" aria-label="Presenze">
           {cards.map(([label, s]) => (
             <div key={label}>
@@ -80,9 +93,9 @@ export default async function IngressiPage({
             </div>
           ))}
           <div>
-            <span>Uomini in attesa</span>
+            <span>Senza QR</span>
             <strong>{stats.daPagare}</strong>
-            <small>senza QR, non hanno pagato online</small>
+            <small>aspettiamo il pagamento online</small>
           </div>
         </section>
 
@@ -121,11 +134,11 @@ export default async function IngressiPage({
                   <div>
                     <b>{t.name}</b>
                     <span>{kind(t)}{t.referent && nameKey(t.referent) !== nameKey(t.name) ? `, con ${t.referent}` : ''}</span>
-                    {t.party ? <span>Prenotazione per {t.party} {t.party === 1 ? 'persona' : 'persone'}</span> : null}
+                    {t.party ? <span>Prenotazione per {persone(t.party)}</span> : null}
                     <span>+{t.phone} · {t.code}</span>
                   </div>
                   <strong className={entries[t.code] ? 'ing-in' : ''}>
-                    {entries[t.code] ? `Entrato alle ${time(entries[t.code].at)}` : t.status === 'da_pagare' ? 'Da pagare' : t.status === 'annullato' ? 'Annullato' : t.door ? 'Paga all’ingresso' : 'Atteso'}
+                    {entries[t.code] ? `Entrato alle ${time(entries[t.code].at)}` : t.status === 'da_pagare' ? 'Da pagare' : t.status === 'annullato' ? 'Annullato' : t.invite ? 'Invitato, non ha risposto' : t.door ? 'Paga all’ingresso' : 'Atteso'}
                   </strong>
                   <form action={entries[t.code] ? undoCheckInAction : cancelTicketAction}>
                     <input type="hidden" name="code" value={t.code} />
@@ -148,6 +161,7 @@ export default async function IngressiPage({
 }
 
 const CSS = `
+.ing-tot p{margin:0;font-size:20px}.ing-tot strong{font-size:44px;line-height:1.05;margin-right:6px}.ing-tot ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:4px;color:var(--c360-soft);font-size:16px}
 .ing-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
 .ing-cards div{display:grid;gap:2px}.ing-cards strong{font-size:26px;line-height:1.15}.ing-cards small,.ing-list span{color:var(--c360-soft);font-size:15px}
 .ing-list{list-style:none;margin:0;padding:0}

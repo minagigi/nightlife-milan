@@ -1,5 +1,5 @@
 import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
-import { cancelTicket, findEvent, ingressiStats, issueTickets, loadIngressi, readCode, readIssueInput } from '@/lib/ingressi';
+import { cancelTicket, findEvent, ingressiStats, issueTickets, loadIngressi, peopleTotals, readCode, readIssueInput } from '@/lib/ingressi';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -20,12 +20,14 @@ export async function GET(request: Request) {
   const cell = (v: string) => `"${(/^[=+\-@]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`;
   const time = (iso?: string) => (iso ? new Date(iso).toLocaleString('it-IT', { timeZone: 'Europe/Rome' }) : '');
   const rows = tickets.map((t) =>
-    [t.name, t.sex === 'D' ? 'Donna' : t.sex === 'U' ? 'Uomo' : '', t.table || 'Ingresso', t.door && t.status === 'valido' ? 'paga all’ingresso' : t.status, t.party ? String(t.party) : '', entries[t.code] ? 'Venuto' : 'Non venuto', time(entries[t.code]?.at), t.referent, t.phone, t.code]
+    [t.name, t.sex === 'D' ? 'Donna' : t.sex === 'U' ? 'Uomo' : '', t.table || 'Ingresso', t.invite && t.status === 'valido' ? 'invitato, non ha ancora risposto' : t.door && t.status === 'valido' ? 'paga all’ingresso' : t.status, t.party ? String(t.party) : '', entries[t.code] ? 'Venuto' : 'Non venuto', time(entries[t.code]?.at), t.referent, t.phone, t.code]
       .map(cell)
       .join(';'),
   );
-  const head = 'Nome;Sesso;Tipo;Stato;Persone;Presenza;Ora ingresso;Referente;WhatsApp;Codice';
-  return new Response(`\uFEFF${[head, ...rows].join('\r\n')}`, {
+  const head = 'Nome;Sesso;Tipo;Stato;Persone della prenotazione;Presenza;Ora ingresso;Referente;WhatsApp;Codice';
+  const p = peopleTotals(tickets);
+  const totals = ['', `"Persone in tutto";${p.totale}`, `"Hanno risposto";${p.confermate}`, `"Invitate, non hanno ancora risposto";${p.invitate}`, `"Di cui senza nome";${p.senzaNome}`];
+  return new Response(`\uFEFF${[head, ...rows, ...totals].join('\r\n')}`, {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',
       'Content-Disposition': `attachment; filename="ingressi-${event.id}.csv"`,

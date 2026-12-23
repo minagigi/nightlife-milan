@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import type { DoorResult } from '@/lib/ingressi';
 
-type Person = { code: string; name: string; table: string; status: string; door?: boolean; in: boolean };
+type Person = { code: string; name: string; sex: string; table: string; status: string; door?: boolean; in: boolean };
 type Detector = { detect(source: HTMLVideoElement): Promise<{ rawValue: string }[]> };
 type DetectorCtor = { new (o: { formats: string[] }): Detector; getSupportedFormats?(): Promise<string[]> };
 
@@ -25,6 +25,7 @@ const hour = (iso?: string) =>
 
 function verdict(r: DoorResult): { tone: 'go' | 'wait' | 'stop'; title: string; note: string } {
   if (r.outcome === 'entra') {
+    if (r.door && !r.sex) return { tone: 'wait', title: 'Uomo: paga in cassa', note: 'Uomo 15 € con un drink. Donna gratis entro l’1:00, dopo 10 €. Ingresso già segnato.' };
     if (r.door) return { tone: 'wait', title: 'Paga in cassa', note: 'Uomo, 15 € con un drink. Ingresso già segnato.' };
     if (r.late) return { tone: 'wait', title: 'Paga in cassa', note: 'In lista gratuita, ma è arrivata dopo l’1:00. Ingresso già segnato.' };
     return { tone: 'go', title: 'Può entrare', note: r.table || (r.sex === 'D' ? 'Ingresso gratis con drink' : 'Ingresso pagato con drink') };
@@ -221,7 +222,7 @@ export default function DoorScanner({
               {people.length === 0 && <li>Nessun nome trovato.</li>}
               {people.map((p) => (
                 <li key={p.code}>
-                  <span><b>{p.name}</b><small>{p.table || 'Ingresso'} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.door ? 'paga in cassa' : 'atteso'}</small></span>
+                  <span><b>{p.name}</b><small>{p.table || 'Ingresso'} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.door ? (p.sex ? 'paga in cassa' : 'donna gratis entro l’1:00, uomo paga in cassa') : 'atteso'}</small></span>
                   <button onClick={() => check(p.code)} disabled={busy}>Controlla</button>
                 </li>
               ))}
