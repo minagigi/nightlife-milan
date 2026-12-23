@@ -34,7 +34,8 @@ test('la pagina madre di Capodanno resta ISR in tutte le lingue', () => {
 });
 
 test('gli eventi passati vanno sulla coda in ogni lingua, con due giorni di margine', () => {
-  assert.equal(tailPathFor('/en/events/basement-magazzini-23-06-2026', '', NOW), '/en/coda/events/basement-magazzini-23-06-2026');
+  assert.equal(tailPathFor('/en/events/party-alcatraz-2026-12-18', '', NOW), '/en/coda/events/party-alcatraz-2026-12-18');
+  assert.equal(tailPathFor('/en/events/basement-magazzini-23-06-2026', '', NOW), null, 'serata settimanale: pagina viva');
   assert.equal(tailPathFor('/it/events/festa-alcatraz-2026-12-18', '', NOW), '/it/coda/events/festa-alcatraz-2026-12-18');
   assert.equal(tailPathFor('/it/events/festa-pineta-2026-12-22', '', NOW), null, 'finita stanotte: ancora ISR');
   assert.equal(tailPathFor('/it/events/festa-bresh-2026-12-27', '', NOW), null);
@@ -67,7 +68,7 @@ test('l’elenco delle sottopagine fisse coincide con le cartelle vere', () => {
 
 test('date negli slug e indirizzi interni', () => {
   assert.equal(slugDateMs('x-2026-12-26'), Date.UTC(2026, 11, 26));
-  assert.equal(slugDateMs('x-26-12-2026-milano'), Date.UTC(2026, 11, 26));
+  assert.equal(slugDateMs('x-26-12-2026-milano'), null);
   assert.equal(slugDateMs('eventi-capodanno-milano-2027'), null);
   assert.equal(slugDateMs('x-2026-19-40'), null);
   assert.equal(publicPathFromTail('/de/coda/events/x'), '/de/events/x');
@@ -90,4 +91,5 @@ test('il middleware usa CDN-Cache-Control, l’unica intestazione che Vercel ris
   const src = fs.readFileSync(path.join(root, 'middleware.ts'), 'utf8').replace(/\/\/[^\n]*/g, '');
   assert.match(src, /headers\.set\('CDN-Cache-Control', tailCdnCacheControl\(/);
   assert.doesNotMatch(src, /Vercel-CDN-Cache-Control/);
+  assert.doesNotMatch(src, /x-prova-coda/, 'interruttore di prova rimasto acceso');
 });

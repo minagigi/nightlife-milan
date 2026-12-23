@@ -385,8 +385,6 @@ async function guardCrmRoute(
  * così un deploy non le fa riscrivere tutte nella cache ISR. Vedi lib/tailCache.ts.
  */
 function rewriteToTail(request: NextRequest, internalUrl: URL, csp: string): NextResponse | null {
-  // PROVA (23 dic 2026): spenta per i visitatori, si accende togliendo questa riga.
-  if (request.headers.get('x-prova-coda') !== '1') return null;
   const tailPath = tailPathFor(internalUrl.pathname, request.nextUrl.search);
   if (!tailPath) return null;
   const res = NextResponse.rewrite(new URL(tailPath, request.url));

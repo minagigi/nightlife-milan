@@ -46,13 +46,14 @@ const TAIL_ROUTE_RE = /^\/([a-z]{2,3})\/(events|guides|clubs)\/([^/]+)\/?$/;
 const TAIL_DIRECT_RE = new RegExp(`^/(?:[a-z]{2,3}/)?${TAIL_SEGMENT}(?:/|$)`, 'i');
 const LOCALES_SET: ReadonlySet<string> = new Set<string>(enabledLocaleCodes);
 
-/** Data scritta nello slug (AAAA-MM-GG oppure GG-MM-AAAA), in millisecondi UTC. */
+/**
+ * Data scritta nello slug (AAAA-MM-GG), in millisecondi UTC. Il vecchio formato GG-MM-AAAA non
+ * conta: lo usano le serate settimanali, pagine vive che mostrano sempre la prossima data.
+ */
 export function slugDateMs(slug: string): number | null {
   const iso = slug.match(/(?<!\d)(20\d{2})-(\d{2})-(\d{2})(?!\d)/);
-  const eu = iso ? null : slug.match(/(?<!\d)(\d{2})-(\d{2})-(20\d{2})(?!\d)/);
-  const parts = iso ? [iso[1], iso[2], iso[3]] : eu ? [eu[3], eu[2], eu[1]] : null;
-  if (!parts) return null;
-  const [y, m, d] = parts.map(Number);
+  if (!iso) return null;
+  const [y, m, d] = iso.slice(1).map(Number);
   if (m < 1 || m > 12 || d < 1 || d > 31) return null;
   return Date.UTC(y, m - 1, d);
 }
