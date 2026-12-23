@@ -113,7 +113,7 @@ export function applyFormLead(p: CrmCustomerProfile, lead: FormLead): void {
 
 type GraphList<T> = { data?: T[]; paging?: { next?: string; cursors?: { after?: string } } };
 
-async function graphGet<T>(path: string, params: Record<string, string>, token: string): Promise<T> {
+export async function graphGet<T>(path: string, params: Record<string, string>, token: string): Promise<T> {
   const res = await fetch(`${GRAPH}/${path}?${new URLSearchParams(params)}`, {
     headers: { Authorization: `Bearer ${token}` },
     cache: 'no-store',
@@ -125,7 +125,7 @@ async function graphGet<T>(path: string, params: Record<string, string>, token: 
   return body;
 }
 
-async function graphAll<T>(path: string, params: Record<string, string>, token: string): Promise<T[]> {
+export async function graphAll<T>(path: string, params: Record<string, string>, token: string): Promise<T[]> {
   const out: T[] = [];
   let after = '';
   for (let page = 0; page < MAX_PAGES; page += 1) {

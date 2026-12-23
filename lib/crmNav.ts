@@ -1,11 +1,11 @@
 // Barra di navigazione del CRM e indirizzi della lista ordini. Solo funzioni pure: nessuna lettura.
 import { isDiaryHome } from '@/lib/crmDiary';
 
-export type CrmNavKey = 'diario' | 'clienti' | 'ordini' | 'commissioni' | 'recupero' | 'percorso' | 'ingressi' | 'analisi';
+export type CrmNavKey = 'diario' | 'clienti' | 'ordini' | 'commissioni' | 'recupero' | 'percorso' | 'moduli' | 'ingressi' | 'analisi';
 
 export type CrmNavItem = { key: CrmNavKey; label: string; href: string };
 
-/** Voci della barra, sempre tutte e otto (la sezione Clienti è `crmPath/clienti`). */
+/** Voci della barra, sempre tutte e nove (la sezione Clienti è `crmPath/clienti`). */
 export function crmNavItems(crmPath: string): CrmNavItem[] {
   return [
     { key: 'diario', label: 'Diario', href: crmPath },
@@ -15,6 +15,7 @@ export function crmNavItems(crmPath: string): CrmNavItem[] {
     { key: 'commissioni', label: 'Commissioni e profitto', href: `${crmPath}?vista=fees#commissioni-pr` },
     { key: 'recupero', label: 'Recupero carrelli', href: `${crmPath}?vista=abandoned` },
     { key: 'percorso', label: 'Percorso lead', href: `${crmPath}?coda=pipeline` },
+    { key: 'moduli', label: 'Lead da moduli', href: `${crmPath}/moduli` },
     { key: 'ingressi', label: 'Ingressi QR', href: `${crmPath}/ingressi` },
     { key: 'analisi', label: 'Analisi', href: `${crmPath}/single-pass` },
   ];
