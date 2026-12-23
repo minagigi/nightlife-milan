@@ -15,7 +15,8 @@ const FILTERS = [
   ['tutti', 'Tutti'],
   ['venuti', 'Venuti'],
   ['non-venuti', 'Non venuti'],
-  ['da-pagare', 'Da pagare'],
+  ['alla-porta', 'Pagano all’ingresso'],
+  ['da-pagare', 'Da pagare online'],
   ['annullati', 'Annullati'],
 ] as const;
 const PAGE = 200;
@@ -45,6 +46,7 @@ export default async function IngressiPage({
       const inside = Boolean(entries[t.code]);
       if (filter === 'venuti' && !inside) return false;
       if (filter === 'non-venuti' && (inside || t.status !== 'valido')) return false;
+      if (filter === 'alla-porta' && !t.door) return false;
       if (filter === 'da-pagare' && t.status !== 'da_pagare') return false;
       if (filter === 'annullati' ? t.status !== 'annullato' : t.status === 'annullato') return false;
       if (!q) return true;
@@ -57,7 +59,8 @@ export default async function IngressiPage({
   const cards = [
     ['In totale', stats.totale],
     ['Donne in lista', stats.donne],
-    ['Uomini col biglietto', stats.uomini],
+    ['Uomini col QR', stats.uomini],
+    ['Di cui pagano all’ingresso', stats.allaPorta],
     ['Ai tavoli', stats.tavoli],
   ] as const;
 
@@ -77,9 +80,9 @@ export default async function IngressiPage({
             </div>
           ))}
           <div>
-            <span>Uomini da pagare</span>
+            <span>Uomini in attesa</span>
             <strong>{stats.daPagare}</strong>
-            <small>in lista, senza QR</small>
+            <small>senza QR, non hanno pagato online</small>
           </div>
         </section>
 
@@ -118,10 +121,11 @@ export default async function IngressiPage({
                   <div>
                     <b>{t.name}</b>
                     <span>{kind(t)}{t.referent && nameKey(t.referent) !== nameKey(t.name) ? `, con ${t.referent}` : ''}</span>
+                    {t.party ? <span>Prenotazione per {t.party} {t.party === 1 ? 'persona' : 'persone'}</span> : null}
                     <span>+{t.phone} · {t.code}</span>
                   </div>
                   <strong className={entries[t.code] ? 'ing-in' : ''}>
-                    {entries[t.code] ? `Entrato alle ${time(entries[t.code].at)}` : t.status === 'da_pagare' ? 'Da pagare' : t.status === 'annullato' ? 'Annullato' : 'Atteso'}
+                    {entries[t.code] ? `Entrato alle ${time(entries[t.code].at)}` : t.status === 'da_pagare' ? 'Da pagare' : t.status === 'annullato' ? 'Annullato' : t.door ? 'Paga all’ingresso' : 'Atteso'}
                   </strong>
                   <form action={entries[t.code] ? undoCheckInAction : cancelTicketAction}>
                     <input type="hidden" name="code" value={t.code} />

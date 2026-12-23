@@ -5,7 +5,8 @@ import { updateCrmBlobJson } from '@/lib/single-pass/store';
 /**
  * Lista nominale e biglietti QR delle serate (Luigi, 22 dic 2026: «rilasciare un qr personalizzato che
  * scansioniamo al locale per tenere conto di chi è venuto e chi non è venuto»).
- * Donne: QR subito. Uomini e tavoli: in lista «da pagare», il QR vale solo col pagamento.
+ * Donne: QR subito. Uomini: QR col pagamento online, oppure subito se scelgono di pagare all'ingresso (`door`,
+ * Luigi, 23 dic 2026). Tavoli: solo pagati online.
  */
 export type IngressiEvent = {
   id: string;
@@ -48,6 +49,10 @@ export type Ticket = {
   phone: string;
   referent: string;
   payment: string;
+  /** QR già mandato, si paga in cassa all'arrivo. */
+  door?: boolean;
+  /** Persone della prenotazione, anche quelle di cui manca il nome. */
+  party?: number;
   createdAt: string;
 };
 type ListDoc = { tickets: Ticket[] };
@@ -84,11 +89,13 @@ const clean = (v: unknown, max: number): string =>
 export type IssueInput = {
   phone: string;
   referent: string;
-  people: { name: string; sex: Sex | '' }[];
+  people: { name: string; sex: Sex | ''; door?: boolean }[];
   payment: string;
   table: string;
   /** Ingressi pagati in tutto: i posti senza nome diventano «Ospite n di …». */
   seats: number;
+  /** Persone della prenotazione dette in chat; 0 se non si sa. */
+  party: number;
 };
 
 export function readIssueInput(raw: unknown): IssueInput | null {
@@ -99,13 +106,16 @@ export function readIssueInput(raw: unknown): IssueInput | null {
     .map((p: Record<string, unknown>) => ({
       name: clean(p?.name, 80),
       sex: (p?.sex === 'D' || p?.sex === 'U' ? p.sex : '') as Sex | '',
+      door: p?.door === true && p?.sex === 'U',
     }))
     .filter((p) => p.name.length >= 2);
   const seats = Math.max(0, Math.floor(Number(r.seats) || 0));
+  const party = Math.min(200, Math.max(0, Math.floor(Number(r.party) || 0)));
   if (phone.length < 7 || phone.length > 18) return null;
   if (people.length > MAX_PEOPLE || seats > 60) return null;
-  if (!people.length && !(payment && seats)) return null;
-  return { phone, payment, people, seats, referent: clean(r.referent, 80), table: clean(r.table, 60) };
+  // Senza nomi va bene solo un pagamento, o il numero di persone da aggiornare.
+  if (!people.length && !(payment && seats) && !(party && !payment)) return null;
+  return { phone, payment, people, seats, party, referent: clean(r.referent, 80), table: clean(r.table, 60) };
 }
 
 /** Pura: aggiorna la lista e torna i biglietti della richiesta. Ripeterla non crea doppioni. */
@@ -119,16 +129,18 @@ export function applyIssue(
   const samePayment = payment ? tickets.filter((t) => t.payment === payment) : [];
   if (samePayment.length) return { tickets, issued: samePayment.filter((t) => t.status === 'valido') };
 
-  const next = [...tickets];
+  const mine = tickets.filter((t) => t.phone === phone);
+  const party = input.party || mine.find((t) => t.party)?.party || 0;
+  const next = tickets.map((t) => (party && t.phone === phone && t.party !== party ? { ...t, party } : t));
   const issued: Ticket[] = [];
   let paidLeft = payment ? input.seats : 0;
-  const put = (name: string, sex: Sex | '', paid: boolean) => {
+  const put = (name: string, sex: Sex | '', paid: boolean, atDoor = false) => {
     const key = nameKey(name);
     const at = next.findIndex((t) => t.phone === phone && t.status !== 'annullato' && nameKey(t.name) === key);
     const old = at >= 0 ? next[at] : null;
     // Un posto già pagato con un altro acquisto resta com'è.
     if (old && (issued.includes(old) || (paid && old.payment))) return false;
-    const status: TicketStatus = paid || old?.status === 'valido' || sex === 'D' ? 'valido' : 'da_pagare';
+    const status: TicketStatus = paid || old?.status === 'valido' || sex === 'D' || atDoor ? 'valido' : 'da_pagare';
     const ticket: Ticket = {
       code: old?.code || code(),
       name: old?.name || name,
@@ -138,6 +150,8 @@ export function applyIssue(
       phone,
       referent: referent || old?.referent || '',
       payment: paid ? payment : old?.payment || '',
+      ...((atDoor || old?.door) && (sex || old?.sex) !== 'D' && !paid && !old?.payment ? { door: true } : {}),
+      ...(party ? { party } : {}),
       createdAt: old?.createdAt || now,
     };
     if (at >= 0) next[at] = ticket;
@@ -146,11 +160,24 @@ export function applyIssue(
     return true;
   };
 
-  // Un ingresso singolo pagato copre prima gli uomini; il tavolo copre tutti, donne comprese.
-  const order = payment && !table ? [...input.people].sort((a, b) => Number(a.sex === 'D') - Number(b.sex === 'D')) : input.people;
+  // Un ingresso singolo pagato copre prima chi ha pagato, poi gli uomini in attesa, poi chi paga alla porta;
+  // il tavolo copre tutti, donne comprese.
+  const rank = (p: IssueInput['people'][number]) => {
+    if (p.sex === 'D') return 3;
+    const key = nameKey(p.name);
+    if (key === nameKey(referent)) return 0;
+    return p.door || mine.some((t) => t.door && t.status !== 'annullato' && nameKey(t.name) === key) ? 2 : 1;
+  };
+  const order = payment && !table ? [...input.people].sort((a, b) => rank(a) - rank(b)) : input.people;
+  // Il pagamento di un amico non ridà il QR a chi è stato annullato nel CRM.
+  const cancelled = (name: string) => {
+    const same = mine.filter((t) => nameKey(t.name) === nameKey(name));
+    return Boolean(payment) && nameKey(name) !== nameKey(referent) && same.length > 0 && same.every((t) => t.status === 'annullato');
+  };
   for (const p of order) {
+    if (cancelled(p.name)) continue;
     const covered = paidLeft > 0 && (Boolean(table) || p.sex !== 'D');
-    if (put(p.name, p.sex, covered) && covered) paidLeft--;
+    if (put(p.name, p.sex, covered, p.door) && covered) paidLeft--;
   }
   const owner = referent || input.people[0]?.name || `+${phone}`;
   for (let n = 2; paidLeft > 0 && n < 200; n++) {
@@ -210,6 +237,8 @@ export type DoorResult = {
   at?: string;
   /** Donna in lista gratuita arrivata dopo l'orario dell'omaggio. */
   late?: boolean;
+  /** Uomo col QR che paga in cassa. */
+  door?: boolean;
   eventName?: string;
 };
 
@@ -220,7 +249,8 @@ export async function checkIn(code: string, by: string, now = new Date()): Promi
   if (!event || !ticket) return { outcome: 'sconosciuto', code };
   const base = { code, name: ticket.name, sex: ticket.sex, table: ticket.table, eventName: event.name };
   if (ticket.status !== 'valido') return { ...base, outcome: ticket.status };
-  const late = !ticket.payment && now > new Date(event.freeUntil);
+  const door = Boolean(ticket.door);
+  const late = !ticket.payment && !door && now > new Date(event.freeUntil);
   if (now < new Date(event.opens) || now > new Date(event.closes)) return { ...base, outcome: 'fuori_orario' };
   let before: Entry | null = null;
   const at = now.toISOString();
@@ -229,7 +259,7 @@ export async function checkIn(code: string, by: string, now = new Date()): Promi
     return before ? null : { entries: { ...(cur?.entries || {}), [code]: { at, by } } };
   });
   const seen = before as Entry | null;
-  return seen ? { ...base, outcome: 'gia_entrato', at: seen.at } : { ...base, outcome: 'entra', at, late };
+  return seen ? { ...base, outcome: 'gia_entrato', at: seen.at } : { ...base, outcome: 'entra', at, late, door };
 }
 
 export async function undoCheckIn(code: string): Promise<void> {
@@ -254,7 +284,7 @@ export async function searchDoor(event: IngressiEvent, q: string) {
       return t.status !== 'annullato' && words.every((w) => parts.some((p) => p.startsWith(w)));
     })
     .slice(0, 25)
-    .map((t) => ({ code: t.code, name: t.name, table: t.table, status: t.status, in: Boolean(entries[t.code]) }));
+    .map((t) => ({ code: t.code, name: t.name, table: t.table, status: t.status, door: Boolean(t.door), in: Boolean(entries[t.code]) }));
 }
 
 export function ingressiStats(tickets: Ticket[], entries: Record<string, Entry>) {
@@ -273,6 +303,7 @@ export function ingressiStats(tickets: Ticket[], entries: Record<string, Entry>)
     donne: count(groups.donne),
     uomini: count(groups.uomini),
     tavoli: count(groups.tavoli),
+    allaPorta: count((t) => Boolean(t.door)),
     daPagare: tickets.filter((t) => t.status === 'da_pagare').length,
   };
 }

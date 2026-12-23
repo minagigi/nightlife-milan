@@ -20,11 +20,11 @@ export async function GET(request: Request) {
   const cell = (v: string) => `"${(/^[=+\-@]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`;
   const time = (iso?: string) => (iso ? new Date(iso).toLocaleString('it-IT', { timeZone: 'Europe/Rome' }) : '');
   const rows = tickets.map((t) =>
-    [t.name, t.sex === 'D' ? 'Donna' : t.sex === 'U' ? 'Uomo' : '', t.table || 'Ingresso', t.status, entries[t.code] ? 'Venuto' : 'Non venuto', time(entries[t.code]?.at), t.referent, t.phone, t.code]
+    [t.name, t.sex === 'D' ? 'Donna' : t.sex === 'U' ? 'Uomo' : '', t.table || 'Ingresso', t.door && t.status === 'valido' ? 'paga all’ingresso' : t.status, t.party ? String(t.party) : '', entries[t.code] ? 'Venuto' : 'Non venuto', time(entries[t.code]?.at), t.referent, t.phone, t.code]
       .map(cell)
       .join(';'),
   );
-  const head = 'Nome;Sesso;Tipo;Stato;Presenza;Ora ingresso;Referente;WhatsApp;Codice';
+  const head = 'Nome;Sesso;Tipo;Stato;Persone;Presenza;Ora ingresso;Referente;WhatsApp;Codice';
   return new Response(`\uFEFF${[head, ...rows].join('\r\n')}`, {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',
@@ -48,7 +48,7 @@ export async function POST(request: Request) {
   if (!event || !input) return privateJson({ ok: false, error: 'DATI' }, 400);
   try {
     const tickets = await issueTickets(event, input);
-    return privateJson({ ok: true, tickets: tickets.map(({ code, name, sex, table, status }) => ({ code, name, sex, table, status })) }, 200);
+    return privateJson({ ok: true, tickets: tickets.map(({ code, name, sex, table, status, payment, door }) => ({ code, name, sex, table, status, paid: Boolean(payment) && payment === input.payment, door: Boolean(door) })) }, 200);
   } catch (error) {
     console.error('[ingressi]', error instanceof Error ? error.message : 'errore');
     return privateJson({ ok: false, error: 'NON_SALVATO' }, 503);

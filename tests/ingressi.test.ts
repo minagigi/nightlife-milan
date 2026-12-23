@@ -84,3 +84,53 @@ test('ingresso dati e PIN', () => {
   assert.equal(isDoorToken(doorToken()), true);
   assert.equal(isDoorToken('x'), false);
 });
+
+test('uomo che paga all’ingresso: QR subito, in cassa alla porta, e il pagamento online lo salda', async () => {
+  const p = { phone: '393330000009', referent: 'Vaibhav Sharma' };
+  const man = { name: 'Vaibhav Sharma', sex: 'U' };
+  const [wait] = await issueTickets(event, input({ ...p, people: [man] }));
+  assert.equal(wait.status, 'da_pagare');
+  const [t] = await issueTickets(event, input({ ...p, party: 3, people: [{ ...man, door: true }] }));
+  assert.deepEqual([t.code, t.status, t.door, t.party], [wait.code, 'valido', true, 3]);
+  const [eva] = await issueTickets(event, input({ ...p, party: 4, people: [{ name: 'Eva Riva', sex: 'D', door: true }] }));
+  assert.equal(eva.door, undefined);
+  const mine = async () => (await loadIngressi(event)).tickets.filter((x) => x.phone === p.phone);
+  assert.deepEqual((await mine()).map((x) => x.party), [4, 4]);
+  // ripetuta senza `door` il QR già dato resta valido
+  assert.equal((await issueTickets(event, input({ ...p, people: [man] })))[0].door, true);
+  const { tickets, entries } = await loadIngressi(event);
+  assert.equal(ingressiStats(tickets, entries).allaPorta.attesi, 1);
+  const inside = await checkIn(t.code, '', new Date('2026-12-27T02:00:00+01:00'));
+  assert.deepEqual([inside.outcome, inside.door, inside.late], ['entra', true, false]);
+  await undoCheckIn(t.code);
+  const [paid] = await issueTickets(event, input({ ...p, people: [man], payment: 'cs_9', seats: 1 }));
+  assert.deepEqual([paid.code, paid.door, paid.payment, paid.party], [t.code, undefined, 'cs_9', 4]);
+  assert.equal((await issueTickets(event, input({ ...p, people: [{ ...man, door: true }] })))[0].door, undefined);
+  assert.equal((await checkIn(t.code, '', night)).door, false);
+});
+
+test('due uomini, uno alla porta: il pagamento copre chi ha pagato; il solo numero non rifà gli annullati', async () => {
+  const p = { phone: '393330000010', referent: 'Luca Gallo' };
+  const marco = { name: 'Marco Riva', sex: 'U', door: true };
+  const luca = { name: 'Luca Gallo', sex: 'U' };
+  await issueTickets(event, input({ ...p, party: 3, people: [luca, marco] }));
+  const paid = await issueTickets(event, input({ ...p, people: [marco, luca], payment: 'cs_10', seats: 1 }));
+  assert.equal(paid.find((t) => t.name === 'Luca Gallo')?.payment, 'cs_10');
+  assert.deepEqual([paid.find((t) => t.name === 'Marco Riva')?.payment, paid.find((t) => t.name === 'Marco Riva')?.door], ['', true]);
+  assert.ok(paid.every((t) => t.party === 3));
+  // chi paga ha un altro nome: prima chi aspetta, poi chi paga alla porta
+  const q = { phone: '393330000011' };
+  await issueTickets(event, input({ ...q, people: [marco, luca] }));
+  const other = await issueTickets(event, input({ ...q, referent: 'Zio Paperone', people: [{ name: 'Marco Riva', sex: 'U' }, luca], payment: 'cs_11', seats: 1 }));
+  assert.equal(other.find((t) => t.payment)?.name, 'Luca Gallo');
+  await cancelTicket(paid.find((t) => t.name === 'Marco Riva')!.code);
+  assert.deepEqual(await issueTickets(event, input({ ...p, people: [], party: 5 })), []);
+  const mine = (await loadIngressi(event)).tickets.filter((t) => t.phone === p.phone);
+  assert.deepEqual(mine.map((t) => [t.status, t.party]), [['valido', 5], ['annullato', 5]]);
+  const more = await issueTickets(event, input({ ...p, referent: 'Ivo Sala', people: [marco, { name: 'Ivo Sala', sex: 'U' }], payment: 'cs_12', seats: 1 }));
+  assert.deepEqual(more.map((t) => t.name), ['Ivo Sala']);
+  // sesso corretto in donna: niente più cassa
+  const a = { phone: '393330000012' };
+  await issueTickets(event, input({ ...a, people: [{ name: 'Andrea Neri', sex: 'U', door: true }] }));
+  assert.equal((await issueTickets(event, input({ ...a, people: [{ name: 'Andrea Neri', sex: 'D' }] })))[0].door, undefined);
+});
