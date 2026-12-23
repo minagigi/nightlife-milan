@@ -3,6 +3,7 @@
 import crypto from 'node:crypto';
 import { BlobWriteConflictError } from '@/lib/blobGuardedUpdate';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { keepOtherNights, type ChatBooking } from '@/lib/crmChatBooking';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import {
   effectiveFulfillmentStatus,
@@ -107,6 +108,10 @@ export type CrmConciergeLead = {
   lastMessage?: string;
   language?: string;
   request?: string;
+  /** Quante persone sono e chi si aggiunge, per la serata di cui parla in chat. */
+  booking?: ChatBooking;
+  /** Le altre serate di cui ha parlato: in scheda si vedono solo se prenotate. */
+  otherNights?: ChatBooking[];
   stripeLinks?: Array<{
     id: string;
     url?: string;
@@ -243,6 +248,10 @@ export async function readMergedCustomerProfile(
           ...latestLead,
           firstContactAt: leads.map((l) => l.firstContactAt).filter(Boolean).sort()[0] || latestLead.firstContactAt,
           stripeLinks: uniqBy(leads.flatMap((l) => l.stripeLinks || []), (l) => l.id),
+          otherNights: uniqBy(
+            leads.flatMap((l) => keepOtherNights(l === latestLead ? { otherNights: l.otherNights } : l, latestLead.booking)),
+            (b) => `${b.venue}|${b.date}|${b.party}`,
+          ),
         }
       : undefined,
   };

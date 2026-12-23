@@ -86,6 +86,7 @@ import {
 } from '@/lib/crmWhatsappOutbox';
 import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { readCrmDatabase } from '@/lib/crmStore';
+import { keepOtherNights, readChatBooking } from '@/lib/crmChatBooking';
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
@@ -1681,8 +1682,10 @@ export async function recordBankTransferPayment(input: {
 export type ConciergeLeadInput = {
   whatsapp: string;
   name?: string;
-  /** Nome e cognome che la persona ha dato in chat per la lista della serata: sostituisce il soprannome in scheda. */
+  /** Nome e cognome che la persona ha dato in chat per la prenotazione: sostituisce il soprannome in scheda. */
   bookingName?: string;
+  /** Serata di cui parla in chat, quante persone sono e chi si aggiunge. */
+  booking?: unknown;
   firstContactAt?: string | null;
   lastContactAt?: string | null;
   lastMessage?: string;
@@ -1791,7 +1794,13 @@ const MANUAL_LEAD = 'Lead inserito a mano dal CRM';
  * tocca quello dato da un altro numero della stessa scheda. Chi ha già pagato può solo completare il nome scritto al
  * pagamento, perché è quello delle conferme.
  */
-function applyBookingName(p: CrmCustomerProfile, raw: string | undefined, digits: string, orderNames?: Set<string>): void {
+function applyBookingName(
+  p: CrmCustomerProfile,
+  raw: string | undefined,
+  digits: string,
+  orderNames?: Set<string>,
+  lastContactAt?: string | null,
+): void {
   const name = (raw || '').replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 120);
   const words = nameKey(name).split(' ').filter(Boolean);
   if (words.length < 2) return;
@@ -1806,8 +1815,10 @@ function applyBookingName(p: CrmCustomerProfile, raw: string | undefined, digits
   p.fullNamePhone = digits;
   if (name === old) return;
   p.fullName = name;
+  // La data è quella della chat in cui l'ha dato: chi è fermo da settimane non deve risultare attivo oggi.
+  const contact = Date.parse(lastContactAt || '');
   p.activity.unshift({
-    at: new Date().toISOString(),
+    at: new Date(Math.min(Date.now(), Number.isFinite(contact) ? contact : Infinity)).toISOString(),
     kind: 'anagrafica',
     text: old ? `Nome cambiato da «${old}» a «${name}»: è quello dato per la prenotazione` : `Nome dato per la prenotazione: ${name}`,
   });
@@ -1828,10 +1839,15 @@ async function applyOneConciergeLead(
         p.phones.push(digits);
         p.source = p.source || 'whatsapp';
         if (!p.fullName && lead.name) p.fullName = lead.name.slice(0, 120);
-        applyBookingName(p, lead.bookingName, digits, orderNames);
         if (lead.language) p.language = lead.language.slice(0, 24);
         const prev = p.conciergeLead || {};
+        // Due numeri sulla stessa scheda: nome e serata sono quelli della chat più recente.
+        const isLatest = !((Date.parse(lead.lastContactAt || '') || 0) < (Date.parse(prev.lastContactAt || '') || 0));
+        if (isLatest) applyBookingName(p, lead.bookingName, digits, orderNames, lead.lastContactAt);
         const links = new Map((prev.stripeLinks || []).map((l) => [l.id, l]));
+        const told = readChatBooking(lead.booking);
+        const booking = isLatest ? told : prev.booking;
+        const otherNights = keepOtherNights(isLatest ? prev : { booking: told, otherNights: prev.otherNights }, booking);
         for (const l of lead.stripeLinks || []) {
           if (l.id) links.set(l.id, { ...links.get(l.id), ...l, product: l.product?.slice(0, 200), url: l.url?.slice(0, 300) });
         }
@@ -1841,6 +1857,8 @@ async function applyOneConciergeLead(
           lastMessage: (lead.lastMessage || prev.lastMessage || '').slice(0, 500),
           language: lead.language || prev.language,
           request: (lead.request || prev.request || '').slice(0, 1000),
+          ...(booking ? { booking } : {}),
+          ...(otherNights.length ? { otherNights } : {}),
           stripeLinks: [...links.values()].slice(-30),
         };
         // Fase dal bot: link inviato e, se il bot ha visto il pagamento (paidAt), pagato.

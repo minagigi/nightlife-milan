@@ -90,6 +90,7 @@ import {
 } from '../actions';
 import { ContactBlockSection, SharedContactsSection, loadContactBlockView } from './CustomerContactSections';
 import CustomerExtraSections from './CustomerExtraSections';
+import CustomerChatBookings from './CustomerChatBooking';
 import CustomerGuestList, { loadGuestLists } from './CustomerGuestList';
 
 export const dynamic = 'force-dynamic';
@@ -1198,6 +1199,13 @@ export default async function Customer360Page({
           </header>
 
           <CustomerGuestList lists={guestLists} phones={customer.phones} holder={profile?.fullName || customer.fullName} crmPath={crmPath} />
+          <CustomerChatBookings
+            lead={profile?.conciergeLead}
+            holder={profile?.fullName || customer.fullName}
+            phones={customer.phones}
+            paid={customer.paidOrders.map((o) => ({ venue: resolveOrderVenueDisplayName(o), date: orderEventDate(o) }))}
+            lists={guestLists}
+          />
 
           <dl className="c360-kpis">
             <div className="c360-kpi">
