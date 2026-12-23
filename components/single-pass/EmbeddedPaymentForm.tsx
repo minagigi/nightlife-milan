@@ -7,6 +7,7 @@ import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getCheckoutUxCopy, getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
+import { CART_PAYMENT_SDK_URL } from '@/lib/single-pass/paymentSdk';
 import { PAYMENT_METHODS } from './paymentAppearance';
 
 type GatewayError = {
@@ -60,7 +61,7 @@ export function loadPaymentGatewayScript(): Promise<void> {
       return;
     }
     const script = document.createElement('script');
-    script.src = 'https://js.stripe.com/v3/';
+    script.src = CART_PAYMENT_SDK_URL;
     script.async = true;
     const nonce =
       document.querySelector('meta[name="csp-nonce"]')?.getAttribute('content') ||

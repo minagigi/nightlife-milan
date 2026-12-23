@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { Suspense } from 'react';
+import { preconnect, preload } from 'react-dom';
 import { CheckCircle2 } from 'lucide-react';
 import { DEFAULT_LOCALE, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getCheckoutUxCopy } from '@/lib/single-pass/checkoutUx35';
@@ -8,6 +10,7 @@ import { PAY_LINK_ACCEPT_35, PAY_LINK_TAX_ID_35, payLinkAddressLabels } from '@/
 import { fillCopy, getCustomerCopy35, maskEmail, maskPhone } from '@/lib/single-pass/customerCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
+import { PAY_LINK_SDK_URL, PAYMENT_SDK_ORIGIN } from '@/lib/single-pass/paymentSdk';
 import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
 import PayLinkCheckout from '@/components/single-pass/PayLinkCheckout';
 import PayLinkPurchaseTracker from '@/components/single-pass/PayLinkPurchaseTracker';
@@ -35,6 +38,19 @@ export default async function PayLinkPage({
   params: Promise<{ locale: string; session: string }>;
 }) {
   const { locale, session } = await params;
+  // Sent before the session is read, so the browser fetches the payment form in the meantime.
+  preconnect(PAYMENT_SDK_ORIGIN);
+  preload(PAY_LINK_SDK_URL, { as: 'script' });
+  return (
+    <main className="min-h-screen bg-[#050505] text-[#F6F1E7]">
+      <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
+        <PayLinkContent locale={locale} session={session} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function PayLinkContent({ locale, session }: { locale: string; session: string }) {
   const loc = (getLocaleDef(locale)?.code || DEFAULT_LOCALE) as LocaleCode;
   const lp = localePrefix(loc);
   const copy = getSinglePassCopy(loc);
@@ -66,7 +82,6 @@ export default async function PayLinkPage({
       : '';
 
   return (
-    <main className="min-h-screen bg-[#050505] text-[#F6F1E7]">
       <div className={s?.status === 'open' ? 'w-full' : 'mx-auto w-full max-w-xl px-4 pb-16 pt-12'}>
         {s?.status === 'complete' ? (
           <div data-pay-link-thank-you="true">
@@ -254,6 +269,5 @@ export default async function PayLinkPage({
           </PayLinkCheckout>
         )}
       </div>
-    </main>
   );
 }
