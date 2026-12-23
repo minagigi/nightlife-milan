@@ -1,6 +1,8 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { PAY_LINK_SDK_URL } from '@/lib/single-pass/paymentSdk';
+import PaymentFieldsSkeleton from './PaymentFieldsSkeleton';
 import { PAYMENT_APPEARANCE, PAYMENT_METHODS, paymentLocale } from './paymentAppearance';
 
 export type PayLinkDetails = {
@@ -50,7 +52,7 @@ let sdkPromise: Promise<Sdk> | null = null;
 function loadSdk(): Promise<Sdk> {
   sdkPromise ??= new Promise<Sdk>((resolve, reject) => {
     const el = document.createElement('script');
-    el.src = 'https://js.stripe.com/clover/stripe.js';
+    el.src = PAY_LINK_SDK_URL;
     el.async = true;
     el.onload = () => (window.Stripe ? resolve(window.Stripe as unknown as Sdk) : reject(new Error('sdk')));
     el.onerror = () => {
@@ -107,7 +109,10 @@ export default function PayLinkCheckout({
   const [errors, setErrors] = useState<Partial<Record<Field | 'terms', string>>>({});
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState('');
-  const [ready, setReady] = useState(!clientSecret);
+  const [cardReady, setCardReady] = useState(!clientSecret);
+  const [actionsReady, setActionsReady] = useState(!clientSecret);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const ready = cardReady && actionsReady;
   const [total, setTotal] = useState(totalText);
   const box = useRef<HTMLDivElement | null>(null);
   const currencyBox = useRef<HTMLDivElement | null>(null);
@@ -119,6 +124,24 @@ export default function PayLinkCheckout({
     if (!clientSecret) return;
     let dead = false;
     const mounted: Node[] = [];
+    const unmount = () =>
+      mounted.splice(0).forEach((m) => {
+        try {
+          m.destroy();
+        } catch {
+          // Already gone.
+        }
+      });
+    const fail = () => {
+      if (dead) return;
+      dead = true;
+      actions.current = null;
+      unmount();
+      setCardReady(false);
+      setActionsReady(false);
+      setLoadFailed(true);
+      setFailure(labels.retry);
+    };
     // Deferred start: React strict mode mounts twice.
     const timer = setTimeout(async () => {
       try {
@@ -132,12 +155,7 @@ export default function PayLinkCheckout({
         checkout.on('change', (s) => {
           if (!dead && s.total?.total?.amount) setTotal(s.total.total.amount);
         });
-        const loaded = await checkout.loadActions();
-        if (loaded.type !== 'success') throw new Error('actions');
-        if (dead || !box.current) return;
-        actions.current = loaded.actions;
-        const amount = loaded.actions.getSession().total?.total?.amount;
-        if (amount) setTotal(amount);
+        // The fields load while the session is read, not after it.
         const card = checkout.createPaymentElement({
           ...PAYMENT_METHODS,
           wallets: { link: 'never' },
@@ -145,9 +163,10 @@ export default function PayLinkCheckout({
           fields: { billingDetails: { name: 'never', email: 'never', phone: 'never', address: 'never' } },
           terms: { card: 'never', applePay: 'never', googlePay: 'never' },
         });
-        card.on('ready', () => !dead && setReady(true));
-        card.mount(box.current);
         mounted.push(card);
+        card.on('ready', () => !dead && setCardReady(true));
+        card.on('loaderror', fail);
+        card.mount(box.current);
         try {
           if (currencyBox.current) {
             const currency = checkout.createCurrencySelectorElement();
@@ -157,14 +176,21 @@ export default function PayLinkCheckout({
         } catch {
           // Local currency is optional: the price stays in euro.
         }
+        const loaded = await checkout.loadActions();
+        if (dead) return;
+        if (loaded.type !== 'success') return fail();
+        actions.current = loaded.actions;
+        const amount = loaded.actions.getSession().total?.total?.amount;
+        if (amount) setTotal(amount);
+        setActionsReady(true);
       } catch {
-        if (!dead) setFailure(labels.retry);
+        fail();
       }
     }, 0);
     return () => {
       dead = true;
       clearTimeout(timer);
-      mounted.forEach((m) => m.destroy());
+      unmount();
     };
   }, [publishableKey, clientSecret, locale, labels.retry]);
 
@@ -322,8 +348,13 @@ export default function PayLinkCheckout({
           <h2 className="font-display text-2xl font-bold uppercase sm:text-3xl">{labels.stepPayment}</h2>
           {clientSecret && (
             <div className="border border-[#050505] bg-[#FFFFFF] p-4">
-              <div ref={currencyBox} />
-              <div ref={box} className="min-h-[110px]" />
+              <div className="grid" aria-busy={!cardReady && !loadFailed}>
+                <div className="min-w-0 [grid-area:1/1]">
+                  <div ref={currencyBox} />
+                  <div ref={box} className="min-h-[110px]" />
+                </div>
+                {!cardReady && !loadFailed && <PaymentFieldsSkeleton />}
+              </div>
             </div>
           )}
           <div

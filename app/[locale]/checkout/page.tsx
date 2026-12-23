@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import { preconnect, preload } from 'react-dom';
 import SinglePassCheckoutView from '@/components/single-pass/SinglePassCheckoutView';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
 import { fillCopy, getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
+import { CART_PAYMENT_SDK_URL } from '@/lib/single-pass/paymentSdk';
 
 export const dynamic = 'force-dynamic';
 
@@ -28,6 +30,8 @@ export default async function SinglePassCheckoutPage({
   params: Promise<{ locale: string }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
+  preconnect('https://js.stripe.com');
+  preload(CART_PAYMENT_SDK_URL, { as: 'script' });
   const [{ locale }, sp] = await Promise.all([params, searchParams]);
   const loc = (getLocaleDef(locale)?.code || DEFAULT_LOCALE) as LocaleCode;
   const orderParam = typeof sp.order === 'string' ? sp.order : undefined;

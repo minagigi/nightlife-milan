@@ -2,6 +2,7 @@
 
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { loadPaymentGatewayScript } from './EmbeddedPaymentForm';
+import PaymentFieldsSkeleton from './PaymentFieldsSkeleton';
 import { PAYMENT_APPEARANCE, PAYMENT_METHODS, paymentLocale } from './paymentAppearance';
 
 type PayError = {
@@ -46,6 +47,7 @@ const InlineCardFields = forwardRef<
   const elements = useRef<Elements | null>(null);
   const total = useRef({ amount: 0, currency: '' });
   const [failed, setFailed] = useState(false);
+  const [ready, setReady] = useState(false);
   const amount = Math.max(50, Math.round(amountMinor));
   const cur = currency.toLowerCase();
 
@@ -68,6 +70,8 @@ const InlineCardFields = forwardRef<
           terms: { card: 'never', applePay: 'never', googlePay: 'never' },
           fields: { billingDetails: { name: 'never', email: 'never', phone: 'never' } },
         });
+        node.on('ready', () => !dead && setReady(true));
+        node.on('loaderror', () => !dead && setFailed(true));
         node.mount(box.current);
         gateway.current = gw;
         elements.current = els;
@@ -79,6 +83,7 @@ const InlineCardFields = forwardRef<
       dead = true;
       elements.current = null;
       node?.destroy();
+      setReady(false);
     };
   }, [publishableKey, locale]);
 
@@ -116,7 +121,10 @@ const InlineCardFields = forwardRef<
   return (
     <div className="border border-[#050505] bg-[#FFFFFF] p-4" data-inline-card="true">
       {failed && <p role="alert" className="mb-3 text-sm font-bold text-[#991B1B]">{errorText}</p>}
-      <div ref={box} className="min-h-[110px]" />
+      <div className="grid" aria-busy={!ready && !failed}>
+        <div ref={box} className="min-h-[110px] min-w-0 [grid-area:1/1]" />
+        {!ready && !failed && <PaymentFieldsSkeleton />}
+      </div>
     </div>
   );
 });
