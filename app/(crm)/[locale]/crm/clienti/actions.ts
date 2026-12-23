@@ -1,17 +1,24 @@
 'use server';
 
 // Azioni della sezione Clienti e del riquadro Promemoria della scheda: promemoria di ricontatto (salva,
-// rimanda, fatto), nuovo cliente, recapito tolto dalla scheda. Nessun messaggio parte da qui.
+// rimanda, fatto), nuovo cliente, recapito tolto dalla scheda, scheda eliminata. Nessun messaggio parte da qui.
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
-import { addDaysToDay, followUpLabel, removableContacts } from '@/lib/crmClientList';
-import { readCustomerProfile, updateCustomerProfile, type CrmCustomerProfile } from '@/lib/crmCustomer360';
+import { addDaysToDay, cardRemovalBlock, followUpLabel, removableContacts } from '@/lib/crmClientList';
+import {
+  ensureCustomerIndexSwept,
+  readCustomerProfile,
+  removeCustomerFromIndex,
+  updateCustomerProfile,
+  type CrmCustomerProfile,
+} from '@/lib/crmCustomer360';
 import { isCustomerId, normalizeCustomerEmail } from '@/lib/crmIdentity';
 import { isCrmClientiHref, safeCrmBackHref } from '@/lib/crmListParams';
 import { createManualCustomer, loadCustomer360 } from '@/lib/crmOperations';
 import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
+import { readIndexedOrderSummariesOnly } from '@/lib/single-pass/store';
 
 // ---------- Aiuti privati (stessa regola di customer/actions.ts) ----------
 
@@ -208,4 +215,42 @@ export async function removeContactAction(form: FormData): Promise<void> {
     });
   }
   finish(form, id, `Recapito ${label} tolto dalla scheda`, 'anagrafica');
+}
+
+// ---------- Scheda eliminata ----------
+
+/**
+ * Elimina per sempre la scheda di una persona. Solo scrivendo ELIMINA e solo se `cardRemovalBlock` lo permette.
+ * Gli ordini si ricontrollano sull'indice completo: la scheda legge i più recenti e può averne uno non letto.
+ * I blocchi «mai contattare» restano nel loro registro.
+ */
+export async function deleteCustomerCardAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const id = customerIdOf(form);
+  const keep = (reason: string): never => finish(form, id, `Scheda non eliminata: ${reason}.`, 'anagrafica');
+  if (field(form, 'confirmDelete') !== 'ELIMINA') keep('scrivi ELIMINA per confermare');
+
+  // Un secondo profilo della stessa persona fuori dall'elenco la farebbe ricomparire.
+  await ensureCustomerIndexSwept({ force: true });
+  const [{ workspace, customer }, summaries] = await Promise.all([loadCustomer360(id), readIndexedOrderSummariesOnly()]);
+  if (!customer?.profile) return keep('non c’è una scheda salvata');
+  // Scheda già eliminata in un'altra finestra: la ricerca può aver trovato un'altra persona con gli stessi recapiti.
+  if (customer.profile.id !== id) return keep('la scheda è cambiata, ricaricala');
+  if (workspace.unreadOrders) return keep('un ordine non si è letto, riprova tra poco');
+  const inOrders = summaries.some(
+    (o) =>
+      customer.emails.includes(normalizeCustomerEmail(o.email)) || customer.phones.includes(normalizeWhatsappDigits(o.whatsapp)),
+  );
+  if (inOrders) return keep('compare in un ordine');
+  const saved = await readCustomerProfile(id);
+  const reason = cardRemovalBlock(customer, saved ? [saved] : []);
+  if (reason) return keep(reason);
+  await removeCustomerFromIndex(id);
+
+  const base = crmBase(field(form, 'locale'));
+  revalidatePath(base);
+  revalidatePath(`${base}/clienti`);
+  const url = new URL(clientiBack(form), 'https://crm.invalid');
+  url.searchParams.set('esito', 'Scheda eliminata');
+  redirect(`${url.pathname}${url.search}`);
 }

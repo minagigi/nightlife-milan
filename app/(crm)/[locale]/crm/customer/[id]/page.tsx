@@ -16,7 +16,7 @@ import {
   readAbandonedRecoveryState,
 } from '@/lib/crmAbandonedRecovery';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
-import { followUpDay, followUpLabel, followUpStateOf, removableContacts } from '@/lib/crmClientList';
+import { cardRemovalBlock, followUpDay, followUpLabel, followUpStateOf, removableContacts } from '@/lib/crmClientList';
 import { loadContactBlocks } from '@/lib/crmConsent';
 import {
   LEAD_STAGES,
@@ -71,7 +71,7 @@ import { todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import { readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import type { SinglePassOrder, StripePayoutsSnapshot } from '@/lib/single-pass/types';
-import { completeFollowUpAction, removeContactAction, setFollowUpAction } from '../../clienti/actions';
+import { completeFollowUpAction, deleteCustomerCardAction, removeContactAction, setFollowUpAction } from '../../clienti/actions';
 import {
   addCustomerNoteAction,
   confirmReservationDoneAction,
@@ -1499,6 +1499,24 @@ export default async function Customer360Page({
                     Per unire due schede aggiungi qui un recapito dell&apos;altra: diventano una sola.
                   </p>
                 </div>
+              )}
+              {!cardRemovalBlock(customer, holderProfiles) && (
+                <details style={{ marginTop: 16 }}>
+                  <summary>Elimina scheda</summary>
+                  <form action={deleteCustomerCardAction} style={{ display: 'grid', gap: 6 }}>
+                    <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                    <p className="c360-muted" style={{ margin: 0 }}>
+                      Cancella per sempre anagrafica, note e storico. Se la persona scrive di nuovo al Concierge, la scheda si ricrea.
+                    </p>
+                    <label>
+                      Scrivi ELIMINA per confermare
+                      <input type="text" name="confirmDelete" autoComplete="off" required pattern="ELIMINA" />
+                    </label>
+                    <div>
+                      <CrmSubmitButton className="c360-btn c360-btn--accent">Elimina scheda</CrmSubmitButton>
+                    </div>
+                  </form>
+                </details>
               )}
             </section>
           </div>

@@ -6,7 +6,7 @@ import {
   type ContactBlockEffectiveLevel,
   type ContactBlocks,
 } from '@/lib/crmConsent';
-import { LEAD_STAGES, isLeadStage, type Customer360, type LeadStage } from '@/lib/crmCustomer360';
+import { LEAD_STAGES, isLeadStage, type CrmCustomerProfile, type Customer360, type LeadStage } from '@/lib/crmCustomer360';
 import { normalizeCustomerEmail } from '@/lib/crmIdentity';
 import {
   parsePageParam,
@@ -379,4 +379,21 @@ export function removableContacts(
     else if (holders.some((p) => p.tokens.size <= 1)) reason = 'è l’unico recapito di una scheda unita a questa';
     return { kind, value, removable: !reason, reason };
   });
+}
+
+/**
+ * Perché la scheda non si può eliminare; stringa vuota = si può. Con un ordine, un carrello o un link di pagamento
+ * la persona resta comunque nel CRM. Una scheda unita non si elimina: potrebbe tenere dentro un'altra persona.
+ * `profiles`: i profili salvati della persona, letti per intero.
+ */
+export function cardRemovalBlock(
+  customer: Pick<Customer360, 'orders' | 'carts' | 'profile' | 'profileIds'>,
+  profiles: Array<Pick<CrmCustomerProfile, 'conciergeLead'>>,
+): string {
+  if (customer.orders.length > 0) return 'ha un ordine';
+  if (customer.carts.length > 0) return 'ha un carrello';
+  if (!customer.profile) return 'non c’è una scheda salvata';
+  if (profiles.length > 1 || (customer.profileIds || []).length > 1) return 'è unita ad altre schede, prima vanno divise';
+  if (profiles.some((p) => (p.conciergeLead?.stripeLinks || []).length > 0)) return 'ha ricevuto un link di pagamento';
+  return '';
 }
