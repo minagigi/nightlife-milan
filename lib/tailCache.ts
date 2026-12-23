@@ -8,14 +8,20 @@
  *
  * Restano ISR le pagine che si rileggono davvero (italiano e inglese non passate) e ogni pagina
  * aperta con parametri nell'indirizzo (annunci: gclid, fbclid, utm), perché la cache ISR ignora
- * i parametri e quella CDN no. L'indirizzo pubblico e il contenuto non cambiano mai.
+ * i parametri e quella CDN no. Resta ISR in ogni lingua anche la pagina madre di Capodanno: pesa
+ * il 5-6% delle scritture ma generarla da zero costa fino a 9 secondi. L'indirizzo pubblico e il
+ * contenuto non cambiano mai.
  */
+import { resolveCapodannoCategoryIdByLocalizedSlug } from '@/lib/capodanno/routes';
 import { enabledLocaleCodes } from '@/lib/i18n/locales';
 
 export const TAIL_SEGMENT = 'coda';
 
 /** Lingue che restano in ISR: raccolgono circa tre quarti delle letture utili. */
 export const ISR_LOCALES: ReadonlySet<string> = new Set(['it', 'en']);
+
+/** Pagine madri di Capodanno che restano in ISR in tutte le lingue (id di lib/capodanno/routes). */
+export const ISR_CAPODANNO_CATEGORIES: ReadonlySet<string> = new Set(['capodanno-2027']);
 
 /** Sottopagine fisse di /events: hanno una pagina loro, non passano da [slug]. */
 export const EVENTS_STATIC_CHILDREN: ReadonlySet<string> = new Set([
@@ -61,6 +67,7 @@ export function tailPathFor(internalPath: string, search = '', nowMs = Date.now(
   const [, locale, kind, slug] = match;
   if (!LOCALES_SET.has(locale)) return null;
   if (kind === 'events' && EVENTS_STATIC_CHILDREN.has(slug)) return null;
+  if (kind === 'events' && ISR_CAPODANNO_CATEGORIES.has(resolveCapodannoCategoryIdByLocalizedSlug(slug, locale) ?? '')) return null;
   const params = new URLSearchParams(search);
   params.delete('_rsc');
   if (params.size > 0) return null;

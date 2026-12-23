@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 
+import { capodannoCategoryPath } from '../lib/capodanno/routes';
+import { enabledLocaleCodes } from '../lib/i18n/locales';
 import {
   EVENTS_STATIC_CHILDREN,
   publicPathFromTail,
@@ -15,13 +17,20 @@ const NOW = Date.UTC(2026, 11, 23, 9);
 const root = path.resolve(__dirname, '..');
 
 test('le altre lingue vanno sulla coda, italiano e inglese non passati restano ISR', () => {
-  assert.equal(tailPathFor('/de/events/silvester-mailand-2027', '', NOW), '/de/coda/events/silvester-mailand-2027');
+  assert.equal(tailPathFor('/de/events/silvester-dinner-in-mailand-2027', '', NOW), '/de/coda/events/silvester-dinner-in-mailand-2027');
   assert.equal(tailPathFor('/zh/guides/abc', '', NOW), '/zh/coda/guides/abc');
   assert.equal(tailPathFor('/ar/clubs/just-me', '', NOW), '/ar/coda/clubs/just-me');
   assert.equal(tailPathFor('/it/events/eventi-capodanno-milano-2027', '', NOW), null);
   assert.equal(tailPathFor('/en/events/new-years-eve-events-in-milan-2027', '', NOW), null);
   assert.equal(tailPathFor('/it/clubs/just-me-milano', '', NOW), null);
   assert.equal(tailPathFor('/en/guides/x', '', NOW), null);
+});
+
+test('la pagina madre di Capodanno resta ISR in tutte le lingue', () => {
+  for (const locale of enabledLocaleCodes) {
+    const slug = capodannoCategoryPath('capodanno-2027', locale).split('/').filter(Boolean).pop()!;
+    assert.equal(tailPathFor(`/${locale}/events/${slug}`, '', NOW), null, `${locale} ${slug}`);
+  }
 });
 
 test('gli eventi passati vanno sulla coda in ogni lingua, con due giorni di margine', () => {
@@ -33,9 +42,9 @@ test('gli eventi passati vanno sulla coda in ogni lingua, con due giorni di marg
 
 test('gli arrivi da annuncio restano ISR: la cache CDN distinguerebbe ogni gclid', () => {
   for (const q of ['?gclid=abc', '?fbclid=1', '?utm_source=meta', '?utm_source=x&_rsc=1']) {
-    assert.equal(tailPathFor('/de/events/silvester-mailand-2027', q, NOW), null, q);
+    assert.equal(tailPathFor('/de/events/silvester-dinner-in-mailand-2027', q, NOW), null, q);
   }
-  assert.equal(tailPathFor('/de/events/silvester-mailand-2027', '?_rsc=1ab', NOW), '/de/coda/events/silvester-mailand-2027');
+  assert.equal(tailPathFor('/de/events/silvester-dinner-in-mailand-2027', '?_rsc=1ab', NOW), '/de/coda/events/silvester-dinner-in-mailand-2027');
 });
 
 test('sottopagine fisse, elenchi e rotte interne non vengono toccati', () => {
