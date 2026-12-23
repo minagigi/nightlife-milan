@@ -389,7 +389,9 @@ function rewriteToTail(request: NextRequest, internalUrl: URL, csp: string): Nex
   if (!tailPath) return null;
   const res = NextResponse.rewrite(new URL(tailPath, request.url));
   res.headers.set('Content-Security-Policy', csp);
-  res.headers.set('Vercel-CDN-Cache-Control', tailCdnCacheControl(tailPath));
+  // Solo CDN-Cache-Control: misurato il 23 dic 2026, dal middleware Vercel ignora
+  // Vercel-CDN-Cache-Control e Cache-Control (sempre MISS) e rispetta questa.
+  res.headers.set('CDN-Cache-Control', tailCdnCacheControl(tailPath));
   return res;
 }
 

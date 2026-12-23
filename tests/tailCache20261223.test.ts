@@ -40,7 +40,7 @@ test('gli eventi passati vanno sulla coda in ogni lingua, con due giorni di marg
   assert.equal(tailPathFor('/it/events/festa-bresh-2026-12-27', '', NOW), null);
 });
 
-test('gli arrivi da annuncio restano ISR: la cache CDN distinguerebbe ogni gclid', () => {
+test('gli arrivi da annuncio restano ISR: i parametri non entrano nella copia comune', () => {
   for (const q of ['?gclid=abc', '?fbclid=1', '?utm_source=meta', '?utm_source=x&_rsc=1']) {
     assert.equal(tailPathFor('/de/events/silvester-dinner-in-mailand-2027', q, NOW), null, q);
   }
@@ -84,4 +84,10 @@ test('le gemelle non dichiarano ISR e next.config tiene i metadati nell’head',
     assert.doesNotMatch(src, /export (const revalidate|async function generateStaticParams|const dynamic\b)/);
   }
   assert.match(fs.readFileSync(path.join(root, 'next.config.ts'), 'utf8'), /htmlLimitedBots: \/\.\*\//);
+});
+
+test('il middleware usa CDN-Cache-Control, l’unica intestazione che Vercel rispetta da lì', () => {
+  const src = fs.readFileSync(path.join(root, 'middleware.ts'), 'utf8').replace(/\/\/[^\n]*/g, '');
+  assert.match(src, /headers\.set\('CDN-Cache-Control', tailCdnCacheControl\(/);
+  assert.doesNotMatch(src, /Vercel-CDN-Cache-Control/);
 });

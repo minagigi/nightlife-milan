@@ -7,8 +7,8 @@
  * Sulle schede evento solo il 7% delle richieste ritrovava la copia salvata.
  *
  * Restano ISR le pagine che si rileggono davvero (italiano e inglese non passate) e ogni pagina
- * aperta con parametri nell'indirizzo (annunci: gclid, fbclid, utm), perché la cache ISR ignora
- * i parametri e quella CDN no. Resta ISR in ogni lingua anche la pagina madre di Capodanno: pesa
+ * aperta con parametri nell'indirizzo (annunci: gclid, fbclid, utm): resa a richiesta, i parametri
+ * del primo visitatore finirebbero nella copia comune. Resta ISR in ogni lingua anche la pagina madre di Capodanno: pesa
  * il 5-6% delle scritture ma generarla da zero costa fino a 9 secondi. L'indirizzo pubblico e il
  * contenuto non cambiano mai.
  */
