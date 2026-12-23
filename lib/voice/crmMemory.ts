@@ -48,7 +48,7 @@ export async function readVoiceMemory(digits: string, fullName: string): Promise
 
 async function voiceCustomerId(digits: string, fullName: string): Promise<string | null> {
   const id = await customerIdByPhone(digits);
-  return id || createManualCustomer({ fullName, phone: digits, leadStage: 'nuovo_lead' });
+  return id || createManualCustomer({ fullName, phone: digits, leadStage: 'nuovo_lead', nameBy: 'cliente' });
 }
 
 export async function saveVoiceCall(digits: string, fullName: string, transcript: string): Promise<string | null> {

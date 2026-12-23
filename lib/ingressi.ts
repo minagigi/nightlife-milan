@@ -340,7 +340,10 @@ export async function searchDoor(event: IngressiEvent, q: string) {
     .map((t) => ({ code: t.code, name: t.name, sex: t.sex, table: t.table, status: t.status, door: Boolean(t.door), in: Boolean(entries[t.code]) }));
 }
 
-/** Persone, non QR: per ogni numero di telefono vale il maggiore tra quante ne ha dette in chat e i nomi in lista. */
+/**
+ * Persone, non QR: per ogni numero di telefono vale il maggiore tra quante ne ha dette in chat e i nomi in lista.
+ * Chi lo staff ha annullato non è più tra le persone dette.
+ */
 export function peopleTotals(tickets: Ticket[]) {
   const bookings = new Map<string, { names: number; party: number; invite: boolean }>();
   for (const t of tickets) {
@@ -349,8 +352,11 @@ export function peopleTotals(tickets: Ticket[]) {
     bookings.set(t.phone, { names: b.names + 1, party: Math.max(b.party, t.party || 0), invite: b.invite && Boolean(t.invite) });
   }
   const out = { totale: 0, confermate: 0, invitate: 0, senzaNome: 0, prenotazioni: bookings.size };
-  for (const b of bookings.values()) {
-    const people = Math.max(b.names, b.party);
+  for (const [phone, b] of bookings) {
+    const mine = b.party > b.names ? tickets.filter((t) => t.phone === phone) : [];
+    const here = new Set(mine.filter((t) => t.status !== 'annullato').map((t) => nameKey(t.name)));
+    const gone = new Set(mine.map((t) => nameKey(t.name)).filter((name) => !here.has(name)));
+    const people = Math.max(b.names, b.party - gone.size);
     out.totale += people;
     out.senzaNome += people - b.names;
     out[b.invite ? 'invitate' : 'confermate'] += people;
@@ -384,13 +390,14 @@ const isUnnamed = (t: Ticket) => /^Ospite \d+ di /.test(t.name);
 /** La prenotazione di una persona nella lista della serata, dai suoi numeri di telefono. */
 export function bookingOf(tickets: Ticket[], phones: string[], holder: string): GuestListBooking | null {
   const mine = new Set(phones.map((p) => normalizeWhatsappDigits(p)).filter(Boolean));
-  const live = tickets.filter((t) => t.status !== 'annullato' && mine.has(normalizeWhatsappDigits(t.phone)));
+  const own = tickets.filter((t) => mine.has(normalizeWhatsappDigits(t.phone)));
+  const live = own.filter((t) => t.status !== 'annullato');
   if (live.length === 0) return null;
   const first = nameKey(holder);
   const guests = live
     .filter((t) => !isUnnamed(t))
     .sort((a, b) => Number(nameKey(b.name) === first) - Number(nameKey(a.name) === first));
-  const { totale } = peopleTotals(live);
+  const { totale } = peopleTotals(own);
   return { guests, people: totale, missing: Math.max(0, totale - guests.length), invitedOnly: live.every((t) => t.invite) };
 }
 

@@ -60,11 +60,25 @@ test('dal 24 dicembre salvare solo l’email non blocca il nome', async () => {
   assert.equal((await card()).profile.fullName, 'Zara Monti');
 });
 
-test('un nome scritto dallo staff non si tocca, nemmeno nelle schede vecchie', async () => {
+test('un nome scritto dallo staff non si sostituisce, nemmeno nelle schede vecchie: se è una parola sola si completa', async () => {
   clearMemoryStoreForTests();
   await createManualCustomer({ fullName: 'Ugo', phone: PHONE });
-  await lead({ bookingName: 'Ugo Pini' });
+  await lead({ bookingName: 'Lia Conti' });
   assert.equal((await card()).profile.fullName, 'Ugo');
+  await lead({ bookingName: 'Ugo Pini' });
+  assert.equal((await card()).profile.fullName, 'Ugo Pini');
+  await lead({ bookingName: 'Ugo Pini Serra' });
+  assert.equal((await card()).profile.fullName, 'Ugo Pini');
+
+  // Scheda WhatsApp di prima del 24 dicembre, nome messo dallo staff con «Nuovo lead».
+  clearMemoryStoreForTests();
+  await lead({ name: '' });
+  await updateCustomerProfile((await card()).entry.id, (p) => {
+    p.fullName = 'Ugo Vecchio';
+    p.activity.unshift({ at: '2026-12-10T09:00:00.000Z', kind: 'lead', text: 'Lead inserito a mano dal CRM' });
+  });
+  await lead({ bookingName: 'Ugo Pini' });
+  assert.equal((await card()).profile.fullName, 'Ugo Vecchio');
 
   clearMemoryStoreForTests();
   await lead({ name: 'Ugo Vecchio' });
@@ -73,6 +87,13 @@ test('un nome scritto dallo staff non si tocca, nemmeno nelle schede vecchie', a
   });
   await lead({ bookingName: 'Ugo Pini' });
   assert.equal((await card()).profile.fullName, 'Ugo Vecchio');
+});
+
+test('il nome detto al telefono con Luis è del cliente: per la prenotazione lo cambia', async () => {
+  clearMemoryStoreForTests();
+  await createManualCustomer({ fullName: 'Zara Zeta', phone: PHONE, nameBy: 'cliente' });
+  await lead({ bookingName: 'Zara Monti' });
+  assert.equal((await card()).profile.fullName, 'Zara Monti');
 });
 
 test('il nome scritto al pagamento si completa ma non si sostituisce: è quello delle conferme', async () => {
@@ -91,6 +112,22 @@ test('il nome scritto al pagamento si completa ma non si sostituisce: è quello 
   assert.equal((await card()).profile.fullName, 'Ivo Maria Galli');
   await lead({ bookingName: 'Lia Conti' });
   assert.equal((await card()).profile.fullName, 'Ivo Maria Galli');
+});
+
+test('un link del Concierge non pagato porta il soprannome e non blocca il nome vero; una volta pagato sì', async () => {
+  const link = (paidAt: string | null) => ({
+    id: 'NLM-CONC-20261223-PROVA1', status: paidAt ? 'paid' : 'pending_payment', createdAt: '2026-12-23T10:00:00.000Z', paidAt,
+    updatedAt: '2026-12-23T10:00:00.000Z', items: [], subtotalBaseCents: 0, feeCents: 0, totalCents: 0, feeRate: 0.2, totalHeadcount: 2,
+    presentmentCurrency: 'EUR', presentmentTotalMinor: 0, salesSource: 'whatsapp_concierge_stripe',
+    customer: { fullName: 'Lupo di notte', email: 'lupo@example.com', whatsapp: `+${PHONE}`, age: 0, spokenLanguages: ['it'] },
+  }) as unknown as SinglePassOrder;
+  for (const [paidAt, expected] of [[null, 'Zara Monti'], ['2026-12-23T10:05:00.000Z', 'Lupo di notte']] as const) {
+    clearMemoryStoreForTests();
+    await saveOrder(link(paidAt));
+    await lead({ name: 'Lupo di notte' });
+    await lead({ bookingName: 'Zara Monti' });
+    assert.equal((await card()).profile.fullName, expected);
+  }
 });
 
 test('due numeri sulla stessa scheda: il nome lo cambia solo quello che lo ha dato', async () => {
@@ -113,11 +150,18 @@ test('in scheda: chi ha prenotato per primo, chi si aggiunge, quante persone son
   ];
   const b = bookingOf(list, ['+39 340 000 0001'], 'monti zara')!;
   assert.deepEqual(b.guests.map((g) => g.name), ['Zara Monti', 'Lia Conti']);
-  assert.deepEqual([b.people, b.missing, b.invitedOnly], [4, 2, false]);
+  // Ne aveva dette 4, Ada l'ha annullata lo staff: restano 3, e manca un nome.
+  assert.deepEqual([b.people, b.missing, b.invitedOnly], [3, 1, false]);
   assert.equal(bookingOf(list, ['393401111111'], 'Zara Monti'), null);
   assert.equal(bookingOf(list, [''], 'Zara Monti'), null);
   assert.equal(bookingOf([t({ status: 'annullato' })], [PHONE], 'Zara Monti'), null);
   assert.equal(bookingOf([t({ invite: true })], [PHONE], 'Zara Monti')!.invitedOnly, true);
+  // Lo staff annulla l'amica: non è un nome che manca. Se poi torna in lista, conta di nuovo.
+  const lia = t({ name: 'Lia Conti', party: 2, status: 'annullato' });
+  const one = bookingOf([t({ party: 2 }), lia], [PHONE], '')!;
+  assert.deepEqual([one.people, one.missing], [1, 0]);
+  const back = bookingOf([t({ party: 3 }), lia, t({ name: 'Lia Conti', party: 3 })], [PHONE], '')!;
+  assert.deepEqual([back.people, back.missing], [3, 1]);
   // Più nomi di quante persone aveva detto: vale il numero dei nomi.
   assert.equal(bookingOf([t({ party: 1 }), t({ name: 'Lia Conti', party: 1 })], [PHONE], '')!.people, 2);
 });

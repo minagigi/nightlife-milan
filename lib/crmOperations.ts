@@ -1744,6 +1744,8 @@ export async function applyConciergeLeads(
   if (leads.some((l) => l.bookingName)) {
     for (const s of summaries) {
       if (!s.fullName || s.fullName === 'Cliente Stripe') continue;
+      // Un link del Concierge non ancora pagato porta il soprannome WhatsApp messo dal bot, non un nome scritto dal cliente.
+      if (s.salesSource === 'whatsapp_concierge_stripe' && !s.paidAt) continue;
       const owner = resolveId({ email: s.email, phone: s.whatsapp });
       orderNames.set(owner, (orderNames.get(owner) || new Set()).add(nameKey(s.fullName)));
     }
@@ -1781,23 +1783,26 @@ export async function applyConciergeLeads(
 
 /** Da qui in poi `fullNameBy` dice chi ha scritto il nome. */
 const NAME_AUTHOR_SINCE = '2026-12-24';
+const MANUAL_LEAD = 'Lead inserito a mano dal CRM';
 
 /**
  * Il nome dato per la prenotazione vale più del soprannome WhatsApp (Luigi, 23 dic 2026: «vanno cambiati anche nella
- * scheda cliente i nomi»). Non tocca un nome scritto dallo staff, né quello dato da un altro numero della stessa
- * scheda. Chi ha già un ordine può solo completare il nome scritto al pagamento, perché è quello delle conferme.
+ * scheda cliente i nomi»). Di un nome scritto dallo staff completa solo quello di una parola («Ugo» → «Ugo Pini»); non
+ * tocca quello dato da un altro numero della stessa scheda. Chi ha già pagato può solo completare il nome scritto al
+ * pagamento, perché è quello delle conferme.
  */
 function applyBookingName(p: CrmCustomerProfile, raw: string | undefined, digits: string, orderNames?: Set<string>): void {
   const name = (raw || '').replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 120);
   const words = nameKey(name).split(' ').filter(Boolean);
   if (words.length < 2) return;
   const old = p.fullName || '';
-  if (p.fullNameBy === 'staff' || (p.fullNameBy === 'cliente' && p.fullNamePhone !== digits)) return;
+  if (p.fullNameBy === 'cliente' && p.fullNamePhone !== digits) return;
   // Schede di prima del 24 dic 2026: che il nome sia dello staff si capisce solo da qui.
-  const staffEdited = (a: CrmActivity) => a.text === STAFF_PROFILE_EDIT && a.at < NAME_AUTHOR_SINCE;
-  if (!p.fullNameBy && old.trim().includes(' ') && (p.source === 'manuale' || p.activity.some(staffEdited))) return;
+  const byStaff = (a: CrmActivity) => (a.text === STAFF_PROFILE_EDIT || a.text === MANUAL_LEAD) && a.at < NAME_AUTHOR_SINCE;
+  const staffName = Boolean(old) && (p.fullNameBy === 'staff' || (!p.fullNameBy && (p.source === 'manuale' || p.activity.some(byStaff))));
+  if (staffName && !words.includes(nameKey(old))) return;
   if (orderNames?.size && ![...orderNames].some((o) => o.split(' ').every((w) => words.includes(w)))) return;
-  p.fullNameBy = 'cliente';
+  p.fullNameBy = staffName ? 'staff' : 'cliente';
   p.fullNamePhone = digits;
   if (name === old) return;
   p.fullName = name;
@@ -2175,6 +2180,8 @@ export async function createManualCustomer(input: {
   phone?: string;
   request?: string;
   leadStage?: string;
+  /** Chi ha dato il nome: lo staff, se non è detto altro. */
+  nameBy?: 'staff' | 'cliente';
 }): Promise<string | null> {
   const fullName = input.fullName.trim().slice(0, 120);
   const email = (input.email || '').trim().toLowerCase();
@@ -2195,7 +2202,8 @@ export async function createManualCustomer(input: {
   await updateCustomerProfile(id, (p) => {
     if (!p.fullName) {
       p.fullName = fullName;
-      p.fullNameBy = 'staff';
+      p.fullNameBy = input.nameBy || 'staff';
+      if (input.nameBy === 'cliente') p.fullNamePhone = phone;
     }
     if (email) p.emails.push(email);
     if (phone) p.phones.push(phone);
@@ -2210,7 +2218,7 @@ export async function createManualCustomer(input: {
     if (input.request?.trim()) {
       p.notes.unshift({ id: `note_${crypto.randomBytes(6).toString('hex')}`, at: nowIso, text: input.request.trim().slice(0, 2000) });
     }
-    p.activity.unshift({ at: nowIso, kind: 'lead', text: 'Lead inserito a mano dal CRM' });
+    p.activity.unshift({ at: nowIso, kind: 'lead', text: MANUAL_LEAD });
   });
   return id;
 }
