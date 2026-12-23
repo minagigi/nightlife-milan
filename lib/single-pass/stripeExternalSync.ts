@@ -7,12 +7,14 @@ import { onOrderPaid } from '@/lib/crmFulfillment';
 import {
   NLM_CRM_MIN_ORDER_UNIX,
   getOrderById,
+  isCrmExcludedMetadata,
   listAllCartDrafts,
   purgePreNov1OrdersFromStore,
   saveOrder,
 } from './store';
 import {
   buildExternalOrderFromStripe,
+  idOf,
   mergeExternalOrder,
   shouldIgnoreOtherStripeObject,
   type StripeChargeLike,
@@ -207,6 +209,20 @@ async function handleSiteSession(
   return { orderId: existing.id, action: 'site_order', becamePaid: false };
 }
 
+/**
+ * Cliente di un servizio venduto a terzi: una sua pagina di pagamento su Stripe porta `crm=escludi`.
+ * Rinnovi dell'abbonamento, fatture e link successivi non ereditano il segno, ma il cliente Stripe è lo stesso.
+ * Chi compra una serata non arriva qui: i link del concierge e il checkout del sito non creano clienti Stripe.
+ */
+async function isExcludedStripeCustomer(customer: string | { id?: string } | null | undefined): Promise<boolean> {
+  const id = idOf(customer);
+  if (!id) return false;
+  const sessions = await stripeGet<{ data?: Array<{ metadata?: Record<string, string> | null }> }>(
+    `checkout/sessions?customer=${encodeURIComponent(id)}&limit=100`,
+  );
+  return (sessions?.data || []).some((s) => isCrmExcludedMetadata(s.metadata));
+}
+
 export async function ingestCheckoutSession(
   sessionOrId: StripeCheckoutSessionLike | string,
   opts: { silentBackfill?: boolean } = {},
@@ -218,7 +234,7 @@ export async function ingestCheckoutSession(
   if (site) return site;
   const fxToEur = await resolveFxToEurForStripe({ session });
   const fresh = buildExternalOrderFromStripe({ session, fxToEur });
-  if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
+  if (!fresh || (await isExcludedStripeCustomer(session.customer))) return { orderId: null, action: 'skipped', becamePaid: false };
   const outcome = await persistExternalOrder(fresh, opts);
   // Link creato da Luis in chiamata: il bot non lo conosce, quindi conferma email + WhatsApp parte da qui.
   if (outcome.becamePaid && outcome.orderId && !opts.silentBackfill && session.metadata?.canale === VOICE_PAY_CHANNEL) {
@@ -248,6 +264,7 @@ export async function ingestPaymentIntent(
   if (sessionId) return ingestCheckoutSession(sessionId, opts);
 
   let invoiceSession: StripeCheckoutSessionLike | null = null;
+  let excludedInvoice = false;
   if (pi.invoice && typeof pi.invoice === 'string') {
     try {
       const inv = await stripeGet<{
@@ -258,9 +275,13 @@ export async function ingestPaymentIntent(
         customer_phone?: string | null;
         currency?: string | null;
         amount_paid?: number;
+        metadata?: Record<string, string> | null;
+        subscription_details?: { metadata?: Record<string, string> | null } | null;
         lines?: { data?: Array<{ description?: string | null; amount?: number; quantity?: number | null }> };
       }>(`invoices/${encodeURIComponent(pi.invoice)}`);
       if (inv) {
+        // Il metadata dell'abbonamento arriva sulla fattura, mai sul PaymentIntent.
+        excludedInvoice = isCrmExcludedMetadata(inv.metadata) || isCrmExcludedMetadata(inv.subscription_details?.metadata);
         invoiceSession = {
           id: pi.id,
           created: pi.created,
@@ -290,10 +311,11 @@ export async function ingestPaymentIntent(
     }
   }
 
+  if (excludedInvoice) return { orderId: null, action: 'skipped', becamePaid: false };
   const buildInput = invoiceSession ? { session: invoiceSession, paymentIntent: pi } : { paymentIntent: pi };
   const fxToEur = await resolveFxToEurForStripe(buildInput);
   const fresh = buildExternalOrderFromStripe({ ...buildInput, fxToEur });
-  if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
+  if (!fresh || (await isExcludedStripeCustomer(pi.customer))) return { orderId: null, action: 'skipped', becamePaid: false };
   return persistExternalOrder(fresh, opts);
 }
 

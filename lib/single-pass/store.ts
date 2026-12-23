@@ -46,6 +46,11 @@ export function isNonNightlifeSaleText(...texts: Array<string | null | undefined
   return texts.some((t) => Boolean(t) && NON_NIGHTLIFE_SALE_RE.test(String(t)));
 }
 
+/** Segno messo su Stripe (link, sessione, abbonamento) per i servizi venduti a terzi: `crm=escludi`. */
+export function isCrmExcludedMetadata(metadata: Record<string, string> | null | undefined): boolean {
+  return /^(escludi|exclude|no)$/i.test((metadata?.crm || '').trim());
+}
+
 function isNonNightlifeExternalEntry(entry: {
   id: string;
   itemSummary?: string;
@@ -54,7 +59,7 @@ function isNonNightlifeExternalEntry(entry: {
 }): boolean {
   if (entry.id.startsWith('NLM-SP-')) return false;
   const meta = entry.stripe?.metadata || {};
-  if (/^(escludi|exclude|no)$/i.test((meta.crm || '').trim())) return true;
+  if (isCrmExcludedMetadata(meta)) return true;
   return isNonNightlifeSaleText(
     entry.itemSummary,
     ...(entry.items || []).flatMap((i) => [i.title, i.venueName]),

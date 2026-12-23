@@ -6,7 +6,7 @@ import { normalizeSpokenLanguageToIso } from '@/lib/crmMessageTemplates';
 import { parseEventDateToIso } from '@/lib/eventDateParse';
 import type { LocaleCode } from '@/lib/i18n/locales';
 import { minorUnitsToDisplayNumber } from './currency';
-import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX, isNonNightlifeSaleText } from './store';
+import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX, isCrmExcludedMetadata, isNonNightlifeSaleText } from './store';
 import type {
   OrderSalesSource,
   OrderStripeDetails,
@@ -167,7 +167,13 @@ const LANGUAGE_NAMES: Record<string, string> = {
 
 const SUPPORTED_ORDER_LOCALES = new Set(['it', 'en', 'fr', 'de', 'es', 'pt']);
 
-function idOf(value: string | { id?: string } | null | undefined): string | null {
+/**
+ * Software venduto a terzi sullo stesso conto (23 dic 2026). Sta qui e non nel filtro degli ordini salvati,
+ * perché quello cancella: una riga scambiata per errore si recupera con una nuova sincronizzazione.
+ */
+const SOFTWARE_SERVICE_RE = /\bai\s+(?:sales\s+)?agent\b|\bagente\s+(?:di\s+vendita|ia|whatsapp)\b|\bchatbot\b/i;
+
+export function idOf(value: string | { id?: string } | null | undefined): string | null {
   if (!value) return null;
   return typeof value === 'string' ? value : value.id || null;
 }
@@ -391,15 +397,17 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
       ? plinkObj.line_items.data
       : [];
   // Servizi venduti a terzi (pubblicità, sponsorizzazioni) o link marcati crm=escludi: fuori dal CRM.
+  const saleTexts = [
+    metadata.evento,
+    metadata.prodotto,
+    metadata.servizio,
+    pi?.description,
+    ...rawLines.map((l) => lineName(l)),
+  ];
   if (
-    /^(escludi|exclude|no)$/i.test((metadata.crm || '').trim()) ||
-    isNonNightlifeSaleText(
-      metadata.evento,
-      metadata.prodotto,
-      metadata.servizio,
-      pi?.description,
-      ...rawLines.map((l) => lineName(l)),
-    )
+    isCrmExcludedMetadata(metadata) ||
+    isNonNightlifeSaleText(...saleTexts) ||
+    saleTexts.some((t) => Boolean(t) && SOFTWARE_SERVICE_RE.test(String(t)))
   ) {
     return null;
   }
