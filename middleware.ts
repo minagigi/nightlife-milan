@@ -40,6 +40,7 @@ import {
   isTemporarilyHiddenGuideSlug,
 } from '@/lib/temporarilyHiddenVenues';
 import { halloweenPath } from '@/lib/halloween/routes';
+import { publicPathFromTail, tailCdnCacheControl, tailPathFor } from '@/lib/tailCache';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
 import {
   CRM_SESSION_COOKIE,
@@ -379,6 +380,19 @@ async function guardCrmRoute(
   return null;
 }
 
+/**
+ * Pagine di coda (altre lingue ed eventi passati): rotta gemella dinamica con copia nella CDN,
+ * così un deploy non le fa riscrivere tutte nella cache ISR. Vedi lib/tailCache.ts.
+ */
+function rewriteToTail(request: NextRequest, internalUrl: URL, csp: string): NextResponse | null {
+  const tailPath = tailPathFor(internalUrl.pathname, request.nextUrl.search);
+  if (!tailPath) return null;
+  const res = NextResponse.rewrite(new URL(tailPath, request.url));
+  res.headers.set('Content-Security-Policy', csp);
+  res.headers.set('Vercel-CDN-Cache-Control', tailCdnCacheControl(tailPath));
+  return res;
+}
+
 function nextWithCsp(
   request: NextRequest,
   csp: string,
@@ -386,6 +400,8 @@ function nextWithCsp(
   strictNonce = true,
 ): NextResponse {
   if (!strictNonce) {
+    const tail = rewriteToTail(request, request.nextUrl, csp);
+    if (tail) return tail;
     const res = NextResponse.next();
     res.headers.set('Content-Security-Policy', csp);
     return res;
@@ -408,6 +424,8 @@ function rewriteWithCsp(
   strictNonce = true,
 ): NextResponse {
   if (!strictNonce) {
+    const tail = rewriteToTail(request, rewriteUrl, csp);
+    if (tail) return tail;
     const res = NextResponse.rewrite(rewriteUrl);
     res.headers.set('Content-Security-Policy', csp);
     return res;
@@ -455,6 +473,14 @@ export async function middleware(request: NextRequest) {
         'Content-Security-Policy': STATIC_STRICT_CSP,
       },
     });
+  }
+
+  // La rotta interna /xx/coda/… non ha un indirizzo suo: chi la apre a mano va a quella pubblica.
+  const tailPublicPath = publicPathFromTail(pathname);
+  if (tailPublicPath) {
+    const redirectUrl = new URL(tailPublicPath, request.url);
+    redirectUrl.search = request.nextUrl.search;
+    return NextResponse.redirect(redirectUrl, 308);
   }
 
   const nonce = generateCspNonce();

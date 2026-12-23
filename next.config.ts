@@ -277,6 +277,9 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.nightlifemilan.com', pathname: '/**' },
     ],
   },
+  // Title, canonical e hreflang sempre dentro <head>, anche nelle pagine rese a richiesta:
+  // senza questa riga Next li manda in streaming nel <body> e la copia in CDN varrebbe anche per Google.
+  htmlLimitedBots: /.*/,
   transpilePackages: ['motion'],
   experimental: {
     optimizePackageImports: ['motion', 'lucide-react'],
