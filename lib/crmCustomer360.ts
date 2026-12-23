@@ -119,12 +119,19 @@ export type CrmConciergeLead = {
   }>;
 };
 
+/** Riga dello storico quando lo staff salva l'anagrafica. */
+export const STAFF_PROFILE_EDIT = 'Anagrafica modificata dallo staff';
+
 export type CrmCustomerProfile = {
   version: 1;
   id: string;
   createdAt: string;
   updatedAt: string;
   fullName?: string;
+  /** Chi ha deciso il nome: lo staff a mano (non si tocca più) o la persona, dando i nomi della prenotazione. */
+  fullNameBy?: 'staff' | 'cliente';
+  /** Numero (sole cifre) da cui la persona ha dato il nome: un altro numero della stessa scheda non lo cambia. */
+  fullNamePhone?: string;
   emails: string[];
   phones: string[];
   country?: string;

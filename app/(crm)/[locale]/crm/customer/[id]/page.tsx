@@ -90,6 +90,7 @@ import {
 } from '../actions';
 import { ContactBlockSection, SharedContactsSection, loadContactBlockView } from './CustomerContactSections';
 import CustomerExtraSections from './CustomerExtraSections';
+import CustomerGuestList, { loadGuestLists } from './CustomerGuestList';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -1031,13 +1032,14 @@ export default async function Customer360Page({
     loadContactBlocks().catch(() => null),
     readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
     readStripePayoutsSnapshot().catch(() => null),
+    loadGuestLists(),
   ]);
   const { workspace, customer } = await loadCustomer360(id);
   if (!customer) notFound();
   const noMergeTokens = workspace.noMergeTokens || new Set<string>();
 
   const holderIds = [...new Set([customer.id, ...(customer.profileIds || [])])];
-  const [profile, holderRead, blockView, [recoveryState, contactBlocks, crmDb, payoutsSnapshot]] = await Promise.all([
+  const [profile, holderRead, blockView, [recoveryState, contactBlocks, crmDb, payoutsSnapshot, guestLists]] = await Promise.all([
     readMergedCustomerProfile(customer.profile?.id || customer.id, [
       customer.id,
       ...(customer.profileIds || []),
@@ -1194,6 +1196,8 @@ export default async function Customer360Page({
               )}
             </div>
           </header>
+
+          <CustomerGuestList lists={guestLists} phones={customer.phones} holder={profile?.fullName || customer.fullName} crmPath={crmPath} />
 
           <dl className="c360-kpis">
             <div className="c360-kpi">
@@ -1441,6 +1445,7 @@ export default async function Customer360Page({
                 <label className="c360-span">
                   Nome e cognome
                   <input type="text" name="fullName" defaultValue={profile?.fullName || customer.fullName} />
+                  <input type="hidden" name="fullNameShown" value={profile?.fullName || customer.fullName} />
                 </label>
                 <label>
                   Email

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import CrmNav from '@/components/crm/CrmNav';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
-import { INGRESSI_EVENTS, doorPin, findEvent, ingressiStats, loadIngressi, nameKey, type Ticket } from '@/lib/ingressi';
+import { INGRESSI_EVENTS, doorPin, findEvent, ingressiStats, loadIngressi, nameKey, ticketStatusLabel, type Ticket } from '@/lib/ingressi';
 import { cancelTicketAction, undoCheckInAction } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -57,8 +57,6 @@ export default async function IngressiPage({
       return needle.split(' ').every((w) => text.includes(w)) || (digits.length >= 4 && t.phone.includes(digits));
     })
     .sort((a, b) => a.name.localeCompare(b.name, 'it'));
-  const time = (iso: string) =>
-    new Date(iso).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
   const cards = [
     ['Col QR, in tutto', stats.totale],
     ['Donne', stats.donne],
@@ -138,7 +136,7 @@ export default async function IngressiPage({
                     <span>+{t.phone} · {t.code}</span>
                   </div>
                   <strong className={entries[t.code] ? 'ing-in' : ''}>
-                    {entries[t.code] ? `Entrato alle ${time(entries[t.code].at)}` : t.status === 'da_pagare' ? 'Da pagare' : t.status === 'annullato' ? 'Annullato' : t.invite ? 'Invitato, non ha risposto' : t.door ? 'Paga all’ingresso' : 'Atteso'}
+                    {ticketStatusLabel(t, entries[t.code])}
                   </strong>
                   <form action={entries[t.code] ? undoCheckInAction : cancelTicketAction}>
                     <input type="hidden" name="code" value={t.code} />

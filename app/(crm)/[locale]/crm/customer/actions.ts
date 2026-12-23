@@ -6,6 +6,7 @@ import { redirect } from 'next/navigation';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
 import {
   loadNoMergeTokens,
+  STAFF_PROFILE_EDIT,
   separateSharedContact,
   undoSeparateSharedContact,
   updateCustomerProfile,
@@ -246,7 +247,12 @@ export async function saveCustomerProfileAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
   const { id, path } = customerPath(form);
   await updateCustomerProfile(id, (p) => {
-    p.fullName = field(form, 'fullName').slice(0, 120) || p.fullName;
+    const name = field(form, 'fullName').slice(0, 120);
+    // Conta solo se lo staff l'ha cambiato: a pagina aperta il bot può averlo già aggiornato.
+    if (name && name !== field(form, 'fullNameShown').slice(0, 120)) {
+      p.fullName = name;
+      p.fullNameBy = 'staff';
+    }
     const email = field(form, 'email').toLowerCase();
     const phone = field(form, 'phone');
     if (email) p.emails = [email, ...p.emails.filter((e) => e !== email)];
@@ -254,7 +260,7 @@ export async function saveCustomerProfileAction(form: FormData): Promise<void> {
     p.country = field(form, 'country').toUpperCase().slice(0, 2) || p.country;
     p.language = field(form, 'language').slice(0, 20) || p.language;
     // Storico della scheda: l'anagrafica non conserva le versioni, resta almeno la data della modifica.
-    p.activity.unshift({ at: new Date().toISOString(), kind: 'anagrafica', text: 'Anagrafica modificata dallo staff' });
+    p.activity.unshift({ at: new Date().toISOString(), kind: 'anagrafica', text: STAFF_PROFILE_EDIT });
   });
   done(form, path, 'Anagrafica salvata');
 }

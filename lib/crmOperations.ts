@@ -33,6 +33,8 @@ import {
   resolveCustomerIdForIdentity,
   updateCustomerProfile,
   upsertIndexEntries,
+  STAFF_PROFILE_EDIT,
+  type CrmActivity,
   type CrmCommunication,
   type CrmCustomerProfile,
   type Customer360,
@@ -64,6 +66,7 @@ import {
   customerIdForOrder,
   customerIdForIdentity,
   isCustomerId,
+  nameKey,
   normalizeCustomerEmail,
 } from '@/lib/crmIdentity';
 import {
@@ -1678,6 +1681,8 @@ export async function recordBankTransferPayment(input: {
 export type ConciergeLeadInput = {
   whatsapp: string;
   name?: string;
+  /** Nome e cognome che la persona ha dato in chat per la lista della serata: sostituisce il soprannome in scheda. */
+  bookingName?: string;
   firstContactAt?: string | null;
   lastContactAt?: string | null;
   lastMessage?: string;
@@ -1734,6 +1739,15 @@ export async function applyConciergeLeads(
   const failedPhones = new Set<string>();
   const okPhones = new Set<string>();
   const ingestBudget = { left: MAX_PAID_LINK_INGESTS_PER_CALL };
+  // Nomi scritti al pagamento, per persona: servono solo se un lead porta il nome della prenotazione.
+  const orderNames = new Map<string, Set<string>>();
+  if (leads.some((l) => l.bookingName)) {
+    for (const s of summaries) {
+      if (!s.fullName || s.fullName === 'Cliente Stripe') continue;
+      const owner = resolveId({ email: s.email, phone: s.whatsapp });
+      orderNames.set(owner, (orderNames.get(owner) || new Set()).add(nameKey(s.fullName)));
+    }
+  }
   const ingestPaidLink = opts.ingestPaidLink || ingestPaidConciergeLink;
   let skipped = 0;
   // Un profilo per persona: i lead dello stesso cliente si applicano in fila, persone diverse in parallelo.
@@ -1750,7 +1764,7 @@ export async function applyConciergeLeads(
   await mapWithConcurrency([...byId.entries()], 6, async ([id, rows]) => {
     for (const { lead, digits } of rows) {
       try {
-        const res = await applyOneConciergeLead(id, lead, digits, ingestBudget, ingestPaidLink);
+        const res = await applyOneConciergeLead(id, lead, digits, ingestBudget, ingestPaidLink, orderNames.get(id));
         entries.push(res.entry);
         if (res.complete) okPhones.add(digits);
         else failedPhones.add(digits);
@@ -1765,12 +1779,42 @@ export async function applyConciergeLeads(
   return { upserted: okPhones.size, skipped, failedPhones: [...failedPhones] };
 }
 
+/** Da qui in poi `fullNameBy` dice chi ha scritto il nome. */
+const NAME_AUTHOR_SINCE = '2026-12-24';
+
+/**
+ * Il nome dato per la prenotazione vale più del soprannome WhatsApp (Luigi, 23 dic 2026: «vanno cambiati anche nella
+ * scheda cliente i nomi»). Non tocca un nome scritto dallo staff, né quello dato da un altro numero della stessa
+ * scheda. Chi ha già un ordine può solo completare il nome scritto al pagamento, perché è quello delle conferme.
+ */
+function applyBookingName(p: CrmCustomerProfile, raw: string | undefined, digits: string, orderNames?: Set<string>): void {
+  const name = (raw || '').replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 120);
+  const words = nameKey(name).split(' ').filter(Boolean);
+  if (words.length < 2) return;
+  const old = p.fullName || '';
+  if (p.fullNameBy === 'staff' || (p.fullNameBy === 'cliente' && p.fullNamePhone !== digits)) return;
+  // Schede di prima del 24 dic 2026: che il nome sia dello staff si capisce solo da qui.
+  const staffEdited = (a: CrmActivity) => a.text === STAFF_PROFILE_EDIT && a.at < NAME_AUTHOR_SINCE;
+  if (!p.fullNameBy && old.trim().includes(' ') && (p.source === 'manuale' || p.activity.some(staffEdited))) return;
+  if (orderNames?.size && ![...orderNames].some((o) => o.split(' ').every((w) => words.includes(w)))) return;
+  p.fullNameBy = 'cliente';
+  p.fullNamePhone = digits;
+  if (name === old) return;
+  p.fullName = name;
+  p.activity.unshift({
+    at: new Date().toISOString(),
+    kind: 'anagrafica',
+    text: old ? `Nome cambiato da «${old}» a «${name}»: è quello dato per la prenotazione` : `Nome dato per la prenotazione: ${name}`,
+  });
+}
+
 async function applyOneConciergeLead(
   id: string,
   lead: ConciergeLeadInput,
   digits: string,
   ingestBudget: { left: number },
   ingestPaidLink: (linkId: string) => Promise<void>,
+  orderNames?: Set<string>,
 ): Promise<{ entry: CrmCustomerIndexEntry; complete: boolean }> {
   {
     let profile = await updateCustomerProfile(
@@ -1779,6 +1823,7 @@ async function applyOneConciergeLead(
         p.phones.push(digits);
         p.source = p.source || 'whatsapp';
         if (!p.fullName && lead.name) p.fullName = lead.name.slice(0, 120);
+        applyBookingName(p, lead.bookingName, digits, orderNames);
         if (lead.language) p.language = lead.language.slice(0, 24);
         const prev = p.conciergeLead || {};
         const links = new Map((prev.stripeLinks || []).map((l) => [l.id, l]));
@@ -2148,7 +2193,10 @@ export async function createManualCustomer(input: {
   );
   const nowIso = new Date().toISOString();
   await updateCustomerProfile(id, (p) => {
-    p.fullName = p.fullName || fullName;
+    if (!p.fullName) {
+      p.fullName = fullName;
+      p.fullNameBy = 'staff';
+    }
     if (email) p.emails.push(email);
     if (phone) p.phones.push(phone);
     p.source = p.source || 'manuale';

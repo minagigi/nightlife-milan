@@ -10,6 +10,10 @@ export function normalizeCustomerEmail(email: string | null | undefined): string
   return clean;
 }
 
+/** Nome confrontabile: senza accenti, maiuscole e ordine delle parole. */
+export const nameKey = (v: string): string =>
+  v.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(' ').sort().join(' ');
+
 function hashId(key: string): string {
   return `cust_${crypto.createHash('sha256').update(key).digest('hex').slice(0, 16)}`;
 }

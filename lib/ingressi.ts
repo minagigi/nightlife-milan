@@ -1,5 +1,7 @@
 import crypto from 'node:crypto';
 import { crmSyncSecret } from '@/lib/crmApiAuth';
+import { nameKey } from '@/lib/crmIdentity';
+import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import { updateCrmBlobJson } from '@/lib/single-pass/store';
 
 /**
@@ -84,8 +86,7 @@ function newCode(e: IngressiEvent): string {
   return s;
 }
 
-export const nameKey = (v: string): string =>
-  v.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(' ').sort().join(' ');
+export { nameKey };
 const clean = (v: unknown, max: number): string =>
   typeof v === 'string' ? v.replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, max) : '';
 
@@ -355,6 +356,42 @@ export function peopleTotals(tickets: Ticket[]) {
     out[b.invite ? 'invitate' : 'confermate'] += people;
   }
   return out;
+}
+
+export type GuestListBooking = {
+  /** Biglietti col nome, prima chi ha prenotato. */
+  guests: Ticket[];
+  /** Persone in tutto, anche quelle di cui manca il nome. */
+  people: number;
+  missing: number;
+  /** Ha solo il QR d'invito e non ha ancora risposto. */
+  invitedOnly: boolean;
+};
+
+/** Stato di un biglietto come lo legge lo staff nel CRM. */
+export function ticketStatusLabel(t: Ticket, entry?: Entry): string {
+  if (entry) {
+    return `Entrato alle ${new Date(entry.at).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' })}`;
+  }
+  if (t.status === 'da_pagare') return 'Da pagare';
+  if (t.status === 'annullato') return 'Annullato';
+  if (t.invite) return 'Invitato, non ha risposto';
+  return t.door ? 'Paga all’ingresso' : 'Atteso';
+}
+
+const isUnnamed = (t: Ticket) => /^Ospite \d+ di /.test(t.name);
+
+/** La prenotazione di una persona nella lista della serata, dai suoi numeri di telefono. */
+export function bookingOf(tickets: Ticket[], phones: string[], holder: string): GuestListBooking | null {
+  const mine = new Set(phones.map((p) => normalizeWhatsappDigits(p)).filter(Boolean));
+  const live = tickets.filter((t) => t.status !== 'annullato' && mine.has(normalizeWhatsappDigits(t.phone)));
+  if (live.length === 0) return null;
+  const first = nameKey(holder);
+  const guests = live
+    .filter((t) => !isUnnamed(t))
+    .sort((a, b) => Number(nameKey(b.name) === first) - Number(nameKey(a.name) === first));
+  const { totale } = peopleTotals(live);
+  return { guests, people: totale, missing: Math.max(0, totale - guests.length), invitedOnly: live.every((t) => t.invite) };
 }
 
 export function ingressiStats(tickets: Ticket[], entries: Record<string, Entry>) {
