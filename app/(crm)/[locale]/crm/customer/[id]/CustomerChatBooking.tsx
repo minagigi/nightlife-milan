@@ -24,6 +24,9 @@ export default function CustomerChatBookings({ lead, holder, phones, paid, lists
     .map(({ night, view }) => <Night key={`${night.venue}|${night.date}|${night.party}`} view={view} />);
 }
 
+/** `.c360-breakdown` allinea a destra e non manda a capo l'ultima colonna, pensata per i prezzi: qui ce n'è una sola, di nomi. */
+const NAME_CELL = { textAlign: 'left', whiteSpace: 'normal', fontWeight: 400, overflowWrap: 'anywhere' } as const;
+
 function Night({ view }: { view: ReturnType<typeof chatBookingView> }) {
   return (
     <section className="c360-card" aria-label={view.title}>
@@ -34,13 +37,13 @@ function Night({ view }: { view: ReturnType<typeof chatBookingView> }) {
         <table className="c360-breakdown">
           <tbody>
             <tr>
-              <td style={{ overflowWrap: 'anywhere' }}>
+              <td style={NAME_CELL}>
                 <b>{view.holder}</b>, {view.confirmed ? 'ha prenotato' : 'ha scritto'}
               </td>
             </tr>
             {view.guests.map((name) => (
               <tr key={name}>
-                <td style={{ overflowWrap: 'anywhere' }}>
+                <td style={NAME_CELL}>
                   <b>{name}</b>, si aggiunge
                 </td>
               </tr>
