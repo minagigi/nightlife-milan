@@ -165,7 +165,7 @@ export function applyIssue(
   /** Stessa persona dell'invito: lo dice lei, o il nome nuovo contiene tutto quello vecchio («Zineb» → «Zineb Haddad»). */
   const isInvited = (p: IssueInput['people'][number]) => {
     if (!invited) return false;
-    if (p.replaces) return nameKey(p.replaces) === nameKey(invited.name);
+    if (p.replaces && nameKey(p.replaces)) return nameKey(p.replaces) === nameKey(invited.name);
     const words = nameKey(p.name).split(' ');
     return nameKey(invited.name).split(' ').every((w) => w.length > 2 && words.some((x) => x.startsWith(w)));
   };
@@ -273,9 +273,18 @@ export async function cancelTicket(code: string): Promise<boolean> {
   if (!event) return false;
   let found = false;
   await updateCrmBlobJson<ListDoc>(listPath(event), (cur) => {
-    found = Boolean(cur?.tickets.some((t) => t.code === code));
-    if (!cur || !found) return null;
-    return { tickets: cur.tickets.map((t) => (t.code === code ? { ...t, status: 'annullato' as const } : t)) };
+    const gone = cur?.tickets.find((t) => t.code === code);
+    found = Boolean(gone);
+    if (!cur || !gone) return null;
+    // Chi viene tolto non è più tra le persone dette: si scala qui, una volta, così un numero detto dopo vale intero.
+    const less = gone.status !== 'annullato' && gone.phone ? 1 : 0;
+    return {
+      tickets: cur.tickets.map((t) => ({
+        ...t,
+        ...(t.phone === gone.phone && t.party ? { party: t.party - less } : {}),
+        ...(t.code === code ? { status: 'annullato' as const } : {}),
+      })),
+    };
   });
   return found;
 }
@@ -340,10 +349,7 @@ export async function searchDoor(event: IngressiEvent, q: string) {
     .map((t) => ({ code: t.code, name: t.name, sex: t.sex, table: t.table, status: t.status, door: Boolean(t.door), in: Boolean(entries[t.code]) }));
 }
 
-/**
- * Persone, non QR: per ogni numero di telefono vale il maggiore tra quante ne ha dette in chat e i nomi in lista.
- * Chi lo staff ha annullato non è più tra le persone dette.
- */
+/** Persone, non QR: per ogni numero di telefono vale il maggiore tra quante ne ha dette in chat e i nomi in lista. */
 export function peopleTotals(tickets: Ticket[]) {
   const bookings = new Map<string, { names: number; party: number; invite: boolean }>();
   for (const t of tickets) {
@@ -352,11 +358,8 @@ export function peopleTotals(tickets: Ticket[]) {
     bookings.set(t.phone, { names: b.names + 1, party: Math.max(b.party, t.party || 0), invite: b.invite && Boolean(t.invite) });
   }
   const out = { totale: 0, confermate: 0, invitate: 0, senzaNome: 0, prenotazioni: bookings.size };
-  for (const [phone, b] of bookings) {
-    const mine = b.party > b.names ? tickets.filter((t) => t.phone === phone) : [];
-    const here = new Set(mine.filter((t) => t.status !== 'annullato').map((t) => nameKey(t.name)));
-    const gone = new Set(mine.map((t) => nameKey(t.name)).filter((name) => !here.has(name)));
-    const people = Math.max(b.names, b.party - gone.size);
+  for (const b of bookings.values()) {
+    const people = Math.max(b.names, b.party);
     out.totale += people;
     out.senzaNome += people - b.names;
     out[b.invite ? 'invitate' : 'confermate'] += people;
@@ -390,14 +393,13 @@ const isUnnamed = (t: Ticket) => /^Ospite \d+ di /.test(t.name);
 /** La prenotazione di una persona nella lista della serata, dai suoi numeri di telefono. */
 export function bookingOf(tickets: Ticket[], phones: string[], holder: string): GuestListBooking | null {
   const mine = new Set(phones.map((p) => normalizeWhatsappDigits(p)).filter(Boolean));
-  const own = tickets.filter((t) => mine.has(normalizeWhatsappDigits(t.phone)));
-  const live = own.filter((t) => t.status !== 'annullato');
+  const live = tickets.filter((t) => t.status !== 'annullato' && mine.has(normalizeWhatsappDigits(t.phone)));
   if (live.length === 0) return null;
   const first = nameKey(holder);
   const guests = live
     .filter((t) => !isUnnamed(t))
     .sort((a, b) => Number(nameKey(b.name) === first) - Number(nameKey(a.name) === first));
-  const { totale } = peopleTotals(own);
+  const { totale } = peopleTotals(live);
   return { guests, people: totale, missing: Math.max(0, totale - guests.length), invitedOnly: live.every((t) => t.invite) };
 }
 

@@ -9,7 +9,9 @@ delete process.env.STRIPE_SECRET_KEY;
 
 import { STAFF_PROFILE_EDIT, listCustomerIndex, readCustomerProfile, updateCustomerProfile } from '../lib/crmCustomer360';
 import { applyConciergeLeads, createManualCustomer } from '../lib/crmOperations';
-import { bookingOf, ticketStatusLabel, type Ticket } from '../lib/ingressi';
+import {
+  bookingOf, cancelTicket, findEvent, issueTickets, loadIngressi, readIssueInput, ticketStatusLabel, type Ticket,
+} from '../lib/ingressi';
 import { clearMemoryStoreForTests, saveOrder } from '../lib/single-pass/store';
 import type { SinglePassOrder } from '../lib/single-pass/types';
 
@@ -150,20 +152,43 @@ test('in scheda: chi ha prenotato per primo, chi si aggiunge, quante persone son
   ];
   const b = bookingOf(list, ['+39 340 000 0001'], 'monti zara')!;
   assert.deepEqual(b.guests.map((g) => g.name), ['Zara Monti', 'Lia Conti']);
-  // Ne aveva dette 4, Ada l'ha annullata lo staff: restano 3, e manca un nome.
-  assert.deepEqual([b.people, b.missing, b.invitedOnly], [3, 1, false]);
+  assert.deepEqual([b.people, b.missing, b.invitedOnly], [4, 2, false]);
   assert.equal(bookingOf(list, ['393401111111'], 'Zara Monti'), null);
   assert.equal(bookingOf(list, [''], 'Zara Monti'), null);
   assert.equal(bookingOf([t({ status: 'annullato' })], [PHONE], 'Zara Monti'), null);
   assert.equal(bookingOf([t({ invite: true })], [PHONE], 'Zara Monti')!.invitedOnly, true);
-  // Lo staff annulla l'amica: non è un nome che manca. Se poi torna in lista, conta di nuovo.
-  const lia = t({ name: 'Lia Conti', party: 2, status: 'annullato' });
-  const one = bookingOf([t({ party: 2 }), lia], [PHONE], '')!;
-  assert.deepEqual([one.people, one.missing], [1, 0]);
-  const back = bookingOf([t({ party: 3 }), lia, t({ name: 'Lia Conti', party: 3 })], [PHONE], '')!;
-  assert.deepEqual([back.people, back.missing], [3, 1]);
   // Più nomi di quante persone aveva detto: vale il numero dei nomi.
   assert.equal(bookingOf([t({ party: 1 }), t({ name: 'Lia Conti', party: 1 })], [PHONE], '')!.people, 2);
+});
+
+test('chi lo staff annulla non è un nome che manca; un numero detto dopo vale intero', async () => {
+  clearMemoryStoreForTests();
+  const event = findEvent('aston-madison-26-12-2026')!;
+  const send = (names: string[], party?: number) =>
+    issueTickets(event, readIssueInput({ phone: PHONE, party, people: names.map((name) => ({ name, sex: 'D' })) })!);
+  const now = async () => {
+    const b = bookingOf((await loadIngressi(event)).tickets, [PHONE], 'Zara Monti')!;
+    return [b.people, b.missing];
+  };
+  await send(['Zara Monti', 'Lia Conti'], 3);
+  assert.deepEqual(await now(), [3, 1]);
+  const lia = (await loadIngressi(event)).tickets.find((x) => x.name === 'Lia Conti')!;
+  await cancelTicket(lia.code);
+  assert.deepEqual(await now(), [2, 1]);
+  await cancelTicket(lia.code); // un secondo clic non toglie altre persone
+  assert.deepEqual(await now(), [2, 1]);
+  await send([], 4);
+  assert.deepEqual(await now(), [4, 3]);
+});
+
+test('invito e nome completo con «al posto di: -»: una persona sola, non due', async () => {
+  clearMemoryStoreForTests();
+  const event = findEvent('aston-madison-26-12-2026')!;
+  const issue = (o: Record<string, unknown>) => issueTickets(event, readIssueInput({ phone: PHONE, ...o })!);
+  await issue({ invite: true, people: [{ name: 'Zineb', sex: '', door: true }] });
+  await issue({ people: [{ name: 'Zineb Prova', sex: 'D', replaces: '-' }] });
+  const live = (await loadIngressi(event)).tickets.filter((x) => x.status !== 'annullato');
+  assert.deepEqual(live.map((x) => x.name), ['Zineb Prova']);
 });
 
 test('stato del biglietto come nella pagina degli ingressi', () => {
