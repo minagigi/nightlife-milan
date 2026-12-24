@@ -94,6 +94,8 @@ test('la rotta: porta chiusa agli estranei, guasti puliti, nessuna frase tronca'
     const ok = await send(good);
     assert.equal(ok.status, 200);
     assert.match(await ok.text(), /"content":"Ciao"[\s\S]*\[DONE\]/);
+    // Com'è davvero la richiesta di ElevenLabs: una riga sua prima del nostro prompt.
+    assert.equal((await send(good, `Task description: You are an AI agent.\n\n${PROMPT}`)).status, 200);
     answer('{}', 529);
     assert.equal((await send(good)).status, 502);
     answer(sse([{ type: 'message_delta', delta: { stop_reason: 'refusal' } }, { type: 'message_stop' }]));
