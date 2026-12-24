@@ -17,6 +17,7 @@ test('Luis usa Sonnet 5.6 senza i parametri che il modello rifiuta', () => {
   assert.ok(out.system[0].cache_control && !String(out.system[0].text).includes('Conoscenza'));
   assert.match(String(out.system[1].text), /^Conoscenza: Voya\n\nUse absolutely minimal thinking/);
   assert.deepEqual(out.messages.map((m) => m.role), ['user', 'assistant', 'user']);
+  assert.match(String(out.messages.at(-1)?.content.at(-1)?.text), /^<app_note>.*senza ragionare/);
 });
 
 test('ogni strumento ha il suo esito subito dopo, anche se il cliente ha parlato prima', () => {

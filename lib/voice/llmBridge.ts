@@ -13,6 +13,10 @@ const STABLE_END = '# Fine disponibilità di oggi';
 const FAST =
   'Use absolutely minimal thinking, however long or hard the request is. Go on instinct and reply immediately. Even one line of thinking is a noticeable delay. The one exception is arithmetic that takes several steps: always work that out in your thinking, using only numbers. Your reply should still be complete.';
 
+/** In coda all'ultimo turno: su 20 risposte la prima parola è passata da 0,94 a 0,77 s, i token da 136 a 90. */
+const HURRY =
+  '<app_note>Il cliente è al telefono e aspetta in silenzio: comincia subito a parlare, senza ragionare prima.</app_note>';
+
 type Obj = Record<string, unknown>;
 export type ChatMessage = {
   role?: string;
@@ -100,6 +104,8 @@ export function toAnthropic(request: ChatRequest) {
   }
   if (turns[0]?.role !== 'user') turns.unshift({ role: 'user', content: [{ type: 'text', text: '[Il cliente ha chiamato]' }] });
   if (turns.at(-1)?.role !== 'user') push('user', [{ type: 'text', text: '[Il cliente resta in silenzio]' }]);
+
+  push('user', [{ type: 'text', text: HURRY }]);
 
   const tools = (request.tools || [])
     .filter((tool) => tool.function?.name)
