@@ -336,6 +336,7 @@ export default function VoiceCall({
 
       // Una linea della telefonata. `line` distingue quella viva da una vecchia che si chiude in ritardo.
       let line = 0;
+      let rtcBlocked = false; // rete che non lascia passare WebRTC: la ripresa va dritta sul websocket
       const payments: string[] = []; // dopo una ripresa Luis deve sapere se il link è già partito
       const connect = async (session: Session): Promise<VoiceConversation> => {
         line += 1;
@@ -455,7 +456,7 @@ export default function VoiceCall({
         } satisfies Partial<Parameters<typeof sdk.Conversation.startSession>[0]>;
         };
 
-        if (session.rtc) {
+        if (session.rtc && !rtcBlocked) {
           const attemptRtc = sdk.Conversation.startSession({
             ...makeOptions(line),
             conversationToken: session.rtc,
@@ -467,6 +468,7 @@ export default function VoiceCall({
           void attemptRtc.then((late) => late.endSession()).catch(() => {});
           if (stale() || !session.url) throw new Error('rtc');
           line += 1;
+          rtcBlocked = true;
         }
         const attemptWs = sdk.Conversation.startSession({
           ...makeOptions(line),
