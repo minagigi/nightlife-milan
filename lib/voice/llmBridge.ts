@@ -42,6 +42,20 @@ function parseArgs(raw: string | undefined): Obj {
   }
 }
 
+/** ElevenLabs aggiunge campi suoi e `enum: null`: Anthropic rifiuta l'intera richiesta. Passa solo JSON Schema pulito. */
+function cleanSchema(schema: Obj): Obj {
+  const out: Obj = { type: schema.type || 'string' };
+  if (schema.description) out.description = schema.description;
+  if (Array.isArray(schema.enum) && schema.enum.length) out.enum = schema.enum;
+  if (schema.items && typeof schema.items === 'object') out.items = cleanSchema(schema.items as Obj);
+  if (schema.type === 'object') {
+    const props = Object.entries((schema.properties || {}) as Record<string, Obj>);
+    out.properties = Object.fromEntries(props.map(([name, value]) => [name, cleanSchema(value)]));
+    if (Array.isArray(schema.required)) out.required = schema.required.filter((name) => props.some(([key]) => key === name));
+  }
+  return out;
+}
+
 export function toAnthropic(request: ChatRequest) {
   const messages = Array.isArray(request.messages) ? request.messages : [];
   const firstTalk = messages.findIndex((m) => m.role !== 'system' && m.role !== 'developer');
@@ -92,7 +106,7 @@ export function toAnthropic(request: ChatRequest) {
     .map((tool) => ({
       name: tool.function!.name!,
       description: tool.function!.description || '',
-      input_schema: { ...(tool.function!.parameters || {}), type: 'object' },
+      input_schema: cleanSchema({ ...(tool.function!.parameters || {}), type: 'object' }),
     }));
   return {
     model: VOICE_LLM_MODEL,

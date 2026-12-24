@@ -40,6 +40,19 @@ test('ogni strumento ha il suo esito subito dopo, anche se il cliente ha parlato
   assert.deepEqual(after[2], { type: 'text', text: 'Allora?' });
 });
 
+test('gli schemi di ElevenLabs arrivano ad Anthropic senza campi estranei', () => {
+  const extra = { enum: null, dynamic_variable: '', constant_value: null, is_omitted: false };
+  const parameters = {
+    ...extra, type: 'object', description: '', required: ['slug', 'manca'],
+    properties: { slug: { ...extra, type: 'array', description: 'Id', items: { ...extra, type: 'string', enum: ['a'] } } },
+  };
+  const out = toAnthropic({ messages: [{ role: 'system', content: PROMPT }], tools: [{ function: { name: 'mostra_serate', parameters } }, { function: { name: 'end_call' } }] });
+  assert.deepEqual(out.tools?.map((tool) => tool.input_schema), [
+    { type: 'object', properties: { slug: { type: 'array', description: 'Id', items: { type: 'string', enum: ['a'] } } }, required: ['slug'] },
+    { type: 'object', properties: {} },
+  ]);
+});
+
 type Chunk = { choices: Array<{ delta: { content?: string; tool_calls?: Array<{ index: number; id?: string; function: { arguments: string } }> }; finish_reason: string | null }> };
 
 test('testo e strumenti tornano nel formato che ElevenLabs capisce', () => {

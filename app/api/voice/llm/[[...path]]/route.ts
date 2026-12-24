@@ -14,8 +14,8 @@ const MAX_BODY = 600_000;
 /** Oltre questo tempo senza la prima parola è meglio il modello di riserva. */
 const FIRST_WORD_MS = 4500;
 
-const fail = (status: number, code: string) =>
-  Response.json({ error: { message: code, type: code } }, { status, headers: { 'Cache-Control': 'no-store' } });
+const fail = (status: number, code: string, detail = '') =>
+  Response.json({ error: { message: detail || code, type: code } }, { status, headers: { 'Cache-Control': 'no-store' } });
 
 function fromAgent(request: Request): boolean {
   const apiKey = process.env.ELEVENLABS_API_KEY;
@@ -65,7 +65,8 @@ export async function POST(request: Request) {
     clearTimeout(timer);
     const detail = ((await upstream.json().catch(() => ({}))) as { error?: { type?: string; message?: string } }).error;
     console.error('[voice-llm] refused', upstream.status, detail?.type, String(detail?.message || '').slice(0, 200));
-    return fail(502, 'LLM_REFUSED');
+    // Chi arriva qui ha già passato la porta dell'agente: il motivo serve a riparare.
+    return fail(502, 'LLM_REFUSED', `${upstream.status} ${detail?.type || ''} ${String(detail?.message || '').slice(0, 200)}`);
   }
 
   const map = createChunkMapper(`chatcmpl-${crypto.randomUUID()}`);
