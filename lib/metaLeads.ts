@@ -163,10 +163,30 @@ export async function fetchFormLeads(token: string, sinceMs: number): Promise<Fo
 
 /** Modulo della campagna Aston: letto di continuo dal Concierge, che scrive a chi l'ha appena compilato. */
 const LIVE_FORM = { id: '1146748391568901', name: 'Aston x Circle Madison 26-12-2026 · Veloce IT' };
+/** Moduli delle turiste: una volta al minuto, perché Meta limita le letture in base ai contatti del modulo. */
+const LIVE_FOREIGN_FORMS = [
+  { id: '1489507196694238', name: 'Aston x Circle Madison 26-12-2026 · Veloce EN' },
+  { id: '1546206020723412', name: 'Aston x Circle Madison 26-12-2026 · Veloce ES' },
+];
+const LIVE_FOREIGN_EVERY_MS = 60_000;
+let liveForeignReadAt = 0;
 const LIVE_LOOKBACK_MS = 30 * 60_000;
 let livePageToken: { value: string; until: number } | null = null;
 
-/** Solo i contatti dell'ultima mezz'ora, senza toccare il CRM: una chiamata a Meta per lettura. */
+async function fetchLiveForm(form: { id: string; name: string }, since: number, pageToken: string): Promise<FormLead[]> {
+  const rows = await graphAll<MetaLeadRow>(
+    `${form.id}/leads`,
+    {
+      fields: 'id,created_time,field_data,ad_name',
+      limit: '100',
+      filtering: JSON.stringify([{ field: 'time_created', operator: 'GREATER_THAN', value: since }]),
+    },
+    pageToken,
+  );
+  return rows.map((row) => parseMetaLead(row, form.name));
+}
+
+/** Solo i contatti dell'ultima mezz'ora, senza toccare il CRM. */
 export async function fetchLiveLeads(now = Date.now()): Promise<{ configured: boolean; leads: FormLead[] }> {
   const token = (process.env.META_LEADS_TOKEN || '').trim();
   if (!token) return { configured: false, leads: [] };
@@ -176,16 +196,17 @@ export async function fetchLiveLeads(now = Date.now()): Promise<{ configured: bo
   }
   const since = Math.floor((now - LIVE_LOOKBACK_MS) / 1000);
   try {
-    const rows = await graphAll<MetaLeadRow>(
-      `${LIVE_FORM.id}/leads`,
-      {
-        fields: 'id,created_time,field_data,ad_name',
-        limit: '100',
-        filtering: JSON.stringify([{ field: 'time_created', operator: 'GREATER_THAN', value: since }]),
-      },
-      livePageToken.value,
-    );
-    const leads = rows.map((row) => parseMetaLead(row, LIVE_FORM.name));
+    const pageToken = livePageToken.value;
+    const leads = await fetchLiveForm(LIVE_FORM, since, pageToken);
+    if (now - liveForeignReadAt >= LIVE_FOREIGN_EVERY_MS) {
+      liveForeignReadAt = now;
+      // Se uno di questi non risponde, il modulo principale continua: li recupera la lettura completa.
+      const foreign = await Promise.allSettled(LIVE_FOREIGN_FORMS.map((form) => fetchLiveForm(form, since, pageToken)));
+      for (const result of foreign) {
+        if (result.status === 'fulfilled') leads.push(...result.value);
+        else console.error('[meta-leads] modulo turiste', result.reason instanceof Error ? result.reason.message : 'X');
+      }
+    }
     return { configured: true, leads: leads.filter((l) => l.whatsapp && !isBlockedWhatsappRecipient(l.whatsapp)) };
   } catch (error) {
     livePageToken = null;

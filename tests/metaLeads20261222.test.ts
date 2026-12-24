@@ -98,7 +98,7 @@ test('moduli corti tradotti: nome, telefono ed email in ogni lingua', () => {
   }
 });
 
-test('lettura veloce: una sola chiamata per giro dopo la prima, numeri non validi fuori', async () => {
+test('lettura veloce: moduli turiste una volta al minuto, un loro errore non ferma quello italiano', async () => {
   const original = globalThis.fetch;
   const urls: string[] = [];
   process.env.META_LEADS_TOKEN = 'segreto-di-prova';
@@ -106,13 +106,19 @@ test('lettura veloce: una sola chiamata per giro dopo la prima, numeri non valid
     const url = String(input);
     urls.push(url);
     if (!url.includes('/leads')) return Response.json({ access_token: 'pagina' });
+    if (url.includes('/1489507196694238/')) return Response.json({ data: [{ ...row, id: '910' }] });
+    if (url.includes('/1546206020723412/')) return Response.json({ error: { code: 4 } }, { status: 400 });
     return Response.json({ data: [row, { ...row, id: '903', field_data: [{ name: 'phone_number', values: ['12'] }] }] });
   }) as typeof fetch;
   try {
     const first = await fetchLiveLeads();
-    await fetchLiveLeads();
-    assert.deepEqual(first.leads.map((l) => l.id), ['900']);
-    assert.equal(urls.length, 3);
+    const second = await fetchLiveLeads();
+    assert.deepEqual(first.leads.map((l) => l.id), ['900', '910']);
+    assert.match(first.leads[1].formName, /Veloce EN$/);
+    assert.deepEqual(second.leads.map((l) => l.id), ['900']);
+    assert.equal(urls.length, 5);
+    await fetchLiveLeads(Date.now() + 61_000);
+    assert.equal(urls.length, 8);
     assert.ok(urls.every((u) => !u.includes('segreto-di-prova')));
   } finally {
     globalThis.fetch = original;
