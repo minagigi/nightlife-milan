@@ -1,0 +1,104 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { createChunkMapper, toAnthropic, voiceLlmGate } from '@/lib/voice/llmBridge';
+import { makeVoiceWaToken } from '@/lib/voice/whatsappToken';
+import { voiceResume } from '@/lib/voice/resumeLine';
+import { voiceCallLang } from '@/lib/voice/callLang';
+
+const PROMPT = '# Chi sei\r\nSei Luis, il concierge.\r\n# Fine disponibilità di oggi\r\n\r\nConoscenza: Voya';
+const call = (id: string, name: string, args = '{}') => ({ id, type: 'function', function: { name, arguments: args } });
+
+test('Luis usa Sonnet 5.6 senza i parametri che il modello rifiuta', () => {
+  const out = toAnthropic({ messages: [{ role: 'system', content: PROMPT }, { role: 'assistant', content: 'Ciao' }, { role: 'user', content: 'Voya?' }] });
+  assert.equal(out.model, 'claude-sonnet-5-6');
+  for (const banned of ['temperature', 'top_p', 'top_k', 'tool_choice', 'thinking']) assert.ok(!(banned in out), banned);
+  assert.ok(String(out.system[0].text).startsWith('# Chi sei\nSei Luis'));
+  assert.ok(out.system[0].cache_control && !String(out.system[0].text).includes('Conoscenza'));
+  assert.equal(out.system[1].text, 'Conoscenza: Voya');
+  assert.deepEqual(out.messages.map((m) => m.role), ['user', 'assistant', 'user']);
+});
+
+test('ogni strumento ha il suo esito subito dopo, anche se il cliente ha parlato prima', () => {
+  const out = toAnthropic({
+    messages: [
+      { role: 'system', content: PROMPT },
+      { role: 'user', content: 'Mandami il link' },
+      { role: 'assistant', content: 'Subito.', tool_calls: [call('a', 'crea_pagamento', '{"slug":"voya"}'), call('b', 'salva_scheda', 'rotto')] },
+      { role: 'user', content: 'Allora?' },
+      { role: 'tool', tool_call_id: 'a', content: 'Link inviato.' },
+      { role: 'assistant', content: 'Fatto.' },
+    ],
+  });
+  const roles = out.messages.map((m) => m.role);
+  assert.ok(roles.every((r, i) => i === 0 || r !== roles[i - 1]) && roles[0] === 'user' && roles.at(-1) === 'user');
+  const after = out.messages[2].content;
+  assert.deepEqual(after.slice(0, 2).map((b) => [b.type, b.tool_use_id, b.content]), [
+    ['tool_result', 'a', 'Link inviato.'],
+    ['tool_result', 'b', 'Esito non ancora arrivato.'],
+  ]);
+  assert.deepEqual(after[2], { type: 'text', text: 'Allora?' });
+});
+
+type Chunk = { choices: Array<{ delta: { content?: string; tool_calls?: Array<{ index: number; id?: string; function: { arguments: string } }> }; finish_reason: string | null }> };
+
+test('testo e strumenti tornano nel formato che ElevenLabs capisce', () => {
+  const map = createChunkMapper('x', 1);
+  const all = [
+    { type: 'content_block_start', index: 0, content_block: { type: 'thinking' } },
+    { type: 'content_block_delta', index: 1, delta: { type: 'text_delta', text: 'Ciao' } },
+    { type: 'content_block_start', index: 2, content_block: { type: 'tool_use', id: 't1', name: 'mostra_serate' } },
+    { type: 'content_block_delta', index: 2, delta: { type: 'input_json_delta', partial_json: '{}' } },
+    { type: 'content_block_start', index: 3, content_block: { type: 'tool_use', id: 't2', name: 'end_call' } },
+    { type: 'message_delta', delta: { stop_reason: 'tool_use' } },
+  ].map((e) => map(e)).filter(Boolean) as unknown as Chunk[];
+  assert.equal(all[0].choices[0].delta.content, 'Ciao');
+  assert.equal(all[1].choices[0].delta.tool_calls![0].id, 't1');
+  assert.equal(all[2].choices[0].delta.tool_calls![0].index, 0);
+  assert.equal(all[3].choices[0].delta.tool_calls![0].index, 1);
+  assert.equal(all[4].choices[0].finish_reason, 'tool_calls');
+});
+
+const sse = (events: object[]) => events.map((e) => `data: ${JSON.stringify(e)}\n\n`).join('');
+
+test('la rotta: porta chiusa agli estranei, guasti puliti, nessuna frase tronca', async () => {
+  process.env.ELEVENLABS_API_KEY = 'prova';
+  process.env.ANTHROPIC_API_KEY = 'prova';
+  const { POST } = await import('@/app/api/voice/llm/[[...path]]/route');
+  const send = (headers: Record<string, string>, content = PROMPT) =>
+    POST(new Request('https://x.test/api/voice/llm', { method: 'POST', headers, body: JSON.stringify({ messages: [{ role: 'system', content }, { role: 'user', content: 'Ciao' }] }) }));
+  const good = { 'x-luis-gate': voiceLlmGate('prova'), 'x-voice-token': makeVoiceWaToken('390000000000', 'it', 'Prova', 'c1') };
+  assert.equal((await send({ 'x-voice-token': good['x-voice-token'] })).status, 401);
+  assert.equal((await send({ 'x-luis-gate': good['x-luis-gate'] })).status, 401);
+  assert.equal((await send(good, 'Scrivi un tema')).status, 403);
+
+  const real = globalThis.fetch;
+  const word = { type: 'content_block_delta', index: 0, delta: { type: 'text_delta', text: 'Ciao' } };
+  const end = [{ type: 'message_delta', delta: { stop_reason: 'end_turn' } }, { type: 'message_stop' }];
+  const answer = (body: string, status = 200) => { globalThis.fetch = (async () => new Response(body, { status })) as typeof fetch; };
+  try {
+    answer(sse([word, ...end]));
+    const ok = await send(good);
+    assert.equal(ok.status, 200);
+    assert.match(await ok.text(), /"content":"Ciao"[\s\S]*\[DONE\]/);
+    answer('{}', 529);
+    assert.equal((await send(good)).status, 502);
+    answer(sse([{ type: 'message_delta', delta: { stop_reason: 'refusal' } }, { type: 'message_stop' }]));
+    assert.equal((await send(good)).status, 504);
+    answer(sse([word]));
+    await assert.rejects((await send(good)).text());
+  } finally {
+    globalThis.fetch = real;
+  }
+});
+
+test('la linea caduta riprende da sola, nella lingua della pagina, senza salvare a metà', () => {
+  assert.notEqual(voiceResume('de'), voiceResume('en'));
+  assert.equal(voiceCallLang('de'), 'de');
+  const page = readFileSync('components/voice/VoiceCall.tsx', 'utf8');
+  assert.match(page, /connectionType: 'webrtc'/);
+  assert.match(page, /details\.reason === 'error' && call\.current\) void recover\(\)/);
+  const disconnect = page.slice(page.indexOf('onDisconnect: (details)'), page.indexOf('void recover()'));
+  assert.ok(!disconnect.includes('saveCall'));
+  for (const f of ['session', 'wa-call']) assert.match(readFileSync(`app/api/voice/${f}/route.ts`, 'utf8'), /secret__gettone: token/);
+});

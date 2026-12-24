@@ -36,6 +36,7 @@ const COPY = {
     allow: 'Consenti il microfono per parlare',
     listening: 'Ti ascolta',
     speaking: 'Sta parlando',
+    back: 'Linea debole, ti ricollego',
     ended: 'Chiamata finita',
     failed: 'Chiamata non riuscita',
     mute: 'Disattiva il microfono',
@@ -68,6 +69,7 @@ const COPY = {
     allow: 'Allow the microphone to talk',
     listening: 'Listening',
     speaking: 'Speaking',
+    back: 'Weak signal, reconnecting you',
     ended: 'Call ended',
     failed: 'Call failed',
     mute: 'Mute microphone',
@@ -90,6 +92,22 @@ const COPY = {
     timeup: 'The call time is over. To carry on, message the team on WhatsApp: they’ll pick up where you left off.',
   },
 } as const;
+
+/** Riprese automatiche per telefonata, e attesa prima di ognuna: la rete del telefono spesso torna in pochi secondi. */
+const RESUME_WAITS_MS = [0, 1500, 4000];
+/** Se WebRTC non parte entro questo tempo si passa al websocket. */
+const RTC_START_MS = 7000;
+
+type Session = {
+  url: string;
+  rtc?: string;
+  cards?: VoiceCard[];
+  vars: Record<string, string>;
+  lang: string;
+  greeting: string;
+  token: string;
+  maxSeconds?: number;
+};
 
 const RING_FOCUS = 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F6F1E7]';
 
@@ -170,6 +188,8 @@ export default function VoiceCall({
   const [speaking, setSpeaking] = useState(false);
   const [micReady, setMicReady] = useState(false);
   const [muted, setMuted] = useState(false);
+  const mutedNow = useRef(false);
+  const [reconnecting, setReconnecting] = useState(false);
   const [seconds, setSeconds] = useState(0);
   const [caption, setCaption] = useState('');
   const [cards, setCards] = useState<VoiceCard[]>([]);
@@ -226,6 +246,7 @@ export default function VoiceCall({
     call.current = null;
     void current?.endSession().catch(() => {});
     setSpeaking(false);
+    setReconnecting(false);
     setPhase(next);
   }, [saveCall]);
 
@@ -259,6 +280,8 @@ export default function VoiceCall({
     setProblem(null);
     setMicReady(false);
     setMuted(false);
+    mutedNow.current = false;
+    setReconnecting(false);
     setSeconds(0);
     setCaption('');
     setCards([]);
@@ -302,25 +325,21 @@ export default function VoiceCall({
         fail(response.status === 429 ? 'limit' : 'off');
         return;
       }
-      const session = (await response.json()) as {
-        url: string;
-        cards: VoiceCard[];
-        vars: Record<string, string>;
-        lang: string;
-        greeting: string;
-        token: string;
-        maxSeconds?: number;
-      };
+      const session = (await response.json()) as Session;
       waToken.current = session.token;
       maxSeconds.current = Number(session.maxSeconds) || 900;
       warned.current = false;
-      catalog.current = session.cards;
+      catalog.current = session.cards || [];
       await ringing;
       if (stale()) return;
 
-      const conversation = (await sdk.Conversation.startSession({
-        signedUrl: session.url,
-        connectionType: 'websocket',
+      // Una linea della telefonata. `line` distingue quella viva da una vecchia che si chiude in ritardo.
+      let line = 0;
+      const connect = async (session: Session): Promise<VoiceConversation> => {
+        line += 1;
+        let mineLine = line;
+        const old = () => stale() || mineLine !== line;
+        const options = {
         workletPaths: {
           rawAudioProcessor: '/voice/rawAudioProcessor.js',
           audioConcatProcessor: '/voice/audioConcatProcessor.js',
@@ -414,19 +433,88 @@ export default function VoiceCall({
           },
         },
         onMessage: ({ message, source }) => {
+          if (old()) return;
           if (clean(message)) lines.current.push({ who: source === 'ai' ? 'luis' : 'cliente', text: clean(message) });
-          if (!stale() && source === 'ai' && clean(message)) setCaption(clean(message));
+          if (source === 'ai' && clean(message)) setCaption(clean(message));
         },
         onModeChange: ({ mode }) => {
-          if (!stale()) setSpeaking(mode === 'speaking');
+          if (!old()) setSpeaking(mode === 'speaking');
         },
         onDisconnect: (details) => {
-          saveCall();
-          if (stale()) return;
-          if (details.reason === 'error') fail('off');
+          if (old()) return;
+          // Caduta di rete a telefonata aperta: si riprende da sola. In tutti gli altri casi è finita davvero.
+          if (details.reason === 'error' && call.current) void recover();
+          else if (details.reason === 'error') return;
           else hangUp();
         },
-      })) as VoiceConversation;
+        } satisfies Partial<Parameters<typeof sdk.Conversation.startSession>[0]>;
+
+        if (session.rtc) {
+          const attemptRtc = sdk.Conversation.startSession({
+            ...options,
+            conversationToken: session.rtc,
+            connectionType: 'webrtc',
+          }) as Promise<VoiceConversation>;
+          const opened = await Promise.race([attemptRtc.catch(() => null), wait(RTC_START_MS).then(() => null)]);
+          if (opened) return opened;
+          // Se arriva in ritardo va chiusa, altrimenti si sentirebbero due Luis.
+          void attemptRtc.then((late) => late.endSession()).catch(() => {});
+          if (stale() || !session.url) throw new Error('rtc');
+          line += 1;
+          mineLine = line;
+        }
+        return (await sdk.Conversation.startSession({
+          ...options,
+          signedUrl: session.url,
+          connectionType: 'websocket',
+        })) as VoiceConversation;
+      };
+
+      const recover = async () => {
+        call.current = null;
+        line += 1; // da qui la linea caduta non parla più
+        setSpeaking(false);
+        setReconnecting(true);
+        while (resumes < RESUME_WAITS_MS.length) {
+          await wait(RESUME_WAITS_MS[resumes]);
+          resumes += 1;
+          if (stale()) return;
+          try {
+            const again = await fetch('/api/voice/session', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ lang: locale, resume: waToken.current }),
+              signal: AbortSignal.timeout(10_000),
+            });
+            if (stale()) return;
+            if (again.status === 409) break;
+            if (!again.ok) continue;
+            const next = await connect((await again.json()) as Session);
+            if (stale()) {
+              void next.endSession().catch(() => {});
+              return;
+            }
+            call.current = next;
+            if (mutedNow.current) next.setMicMuted(true);
+            const said = lines.current
+              .slice(-16)
+              .map((l) => `${l.who === 'luis' ? 'Luis' : 'Cliente'}: ${l.text}`)
+              .join('\n')
+              .slice(-3500);
+            next.sendContextualUpdate(
+              `La linea era caduta: è la stessa telefonata, non ricominciare e non richiedere ciò che sai già. Finora vi siete detti:\n${said}`,
+            );
+            setReconnecting(false);
+            return;
+          } catch {
+            /* rete ancora assente: prossimo tentativo */
+          }
+        }
+        if (!stale()) fail('off');
+      };
+      let resumes = 0;
+
+      const conversation = await connect(session);
 
       if (stale()) {
         void conversation.endSession().catch(() => {});
@@ -527,6 +615,7 @@ export default function VoiceCall({
   const inCall = phase === 'ringing' || phase === 'live';
   let status: string = t.ended;
   if (phase === 'ringing') status = micReady ? t.ringing : t.allow;
+  else if (phase === 'live' && reconnecting) status = t.back;
   else if (phase === 'live') status = speaking ? t.speaking : t.listening;
   else if (phase === 'failed') status = t.failed;
 
@@ -744,6 +833,7 @@ export default function VoiceCall({
                 aria-label={muted ? t.unmute : t.mute}
                 onClick={() => {
                   call.current?.setMicMuted(!muted);
+                  mutedNow.current = !muted;
                   setMuted(!muted);
                 }}
                 className={`grid size-16 place-items-center rounded-full ${RING_FOCUS} ${

@@ -52,9 +52,10 @@ export async function POST(request: Request) {
       timeStyle: 'short',
       timeZone: 'Europe/Rome',
     }).format(new Date());
+    const token = makeVoiceWaToken(digits, callLang, fullName || 'Cliente WhatsApp', quota.call);
     return reply({
       lang: callLang,
-      token: makeVoiceWaToken(digits, callLang, fullName || 'Cliente WhatsApp', quota.call),
+      token,
       maxSeconds: quota.seconds,
       vars: {
         oggi: today,
@@ -63,6 +64,8 @@ export async function POST(request: Request) {
         whatsapp: 'sì',
         nome: fullName || '(non detto)',
         minuti_rimasti: String(Math.floor(quota.seconds / 60)),
+        // Lo legge solo la rotta del modello (/api/voice/llm): col prefisso secret__ non arriva mai a Luis.
+        secret__gettone: token,
       },
     });
   } catch (error) {

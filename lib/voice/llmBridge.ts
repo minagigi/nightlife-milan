@@ -1,0 +1,147 @@
+import crypto from 'node:crypto';
+
+/**
+ * Luis parla con Claude Sonnet 5.6 (Luigi, 24 dic 2026). ElevenLabs non lo ha in elenco: chiama la nostra rotta nel
+ * formato Chat Completions e qui si traduce verso l'API Messages di Anthropic e ritorno, in streaming.
+ */
+export const VOICE_LLM_MODEL = 'claude-sonnet-5-6';
+const MAX_TOKENS = 2048;
+/** Tutto fino a questa riga è uguale per l'intera chiamata: sta in cache. Dopo c'è solo la conoscenza ripescata a ogni turno. */
+const STABLE_END = '# Fine disponibilità di oggi';
+
+/** Testo della guida Anthropic per ridurre l'attesa con Sonnet 5.6 (il ragionamento non si può spegnere). */
+const FAST =
+  'Use absolutely minimal thinking, however long or hard the request is. Go on instinct and reply immediately. Even one line of thinking is a noticeable delay. The one exception is arithmetic that takes several steps: always work that out in your thinking, using only numbers. Your reply should still be complete.';
+
+type Obj = Record<string, unknown>;
+export type ChatMessage = {
+  role?: string;
+  content?: unknown;
+  tool_calls?: Array<{ id?: string; function?: { name?: string; arguments?: string } }> | null;
+  tool_call_id?: string;
+};
+export type ChatRequest = {
+  messages?: ChatMessage[];
+  tools?: Array<{ type?: string; function?: { name?: string; description?: string; parameters?: Obj } }>;
+};
+type Block = Obj & { type: string };
+type Turn = { role: 'user' | 'assistant'; content: Block[] };
+
+function plain(content: unknown): string {
+  if (typeof content === 'string') return content;
+  if (!Array.isArray(content)) return '';
+  return content.map((part) => (part && typeof part.text === 'string' ? part.text : '')).join('');
+}
+
+function parseArgs(raw: string | undefined): Obj {
+  try {
+    const value = JSON.parse(raw || '{}');
+    return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+  } catch {
+    return {};
+  }
+}
+
+export function toAnthropic(request: ChatRequest) {
+  const messages = Array.isArray(request.messages) ? request.messages : [];
+  const firstTalk = messages.findIndex((m) => m.role !== 'system' && m.role !== 'developer');
+  const head = firstTalk < 0 ? messages.length : firstTalk;
+  const prompt = messages.slice(0, head).map((m) => plain(m.content)).join('\n\n').replace(/\r\n/g, '\n');
+
+  const mark = prompt.lastIndexOf(STABLE_END);
+  const cut = mark < 0 ? prompt.length : mark + STABLE_END.length;
+  const system: Block[] = [
+    { type: 'text', text: `${prompt.slice(0, cut)}\n\n${FAST}`, cache_control: { type: 'ephemeral' } },
+  ];
+  if (prompt.slice(cut).trim()) system.push({ type: 'text', text: prompt.slice(cut).trim() });
+
+  const turns: Turn[] = [];
+  const push = (role: Turn['role'], blocks: Block[]) => {
+    if (!blocks.length) return;
+    const last = turns.at(-1);
+    if (last?.role === role) last.content.push(...blocks);
+    else turns.push({ role, content: blocks });
+  };
+  // Ogni strumento chiamato vuole il suo esito nel turno subito dopo: se manca (cliente che interrompe) si scrive noi.
+  // L'esito si cerca in tutta la cronologia: se il cliente parla prima che arrivi non va perso (doppio link di pagamento).
+  const results = new Map<string, string>();
+  for (const m of messages) if (m.role === 'tool' && m.tool_call_id) results.set(m.tool_call_id, plain(m.content).trim() || 'Fatto.');
+  for (const m of messages.slice(head)) {
+    const text = plain(m.content).trim();
+    if (m.role === 'tool') continue;
+    if (m.role === 'assistant') {
+      const asked: string[] = [];
+      const blocks: Block[] = text ? [{ type: 'text', text }] : [];
+      for (const callItem of m.tool_calls || []) {
+        if (!callItem.id || !callItem.function?.name) continue;
+        blocks.push({ type: 'tool_use', id: callItem.id, name: callItem.function.name, input: parseArgs(callItem.function.arguments) });
+        asked.push(callItem.id);
+      }
+      push('assistant', blocks);
+      push('user', asked.map((id) => ({ type: 'tool_result', tool_use_id: id, content: results.get(id) ?? 'Esito non ancora arrivato.' })));
+    } else if (text) {
+      push('user', [{ type: 'text', text: m.role === 'user' ? text : `[Nota di sistema, non detta dal cliente] ${text}` }]);
+    }
+  }
+  if (turns[0]?.role !== 'user') turns.unshift({ role: 'user', content: [{ type: 'text', text: '[Il cliente ha chiamato]' }] });
+  if (turns.at(-1)?.role !== 'user') push('user', [{ type: 'text', text: '[Il cliente resta in silenzio]' }]);
+
+  const tools = (request.tools || [])
+    .filter((tool) => tool.function?.name)
+    .map((tool) => ({
+      name: tool.function!.name!,
+      description: tool.function!.description || '',
+      input_schema: { ...(tool.function!.parameters || {}), type: 'object' },
+    }));
+  return {
+    model: VOICE_LLM_MODEL,
+    max_tokens: MAX_TOKENS,
+    stream: true,
+    output_config: { effort: 'low' },
+    system,
+    messages: turns,
+    ...(tools.length ? { tools } : {}),
+  };
+}
+
+/** Intestazione che manda solo l'agente ElevenLabs: derivata dalla chiave che il sito ha già, il browser non la vede mai. */
+export function voiceLlmGate(apiKey: string): string {
+  return crypto.createHmac('sha256', apiKey).update('luis-llm-v1').digest('base64url');
+}
+
+/** Traduce gli eventi di Anthropic in pezzi Chat Completions. Uno per risposta: tiene il conto degli strumenti. */
+export function createChunkMapper(id: string, created = Math.floor(Date.now() / 1000)) {
+  const toolIndex = new Map<number, number>();
+  const chunk = (delta: Obj, finish: string | null = null) => ({
+    id,
+    object: 'chat.completion.chunk',
+    created,
+    model: VOICE_LLM_MODEL,
+    choices: [{ index: 0, delta, finish_reason: finish }],
+  });
+  return (event: Obj): Obj | null => {
+    const index = Number(event.index);
+    if (event.type === 'content_block_start') {
+      const block = event.content_block as Obj;
+      if (block?.type !== 'tool_use') return null;
+      toolIndex.set(index, toolIndex.size);
+      return chunk({
+        tool_calls: [{ index: toolIndex.get(index), id: block.id, type: 'function', function: { name: block.name, arguments: '' } }],
+      });
+    }
+    if (event.type === 'content_block_delta') {
+      const delta = event.delta as Obj;
+      if (delta?.type === 'text_delta' && delta.text) return chunk({ role: 'assistant', content: delta.text });
+      if (delta?.type === 'input_json_delta' && delta.partial_json) {
+        return chunk({ tool_calls: [{ index: toolIndex.get(index) ?? 0, function: { arguments: delta.partial_json } }] });
+      }
+      return null;
+    }
+    if (event.type === 'message_delta') {
+      const stop = (event.delta as Obj)?.stop_reason;
+      if (!stop) return null;
+      return chunk({}, stop === 'tool_use' ? 'tool_calls' : stop === 'max_tokens' ? 'length' : 'stop');
+    }
+    return null;
+  };
+}

@@ -1,0 +1,42 @@
+/** Prima frase quando la linea è caduta e la telefonata riprende da sola (24 dic 2026). 35 lingue del sito. */
+const RESUME: Record<string, string> = {
+  it: 'Eccomi, la linea è tornata. Dimmi pure.',
+  en: 'I’m back, the line dropped for a second. Go ahead.',
+  es: 'Ya estoy aquí, se había cortado la línea. Dime.',
+  fr: 'Me revoilà, la ligne avait coupé. Je vous écoute.',
+  de: 'Da bin ich wieder, die Verbindung war kurz weg. Ich höre.',
+  pt: 'Já estou de volta, a chamada tinha caído. Pode dizer.',
+  nl: 'Daar ben ik weer, de verbinding viel even weg. Zeg het maar.',
+  ru: 'Я снова на связи, линия прервалась. Слушаю вас.',
+  tr: 'Tekrar buradayım, hat bir an kesildi. Sizi dinliyorum.',
+  zh: '我回来了，刚才断线了。您请说。',
+  ar: 'عدتُ إليك، انقطع الخط للحظة. تفضّل.',
+  bg: 'Отново съм тук, връзката прекъсна. Слушам ви.',
+  hr: 'Evo me opet, veza se nakratko prekinula. Slušam vas.',
+  cs: 'Už jsem zpátky, spojení na chvíli vypadlo. Poslouchám vás.',
+  da: 'Så er jeg her igen, forbindelsen røg kort. Jeg lytter.',
+  fi: 'Olen taas linjalla, yhteys katkesi hetkeksi. Kuuntelen.',
+  el: 'Είμαι πάλι εδώ, η γραμμή έπεσε για λίγο. Σας ακούω.',
+  hu: 'Itt vagyok újra, megszakadt a vonal. Hallgatom.',
+  pl: 'Już jestem, na chwilę nas rozłączyło. Słucham.',
+  ro: 'Am revenit, s-a întrerupt legătura. Vă ascult.',
+  sk: 'Už som späť, spojenie na chvíľu vypadlo. Počúvam vás.',
+  sv: 'Nu är jag tillbaka, linjen bröts en stund. Jag lyssnar.',
+  no: 'Da er jeg tilbake, linjen falt ut et øyeblikk. Jeg lytter.',
+  uk: 'Я знову на зв’язку, лінія перервалася. Слухаю вас.',
+  et: 'Olen tagasi, ühendus katkes hetkeks. Kuulan teid.',
+  ga: 'Tá mé ar ais, briseadh an líne ar feadh nóiméid. Abair leat.',
+  lv: 'Esmu atpakaļ, savienojums uz brīdi pārtrūka. Klausos.',
+  lt: 'Aš vėl čia, ryšys trumpam nutrūko. Klausau jūsų.',
+  mt: 'Erġajt hawn, il-linja nqatgħet għal ftit. Qed nismgħek.',
+  sl: 'Spet sem tu, zveza se je za hip prekinila. Poslušam vas.',
+  is: 'Ég er kominn aftur, sambandið slitnaði augnablik. Ég hlusta.',
+  sq: 'Ja ku jam përsëri, linja u ndërpre për pak. Ju dëgjoj.',
+  sr: 'Evo me opet, veza se nakratko prekinula. Slušam vas.',
+  bs: 'Evo me opet, veza se nakratko prekinula. Slušam vas.',
+  mk: 'Еве ме пак, врската се прекина за миг. Ве слушам.',
+};
+
+export function voiceResume(lang: string): string {
+  return RESUME[lang] || RESUME.en;
+}
