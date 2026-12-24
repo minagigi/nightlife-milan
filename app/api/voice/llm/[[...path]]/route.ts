@@ -25,7 +25,7 @@ function fromAgent(request: Request): boolean {
   return want.length === got.length && crypto.timingSafeEqual(want, got);
 }
 
-export async function POST(request: Request) {
+async function answer(request: Request) {
   const started = Date.now();
   if (!fromAgent(request)) return fail(401, 'BAD_GATE');
   const caller = readVoiceWaToken(request.headers.get('x-voice-token') || '');
@@ -172,4 +172,31 @@ export async function POST(request: Request) {
       'X-Luis-Timing': JSON.stringify(timing),
     },
   });
+}
+
+/** PROVVISORIO (24 dic 2026): alla copia di prova l'errore si dice a voce, con la forma della richiesta e mai i valori. */
+export async function POST(request: Request) {
+  if (request.headers.get('x-luis-prova') !== '1') return answer(request);
+  const copy = request.clone();
+  const res = await answer(request);
+  if (res.ok) return res;
+  const why = await res.text();
+  const raw = await copy.text();
+  let shape = 'non JSON';
+  try {
+    const body = JSON.parse(raw);
+    shape = JSON.stringify({
+      keys: Object.keys(body),
+      messages: (body.messages || []).slice(0, 6).map((m: { role?: string; content?: unknown }) => [
+        m.role,
+        typeof m.content,
+        String(typeof m.content === 'string' ? m.content : JSON.stringify(m.content)).slice(0, 40),
+      ]),
+      tool: JSON.stringify(body.tools?.[0] || null).slice(0, 300),
+      last: JSON.stringify(body.tools?.at?.(-1) || null).slice(0, 500),
+    });
+  } catch {}
+  const heads = `gate ${(request.headers.get('x-luis-gate') || '').length} token ${(request.headers.get('x-voice-token') || '').length}`;
+  const say = { id: 'prova', object: 'chat.completion.chunk', created: 1, model: 'prova', choices: [{ index: 0, delta: { role: 'assistant', content: `ERRORE ${res.status} ${why} ${heads} len ${raw.length} ${shape}` }, finish_reason: null }] };
+  return new Response(`data: ${JSON.stringify(say)}\n\ndata: ${JSON.stringify({ ...say, choices: [{ index: 0, delta: {}, finish_reason: 'stop' }] })}\n\ndata: [DONE]\n\n`, { headers: { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
