@@ -124,6 +124,21 @@ export function voiceLlmGate(apiKey: string): string {
   return crypto.createHmac('sha256', apiKey).update('luis-llm-v1').digest('base64url');
 }
 
+/** Ultimo pezzo coi conteggi (ElevenLabs li chiede): nelle sue metriche si vede quanto prompt viene dalla cache. */
+export function usageChunk(id: string, usage: Obj): Obj {
+  const cached = Number(usage.cache_read_input_tokens) || 0;
+  const prompt = (Number(usage.input_tokens) || 0) + (Number(usage.cache_creation_input_tokens) || 0) + cached;
+  const completion = Number(usage.output_tokens) || 0;
+  return {
+    id,
+    object: 'chat.completion.chunk',
+    created: Math.floor(Date.now() / 1000),
+    model: VOICE_LLM_MODEL,
+    choices: [],
+    usage: { prompt_tokens: prompt, completion_tokens: completion, total_tokens: prompt + completion, prompt_tokens_details: { cached_tokens: cached } },
+  };
+}
+
 /** Traduce gli eventi di Anthropic in pezzi Chat Completions. Uno per risposta: tiene il conto degli strumenti. */
 export function createChunkMapper(id: string, created = Math.floor(Date.now() / 1000)) {
   const toolIndex = new Map<number, number>();

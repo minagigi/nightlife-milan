@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
-import { createChunkMapper, toAnthropic, voiceLlmGate, type ChatRequest } from '@/lib/voice/llmBridge';
+import { createChunkMapper, toAnthropic, usageChunk, voiceLlmGate, type ChatRequest } from '@/lib/voice/llmBridge';
 import { readVoiceWaToken } from '@/lib/voice/whatsappToken';
 
 export const runtime = 'nodejs';
@@ -70,7 +70,8 @@ export async function POST(request: Request) {
     return fail(502, 'LLM_REFUSED', `${upstream.status} ${detail?.type || ''} ${String(detail?.message || '').slice(0, 200)}`);
   }
 
-  const map = createChunkMapper(`chatcmpl-${crypto.randomUUID()}`);
+  const id = `chatcmpl-${crypto.randomUUID()}`;
+  const map = createChunkMapper(id);
   const reader = upstream.body.getReader();
   const encoder = new TextEncoder();
   const decoder = new TextDecoder();
@@ -94,7 +95,10 @@ export async function POST(request: Request) {
       const event = JSON.parse(row.slice(5)) as Record<string, unknown>;
       if (event.type === 'error') throw new Error(`LLM_STREAM ${JSON.stringify(event.error).slice(0, 160)}`);
       if (event.type === 'message_start') usage = (event.message as { usage?: Record<string, unknown> })?.usage || {};
-      if (event.type === 'message_delta') stop = String((event.delta as { stop_reason?: string })?.stop_reason || '');
+      if (event.type === 'message_delta') {
+        stop = String((event.delta as { stop_reason?: string })?.stop_reason || '');
+        usage = { ...usage, ...((event.usage as Record<string, unknown>) || {}) };
+      }
       if (event.type === 'message_stop') complete = true;
       if (event.type === 'message_start') marks.read = Date.now() - started;
       if (event.type === 'content_block_start' && (event.content_block as { type?: string })?.type === 'thinking') marks.thinking ??= Date.now() - started;
@@ -143,7 +147,7 @@ export async function POST(request: Request) {
           return;
         }
         if (!complete) throw new Error('LLM_CUT');
-        controller.enqueue(encoder.encode('data: [DONE]\n\n'));
+        controller.enqueue(encoder.encode(`data: ${JSON.stringify(usageChunk(id, usage))}\n\ndata: [DONE]\n\n`));
         controller.close();
         // Solo tempi e conteggi: mai quello che dicono il cliente o Luis.
         console.log(
