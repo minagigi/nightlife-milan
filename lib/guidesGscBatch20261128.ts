@@ -706,7 +706,7 @@ function renderNavigliNightlifeGuide(locale: LocaleCode): RenderedGuide {
       ['18:30 - 21:30 · Canal Aperitivo & Speakeasies', 'Alzaia Naviglio Grande, Ripa Ticinese & Darsena', '12 - 22 EUR Craft Cocktail + Aperitivo Platter', linkTag(secretGuide, tl.statusConfirmed, locale)],
       ['20:30 - 23:30 · Dinner Show & Royal Buffet', 'Bobino Stazione Genova 4 & TOM Darsena', '25 - 65 EUR Dinner + Guaranteed Club Stay', linkTag(bobGuide, tl.statusConfirmed, locale)],
       ['23:30 - 05:00 · Late-Night Clubbing & VIP Tables', 'Apollo · Super Club Tortona · Volt · Magazzini', '15-30 EUR Entry · 250-1.200 EUR Bottle Table', linkTag(apoGuide, tl.statusConfirmed, locale)],
-      ['Dec 31, 2026 · Navigli New Year’s Eve 2027', 'Bobino (35/120) · Apollo (40/70) · Super (40/70/140)', '35 - 140 EUR Confirmed Canal & Tortona NYE', linkTag(bobNye, tl.statusConfirmed, locale)],
+      ['Dec 31, 2026 · Navigli New Year’s Eve 2027', 'Bobino (40/120) · Apollo (40/70) · Super (40/70/140)', '40 - 140 EUR Confirmed Canal & Tortona NYE', linkTag(bobNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

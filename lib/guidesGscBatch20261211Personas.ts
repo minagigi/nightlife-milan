@@ -358,7 +358,7 @@ function buildPersonaActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Bobino Milano',
       'Navigli / Porta Genova · Piazzale Stazione Genova 4',
       'Bobino Legends & Revival',
-      `120 → 144 EUR ${ui.gala} · 35-50 → 42-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 200-250 EUR`,
+      `120 → 144 EUR ${ui.gala} · 40-50 → 48-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 200-250 EUR`,
       linkTag(capodannoEventPath('capodanno-bobino-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -422,7 +422,7 @@ function buildPersonaSharedSections(
     ],
     'g-171': [
       'Pineta 40 / 160 EUR · 55 Milano 100 / 160 EUR · REPVBLIC 45 EUR.',
-      'Just Me Torre Branca 80 / 300 EUR · Bobino 35-50 / 120 EUR.',
+      'Just Me Torre Branca 80 / 300 EUR · Bobino 40-50 / 120 EUR.',
       'MIB Piazza Affari 40-160 EUR · Tocqueville 13 Lady 35 / Man 45 EUR.',
       'Pineta 18-29 · 55 Milano 25-45 · REPVBLIC Solo Travelers.',
       'Social Tables & Single Entry QR · WhatsApp +39 351 912 7047 (20%).',
@@ -680,7 +680,7 @@ function renderSinglesAndSoloNye2027Guide(locale: LocaleCode): RenderedGuide {
   const bobUrl = capodannoEventPath('capodanno-bobino-milano', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
 
-  const crossLinks = `<p>${linkTag(primaryHref, lx.primaryAnc, locale)} · ${linkTag(socialHref, 'Social Table 2027', locale)} · ${linkTag(soloTravHref, 'Solo Travelers 2027', locale)} · ${linkTag(pinUrl, ui.ancPineta40, locale)} · ${linkTag(fiftyUrl, '55 Milano 100 / 160 EUR', locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(bobUrl, 'Bobino 35-120 EUR', locale)} · ${linkTag(mibUrl, 'MIB Piazza Affari', locale)} · ${linkTag(guideUrl('g-143', locale), 'Milan NYE Visitors 2027', locale)}.</p>`;
+  const crossLinks = `<p>${linkTag(primaryHref, lx.primaryAnc, locale)} · ${linkTag(socialHref, 'Social Table 2027', locale)} · ${linkTag(soloTravHref, 'Solo Travelers 2027', locale)} · ${linkTag(pinUrl, ui.ancPineta40, locale)} · ${linkTag(fiftyUrl, '55 Milano 100 / 160 EUR', locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(bobUrl, 'Bobino 40-120 EUR', locale)} · ${linkTag(mibUrl, 'MIB Piazza Affari', locale)} · ${linkTag(guideUrl('g-143', locale), 'Milan NYE Visitors 2027', locale)}.</p>`;
   const zoneLinks = `<p>${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(genreUrl('house', locale), genreLabel('house', 'House', locale), locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
 
   return renderPersonaGuideCommon(

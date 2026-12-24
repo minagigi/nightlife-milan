@@ -21,7 +21,7 @@ test('capodanno-bobino-milano has verified BOBINO LEGENDS facts, 20:30-04:00 hou
   const ev = getCapodannoEventBySlug('capodanno-bobino-milano');
   assert.ok(ev, 'Missing capodanno-bobino-milano in CAPODANNO_EVENTS');
   assert.equal(ev.venueName, 'Bobino Milano');
-  assert.equal(ev.priceFromEur, 30);
+  assert.equal(ev.priceFromEur, 40);
   assert.equal(ev.hours, '20:30 – 04:00');
   assert.equal(ev.startISO, '2026-12-31T20:30:00+01:00');
   assert.equal(ev.endISO, '2027-01-01T04:00:00+01:00');
@@ -67,8 +67,6 @@ test('BOBINO LEGENDS 35-locale content matches verified dishes/DJs with zero lea
     'BOBINO LEGENDS',
     'Piazzale Stazione Genova',
     '120€',
-    '30€',
-    '35€',
     '40€',
     '50€',
     '200€',

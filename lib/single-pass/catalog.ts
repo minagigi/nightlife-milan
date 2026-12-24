@@ -249,8 +249,8 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     eventSlug: 'capodanno-bobino-milano',
     partner: false,
     name: 'BOBINO LEGENDS @ Bobino Milano',
-    taglineIt: '25–48 anni · Cena Servita 120€, Video Show LEDWALL & After Dinner 30€ (2 Consumazioni)',
-    taglineEn: 'Ages 25–48 · Seated Dinner €120, LEDWALL Video Show & After Dinner €30 (2 Drinks)',
+    taglineIt: '25–48 anni · Cena Servita 120€, Video Show LEDWALL & After Dinner 40€ (2 Consumazioni)',
+    taglineEn: 'Ages 25–48 · Seated Dinner €120, LEDWALL Video Show & After Dinner €40 (2 Drinks)',
     district: 'Navigli / Porta Genova',
     address: 'Piazzale Stazione Genova 4, 20144 Milano',
     hours: '20:30 – 04:00',
@@ -2668,7 +2668,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     confirmed: true,
   },
 
-  // BOBINO MILANO · BOBINO LEGENDS NYE 2027 (CONFERMATO: CENA 120€ · PARTY 30€ · TAVOLI 200€/250€)
+  // BOBINO MILANO · BOBINO LEGENDS NYE 2027 (CONFERMATO: CENA 120€ · PARTY 40€ · TAVOLI 200€/250€)
   {
     id: 'bobino-legends-dinner',
     venueId: 'bobino',
@@ -2695,9 +2695,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Prevendita After Dinner BOBINO LEGENDS (2 Drink & Precedenza)',
     titleEn: 'BOBINO LEGENDS After Dinner Presale (2 Drinks & Priority Entry)',
     descriptionIt:
-      'Ingresso prioritario dalle 23:30 con 2 drink inclusi (35€ fino al 23/12, 40€ dal 24/12 al 31/12, 50€ senza prevendita) e DJ set hit 2000–oggi fino alle 04:00 con DJ Matthew Brown & Roberto Milani.',
+      'Ingresso prioritario dalle 23:30 con 2 drink inclusi (40€ fino al 31/12, 50€ senza prevendita) e DJ set hit 2000–oggi fino alle 04:00 con DJ Matthew Brown & Roberto Milani.',
     descriptionEn:
-      'Priority fast-track entry from 23:30 including 2 drinks (€35 through Dec 23, €40 Dec 24–31, €50 walk-in) plus 2000s–today DJ sets till 04:00 by DJ Matthew Brown & Roberto Milani.',
+      'Priority fast-track entry from 23:30 including 2 drinks (€40 through Dec 31, €50 walk-in) plus 2000s–today DJ sets till 04:00 by DJ Matthew Brown & Roberto Milani.',
     arrivalTime: '23:30',
     priceSchedule: [
       { untilISO: '2026-12-08T00:00:00+01:00', basePriceCents: 3000 },

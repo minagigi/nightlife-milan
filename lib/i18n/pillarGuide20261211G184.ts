@@ -129,7 +129,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "s2_bullets": [
       "Direct arrival off the M2 green line at Porta Genova without walking along congested canal bridges in evening shoes.",
       "Bobino Milano features a heated winter terrace and adjacent parking, rare comforts anywhere inside the Navigli ring on 31 December.",
-      "Clear two-step pricing at Bobino Legends: 120 EUR list (144 EUR online) for dinner, or 35-50 EUR list (42-60 EUR online) after dinner.",
+      "Clear two-step pricing at Bobino Legends: 120 EUR list (144 EUR online) for dinner, or 40-50 EUR list (48-60 EUR online) after dinner.",
       "I Bischeri at Viale Gorizia 8 combines a 150 EUR list (180 EUR online) Tuscan gourmet Gran Cenone with immediate Darsena views."
     ],
     "h2_s3": "Design lofts and industrial arenas: TOM. and Magazzini Generali",
@@ -176,7 +176,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "Perché scendere lungo l'Alzaia senza prenotazione il 31 dicembre è una trappola",
     "lead_pre": "Ogni fine anno migliaia di persone puntano i canali pensando di improvvisare, salvo capire a metà sera perché chi conosce Milano sceglie prima tra i nostri",
     "lead_post": ". La notte del 31 dicembre le banchine strette dell'Alzaia Naviglio Grande e del Pavese si riempiono già dalle ventidue, i varchi di controllo attorno alla Darsena bloccano bottiglie di vetro e lattine, e i piccoli bar senza tavolo chiudono gli ingressi appena raggiungono la capienza. Avere un posto confermato tra Piazzale Stazione Genova, Viale Gorizia, Via Molino delle Armi, Via Tortona e Via Pietrasanta significa guardaroba caldo, servizio garantito e zero attese al freddo, completando la nostra mappa dei quartieri dopo Porta Nuova, Corso Como e Brera.",
-    "deep_p2": "I listini verificati del quartiere coprono ogni taglio di serata se blocchi il posto in anticipo. Al Bobino Milano, dentro la corte storica di Piazzale Stazione Genova 4, il format Bobino Legends abbina il Gran Cenone servito da 120 EUR di listino (144 EUR online) all'ingresso party dopocena da 35-50 EUR (42-60 EUR online) e ai tavoli VIP Privé da 200-250 EUR. Affacciato sull'acqua in Viale Gorizia 8, I Bischeri Milano propone un Gran Cenone toscano e gourmet a 150 EUR (180 EUR online), mentre TOM. The Ordinary Market in Via Molino delle Armi 16 unisce dinner show e club.",
+    "deep_p2": "I listini verificati del quartiere coprono ogni taglio di serata se blocchi il posto in anticipo. Al Bobino Milano, dentro la corte storica di Piazzale Stazione Genova 4, il format Bobino Legends abbina il Gran Cenone servito da 120 EUR di listino (144 EUR online) all'ingresso party dopocena da 40-50 EUR (48-60 EUR online) e ai tavoli VIP Privé da 200-250 EUR. Affacciato sull'acqua in Viale Gorizia 8, I Bischeri Milano propone un Gran Cenone toscano e gourmet a 150 EUR (180 EUR online), mentre TOM. The Ordinary Market in Via Molino delle Armi 16 unisce dinner show e club.",
     "deep_p3": "Chi cerca invece una vera pista per il dopocena trova tre indirizzi complementari tra canali, ex fabbriche e distretto del design. I Magazzini Generali in Via Pietrasanta 16 aprono la storica arena industriale sull'asse Navigli-Ripamonti-Romana con prevendite early bird tra 30 e 45 EUR e tavoli VIP Privé in balconata. In Via Tortona 27 il Super Club Milano spinge elettronica e house su impianto Void Acoustics (40-140 EUR), mentre sull'Alzaia Naviglio Grande 98 The Rocket Club presidia sonorità urban, hip-hop, trap e afrobeats (25-35 EUR) accanto ai live blues e funk del Nidaba Theatre.",
     "h3_s1_t1": "Locali e prezzi verificati tra Navigli, Darsena, Tortona e Pietrasanta",
     "thT1Formula": "Formula, atmosfera e pubblico",
@@ -286,14 +286,14 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     ],
     "h2_s2": "Cenoni a Porta Genova e in Darsena: Bobino Legends e I Bischeri",
     "h3_s2_1": "Bobino Milano nella corte storica di Stazione Genova",
-    "s2_p1": "Protetto all'interno della corte ottocentesca dell'ex scalo ferroviario in Piazzale Stazione Genova 4, a pochi metri dall'uscita della metro verde M2, il Bobino Milano risolve in anticipo i due limiti classici del Capodanno sui canali: il freddo umido lungo le sponde e l'impossibilità di parcheggiare. Grazie alla grande terrazza invernale riscaldata e al parcheggio interno e adiacente, si entra subito in un salotto adulto e curato. Il programma Bobino Legends propone il Gran Cenone servito a 120 EUR di listino (144 EUR online), l'ingresso party dopocena da 35 a 50 EUR (42-60 EUR online) e tavoli VIP Privé a 200-250 EUR.",
+    "s2_p1": "Protetto all'interno della corte ottocentesca dell'ex scalo ferroviario in Piazzale Stazione Genova 4, a pochi metri dall'uscita della metro verde M2, il Bobino Milano risolve in anticipo i due limiti classici del Capodanno sui canali: il freddo umido lungo le sponde e l'impossibilità di parcheggiare. Grazie alla grande terrazza invernale riscaldata e al parcheggio interno e adiacente, si entra subito in un salotto adulto e curato. Il programma Bobino Legends propone il Gran Cenone servito a 120 EUR di listino (144 EUR online), l'ingresso party dopocena da 35 a 50 EUR (48-60 EUR online) e tavoli VIP Privé a 200-250 EUR.",
     "h3_s2_2": "I Bischeri Milano con affaccio diretto sulla Darsena",
     "s2_p2": "Per chi desidera i riflessi dell'acqua a due passi dalla porta restando però comodamente seduto al caldo tutta la sera, I Bischeri Milano in Viale Gorizia 8 occupa uno degli angoli migliori direttamente sulla Darsena. La notte di San Silvestro la cucina porta in tavola un Gran Cenone d'impronta toscana e gourmet accompagnato da musica, selezione vocale e brindisi di mezzanotte a 150 EUR di listino, pari a 180 EUR al checkout online comprensivo del Servizio di Conciergerie & Transaction Fees (20%). Una scelta solida per coppie e tavolate che vogliono evitare i controlli vetro sul molo esterno.",
     "h3_s2_3": "Punti forti dei cenoni tra Porta Genova e Viale Gorizia",
     "s2_bullets": [
       "Uscita diretta dalla linea verde M2 Porta Genova senza dover attraversare i ponti più affollati dei canali in abito da sera.",
       "Terrazza invernale riscaldata e parcheggio interno o adiacente al Bobino Milano, comodità rarissime nei Navigli la notte del 31 dicembre.",
-      "Doppio ingresso trasparente da Bobino Legends: 120 EUR (144 EUR online) a cena oppure 35-50 EUR (42-60 EUR online) nel dopocena.",
+      "Doppio ingresso trasparente da Bobino Legends: 120 EUR (144 EUR online) a cena oppure 40-50 EUR (48-60 EUR online) nel dopocena.",
       "Gran Cenone toscano e gourmet da I Bischeri in Viale Gorizia 8 a 150 EUR (180 EUR online) con vista immediata sulla Darsena."
     ],
     "h2_s3": "Loft di design e arene industriali: TOM. e Magazzini Generali",
@@ -457,7 +457,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "s2_bullets": [
       "Salida directa desde la estación Porta Genova de la línea verde M2 sin cruzar puentes abarrotados con calzado de fiesta.",
       "Terraza invernal climatizada y aparcamiento interno o contiguo en Bobino Milano, algo excepcional en todo el anillo de Navigli.",
-      "Precios desglosados con claridad en Bobino Legends: 120 EUR (144 EUR online) con cena o 35-50 EUR (42-60 EUR online) tras la medianoche.",
+      "Precios desglosados con claridad en Bobino Legends: 120 EUR (144 EUR online) con cena o 40-50 EUR (48-60 EUR online) tras la medianoche.",
       "Gran Cenone toscano gourmet en I Bischeri de Viale Gorizia 8 por 150 EUR (180 EUR online) frente al muelle de la Darsena."
     ],
     "h2_s3": "Lofts de diseño y naves industriales: TOM. y Magazzini Generali",
@@ -621,7 +621,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "s2_bullets": [
       "Accès immédiat à la sortie Porta Genova de la ligne verte M2 sans traverser les passerelles bondées en tenue de soirée.",
       "Terrasse hivernale chauffée et parking interne ou attenant au Bobino Milano, deux privilèges introuvables ailleurs autour des canaux.",
-      "Double formule lisible chez Bobino Legends : 120 EUR (144 EUR en ligne) au dîner ou 35-50 EUR (42-60 EUR en ligne) en deuxième partie.",
+      "Double formule lisible chez Bobino Legends : 120 EUR (144 EUR en ligne) au dîner ou 40-50 EUR (48-60 EUR en ligne) en deuxième partie.",
       "Gran Cenone toscan gastronomique chez I Bischeri au Viale Gorizia 8 pour 150 EUR (180 EUR en ligne) juste devant la Darsena."
     ],
     "h2_s3": "Lofts new-yorkais et halles industrielles : TOM. et Magazzini Generali",
@@ -686,7 +686,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano (Bobino Legends)",
         "district": "Piazzale Stazione Genova 4",
         "formulaNote": "Historischer Hof an der M2 Porta Genova mit beheizter Winterterrasse, Parkmöglichkeit, Video-Show 70/80/90 und DJ-Set bis 04:00 Uhr",
-        "priceSummary": "Cenone 120 EUR (144 EUR online), Party 35-50 EUR (42-60 EUR online), VIP 200-250 EUR",
+        "priceSummary": "Cenone 120 EUR (144 EUR online), Party 40-50 EUR (48-60 EUR online), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Legends buchen"
@@ -784,7 +784,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s2_3": "Wichtige Eckdaten zu den beiden Dinner-Adressen",
     "s2_bullets": [
       "Bobino Milano am Piazzale Stazione Genova 4 bietet beheizte Winterterrasse, nahen Parkplatz und direkten Anschluss an die Metrostation M2 Porta Genova.",
-      "Die Tarife beim Format Bobino Legends betragen 120 EUR (144 EUR online) für das Cenone, 35-50 EUR (42-60 EUR online) nach dem Essen und 200-250 EUR für VIP-Tische.",
+      "Die Tarife beim Format Bobino Legends betragen 120 EUR (144 EUR online) für das Cenone, 40-50 EUR (48-60 EUR online) nach dem Essen und 200-250 EUR für VIP-Tische.",
       "I Bischeri in der Viale Gorizia 8 an der Darsena serviert ein toskanisches Gourmet-Menü mit Musik und Mitternachtsanstoß für 150 EUR (180 EUR online).",
       "Beide Häuser ersparen Ihnen die überfüllten Uferbars ohne Reservierung und die strengen Taschenkontrollen an den Zugängen zur Darsena."
     ],
@@ -850,7 +850,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano (Bobino Legends)",
         "district": "Piazzale Stazione Genova 4",
         "formulaNote": "Pátio histórico junto ao metro M2 Porta Genova com terraço de inverno aquecido, estacionamento, vídeo show 70/80/90 e DJ set",
-        "priceSummary": "Cenone 120 EUR (144 EUR online), festa 35-50 EUR (42-60 EUR online), VIP 200-250 EUR",
+        "priceSummary": "Cenone 120 EUR (144 EUR online), festa 40-50 EUR (48-60 EUR online), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Reservar Bobino Legends"
@@ -948,7 +948,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s2_3": "Pontos essenciais para quem janta junto à água",
     "s2_bullets": [
       "O Bobino Milano situa-se no Piazzale Stazione Genova 4 com terraço invernal climatizado, facilidade de estacionamento e metro M2 à porta.",
-      "Os preços confirmados do Bobino Legends são 120 EUR (144 EUR online) no jantar, 35-50 EUR (42-60 EUR online) na festa e 200-250 EUR nas mesas VIP.",
+      "Os preços confirmados do Bobino Legends são 120 EUR (144 EUR online) no jantar, 40-50 EUR (48-60 EUR online) na festa e 200-250 EUR nas mesas VIP.",
       "O restaurante I Bischeri na Viale Gorizia 8 propõe Gran Cenone toscano gourmet com música e brinde por 150 EUR (180 EUR online).",
       "Reservar mesa antecipadamente elimina filas ao relento e evita os bloqueios de segurança nos cais públicos da Darsena."
     ],
@@ -1014,7 +1014,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano (Bobino Legends)",
         "district": "Piazzale Stazione Genova 4",
         "formulaNote": "Historisch hof naast metro M2 Porta Genova met verwarmd winterterras, parkeergelegenheid, videoshow 70/80/90 en dj-set",
-        "priceSummary": "Cenone 120 EUR (144 EUR online), party 35-50 EUR (42-60 EUR online), VIP 200-250 EUR",
+        "priceSummary": "Cenone 120 EUR (144 EUR online), party 40-50 EUR (48-60 EUR online), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Boek Bobino Legends"
@@ -1112,7 +1112,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s2_3": "Kernpunten voor uw dinerkeuze aan het water",
     "s2_bullets": [
       "Bobino Milano aan Piazzale Stazione Genova 4 combineert metro M2 voor de deur met een verwarmd winterterras en handige parkeermogelijkheid.",
-      "Bij Bobino Legends betaalt u 120 EUR (144 EUR online) voor het diner, 35-50 EUR (42-60 EUR online) voor de party en 200-250 EUR voor VIP.",
+      "Bij Bobino Legends betaalt u 120 EUR (144 EUR online) voor het diner, 40-50 EUR (48-60 EUR online) voor de party en 200-250 EUR voor VIP.",
       "I Bischeri aan Viale Gorizia 8 biedt een geserveerd Toscaans keuzemenu met muziek en toast aan de Darsena voor 150 EUR (180 EUR online).",
       "Een vaste tafelreservering voorkomt wachtrijen bij overvolle kadebars en omzeilt de glas- en blikcontroles op straat."
     ],
@@ -1160,7 +1160,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "Как избежать ловушки переполненных баров вдоль каналов без брони",
     "lead_pre": "Прийти 31 декабря на набережные миланских каналов без заранее подтверждённого места значит застрять в толпе у тесных барных стоек на Альцайе и пройти через кордоны досмотра стекла и банок у Дарсены, поэтому наш обзор, ведущий на",
     "lead_post": ", собран для тех, кто хочет провести ночь в тепле и с гарантированным входом. Между площадью Стационе Дженова, водной гладью Дарсены, улицей Молино делле Арми, дизайнерским районом Тортона и улицей Пьетрасанта этот путеводитель завершает серию главных тусовочных кварталов города после Порта Нуова, Корсо Комо и Бреры. От сервированного ужина Bobino Legends за 120 EUR (144 EUR онлайн) до тосканского гала-меню в I Bischeri за 150 EUR (180 EUR онлайн) все бронирования оплачиваются только картой на nightlifemilan.com с учётом сервисного сбора Concierge Service & Transaction Fees (20%).",
-    "deep_p2": "Проверенные расценки района позволяют точно рассчитать бюджет на ужин или ночную вечеринку. Во внутреннем дворе исторического вокзала Порта Дженова клуб Bobino Milano проводит программу Bobino Legends: сервированный Gran Cenone стоит 120 EUR (144 EUR при онлайн-оплате), вход на вечеринку после ужина составляет 35-50 EUR (42-60 EUR онлайн), а VIP-столы обходятся в 200-250 EUR. Прямо у воды на Viale Gorizia 8 ресторан I Bischeri предлагает праздничный ужин за 150 EUR (180 EUR онлайн), а в Magazzini Generali билеты early bird после полуночи стоят 30-45 EUR.",
+    "deep_p2": "Проверенные расценки района позволяют точно рассчитать бюджет на ужин или ночную вечеринку. Во внутреннем дворе исторического вокзала Порта Дженова клуб Bobino Milano проводит программу Bobino Legends: сервированный Gran Cenone стоит 120 EUR (144 EUR при онлайн-оплате), вход на вечеринку после ужина составляет 40-50 EUR (48-60 EUR онлайн), а VIP-столы обходятся в 200-250 EUR. Прямо у воды на Viale Gorizia 8 ресторан I Bischeri предлагает праздничный ужин за 150 EUR (180 EUR онлайн), а в Magazzini Generali билеты early bird после полуночи стоят 30-45 EUR.",
     "deep_p3": "Любителей качественного электронного звука в квартале моды и дизайна ждёт Super Club Milano на Via Tortona 27 с акустической системой Void Acoustics и форматами от 40 до 140 EUR; на набережной Alzaia Naviglio Grande 98 клуб The Rocket Club ставит хип-хоп, трэп и афробитс за 25-35 EUR, а в Nidaba Theatre звучит живой блюз и фанк. Учитывайте камеры зоны ZTL Navigli и важную информацию о распроданных местах: крошечный бар BackDoor43 на Ripa di Porta Ticinese 43 и прогулочный кораблик Battello sui Navigli уже официально Sold Out на 31 декабря 2026 года.",
     "h3_s1_t1": "Сравнение ресторанов, лофтов и клубов Навильи, Дарсены и Тортоны",
     "thT1Formula": "Формат, атмосфера и музыка",
@@ -1178,7 +1178,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano (Bobino Legends)",
         "district": "Piazzale Stazione Genova 4",
         "formulaNote": "Исторический двор у метро M2 Porta Genova с отапливаемой зимней террасой, парковкой, видео-шоу 70/80/90 и диджей-сетом",
-        "priceSummary": "Ужин 120 EUR (144 EUR онлайн), вечеринка 35-50 EUR (42-60 EUR онлайн), VIP 200-250 EUR",
+        "priceSummary": "Ужин 120 EUR (144 EUR онлайн), вечеринка 40-50 EUR (48-60 EUR онлайн), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Забронировать Bobino Legends"
@@ -1270,13 +1270,13 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     ],
     "h2_s2": "Праздничные ужины у Порта Дженова и Дарсены: Bobino Legends и I Bischeri",
     "h3_s2_1": "Bobino Milano во дворе вокзала Порта Дженова с тёплой террасой",
-    "s2_p1": "Тем, кто ценит атмосферу миланских каналов, но не готов мёрзнуть 31 декабря перед переполненными уличными барами или стоять на пунктах досмотра у Дарсены, идеально подходит Bobino Milano на Piazzale Stazione Genova 4. Клуб расположен внутри исторического двора станции прямо у выхода метро M2 Porta Genova, располагает отапливаемой зимней террасой и удобной внутренней либо соседней парковкой. Формат Bobino Legends предлагает сервированный Gran Cenone за 120 EUR (144 EUR онлайн), вход на вечеринку после ужина за 35-50 EUR (42-60 EUR онлайн) и приватные VIP-столы за 200-250 EUR.",
+    "s2_p1": "Тем, кто ценит атмосферу миланских каналов, но не готов мёрзнуть 31 декабря перед переполненными уличными барами или стоять на пунктах досмотра у Дарсены, идеально подходит Bobino Milano на Piazzale Stazione Genova 4. Клуб расположен внутри исторического двора станции прямо у выхода метро M2 Porta Genova, располагает отапливаемой зимней террасой и удобной внутренней либо соседней парковкой. Формат Bobino Legends предлагает сервированный Gran Cenone за 120 EUR (144 EUR онлайн), вход на вечеринку после ужина за 40-50 EUR (48-60 EUR онлайн) и приватные VIP-столы за 200-250 EUR.",
     "h3_s2_2": "Тосканский гастрономический ужин у воды в I Bischeri Milano",
     "s2_p2": "В нескольких минутах ходьбы, на Viale Gorizia 8 с видом на огни Дарсены, ресторан I Bischeri Milano объединяет щедрую тосканскую и авторскую кухню с полноценным новогодним праздником до поздней ночи. Стоимость сервированного Gran Cenone составляет 150 EUR по списку заведения и 180 EUR при оформлении заказа онлайн с сервисным сбором. Пока на открытых набережных прохожие проходят контроль на стеклянные бутылки и жестяные банки, ваша компания спокойно ужинает в тёплом зале с музыкой, вином и торжественным тостом в полночь без необходимости искать новое место после боя курантов.",
     "h3_s2_3": "Главные детали по двум ресторанным площадкам",
     "s2_bullets": [
       "Bobino Milano на Piazzale Stazione Genova 4 сочетает выход из метро M2, отапливаемую зимнюю террасу и редкую для района парковку.",
-      "Расценки Bobino Legends составляют 120 EUR (144 EUR онлайн) за ужин, 35-50 EUR (42-60 EUR онлайн) за вход ночью и 200-250 EUR за VIP.",
+      "Расценки Bobino Legends составляют 120 EUR (144 EUR онлайн) за ужин, 40-50 EUR (48-60 EUR онлайн) за вход ночью и 200-250 EUR за VIP.",
       "I Bischeri на Viale Gorizia 8 подаёт тосканский гастрономический ужин с музыкой и полуночным тостом у Дарсены за 150 EUR (180 EUR онлайн).",
       "Предварительная бронь стола избавляет от очередей на холоде и проверок ручной клади на периметре площади XXIV Маджо."
     ],
@@ -1324,7 +1324,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "31 Aralık gecesi Alzaia boyunca rezervasyonsuz gezmek neden bir tuzaktır",
     "lead_pre": "Her yılbaşı binlerce kişi kanallar boyunca doğaçlama gezeceğini sanır ancak Milano'yu gerçekten tanıyanlar yola çıkmadan önce yerini ayırtır:",
     "lead_post": ". 31 Aralık gecesi Alzaia Naviglio Grande ve Naviglio Pavese üzerindeki dar kaldırımlar saat yirmi ikiden itibaren kilitlenir, Darsena çevresindeki belediye kontrol noktaları cam şişe ile kutu içecek geçişini durdurur ve rezervasyonsuz küçük barlar kapasite dolunca kapılarını erken kapatır. Piazzale Stazione Genova, Viale Gorizia, Via Molino delle Armi, Via Tortona ve Via Pietrasanta hattında onaylı bir masa ya da ön satış bileti almak sıcak vestiyer, garantili servis ve soğukta sıfır bekleme demektir; böylece Porta Nuova, Corso Como ve Brera rehberlerimizden sonra semt serimiz tamamlanır.",
-    "deep_p2": "Bölgenin doğrulanmış fiyat listeleri önceden yer ayırtan her misafir profiline net çözümler sunar. Piazzale Stazione Genova 4 adresindeki tarihi avluda yer alan Bobino Milano, Bobino Legends programıyla 120 EUR liste fiyatlı servisli Gran Cenone menüsünü (online 144 EUR), 35-50 EUR yemek sonrası parti girişini (online 42-60 EUR) ve 200-250 EUR VIP masaları birleştirir. Viale Gorizia 8 numarasında suya bakan I Bischeri Milano 150 EUR liste fiyatıyla (online 180 EUR) Toskana ve gurme yılbaşı yemeği sunarken, Via Molino delle Armi 16 adresindeki TOM. The Ordinary Market akşam şovunu kulüp gecesiyle buluşturur.",
+    "deep_p2": "Bölgenin doğrulanmış fiyat listeleri önceden yer ayırtan her misafir profiline net çözümler sunar. Piazzale Stazione Genova 4 adresindeki tarihi avluda yer alan Bobino Milano, Bobino Legends programıyla 120 EUR liste fiyatlı servisli Gran Cenone menüsünü (online 144 EUR), 40-50 EUR yemek sonrası parti girişini (online 48-60 EUR) ve 200-250 EUR VIP masaları birleştirir. Viale Gorizia 8 numarasında suya bakan I Bischeri Milano 150 EUR liste fiyatıyla (online 180 EUR) Toskana ve gurme yılbaşı yemeği sunarken, Via Molino delle Armi 16 adresindeki TOM. The Ordinary Market akşam şovunu kulüp gecesiyle buluşturur.",
     "deep_p3": "Gece yarısından sonra gerçek bir dans pisti arayanlar kanallar, eski fabrikalar ve tasarım bölgesi arasında üç tamamlayıcı adres bulur. Navigli, Ripamonti ve Porta Romana aksındaki Via Pietrasanta 16 adresinde yükselen tarihi endüstriyel arena Magazzini Generali, 30-45 EUR early bird yemek sonrası biletleri ve balkon VIP masalarıyla açılır. Via Tortona 27 üzerindeki Super Club Milano, Void Acoustics ses sistemiyle elektronik ve house müzik tutkunlarını ağırlar (40-140 EUR). Alzaia Naviglio Grande 98 adresindeki The Rocket Club ise urban, hip-hop, trap ve afrobeats ritimlerini (25-35 EUR) Nidaba Theatre canlı blues ve funk sahnesinin hemen yanında sunar.",
     "h3_s1_t1": "Navigli, Darsena, Tortona ve Pietrasanta doğrulanmış mekan ve fiyat tablosu",
     "thT1Formula": "Formül, atmosfer ve kitle",
@@ -1434,14 +1434,14 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     ],
     "h2_s2": "Porta Genova ve Darsena yılbaşı yemekleri: Bobino Legends ve I Bischeri",
     "h3_s2_1": "Tarihi Stazione Genova avlusunda Bobino Milano konforu",
-    "s2_p1": "Yeşil metro hattı M2 çıkışından yalnızca birkaç adım ötede, Piazzale Stazione Genova 4 adresindeki on dokuzuncu yüzyıldan kalma tarihi tren garı avlusunun içinde korunan Bobino Milano, kanallarda yılbaşı kutlamanın iki klasik zorluğunu baştan çözer: kıyı boyunca hissedilen nemli kış soğuğu ve park yeri bulma imkansızlığı. Geniş ısıtmalı kış terası ile iç ve bitişik otoparkı sayesinde misafirler doğrudan bakımlı, yetişkin bir salona adım atar. Bobino Legends gecesi 120 EUR liste fiyatlı servisli Gran Cenone (online 144 EUR), 35-50 EUR yemek sonrası parti girişi (online 42-60 EUR) ve 200-250 EUR VIP masalar sunar.",
+    "s2_p1": "Yeşil metro hattı M2 çıkışından yalnızca birkaç adım ötede, Piazzale Stazione Genova 4 adresindeki on dokuzuncu yüzyıldan kalma tarihi tren garı avlusunun içinde korunan Bobino Milano, kanallarda yılbaşı kutlamanın iki klasik zorluğunu baştan çözer: kıyı boyunca hissedilen nemli kış soğuğu ve park yeri bulma imkansızlığı. Geniş ısıtmalı kış terası ile iç ve bitişik otoparkı sayesinde misafirler doğrudan bakımlı, yetişkin bir salona adım atar. Bobino Legends gecesi 120 EUR liste fiyatlı servisli Gran Cenone (online 144 EUR), 40-50 EUR yemek sonrası parti girişi (online 48-60 EUR) ve 200-250 EUR VIP masalar sunar.",
     "h3_s2_2": "Darsena suyuna doğrudan bakan I Bischeri Milano sofrası",
     "s2_p2": "Kapıdan çıktığı anda suyun üzerindeki ışıkları görmek ama bütün akşam sıcak ve rahat bir masada oturmak isteyenler için Viale Gorizia 8 adresindeki I Bischeri Milano, Darsena kıyısının en değerli köşelerinden birini tutar. 31 Aralık gecesi mutfak ekibi müzik eşliğinde servis edilen Toskana ve gurme çizgisinde özenli bir Gran Cenone hazırlar; gece yarısı kadeh kaldırma dahil liste fiyatı kişi başı 150 EUR, Servis Concierge ve İşlem Ücretleri (20%) dahil online kart ödemesinde ise 180 EUR olarak uygulanır. Dış rıhtımdaki cam şişe denetimlerine takılmadan şık bir akşam geçirmek isteyen çiftler ve arkadaş masaları için çok sağlam bir tercihtir.",
     "h3_s2_3": "Porta Genova ve Viale Gorizia yemeklerinin öne çıkan avantajları",
     "s2_bullets": [
       "M2 Porta Genova yeşil metro çıkışından indiğiniz anda kalabalık kanal köprülerini gece kıyafetiyle aşmak zorunda kalmadan mekana ulaşırsınız.",
       "Bobino Milano bünyesindeki ısıtmalı kış terası ile iç ve bitişik otopark imkanı 31 Aralık gecesi Navigli bölgesinde eşine az rastlanan bir rahatlıktır.",
-      "Bobino Legends iki şeffaf giriş kademesi sunar: akşam yemeği 120 EUR (online 144 EUR) veya gece yarısı sonrası parti 35-50 EUR (online 42-60 EUR).",
+      "Bobino Legends iki şeffaf giriş kademesi sunar: akşam yemeği 120 EUR (online 144 EUR) veya gece yarısı sonrası parti 40-50 EUR (online 48-60 EUR).",
       "Viale Gorizia 8 adresindeki I Bischeri Milano 150 EUR (online 180 EUR) karşılığında doğrudan Darsena manzaralı Toskana ve gurme yılbaşı yemeği servis eder."
     ],
     "h2_s3": "Tasarım loftları ve endüstriyel arenalar: TOM. ve Magazzini Generali",
@@ -1488,7 +1488,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "为什么12月31日晚不预订就去Alzaia运河岸边逛酒吧是个陷阱",
     "lead_pre": "每年岁末都有成千上万的人以为可以去运河边随兴找酒吧跨年，但真正熟悉米兰夜生活的行家都会提前在我们的专页锁定席位：",
     "lead_post": "。到了12月31日晚上二十二点左右，Alzaia Naviglio Grande与Naviglio Pavese两条狭窄的运河步道就会被人群挤得水泄不通，达尔塞纳码头外围的市政安检口会严格拦截一切玻璃瓶与易拉罐饮料，而沿街没有预留桌位的小酒吧一旦达到人数上限就会立刻停止放行。提前在Piazzale Stazione Genova、Viale Gorizia、Via Molino delle Armi、Via Tortona与Via Pietrasanta一带订好确认席位，意味着拥有温暖的衣帽间、稳妥的餐桌或门票服务，彻底告别寒风中的漫长排队，也补齐了我们在Porta Nuova、Corso Como与Brera之后的米兰核心街区跨年地图。",
-    "deep_p2": "只要提前锁定名额，这片街区经过核实的官方价目表能满足各种跨年预算与风格。位于Piazzale Stazione Genova 4历史庭院内的Bobino Milano推出Bobino Legends跨年企划，提供标价120 EUR的上桌服务跨年大餐（线上刷卡结账144 EUR）、标价35-50 EUR的晚宴后派对门票（线上42-60 EUR）以及200-250 EUR的VIP包厢桌位。坐落于Viale Gorizia 8且直面达尔塞纳水景的I Bischeri Milano准备了标价150 EUR（线上180 EUR）的托斯卡纳风味美食跨年晚宴；而位于Via Molino delle Armi 16的TOM. The Ordinary Market则将晚餐演艺秀与深夜俱乐部融为一体。",
+    "deep_p2": "只要提前锁定名额，这片街区经过核实的官方价目表能满足各种跨年预算与风格。位于Piazzale Stazione Genova 4历史庭院内的Bobino Milano推出Bobino Legends跨年企划，提供标价120 EUR的上桌服务跨年大餐（线上刷卡结账144 EUR）、标价40-50 EUR的晚宴后派对门票（线上42-60 EUR）以及200-250 EUR的VIP包厢桌位。坐落于Viale Gorizia 8且直面达尔塞纳水景的I Bischeri Milano准备了标价150 EUR（线上180 EUR）的托斯卡纳风味美食跨年晚宴；而位于Via Molino delle Armi 16的TOM. The Ordinary Market则将晚餐演艺秀与深夜俱乐部融为一体。",
     "deep_p3": "如果您在零点倒数之后渴望真正宽敞的舞池，运河沿岸、旧工业区与时尚设计街区之间还有三家互补的代表性夜店。位于Via Pietrasanta 16、连接运河区与Ripamonti及Porta Romana轴线的历史工业场馆Magazzini Generali开放30-45 EUR的早鸟派对预售票与二层看台VIP桌位。位于时尚设计街区Via Tortona 27的Super Club Milano配备顶级Void Acoustics音响系统，主打电子与浩室舞曲（40-140 EUR）。而在Alzaia Naviglio Grande 98紧邻运河水面的The Rocket Club则聚焦都市嘻哈、说唱、Trap与非洲节拍（25-35 EUR），不远处的Nidaba Theatre更提供纯正的现场蓝调与放克乐队演出。",
     "h3_s1_t1": "纳维利运河、达尔塞纳、托尔托纳与Pietrasanta核实场地及价格对比表",
     "thT1Formula": "套餐形式、现场氛围与客群定位",
@@ -1605,7 +1605,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "s2_bullets": [
       "从地铁绿线M2 Porta Genova站出站即达，身穿优雅晚礼服也无需挤过运河上人潮最密集的狭窄石桥。",
       "Bobino Milano配备恒温加热冬季露台与内部及毗邻停车场，这在12月31日晚上的纳维利运河区是极其难得的便利配置。",
-      "Bobino Legends采用清晰透明的双时段票价：跨年晚宴标价120 EUR（线上144 EUR），晚宴后派对标价35-50 EUR（线上42-60 EUR）。",
+      "Bobino Legends采用清晰透明的双时段票价：跨年晚宴标价120 EUR（线上144 EUR），晚宴后派对标价40-50 EUR（线上42-60 EUR）。",
       "位于Viale Gorizia 8的I Bischeri Milano以标价150 EUR（线上180 EUR）呈现托斯卡纳精致跨年大餐，出门即是达尔塞纳水景。"
     ],
     "h2_s3": "纽约风设计阁楼与百年工业大场馆：TOM.与Magazzini Generali",
@@ -1652,7 +1652,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "لماذا يعد التجول على ضفة ألتسايا بلا حجز مساء 31 ديسمبر فخا حقيقيا",
     "lead_pre": "في نهاية كل عام يتجه آلاف الزوار نحو القنوات ظنا منهم أن السهرة تمضي ارتجالا، قبل أن يدركوا في منتصف الليل لماذا يختار خبراء ميلانو مسبقا من بين",
     "lead_post": ". ففي ليلة 31 ديسمبر تمتلئ الأرصفة الضيقة على طول Alzaia Naviglio Grande وNaviglio Pavese منذ الساعة العاشرة مساء، وتمنع نقاط التفتيش البلدية حول حوض Darsena إدخال الزجاجات والعلب المعدنية، بينما تغلق الحانات الصغيرة غير المخصصة للحجز أبوابها فور بلوغ السعة القصوى. إن تأمين مقعد أو تذكرة مؤكدة بين Piazzale Stazione Genova وViale Gorizia وVia Molino delle Armi وVia Tortona وVia Pietrasanta يمنحكم خزانة معاطف دافئة وخدمة مضمونة بلا انتظار في الصقيع، ليكتمل بذلك أطلس أحياء ميلانو لدينا بعد Porta Nuova وCorso Como وBrera.",
-    "deep_p2": "تغطي قوائم الأسعار الموثقة في الحي جميع أنماط السهر لمن يثبت حجزه مبكرا. ففي Bobino Milano داخل الفناء التاريخي في Piazzale Stazione Genova 4، يجمع برنامج Bobino Legends بين العشاء الفاخر المقدم على الطاولة بسعر قائمة 120 EUR (144 EUR عبر الإنترنت) ودخول حفلة ما بعد العشاء بسعر 35-50 EUR (42-60 EUR عبر الإنترنت) وطاولات VIP الخاصة بسعر 200-250 EUR. وعلى الواجهة المائية مباشرة في Viale Gorizia 8 يقدم I Bischeri Milano عشاء رأس سنة توسكانيا راقيا بسعر 150 EUR (180 EUR عبر الإنترنت)، بينما يدمج TOM. The Ordinary Market في Via Molino delle Armi 16 عرض العشاء بالنادي الليلي.",
+    "deep_p2": "تغطي قوائم الأسعار الموثقة في الحي جميع أنماط السهر لمن يثبت حجزه مبكرا. ففي Bobino Milano داخل الفناء التاريخي في Piazzale Stazione Genova 4، يجمع برنامج Bobino Legends بين العشاء الفاخر المقدم على الطاولة بسعر قائمة 120 EUR (144 EUR عبر الإنترنت) ودخول حفلة ما بعد العشاء بسعر 40-50 EUR (48-60 EUR عبر الإنترنت) وطاولات VIP الخاصة بسعر 200-250 EUR. وعلى الواجهة المائية مباشرة في Viale Gorizia 8 يقدم I Bischeri Milano عشاء رأس سنة توسكانيا راقيا بسعر 150 EUR (180 EUR عبر الإنترنت)، بينما يدمج TOM. The Ordinary Market في Via Molino delle Armi 16 عرض العشاء بالنادي الليلي.",
     "deep_p3": "أما الباحثون عن ساحة رقص حقيقية بعد منتصف الليل فيجدون ثلاثة عناوين متكاملة بين القنوات والمصانع السابقة وحي التصميم. يفتح Magazzini Generali في Via Pietrasanta 16 على محور نافيلي وريبامونتي وبورتا رومانا ساحته الصناعية التاريخية بتذاكر ما بعد العشاء المبكرة بين 30 و45 EUR وطاولات VIP على الشرفة العلوية. وفي Via Tortona 27 يدفع Super Club Milano بموسيقى الهاوس والإلكترونيك عبر منظومة صوت Void Acoustics (40-140 EUR)، بينما يحتضن The Rocket Club في Alzaia Naviglio Grande 98 إيقاعات الهيب هوب والتراب والأفروبيتس (25-35 EUR) بجوار عروض البلوز والفانك الحية في Nidaba Theatre.",
     "h3_s1_t1": "جدول الأماكن والأسعار الموثقة في نافيلي ودارسينا وتورتونا وبييتراسانتا",
     "thT1Formula": "الصيغة والأجواء والجمهور",
@@ -1762,14 +1762,14 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     ],
     "h2_s2": "حفلات العشاء في بورتا جينوفا ودارسينا: Bobino Legends وI Bischeri",
     "h3_s2_1": "Bobino Milano داخل الفناء التاريخي لمحطة Stazione Genova",
-    "s2_p1": "يحتمي Bobino Milano داخل الفناء التاريخي العائد للقرن التاسع عشر في Piazzale Stazione Genova 4 على بعد خطوات معدودة من مخرج خط المترو الأخضر M2، ليحل مسبقا أكبر مشكلتين تواجهان زوار القنوات ليلة رأس السنة: البرد الرطب على طول الضفاف واستحالة العثور على موقف سيارة. فبفضل الشرفة الشتوية الواسعة المدفأة وموقف السيارات الداخلي والمجاور، يدخل الضيوف فورا إلى صالون راقٍ مخصص للجمهور الناضج. يقدم برنامج Bobino Legends العشاء الفاخر بسعر قائمة 120 EUR (144 EUR عبر الإنترنت)، ودخول حفلة ما بعد العشاء بسعر 35-50 EUR (42-60 EUR عبر الإنترنت)، وطاولات VIP بسعر 200-250 EUR.",
+    "s2_p1": "يحتمي Bobino Milano داخل الفناء التاريخي العائد للقرن التاسع عشر في Piazzale Stazione Genova 4 على بعد خطوات معدودة من مخرج خط المترو الأخضر M2، ليحل مسبقا أكبر مشكلتين تواجهان زوار القنوات ليلة رأس السنة: البرد الرطب على طول الضفاف واستحالة العثور على موقف سيارة. فبفضل الشرفة الشتوية الواسعة المدفأة وموقف السيارات الداخلي والمجاور، يدخل الضيوف فورا إلى صالون راقٍ مخصص للجمهور الناضج. يقدم برنامج Bobino Legends العشاء الفاخر بسعر قائمة 120 EUR (144 EUR عبر الإنترنت)، ودخول حفلة ما بعد العشاء بسعر 40-50 EUR (48-60 EUR عبر الإنترنت)، وطاولات VIP بسعر 200-250 EUR.",
     "h3_s2_2": "I Bischeri Milano بإطلالة مباشرة على مياه دارسينا",
     "s2_p2": "لمن يرغب في مشاهدة انعكاس الأضواء على الماء فور خروجه من الباب مع البقاء جالسا في الدفء والراحة طوال الأمسية، يشغل I Bischeri Milano في Viale Gorizia 8 إحدى أجمل الزوايا المطلة مباشرة على حوض Darsena. في ليلة الحادي والثلاثين من ديسمبر يقدم المطبخ عشاء رأس سنة فاخرا بطابع توسكاني وذوق رفيع تصاحبه الموسيقى والأجواء الغنائية ونخب منتصف الليل بسعر قائمة يبلغ 150 EUR للفرد، أي 180 EUR عند الدفع الإلكتروني بالبطاقة شاملا خدمة الكونسيرج ورسوم المعاملات (20%). وهو خيار مثالي للأزواج والمجموعات الراغبين في تفادي حواجز فحص الزجاجات على الرصيف الخارجي.",
     "h3_s2_3": "أبرز مزايا العشاء بين بورتا جينوفا وشارع فيالي غوريتسيا",
     "s2_bullets": [
       "خروج مباشر من محطة المترو الأخضر M2 Porta Genova دون الحاجة لعبور الجسور الضيقة المزدحمة بملابس السهرة الشتوية.",
       "شرفة شتوية مدفأة وموقف سيارات داخلي أو مجاور في Bobino Milano، وهما ميزتان نادرتان جدا في منطقة نافيلي ليلة 31 ديسمبر.",
-      "تسعير واضح لفترتين في Bobino Legends: عشاء فاخر بسعر 120 EUR (144 EUR أونلاين) أو حفلة ما بعد العشاء بسعر 35-50 EUR (42-60 EUR أونلاين).",
+      "تسعير واضح لفترتين في Bobino Legends: عشاء فاخر بسعر 120 EUR (144 EUR أونلاين) أو حفلة ما بعد العشاء بسعر 40-50 EUR (48-60 EUR أونلاين).",
       "عشاء توسكاني راقٍ في I Bischeri في Viale Gorizia 8 بسعر 150 EUR (180 EUR أونلاين) مع إطلالة فورية على مياه دارسينا."
     ],
     "h2_s3": "لوفت التصميم والساحات الصناعية: TOM. وMagazzini Generali",
@@ -1816,7 +1816,7 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s1_intro": "Dlaczego schodzenie wzdłuż Alzaia bez rezerwacji 31 grudnia to pułapka",
     "lead_pre": "Każdego roku tysiące osób idą nad kanały z myślą o spontanicznej zabawie, by w połowie wieczoru zrozumieć, dlaczego znawcy Mediolanu wybierają wcześniej między naszymi",
     "lead_post": ". W noc 31 grudnia wąskie nabrzeża Alzaia Naviglio Grande oraz Naviglio Pavese zapełniają się już około dwudziestej drugiej, miejskie punkty kontrolne wokół basenu Darsena zatrzymują szklane butelki i puszki, a niewielkie bary bez rezerwacji stolików zamykają drzwi natychmiast po osiągnięciu limitu miejsc. Potwierdzona rezerwacja między Piazzale Stazione Genova, Viale Gorizia, Via Molino delle Armi, Via Tortona i Via Pietrasanta oznacza ciepłą szatnię, pewną obsługę i zero marznięcia w kolejkach, domykając naszą sylwestrową mapę dzielnic po Porta Nuova, Corso Como i Brerze.",
-    "deep_p2": "Zweryfikowane cenniki dzielnicy odpowiadają na każdy styl spędzania nocy, pod warunkiem że zarezerwujesz miejsce z wyprzedzeniem. W Bobino Milano, ukrytym w zabytkowym dziedzińcu przy Piazzale Stazione Genova 4, program Bobino Legends łączy serwowaną kolację Gran Cenone za 120 EUR w cenie katalogowej (144 EUR online) z wejściem na imprezę po północy za 35-50 EUR (42-60 EUR online) oraz stolikami VIP w cenie 200-250 EUR. Zwrócony ku wodzie przy Viale Gorizia 8 lokal I Bischeri Milano serwuje toskańską kolację gourmet za 150 EUR (180 EUR online), a TOM. The Ordinary Market przy Via Molino delle Armi 16 łączy dinner show z klubem.",
+    "deep_p2": "Zweryfikowane cenniki dzielnicy odpowiadają na każdy styl spędzania nocy, pod warunkiem że zarezerwujesz miejsce z wyprzedzeniem. W Bobino Milano, ukrytym w zabytkowym dziedzińcu przy Piazzale Stazione Genova 4, program Bobino Legends łączy serwowaną kolację Gran Cenone za 120 EUR w cenie katalogowej (144 EUR online) z wejściem na imprezę po północy za 40-50 EUR (48-60 EUR online) oraz stolikami VIP w cenie 200-250 EUR. Zwrócony ku wodzie przy Viale Gorizia 8 lokal I Bischeri Milano serwuje toskańską kolację gourmet za 150 EUR (180 EUR online), a TOM. The Ordinary Market przy Via Molino delle Armi 16 łączy dinner show z klubem.",
     "deep_p3": "Osoby szukające po północy prawdziwego parkietu mają do dyspozycji trzy uzupełniające się adresy między kanałami, dawnymi fabrykami a kwartałem designu. Magazzini Generali przy Via Pietrasanta 16 otwierają historyczną halę industrialną na osi Navigli, Ripamonti i Porta Romana z przedsprzedażą early bird w przedziale 30-45 EUR oraz stolikami VIP na balkonie. Przy Via Tortona 27 Super Club Milano stawia na elektronikę i house napędzane nagłośnieniem Void Acoustics (40-140 EUR), natomiast przy Alzaia Naviglio Grande 98 The Rocket Club gra urban, hip-hop, trap i afrobeats (25-35 EUR) tuż obok koncertów bluesowych i funkowych w Nidaba Theatre.",
     "h3_s1_t1": "Zweryfikowane lokale i ceny: Navigli, Darsena, Tortona i Pietrasanta",
     "thT1Formula": "Formuła, klimat i grupa docelowa",
@@ -1926,14 +1926,14 @@ const GSC_GUIDE_G184_NAVIGLIDARSENA_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     ],
     "h2_s2": "Kolacje przy Porta Genova i nad Darseną: Bobino Legends oraz I Bischeri",
     "h3_s2_1": "Bobino Milano w zabytkowym dziedzińcu dawnej stacji Genova",
-    "s2_p1": "Osłonięte murami dziewiętnastowiecznego dziedzińca dawnego dworca towarowego przy Piazzale Stazione Genova 4, zaledwie kilkanaście kroków od wyjścia z zielonej linii metra M2, Bobino Milano z góry rozwiązuje dwa klasyczne problemy sylwestra nad kanałami: wilgotny chłód ciągnący od wody oraz brak miejsc postojowych. Dzięki rozległemu, ogrzewanemu tarasowi zimowemu oraz parkingowi wewnętrznemu i sąsiedniemu od razu wchodzisz do zadbanego, dojrzałego salonu. Wieczór Bobino Legends obejmuje serwowaną kolację Gran Cenone za 120 EUR w cenniku (144 EUR online), wejście na imprezę po kolacji za 35-50 EUR (42-60 EUR online) oraz stoliki VIP w cenie 200-250 EUR.",
+    "s2_p1": "Osłonięte murami dziewiętnastowiecznego dziedzińca dawnego dworca towarowego przy Piazzale Stazione Genova 4, zaledwie kilkanaście kroków od wyjścia z zielonej linii metra M2, Bobino Milano z góry rozwiązuje dwa klasyczne problemy sylwestra nad kanałami: wilgotny chłód ciągnący od wody oraz brak miejsc postojowych. Dzięki rozległemu, ogrzewanemu tarasowi zimowemu oraz parkingowi wewnętrznemu i sąsiedniemu od razu wchodzisz do zadbanego, dojrzałego salonu. Wieczór Bobino Legends obejmuje serwowaną kolację Gran Cenone za 120 EUR w cenniku (144 EUR online), wejście na imprezę po kolacji za 40-50 EUR (48-60 EUR online) oraz stoliki VIP w cenie 200-250 EUR.",
     "h3_s2_2": "I Bischeri Milano z bezpośrednim widokiem na taflę Darseny",
     "s2_p2": "Dla gości, którzy chcą mieć odbicia świateł na wodzie tuż za progiem, ale cały wieczór spędzić wygodnie przy ciepłym stole, I Bischeri Milano przy Viale Gorizia 8 zajmuje jeden z najlepszych narożników bezpośrednio nad basenem Darsena. W noc sylwestrową kuchnia podaje dopracowaną kolację Gran Cenone o toskańskim, wykwintnym charakterze, wzbogaconą oprawą muzyczną, selekcją wokalną i toastem o północy w cenie katalogowej 150 EUR za osobę, co daje 180 EUR przy płatności online kartą wraz z Opłatą za Obsługę Concierge i Transakcje (20%). To pewny wybór dla par i grup znajomych chcących ominąć kontrole szkła na zewnętrznym nabrzeżu.",
     "h3_s2_3": "Najmocniejsze strony kolacji między Porta Genova a Viale Gorizia",
     "s2_bullets": [
       "Bezpośrednie wyjście ze stacji zielonego metra M2 Porta Genova pozwala uniknąć przeciskania się w stroju wieczorowym przez zatłoczone mostki nad kanałami.",
       "Ogrzewany taras zimowy oraz wewnętrzny lub sąsiedni parking w Bobino Milano to udogodnienia niemal niespotykane na Navigli w noc 31 grudnia.",
-      "Przejrzysty podział wejść na Bobino Legends: kolacja serwowana za 120 EUR (144 EUR online) albo wejście po kolacji za 35-50 EUR (42-60 EUR online).",
+      "Przejrzysty podział wejść na Bobino Legends: kolacja serwowana za 120 EUR (144 EUR online) albo wejście po kolacji za 40-50 EUR (48-60 EUR online).",
       "Toskańska kolacja gourmet Gran Cenone w I Bischeri przy Viale Gorizia 8 za 150 EUR (180 EUR online) z widokiem wprost na Darsenę."
     ],
     "h2_s3": "Designerskie lofty i areny industrialne: TOM. oraz Magazzini Generali",

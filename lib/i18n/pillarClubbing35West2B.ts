@@ -87,7 +87,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     },
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'For Reggaeton og Dembow leder PERREO XL @ Gate Milano (Via Valtellina 21) med billetter 20–50 EUR og bord 500/600 EUR ved siden av Aria Club Milano 150 m fra San Siro (ukebord 250–500+ EUR).',
-      navigliEastDetail: 'Ved Navigli frister Bobino Milano med "BOBINO LEGENDS" (Middag 120 EUR, entré 30–50 EUR, bord 200–250 EUR) og Bischeri (150 EUR middag / 40 EUR entré); østover tilbyr Magazzini Generali We Love 2000 (30 EUR) plus buffé (80 EUR) og Pelledoca fast 120 EUR middag.',
+      navigliEastDetail: 'Ved Navigli frister Bobino Milano med "BOBINO LEGENDS" (Middag 120 EUR, entré 40–50 EUR, bord 200–250 EUR) og Bischeri (150 EUR middag / 40 EUR entré); østover tilbyr Magazzini Generali We Love 2000 (30 EUR) plus buffé (80 EUR) og Pelledoca fast 120 EUR middag.',
       gardaTomDetail: 'TOM. The Ordinary Market holder nyttårspriser TBA på WhatsApp-henvendelse; JustMe Garda Lake nær Sirmione tilbyr klubb 20 EUR, buffé 70 EUR, galla 130 EUR og VIP 440–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: ledende Reggaeton-klubb i Via Valtellina 21 fra 20 EUR',
@@ -275,7 +275,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     },
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Fyrir Reggaeton og Dembow er PERREO XL @ Gate Milano leiðandi með miðum á 20–50 EUR og borðum 500/600 EUR ásamt Aria Club Milano í 150 m fjarlægð frá San Siro (helgarborð 250–500+ EUR).',
-      navigliEastDetail: 'Við Navigli er Bobino Milano með "BOBINO LEGENDS" (Kvöldverður 120 EUR, miðar 30–50 EUR, borð 200–250 EUR) og Bischeri (Kvöldverður 150 EUR / innganga 40 EUR); austan megin býður Magazzini Generali We Love 2000 (30 EUR) og Pelledoca fast 120 EUR gala.',
+      navigliEastDetail: 'Við Navigli er Bobino Milano með "BOBINO LEGENDS" (Kvöldverður 120 EUR, miðar 40–50 EUR, borð 200–250 EUR) og Bischeri (Kvöldverður 150 EUR / innganga 40 EUR); austan megin býður Magazzini Generali We Love 2000 (30 EUR) og Pelledoca fast 120 EUR gala.',
       gardaTomDetail: 'TOM. The Ordinary Market heldur áramótaverðum TBA eftir beiðni; JustMe Garda Lake nærri Sirmione opnar á 20 EUR klúbb, 70 EUR hlaðborð, 130 EUR gala og VIP 440–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: fremsti Reggaeton klúbbur Mílanó á Via Valtellina 21 frá 20 EUR',
@@ -463,7 +463,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     },
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Reggaeton-, Dembow- ja Latin Urban -ystävien ykkönen on PERREO XL @ Gate Milano (Via Valtellina 21) porrastetuilla 20–50 EUR lipuilla ja 500/600 EUR pöydillä, sekä vain 150 metrin päässä San Siron stadionista sijaitseva Aria Club Milano (viikkopöydät 250–500+ EUR; aattoviitteet 45–55 EUR lippu, 130 EUR gaala).',
-      navigliEastDetail: 'Naviglin kanavilla Bobino Milano järjestää "BOBINO LEGENDS" -aattonsa (Illallinen 120 EUR, jälkisisäänpääsy aalloittain 30–50 EUR sis. 2 juomaa, pöydät 200–250 EUR) lähellä Bischeri Milanoa (Viale Gorizia 8: illallinen 150 EUR / sisäänpääsy 40 EUR). Kaakossa Magazzini Generali yhdistää Casino Night -buffetin (80 EUR) ja We Love 2000 -juhlan (30 EUR; pöydät 300–900 EUR), kun taas Pelledoca kattaa 120 EUR kiinteän gaalamenun viineineen ja avaa klubin klo 00:30.',
+      navigliEastDetail: 'Naviglin kanavilla Bobino Milano järjestää "BOBINO LEGENDS" -aattonsa (Illallinen 120 EUR, jälkisisäänpääsy aalloittain 40–50 EUR sis. 2 juomaa, pöydät 200–250 EUR) lähellä Bischeri Milanoa (Viale Gorizia 8: illallinen 150 EUR / sisäänpääsy 40 EUR). Kaakossa Magazzini Generali yhdistää Casino Night -buffetin (80 EUR) ja We Love 2000 -juhlan (30 EUR; pöydät 300–900 EUR), kun taas Pelledoca kattaa 120 EUR kiinteän gaalamenun viineineen ja avaa klubin klo 00:30.',
       gardaTomDetail: 'Colonne di San Lorenzossa sijaitseva TOM. The Ordinary Market pitää vuoden 2027 aattohinnat TBA-statuksella suoraan Conciergelta vahvistettavina. Gardajärven Lonato del Gardassa JustMe Garda Lake kutsuu yli 21-vuotiaita 20 EUR klubilipulla, 70 EUR buffetilla, 130 EUR illallisella ja 440–2.000 EUR VIP-pöydillä.',
       bullets: [
         'PERREO XL @ Gate Milano: Via Valtellina 21 kaupungin tunnetuin Reggaeton-klubi 20 EUR:sta alkaen',
@@ -651,7 +651,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     },
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Reggaetoni ja Dembowi fännidele juhib PERREO XL @ Gate Milano astmeliste 20–50 EUR piletite ja 500/600 EUR laudadega ning 150 m kaugusel San Siro staadionist paikneb Aria Club Milano (nädalalauad 250–500+ EUR).',
-      navigliEastDetail: 'Naviglil pakub Bobino Milano "BOBINO LEGENDS" õhtut (Õhtusöök 120 EUR, piletid 30–50 EUR, lauad 200–250 EUR) Bischeri läheduses (150 EUR õhtusöök / 40 EUR sissepääs); idas pakuvad Magazzini Generali We Love 2000 (30 EUR) ja Pelledoca kindlat 120 EUR gaalamenüüd.',
+      navigliEastDetail: 'Naviglil pakub Bobino Milano "BOBINO LEGENDS" õhtut (Õhtusöök 120 EUR, piletid 40–50 EUR, lauad 200–250 EUR) Bischeri läheduses (150 EUR õhtusöök / 40 EUR sissepääs); idas pakuvad Magazzini Generali We Love 2000 (30 EUR) ja Pelledoca kindlat 120 EUR gaalamenüüd.',
       gardaTomDetail: 'TOM. The Ordinary Market hoiab 2027 hinnad TBA staatusega WhatsAppi päringuks; JustMe Garda Lake Sirmione lähedal algab 20 EUR klubipiletist kuni 2.000 EUR VIP laudadeni.',
       bullets: [
         'PERREO XL @ Gate Milano: Via Valtellina 21 juhtiv Reggaetoni keskus alates 20 EUR',
@@ -839,7 +839,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     },
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Do Reggaeton agus Dembow tá PERREO XL @ Gate Milano ar thús cadhnaíochta le ticéid 20–50 EUR agus boird 500/600 EUR in éineacht le Aria Club Milano 150 m ó staid San Siro (boird 250–500+ EUR).',
-      navigliEastDetail: 'Ar Navigli cuireann Bobino Milano "BOBINO LEGENDS" (Dinnéar 120 EUR, iontráil 30–50 EUR, boird 200–250 EUR) agus Bischeri (Dinnéar 150 EUR / iontráil 40 EUR) ar fáil; soir cuireann Magazzini Generali We Love 2000 (30 EUR) agus Pelledoca Gala 120 EUR i láthair.',
+      navigliEastDetail: 'Ar Navigli cuireann Bobino Milano "BOBINO LEGENDS" (Dinnéar 120 EUR, iontráil 40–50 EUR, boird 200–250 EUR) agus Bischeri (Dinnéar 150 EUR / iontráil 40 EUR) ar fáil; soir cuireann Magazzini Generali We Love 2000 (30 EUR) agus Pelledoca Gala 120 EUR i láthair.',
       gardaTomDetail: 'Coinníonn TOM. The Ordinary Market praghsanna 2027 i stát TBA ar iarratas Concierge; osclaíonn JustMe Garda Lake in aice le Sirmione ó 20 EUR club go 2.000 EUR VIP.',
       bullets: [
         'PERREO XL @ Gate Milano: príomhionad Reggaeton ag Via Valtellina 21 ó 20 EUR',

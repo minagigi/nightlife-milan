@@ -594,7 +594,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Salon historique après le bureau, Bobino Legends pour le Nouvel An avec des tables mélangées.",
-        "priceSummary": "Bobino Legends 31/12: 120 / 35-50 EUR",
+        "priceSummary": "Bobino Legends 31/12: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Voir Bobino Milano"
@@ -767,7 +767,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Historischer Salon nach Feierabend, Bobino Legends zu Silvester mit gemischten Tischen.",
-        "priceSummary": "Bobino Legends 31.12.: 120 / 35-50 EUR",
+        "priceSummary": "Bobino Legends 31.12.: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano ansehen"
@@ -940,7 +940,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Salão histórico depois do trabalho, Bobino Legends no Réveillon com mesas mistas.",
-        "priceSummary": "Bobino Legends 31/12: 120 / 35-50 EUR",
+        "priceSummary": "Bobino Legends 31/12: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Ver Bobino Milano"
@@ -1113,7 +1113,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Historische salon na kantoortijd, rustig praten voor het feest met Bobino Legends begint",
-        "priceSummary": "31/12 Bobino Legends: 120 / 35-50 EUR",
+        "priceSummary": "31/12 Bobino Legends: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1145,7 +1145,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Dertigers met een vol programma",
         "col2": "Kies Bobino of TOM. The Ordinary Market na het werk, praat tot negen uur en schuif daarna door naar een club",
-        "col3": "Bobino 35-50 EUR, kaart (20%)",
+        "col3": "Bobino 40-50 EUR, kaart (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. The Ordinary Market"
@@ -1286,7 +1286,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Навильи",
         "formulaNote": "Историческая гостиная после рабочего дня, спокойные разговоры до начала вечера Bobino Legends",
-        "priceSummary": "31/12 Bobino Legends: 120 / 35-50 EUR",
+        "priceSummary": "31/12 Bobino Legends: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1318,7 +1318,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Тридцатилетние с плотным графиком",
         "col2": "Выберите Bobino или TOM. The Ordinary Market после работы, разговаривайте до девяти, а затем переходите в клуб",
-        "col3": "Bobino 35-50 EUR, карта (20%)",
+        "col3": "Bobino 40-50 EUR, карта (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. The Ordinary Market"
@@ -1459,7 +1459,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "İş çıkışı için tarihi salon, Bobino Legends gecesi başlamadan önce sakin sohbetler",
-        "priceSummary": "31/12 Bobino Legends: 120 / 35-50 EUR",
+        "priceSummary": "31/12 Bobino Legends: 120 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1491,7 +1491,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Yoğun programlı otuzlu yaşlar",
         "col2": "İş çıkışı Bobino veya TOM. The Ordinary Market'i seçin, dokuza kadar sohbet edin, sonra bir kulübe geçin",
-        "col3": "Bobino 35-50 EUR, kart (20%)",
+        "col3": "Bobino 40-50 EUR, kart (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. The Ordinary Market"

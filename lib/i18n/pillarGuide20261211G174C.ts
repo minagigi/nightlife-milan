@@ -556,7 +556,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Bobino Legends, ett intimt vuxet vardagsrum vid Navigli med servering vid bordet och efterfest.",
-        "priceSummary": "Cenone 120 EUR (144 EUR online), dopocena 35-50 EUR (42-60 EUR online)",
+        "priceSummary": "Cenone 120 EUR (144 EUR online), dopocena 40-50 EUR (48-60 EUR online)",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Nyår på Bobino Milano"
@@ -729,7 +729,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Bobino Legends, en intim voksenstue ved Navigli med servering ved bordet og eftersfest.",
-        "priceSummary": "Cenone 120 EUR (144 EUR på nett), dopocena 35-50 EUR (42-60 EUR på nett)",
+        "priceSummary": "Cenone 120 EUR (144 EUR på nett), dopocena 40-50 EUR (48-60 EUR på nett)",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Nyttår på Bobino Milano"
@@ -902,7 +902,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Bobino Legends, hlý fullorðinsstofa við Navigli með borðþjónustu og eftirpartýi eftir kvöldverð.",
-        "priceSummary": "Cenone 120 EUR (144 EUR á netinu), dopocena 35-50 EUR (42-60 EUR á netinu)",
+        "priceSummary": "Cenone 120 EUR (144 EUR á netinu), dopocena 40-50 EUR (48-60 EUR á netinu)",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Gamlárskvöld á Bobino Milano"
@@ -1049,7 +1049,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     "lead_pre": "Найбільший страх самотніх гостей віком від 38 до 58 років на 31 грудня зникає, коли місце за столом уже відоме, тож відкрийте нашу добірку",
     "lead_post": ", де ми садимо гостей віком 38-48 і 48-60 років за спільні імператорські столи, а з 26 грудня 2026 додаємо до міні-групи у WhatsApp за віком і мовою. 55 Milano пропонує Royal Buffet за 100 EUR (120 EUR онлайн), Bobino Legends подає Gran Cenone за 120 EUR (144 EUR онлайн), Just Me під Торре Бранка коштує 300 EUR (360 EUR онлайн). Оплата лише карткою на nightlifemilan.com із консьєрж-сервісом і комісією за транзакції (20%).",
     "deep_p2": "55 Milano працює у лофті площею 1.000 кв. м, колишньому складі 1927 року, на вулиці Via Piero della Francesca 55 у районі Семпіоне. Формат La Dolce Vita збирає дорослу публіку 30-55 років, а музика Revival 80/90 і Vocal House дозволяє розмовляти без крику. Royal Buffet коштує 100 EUR, тобто 120 EUR при онлайн-оплаті, Gran Cenone з обслуговуванням за столом дорівнює 160 EUR, тобто 192 EUR онлайн, VIP-столи починаються від 350 EUR. Для самотнього гостя найкращий вибір це місце за спільним столом, без оренди цілого VIP, поруч із людьми вашого віку.",
-    "deep_p3": "Bobino Milano на Piazzale Stazione Genova 4 у районі Навільї дарує атмосферу дорослого салону з форматом Bobino Legends: Gran Cenone коштує 120 EUR (144 EUR онлайн), вечірка після вечері 35-50 EUR (42-60 EUR онлайн), VIP-столи 200-250 EUR. Voya Rooftop на 20-му поверсі, на висоті 85 метрів, у Viale Achille Papa 30 пропонує шість страв із морепродуктів із видом на феєрверки за 300 EUR, тобто 360 EUR онлайн. MIB Milano на Piazza Affari тримає Cenone за 160 EUR (192 EUR онлайн) і Buffet за 70 EUR (84 EUR онлайн). Бронюйте до 26 грудня, щоб потрапити до міні-групи свого віку.",
+    "deep_p3": "Bobino Milano на Piazzale Stazione Genova 4 у районі Навільї дарує атмосферу дорослого салону з форматом Bobino Legends: Gran Cenone коштує 120 EUR (144 EUR онлайн), вечірка після вечері 40-50 EUR (48-60 EUR онлайн), VIP-столи 200-250 EUR. Voya Rooftop на 20-му поверсі, на висоті 85 метрів, у Viale Achille Papa 30 пропонує шість страв із морепродуктів із видом на феєрверки за 300 EUR, тобто 360 EUR онлайн. MIB Milano на Piazza Affari тримає Cenone за 160 EUR (192 EUR онлайн) і Buffet за 70 EUR (84 EUR онлайн). Бронюйте до 26 грудня, щоб потрапити до міні-групи свого віку.",
     "h3_s1_t1": "Заклади для самотніх 40+ у новорічну ніч",
     "thT1Formula": "Формула вечора",
     "t1Rows": [
@@ -1075,7 +1075,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Навільї",
         "formulaNote": "Bobino Legends, затишний салон для дорослих, вечеря за столом і вечірка після неї",
-        "priceSummary": "Вечеря 120 EUR (144 EUR онлайн), вечірка 35-50 EUR (42-60 EUR онлайн), VIP 200-250 EUR",
+        "priceSummary": "Вечеря 120 EUR (144 EUR онлайн), вечірка 40-50 EUR (48-60 EUR онлайн), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Відкрити Bobino"
@@ -1179,7 +1179,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     ],
     "h2_s3": "Добірка закладів за відповідністю зрілим самотнім гостям",
     "h3_s3_1": "Перша трійка: 55 Milano, Bobino і Just Me",
-    "s3_p1": "55 Milano лідирує для самотніх після сорока: лофт просторий, публіка доросла, а Royal Buffet за 100 EUR (120 EUR онлайн) дозволяє піти зі столу, коли захочеться. Bobino Legends на Piazzale Stazione Genova 4 тримає атмосферу салону, і цінник нижчий: вечеря 120 EUR (144 EUR онлайн), після вечері 35-50 EUR (42-60 EUR онлайн). Just Me під Торре Бранка в Viale Luigi Camoens 2 обирають, коли потрібен справжній гала-вечір за 300 EUR (360 EUR онлайн) або після вечері за 80 EUR (96 EUR онлайн); VIP тут від 600 до 5.000 EUR, і самотньому гостю варто залишатися за спільним столом.",
+    "s3_p1": "55 Milano лідирує для самотніх після сорока: лофт просторий, публіка доросла, а Royal Buffet за 100 EUR (120 EUR онлайн) дозволяє піти зі столу, коли захочеться. Bobino Legends на Piazzale Stazione Genova 4 тримає атмосферу салону, і цінник нижчий: вечеря 120 EUR (144 EUR онлайн), після вечері 40-50 EUR (48-60 EUR онлайн). Just Me під Торре Бранка в Viale Luigi Camoens 2 обирають, коли потрібен справжній гала-вечір за 300 EUR (360 EUR онлайн) або після вечері за 80 EUR (96 EUR онлайн); VIP тут від 600 до 5.000 EUR, і самотньому гостю варто залишатися за спільним столом.",
     "h3_s3_2": "Voya, MIB, I Bischeri, Nepentha і Blue Note",
     "s3_p2": "Voya Rooftop на двадцятому поверсі, у Viale Achille Papa 30, найкраще підходить для вечері з видом на феєрверки: шість страв із морепродуктів за 300 EUR (360 EUR онлайн). MIB Milano на Via Gaetano Negri 10 дає вибір від буфету за 70 EUR (84 EUR онлайн) до Cenone за 160 EUR (192 EUR онлайн). I Bischeri у Viale Gorizia 8 на Дарсені проводить гала-вечерю за 150 EUR (180 EUR онлайн). Nepentha на Piazza Armando Diaz 1 пасує тим, хто любить піанобар, а Blue Note на Via Pietro Borsieri 37 запрошує на Harlem Gospel Choir Gala за 115 EUR.",
     "h3_s3_3": "Порівняння одним поглядом",
@@ -1222,7 +1222,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     "lead_pre": "Frika më e madhe e mysafirëve beqarë 38-58 vjeç më 31 dhjetor zhduket kur vendi në tavolinë njihet paraprakisht, prandaj hapni udhëzuesin tonë",
     "lead_post": ", ku i ulim mysafirët 38-48 dhe 48-60 vjeç në tavolina perandorake të përbashkëta, dhe nga 20 dhjetori 2026 i shtojmë në një minigrup WhatsApp sipas moshës dhe gjuhës. 55 Milano ofron Royal Buffet për 100 EUR (120 EUR online), Bobino Legends shërben Gran Cenone për 120 EUR (144 EUR online), ndërsa Just Me nën Torre Branca kushton 300 EUR (360 EUR online). Pagesa bëhet vetëm me kartë në nightlifemilan.com, me Shërbimin Concierge dhe tarifat e transaksionit (20%).",
     "deep_p2": "55 Milano funksionon në një loft prej 1.000 metrash katrorë, ish-depo e vitit 1927, në Via Piero della Francesca 55, në zonën Sempione. Formati La Dolce Vita mbledh publik të rritur 30-55 vjeç, ndërsa muzika Revival 80/90 dhe Vocal House të lejon të bisedosh pa bërtitur. Royal Buffet kushton 100 EUR, pra 120 EUR me pagesë online, Gran Cenone me shërbim në tavolinë është 160 EUR, pra 192 EUR online, ndërsa tavolinat VIP nisin nga 350 EUR. Për një mysafir të vetëm zgjedhja më e mirë është një vend në tavolinë të përbashkët, pa marrë me qira një VIP të tërë, pranë njerëzve të moshës suaj.",
-    "deep_p3": "Bobino Milano në Piazzale Stazione Genova 4, te Navigli, sjell atmosferën e një salloni për të rritur me formatin Bobino Legends: Gran Cenone kushton 120 EUR (144 EUR online), festa pas darke 35-50 EUR (42-60 EUR online), tavolinat VIP 200-250 EUR. Voya Rooftop në katin e 20, në 85 metra lartësi, në Viale Achille Papa 30, ofron gjashtë pjata deti me pamje nga fishekzjarret për 300 EUR, pra 360 EUR online. MIB Milano në Piazza Affari mban Cenone për 160 EUR (192 EUR online) dhe Buffet për 70 EUR (84 EUR online). Rezervoni para 26 dhjetorit për t'u futur në minigrupin e moshës suaj.",
+    "deep_p3": "Bobino Milano në Piazzale Stazione Genova 4, te Navigli, sjell atmosferën e një salloni për të rritur me formatin Bobino Legends: Gran Cenone kushton 120 EUR (144 EUR online), festa pas darke 40-50 EUR (48-60 EUR online), tavolinat VIP 200-250 EUR. Voya Rooftop në katin e 20, në 85 metra lartësi, në Viale Achille Papa 30, ofron gjashtë pjata deti me pamje nga fishekzjarret për 300 EUR, pra 360 EUR online. MIB Milano në Piazza Affari mban Cenone për 160 EUR (192 EUR online) dhe Buffet për 70 EUR (84 EUR online). Rezervoni para 26 dhjetorit për t'u futur në minigrupin e moshës suaj.",
     "h3_s1_t1": "Lokalet për beqarët 40+ natën e Vitit të Ri",
     "thT1Formula": "Formula e mbrëmjes",
     "t1Rows": [
@@ -1248,7 +1248,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Bobino Legends, sallon i ngrohtë për të rritur, darkë në tavolinë dhe festë pas saj",
-        "priceSummary": "Darkë 120 EUR (144 EUR online), festë 35-50 EUR (42-60 EUR online), VIP 200-250 EUR",
+        "priceSummary": "Darkë 120 EUR (144 EUR online), festë 40-50 EUR (48-60 EUR online), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Zbulo Bobino"
@@ -1352,7 +1352,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     ],
     "h2_s3": "Lista e lokaleve sipas përshtatjes me beqarët e pjekur",
     "h3_s3_1": "Tre të parët: 55 Milano, Bobino dhe Just Me",
-    "s3_p1": "55 Milano prin për beqarët mbi dyzet vjeç: lofti është i gjerë, publiku i rritur dhe Royal Buffet për 100 EUR (120 EUR online) të lejon të ngrihesh nga tavolina kur të duash. Bobino Legends në Piazzale Stazione Genova 4 ruan atmosferën e sallonit me çmim më të ulët: darkë 120 EUR (144 EUR online), festë pas darke 35-50 EUR (42-60 EUR online). Just Me nën Torre Branca, në Viale Luigi Camoens 2, zgjidhet kur duhet një mbrëmje e vërtetë gala për 300 EUR (360 EUR online) ose pas darke për 80 EUR (96 EUR online); VIP këtu nga 600 deri 5.000 EUR, ndaj beqari duhet të qëndrojë në tavolinën e përbashkët.",
+    "s3_p1": "55 Milano prin për beqarët mbi dyzet vjeç: lofti është i gjerë, publiku i rritur dhe Royal Buffet për 100 EUR (120 EUR online) të lejon të ngrihesh nga tavolina kur të duash. Bobino Legends në Piazzale Stazione Genova 4 ruan atmosferën e sallonit me çmim më të ulët: darkë 120 EUR (144 EUR online), festë pas darke 40-50 EUR (48-60 EUR online). Just Me nën Torre Branca, në Viale Luigi Camoens 2, zgjidhet kur duhet një mbrëmje e vërtetë gala për 300 EUR (360 EUR online) ose pas darke për 80 EUR (96 EUR online); VIP këtu nga 600 deri 5.000 EUR, ndaj beqari duhet të qëndrojë në tavolinën e përbashkët.",
     "h3_s3_2": "Voya, MIB, I Bischeri, Nepentha dhe Blue Note",
     "s3_p2": "Voya Rooftop në katin e 20, në Viale Achille Papa 30, i përshtatet më mirë një darke me pamje nga fishekzjarret: gjashtë pjata deti për 300 EUR (360 EUR online). MIB Milano në Via Gaetano Negri 10 jep zgjedhje nga buffet për 70 EUR (84 EUR online) deri te Cenone për 160 EUR (192 EUR online). I Bischeri në Viale Gorizia 8, te Darsena, organizon darkë gala për 150 EUR (180 EUR online). Nepentha në Piazza Armando Diaz 1 u shkon atyre që duan piano bar, ndërsa Blue Note në Via Pietro Borsieri 37 fton në Harlem Gospel Choir Gala për 115 EUR.",
     "h3_s3_3": "Krahasimi me një shikim",
@@ -1395,7 +1395,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     "lead_pre": "Najveći strah samih gostiju od 38 do 58 godina uoči 31. decembra nestaje kad je mesto za stolom unapred poznato, zato otvorite naš vodič",
     "lead_post": ", gde goste od 38 do 48 i od 48 do 60 godina sedamo za zajedničke carske stolove, a od 26. decembra 2026. dodajemo ih u mini grupu na WhatsApp-u po uzrastu i jeziku. 55 Milano nudi Royal Buffet za 100 EUR (120 EUR online), Bobino Legends služi Gran Cenone za 120 EUR (144 EUR online), a Just Me ispod Torre Branca košta 300 EUR (360 EUR online). Plaćanje je isključivo karticom na nightlifemilan.com, uz Concierge uslugu i naknadu za transakciju (20%).",
     "deep_p2": "55 Milano radi u loftu od 1.000 kvadratnih metara, nekadašnjem skladištu iz 1927, u ulici Via Piero della Francesca 55, u kraju Sempione. Format La Dolce Vita okuplja odraslu publiku od 30 do 55 godina, a muzika Revival 80/90 i Vocal House dozvoljava da razgovarate bez vikanja. Royal Buffet košta 100 EUR, odnosno 120 EUR uz online plaćanje, Gran Cenone sa posluživanjem je 160 EUR, odnosno 192 EUR online, a VIP stolovi počinju od 350 EUR. Za samog gosta najbolji izbor je mesto za zajedničkim stolom, bez zakupa celog VIP stola, pored ljudi vašeg uzrasta.",
-    "deep_p3": "Bobino Milano na Piazzale Stazione Genova 4, na Navigliju, donosi atmosferu salona za odrasle sa formatom Bobino Legends: Gran Cenone košta 120 EUR (144 EUR online), žurka posle večere 35-50 EUR (42-60 EUR online), VIP stolovi 200-250 EUR. Voya Rooftop na 20. spratu, na visini od 85 metara, u Viale Achille Papa 30, nudi šest jela od morskih plodova uz pogled na vatromet za 300 EUR, odnosno 360 EUR online. MIB Milano na Piazza Affari ima Cenone za 160 EUR (192 EUR online) i Buffet za 70 EUR (84 EUR online). Rezervišite pre 26. decembra da biste ušli u mini grupu svog uzrasta.",
+    "deep_p3": "Bobino Milano na Piazzale Stazione Genova 4, na Navigliju, donosi atmosferu salona za odrasle sa formatom Bobino Legends: Gran Cenone košta 120 EUR (144 EUR online), žurka posle večere 40-50 EUR (48-60 EUR online), VIP stolovi 200-250 EUR. Voya Rooftop na 20. spratu, na visini od 85 metara, u Viale Achille Papa 30, nudi šest jela od morskih plodova uz pogled na vatromet za 300 EUR, odnosno 360 EUR online. MIB Milano na Piazza Affari ima Cenone za 160 EUR (192 EUR online) i Buffet za 70 EUR (84 EUR online). Rezervišite pre 26. decembra da biste ušli u mini grupu svog uzrasta.",
     "h3_s1_t1": "Lokali za samce 40+ u novogodišnjoj noći",
     "thT1Formula": "Formula večeri",
     "t1Rows": [
@@ -1421,7 +1421,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Bobino Legends, topao salon za odrasle, večera za stolom i žurka posle nje",
-        "priceSummary": "Večera 120 EUR (144 EUR online), žurka 35-50 EUR (42-60 EUR online), VIP 200-250 EUR",
+        "priceSummary": "Večera 120 EUR (144 EUR online), žurka 40-50 EUR (48-60 EUR online), VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Pogledaj Bobino"
@@ -1525,7 +1525,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
     ],
     "h2_s3": "Spisak lokala prema uklapanju za zrele samce",
     "h3_s3_1": "Prva trojka: 55 Milano, Bobino i Just Me",
-    "s3_p1": "55 Milano vodi za samce posle četrdesete: loft je prostran, publika odrasla, a Royal Buffet za 100 EUR (120 EUR online) dozvoljava da ustanete od stola kad poželite. Bobino Legends na Piazzale Stazione Genova 4 čuva atmosferu salona uz nižu cenu: večera 120 EUR (144 EUR online), žurka posle večere 35-50 EUR (42-60 EUR online). Just Me ispod Torre Branca, u Viale Luigi Camoens 2, biramo kad treba prava gala večer za 300 EUR (360 EUR online) ili posle večere za 80 EUR (96 EUR online); VIP je ovde od 600 do 5.000 EUR, pa samac treba da ostane za zajedničkim stolom.",
+    "s3_p1": "55 Milano vodi za samce posle četrdesete: loft je prostran, publika odrasla, a Royal Buffet za 100 EUR (120 EUR online) dozvoljava da ustanete od stola kad poželite. Bobino Legends na Piazzale Stazione Genova 4 čuva atmosferu salona uz nižu cenu: večera 120 EUR (144 EUR online), žurka posle večere 40-50 EUR (48-60 EUR online). Just Me ispod Torre Branca, u Viale Luigi Camoens 2, biramo kad treba prava gala večer za 300 EUR (360 EUR online) ili posle večere za 80 EUR (96 EUR online); VIP je ovde od 600 do 5.000 EUR, pa samac treba da ostane za zajedničkim stolom.",
     "h3_s3_2": "Voya, MIB, I Bischeri, Nepentha i Blue Note",
     "s3_p2": "Voya Rooftop na 20. spratu, u Viale Achille Papa 30, najbolje odgovara večeri uz pogled na vatromet: šest jela od morskih plodova za 300 EUR (360 EUR online). MIB Milano u Via Gaetano Negri 10 nudi izbor od bifea za 70 EUR (84 EUR online) do Cenone za 160 EUR (192 EUR online). I Bischeri u Viale Gorizia 8, na Darseni, priređuje gala večeru za 150 EUR (180 EUR online). Nepentha na Piazza Armando Diaz 1 odgovara onima koji vole piano bar, a Blue Note u Via Pietro Borsieri 37 poziva na Harlem Gospel Choir Gala za 115 EUR.",
     "h3_s3_3": "Poređenje na prvi pogled",

@@ -11,7 +11,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Min jixtieq jiċċelebra Ras is-Sena f'Milan mingħajr kumpanija ma jridx jibqa' barra, u għalhekk jibda minn",
     "lead_post": ". Mejda VIP f'Milan tiswa bejn 600 u 1.500 EUR, u ħadd ma jixtieq jaħlilha waħdu. Is-sistema proprjetarja tagħna tħallik tħallas kwota individwali waħda bil-karta fuq nightlifemilan.com, mingħajr ma tixtri mejda sħiħa. Pineta tibda minn 48 EUR online minflok 40 EUR, REPVBLIC minn 54 EUR minflok 45 EUR, u l-Cenone ta' 55 Milano jiswa 192 EUR online minflok 160 EUR. Il-ħlas isir bil-karta biss, bis-Servizz ta' Concierge u Tariffi tat-Transazzjoni (20%), b'Klarna, Scalapay, Affirm, Afterpay, Apple Pay u Google Pay disponibbli. Mill-20 ta' Diċembru 2026 tidħol f'grupp WhatsApp ivverifikat.",
     "deep_p2": "Pineta Milano, f'Via Messina 38, hija l-għażla naturali għal min għandu bejn tmintax u disgħa u għoxrin sena, u f'xi każijiet sa tnejn u tletin. Il-Buffet u Club jiswa 40 EUR bil-prezz tal-lista u 48 EUR online, filwaqt li l-Gran Cenone Moulin Rouge jitla' minn 160 EUR għal 192 EUR online. Min ma jridx jixtri mejda sħiħa jista' jieħu kwota individwali f'mejda VIP kondiviża. REPVBLIC Milano, f'Piazza della Repubblica 12, jiġbed pubbliku internazzjonali bejn tlieta u għoxrin u tmienja u tletin sena: id-dħul tal-lejla huwa 45 EUR bil-lista u 54 EUR online, u l-mejda VIP jibdew minn 600 EUR u jaslu sa 1.200 EUR.",
-    "deep_p3": "55 Milano, f'Via Piero della Francesca 55, jindirizza pubbliku bejn tmienja u għoxrin u ħamsin sena: il-Buffet jiswa 100 EUR bil-lista u 120 EUR online, il-Cenone 160 EUR u 192 EUR online, u l-VIP 350 EUR. Just Me Milano, ħdejn it-Torre Branca, joffri Dopocena minn 80 għal 96 EUR u Gran Cenone minn 300 għal 360 EUR. Bobino, fuq in-Navigli, jaqdi lil min għandu bejn tletin u ħamsin sena bi Cenone minn 120 għal 144 EUR u Party minn 35-50 għal 42-60 EUR. Żid TOM. The Ordinary Market, f'Via Molino delle Armi 16, u MIB Piazza Affari bi prezzijiet ta' 160, 70 u 40-50 EUR. Ibbukkja kmieni.",
+    "deep_p3": "55 Milano, f'Via Piero della Francesca 55, jindirizza pubbliku bejn tmienja u għoxrin u ħamsin sena: il-Buffet jiswa 100 EUR bil-lista u 120 EUR online, il-Cenone 160 EUR u 192 EUR online, u l-VIP 350 EUR. Just Me Milano, ħdejn it-Torre Branca, joffri Dopocena minn 80 għal 96 EUR u Gran Cenone minn 300 għal 360 EUR. Bobino, fuq in-Navigli, jaqdi lil min għandu bejn tletin u ħamsin sena bi Cenone minn 120 għal 144 EUR u Party minn 40-50 għal 48-60 EUR. Żid TOM. The Ordinary Market, f'Via Molino delle Armi 16, u MIB Piazza Affari bi prezzijiet ta' 160, 70 u 40-50 EUR. Ibbukkja kmieni.",
     "h3_s1_t1": "Il-postijiet tas-Single Pass bi prezzijiet ivverifikati",
     "thT1Formula": "Formula u prezz",
     "t1Rows": [
@@ -64,7 +64,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Cenone jew Party fuq in-Navigli għal min għandu bejn 30 u 50 sena u jfittex ambjent intimu",
-        "priceSummary": "Cenone 120 u 144 EUR; Party 35-50 u 42-60 EUR",
+        "priceSummary": "Cenone 120 u 144 EUR; Party 40-50 u 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Capodanno Bobino Milano"
@@ -184,7 +184,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Kto chce osláviť silvestrovskú noc v Miláne bez spoločnosti, nemusí zostať bokom, a preto začína od",
     "lead_post": ". VIP stôl v Miláne stojí od 600 do 1.500 EUR a nikto ho nechce platiť sám. Náš vlastný systém umožňuje zaplatiť jednu individuálnu vstupenku kartou na nightlifemilan.com bez kúpy celého stola. Pineta začína na 48 EUR online namiesto 40 EUR, REPVBLIC na 54 EUR namiesto 45 EUR a Cenone v 55 Milano stojí online 192 EUR namiesto 160 EUR. Platba prebieha iba kartou s poplatkom za concierge službu a transakčné poplatky (20%), dostupné sú Klarna, Scalapay, Affirm, Afterpay, Apple Pay a Google Pay. Od 26. decembra 2026 vstúpite do overenej WhatsApp skupiny.",
     "deep_p2": "Pineta Milano na Via Messina 38 je prirodzenou voľbou pre ľudí od osemnástich do dvadsiatich deviatich rokov, v niektorých prípadoch až do tridsiatich dvoch. Buffet a Club stojí 40 EUR podľa cenníka a 48 EUR online, zatiaľ čo Gran Cenone Moulin Rouge stúpa zo 160 EUR na 192 EUR online. Kto nechce kupovať celý stôl, môže si vziať individuálny podiel vo zdieľanom VIP stole. REPVBLIC Milano na Piazza della Repubblica 12 priťahuje medzinárodné publikum vo veku od dvadsiatich troch do tridsiatich ôsmich rokov: vstup na večer stojí 45 EUR podľa cenníka a 54 EUR online, VIP stoly začínajú na 600 EUR a siahajú až do 1.200 EUR.",
-    "deep_p3": "55 Milano na Via Piero della Francesca 55 cieli na ľudí od dvadsiatich ôsmich do päťdesiat rokov: Buffet stojí 100 EUR podľa cenníka a 120 EUR online, Cenone 160 EUR a online 192 EUR, VIP stôl 350 EUR. Just Me Milano pri Torre Branca ponúka Dopocena od 80 do 96 EUR a Gran Cenone od 300 do 360 EUR. Bobino na Navigli obsluhuje vekové pásmo tridsať až päťdesiat rokov, s Cenone od 120 do 144 EUR a Party od 35-50 do 42-60 EUR. Pridajte TOM. The Ordinary Market na Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 70 a 40-50 EUR. Rezervujte si miesto včas.",
+    "deep_p3": "55 Milano na Via Piero della Francesca 55 cieli na ľudí od dvadsiatich ôsmich do päťdesiat rokov: Buffet stojí 100 EUR podľa cenníka a 120 EUR online, Cenone 160 EUR a online 192 EUR, VIP stôl 350 EUR. Just Me Milano pri Torre Branca ponúka Dopocena od 80 do 96 EUR a Gran Cenone od 300 do 360 EUR. Bobino na Navigli obsluhuje vekové pásmo tridsať až päťdesiat rokov, s Cenone od 120 do 144 EUR a Party od 40-50 do 48-60 EUR. Pridajte TOM. The Ordinary Market na Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 70 a 40-50 EUR. Rezervujte si miesto včas.",
     "h3_s1_t1": "Podniky systému Single Pass s overenými cenami",
     "thT1Formula": "Formula a cena",
     "t1Rows": [
@@ -237,7 +237,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Cenone alebo Party na Navigli pre ľudí od 30 do 50 rokov, ktorí hľadajú intímnu atmosféru",
-        "priceSummary": "Cenone 120 a 144 EUR; Party 35-50 a 42-60 EUR",
+        "priceSummary": "Cenone 120 a 144 EUR; Party 40-50 a 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Silvester Bobino Milano"
@@ -357,7 +357,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Kdor želi silvestrsko noč v Milanu preživeti brez lastne družbe, ne mora ostati ob strani, zato začne pri",
     "lead_post": ". VIP miza v Milanu stane od 600 do 1.500 EUR in je nihče noče plačati sam. Naš lastni sistem omogoča, da s kartico na nightlifemilan.com plačate eno individualno vstopnino, brez nakupa cele mize. Pineta se začne pri 48 EUR na spletu namesto 40 EUR, REPVBLIC pri 54 EUR namesto 45 EUR, Cenone v 55 Milano pa stane na spletu 192 EUR namesto 160 EUR. Plačilo poteka samo s kartico, s pristojbino za concierge storitev in transakcijskimi stroški (20%), na voljo so Klarna, Scalapay, Affirm, Afterpay, Apple Pay in Google Pay. Od 26. decembra 2026 vstopite v preverjeno skupino WhatsApp.",
     "deep_p2": "Pineta Milano na naslovu Via Messina 38 je naravna izbira za osebe med osemnajstim in devetindvajsetim letom, v nekaterih primerih do dvaintridesetega. Buffet in Club stane 40 EUR po ceniku in 48 EUR na spletu, Gran Cenone Moulin Rouge pa se z 160 EUR dvigne na 192 EUR na spletu. Kdor noče kupiti cele mize, lahko vzame individualni delež pri skupni VIP mizi. REPVBLIC Milano na Piazza della Repubblica 12 privablja mednarodno občinstvo med triindvajsetim in osemintridesetim letom: vstop za večer stane 45 EUR po ceniku in 54 EUR na spletu, VIP mize pa se začnejo pri 600 EUR in dosežejo 1.200 EUR.",
-    "deep_p3": "55 Milano na naslovu Via Piero della Francesca 55 cilja na starost od osemindvajset do petdeset let: Buffet stane 100 EUR po ceniku in 120 EUR na spletu, Cenone 160 EUR oziroma 192 EUR na spletu, VIP miza pa 350 EUR. Just Me Milano ob Torre Branca ponuja Dopocena od 80 do 96 EUR in Gran Cenone od 300 do 360 EUR. Bobino ob Navigli streže starostni skupini od trideset do petdeset let, s Cenone od 120 do 144 EUR in Party od 35-50 do 42-60 EUR. Dodajte še TOM. The Ordinary Market na Via Molino delle Armi 16 in MIB Piazza Affari s cenami 160, 70 in 40-50 EUR. Mesto si zagotovite pravočasno.",
+    "deep_p3": "55 Milano na naslovu Via Piero della Francesca 55 cilja na starost od osemindvajset do petdeset let: Buffet stane 100 EUR po ceniku in 120 EUR na spletu, Cenone 160 EUR oziroma 192 EUR na spletu, VIP miza pa 350 EUR. Just Me Milano ob Torre Branca ponuja Dopocena od 80 do 96 EUR in Gran Cenone od 300 do 360 EUR. Bobino ob Navigli streže starostni skupini od trideset do petdeset let, s Cenone od 120 do 144 EUR in Party od 40-50 do 48-60 EUR. Dodajte še TOM. The Ordinary Market na Via Molino delle Armi 16 in MIB Piazza Affari s cenami 160, 70 in 40-50 EUR. Mesto si zagotovite pravočasno.",
     "h3_s1_t1": "Lokali sistema Single Pass s preverjenimi cenami",
     "thT1Formula": "Formula in cena",
     "t1Rows": [
@@ -410,7 +410,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Cenone ali Party ob Navigli za ljudi od 30 do 50 let, ki iščejo domačen ambient",
-        "priceSummary": "Cenone 120 in 144 EUR; Party 35-50 in 42-60 EUR",
+        "priceSummary": "Cenone 120 in 144 EUR; Party 40-50 in 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Silvestrovo Bobino Milano"
@@ -583,7 +583,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Gäster 30-50 år, Cenone vid Navigli eller Party efter midnatt, avslappnad stämning för nya vänner",
-        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 35-50 EUR, 42-60 EUR",
+        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 40-50 EUR, 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Nyår på Bobino"
@@ -756,7 +756,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Gjester 30-50 år, Cenone ved Navigli eller Party etter midnatt, avslappet stemning for nye venner",
-        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 35-50 EUR, 42-60 EUR",
+        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 40-50 EUR, 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Nyttår på Bobino"
@@ -929,7 +929,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Gestir 30-50 ára, Cenone við Navigli eða Party eftir miðnætti, afslappað andrúmsloft fyrir nýja vini",
-        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 35-50 EUR, 42-60 EUR",
+        "priceSummary": "Cenone 120 EUR, 144 EUR; Party 40-50 EUR, 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Áramót á Bobino"
@@ -1102,7 +1102,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Публіка 30-50: Cenone в клубі на каналах і Party з програмою до світанку",
-        "priceSummary": "120 EUR, онлайн 144 EUR; Party 35-50 EUR, онлайн 42-60 EUR",
+        "priceSummary": "120 EUR, онлайн 144 EUR; Party 40-50 EUR, онлайн 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1275,7 +1275,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Publik 30-50: Cenone në klubin te kanalet dhe Party me program deri në agim",
-        "priceSummary": "120 EUR, online 144 EUR; Party 35-50 EUR, online 42-60 EUR",
+        "priceSummary": "120 EUR, online 144 EUR; Party 40-50 EUR, online 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1448,7 +1448,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Publika 30-50: Cenone u klubu na kanalima i Party sa programom do zore",
-        "priceSummary": "120 EUR, online 144 EUR; Party 35-50 EUR, online 42-60 EUR",
+        "priceSummary": "120 EUR, online 144 EUR; Party 40-50 EUR, online 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1621,7 +1621,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Publika od 30 do 50 godina, sjedeći Cenone i Party u četvrti Navigli.",
-        "priceSummary": "Cenone 120 EUR, online 144 EUR; Party 35-50 EUR, online 42-60 EUR",
+        "priceSummary": "Cenone 120 EUR, online 144 EUR; Party 40-50 EUR, online 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1706,7 +1706,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Pineta Milano okuplja najmlađe goste, od 18 do 29 ili 32 godine, uz Buffet/Club od 48 EUR online.",
       "REPVBLIC Milano je izbor za međunarodne goste od 23 do 38 godina, s ulazom od 54 EUR online i stolovima od 600 EUR.",
       "55 Milano (28 do 50) i Just Me Milano (25 do 50) odgovaraju zrelijoj publici, uz Cenone od 192 EUR i Dopocenu od 96 EUR.",
-      "Bobino Milano na Navigli cilja na goste od 30 do 50 godina, s cijenom Cenone od 144 EUR online i Party od 42-60 EUR."
+      "Bobino Milano na Navigli cilja na goste od 30 do 50 godina, s cijenom Cenone od 144 EUR online i Party od 48-60 EUR."
     ],
     "h2_s4": "Korak 3: WhatsApp mini-grupa od 26. decembra 2026.",
     "h3_s4_1": "Šta se događa 26. decembra",
@@ -1794,7 +1794,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
         "venueLabel": "Bobino Milano",
         "district": "Навиљи",
         "formulaNote": "Публика од 30 до 50 години, Cenone на маса и Party во кварталот Навиљи.",
-        "priceSummary": "Cenone 120 EUR, онлајн 144 EUR; Party 35-50 EUR, онлајн 42-60 EUR",
+        "priceSummary": "Cenone 120 EUR, онлајн 144 EUR; Party 40-50 EUR, онлајн 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Milano"
@@ -1879,7 +1879,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       "Pineta Milano ги собира најмладите гости, од 18 до 29 или 32 години, со Buffet/Club од 48 EUR онлајн.",
       "REPVBLIC Milano е избор за меѓународни гости од 23 до 38 години, со влез од 54 EUR онлајн и маси од 600 EUR.",
       "55 Milano (28-50) и Just Me Milano (25-50) одговараат на позрела публика, со Cenone од 192 EUR и Dopocena од 96 EUR.",
-      "Bobino Milano на Навиљи цели кон гости од 30 до 50 години, со Cenone од 144 EUR онлајн и Party од 42-60 EUR."
+      "Bobino Milano на Навиљи цели кон гости од 30 до 50 години, со Cenone од 144 EUR онлајн и Party од 48-60 EUR."
     ],
     "h2_s4": "Чекор 3: WhatsApp мини-група од 26 декември 2026",
     "h3_s4_1": "Што се случува на 26 декември",

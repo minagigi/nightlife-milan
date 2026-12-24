@@ -178,7 +178,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', '75 EUR Adults · 40 EUR Kids U12 + DJ', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato · Brescia (A4 Est)', tl.statusTba, tl.dressEveningElegance, linkTag(fenNye, tl.statusTba, locale)],
-      ['Bobino Milano (Bobino Legends)', 'Navigli · P.le Stazione Genova 4 (M2)', '120 EUR Gala · 30-50 EUR Party', tl.dressSmartChic, linkTag(bobNye, tl.statusConfirmed, locale)],
+      ['Bobino Milano (Bobino Legends)', 'Navigli · P.le Stazione Genova 4 (M2)', '120 EUR Gala · 40-50 EUR Party', tl.dressSmartChic, linkTag(bobNye, tl.statusConfirmed, locale)],
       ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 20 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
       ['Il Marchese Milano (Amaro Bar & DJ)', 'Scala / Brera · Via dei Bossi 3 (M1/M3)', '150 EUR Gala · 60 EUR 00:30', tl.dressEveningElegance, linkTag(marcNye, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge Show)', 'Garibaldi · Via Messina 38 (M5 Cenisio)', '160 EUR Gala · 40 EUR Buffet', tl.dressSmartChic, linkTag(pinNye, tl.statusConfirmed, locale)],

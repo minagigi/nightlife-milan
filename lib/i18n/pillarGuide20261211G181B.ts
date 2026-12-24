@@ -10,7 +10,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s1_intro": "Masă proprie, bucătărie serioasă, acustică îngrijită și selecție la intrare",
     "lead_pre": "La 30-55 de ani, pe 31 decembrie vrei masă proprie, mâncare bună și muzică la care poți vorbi, iar",
     "lead_post": "adună serile potrivite pentru cupluri adulte, grupuri de prieteni și mese private. La 55 Milano, Marea cină de Revelion costă 160 EUR, adică 192 EUR online, Royal Buffet 100 EUR, adică 120 EUR online, iar mesele VIP private pornesc de la 350 EUR. Voya Rooftop propune o cină de pește cu șase feluri la 360 EUR online. Plata se face exclusiv cu cardul pe nightlifemilan.com, cu Serviciul de Conciergerie și comisioane de tranzacție (20%), iar Apple Pay, Google Pay, Klarna și Scalapay sunt acceptate.",
-    "deep_p2": "Dacă prioritățile sunt cina și atmosfera de seară elegantă, începeți cu cele trei adrese de top. 55 Milano, în Via Piero della Francesca 55, ocupă un loft din 1927 de o mie de metri pătrați și pune La Dolce Vita sub semnul selecției Revival 80/90 și Vocal House: Marea cină de Revelion servită la 160 EUR, 192 EUR online, Royal Buffet la 100 EUR, 120 EUR online, mese private de la 350 EUR. Bobino Legends, în Piazzale Stazione Genova 4, cere 120 EUR pentru cina festivă, adică 144 EUR online, iar petrecerea 35-50 EUR, adică 42-60 EUR online. Mesele VIP la Bobino costă între 200 și 250 EUR și se rezervă din timp.",
+    "deep_p2": "Dacă prioritățile sunt cina și atmosfera de seară elegantă, începeți cu cele trei adrese de top. 55 Milano, în Via Piero della Francesca 55, ocupă un loft din 1927 de o mie de metri pătrați și pune La Dolce Vita sub semnul selecției Revival 80/90 și Vocal House: Marea cină de Revelion servită la 160 EUR, 192 EUR online, Royal Buffet la 100 EUR, 120 EUR online, mese private de la 350 EUR. Bobino Legends, în Piazzale Stazione Genova 4, cere 120 EUR pentru cina festivă, adică 144 EUR online, iar petrecerea 40-50 EUR, adică 48-60 EUR online. Mesele VIP la Bobino costă între 200 și 250 EUR și se rezervă din timp.",
     "deep_p3": "Pentru o seară cu vedere și un decor de gală, privirea se îndreaptă spre Voya Rooftop, la etajul 20 al unui turn vitrat de 85 de metri din Viale Achille Papa 30, unde masa privată este garantată și artificiile se văd de la farfurie. Just Me Milano, la Torre Branca din Parco Sempione, cere 300 EUR pentru Marele Gală, adică 360 EUR online, 80 EUR pentru după cină, adică 96 EUR online, și 600-5.000 EUR pentru zonele Privé VIP. Philipp's, la The Plein Hotel, în Via Daniele Manin 21, pornește de la 350 EUR pentru gală, adică 420 EUR online. Alegeți din noiembrie, pentru că mesele bune se termină primele.",
     "h3_s1_t1": "Localuri verificate pentru mese private, cu prețuri online",
     "thT1Formula": "Formula serii",
@@ -36,8 +36,8 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
       {
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
-        "formulaNote": "Bobino Legends cu cină festivă pentru adulți, party 35-50 și mese VIP rezervate pentru comitive de prieteni",
-        "priceSummary": "Cenone 144 EUR, party 42-60 EUR, VIP 200-250 EUR",
+        "formulaNote": "Bobino Legends cu cină festivă pentru adulți, party 40-50 și mese VIP rezervate pentru comitive de prieteni",
+        "priceSummary": "Cenone 144 EUR, party 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Vezi Bobino Milano"
@@ -131,7 +131,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s2_1": "55 Milano și La Dolce Vita în loftul din 1927",
     "s2_p1": "55 Milano, în Via Piero della Francesca 55, în zona Sempione, este adresa pentru cine vrea o seară mare fără să renunțe la confort. Loftul din 1927, de o mie de metri pătrați, găzduiește La Dolce Vita, cu selecție Revival 80/90 și Vocal House, adică muzică pe care o cunoașteți cuvânt cu cuvânt. Marea cină de Revelion servită costă 160 EUR, adică 192 EUR online, iar Royal Buffet 100 EUR, adică 120 EUR online. Mesele VIP private încep de la 350 EUR și sunt gândite pentru un grup de prieteni sau pentru o masă de familie care vrea să stea împreună până dimineața.",
     "h3_s2_2": "Bobino Legends, o seară adultă în Navigli",
-    "s2_p2": "Bobino Milano, în Piazzale Stazione Genova 4, propune formatul Legends, croit pentru public adult care vrea nostalgie bine făcută. Cenone Legends costă 120 EUR, adică 144 EUR online, iar petrecerea 35-50 EUR, adică 42-60 EUR online. Mesele VIP, între 200 și 250 EUR, rămân alegerea cea mai bună pentru grupuri de prieteni care vor un colț al lor, serviciu la masă și o vedere bună spre scenă. Aici cităm Bobino doar ca local cu format matur, nu ca ghid de cartier, așa că veniți pentru muzică, nu pentru plimbarea pe canale.",
+    "s2_p2": "Bobino Milano, în Piazzale Stazione Genova 4, propune formatul Legends, croit pentru public adult care vrea nostalgie bine făcută. Cenone Legends costă 120 EUR, adică 144 EUR online, iar petrecerea 40-50 EUR, adică 48-60 EUR online. Mesele VIP, între 200 și 250 EUR, rămân alegerea cea mai bună pentru grupuri de prieteni care vor un colț al lor, serviciu la masă și o vedere bună spre scenă. Aici cităm Bobino doar ca local cu format matur, nu ca ghid de cartier, așa că veniți pentru muzică, nu pentru plimbarea pe canale.",
     "h3_s2_3": "Ce rețineți despre serile Revival",
     "s2_bullets": [
       "Serile Revival 80/90 funcționează cel mai bine cu masă privată, pentru că puteți vorbi, mânca și dansa fără să vă pierdeți locul.",
@@ -183,7 +183,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s1_intro": "Собствена маса, сериозна кухня, добра акустика и строг подбор на входа",
     "lead_pre": "На 30-55 години в новогодишната нощ искате собствена маса, хубава храна и музика, при която се чувате, и затова",
     "lead_post": "събира вечерите, подходящи за зрели двойки, компании приятели и частни маси. В 55 Milano Големият ценоне струва 160 EUR, или 192 EUR онлайн, Royal Buffet е 100 EUR, или 120 EUR онлайн, а частните VIP маси започват от 350 EUR. Voya Rooftop предлага вечеря с риба от шест хода за 360 EUR онлайн. Плащането е само с карта на nightlifemilan.com, с Услуга за консиержерия и такси за транзакция (20%), като Apple Pay, Google Pay, Klarna и Scalapay са приети.",
-    "deep_p2": "Ако най-важни са вечерята и елегантната атмосфера, започнете с трите водещи адреса. 55 Milano на Via Piero della Francesca 55 заема лофт от 1927 година с площ от хиляда квадратни метра и поставя La Dolce Vita под знака на ревайвъл селекцията от 80-те и 90-те и Vocal House: сервираният Голям ценоне е 160 EUR, или 192 EUR онлайн, Royal Buffet е 100 EUR, или 120 EUR онлайн, а частните маси започват от 350 EUR. Bobino Legends на Piazzale Stazione Genova 4 иска 120 EUR за ценоне, или 144 EUR онлайн, а партито струва 35-50 EUR, или 42-60 EUR онлайн. VIP масите в Bobino са между 200 и 250 EUR.",
+    "deep_p2": "Ако най-важни са вечерята и елегантната атмосфера, започнете с трите водещи адреса. 55 Milano на Via Piero della Francesca 55 заема лофт от 1927 година с площ от хиляда квадратни метра и поставя La Dolce Vita под знака на ревайвъл селекцията от 80-те и 90-те и Vocal House: сервираният Голям ценоне е 160 EUR, или 192 EUR онлайн, Royal Buffet е 100 EUR, или 120 EUR онлайн, а частните маси започват от 350 EUR. Bobino Legends на Piazzale Stazione Genova 4 иска 120 EUR за ценоне, или 144 EUR онлайн, а партито струва 40-50 EUR, или 48-60 EUR онлайн. VIP масите в Bobino са между 200 и 250 EUR.",
     "deep_p3": "За вечер с гледка и гала обстановка погледът се насочва към Voya Rooftop, на 20-ия етаж на остъклена кула на 85 метра във Viale Achille Papa 30, където частната маса е гарантирана, а фойерверките се виждат от чинията. Just Me Milano при Torre Branca в Parco Sempione иска 300 EUR за Голямата гала, или 360 EUR онлайн, 80 EUR за следвечерята, или 96 EUR онлайн, и 600-5.000 EUR за зоните Privé VIP. Philipp's в The Plein Hotel на Via Daniele Manin 21 започва от 350 EUR за гала, или 420 EUR онлайн. Изберете още през ноември, защото хубавите маси свършват първи.",
     "h3_s1_t1": "Проверени места за частни маси с онлайн цени",
     "thT1Formula": "Формула на вечерта",
@@ -209,8 +209,8 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
       {
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
-        "formulaNote": "Bobino Legends със зряло ценоне, парти 35-50 и резервирани VIP маси за компании приятели",
-        "priceSummary": "Ценоне 144 EUR, парти 42-60 EUR, VIP 200-250 EUR",
+        "formulaNote": "Bobino Legends със зряло ценоне, парти 40-50 и резервирани VIP маси за компании приятели",
+        "priceSummary": "Ценоне 144 EUR, парти 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Виж Bobino Milano"
@@ -304,7 +304,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s2_1": "55 Milano и La Dolce Vita в лофта от 1927",
     "s2_p1": "55 Milano на Via Piero della Francesca 55, в района Sempione, е адресът за онези, които искат голяма вечер без да се отказват от удобството. Лофтът от 1927 година, с площ от хиляда квадратни метра, приютява La Dolce Vita с ревайвъл селекция от 80-те и 90-те и Vocal House, тоест музика, която знаете дума по дума. Сервираният Голям ценоне струва 160 EUR, или 192 EUR онлайн, а Royal Buffet е 100 EUR, или 120 EUR онлайн. Частните VIP маси започват от 350 EUR и са създадени за компания приятели или семейна трапеза, която иска да остане заедно до сутринта.",
     "h3_s2_2": "Bobino Legends, зряла вечер в Навили",
-    "s2_p2": "Bobino Milano на Piazzale Stazione Genova 4 предлага формата Legends, ушит за зряла публика, която иска добре направена носталгия. Ценонето Legends струва 120 EUR, или 144 EUR онлайн, а партито е 35-50 EUR, или 42-60 EUR онлайн. VIP масите, между 200 и 250 EUR, остават най-добрият избор за компании приятели, които искат свой ъгъл, сервиране на масата и добра видимост към сцената. Тук споменаваме Bobino само като място със зрял формат, а не като пътеводител на квартала, така че идвате заради музиката, а не заради разходката по каналите.",
+    "s2_p2": "Bobino Milano на Piazzale Stazione Genova 4 предлага формата Legends, ушит за зряла публика, която иска добре направена носталгия. Ценонето Legends струва 120 EUR, или 144 EUR онлайн, а партито е 40-50 EUR, или 48-60 EUR онлайн. VIP масите, между 200 и 250 EUR, остават най-добрият избор за компании приятели, които искат свой ъгъл, сервиране на масата и добра видимост към сцената. Тук споменаваме Bobino само като място със зрял формат, а не като пътеводител на квартала, така че идвате заради музиката, а не заради разходката по каналите.",
     "h3_s2_3": "Какво да запомните за ревайвъл вечерите",
     "s2_bullets": [
       "Ревайвъл вечерите от 80-те и 90-те работят най-добре с частна маса, защото можете да говорите, да вечеряте и да танцувате без да губите мястото си.",
@@ -356,7 +356,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s1_intro": "Vlastiti stol, ozbiljna kuhinja, dobra akustika i stroga selekcija na ulazu",
     "lead_pre": "U dobi od 30 do 55 godina u novogodišnjoj noći želite vlastiti stol, dobru hranu i glazbu uz koju se može razgovarati, a zato",
     "lead_post": "okuplja večeri prikladne za odrasle parove, društva prijatelja i privatne stolove. U 55 Milano Veliki cenone stoji 160 EUR, odnosno 192 EUR online, Royal Buffet 100 EUR, odnosno 120 EUR online, a privatni VIP stolovi počinju od 350 EUR. Voya Rooftop nudi večeru od šest slijedova s ribom za 360 EUR online. Plaćanje je isključivo karticom na nightlifemilan.com, uz Uslugu concierge servisa i naknade za transakciju (20%), a Apple Pay, Google Pay, Klarna i Scalapay su podržani.",
-    "deep_p2": "Ako su vam najvažniji večera i elegantna atmosfera, počnite s tri vodeće adrese. Lokal 55 Milano u ulici Via Piero della Francesca 55 zauzima loft iz 1927. godine površine tisuću kvadratnih metara i pod naslovom La Dolce Vita nudi revival selekciju 80-ih i 90-ih te Vocal House: posluženi Veliki cenone iznosi 160 EUR, odnosno 192 EUR online, Royal Buffet 100 EUR, odnosno 120 EUR online, a privatni stolovi počinju od 350 EUR. Bobino Legends na adresi Piazzale Stazione Genova 4 traži 120 EUR za cenone, odnosno 144 EUR online, a zabava košta 35-50 EUR, odnosno 42-60 EUR online. VIP stolovi u Bobinu stoje između 200 i 250 EUR.",
+    "deep_p2": "Ako su vam najvažniji večera i elegantna atmosfera, počnite s tri vodeće adrese. Lokal 55 Milano u ulici Via Piero della Francesca 55 zauzima loft iz 1927. godine površine tisuću kvadratnih metara i pod naslovom La Dolce Vita nudi revival selekciju 80-ih i 90-ih te Vocal House: posluženi Veliki cenone iznosi 160 EUR, odnosno 192 EUR online, Royal Buffet 100 EUR, odnosno 120 EUR online, a privatni stolovi počinju od 350 EUR. Bobino Legends na adresi Piazzale Stazione Genova 4 traži 120 EUR za cenone, odnosno 144 EUR online, a zabava košta 40-50 EUR, odnosno 48-60 EUR online. VIP stolovi u Bobinu stoje između 200 i 250 EUR.",
     "deep_p3": "Za večer s pogledom i svečanom scenografijom pogled se okreće prema Voya Rooftopu, na 20. katu ostakljenog tornja visokog 85 metara u ulici Viale Achille Papa 30, gdje je privatni stol zajamčen, a vatromet se vidi s tanjura. Just Me Milano kod Torre Branca u parku Parco Sempione traži 300 EUR za Veliku galu, odnosno 360 EUR online, 80 EUR za večer nakon večere, odnosno 96 EUR online, te 600-5.000 EUR za zone Privé VIP. Philipp's u hotelu The Plein u ulici Via Daniele Manin 21 počinje od 350 EUR za galu, odnosno 420 EUR online. Odlučite se već u studenome, jer se najbolji stolovi rasprodaju prvi.",
     "h3_s1_t1": "Provjerena mjesta za privatne stolove s online cijenama",
     "thT1Formula": "Formula večeri",
@@ -382,8 +382,8 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
       {
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
-        "formulaNote": "Bobino Legends sa zrelim cenoneom, zabavom 35-50 i rezerviranim VIP stolovima za društva prijatelja",
-        "priceSummary": "Cenone 144 EUR, zabava 42-60 EUR, VIP 200-250 EUR",
+        "formulaNote": "Bobino Legends sa zrelim cenoneom, zabavom 40-50 i rezerviranim VIP stolovima za društva prijatelja",
+        "priceSummary": "Cenone 144 EUR, zabava 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Pogledaj Bobino Milano"
@@ -477,7 +477,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s2_1": "55 Milano i La Dolce Vita u loftu iz 1927.",
     "s2_p1": "Lokal 55 Milano u ulici Via Piero della Francesca 55, u četvrti Sempione, adresa je za one koji žele veliku večer bez odricanja od udobnosti. Loft iz 1927. godine, površine tisuću kvadratnih metara, ugošćuje La Dolce Vita s revival selekcijom 80-ih i 90-ih te Vocal Houseom, dakle glazbom koju znate riječ po riječ. Posluženi Veliki cenone košta 160 EUR, odnosno 192 EUR online, a Royal Buffet 100 EUR, odnosno 120 EUR online. Privatni VIP stolovi počinju od 350 EUR i zamišljeni su za društvo prijatelja ili obiteljski stol koji želi ostati zajedno do jutra.",
     "h3_s2_2": "Bobino Legends, zrela večer na Navigliju",
-    "s2_p2": "Bobino Milano na adresi Piazzale Stazione Genova 4 nudi format Legends, skrojen za odraslu publiku koja želi dobro napravljenu nostalgiju. Cenone Legends košta 120 EUR, odnosno 144 EUR online, a zabava 35-50 EUR, odnosno 42-60 EUR online. VIP stolovi, između 200 i 250 EUR, najbolji su izbor za društva prijatelja koja žele vlastiti kutak, posluživanje za stolom i dobar pogled na pozornicu. Bobino ovdje spominjemo samo kao mjesto zrelog formata, a ne kao vodič kroz četvrt, pa dođite zbog glazbe, a ne zbog šetnje uz kanale.",
+    "s2_p2": "Bobino Milano na adresi Piazzale Stazione Genova 4 nudi format Legends, skrojen za odraslu publiku koja želi dobro napravljenu nostalgiju. Cenone Legends košta 120 EUR, odnosno 144 EUR online, a zabava 40-50 EUR, odnosno 48-60 EUR online. VIP stolovi, između 200 i 250 EUR, najbolji su izbor za društva prijatelja koja žele vlastiti kutak, posluživanje za stolom i dobar pogled na pozornicu. Bobino ovdje spominjemo samo kao mjesto zrelog formata, a ne kao vodič kroz četvrt, pa dođite zbog glazbe, a ne zbog šetnje uz kanale.",
     "h3_s2_3": "Što zapamtiti o revival večerima",
     "s2_bullets": [
       "Revival večeri 80-ih i 90-ih najbolje funkcioniraju uz privatni stol, jer možete razgovarati, večerati i plesati bez gubitka svojeg mjesta.",
@@ -529,7 +529,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s1_intro": "Vlastní stůl, poctivá kuchyně, dobrá akustika a přísný výběr u vstupu",
     "lead_pre": "Ve věku 30 až 55 let chcete v silvestrovskou noc vlastní stůl, dobré jídlo a hudbu, při které se dá mluvit, a proto",
     "lead_post": "sdružuje večery vhodné pro dospělé páry, skupiny přátel a soukromé stoly. V 55 Milano stojí Velké cenone 160 EUR, tedy 192 EUR online, Royal Buffet 100 EUR, tedy 120 EUR online, a soukromé VIP stoly začínají na 350 EUR. Voya Rooftop nabízí večeři o šesti chodech s rybou za 360 EUR online. Platba probíhá výhradně kartou na nightlifemilan.com, s Konciergerií a poplatky za transakci (20%), a Apple Pay, Google Pay, Klarna i Scalapay jsou podporovány.",
-    "deep_p2": "Pokud je pro vás nejdůležitější večeře a elegantní atmosféra, začněte třemi hlavními adresami. Podnik 55 Milano v ulici Via Piero della Francesca 55 zabírá loft z roku 1927 o ploše tisíc metrů čtverečních a pod názvem La Dolce Vita nabízí revival výběr 80. a 90. let a Vocal House: servírované Velké cenone stojí 160 EUR, tedy 192 EUR online, Royal Buffet 100 EUR, tedy 120 EUR online, a soukromé stoly začínají na 350 EUR. Bobino Legends na adrese Piazzale Stazione Genova 4 chce za cenone 120 EUR, tedy 144 EUR online, a večírek stojí 35-50 EUR, tedy 42-60 EUR online. VIP stoly v Bobinu stojí mezi 200 a 250 EUR.",
+    "deep_p2": "Pokud je pro vás nejdůležitější večeře a elegantní atmosféra, začněte třemi hlavními adresami. Podnik 55 Milano v ulici Via Piero della Francesca 55 zabírá loft z roku 1927 o ploše tisíc metrů čtverečních a pod názvem La Dolce Vita nabízí revival výběr 80. a 90. let a Vocal House: servírované Velké cenone stojí 160 EUR, tedy 192 EUR online, Royal Buffet 100 EUR, tedy 120 EUR online, a soukromé stoly začínají na 350 EUR. Bobino Legends na adrese Piazzale Stazione Genova 4 chce za cenone 120 EUR, tedy 144 EUR online, a večírek stojí 40-50 EUR, tedy 48-60 EUR online. VIP stoly v Bobinu stojí mezi 200 a 250 EUR.",
     "deep_p3": "Pro večer s výhledem a slavnostní scénou se pohled obrací k Voya Rooftop, ve 20. patře prosklené věže vysoké 85 metrů v ulici Viale Achille Papa 30, kde je soukromý stůl zaručen a ohňostroj je vidět přímo z talíře. Just Me Milano u věže Torre Branca v parku Parco Sempione žádá 300 EUR za Velkou galu, tedy 360 EUR online, 80 EUR za večer po večeři, tedy 96 EUR online, a 600-5.000 EUR za zóny Privé VIP. Philipp's v hotelu The Plein v ulici Via Daniele Manin 21 začíná na 350 EUR za galu, tedy 420 EUR online. Rozhodněte se už v listopadu, protože nejlepší stoly mizí jako první.",
     "h3_s1_t1": "Ověřená místa pro soukromé stoly s online cenami",
     "thT1Formula": "Formule večera",
@@ -555,8 +555,8 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
       {
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
-        "formulaNote": "Bobino Legends se zralým cenone, večírkem 35-50 a rezervovanými VIP stoly pro skupiny přátel",
-        "priceSummary": "Cenone 144 EUR, večírek 42-60 EUR, VIP 200-250 EUR",
+        "formulaNote": "Bobino Legends se zralým cenone, večírkem 40-50 a rezervovanými VIP stoly pro skupiny přátel",
+        "priceSummary": "Cenone 144 EUR, večírek 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Zobrazit Bobino Milano"
@@ -650,7 +650,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s2_1": "55 Milano a La Dolce Vita v loftu z roku 1927",
     "s2_p1": "Podnik 55 Milano v ulici Via Piero della Francesca 55, ve čtvrti Sempione, je adresou pro ty, kdo chtějí velký večer bez ztráty pohodlí. Loft z roku 1927 o ploše tisíc metrů čtverečních hostí La Dolce Vita s revival výběrem 80. a 90. let a Vocal House, tedy hudbou, kterou znáte slovo od slova. Servírované Velké cenone stojí 160 EUR, tedy 192 EUR online, a Royal Buffet 100 EUR, tedy 120 EUR online. Soukromé VIP stoly začínají na 350 EUR a jsou určeny pro skupinu přátel nebo rodinný stůl, který chce zůstat pohromadě až do rána.",
     "h3_s2_2": "Bobino Legends, zralý večer na Navigli",
-    "s2_p2": "Bobino Milano na adrese Piazzale Stazione Genova 4 nabízí formát Legends, ušitý pro dospělé publikum, které chce dobře udělanou nostalgii. Cenone Legends stojí 120 EUR, tedy 144 EUR online, a večírek 35-50 EUR, tedy 42-60 EUR online. VIP stoly, mezi 200 a 250 EUR, jsou nejlepší volbou pro skupiny přátel, které chtějí vlastní koutek, obsluhu u stolu a dobrý výhled na pódium. Bobino zde zmiňujeme pouze jako místo se zralým formátem, nikoli jako průvodce čtvrtí, takže přijďte kvůli hudbě, ne kvůli procházce podél kanálů.",
+    "s2_p2": "Bobino Milano na adrese Piazzale Stazione Genova 4 nabízí formát Legends, ušitý pro dospělé publikum, které chce dobře udělanou nostalgii. Cenone Legends stojí 120 EUR, tedy 144 EUR online, a večírek 40-50 EUR, tedy 48-60 EUR online. VIP stoly, mezi 200 a 250 EUR, jsou nejlepší volbou pro skupiny přátel, které chtějí vlastní koutek, obsluhu u stolu a dobrý výhled na pódium. Bobino zde zmiňujeme pouze jako místo se zralým formátem, nikoli jako průvodce čtvrtí, takže přijďte kvůli hudbě, ne kvůli procházce podél kanálů.",
     "h3_s2_3": "Co si zapamatovat o revival večerech",
     "s2_bullets": [
       "Revival večery 80. a 90. let fungují nejlépe se soukromým stolem, protože můžete mluvit, večeřet a tančit, aniž byste ztratili své místo.",
@@ -729,7 +729,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Legends Cenone og voksenparty med musik fra firserne og halvfemserne",
-        "priceSummary": "Cenone 144 EUR, Party 42-60 EUR, VIP 200-250 EUR",
+        "priceSummary": "Cenone 144 EUR, Party 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Se Bobino"
@@ -828,7 +828,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "s2_bullets": [
       "Vælg et loft eller en klub med Revival fra firserne og halvfemserne, hvis hele selskabet skal kunne synge med fra første nummer.",
       "Et privat VIP-bord fra 350 EUR på 55 Milano giver dig fast plads, service og ro til samtalen hele natten igennem.",
-      "Bobino Legends Party til 42-60 EUR passer til dem, der spiser andetsteds og kun vil have musikken efter midnat.",
+      "Bobino Legends Party til 48-60 EUR passer til dem, der spiser andetsteds og kun vil have musikken efter midnat.",
       "Book i god tid, fordi de private borde med bedst udsyn er de første, der bliver reserveret af større selskaber."
     ],
     "h2_s3": "Elegant gala og udsigt over Milanos skyline",
@@ -902,7 +902,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Legends Cenone ja täiskasvanute pidu 80ndate ning 90ndate muusikaga",
-        "priceSummary": "Cenone 144 EUR, Party 42-60 EUR, VIP 200-250 EUR",
+        "priceSummary": "Cenone 144 EUR, Party 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Vaata Bobinot"
@@ -1001,7 +1001,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "s2_bullets": [
       "Vali loft või klubi, kus mängitakse 80ndate ja 90ndate Revivali, kui kogu seltskond peab esimesest lauluni kaasa laulma.",
       "Privaatne VIP-laud 55 Milanos alates 350 eurost annab kindla koha, teeninduse ja rahu vestluseks terve öö vältel.",
-      "Bobino Legends Party hinnaga 42-60 eurot sobib neile, kes söövad mujal ja soovivad muusikat alles pärast südaööd.",
+      "Bobino Legends Party hinnaga 48-60 eurot sobib neile, kes söövad mujal ja soovivad muusikat alles pärast südaööd.",
       "Broneeri varakult, sest parima vaatega privaatsed lauad võtavad esimesena suuremad seltskonnad, ja hilinejatele jäävad vaid ääred."
     ],
     "h2_s3": "Elegantne gala ja Milano silueti vaade",
@@ -1049,7 +1049,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "lead_pre": "Kun olet yli kolmekymppinen ja haluat viettää uudenvuodenyön ilman sekasortoa ja jonotusta, paras lähtökohta on kokonaisesitys sivulla",
     "lead_post": ". Täältä löydät tarkistetut paikat todellisine hintoineen: 55 Milanon Gran Cenone hintaan 160 euroa (verkossa 192 euroa), Bobino Legends Cenone 120 - 144 euroa, Voya Rooftopin kuusiruokaisen kalamenun hintaan 360 euroa sekä Just Me Milanon Gran Galan hintaan 360 euroa. Kaikki varaukset tehdään vain kortilla osoitteessa nightlifemilan.com, ja hintaan sisältyy Servizio di Conciergerie e Transaction Fees (20%). Apple Pay, Google Pay, Klarna ja Scalapay ovat tuettuja, joten ystävät voivat jakaa laskun rauhassa keskenään.",
     "deep_p2": "Parille tai ystäväporukalle, joka haluaa oman varatun pöydän, kolme vahvinta vaihtoehtoa ovat 55 Milano, Voya Rooftop ja Just Me Milano. 55 Milanossa, vuodelta 1927 olevassa loft-tilassa osoitteessa Via Piero della Francesca 55, tarjoiltu Gran Cenone maksaa verkossa 192 euroa listahinnan ollessa 160 euroa, Royal Buffet maksaa verkossa 120 euroa ja yksityiset VIP-pöydät alkavat 350 eurosta. Voya Rooftop osoitteessa Viale Achille Papa 30 tarjoaa kuusi kalaruokaa ja ilotulitusnäkymän 20. kerroksesta hintaan 360 euroa, ja yksityinen pöytä on taattu. Just Me Milano Torre Brancan juurella tarjoaa Gran Galan hintaan 360 euroa.",
-    "deep_p3": "Lisäksi kannattaa tutustua Philipp's Milanoon The Plein Hotelissa osoitteessa Via Daniele Manin 21, jossa gaala maksaa verkossa 420 euroa, klubi 84 tai 120 euroa ja VIP-paikat 1.000 - 2.500 euroa. Bobino Milano osoitteessa Piazzale Stazione Genova 4 on aikuisille edullisin vaihtoehto: Legends Cenone maksaa verkossa 144 euroa ja Party 42 - 60 euroa. Nepentha osoitteessa Piazza Diaz 1, sadan metrin päässä Duomosta, on historiallinen salonki, jossa soi pianobaari illallisen aikana. Varaa ajoissa, sillä parhaat pöydät menevät ensimmäisinä, ja maksa aina kortilla osoitteessa nightlifemilan.com.",
+    "deep_p3": "Lisäksi kannattaa tutustua Philipp's Milanoon The Plein Hotelissa osoitteessa Via Daniele Manin 21, jossa gaala maksaa verkossa 420 euroa, klubi 84 tai 120 euroa ja VIP-paikat 1.000 - 2.500 euroa. Bobino Milano osoitteessa Piazzale Stazione Genova 4 on aikuisille edullisin vaihtoehto: Legends Cenone maksaa verkossa 144 euroa ja Party 48 - 60 euroa. Nepentha osoitteessa Piazza Diaz 1, sadan metrin päässä Duomosta, on historiallinen salonki, jossa soi pianobaari illallisen aikana. Varaa ajoissa, sillä parhaat pöydät menevät ensimmäisinä, ja maksa aina kortilla osoitteessa nightlifemilan.com.",
     "h3_s1_t1": "Paikkojen vertailu aikuisille ryhmille ja pareille",
     "thT1Formula": "Muoto ja tunnelma",
     "t1Rows": [
@@ -1075,7 +1075,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Legends Cenone ja aikuisten juhla 80- ja 90-luvun musiikilla",
-        "priceSummary": "Cenone 144 EUR, Party 42-60 EUR, VIP 200-250 EUR",
+        "priceSummary": "Cenone 144 EUR, Party 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Katso Bobino"
@@ -1169,12 +1169,12 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
     "h3_s2_1": "55 Milano ja La Dolce Vita",
     "s2_p1": "Jos seurueesi kasvoi kahdeksankymmentäluvun ja seitsemänkymmentäluvun äänimaailmassa, 55 Milano on luontevin valinta. Paikka sijaitsee vuonna 1927 rakennetussa loftissa tuhannen neliömetrin tilassa Sempionen kaupunginosassa, ja La Dolce Vita -teema antaa illalle tyylikkäät puitteet. Musiikissa yhdistyvät kahdeksankymmentä- ja yhdeksänkymmentäluvun Revival sekä Vocal House, joten sekä tanssijat että keskustelijat löytävät paikkansa. Tarjoiltu Gran Cenone maksaa verkossa 192 euroa, Royal Buffet 120 euroa ja seurueen yksityiset VIP-pöydät alkavat 350 eurosta. Pöytä on teidän koko yön, ja se tekee kaiken eron, koska kenenkään ei tarvitse seisoa.",
     "h3_s2_2": "Bobino Legends kypsälle yleisölle",
-    "s2_p2": "Bobino Milano osoitteessa Piazzale Stazione Genova 4 on luonut Legends-konseptin, joka on suunnattu aikuisille vieraille, jotka kaipaavat nuoruutensa musiikkia. Cenone maksaa verkossa 144 euroa listahinnan ollessa 120 euroa, ja itse Party maksaa verkossa 42 - 60 euroa, joten voi tulla vasta illallisen jälkeen. Yksityiset VIP-pöydät maksavat 200 - 250 euroa ja sopivat pareille ja seurueille, jotka eivät halua seistä koko yötä. Paikka mainitaan tässä vain aikuisille suunnattuna formaattina, ja maksu tapahtuu aina kortilla osoitteessa nightlifemilan.com palvelumaksulla (20%).",
+    "s2_p2": "Bobino Milano osoitteessa Piazzale Stazione Genova 4 on luonut Legends-konseptin, joka on suunnattu aikuisille vieraille, jotka kaipaavat nuoruutensa musiikkia. Cenone maksaa verkossa 144 euroa listahinnan ollessa 120 euroa, ja itse Party maksaa verkossa 48 - 60 euroa, joten voi tulla vasta illallisen jälkeen. Yksityiset VIP-pöydät maksavat 200 - 250 euroa ja sopivat pareille ja seurueille, jotka eivät halua seistä koko yötä. Paikka mainitaan tässä vain aikuisille suunnattuna formaattina, ja maksu tapahtuu aina kortilla osoitteessa nightlifemilan.com palvelumaksulla (20%).",
     "h3_s2_3": "Mitä musiikista ja pöydistä kannattaa muistaa",
     "s2_bullets": [
       "Valitse loft tai klubi, jossa soi 80- ja 90-luvun Revival, jos koko seurueen täytyy laulaa mukana ensimmäisestä kappaleesta lähtien.",
       "Yksityinen VIP-pöytä 55 Milanossa alkaen 350 euroa takaa varman paikan, palvelun ja rauhan keskustelulle koko yön ajan.",
-      "Bobino Legends Party hintaan 42-60 euroa sopii niille, jotka syövät muualla ja haluavat musiikkia vasta keskiyön jälkeen.",
+      "Bobino Legends Party hintaan 48-60 euroa sopii niille, jotka syövät muualla ja haluavat musiikkia vasta keskiyön jälkeen.",
       "Varaa ajoissa, koska parhaalla näkymällä varustetut yksityiset pöydät varataan ensimmäisinä suurille seurueille, ja myöhästyneille jää vain reunat."
     ],
     "h2_s3": "Tyylikäs gaala ja Milanon siluetin näkymät",
@@ -1248,7 +1248,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Legends Cenone και πάρτι για ενήλικες με μουσική των δεκαετιών του 80 και του 90",
-        "priceSummary": "Cenone 144 EUR, Party 42-60 EUR, VIP 200-250 EUR",
+        "priceSummary": "Cenone 144 EUR, Party 48-60 EUR, VIP 200-250 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Δείτε το Bobino"
@@ -1594,7 +1594,7 @@ export const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Bobino Milano",
         "district": "Navigli",
         "formulaNote": "Dinnéar Bobino Legends agus páirtí do dhaoine fásta, ar luas níos suaimhní agus le boird VIP phríobháideacha",
-        "priceSummary": "Dinnéar 144 euro, páirtí 42-60 euro, VIP 200-250 euro",
+        "priceSummary": "Dinnéar 144 euro, páirtí 48-60 euro, VIP 200-250 euro",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bobino Oíche Chinn Bliana"

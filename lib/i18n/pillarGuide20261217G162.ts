@@ -138,7 +138,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "5-course seated gala dinner & live show · Late-night club entry from 23:30 with drink",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Book Online · Bobino"
@@ -323,7 +323,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Gran cenone servito 5 portate con spettacolo dal vivo · Ingresso serata dalle 23:30 con consumazione",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Prenota Online · Bobino"
@@ -508,7 +508,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Cena de gala servida de 5 platos con espectáculo en vivo · Entrada de fiesta desde las 23:30 con consumición",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Reservar en Línea · Bobino"
@@ -693,7 +693,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Dîner de gala servi en 5 services avec spectacle vivant · Entrée soirée dès 23h30 avec consommation",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Réserver en Ligne · Bobino"
@@ -878,7 +878,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Serviertes 5-Gänge-Galadinner mit Live-Bühnenshow · Partyeintritt ab 23:30 Uhr inklusive Getränk",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Direkt Buchen · Bobino"
@@ -1063,7 +1063,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Ceia de gala servida em 5 pratos com espetáculo ao vivo · Entrada para a festa a partir das 23:30 com bebida",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Reservar Agora · Bobino"
@@ -1248,7 +1248,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Uitgeserveerd 5-gangengaladiner met liveoptreden · Clubtoegang vanaf 23:30 uur inclusief drankje",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Direct Boeken · Bobino"
@@ -1433,7 +1433,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Гала-ужин из 5 блюд с подачей за стол и живым шоу · Вход на вечеринку с 23:30 с напитком",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Забронировать · Bobino"
@@ -1618,7 +1618,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Canlı sahne şovlu 5 servisli oturmalı gala yemeği · 23:30 sonrası içecek dahil kulüp girişi",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Hemen Ayırt · Bobino"
@@ -1803,7 +1803,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "五道式入座跨年晚宴与现场演艺秀 · 23:30 后跨年派对入场（含饮品）",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "在线预订 · Bobino"
@@ -1988,7 +1988,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "عشاء غالا فاخر من 5 أطباق على الطاولة مع عرض حي · دخول السهرة بعد 23:30 مع مشروب",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "احجز الآن · Bobino"
@@ -2173,7 +2173,7 @@ const GSC_GUIDE_G162_UNIVERSITY_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Serwowana 5-daniowa kolacja galowa z programem na żywo · Wejście klubowe od 23:30 z drinkiem",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezerwuj online · Bobino"

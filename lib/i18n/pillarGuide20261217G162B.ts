@@ -136,7 +136,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Cină festivă servită cu 5 feluri și spectacol live · Acces petrecere de la 23:30 cu băutură",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervă acum · Bobino"
@@ -321,7 +321,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Сервирана гала вечеря с 5 степени и програма на живо · Клубен вход след 23:30 с напитка",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Резервирай · Bobino"
@@ -506,7 +506,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo · Klubski ulaz od 23:30 uz piće",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezerviraj · Bobino"
@@ -691,7 +691,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Servírovaná 5chodová galavečeře s živým vystoupením · Klubový vstup od 23:30 s nápojem",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervovat · Bobino"
@@ -876,7 +876,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Serveret 5-retters gallamiddag med liveoptræden · Klubadgang fra kl. 23:30 inkl. drink",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Book direkte · Bobino"
@@ -1061,7 +1061,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Lauateenindusega 5-käiguline pidulik õhtusöök koos lavashow’ga · Klubipääse alates 23:30 koos joogiga",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Broneeri kohe · Bobino"
@@ -1246,7 +1246,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Pöytiin tarjoiltu 5 ruokalajin juhlaillallinen ja live-esitys · Klubisisäänpääsy klo 23:30 alkaen juomalla",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Varaa verkossa · Bobino"
@@ -1431,7 +1431,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Σερβιριστό δείπνο γκαλά 5 πιάτων με ζωντανό θέαμα · Είσοδος κλαμπ από 23:30 με ποτό",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Κράτηση online · Bobino"
@@ -1616,7 +1616,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Felszolgált 5 fogásos gálavacsora élő színpadi műsorral · Klubbelépő 23:30-tól itallal",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Foglalás · Bobino"
@@ -1801,7 +1801,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Dinnéar mór 5 chúrsa ag an mbord le seó beo · Cead isteach club ó 23:30 le deoch",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Áirithint Ar Líne · Bobino"
@@ -1986,7 +1986,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Pie galda pasniegtas 5 kārtu svinīgas vakariņas ar dzīvo šovu · Kluba ieeja no 23:30 ar dzērienu",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervēt · Bobino"
@@ -2171,7 +2171,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_B: Record<OpusLocaleB, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Patiekiama 5 patiekalų šventinė vakarienė su gyva programa · Įėjimas į klubą nuo 23:30 su gėrimu",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervuoti · Bobino"

@@ -136,7 +136,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Ikla gala servuta ta’ 5 platti bi spettaklu dirett · Dħul fil-klabb mill-23:30 b’xarba",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Ibbukkja Issa · Bobino"
@@ -321,7 +321,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Servírovaná 5-chodová galavečera so živým vystúpením · Klubový vstup od 23:30 s nápojom",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervovať · Bobino"
@@ -506,7 +506,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Postrežena 5-hodna slavnostna večerja z nastopom v živo · Klubski vstop od 23:30 s pijačo",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezerviraj · Bobino"
@@ -691,7 +691,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Serverad 5-rätters galamiddag med liveframträdande · Klubbinträde från 23:30 inkl. drink",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Boka direkt · Bobino"
@@ -876,7 +876,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Servert 5-retters gallamiddag med liveopptreden · Klubbinngang fra kl. 23:30 inkl. drink",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bestill nå · Bobino"
@@ -1061,7 +1061,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Borðþjónaður 5 rétta hátíðarkvöldverður með lifandi sýningu · Klúbbaaðgangur frá 23:30 með drykk",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Bóka á netinu · Bobino"
@@ -1246,7 +1246,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Сервірована гала-вечеря з 5 страв із живим шоу · Клубний вхід з 23:30 із напоєм",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Забронювати · Bobino"
@@ -1431,7 +1431,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Darkë gala e shërbyer me 5 pjata dhe spektakël live · Hyrje klubi nga ora 23:30 me pije",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezervo Tani · Bobino"
@@ -1616,7 +1616,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Poslužena svečana večera od 5 sledova uz nastup uživo · Klubski ulaz od 23:30 uz piće",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezerviši · Bobino"
@@ -1801,7 +1801,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Poslužena svečana večera u 5 sljedova uz program uživo · Klubski ulaz od 23:30 uz piće",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Rezerviši · Bobino"
@@ -1986,7 +1986,7 @@ export const GSC_GUIDE_G162_UNIVERSITY_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
         "venueLabel": "Bobino Milano · Navigli",
         "district": "Porta Genova M2 · Piazzale Stazione Genova 4",
         "formulaNote": "Послужена свечена вечера од 5 следа со програма во живо · Клубски влез од 23:30 со пијалак",
-        "priceSummary": "120 -> 144 EUR · 35-50 -> 42-60 EUR",
+        "priceSummary": "120 -> 144 EUR · 40-50 -> 48-60 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-bobino-milano",
         "anchorLabel": "Резервирај · Bobino"

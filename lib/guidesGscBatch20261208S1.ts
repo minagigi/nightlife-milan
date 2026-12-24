@@ -796,7 +796,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
         'Bobino Milano & The Club Brera',
         'Porta Genova (Navigli) & Corso Garibaldi 97',
         lx.rowBalBobClub,
-        `Bobino 30-50 EUR · The Club 50-70 EUR`,
+        `Bobino 40-50 EUR · The Club 50-70 EUR`,
         linkTag(clubUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -842,7 +842,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
       [
         '01:30 - 05:00',
         lx.rowWaveLate,
-        `Gate 20-50 · Magazzini 30 · Bobino 30-50 EUR`,
+        `Gate 20-50 · Magazzini 30 · Bobino 40-50 EUR`,
         linkTag(bobUrl, tl.statusConfirmed, locale),
       ],
     ],
