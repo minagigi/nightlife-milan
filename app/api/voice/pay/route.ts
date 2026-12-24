@@ -127,8 +127,9 @@ export async function POST(request: Request) {
 
   // Stessa richiesta nella stessa chiamata (linea ripresa, Luis che richiama lo strumento): il link è uno solo.
   const payKey = `${slug}|${lines.map((l) => `${l.sku.id}*${l.qty}`).sort().join(',')}`;
+  const email = clip(body.email, 200);
   const before = await readVoiceCall(caller.call).catch(() => null);
-  if (before?.paySessionId && before.payKey === payKey) {
+  if (before?.paySessionId && before.payKey === payKey && (!email || email === (before.payEmail || ''))) {
     return reply({
       ok: true,
       whatsapp: true,
@@ -139,7 +140,6 @@ export async function POST(request: Request) {
 
   const creds = await resolveStripeCredentials();
   if (!creds) return reply({ code: 'PAY_OFF', message: 'Pagamenti non disponibili ora: usa avvisa_team.' }, 503);
-  const email = clip(body.email, 200);
   const metadata: Record<string, string> = Object.fromEntries(
     Object.entries({
       source: 'whatsapp_concierge',
@@ -209,7 +209,7 @@ export async function POST(request: Request) {
   const sent = await enqueueWhatsappOutboxItem({ kind: 'customer_message', toDigits: caller.digits, device: 'secondo', text }).catch(
     () => ({ ok: false as const }),
   );
-  if (sent.ok) await patchVoiceCall(caller.call, { payKey }).catch(() => {});
+  if (sent.ok) await patchVoiceCall(caller.call, { payKey, payEmail: email }).catch(() => {});
   return reply({
     ok: true,
     whatsapp: sent.ok,

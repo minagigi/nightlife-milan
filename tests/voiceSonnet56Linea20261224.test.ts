@@ -135,11 +135,11 @@ test('la stessa richiesta di pagamento nella stessa chiamata crea un solo link',
   const quota = await reserveVoiceMinutes(['prova-pagamento']);
   assert.ok(quota.ok);
   const token = makeVoiceWaToken('393330000001', 'it', 'Prova Rossi', quota.ok ? quota.call : '');
-  const pay = async (formule: string) => {
+  const pay = async (formule: string, email = '') => {
     const res = await POST(new Request('https://nightlifemilan.com/api/voice/pay', {
       method: 'POST',
       headers: { origin: 'https://nightlifemilan.com', host: 'nightlifemilan.com', 'content-type': 'application/json' },
-      body: JSON.stringify({ token, slug: options[0].slug, formule }),
+      body: JSON.stringify({ token, slug: options[0].slug, formule, email }),
     }));
     return (await res.json()) as { message?: string };
   };
@@ -154,6 +154,10 @@ test('la stessa richiesta di pagamento nella stessa chiamata crea un solo link',
     assert.match(String((await pay(`${options[0].id}*2`)).message), /^Link inviato/);
     assert.match(String((await pay(`${options[0].id}*2`)).message), /già stato inviato/);
     assert.equal(keys.length, 1);
+    // Email corretta dal cliente: link nuovo, poi di nuovo uno solo.
+    assert.match(String((await pay(`${options[0].id}*2`, 'prova@example.com')).message), /^Link inviato/);
+    assert.match(String((await pay(`${options[0].id}*2`, 'prova@example.com')).message), /già stato inviato/);
+    assert.equal(keys.length, 2);
     assert.match(keys[0], /^luis-[0-9a-f]{64}$/);
   } finally {
     globalThis.fetch = real;

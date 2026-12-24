@@ -29,6 +29,7 @@ export type VoiceCallRecord = {
   paySessionId?: string;
   /** Serata, formule e quantità dell'ultimo link arrivato su WhatsApp: la stessa richiesta non ne crea un altro. */
   payKey?: string;
+  payEmail?: string;
 };
 
 const hash = (s: string) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 40);
