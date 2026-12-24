@@ -26,14 +26,14 @@
     "people_one": "1 persona",
     "people_n": "{n} persone",
     "free": "Gratis",
-    "prices_note": "Sono i prezzi del listino della serata. Prenotando con il nostro concierge su WhatsApp si aggiunge il Servizio di Conciergerie & Transaction Fees (20%). Un tavolo vale per tutte le persone indicate, e le bottiglie si scelgono dal listino del locale.",
+    "prices_note": "Si paga al Madison la sera stessa, a questi prezzi e senza aggiunte. Donne gratis con un drink fino all'1:00, dopo 10 € con un drink. Un tavolo vale per tutte le persone indicate, e le bottiglie si scelgono dal listino del locale.",
     "h2_whatsapp": "Come prenotare: la conferma arriva solo su WhatsApp",
-    "wa_p": "Per questa serata non c'è acquisto automatico sul sito: ogni ingresso e ogni tavolo diventa valido solo quando lo conferma il nostro concierge su WhatsApp. Così sappiamo quanti siete, a che nome mettere la lista e dove farvi sedere.",
+    "wa_p": "Online non si compra niente: prenoti su WhatsApp e paghi al Madison la sera del 26. Ci mandi i nomi, vi mettiamo in lista e vi arriva un QR a testa.",
     "wa_steps": [
       "Scrivi su WhatsApp al +39 351 912 7047: «Aston × Circle al Madison, 26 dicembre».",
       "Indica il nome, quante ragazze e quanti ragazzi siete, e se volete un tavolo quale.",
-      "Ricevi la conferma con il riepilogo e il link per pagare in sicurezza.",
-      "La sera mostri la conferma alla porta del Madison con un documento valido."
+      "Ricevi in chat un QR per ogni persona.",
+      "La sera mostri il QR alla porta del Madison con un documento valido, e paghi lì."
     ],
     "wa_cta": "Conferma su WhatsApp",
     "wa_warning": "Senza la conferma su WhatsApp la prenotazione non è valida.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, look curato e alla moda.",
       "Non si entra con cappellini e borselli.",
       "Indirizzo: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, zona viale Certosa).",
-      "Dopo l'acquisto non sono previsti rimborsi. Se la serata viene annullata, il rimborso è garantito."
+      "Si paga direttamente al locale, la sera dell'evento."
     ],
     "h2_gallery": "Come sarà il Madison la notte del 26",
     "gallery_note": "Le immagini mostrano l'allestimento della serata.",
@@ -83,15 +83,15 @@
       ],
       [
         "Quanto costa entrare?",
-        "Per le donne l'ingresso è gratis con un drink, per gli uomini costa 15 € con un drink. Va comunque confermato su WhatsApp al +39 351 912 7047."
+        "Per le donne l'ingresso è gratis con un drink fino all'1:00, dopo costa 10 € con un drink. Per gli uomini costa 15 € con un drink. Si paga all'ingresso."
       ],
       [
         "Quanto costano i tavoli e quante persone entrano?",
-        "Pista 250 € per 5 persone, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tavolo Tonino 10.000 € per 15. Al prezzo si aggiunge il Servizio di Conciergerie & Transaction Fees (20%)."
+        "Pista 250 € per 5 persone, Privé 600 € per 6, Super Privé 900 € per 6, Elite 3.000 € per 10, Tavolo Tonino 10.000 € per 15. Si paga al Madison, la sera stessa."
       ],
       [
         "Posso prenotare direttamente sul sito?",
-        "No. Per questa serata la prenotazione è valida solo dopo la conferma del nostro concierge su WhatsApp al +39 351 912 7047."
+        "No, si prenota su WhatsApp al +39 351 912 7047: vi mettiamo in lista e vi mandiamo i QR. Si paga la sera al Madison."
       ],
       [
         "Chi suona?",

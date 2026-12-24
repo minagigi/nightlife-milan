@@ -50,7 +50,7 @@ export default function CustomerGuestList({ lists, phones, holder, crmPath }: { 
         </table>
         {booking.missing > 0 && <p style={{ margin: '12px 0 0' }}>Manca ancora il nome di {count(booking.missing)}.</p>}
         <p style={{ margin: '12px 0 0' }}>
-          <a href={`${crmPath}/ingressi?${new URLSearchParams({ e: event.id, q: `+${phones[0] || ''}` }).toString()}`}>Apri in Ingressi QR</a>
+          <a href={`${crmPath}/ingressi?${new URLSearchParams({ v: 'lista', e: event.id, q: `+${phones[0] || ''}` }).toString()}`}>Apri in Ingressi QR</a>
         </p>
       </section>
     );

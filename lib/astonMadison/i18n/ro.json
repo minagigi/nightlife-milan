@@ -26,14 +26,14 @@
     "people_one": "1 persoană",
     "people_n": "{n} persoane",
     "free": "Gratis",
-    "prices_note": "Acestea sunt prețurile din lista serii. Dacă rezervi prin concierge-ul nostru pe WhatsApp, se adaugă Serviciu de Concierge și Taxe de Tranzacție (20%). O masă e valabilă pentru toate persoanele indicate, iar sticlele se aleg din meniul localului.",
+    "prices_note": "Se plătește la Madison, chiar în seara respectivă, la aceste prețuri și fără costuri în plus. Femeile intră gratuit cu o băutură până la 1:00, apoi 10 € cu o băutură. O masă e valabilă pentru toate persoanele indicate, iar sticlele se aleg din meniul localului.",
     "h2_whatsapp": "Cum rezervi: confirmarea vine doar pe WhatsApp",
-    "wa_p": "Pentru seara asta nu există cumpărare automată pe site: fiecare intrare și fiecare masă devin valabile doar când le confirmă concierge-ul nostru pe WhatsApp. Așa știm câți sunteți, pe ce nume vă trecem pe listă și unde vă așezăm.",
+    "wa_p": "Nu se cumpără nimic online: rezervi pe WhatsApp și plătești la Madison în noaptea de 26. Ne trimiți numele, vă trecem pe listă și fiecare primește un cod QR.",
     "wa_steps": [
       "Scrie pe WhatsApp la +39 351 912 7047: «Aston × Circle la Madison, 26 decembrie».",
       "Spune numele, câte fete și câți băieți sunteți și, dacă vreți masă, care anume.",
-      "Primești confirmarea cu rezumatul și linkul de plată sigură.",
-      "Seara arăți confirmarea la intrarea în Madison, cu un act de identitate valabil."
+      "Primești în chat un cod QR pentru fiecare persoană.",
+      "În seara evenimentului arăți la intrarea în Madison codul QR și un act de identitate valabil și plătești acolo."
     ],
     "wa_cta": "Confirmă pe WhatsApp",
     "wa_warning": "Fără confirmarea pe WhatsApp, rezervarea nu e valabilă.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, ținută îngrijită și la modă.",
       "Nu se intră cu șepci și borsete.",
       "Adresă: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, zona viale Certosa).",
-      "După cumpărare nu se fac rambursări. Dacă seara se anulează, rambursarea e garantată."
+      "Se plătește direct la local, în seara evenimentului."
     ],
     "h2_gallery": "Cum va arăta Madison în noaptea de 26",
     "gallery_note": "Imaginile arată amenajarea serii.",
@@ -83,15 +83,15 @@
       ],
       [
         "Cât costă intrarea?",
-        "Pentru femei intrarea e gratis cu o băutură, pentru bărbați costă 15 € cu o băutură. Oricum trebuie confirmată pe WhatsApp la +39 351 912 7047."
+        "Femeile intră gratuit cu o băutură până la 1:00, apoi costă 10 € cu o băutură. Bărbații plătesc 15 € cu o băutură. Se plătește la intrare."
       ],
       [
         "Cât costă mesele și câte persoane intră?",
-        "Pista 250 € pentru 5 persoane, Privé 600 € pentru 6, Super Privé 900 € pentru 6, Elite 3.000 € pentru 10, Tonino 10.000 € pentru 15. La preț se adaugă Serviciu de Concierge și Taxe de Tranzacție (20%)."
+        "Pista 250 € pentru 5 persoane, Privé 600 € pentru 6, Super Privé 900 € pentru 6, Elite 3.000 € pentru 10, Tonino 10.000 € pentru 15. Se plătește la Madison, în aceeași seară."
       ],
       [
         "Pot rezerva direct pe site?",
-        "Nu. Pentru seara asta rezervarea e valabilă doar după confirmarea concierge-ului nostru pe WhatsApp la +39 351 912 7047."
+        "Nu, se rezervă pe WhatsApp la +39 351 912 7047: vă trecem pe listă și vă trimitem codurile QR. Se plătește în seara evenimentului, la Madison."
       ],
       [
         "Cine mixează?",

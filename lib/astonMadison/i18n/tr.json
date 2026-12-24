@@ -26,14 +26,14 @@
     "people_one": "1 kişi",
     "people_n": "{n} kişi",
     "free": "Ücretsiz",
-    "prices_note": "Bunlar gecenin fiyat listesi. WhatsApp'taki konsiyerjimiz üzerinden rezervasyon yaptığınızda Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir. Masa, belirtilen kişi sayısının tamamı için geçerlidir; şişeler mekânın menüsünden seçilir.",
+    "prices_note": "Ödeme o gece Madison'da, bu fiyatlarla ve ek ücret olmadan yapılır. Kadınlar 01:00'e kadar bir içkiyle ücretsiz girer, sonrası bir içkiyle 10 €. Masa, belirtilen kişi sayısının tamamı için geçerlidir; şişeler mekânın menüsünden seçilir.",
     "h2_whatsapp": "Nasıl rezervasyon yapılır: onay yalnızca WhatsApp'tan gelir",
-    "wa_p": "Bu gece için sitede otomatik satın alma yok: her giriş ve her masa, ancak konsiyerjimiz WhatsApp'tan onayladığında geçerli olur. Böylece kaç kişi olduğunuzu, listeye kimin adını yazacağımızı ve sizi nereye oturtacağımızı biliriz.",
+    "wa_p": "Online satın alınacak bir şey yok: WhatsApp'tan rezervasyon yapıyor, 26'sı gecesi Madison'da ödüyorsun. İsimleri gönder, sizi listeye yazalım, herkese kendi QR kodu gelsin.",
     "wa_steps": [
       "WhatsApp'tan +39 351 912 7047'ye yaz: «Aston × Circle, Madison, 26 Aralık».",
       "Adını, kaç kız ve kaç erkek olduğunuzu, masa istiyorsanız hangisini yaz.",
-      "Özetle birlikte onayı ve güvenli ödeme linkini al.",
-      "Gece Madison'ın kapısında onayı geçerli bir kimlikle birlikte göster."
+      "Sohbette kişi başı bir QR kod al.",
+      "O gece Madison'ın kapısında QR kodunu ve geçerli bir kimliği göster, ödemeyi orada yap."
     ],
     "wa_cta": "WhatsApp'tan onayla",
     "wa_warning": "WhatsApp onayı olmadan rezervasyon geçerli değildir.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, bakımlı ve şık bir görünüm.",
       "Şapka ve bel çantasıyla girilmiyor.",
       "Adres: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosa civarı).",
-      "Satın alma sonrası iade yok. Gece iptal edilirse iade garanti."
+      "Ödeme etkinlik gecesi doğrudan mekânda yapılır."
     ],
     "h2_gallery": "26'sı gecesi Madison nasıl olacak",
     "gallery_note": "Görseller gecenin dekorunu gösteriyor.",
@@ -83,15 +83,15 @@
       ],
       [
         "Giriş ne kadar?",
-        "Kadınlar için giriş bir içkiyle ücretsiz, erkekler için bir içkiyle 15 €. Her durumda WhatsApp'tan +39 351 912 7047 üzerinden onay gerekiyor."
+        "Kadınlar 01:00'e kadar bir içkiyle ücretsiz girer, sonrası bir içkiyle 10 €. Erkekler bir içkiyle 15 € öder. Ödeme kapıda yapılır."
       ],
       [
         "Masalar ne kadar ve kaç kişi alıyor?",
-        "Pista 5 kişi için 250 €, Privé 6 kişi için 600 €, Super Privé 6 kişi için 900 €, Elite 10 kişi için 3.000 €, Tonino 15 kişi için 10.000 €. Fiyata Konsiyerj Hizmeti ve İşlem Ücretleri (20%) eklenir."
+        "Pista 5 kişi için 250 €, Privé 6 kişi için 600 €, Super Privé 6 kişi için 900 €, Elite 10 kişi için 3.000 €, Tonino 15 kişi için 10.000 €. Ödeme o gece Madison'da yapılır."
       ],
       [
         "Doğrudan siteden rezervasyon yapabilir miyim?",
-        "Hayır. Bu gece için rezervasyon ancak konsiyerjimiz WhatsApp'tan +39 351 912 7047 üzerinden onayladıktan sonra geçerli."
+        "Hayır, rezervasyon WhatsApp'tan yapılır: +39 351 912 7047. Sizi listeye yazar, QR kodlarını göndeririz. Ödeme o gece Madison'da."
       ],
       [
         "Kim çalıyor?",

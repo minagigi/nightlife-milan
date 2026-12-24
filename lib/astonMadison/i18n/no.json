@@ -26,14 +26,14 @@
     "people_one": "1 person",
     "people_n": "{n} personer",
     "free": "Gratis",
-    "prices_note": "Dette er kveldens listepriser. Booker du via vår concierge på WhatsApp, kommer Concierge-tjeneste og transaksjonsgebyrer (20%) i tillegg. Et bord gjelder for alle personene som er oppgitt, og flaskene velger dere fra stedets prisliste.",
+    "prices_note": "Du betaler på Madison samme kveld, til disse prisene og uten tillegg. Kvinner kommer gratis inn med en drink fram til kl. 01.00, deretter koster det 10 € med en drink. Et bord gjelder for alle personene som er oppgitt, og flaskene velger dere fra stedets prisliste.",
     "h2_whatsapp": "Slik booker du: bekreftelsen kommer kun på WhatsApp",
-    "wa_p": "Denne kvelden kan du ikke kjøpe direkte på nettsiden: hver inngang og hvert bord gjelder først når vår concierge har bekreftet det på WhatsApp. Da vet vi hvor mange dere er, hvilket navn som skal stå på listen og hvor dere skal sitte.",
+    "wa_p": "Det er ingenting å kjøpe på nett: Du booker på WhatsApp og betaler på Madison natten den 26. Send oss navnene, så setter vi dere på listen, og alle får sin egen QR-kode.",
     "wa_steps": [
       "Skriv på WhatsApp til +39 351 912 7047: «Aston × Circle på Madison, 26. desember».",
       "Oppgi navn, hvor mange jenter og gutter dere er, og hvilket bord dere vil ha hvis dere vil ha ett.",
-      "Du får bekreftelsen med et sammendrag og en lenke for sikker betaling.",
-      "På kvelden viser du bekreftelsen i døra på Madison sammen med gyldig legitimasjon."
+      "Du får en QR-kode til hver person rett i chatten.",
+      "På kvelden viser du QR-koden og gyldig legitimasjon i døra til Madison og betaler der."
     ],
     "wa_cta": "Bekreft på WhatsApp",
     "wa_warning": "Uten bekreftelse på WhatsApp er bookingen ikke gyldig.",
@@ -60,7 +60,7 @@
       "Antrekk: dress to impress, pent og moteriktig.",
       "Caps og skuldervesker er ikke tillatt.",
       "Adresse: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, ved viale Certosa).",
-      "Kjøp refunderes ikke. Hvis kvelden blir avlyst, får du garantert pengene tilbake."
+      "Du betaler direkte på stedet, samme kveld som festen."
     ],
     "h2_gallery": "Slik ser Madison ut natten 26. desember",
     "gallery_note": "Bildene viser kveldens dekor.",
@@ -83,15 +83,15 @@
       ],
       [
         "Hva koster inngangen?",
-        "For jenter er inngangen gratis med en drink, for gutter koster den 15 € med en drink. Den må likevel bekreftes på WhatsApp på +39 351 912 7047."
+        "Kvinner kommer gratis inn med en drink fram til kl. 01.00, deretter koster det 10 € med en drink. Menn betaler 15 € med en drink. Du betaler i døra."
       ],
       [
         "Hva koster bordene, og hvor mange er de for?",
-        "Pista 250 € for 5 personer, Privé 600 € for 6, Super Privé 900 € for 6, Elite 3 000 € for 10, Tonino 10 000 € for 15. I tillegg til prisen kommer Concierge-tjeneste og transaksjonsgebyrer (20%)."
+        "Pista 250 € for 5 personer, Privé 600 € for 6, Super Privé 900 € for 6, Elite 3 000 € for 10, Tonino 10 000 € for 15. Du betaler på Madison samme kveld."
       ],
       [
         "Kan jeg booke direkte på nettsiden?",
-        "Nei. Denne kvelden gjelder bookingen først når vår concierge har bekreftet den på WhatsApp på +39 351 912 7047."
+        "Nei, du booker på WhatsApp på +39 351 912 7047: Vi setter dere på listen og sender QR-kodene. Du betaler på Madison samme kveld."
       ],
       [
         "Hvem spiller?",

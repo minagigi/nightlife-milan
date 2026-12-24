@@ -26,14 +26,14 @@
     "people_one": "Persuna 1",
     "people_n": "{n} persuni",
     "free": "B'xejn",
-    "prices_note": "Dawn huma l-prezzijiet uffiċjali tal-lejla. Jekk tibbukkja mal-concierge tagħna fuq WhatsApp, jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%). Mejda tgħodd għall-persuni kollha indikati, u l-fliexken tagħżilhom mil-lista tal-club.",
+    "prices_note": "Tħallas il-Madison dakinhar stess filgħaxija, b'dawn il-prezzijiet u mingħajr żidiet. In-nisa jidħlu b'xejn b'xarba sas-1:00, wara jkun €10 b'xarba. Mejda tgħodd għall-persuni kollha indikati, u l-fliexken tagħżilhom mil-lista tal-club.",
     "h2_whatsapp": "Kif tibbukkja: il-konferma tasal biss fuq WhatsApp",
-    "wa_p": "Għal din il-lejla m'hemmx xiri awtomatiku fuq is-sit: kull dħul u kull mejda jsiru validi biss meta jikkonfermahom il-concierge tagħna fuq WhatsApp. Hekk inkunu nafu kemm intom, f'liema isem għandna ndaħħlukom fil-lista u fejn għandna npoġġukom.",
+    "wa_p": "M'hemm xejn x'tixtri online: tibbukkja fuq WhatsApp u tħallas il-Madison fil-lejl tas-26. Ibgħatilna l-ismijiet, inniżżlukom fil-lista u kull persuna tirċievi l-kodiċi QR tagħha.",
     "wa_steps": [
       "Ikteb fuq WhatsApp lil +39 351 912 7047: “Aston × Circle f'Madison, 26 ta' Diċembru”.",
       "Għidilna ismek, kemm intom bniet u kemm subien, u jekk tridu mejda, liema waħda.",
-      "Tirċievi l-konferma bis-sommarju u l-link biex tħallas b'mod sigur.",
-      "Fil-lejl uri l-konferma fil-bieb ta' Madison flimkien ma' dokument tal-identità validu."
+      "Tirċievi fiċ-chat kodiċi QR għal kull persuna.",
+      "Dakinhar filgħaxija turi l-kodiċi QR u dokument validu fil-bieb tal-Madison, u tħallas hemm."
     ],
     "wa_cta": "Ikkonferma fuq WhatsApp",
     "wa_warning": "Mingħajr il-konferma fuq WhatsApp il-booking mhux validu.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, dehra kurata u moda.",
       "Ma tidħolx b'kappelli tal-baseball u bum bags.",
       "Indirizz: Madison Milano, Via Giovanni da Udine 28, 20156 Milan (Villapizzone, żona ta' viale Certosa).",
-      "Wara x-xiri ma jsirux rifużjonijiet. Jekk il-lejla titħassar, ir-rifużjoni hija garantita."
+      "Tħallas direttament fil-post, il-lejla tal-avveniment."
     ],
     "h2_gallery": "Kif se jkun Madison il-lejl tas-26",
     "gallery_note": "L-istampi juru t-tiżjin tal-lejla.",
@@ -83,15 +83,15 @@
       ],
       [
         "Kemm jiswa d-dħul?",
-        "Għan-nisa d-dħul huwa b'xejn b'xarba waħda, għall-irġiel jiswa €15 b'xarba waħda. Xorta jrid jiġi kkonfermat fuq WhatsApp +39 351 912 7047."
+        "In-nisa jidħlu b'xejn b'xarba sas-1:00, wara jkun €10 b'xarba. L-irġiel iħallsu €15 b'xarba. Tħallas fil-bieb."
       ],
       [
         "Kemm jiswew l-imwejjed u kemm persuni joqogħdu fihom?",
-        "Pista €250 għal 5 persuni, Privé €600 għal 6, Super Privé €900 għal 6, Elite €3,000 għal 10, Tonino €10,000 għal 15. Mal-prezz jiżdied is-Servizz ta' Concierge u Tariffi tat-Tranżazzjoni (20%)."
+        "Pista €250 għal 5 persuni, Privé €600 għal 6, Super Privé €900 għal 6, Elite €3,000 għal 10, Tonino €10,000 għal 15. Tħallas il-Madison, dik il-lejla stess."
       ],
       [
         "Nista' nibbukkja direttament fuq is-sit?",
-        "Le. Għal din il-lejla l-booking ikun validu biss wara l-konferma tal-concierge tagħna fuq WhatsApp +39 351 912 7047."
+        "Le, tibbukkja fuq WhatsApp fuq +39 351 912 7047: inniżżlukom fil-lista u nibagħtulkom il-kodiċijiet QR. Tħallas dik il-lejla l-Madison."
       ],
       [
         "Min idoqq?",

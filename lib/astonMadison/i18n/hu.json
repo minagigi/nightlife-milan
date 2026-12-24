@@ -26,14 +26,14 @@
     "people_one": "1 fő",
     "people_n": "{n} fő",
     "free": "Ingyenes",
-    "prices_note": "Ezek az este hivatalos árai. Ha WhatsAppon a concierge-ünkön keresztül foglalsz, hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%). Egy asztal az összes feltüntetett főre szól, az üvegeket a klub itallapjáról választod.",
+    "prices_note": "A Madisonban fizetsz, aznap este, ezeken az árakon, felár nélkül. A nők 1:00-ig ingyen jönnek be egy itallal, utána 10 € egy itallal. Egy asztal az összes feltüntetett főre szól, az üvegeket a klub itallapjáról választod.",
     "h2_whatsapp": "Így foglalj: a visszaigazolás csak WhatsAppon jön",
-    "wa_p": "Erre az estére nincs automatikus vásárlás az oldalon: minden belépő és minden asztal csak akkor érvényes, ha a concierge-ünk WhatsAppon visszaigazolja. Így tudjuk, hányan vagytok, milyen névre írjunk fel a listára, és hova ültessünk.",
+    "wa_p": "Online semmit sem kell megvenni: WhatsAppon foglalsz, és a Madisonban fizetsz 26-án éjjel. Küldd el a neveket, felírunk titeket a listára, és mindenki kap egy saját QR-kódot.",
     "wa_steps": [
       "Írj WhatsAppon a +39 351 912 7047 számra: „Aston × Circle a Madisonban, december 26.”",
       "Add meg a neved, hány lány és hány fiú vagytok, és ha asztalt kértek, melyiket.",
-      "Megkapod a visszaigazolást az összesítővel és a biztonságos fizetési linkkel.",
-      "Este a Madison ajtajánál mutasd fel a visszaigazolást egy érvényes igazolvánnyal."
+      "A chatben minden személyhez kapsz egy QR-kódot.",
+      "Aznap este a Madison bejáratánál megmutatod a QR-kódot és egy érvényes igazolványt, és ott fizetsz."
     ],
     "wa_cta": "Visszaigazolás WhatsAppon",
     "wa_warning": "WhatsAppos visszaigazolás nélkül a foglalás nem érvényes.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, igényes és divatos szett.",
       "Baseballsapkában és övtáskával nem lehet bemenni.",
       "Cím: Madison Milano, Via Giovanni da Udine 28, 20156 Milánó (Villapizzone, a viale Certosa környéke).",
-      "Vásárlás után nincs visszatérítés. Ha az est elmarad, a visszatérítés garantált."
+      "Közvetlenül a klubban kell fizetni, a buli estéjén."
     ],
     "h2_gallery": "Ilyen lesz a Madison december 26-án éjjel",
     "gallery_note": "A képek az est dekorációját mutatják.",
@@ -83,15 +83,15 @@
       ],
       [
         "Mennyibe kerül a belépő?",
-        "Lányoknak ingyenes egy itallal, fiúknak 15 € egy itallal. Mindenképp vissza kell igazolni WhatsAppon: +39 351 912 7047."
+        "A nőknek 1:00-ig ingyenes a belépés egy itallal, utána 10 € egy itallal. A férfiaknak 15 € egy itallal. A bejáratnál kell fizetni."
       ],
       [
         "Mennyibe kerülnek az asztalok, és hány fő fér el?",
-        "Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tonino 10 000 € 15 főre. Az árhoz hozzájön a Concierge-szolgáltatás és tranzakciós díjak (20%)."
+        "Pista 250 € 5 főre, Privé 600 € 6 főre, Super Privé 900 € 6 főre, Elite 3000 € 10 főre, Tonino 10 000 € 15 főre. A Madisonban kell fizetni, aznap este."
       ],
       [
         "Foglalhatok közvetlenül az oldalon?",
-        "Nem. Erre az estére a foglalás csak a concierge-ünk WhatsAppos visszaigazolása után érvényes: +39 351 912 7047."
+        "Nem, WhatsAppon lehet foglalni a +39 351 912 7047 számon: felírunk titeket a listára, és elküldjük a QR-kódokat. Fizetni aznap este a Madisonban kell."
       ],
       [
         "Ki zenél?",

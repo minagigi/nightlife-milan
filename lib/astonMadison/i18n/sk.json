@@ -26,14 +26,14 @@
     "people_one": "1 osoba",
     "people_n": "{n} osôb",
     "free": "Zadarmo",
-    "prices_note": "Toto sú cenníkové ceny večera. Pri rezervácii cez nášho concierge na WhatsAppe sa pripočítava poplatok Concierge služby a transakčné poplatky (20%). Stôl platí pre všetky uvedené osoby a fľaše si vyberáte z cenníka podniku.",
+    "prices_note": "Platí sa v Madisone priamo v ten večer, za tieto ceny a bez príplatkov. Ženy majú do 1:00 vstup zadarmo s drinkom, potom stojí 10 € s drinkom. Stôl platí pre všetky uvedené osoby a fľaše si vyberáte z cenníka podniku.",
     "h2_whatsapp": "Ako rezervovať: potvrdenie príde len cez WhatsApp",
-    "wa_p": "Na tento večer sa na webe nedá kúpiť nič automaticky: každý vstup a každý stôl platí až vtedy, keď ho náš concierge potvrdí cez WhatsApp. Tak vieme, koľkí ste, na aké meno vás dať na zoznam a kam vás posadiť.",
+    "wa_p": "Online sa nič nekupuje: rezervujete cez WhatsApp a zaplatíte v Madisone v noci 26. decembra. Pošlite nám mená, zapíšeme vás na zoznam a každý dostane svoj QR kód.",
     "wa_steps": [
       "Napíšte na WhatsApp na +39 351 912 7047: «Aston × Circle v Madison, 26. decembra».",
       "Uveďte meno, koľko je vás dievčat a chalanov, a ak chcete stôl, aký.",
-      "Dostanete potvrdenie so zhrnutím a odkaz na bezpečnú platbu.",
-      "Večer ukážete potvrdenie pri vchode do Madison spolu s platným dokladom."
+      "V čete dostanete QR kód pre každú osobu.",
+      "Večer pri vchode do Madisonu ukážete QR kód a platný doklad a zaplatíte na mieste."
     ],
     "wa_cta": "Potvrdiť cez WhatsApp",
     "wa_warning": "Bez potvrdenia cez WhatsApp rezervácia neplatí.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, upravený a štýlový outfit.",
       "So šiltovkami a crossbody taškami sa nevchádza.",
       "Adresa: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, pri viale Certosa).",
-      "Po kúpe sa peniaze nevracajú. Ak sa večer zruší, vrátenie peňazí je zaručené."
+      "Platí sa priamo v podniku, v deň podujatia."
     ],
     "h2_gallery": "Ako bude Madison vyzerať v noci 26. decembra",
     "gallery_note": "Obrázky ukazujú výzdobu večera.",
@@ -83,15 +83,15 @@
       ],
       [
         "Koľko stojí vstup?",
-        "Pre ženy je vstup zadarmo s drinkom, pre mužov stojí 15 € s drinkom. Aj tak ho treba potvrdiť cez WhatsApp na +39 351 912 7047."
+        "Ženy majú do 1:00 vstup zadarmo s drinkom, potom stojí 10 € s drinkom. Muži platia 15 € s drinkom. Platí sa pri vchode."
       ],
       [
         "Koľko stoja stoly a pre koľko ľudí sú?",
-        "Pista 250 € pre 5 osôb, Privé 600 € pre 6, Super Privé 900 € pre 6, Elite 3 000 € pre 10, Tonino 10 000 € pre 15. K cene sa pripočítava poplatok Concierge služby a transakčné poplatky (20%)."
+        "Pista 250 € pre 5 osôb, Privé 600 € pre 6, Super Privé 900 € pre 6, Elite 3 000 € pre 10, Tonino 10 000 € pre 15. Platí sa v Madisone, priamo v ten večer."
       ],
       [
         "Môžem rezervovať priamo na webe?",
-        "Nie. Na tento večer platí rezervácia až po potvrdení od nášho concierge cez WhatsApp na +39 351 912 7047."
+        "Nie, rezervuje sa cez WhatsApp na čísle +39 351 912 7047: zapíšeme vás na zoznam a pošleme QR kódy. Platí sa večer v Madisone."
       ],
       [
         "Kto hrá?",

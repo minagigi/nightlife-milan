@@ -85,5 +85,5 @@ test('CSV chiuso anche a chi ha solo la chiave della macchina', async () => {
 });
 
 test('la pagina si apre con la navigazione veloce', () => {
-  assert.equal(softCrmHref('/it/crm/moduli?a=120', 'https://nightlifemilan.com/it/crm'), '/it/crm/moduli?a=120');
+  assert.equal(softCrmHref('/it/crm/ingressi?v=lead&a=120', 'https://nightlifemilan.com/it/crm'), '/it/crm/ingressi?v=lead&a=120');
 });

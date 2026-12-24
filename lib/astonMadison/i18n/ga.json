@@ -26,14 +26,14 @@
     "people_one": "1 duine",
     "people_n": "{n} duine",
     "free": "Saor in aisce",
-    "prices_note": "Seo iad praghsanna oifigiúla na hoíche. Má chuireann tú in áirithe lenár gconcierge ar WhatsApp, cuirtear Seirbhís Concierge agus Táillí Idirbhirt (20%) leis. Clúdaíonn bord gach duine atá luaite, agus roghnaítear na buidéil ó liosta an chlub.",
+    "prices_note": "Íoctar sa Madison an oíche chéanna, ar na praghsanna seo agus gan aon rud breise. Tá cead isteach saor in aisce ag mná le deoch go dtí 1:00, agus €10 le deoch ina dhiaidh sin. Clúdaíonn bord gach duine atá luaite, agus roghnaítear na buidéil ó liosta an chlub.",
     "h2_whatsapp": "Conas áirithint a dhéanamh: ní thagann an deimhniú ach ar WhatsApp",
-    "wa_p": "Don oíche seo níl ceannach uathoibríoch ar an suíomh: ní bhíonn iontráil ná bord bailí go dtí go ndeimhníonn ár gconcierge é ar WhatsApp. Ar an mbealach sin bíonn a fhios againn cé mhéad agaibh atá ann, cén t-ainm le cur ar an liosta agus cá háit le sibh a shuí.",
+    "wa_p": "Níl aon rud le ceannach ar líne: cuireann tú in áirithe ar WhatsApp agus íocann tú sa Madison oíche an 26ú. Seol na hainmneacha chugainn, cuirimid ar an liosta sibh agus faigheann gach duine a chód QR féin.",
     "wa_steps": [
       "Seol teachtaireacht WhatsApp chuig +39 351 912 7047: “Aston × Circle sa Madison, 26 Nollaig”.",
       "Tabhair d'ainm, cé mhéad cailín agus cé mhéad buachaill atá ionaibh, agus más bord atá uaibh, cén ceann.",
-      "Faigheann tú an deimhniú leis an achoimre agus nasc chun íoc go slán.",
-      "Ar an oíche, taispeáin an deimhniú ag doras an Madison le cárta aitheantais bailí."
+      "Faigheann tú cód QR do gach duine sa chomhrá.",
+      "An oíche sin, taispeáin do chód QR agus cárta aitheantais bailí ag doras an Madison, agus íoc ansin."
     ],
     "wa_cta": "Deimhnigh ar WhatsApp",
     "wa_warning": "Gan deimhniú ar WhatsApp níl an áirithint bailí.",
@@ -60,7 +60,7 @@
       "Cód gléasta: dress to impress, cuma shlachtmhar faiseanta.",
       "Ní ligtear isteach le caipíní baseball ná le málaí coime.",
       "Seoladh: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, ceantar viale Certosa).",
-      "Ní thugtar aisíocaíocht tar éis an cheannaigh. Má chuirtear an oíche ar ceal, tá aisíocaíocht ráthaithe."
+      "Íoctar go díreach sa chlub, oíche na hócáide."
     ],
     "h2_gallery": "Cuma an Madison oíche an 26ú",
     "gallery_note": "Léiríonn na híomhánna maisiú na hoíche.",
@@ -83,15 +83,15 @@
       ],
       [
         "Cé mhéad a chosnaíonn an iontráil?",
-        "Do mhná tá an iontráil saor in aisce le deoch amháin, d'fhir cosnaíonn sí €15 le deoch amháin. Caithfear í a dheimhniú ar WhatsApp ag +39 351 912 7047 i gcónaí."
+        "Tá cead isteach saor in aisce ag mná le deoch go dtí 1:00, agus €10 le deoch ina dhiaidh sin. Íocann fir €15 le deoch. Íoctar ag an doras."
       ],
       [
         "Cé mhéad a chosnaíonn na boird agus cé mhéad duine a théann orthu?",
-        "Pista €250 do 5 dhuine, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Cuirtear Seirbhís Concierge agus Táillí Idirbhirt (20%) leis an bpraghas."
+        "Pista €250 do 5 dhuine, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Íoctar sa Madison, an oíche chéanna."
       ],
       [
         "An féidir liom áirithint a dhéanamh go díreach ar an suíomh?",
-        "Ní féidir. Don oíche seo ní bhíonn an áirithint bailí ach tar éis deimhniú ónár gconcierge ar WhatsApp ag +39 351 912 7047."
+        "Ní féidir, cuirtear in áirithe ar WhatsApp ag +39 351 912 7047: cuirimid ar an liosta sibh agus seolaimid na cóid QR. Íoctar sa Madison an oíche sin."
       ],
       [
         "Cé atá ag seinm?",

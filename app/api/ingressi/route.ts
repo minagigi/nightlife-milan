@@ -5,6 +5,7 @@ import {
   DOOR_COOKIE,
   INGRESSI_EVENTS,
   checkIn,
+  collectTable,
   doorToken,
   findEvent,
   isDoorPin,
@@ -47,6 +48,10 @@ export async function POST(request: Request) {
       return privateJson({ ok: true, people: await searchDoor(event, String(body.q || '').slice(0, 80)) }, 200);
     }
     const code = readCode(body?.code);
+    if (body?.action === 'incassa') {
+      const done = await collectTable(code, body.paid !== false);
+      return privateJson({ ok: done, ...(done ? {} : { error: 'TAVOLO' }) }, done ? 200 : 404);
+    }
     if (body?.action === 'annulla') {
       await undoCheckIn(code);
       return privateJson({ ok: true }, 200);

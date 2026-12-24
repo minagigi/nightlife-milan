@@ -1832,11 +1832,13 @@ export default async function EventPage({ params }: Props) {
                         {getTocLabel35(locale, 'overview')}
                       </a>
                     </li>
+                    {!isAstonMadison && (
                     <li className="shrink-0">
                       <a href="#recensioni-clienti" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
                         {stdLayoutCopy.reviews.tocLabel}
                       </a>
                     </li>
+                    )}
                     <li className="shrink-0">
                       <a href="#sintesi-prezzi" className="inline-flex min-h-[38px] items-center bg-[#25D366] px-3.5 py-1.5 text-[#050505]">
                         {ss17.pricesLabel}
@@ -1851,13 +1853,15 @@ export default async function EventPage({ params }: Props) {
                       </a>
                     </li>
                     <li className="shrink-0">
+                      {!isAstonMadison && (
                       <a href="#servizio-concierge" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
                         {stdLayoutCopy.concierge.tocLabel}
                       </a>
+                      )}
                     </li>
                     <li className="shrink-0">
-                      <a href="#mappa-locale-standard" className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
-                        {getTocLabel35(locale, 'clubs')}
+                      <a href={isAstonMadison ? '#aston-madison-come-arrivare' : '#mappa-locale-standard'} className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]">
+                        {isAstonMadison ? getAstonMadisonCopy(locale).venue.h3_arrive : getTocLabel35(locale, 'clubs')}
                       </a>
                     </li>
                   </ul>
@@ -1867,7 +1871,8 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        <BnplPaymentStrip locale={locale} placement="after-hero" />
+        {/* Aston (Luigi, 24 dic 2026): si prenota su WhatsApp e si paga al locale, niente rate, fee o concierge. */}
+        {!isAstonMadison && <BnplPaymentStrip locale={locale} placement="after-hero" />}
 
         {/* CAPITOLO 02 · NOTTE #050505: Galleria 2s & Locandina Ufficiale */}
         <div className="w-full border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
@@ -1940,6 +1945,7 @@ export default async function EventPage({ params }: Props) {
           <AstonMadisonEventSection locale={locale as LocaleCode} part="editorial" />
         )}
 
+        {!isAstonMadison && (
         <section id="dettagli-evento" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
             <div className="border-b border-[#050505] pb-4">
@@ -2056,14 +2062,17 @@ export default async function EventPage({ params }: Props) {
             )}
           </div>
         </section>
+        )}
 
         {/* CAPITOLO 04 · RECENSIONI CLIENTI VERIFICATE */}
-        <VerifiedClientReviewsSection
-          locale={locale}
-          venueName={venueName}
-          venueHint={venue.id}
-          variant="dark"
-        />
+        {!isAstonMadison && (
+          <VerifiedClientReviewsSection
+            locale={locale}
+            venueName={venueName}
+            venueHint={venue.id}
+            variant="dark"
+          />
+        )}
 
         {/* CAPITOLO 05 · CARTA CALDA #F6F1E7: Sezione Pagamenti, Biglietti, Tavoli VIP & Prenotazione */}
         <section id="sintesi-prezzi" className="scroll-mt-24 w-full border-b border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
@@ -2202,7 +2211,7 @@ export default async function EventPage({ params }: Props) {
               {/* Plinto Notte #050505: Dettagli Ingresso, Biglietti & Modulo Prenotazione */}
               <aside id="booking" className="border border-[#050505] bg-[#050505] p-6 text-[#F6F1E7] lg:col-span-5 lg:sticky lg:top-24">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                  {ss17.conciergeEyebrow}
+                  {isAstonMadison ? getAstonMadisonCopy(locale).event.h2_whatsapp : ss17.conciergeEyebrow}
                 </p>
                 <h2 className="mt-1 border-b border-[#F6F1E7]/15 pb-4 font-display text-2xl font-bold uppercase text-[#F6F1E7]">
                   {ss17.pricesLabel}
@@ -2345,12 +2354,14 @@ export default async function EventPage({ params }: Props) {
         )}
 
         {/* CAPITOLO 07 · SEZIONE CONCIERGE & TRASPARENZA ALLA FINE, DOPO LE DOMANDE FREQUENTI */}
+        {!isAstonMadison && (
         <EventConciergeEndSection
           locale={locale}
           venueName={venueName}
           conciergeWhatsAppHref={currentEventWaHref}
           mode="reservation"
         />
+        )}
 
         {/* CAPITOLO 08 · NOTTE #050505: Mappa Venue & Eventi Correlati */}
         {isAstonMadison ? (
@@ -2397,11 +2408,13 @@ export default async function EventPage({ params }: Props) {
             </div>
           </section>
         )}
-        <EventMoneyPillarsStrip locale={locale} />
+        {!isAstonMadison && <EventMoneyPillarsStrip locale={locale} />}
+        {!isAstonMadison && (
         <section id="club-consigliati" className="scroll-mt-24 mx-auto w-full min-w-0 max-w-5xl space-y-12 border-t border-[#F6F1E7]/14 px-4 py-14 sm:px-6 lg:px-8">
           <VipQuoteCalculator locale={locale} />
           <PrioritySixShowcase locale={locale} />
         </section>
+        )}
         <SeoAuthorityHub lang={locale as LocaleCode} pageKey={`/events/${slug}`} pagePath={`${localePrefix(locale)}/events/${slug}`} />
       </main>
     </>

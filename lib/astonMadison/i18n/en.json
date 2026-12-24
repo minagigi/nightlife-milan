@@ -26,14 +26,14 @@
     "people_one": "1 person",
     "people_n": "{n} people",
     "free": "Free",
-    "prices_note": "These are the venue's prices for the night. Booking through our concierge on WhatsApp adds the Concierge Service & Transaction Fees (20%). A table covers everyone listed, and bottles are chosen from the venue's menu.",
+    "prices_note": "You pay at Madison on the night, at these prices and nothing on top. Women get in free with a drink until 1:00 am, then it's 10 € with a drink. A table covers everyone listed, and bottles are chosen from the venue's menu.",
     "h2_whatsapp": "How to book: confirmation only comes on WhatsApp",
-    "wa_p": "For this night there is no automatic purchase on the site: every entry and every table is valid only once our concierge confirms it on WhatsApp. That way we know how many you are, whose name goes on the list and where to seat you.",
+    "wa_p": "There is nothing to buy online: you book on WhatsApp and pay at Madison on the night of the 26th. Send us the names, we put you on the list and you get one QR code per person.",
     "wa_steps": [
       "Message +39 351 912 7047 on WhatsApp: «Aston × Circle at Madison, 26 December».",
       "Tell us your name, how many girls and how many guys you are, and which table you want, if any.",
-      "Get the confirmation with a summary and a secure payment link.",
-      "On the night, show the confirmation at Madison's door with a valid ID."
+      "Get a QR code for each person, right in the chat.",
+      "On the night, show your QR code and a valid ID at the Madison door, and pay there."
     ],
     "wa_cta": "Confirm on WhatsApp",
     "wa_warning": "Without confirmation on WhatsApp the booking is not valid.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, sharp and stylish.",
       "No caps and no crossbody bags.",
       "Address: Madison Milano, Via Giovanni da Udine 28, 20156 Milan (Villapizzone, near viale Certosa).",
-      "No refunds after purchase. If the night is cancelled, you get a full refund."
+      "You pay at the venue, on the night of the event."
     ],
     "h2_gallery": "What Madison will look like on the night of the 26th",
     "gallery_note": "The images show the set-up for the night.",
@@ -83,15 +83,15 @@
       ],
       [
         "How much is entry?",
-        "Women get in free with one drink, men pay 15 € with one drink. Either way it has to be confirmed on WhatsApp at +39 351 912 7047."
+        "Women get in free with a drink until 1:00 am, then it's 10 € with a drink. Men pay 15 € with a drink. You pay at the door."
       ],
       [
         "How much are the tables and how many people do they fit?",
-        "Pista 250 € for 5 people, Privé 600 € for 6, Super Privé 900 € for 6, Elite 3,000 € for 10, Tonino 10,000 € for 15. The Concierge Service & Transaction Fees (20%) are added to the price."
+        "Pista 250 € for 5 people, Privé 600 € for 6, Super Privé 900 € for 6, Elite 3,000 € for 10, Tonino 10,000 € for 15. You pay at Madison, on the night."
       ],
       [
         "Can I book directly on the site?",
-        "No. For this night a booking is valid only after our concierge confirms it on WhatsApp at +39 351 912 7047."
+        "No, you book on WhatsApp at +39 351 912 7047: we put you on the list and send you the QR codes. You pay at Madison on the night."
       ],
       [
         "Who is playing?",

@@ -196,7 +196,10 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
                 heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
                 viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
               <BackToTop label={getBackToTopLabel(locale)} />
-              <BookingFeeNotice title={getCustomerCopy35(locale).feeTitle} intro={getCustomerCopy35(locale).feeIntro} terms={getCustomerCopy35(locale).feeTerms} />
+              {/* Aston × Circle: si paga al locale senza fee (24 dic 2026). */}
+              <HideOnCheckout alsoOn="/aston-circle-madison">
+                <BookingFeeNotice title={getCustomerCopy35(locale).feeTitle} intro={getCustomerCopy35(locale).feeIntro} terms={getCustomerCopy35(locale).feeTerms} />
+              </HideOnCheckout>
             </HideOnCheckout>
             <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
             <HideOnCheckout>

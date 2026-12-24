@@ -26,14 +26,14 @@
     "people_one": "1 persoon",
     "people_n": "{n} personen",
     "free": "Gratis",
-    "prices_note": "Dit zijn de prijzen van de kaart van de avond. Reserveer je via onze concierge op WhatsApp, dan komt daar de conciërgeservice en transactiekosten (20%) bij. Een tafel geldt voor alle opgegeven personen, en de flessen kies je van de kaart van de club.",
+    "prices_note": "Je betaalt op de avond zelf in het Madison, tegen deze prijzen en zonder toeslag. Vrouwen komen tot 1:00 uur gratis binnen met een drankje, daarna is het € 10 met een drankje. Een tafel geldt voor alle opgegeven personen, en de flessen kies je van de kaart van de club.",
     "h2_whatsapp": "Zo reserveer je: de bevestiging komt alleen via WhatsApp",
-    "wa_p": "Voor deze avond is er geen automatische aankoop op de site: elke entree en elke tafel is pas geldig als onze concierge die via WhatsApp bevestigt. Zo weten we met hoeveel jullie zijn, op wiens naam de lijst staat en waar jullie zitten.",
+    "wa_p": "Online valt er niets te kopen: je reserveert via WhatsApp en betaalt op de avond van de 26e in het Madison. Stuur ons de namen, wij zetten jullie op de lijst en iedereen krijgt een eigen QR-code.",
     "wa_steps": [
       "Stuur een WhatsApp naar +39 351 912 7047: «Aston × Circle in de Madison, 26 december».",
       "Geef je naam door, met hoeveel meiden en hoeveel jongens jullie zijn en welke tafel, als jullie er een willen.",
-      "Je krijgt de bevestiging met een overzicht en een link om veilig te betalen.",
-      "Laat op de avond de bevestiging bij de deur van de Madison zien, samen met een geldig identiteitsbewijs."
+      "Je krijgt in de chat een QR-code per persoon.",
+      "Op de avond laat je bij de deur van het Madison je QR-code en een geldig identiteitsbewijs zien, en betaal je daar."
     ],
     "wa_cta": "Bevestig via WhatsApp",
     "wa_warning": "Zonder bevestiging via WhatsApp is de reservering niet geldig.",
@@ -60,7 +60,7 @@
       "Dresscode: dress to impress, verzorgd en stijlvol.",
       "Geen toegang met petten en heuptasjes.",
       "Adres: Madison Milano, Via Giovanni da Udine 28, 20156 Milaan (Villapizzone, buurt viale Certosa).",
-      "Na aankoop geen restitutie. Wordt de avond afgelast, dan krijg je gegarandeerd je geld terug."
+      "Je betaalt in de club zelf, op de avond van het feest."
     ],
     "h2_gallery": "Zo ziet de Madison eruit in de nacht van de 26e",
     "gallery_note": "De beelden tonen de aankleding van de avond.",
@@ -83,15 +83,15 @@
       ],
       [
         "Wat kost de entree?",
-        "Voor vrouwen is de entree gratis met een drankje, mannen betalen € 15 met een drankje. Het moet wel altijd bevestigd worden via WhatsApp op +39 351 912 7047."
+        "Vrouwen komen tot 1:00 uur gratis binnen met een drankje, daarna kost het € 10 met een drankje. Mannen betalen € 15 met een drankje. Je betaalt bij de deur."
       ],
       [
         "Wat kosten de tafels en hoeveel mensen passen erbij?",
-        "Pista € 250 voor 5 personen, Privé € 600 voor 6, Super Privé € 900 voor 6, Elite € 3.000 voor 10, Tonino € 10.000 voor 15. Bovenop de prijs komt de conciërgeservice en transactiekosten (20%)."
+        "Pista € 250 voor 5 personen, Privé € 600 voor 6, Super Privé € 900 voor 6, Elite € 3.000 voor 10, Tonino € 10.000 voor 15. Je betaalt op de avond zelf in het Madison."
       ],
       [
         "Kan ik direct op de site reserveren?",
-        "Nee. Voor deze avond is de reservering pas geldig na bevestiging door onze concierge via WhatsApp op +39 351 912 7047."
+        "Nee, je reserveert via WhatsApp op +39 351 912 7047: wij zetten jullie op de lijst en sturen de QR-codes. Je betaalt op de avond zelf in het Madison."
       ],
       [
         "Wie draait er?",

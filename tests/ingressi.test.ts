@@ -5,8 +5,9 @@ process.env.CRM_SYNC_SECRET = 'segreto-di-prova-1234567890';
 delete process.env.BLOB_READ_WRITE_TOKEN;
 
 import {
-  cancelTicket, checkIn, doorPin, doorToken, findEvent, ingressiStats, isDoorPin, isDoorToken,
-  issueTickets, loadIngressi, peopleTotals, readCode, readIssueInput, searchDoor, undoCheckIn, type Ticket,
+  cancelTicket, checkIn, collectTable, doorPin, doorToken, findEvent, ingressiStats, isDoorPin, isDoorToken,
+  issueTickets, loadIngressi, paysAtDoor, peopleTotals, readCode, readIssueInput, searchDoor, setTable, tableBookings, tableDue,
+  tableInfo, undoCheckIn, type Ticket,
 } from '../lib/ingressi';
 
 const event = findEvent('aston-madison-26-12-2026')!;
@@ -192,4 +193,61 @@ test('totale persone: il maggiore tra persone dette e nomi, inviti a parte, annu
   assert.deepEqual(peopleTotals(list), { totale: 8, confermate: 7, invitate: 1, senzaNome: 2, prenotazioni: 4 });
   const s = ingressiStats(list, {});
   assert.deepEqual([s.totale.attesi, s.uomini.attesi, s.daDefinire.attesi, s.daPagare], [5, 4, 1, 1]);
+});
+
+/* ---------- 24 dic 2026: tavoli prenotati in chat, si pagano al locale ---------- */
+
+test('tavolo non pagato: QR a tutti, ingresso compreso, si incassa una volta sola', async () => {
+  const p = { phone: '393330000101', referent: 'Ada Prova' };
+  const t = await issueTickets(event, input({ ...p, table: 'Tavolo Pista', party: 5, people: [{ name: 'Ada Prova', sex: 'D' }, { name: 'Ivo Prova', sex: 'U', door: true }] }));
+  assert.ok(t.every((x) => x.status === 'valido' && x.table === 'Tavolo Pista' && !x.payment && tableDue(x) && !paysAtDoor(x)));
+  const late = new Date('2026-12-27T01:30:00+01:00');
+  const ada = await checkIn(t[0].code, 'porta', late);
+  assert.equal(ada.outcome, 'entra');
+  assert.equal(ada.late, false);
+  assert.deepEqual(ada.tableDue, { eur: 250, seats: 5, inside: 0 });
+  assert.equal(await collectTable(t[0].code, true), true);
+  const ivo = await checkIn(t[1].code, 'porta', late);
+  assert.equal(ivo.tableDue, undefined);
+  assert.equal(ivo.door, false);
+  // Il nome che arriva dopo si siede allo stesso tavolo, già incassato.
+  const [leo] = await issueTickets(event, input({ ...p, people: [{ name: 'Leo Prova', sex: 'U', door: true }] }));
+  assert.equal(leo.table, 'Tavolo Pista');
+  assert.equal(tableDue(leo), false);
+});
+
+test('dalla lista al tavolo: stessi codici, invito compreso; tolto il tavolo ognuno torna com’era', async () => {
+  const p = { phone: '393330000102', referent: 'Gil Prova' };
+  const list = await issueTickets(event, input({ ...p, people: [{ name: 'Gil Prova', sex: 'U', door: true }, { name: 'Eva Prova', sex: 'D' }] }));
+  const seated = await issueTickets(event, input({ ...p, people: [], table: 'Tavolo Privé' }));
+  assert.deepEqual(seated.map((t) => t.code).sort(), list.map((t) => t.code).sort());
+  assert.ok(seated.every((t) => t.table === 'Tavolo Privé'));
+  await setTable(event, p.phone, '');
+  const after = (await loadIngressi(event)).tickets.filter((t) => t.phone === p.phone);
+  assert.deepEqual(after.map((t) => [t.sex, Boolean(t.door), t.table]), [['U', true, ''], ['D', false, '']]);
+  await issueTickets(event, input({ phone: '393330000103', referent: 'Noa', invite: true, people: [{ name: 'Noa', sex: '', door: true }] }));
+  const [noa] = await issueTickets(event, input({ phone: '393330000103', referent: 'Noa', people: [], table: 'Tavolo Pista' }));
+  assert.equal(noa.table, 'Tavolo Pista');
+  assert.equal(noa.invite, undefined);
+});
+
+test('oltre i posti si resta in lista, Tavolo Tonino uno solo, tavolo online intatto', async () => {
+  const seven = Array.from({ length: 7 }, (_, i) => ({ name: `Persona Prova${'abcdefg'[i]}`, sex: 'U', door: true }));
+  const t = await issueTickets(event, input({ phone: '393330000104', referent: 'Persona', people: seven, table: 'Tavolo Pista' }));
+  assert.equal(t.filter((x) => x.table).length, 5);
+  assert.equal(t.filter(paysAtDoor).length, 2);
+  await setTable(event, '393330000104', 'Tavolo Tonino');
+  await assert.rejects(setTable(event, '393330000102', 'Tavolo Tonino'), /TAVOLO_OCCUPATO/);
+  await assert.rejects(setTable(event, '393330000102', 'Tavolo Inventato'), /TAVOLO/);
+  await issueTickets(event, input({ phone: '393330000105', referent: 'Pia Prova', people: [{ name: 'Pia Prova', sex: 'D' }], payment: 'cs_tav', seats: 5, table: 'Tavolo Pista' }));
+  await issueTickets(event, input({ phone: '393330000105', referent: 'Pia Prova', people: [{ name: 'Zoe Prova', sex: 'D' }], table: 'Tavolo Elite' }));
+  const pia = (await loadIngressi(event)).tickets.filter((x) => x.phone === '393330000105');
+  assert.ok(pia.every((x) => x.table !== 'Tavolo Elite'));
+  assert.deepEqual(tableInfo(event, '2 × Tavolo Pista'), { eur: 500, seats: 10, single: false });
+  assert.equal(tableInfo(event, '2 × Tavolo Tonino'), null);
+  const { tickets, entries } = await loadIngressi(event);
+  const rows = tableBookings(event, tickets, entries);
+  assert.equal(rows.find((r) => r.phone === '393330000105')?.state, 'pagato_online');
+  assert.equal(rows.find((r) => r.phone === '393330000104')?.eur, 10000);
+  assert.equal(rows.find((r) => r.phone === '393330000101')?.state, 'incassato');
 });

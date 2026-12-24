@@ -26,14 +26,14 @@
     "people_one": "1 henkilö",
     "people_n": "{n} henkeä",
     "free": "Ilmainen",
-    "prices_note": "Hinnat ovat illan hinnastosta. Kun varaat concierge-palvelumme kautta WhatsAppissa, hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%). Pöytä koskee kaikkia ilmoitettuja henkilöitä, ja pullot valitaan klubin hinnastosta.",
+    "prices_note": "Maksat Madisonissa samana iltana, näillä hinnoilla ja ilman lisämaksuja. Naiset pääsevät sisään ilmaiseksi juoman kera klo 1.00 asti, sen jälkeen 10 € juoman kera. Pöytä koskee kaikkia ilmoitettuja henkilöitä, ja pullot valitaan klubin hinnastosta.",
     "h2_whatsapp": "Näin varaat: vahvistus tulee vain WhatsAppissa",
-    "wa_p": "Tähän iltaan sivustolla ei ole automaattista ostoa: jokainen sisäänpääsy ja jokainen pöytä on voimassa vasta, kun concierge-palvelumme on vahvistanut sen WhatsAppissa. Näin tiedämme, montako teitä on, kenen nimellä teidät laitetaan listalle ja mihin teidät istutetaan.",
+    "wa_p": "Verkosta ei tarvitse ostaa mitään: varaat WhatsAppissa ja maksat Madisonissa 26. päivän yönä. Lähetä meille nimet, laitamme teidät listalle ja jokainen saa oman QR-koodin.",
     "wa_steps": [
       "Kirjoita WhatsAppissa numeroon +39 351 912 7047: ”Aston × Circle Madisonissa, 26. joulukuuta”.",
       "Kerro nimi, montako tyttöä ja montako poikaa teitä on ja mikä pöytä, jos haluatte pöydän.",
-      "Saat vahvistuksen, jossa on yhteenveto ja linkki turvalliseen maksuun.",
-      "Illalla näytät vahvistuksen Madisonin ovella voimassa olevan henkilöllisyystodistuksen kanssa."
+      "Saat chatissa QR-koodin jokaiselle henkilölle.",
+      "Illalla näytät Madisonin ovella QR-koodin ja voimassa olevan henkilötodistuksen ja maksat siellä."
     ],
     "wa_cta": "Vahvista WhatsAppissa",
     "wa_warning": "Ilman WhatsApp-vahvistusta varaus ei ole voimassa.",
@@ -60,7 +60,7 @@
       "Pukeutuminen: dress to impress, huoliteltu ja muodikas tyyli.",
       "Lippiksen ja vyölaukun kanssa ei pääse sisään.",
       "Osoite: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosan lähellä).",
-      "Ostoksen jälkeen rahoja ei palauteta. Jos ilta perutaan, rahat palautetaan taatusti."
+      "Maksu hoidetaan suoraan klubilla, tapahtumailtana."
     ],
     "h2_gallery": "Tältä Madison näyttää 26. päivän yönä",
     "gallery_note": "Kuvat näyttävät illan sisustuksen.",
@@ -83,15 +83,15 @@
       ],
       [
         "Paljonko sisäänpääsy maksaa?",
-        "Naisille sisäänpääsy on ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa. Se pitää joka tapauksessa vahvistaa WhatsAppissa +39 351 912 7047."
+        "Naiset pääsevät sisään ilmaiseksi juoman kera klo 1.00 asti, sen jälkeen hinta on 10 € juoman kera. Miehet maksavat 15 € juoman kera. Maksu ovella."
       ],
       [
         "Paljonko pöydät maksavat ja montako niihin mahtuu?",
-        "Pista 250 € 5 hengelle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Hintaan lisätään Concierge-palvelu ja transaktiomaksut (20%)."
+        "Pista 250 € 5 hengelle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Maksat Madisonissa samana iltana."
       ],
       [
         "Voinko varata suoraan sivustolta?",
-        "Et. Tähän iltaan varaus on voimassa vasta, kun concierge-palvelumme on vahvistanut sen WhatsAppissa +39 351 912 7047."
+        "Et, varaus tehdään WhatsAppissa numerossa +39 351 912 7047: laitamme teidät listalle ja lähetämme QR-koodit. Maksat illalla Madisonissa."
       ],
       [
         "Kuka soittaa?",

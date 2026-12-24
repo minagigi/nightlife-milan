@@ -26,14 +26,14 @@
     "people_one": "1 manneskja",
     "people_n": "{n} manns",
     "free": "Frítt",
-    "prices_note": "Þetta eru verð kvöldsins samkvæmt verðlista. Ef þú bókar hjá móttökuþjóninum okkar á WhatsApp bætist við Concierge-þjónusta og færslugjöld (20%). Borð gildir fyrir alla sem tilgreindir eru og flöskurnar eru valdar af verðlista staðarins.",
+    "prices_note": "Greitt er á Madison sama kvöld, á þessu verði og án aukagjalda. Konur fá frítt inn með drykk til kl. 1:00, eftir það kostar 10 € með drykk. Borð gildir fyrir alla sem tilgreindir eru og flöskurnar eru valdar af verðlista staðarins.",
     "h2_whatsapp": "Svona bókar þú: staðfestingin kemur eingöngu á WhatsApp",
-    "wa_p": "Fyrir þetta kvöld er ekki hægt að kaupa beint á vefnum: hver aðgangur og hvert borð gildir aðeins þegar móttökuþjónninn okkar hefur staðfest það á WhatsApp. Þannig vitum við hve mörg þið eruð, á hvaða nafn listinn á að vera og hvar þið eigið að sitja.",
+    "wa_p": "Það þarf ekkert að kaupa á netinu: þú bókar á WhatsApp og greiðir á Madison aðfaranótt 27. desember. Sendu okkur nöfnin, við setjum ykkur á listann og allir fá sinn eigin QR-kóða.",
     "wa_steps": [
       "Skrifaðu á WhatsApp í +39 351 912 7047: «Aston × Circle á Madison, 26. desember».",
       "Gefðu upp nafn, hve margar stelpur og strákar þið eruð og hvaða borð þið viljið, ef þið viljið borð.",
-      "Þú færð staðfestingu með yfirliti og hlekk til að greiða á öruggan hátt.",
-      "Um kvöldið sýnirðu staðfestinguna við dyrnar á Madison ásamt gildum skilríkjum."
+      "Þú færð QR-kóða fyrir hvern gest í spjallinu.",
+      "Um kvöldið sýnir þú QR-kóðann og gild skilríki við innganginn á Madison og greiðir þar."
     ],
     "wa_cta": "Staðfesta á WhatsApp",
     "wa_warning": "Án staðfestingar á WhatsApp er bókunin ekki gild.",
@@ -60,7 +60,7 @@
       "Klæðaburður: dress to impress, snyrtilegt og smart.",
       "Derhúfur og axlartöskur eru ekki leyfðar.",
       "Heimilisfang: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, við viale Certosa).",
-      "Engin endurgreiðsla eftir kaup. Ef kvöldinu er aflýst er endurgreiðsla tryggð."
+      "Greitt er beint á staðnum, kvöldið sem viðburðurinn er."
     ],
     "h2_gallery": "Svona verður Madison nóttina 26. desember",
     "gallery_note": "Myndirnar sýna skreytingar kvöldsins.",
@@ -83,15 +83,15 @@
       ],
       [
         "Hvað kostar inn?",
-        "Fyrir konur er frítt inn með drykk, fyrir karla kostar 15 € með drykk. Það þarf samt að staðfesta á WhatsApp í +39 351 912 7047."
+        "Konur fá frítt inn með drykk til kl. 1:00, eftir það kostar 10 € með drykk. Karlar greiða 15 € með drykk. Greitt er við innganginn."
       ],
       [
         "Hvað kosta borðin og fyrir hve marga eru þau?",
-        "Pista 250 € fyrir 5 manns, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Við verðið bætist Concierge-þjónusta og færslugjöld (20%)."
+        "Pista 250 € fyrir 5 manns, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Greitt er á Madison sama kvöld."
       ],
       [
         "Get ég bókað beint á vefnum?",
-        "Nei. Fyrir þetta kvöld gildir bókunin aðeins eftir staðfestingu móttökuþjónsins okkar á WhatsApp í +39 351 912 7047."
+        "Nei, bókað er á WhatsApp í síma +39 351 912 7047: við setjum ykkur á listann og sendum QR-kóðana. Greitt er á Madison um kvöldið."
       ],
       [
         "Hver spilar?",

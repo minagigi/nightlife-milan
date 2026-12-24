@@ -26,14 +26,14 @@
     "people_one": "1 inimene",
     "people_n": "{n} inimest",
     "free": "Tasuta",
-    "prices_note": "Need on õhtu hinnakirja hinnad. Kui broneerid meie concierge'i kaudu WhatsAppis, lisandub Concierge-teenus ja tehingutasud (20%). Laud kehtib kõigile märgitud inimestele ning pudelid valitakse klubi hinnakirjast.",
+    "prices_note": "Maksad Madisonis samal õhtul, nende hindadega ja ilma lisatasudeta. Naised pääsevad kuni kella 1.00-ni sisse tasuta koos joogiga, pärast seda 10 € koos joogiga. Laud kehtib kõigile märgitud inimestele ning pudelid valitakse klubi hinnakirjast.",
     "h2_whatsapp": "Kuidas broneerida: kinnitus tuleb ainult WhatsAppis",
-    "wa_p": "Selleks õhtuks ei saa kodulehel automaatselt osta: iga pilet ja iga laud kehtib alles siis, kui meie concierge on selle WhatsAppis kinnitanud. Nii teame, mitu teid on, mis nimega teid nimekirja panna ja kuhu teid istuma panna.",
+    "wa_p": "Internetis ei ole vaja midagi osta: broneerid WhatsAppis ja maksad Madisonis 26. detsembri öösel. Saada meile nimed, paneme teid nimekirja ja igaüks saab oma QR-koodi.",
     "wa_steps": [
       "Kirjuta WhatsAppis numbrile +39 351 912 7047: „Aston × Circle Madisonis, 26. detsember“.",
       "Lisa nimi, mitu tüdrukut ja mitu poissi teid on ning millist lauda soovite, kui soovite.",
-      "Saad kinnituse koos kokkuvõtte ja turvalise makselingiga.",
-      "Õhtul näitad kinnitust Madisoni uksel koos kehtiva isikut tõendava dokumendiga."
+      "Saad vestluses igale inimesele QR-koodi.",
+      "Õhtul näitad Madisoni uksel QR-koodi ja kehtivat dokumenti ning maksad kohapeal."
     ],
     "wa_cta": "Kinnita WhatsAppis",
     "wa_warning": "Ilma WhatsAppi kinnituseta broneering ei kehti.",
@@ -60,7 +60,7 @@
       "Riietus: dress to impress, hoolitsetud ja moodne välimus.",
       "Nokkmütsi ja vöökotiga sisse ei pääse.",
       "Aadress: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, viale Certosa lähedal).",
-      "Pärast ostu raha ei tagastata. Kui õhtu jääb ära, on raha tagastamine garanteeritud."
+      "Maksta saab otse klubis, peoõhtul."
     ],
     "h2_gallery": "Milline on Madison 26. detsembri ööl",
     "gallery_note": "Pildid näitavad õhtu kujundust.",
@@ -83,15 +83,15 @@
       ],
       [
         "Kui palju sissepääs maksab?",
-        "Naistele on sissepääs tasuta koos ühe joogiga, meestele 15 € koos ühe joogiga. Igal juhul tuleb see kinnitada WhatsAppis +39 351 912 7047."
+        "Naised pääsevad kuni kella 1.00-ni sisse tasuta koos joogiga, pärast seda maksab 10 € koos joogiga. Mehed maksavad 15 € koos joogiga. Maksmine toimub uksel."
       ],
       [
         "Kui palju lauad maksavad ja mitmele inimesele?",
-        "Pista 250 € 5 inimesele, Privé 600 € 6-le, Super Privé 900 € 6-le, Elite 3 000 € 10-le, Tonino 10 000 € 15-le. Hinnale lisandub Concierge-teenus ja tehingutasud (20%)."
+        "Pista 250 € 5 inimesele, Privé 600 € 6-le, Super Privé 900 € 6-le, Elite 3 000 € 10-le, Tonino 10 000 € 15-le. Maksad Madisonis samal õhtul."
       ],
       [
         "Kas saan broneerida otse kodulehel?",
-        "Ei. Sel õhtul kehtib broneering alles pärast meie concierge'i kinnitust WhatsAppis +39 351 912 7047."
+        "Ei, broneerimine käib WhatsAppis numbril +39 351 912 7047: paneme teid nimekirja ja saadame QR-koodid. Maksad õhtul Madisonis."
       ],
       [
         "Kes mängib?",

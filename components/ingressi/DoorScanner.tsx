@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import type { DoorResult } from '@/lib/ingressi';
 
-type Person = { code: string; name: string; sex: string; table: string; status: string; door?: boolean; in: boolean };
+type Person = { code: string; name: string; sex: string; table: string; status: string; door?: boolean; due?: boolean; in: boolean };
 type Detector = { detect(source: HTMLVideoElement): Promise<{ rawValue: string }[]> };
 type DetectorCtor = { new (o: { formats: string[] }): Detector; getSupportedFormats?(): Promise<string[]> };
 
@@ -23,8 +23,14 @@ const post = async (body: unknown) => {
 const hour = (iso?: string) =>
   iso ? new Date(iso).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' }) : '';
 
+const euro = (n: number) => new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' } as Intl.NumberFormatOptions).format(n);
+
 function verdict(r: DoorResult): { tone: 'go' | 'wait' | 'stop'; title: string; note: string } {
   if (r.outcome === 'entra') {
+    if (r.tableDue) {
+      const others = r.tableDue.inside ? ` ${r.tableDue.inside === 1 ? 'Una persona del gruppo è già entrata' : `${r.tableDue.inside} del gruppo sono già entrati`}.` : '';
+      return { tone: 'wait', title: 'Tavolo da pagare', note: `${r.table}: ${euro(r.tableDue.eur)} in tutto, una volta sola per il gruppo. Ingresso compreso, già segnato.${others}` };
+    }
     if (r.door && !r.sex) return { tone: 'wait', title: 'Uomo: paga in cassa', note: 'Uomo 15 € con un drink. Donna gratis entro l’1:00, dopo 10 €. Ingresso già segnato.' };
     if (r.door) return { tone: 'wait', title: 'Paga in cassa', note: 'Uomo, 15 € con un drink. Ingresso già segnato.' };
     if (r.late) return { tone: 'wait', title: 'Paga in cassa', note: 'In lista gratuita, ma è arrivata dopo l’1:00. Ingresso già segnato.' };
@@ -174,6 +180,19 @@ export default function DoorScanner({
     }
   };
 
+  const collect = async () => {
+    if (!result) return;
+    setBusy(true);
+    try {
+      await post({ action: 'incassa', code: result.code });
+      setResult({ ...result, tableDue: undefined });
+    } catch (e) {
+      fail(e);
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const undo = async () => {
     if (!result) return;
     try {
@@ -199,7 +218,8 @@ export default function DoorScanner({
           <p className="porta-verdetto">{v.title}</p>
           {result.name && <p className="porta-nome">{result.name}</p>}
           <p className="porta-nota">{v.note}</p>
-          <button className="porta-main" onClick={next} autoFocus>Prossimo</button>
+          {result.tableDue && <button className="porta-main" onClick={collect} disabled={busy}>Incassati {euro(result.tableDue.eur)}</button>}
+          <button className={result.tableDue ? 'porta-link' : 'porta-main'} onClick={next} autoFocus>Prossimo</button>
           {result.outcome === 'entra' && <button className="porta-link" onClick={undo}>Annulla questo ingresso</button>}
         </section>
       ) : (
@@ -222,7 +242,7 @@ export default function DoorScanner({
               {people.length === 0 && <li>Nessun nome trovato.</li>}
               {people.map((p) => (
                 <li key={p.code}>
-                  <span><b>{p.name}</b><small>{p.table || 'Ingresso'} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.door ? (p.sex ? 'paga in cassa' : 'donna gratis entro l’1:00, uomo paga in cassa') : 'atteso'}</small></span>
+                  <span><b>{p.name}</b><small>{p.table || 'Ingresso'} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.due ? 'tavolo da pagare' : p.door ? (p.sex ? 'paga in cassa' : 'donna gratis entro l’1:00, uomo paga in cassa') : 'atteso'}</small></span>
                   <button onClick={() => check(p.code)} disabled={busy}>Controlla</button>
                 </li>
               ))}

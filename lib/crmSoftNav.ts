@@ -1,5 +1,5 @@
 /** Pagine del CRM che si aprono senza ricarica. Export, accesso e uscita restano richieste normali. */
-const CRM_PAGE = /^((?:\/[a-z]{2}(?:-[a-z]{2})?)?\/crm)(?:\/(?:clienti|moduli|credentials|single-pass|customer\/[^/]+|contact\/[^/]+))?\/?$/i;
+const CRM_PAGE = /^((?:\/[a-z]{2}(?:-[a-z]{2})?)?\/crm)(?:\/(?:clienti|ingressi|moduli|credentials|single-pass|customer\/[^/]+|contact\/[^/]+))?\/?$/i;
 
 /**
  * Indirizzo da aprire con la navigazione veloce, oppure null se il browser deve fare da solo: altro sito,

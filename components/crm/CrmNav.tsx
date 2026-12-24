@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { crmNavItems, type CrmNavKey } from '@/lib/crmNav';
 
 /**
- * Barra del CRM: Diario | Clienti | Ordini | Commissioni e profitto | Recupero carrelli | Percorso lead | Lead da moduli | Ingressi QR | Analisi.
+ * Barra del CRM: Diario | Clienti | Ordini | Commissioni e profitto | Recupero carrelli | Percorso lead | Lead, tavoli e QR | Analisi.
  * Usa `next/link` con `prefetch={false}` per transizioni istantanee senza tempeste di prefetch RSC.
  */
 export default function CrmNav({ crmPath, active }: { crmPath: string; active?: CrmNavKey }) {

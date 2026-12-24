@@ -26,14 +26,14 @@
     "people_one": "1 persona",
     "people_n": "{n} personas",
     "free": "Bez maksas",
-    "prices_note": "Šīs ir vakara cenrāža cenas. Rezervējot pie mūsu konsjerža WhatsApp, klāt nāk Concierge pakalpojums un darījumu maksas (20%). Galdiņš ir paredzēts visām norādītajām personām, un pudeles izvēlas no kluba cenrāža.",
+    "prices_note": "Maksā Madison klubā tajā pašā vakarā, par šīm cenām un bez piemaksām. Sievietēm ieeja ar dzērienu ir bez maksas līdz 1.00, pēc tam 10 € ar dzērienu. Galdiņš ir paredzēts visām norādītajām personām, un pudeles izvēlas no kluba cenrāža.",
     "h2_whatsapp": "Kā rezervēt: apstiprinājums nāk tikai WhatsApp",
-    "wa_p": "Šim vakaram vietnē nav automātiskas pirkšanas: katra ieeja un katrs galdiņš ir derīgs tikai tad, kad to WhatsApp apstiprina mūsu konsjeržs. Tā mēs zinām, cik jūs esat, uz kāda vārda ierakstīt sarakstā un kur jūs nosēdināt.",
+    "wa_p": "Tiešsaistē nekas nav jāpērk: rezervē WhatsApp un maksā Madison klubā 26. decembra naktī. Atsūti mums vārdus, ierakstīsim jūs sarakstā, un katrs saņems savu QR kodu.",
     "wa_steps": [
       "Uzraksti WhatsApp uz +39 351 912 7047: „Aston × Circle klubā Madison, 26. decembris”.",
       "Norādi vārdu, cik jums ir meiteņu un cik puišu, un, ja gribat galdiņu, kuru.",
-      "Saņem apstiprinājumu ar kopsavilkumu un saiti drošam maksājumam.",
-      "Vakarā pie Madison durvīm parādi apstiprinājumu kopā ar derīgu personu apliecinošu dokumentu."
+      "Čatā saņem QR kodu katrai personai.",
+      "Vakarā pie Madison ieejas uzrādi QR kodu un derīgu dokumentu un samaksā uz vietas."
     ],
     "wa_cta": "Apstiprināt WhatsApp",
     "wa_warning": "Bez apstiprinājuma WhatsApp rezervācija nav derīga.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, sakopts un stilīgs tēls.",
       "Ar beisbola cepurēm un jostas somām iekšā nelaiž.",
       "Adrese: Madison Milano, Via Giovanni da Udine 28, 20156 Milāna (Villapizzone, viale Certosa apkaime).",
-      "Pēc pirkuma nauda netiek atmaksāta. Ja vakars tiek atcelts, atmaksa ir garantēta."
+      "Maksā uz vietas klubā, pasākuma vakarā."
     ],
     "h2_gallery": "Kāds Madison būs 26. decembra naktī",
     "gallery_note": "Attēlos redzams vakara noformējums.",
@@ -83,15 +83,15 @@
       ],
       [
         "Cik maksā ieeja?",
-        "Meitenēm ieeja bez maksas ar vienu dzērienu, puišiem 15 € ar vienu dzērienu. Tā jebkurā gadījumā jāapstiprina WhatsApp: +39 351 912 7047."
+        "Sievietēm ieeja ar dzērienu ir bez maksas līdz 1.00, pēc tam 10 € ar dzērienu. Vīriešiem 15 € ar dzērienu. Maksā pie ieejas."
       ],
       [
         "Cik maksā galdiņi un cik cilvēku pie tiem var sēdēt?",
-        "Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tonino 10 000 € 15 personām. Cenai klāt nāk Concierge pakalpojums un darījumu maksas (20%)."
+        "Pista 250 € 5 personām, Privé 600 € 6 personām, Super Privé 900 € 6 personām, Elite 3000 € 10 personām, Tonino 10 000 € 15 personām. Maksā Madison klubā, tajā pašā vakarā."
       ],
       [
         "Vai varu rezervēt tieši vietnē?",
-        "Nē. Šim vakaram rezervācija ir derīga tikai pēc mūsu konsjerža apstiprinājuma WhatsApp: +39 351 912 7047."
+        "Nē, rezervē WhatsApp pa numuru +39 351 912 7047: ierakstīsim jūs sarakstā un atsūtīsim QR kodus. Maksā vakarā Madison klubā."
       ],
       [
         "Kas spēlē?",

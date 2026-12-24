@@ -26,14 +26,14 @@
     "people_one": "1 person",
     "people_n": "{n} persona",
     "free": "Falas",
-    "prices_note": "Këto janë çmimet e listës së mbrëmjes. Kur rezervoni me concierge-n tonë në WhatsApp shtohet Shërbimi Concierge & tarifat e transaksionit (20%). Një tavolinë vlen për të gjithë personat e treguar, dhe shishet zgjidhen nga lista e lokalit.",
+    "prices_note": "Paguhet te Madison po atë natë, me këto çmime dhe pa shtesa. Vajzat hyjnë falas me një pije deri në orën 1:00, më pas 10 € me një pije. Një tavolinë vlen për të gjithë personat e treguar, dhe shishet zgjidhen nga lista e lokalit.",
     "h2_whatsapp": "Si të rezervoni: konfirmimi vjen vetëm në WhatsApp",
-    "wa_p": "Për këtë mbrëmje nuk ka blerje automatike në faqe: çdo hyrje dhe çdo tavolinë vlen vetëm kur e konfirmon concierge-i ynë në WhatsApp. Kështu dimë sa veta jeni, me çfarë emri t'ju shkruajmë në listë dhe ku t'ju ulim.",
+    "wa_p": "Nuk ka asgjë për të blerë online: rezervoni në WhatsApp dhe paguani te Madison natën e 26-ës. Na dërgoni emrat, ju vendosim në listë dhe secili merr kodin e vet QR.",
     "wa_steps": [
       "Shkruani në WhatsApp te +39 351 912 7047: «Aston × Circle në Madison, 26 dhjetor».",
       "Tregoni emrin, sa vajza dhe sa djem jeni, dhe nëse doni tavolinë, cilën.",
-      "Merrni konfirmimin me përmbledhjen dhe linkun për të paguar në mënyrë të sigurt.",
-      "Në mbrëmje tregoni konfirmimin në derën e Madison me një dokument të vlefshëm."
+      "Merrni në chat një kod QR për çdo person.",
+      "Atë natë tregoni kodin QR dhe një dokument të vlefshëm te dera e Madison dhe paguani aty."
     ],
     "wa_cta": "Konfirmo në WhatsApp",
     "wa_warning": "Pa konfirmimin në WhatsApp rezervimi nuk është i vlefshëm.",
@@ -60,7 +60,7 @@
       "Dress code: dress to impress, pamje e kujdesshme dhe në modë.",
       "Nuk hyhet me kapele bejsbolli dhe çanta beli.",
       "Adresa: Madison Milano, Via Giovanni da Udine 28, 20156 Milano (Villapizzone, zona e viale Certosa).",
-      "Pas blerjes nuk ka rimbursim. Nëse mbrëmja anulohet, rimbursimi është i garantuar."
+      "Paguhet drejtpërdrejt në lokal, natën e eventit."
     ],
     "h2_gallery": "Si do të jetë Madison natën e 26-të",
     "gallery_note": "Imazhet tregojnë dekorin e mbrëmjes.",
@@ -83,15 +83,15 @@
       ],
       [
         "Sa kushton hyrja?",
-        "Për vajzat hyrja është falas me një pije, për djemtë kushton 15 € me një pije. Gjithsesi duhet konfirmuar në WhatsApp te +39 351 912 7047."
+        "Vajzat hyjnë falas me një pije deri në orën 1:00, më pas kushton 10 € me një pije. Djemtë paguajnë 15 € me një pije. Paguhet në hyrje."
       ],
       [
         "Sa kushtojnë tavolinat dhe sa persona zënë?",
-        "Pista 250 € për 5 persona, Privé 600 € për 6, Super Privé 900 € për 6, Elite 3.000 € për 10, Tonino 10.000 € për 15. Te çmimi shtohet Shërbimi Concierge & tarifat e transaksionit (20%)."
+        "Pista 250 € për 5 persona, Privé 600 € për 6, Super Privé 900 € për 6, Elite 3.000 € për 10, Tonino 10.000 € për 15. Paguhet te Madison, po atë natë."
       ],
       [
         "A mund të rezervoj direkt në faqe?",
-        "Jo. Për këtë mbrëmje rezervimi vlen vetëm pas konfirmimit të concierge-it tonë në WhatsApp te +39 351 912 7047."
+        "Jo, rezervohet në WhatsApp në +39 351 912 7047: ju vendosim në listë dhe ju dërgojmë kodet QR. Paguhet atë natë te Madison."
       ],
       [
         "Kush luan?",
