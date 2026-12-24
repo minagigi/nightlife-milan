@@ -97,6 +97,7 @@ const COPY = {
 const RESUME_WAITS_MS = [0, 1500, 4000];
 /** Se WebRTC non parte entro questo tempo si passa al websocket. */
 const RTC_START_MS = 7000;
+const WS_START_MS = 10_000;
 
 type Session = {
   url: string;
@@ -335,11 +336,13 @@ export default function VoiceCall({
 
       // Una linea della telefonata. `line` distingue quella viva da una vecchia che si chiude in ritardo.
       let line = 0;
+      const payments: string[] = []; // dopo una ripresa Luis deve sapere se il link è già partito
       const connect = async (session: Session): Promise<VoiceConversation> => {
         line += 1;
-        let mineLine = line;
+        // Ogni tentativo ha il suo numero: chiudere quello arrivato tardi non deve chiudere la telefonata buona.
+        const makeOptions = (mineLine: number) => {
         const old = () => stale() || mineLine !== line;
-        const options = {
+        return {
         workletPaths: {
           rawAudioProcessor: '/voice/rawAudioProcessor.js',
           audioConcatProcessor: '/voice/audioConcatProcessor.js',
@@ -407,7 +410,9 @@ export default function VoiceCall({
               body: JSON.stringify({ token: waToken.current, slug, formule, email, eta, verifica }),
             }).catch(() => null);
             const data = ((await res?.json().catch(() => null)) || {}) as { message?: string };
-            return data.message || 'Link non creato: usa avvisa_team.';
+            const outcome = data.message || 'Link non creato: usa avvisa_team.';
+            if (/inviato|preparazione/.test(outcome)) payments.push(`${slug}: ${outcome}`);
+            return outcome;
           },
           salva_scheda: async (card: Record<string, string | undefined>) => {
             const res = await fetch('/api/voice/crm', {
@@ -448,10 +453,11 @@ export default function VoiceCall({
           else hangUp();
         },
         } satisfies Partial<Parameters<typeof sdk.Conversation.startSession>[0]>;
+        };
 
         if (session.rtc) {
           const attemptRtc = sdk.Conversation.startSession({
-            ...options,
+            ...makeOptions(line),
             conversationToken: session.rtc,
             connectionType: 'webrtc',
           }) as Promise<VoiceConversation>;
@@ -461,13 +467,17 @@ export default function VoiceCall({
           void attemptRtc.then((late) => late.endSession()).catch(() => {});
           if (stale() || !session.url) throw new Error('rtc');
           line += 1;
-          mineLine = line;
         }
-        return (await sdk.Conversation.startSession({
-          ...options,
+        const attemptWs = sdk.Conversation.startSession({
+          ...makeOptions(line),
           signedUrl: session.url,
           connectionType: 'websocket',
-        })) as VoiceConversation;
+        }) as Promise<VoiceConversation>;
+        const opened = await Promise.race([attemptWs, wait(WS_START_MS).then(() => null)]);
+        if (opened) return opened;
+        line += 1;
+        void attemptWs.then((late) => late.endSession()).catch(() => {});
+        throw new Error('ws');
       };
 
       const recover = async () => {
@@ -502,7 +512,7 @@ export default function VoiceCall({
               .join('\n')
               .slice(-3500);
             next.sendContextualUpdate(
-              `La linea era caduta: è la stessa telefonata, non ricominciare e non richiedere ciò che sai già. Finora vi siete detti:\n${said}`,
+              `La linea era caduta: è la stessa telefonata, non ricominciare e non richiedere ciò che sai già. Finora vi siete detti:\n${said}${payments.length ? `\nPagamenti già gestiti, non rifarli: ${payments.slice(-3).join(' | ').slice(0, 900)}` : ''}`,
             );
             setReconnecting(false);
             return;

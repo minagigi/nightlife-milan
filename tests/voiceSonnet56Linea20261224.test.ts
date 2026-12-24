@@ -118,3 +118,50 @@ test('la linea caduta riprende da sola, nella lingua della pagina, senza salvare
   assert.ok(!disconnect.includes('saveCall'));
   for (const f of ['session', 'wa-call']) assert.match(readFileSync(`app/api/voice/${f}/route.ts`, 'utf8'), /secret__gettone: token/);
 });
+
+test('la stessa richiesta di pagamento nella stessa chiamata crea un solo link', async () => {
+  delete process.env.BLOB_READ_WRITE_TOKEN; // archivio in memoria
+  process.env.STRIPE_SECRET_KEY = 'sk_test_finta';
+  const { POST } = await import('@/app/api/voice/pay/route');
+  const { reserveVoiceMinutes } = await import('@/lib/voice/limit');
+  const { buildVoiceNyeCatalog } = await import('@/lib/voice/nyeCatalog');
+  const { getOfficialVenueSkus, getVenueIdByEventSlug, isCheckoutItemAllowed } = await import('@/lib/single-pass/catalog');
+  const options = buildVoiceNyeCatalog('it').cards.flatMap((card) => {
+    const venue = getVenueIdByEventSlug(card.slug);
+    const sku = venue && getOfficialVenueSkus(venue).find((s) => s.venueId === venue && isCheckoutItemAllowed(s, 'venue').ok);
+    return sku ? [{ slug: card.slug, id: sku.id }] : [];
+  });
+  if (!options.length) return; // dopo Capodanno il listino è vuoto
+  const quota = await reserveVoiceMinutes(['prova-pagamento']);
+  assert.ok(quota.ok);
+  const token = makeVoiceWaToken('393330000001', 'it', 'Prova Rossi', quota.ok ? quota.call : '');
+  const pay = async (formule: string) => {
+    const res = await POST(new Request('https://nightlifemilan.com/api/voice/pay', {
+      method: 'POST',
+      headers: { origin: 'https://nightlifemilan.com', host: 'nightlifemilan.com', 'content-type': 'application/json' },
+      body: JSON.stringify({ token, slug: options[0].slug, formule }),
+    }));
+    return (await res.json()) as { message?: string };
+  };
+  const real = globalThis.fetch;
+  const keys: string[] = [];
+  globalThis.fetch = (async (url: string, init?: RequestInit) => {
+    assert.match(String(url), /^https:\/\/api\.stripe\.com\//);
+    keys.push(String((init?.headers as Record<string, string>)['Idempotency-Key']));
+    return new Response(JSON.stringify({ id: `cs_test_${keys.length}` }), { status: 200 });
+  }) as typeof fetch;
+  try {
+    assert.match(String((await pay(`${options[0].id}*2`)).message), /^Link inviato/);
+    assert.match(String((await pay(`${options[0].id}*2`)).message), /già stato inviato/);
+    assert.equal(keys.length, 1);
+    assert.match(keys[0], /^luis-[0-9a-f]{64}$/);
+  } finally {
+    globalThis.fetch = real;
+  }
+});
+
+test('un tentativo di linea arrivato tardi non chiude la telefonata buona', () => {
+  const code = readFileSync('components/voice/VoiceCall.tsx', 'utf8');
+  assert.ok(!/mineLine = line/.test(code));
+  assert.equal(code.match(/\.\.\.makeOptions\(line\)/g)?.length, 2);
+});

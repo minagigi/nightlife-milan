@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import { NextResponse } from 'next/server';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { checkOriginOrReject } from '@/lib/single-pass/apiHelpers';
@@ -124,6 +125,18 @@ export async function POST(request: Request) {
   const it = caller.lang === 'it';
   const feeName = `${it ? 'Servizio di Conciergerie & Transaction Fee' : 'Concierge Service & Transaction Fee'} (${Math.round(feeRate * 100)}%)`;
 
+  // Stessa richiesta nella stessa chiamata (linea ripresa, Luis che richiama lo strumento): il link è uno solo.
+  const payKey = `${slug}|${lines.map((l) => `${l.sku.id}*${l.qty}`).sort().join(',')}`;
+  const before = await readVoiceCall(caller.call).catch(() => null);
+  if (before?.paySessionId && before.payKey === payKey) {
+    return reply({
+      ok: true,
+      whatsapp: true,
+      totale: `${euro(baseCents + feeCents)} €`,
+      message: `Questo link è già stato inviato su WhatsApp in questa chiamata, totale ${euro(baseCents + feeCents)} €. Non richiamare lo strumento: di' al cliente di aprirlo da lì.`,
+    });
+  }
+
   const creds = await resolveStripeCredentials();
   if (!creds) return reply({ code: 'PAY_OFF', message: 'Pagamenti non disponibili ora: usa avvisa_team.' }, 503);
   const email = clip(body.email, 200);
@@ -153,7 +166,7 @@ export async function POST(request: Request) {
   form(params, 'ui_mode', 'custom');
   form(params, 'adaptive_pricing', { enabled: 'true' });
   form(params, 'wallet_options', { link: { display: 'never' } });
-  form(params, 'expires_at', Math.floor(Date.now() / 1000) + (23 * 60 + 55) * 60);
+  // Niente expires_at: Stripe dà già 24 ore, e i parametri restano uguali per la Idempotency-Key.
   form(params, 'metadata', metadata);
   form(params, 'payment_intent_data', { metadata });
   [...lines.map((l) => ({ name: `${card.name} · ${l.title}`.slice(0, 250), cents: l.sku.basePriceCents, qty: l.qty, desc: '' })),
@@ -174,10 +187,12 @@ export async function POST(request: Request) {
       Authorization: `Bearer ${creds.secretKey}`,
       'Content-Type': 'application/x-www-form-urlencoded',
       'Stripe-Version': STRIPE_VERSION,
+      ...(caller.call ? { 'Idempotency-Key': `luis-${crypto.createHash('sha256').update(`${caller.call}|${params}`).digest('hex')}` } : {}),
     },
     body: params,
     signal: AbortSignal.timeout(12000),
   }).catch(() => null);
+  if (res?.status === 409) return reply({ ok: true, message: 'Il link è già in preparazione: non richiamare lo strumento, arriva su WhatsApp.' });
   const session = res?.ok ? ((await res.json()) as { id?: string }) : null;
   if (!session?.id) {
     console.error('[voice] pay link refused', res?.status);
@@ -194,6 +209,7 @@ export async function POST(request: Request) {
   const sent = await enqueueWhatsappOutboxItem({ kind: 'customer_message', toDigits: caller.digits, device: 'secondo', text }).catch(
     () => ({ ok: false as const }),
   );
+  if (sent.ok) await patchVoiceCall(caller.call, { payKey }).catch(() => {});
   return reply({
     ok: true,
     whatsapp: sent.ok,

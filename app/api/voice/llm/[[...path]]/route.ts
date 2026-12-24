@@ -13,6 +13,8 @@ const perCall = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 3
 const MAX_BODY = 600_000;
 /** Oltre questo tempo senza la prima parola è meglio il modello di riserva. */
 const FIRST_WORD_MS = 4500;
+/** A frase iniziata, un silenzio così lungo di Anthropic è un guasto. */
+const STALL_MS = 8000;
 
 const fail = (status: number, code: string, detail = '') =>
   Response.json({ error: { message: detail || code, type: code } }, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -84,7 +86,8 @@ export async function POST(request: Request) {
   let complete = false;
   /** Legge il prossimo pezzo di Anthropic e lo rende già tradotto; null a flusso finito. */
   const next = async (): Promise<string | null> => {
-    const { done, value } = await reader.read();
+    const stall = setTimeout(() => abort.abort(), STALL_MS);
+    const { done, value } = await reader.read().finally(() => clearTimeout(stall));
     if (done) return null;
     buffer += decoder.decode(value, { stream: true });
     const rows = buffer.split('\n');
@@ -146,7 +149,7 @@ export async function POST(request: Request) {
           controller.enqueue(encoder.encode(piece));
           return;
         }
-        if (!complete) throw new Error('LLM_CUT');
+        if (!complete || stop === 'refusal' || stop === 'max_tokens') throw new Error(`LLM_CUT ${stop}`);
         controller.enqueue(encoder.encode(`data: ${JSON.stringify(usageChunk(id, usage))}\n\ndata: [DONE]\n\n`));
         controller.close();
         // Solo tempi e conteggi: mai quello che dicono il cliente o Luis.
