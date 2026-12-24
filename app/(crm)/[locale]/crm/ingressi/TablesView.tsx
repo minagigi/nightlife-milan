@@ -1,5 +1,5 @@
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
-import { nameKey, tableBookings, tableInfo, type Entry, type IngressiEvent, type TableBooking, type Ticket } from '@/lib/ingressi';
+import { nameKey, tableBookings, tableInfo, type BottleGroup, type Entry, type IngressiEvent, type TableBooking, type Ticket } from '@/lib/ingressi';
 import { collectTableAction, setTableAction } from './actions';
 
 const euro = (n: number) => new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' } as Intl.NumberFormatOptions).format(n);
@@ -10,11 +10,13 @@ const ESITO: Record<string, string> = {
 };
 
 /** Scheda «Tavoli»: chi ha prenotato, quanto deve pagare al locale e chi è già arrivato. */
-export default function TablesView({ event, tickets, entries, tables, esito, crmPath }: {
+export default function TablesView({ event, tickets, entries, tables, bottles, limits, esito, crmPath }: {
   event: IngressiEvent;
   tickets: Ticket[];
   entries: Record<string, Entry>;
   tables: ReturnType<typeof tableBookings>;
+  bottles: BottleGroup[];
+  limits: { gruppi: number; gruppiMax: number } | null;
   esito: unknown;
   crmPath: string;
 }) {
@@ -78,6 +80,29 @@ export default function TablesView({ event, tickets, entries, tables, esito, crm
           </ul>
         )}
       </section>
+
+      {limits && (
+        <section className="c360-card" aria-label="Gruppi di donne con bottiglia offerta">
+          <h2 className="c360-display">Gruppi di donne con bottiglia offerta ({limits.gruppi} di {limits.gruppiMax})</h2>
+          <p className="c360-muted">Da 5 donne in su, entrando entro l’1:00. Se annulli tutti i QR di un gruppo il suo tavolo torna libero.</p>
+          {bottles.length > 0 && (
+            <ul className="tav-list">
+              {bottles.map((b) => (
+                <li key={b.group}>
+                  <div>
+                    <b>{b.group}. {b.referent}</b>
+                    <a href={`https://wa.me/${b.phone}`} target="_blank" rel="noopener">+{b.phone}</a>
+                  </div>
+                  <div>
+                    <b>{b.people} donne, {b.inside} già {b.inside === 1 ? 'arrivata' : 'arrivate'}</b>
+                    <span>{b.guests.map((g) => `${g.name}${entries[g.code] ? ' (arrivata)' : ''}`).join(', ')}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
 
       {people.length > 0 && names.length > 0 && (
         <form action={setTableAction} className="c360-card c360-form-grid" aria-label="Assegna un tavolo">

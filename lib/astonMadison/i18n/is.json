@@ -1,8 +1,8 @@
 {
   "event": {
     "title": "Aston × Circle á Madison Milano: urban- og reggaetonkvöld, laugardaginn 26. desember",
-    "shortDescription": "Aðfaranótt sunnudagsins 27. desember, frá 00:00 til 05:00, opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: reggaeton, dembow og urban með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Bókað og staðfest eingöngu á WhatsApp +39 351 912 7047.",
-    "seoSummary": "Aston × Circle er urban- og reggaetonkvöldið á Madison Milano (Via Giovanni da Udine 28) aðfaranótt sunnudagsins 27. desember 2026, frá 00:00 til 05:00. Við plötuspilarana eru Willy El Coyote og Racca, sérstakur skipuleggjandi er Tonino Glory. Aðgangur fyrir konur frír með drykk, fyrir karla 15 € með drykk; borð Pista 250 € (5 manns), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tonino 10.000 € (15). Hver bókun gildir aðeins eftir staðfestingu á WhatsApp +39 351 912 7047.",
+    "shortDescription": "Aðfaranótt sunnudagsins 27. desember, frá 00:00 til 05:00, opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: reggaeton, dembow og urban með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle er urban- og reggaetonkvöldið á Madison Milano (Via Giovanni da Udine 28) aðfaranótt sunnudagsins 27. desember 2026, frá 00:00 til 05:00. Við plötuspilarana eru Willy El Coyote og Racca, sérstakur skipuleggjandi er Tonino Glory. Aðgangur fyrir konur frír með drykk, fyrir karla 15 € með drykk; borð Pista 250 € (5 manns), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tonino 10.000 € (15). Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Nóttina eftir jól skiptir Madison um ham",
     "intro_p1": "Madison við Via Giovanni da Udine 28 er rótgróinn dansstaður í norðvesturhluta Mílanó, með tvo stóra sali, svalir úr smíðajárni og upplýstan gosbrunn. Aðfaranótt sunnudagsins 27. desember tekur Aston, latin- og urbankvöldin, staðinn yfir ásamt Circle-hópnum. Dansað er frá 00:00 til 05:00: reggaeton, dembow, trap og urban frá fyrsta lagi til þess síðasta.",
@@ -27,7 +27,7 @@
     "people_n": "{n} manns",
     "free": "Frítt",
     "prices_note": "Greitt er á Madison sama kvöld, á þessu verði og án aukagjalda. Konur fá frítt inn með drykk til kl. 1:00, eftir það kostar 10 € með drykk. Borð gildir fyrir alla sem tilgreindir eru og flöskurnar eru valdar af verðlista staðarins.",
-    "h2_whatsapp": "Svona bókar þú: staðfestingin kemur eingöngu á WhatsApp",
+    "h2_whatsapp": "Karlar og borð: bókað á WhatsApp",
     "wa_p": "Það þarf ekkert að kaupa á netinu: þú bókar á WhatsApp og greiðir á Madison aðfaranótt 27. desember. Sendu okkur nöfnin, við setjum ykkur á listann og allir fá sinn eigin QR-kóða.",
     "wa_steps": [
       "Skrifaðu á WhatsApp í +39 351 912 7047: «Aston × Circle á Madison, 26. desember».",
@@ -91,7 +91,7 @@
       ],
       [
         "Get ég bókað beint á vefnum?",
-        "Nei, bókað er á WhatsApp í síma +39 351 912 7047: við setjum ykkur á listann og sendum QR-kóðana. Greitt er á Madison um kvöldið."
+        "Konur geta það: þær skilja eftir nafn og númer á þessari síðu og fá QR-kóðana strax. Karlar og borð bóka á WhatsApp í +39 351 912 7047. Ekkert er greitt á netinu."
       ],
       [
         "Hver spilar?",
@@ -132,7 +132,7 @@
       "Heim: klukkan 05:00 er neðanjarðarlestin lokuð, best að panta leigubíl fyrirfram."
     ],
     "h3_event": "Næsti viðburður: Aston × Circle, laugardaginn 26. desember",
-    "event_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison aftur með Aston × Circle: reggaeton, dembow og urban frá 00:00 til 05:00 með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Staðfest eingöngu á WhatsApp.",
+    "event_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison aftur með Aston × Circle: reggaeton, dembow og urban frá 00:00 til 05:00 með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 € upp í 10.000 €. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
     "event_cta": "Verð og bókun fyrir kvöldið",
     "h3_gallery": "Salir Madison",
     "gallery_alts": [
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Okkar tillaga 26. desember: Aston × Circle á Madison",
-    "p": "Nóttina eftir jól mælum við með Aston × Circle á Madison Milano, við Via Giovanni da Udine 28: laugardaginn 26. desember frá 00:00 til 05:00, reggaeton, dembow og perreo með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Stelpur fá frítt inn með drykk, strákar borga 15 € með drykk; borðin eru frá Pista á 250 € fyrir 5 manns upp í Tonino á 10.000 € fyrir 15. Bókað og staðfest eingöngu á WhatsApp í +39 351 912 7047.",
+    "p": "Nóttina eftir jól mælum við með Aston × Circle á Madison Milano, við Via Giovanni da Udine 28: laugardaginn 26. desember frá 00:00 til 05:00, reggaeton, dembow og perreo með Willy El Coyote og Racca, sérstakur skipuleggjandi Tonino Glory. Stelpur fá frítt inn með drykk, strákar borga 15 € með drykk; borðin eru frá Pista á 250 € fyrir 5 manns upp í Tonino á 10.000 € fyrir 15. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
     "cta_event": "Aston × Circle á Madison, 26. desember",
     "cta_venue": "Um Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -176,7 +176,7 @@
     "row_weekly": "Laugardagur 26. desember, 00:00-05:00",
     "row_prices": "Konur frítt · Karlar 15 EUR · Borð 250-10.000 EUR",
     "faq_q": "Hvaða reggaetonkvöld má ekki missa af 26. desember í Mílanó?",
-    "faq_a": "Aston × Circle á Madison Milano, við Via Giovanni da Udine 28, aðfaranótt sunnudagsins 27. desember frá 00:00 til 05:00, með Willy El Coyote og Racca. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 €. Staðfest á WhatsApp í +39 351 912 7047."
+    "faq_a": "Aston × Circle á Madison Milano, við Via Giovanni da Udine 28, aðfaranótt sunnudagsins 27. desember frá 00:00 til 05:00, með Willy El Coyote og Racca. Konur frítt inn með drykk, karlar 15 € með drykk, borð frá 250 €. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047."
   },
   "guide": {
     "title": "Urbankvöld í Mílanó: reggaeton, trap og hipphopp",
@@ -196,7 +196,7 @@
     "s1_p1": "Í Mílanó er «urban» orðið yfir það sem tvítugir hlusta í raun á: reggaeton og dembow, ítalskt trap, bandarískt hipphopp, R&B og afrobeats. Þetta er ekki einn staður og ekki eitt kvöld. Þetta er hringur nafna sem breytist viku frá viku, með gestum á aldrinum 18 til 30 ára sem flakka á milli klúbba eftir degi, plötusnúð og því hver situr í privé.",
     "s1_p2": "Þeir sem koma annars staðar frá leita oft að laugardegi og finna popp-kvöld. Raunverulega urbannóttin í Mílanó er fyrst og fremst á fimmtudögum og sunnudögum. Á laugardögum eru stóru opnanirnar, sérkvöldin og viðburðirnir með gestum. Í þessum leiðarvísi finnurðu kvöldin sem eru raunverulega til, klúbb fyrir klúbb, og hvernig þú bókar án þess að standa í röð.",
     "s1_h3_proposal": "Okkar tillaga 26. desember: Aston × Circle á Madison",
-    "s1_proposal_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: frá 00:00 til 05:00 reggaeton, dembow, trap og urban með Willy El Coyote, guest DJ, og Racca, og áhrifavaldinn Tonino Glory sem sérstakan skipuleggjanda. Staðurinn klæðir sig sem klúbbur í Vice City, eins og beint úr GTA VI, með borðin allt í kringum dansgólfið og Super Privé í kringum gosbrunninn. Stelpur frítt inn með drykk, strákar 15 € með drykk. Borð Pista 250 € fyrir 5, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Bókunin gildir aðeins eftir staðfestingu á WhatsApp.",
+    "s1_proposal_p": "Aðfaranótt sunnudagsins 27. desember opnar Madison við Via Giovanni da Udine 28 aftur með Aston × Circle: frá 00:00 til 05:00 reggaeton, dembow, trap og urban með Willy El Coyote, guest DJ, og Racca, og áhrifavaldinn Tonino Glory sem sérstakan skipuleggjanda. Staðurinn klæðir sig sem klúbbur í Vice City, eins og beint úr GTA VI, með borðin allt í kringum dansgólfið og Super Privé í kringum gosbrunninn. Stelpur frítt inn með drykk, strákar 15 € með drykk. Borð Pista 250 € fyrir 5, Privé 600 € fyrir 6, Super Privé 900 € fyrir 6, Elite 3.000 € fyrir 10, Tonino 10.000 € fyrir 15. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
     "s1_proposal_cta": "Verð og bókun fyrir Aston × Circle á Madison",
     "s1_venue_cta": "Svona er Madison",
     "h2_s2": "Fimmtudagur er urbannótt Mílanó",
@@ -327,7 +327,7 @@
       "Fyrir borð þarf nafnið að vera á þeim sem kemur fyrstur."
     ],
     "h2_s6": "Hvernig á að bóka og komast heim",
-    "s6_p1": "Einfaldast er að skrifa móttökuþjóninum okkar á WhatsApp í +39 351 912 7047. Segðu okkur kvöldið, hve mörg þið eruð og hvort þið viljið borð; við athugum laus pláss og sendum þér staðfestingu. Fyrir Aston × Circle á Madison er þetta eina leiðin til að bóka: bókunin gildir aðeins með staðfestingu á WhatsApp.",
+    "s6_p1": "Einfaldast er að skrifa móttökuþjóninum okkar á WhatsApp í +39 351 912 7047. Segðu okkur kvöldið, hve mörg þið eruð og hvort þið viljið borð; við athugum laus pláss og sendum þér staðfestingu. Aston × Circle, 26/12. Konur: QR-kóði strax á síðunni. Karlar og borð: WhatsApp +39 351 912 7047.",
     "s6_steps": [
       "Veldu kvöld og klúbb úr þessum leiðarvísi.",
       "Skrifaðu á WhatsApp með nafni kvöldsins, dagsetningu og fjölda.",
@@ -363,5 +363,41 @@
     ],
     "s3_p3": "Milli jóla og nýárs þrengist urbandagatalið. 26. desember, Santo Stefano (annar í jólum), er frídagur um alla Ítalíu, og Aston × Circle á Madison ber einmitt upp á þá nótt, þegar borgin vill út eftir tvo daga af fjölskylduboðum. Á gamlárskvöld eru sérstök reggaeton- og hipphoppkvöld, með kvöldverði eða bara klúbbi: þú finnur þau á síðunni um latin-, reggaeton- og hipphopp-áramót, með uppfærðum verðum og framboði. Ef þú vilt fara bæði kvöldin, bókaðu 26. og 31. saman: með einum skilaboðum á WhatsApp tökum við frá pláss fyrir þig bæði kvöldin.",
     "s3_p3_cta": "Latin-, reggaeton- og hipphopp-áramót í Mílanó"
+  },
+  "women": {
+    "h2": "Konur: frítt inn og QR-kóði strax",
+    "lead": "Frítt með drykk ef þú ert komin inn fyrir 1:00. Skildu eftir nafn og númer og þú færð QR-kóðann þinn hér og einn fyrir hverja vinkonu.",
+    "bottle_t": "Eruð þið 5 eða fleiri?",
+    "bottle_p": "Borð með ókeypis flösku fyrir fyrstu 20 kvennahópana sem eru komnir inn fyrir 1:00.",
+    "name": "Fullt nafn",
+    "phone": "WhatsApp-númer",
+    "phone_hint": "Ef númerið er ekki ítalskt skaltu breyta landsnúmerinu +39.",
+    "people": "Hvað eruð þið margar, að þér meðtalinni",
+    "submit": "Fá QR-kóðana",
+    "sending": "Augnablik…",
+    "legal": "Aðeins fyrir konur 18 ára og eldri, með skilríki. Með því að senda samþykkir þú að fá WhatsApp-skilaboð um þetta kvöld.",
+    "err_name": "Skrifaðu fullt nafn.",
+    "err_phone": "Athugaðu númerið: við þurfum farsímanúmer með landsnúmeri.",
+    "err_retry": "Þetta tókst ekki. Reyndu aftur eftir mínútu eða skrifaðu okkur á WhatsApp.",
+    "already": "Þetta númer er þegar á listanum. QR-kóðarnir eru í WhatsApp-spjallinu eða í símanum sem þú skráðir þig með. Ef þú finnur þá ekki skaltu skrifa okkur og við sendum þá aftur.",
+    "full": "Kvennalistinn á síðunni er fullur. Skrifaðu okkur á WhatsApp.",
+    "wa": "Skrifaðu okkur á WhatsApp",
+    "done": "{name}, þú ert á listanum",
+    "qr_note": "Þessi QR-kóði gildir fyrir einn. Taktu skjáskot og sýndu það við dyrnar ásamt skilríkjum.",
+    "bottle_ok": "Borðið með ókeypis flöskunni er ykkar ef þið eruð komnar inn fyrir 1:00.",
+    "bottle_gone": "Öllum 20 borðunum með ókeypis flösku hefur verið úthlutað. Frítt inn og drykkur gildir áfram fyrir ykkur allar.",
+    "friends_h": "QR-kóðar vinkvenna þinna",
+    "friends_p": "Sendu hverri sinn hlekk: hún opnar hann, skrifar nafnið sitt og fær QR-kóðann.",
+    "friend_n": "Vinkona {n}",
+    "share": "Senda hlekk",
+    "copied": "Hlekkur afritaður",
+    "missing": "Nafn vantar",
+    "share_text": "Þú ert á listanum fyrir Aston × Circle á Madison 26. desember. Opnaðu hlekkinn og skrifaðu nafnið þitt:",
+    "f_title": "{name} setti þig á listann",
+    "f_lead": "Frítt inn með drykk ef þú ert komin inn fyrir 1:00. Skrifaðu fullt nafn til að fá QR-kóðann þinn.",
+    "f_once": "Nafnið er aðeins hægt að skrifa einu sinni: athugaðu það áður en þú sendir.",
+    "f_submit": "Fá QR-kóðann minn",
+    "f_invalid": "Þessi hlekkur er ekki gildur. Biddu vinkonu þína að senda hann aftur.",
+    "wa_text": "Hæ, ég er á listanum fyrir Aston × Circle á Madison en finn ekki QR-kóðana."
   }
 }

@@ -50,7 +50,7 @@ export type MetaCustomData = {
 };
 
 const SENSITIVE_PATH_RE =
-  /(^|\/)(thank-you|account|crm|analytics|checkout\/pay|booking\/success)(\/|$)/i;
+  /(^|\/)(thank-you|account|crm|ingressi|analytics|checkout\/pay|booking\/success)(\/|$)/i;
 const SAFE_QUERY_RE = /^(utm_[a-z_]+|fbclid|gclid|gbraid|wbraid|gad_source|gad_campaignid|srsltid|ttclid|_gl|(campaign|adset|ad)_id|placement|site_source_name|igshid|igsh|mibextid)$/i;
 
 /** I cookie _fbp e _fbc durano 90 giorni, come quelli scritti da fbq. */

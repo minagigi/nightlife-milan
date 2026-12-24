@@ -22,6 +22,8 @@ export type IngressiEvent = {
   freeUntil: string;
   /** Prezzo e posti di ogni tavolo; `single`: ce n'è uno solo. */
   tables?: Record<string, { eur: number; seats: number; single?: boolean }>;
+  /** Donne: tetto dei QR, e primi gruppi (da `groupMin` in su) col tavolo e la bottiglia offerta. */
+  women?: { max: number; groups: number; groupMin: number };
 };
 
 export const INGRESSI_EVENTS: IngressiEvent[] = [
@@ -40,6 +42,7 @@ export const INGRESSI_EVENTS: IngressiEvent[] = [
       'Tavolo Elite': { eur: 3000, seats: 10 },
       'Tavolo Tonino': { eur: 10000, seats: 15, single: true },
     },
+    women: { max: 1000, groups: 20, groupMin: 5 },
   },
   {
     id: 'prova',
@@ -48,6 +51,7 @@ export const INGRESSI_EVENTS: IngressiEvent[] = [
     opens: '2026-01-01T00:00:00+01:00',
     closes: '2030-01-01T00:00:00+01:00',
     freeUntil: '2030-01-01T00:00:00+01:00',
+    women: { max: 1000, groups: 20, groupMin: 5 },
   },
 ];
 
@@ -71,15 +75,21 @@ export type Ticket = {
   invite?: boolean;
   /** Persone della prenotazione, anche quelle di cui manca il nome. */
   party?: number;
+  /** Da dove arriva: `sito` = modulo delle donne nella pagina evento. Assente = WhatsApp o CRM. */
+  origin?: 'sito';
+  /** Lingua della pagina in cui si è registrata, per i messaggi. */
+  lang?: string;
+  /** Gruppo di donne con tavolo e bottiglia offerta: numero del gruppo, da 1 a `women.groups`. */
+  bottle?: number;
   createdAt: string;
 };
-type ListDoc = { tickets: Ticket[] };
+export type ListDoc = { tickets: Ticket[] };
 export type Entry = { at: string; by: string };
 type EntriesDoc = { entries: Record<string, Entry> };
 
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const CODE_RE = /(?:^|[^A-Z0-9])((?:AM|PV)[A-HJ-KMNP-Z2-9]{10})(?![A-Z0-9])/;
-const MAX_TICKETS = 6000;
+export const MAX_TICKETS = 6000;
 export const MAX_PEOPLE = 20;
 
 /** «2 × Tavolo Pista» vale due tavoli. Null se il tavolo non è nel listino della serata. */
@@ -96,7 +106,7 @@ export const tableDue = (t: Ticket): boolean => Boolean(t.table) && !t.payment &
 /** Ingresso singolo da pagare in cassa: chi è a un tavolo ha l'ingresso compreso. */
 export const paysAtDoor = (t: Ticket): boolean => Boolean(t.door) && !t.table;
 
-const listPath = (e: IngressiEvent) => `crm/v1/ingressi/${e.id}/lista.json`;
+export const listPath = (e: IngressiEvent) => `crm/v1/ingressi/${e.id}/lista.json`;
 const entriesPath = (e: IngressiEvent) => `crm/v1/ingressi/${e.id}/entrati.json`;
 
 export const findEvent = (id: unknown): IngressiEvent | undefined => INGRESSI_EVENTS.find((e) => e.id === id);
@@ -107,7 +117,7 @@ export function readCode(raw: unknown): string {
   return typeof raw === 'string' ? CODE_RE.exec(raw.slice(0, 300).toUpperCase())?.[1] || '' : '';
 }
 
-function newCode(e: IngressiEvent): string {
+export function newCode(e: IngressiEvent): string {
   let s = e.prefix;
   for (let i = 0; i < 10; i++) s += ALPHABET[crypto.randomInt(ALPHABET.length)];
   return s;
@@ -129,6 +139,8 @@ export type IssueInput = {
   /** Persone della prenotazione dette in chat; 0 se non si sa. */
   party: number;
   invite: boolean;
+  /** Gruppo di sole donne: chiede uno dei tavoli con bottiglia offerta, se ce ne sono ancora. */
+  bottle: boolean;
 };
 
 export function readIssueInput(raw: unknown): IssueInput | null {
@@ -153,7 +165,7 @@ export function readIssueInput(raw: unknown): IssueInput | null {
   // Senza nomi va bene solo un pagamento, o il numero di persone da aggiornare.
   const table = clean(r.table, 60);
   if (!people.length && !(payment && seats) && !((party || table) && !payment)) return null;
-  return { phone, payment, people, seats, party, invite, referent: clean(r.referent, 80), table };
+  return { phone, payment, people, seats, party, invite, bottle: r.bottle === true, referent: clean(r.referent, 80), table };
 }
 
 /**
@@ -178,6 +190,38 @@ export function reserveTable(tickets: Ticket[], event: IngressiEvent, phone: str
     if (!seated.has(t.code)) return { ...base, table: '', ...(t.invite && !table ? { invite: true } : {}) };
     return { ...base, table, ...(cash ? { cash } : {}) };
   });
+}
+
+const isUnnamed = (t: Ticket) => /^Ospite \d+ di /.test(t.name);
+/** QR preso sul sito per un'amica che non ha ancora scritto il suo nome. */
+export const awaitsName = (t: Ticket): boolean => t.origin === 'sito' && t.status === 'valido' && isUnnamed(t);
+
+const live = (tickets: Ticket[]) => tickets.filter((t) => t.status !== 'annullato');
+export const womenCount = (tickets: Ticket[]): number => live(tickets).filter((t) => t.sex === 'D').length;
+const bottleNumbers = (tickets: Ticket[]) => new Set(live(tickets).flatMap((t) => (t.bottle ? [t.bottle] : [])));
+
+/** Tetti delle donne e quanto ne è già andato; null se la serata non li ha. */
+export function womenLimits(event: IngressiEvent, tickets: Ticket[]) {
+  if (!event.women) return null;
+  return { donneMax: event.women.max, donne: womenCount(tickets), gruppiMax: event.women.groups, gruppi: bottleNumbers(tickets).size };
+}
+
+/**
+ * Pura: dà al gruppo di un numero il primo tavolo con bottiglia libero. Va chiamata dentro la scrittura della lista:
+ * sito e WhatsApp contano così gli stessi 20 tavoli. Se sono finiti, o il gruppo è piccolo, la lista resta com'è.
+ */
+export function grantBottle(tickets: Ticket[], event: IngressiEvent, phone: string): Ticket[] {
+  const mine = live(tickets).filter((t) => t.phone === phone);
+  const people = Math.max(mine.length, ...mine.map((t) => t.party || 0));
+  if (!event.women || people < event.women.groupMin) return tickets;
+  const taken = bottleNumbers(tickets);
+  let n = mine.find((t) => t.bottle)?.bottle || 0;
+  if (!n) {
+    if (taken.size >= event.women.groups) return tickets;
+    for (n = 1; taken.has(n); n++);
+  }
+  if (mine.every((t) => t.bottle === n)) return tickets;
+  return tickets.map((t) => (t.phone === phone && t.status !== 'annullato' ? { ...t, bottle: n } : t));
 }
 
 /** Pura: aggiorna la lista e torna i biglietti della richiesta. Ripeterla non crea doppioni. */
@@ -207,6 +251,7 @@ export function applyIssue(
     return { tickets: [...tickets, ticket], issued: [ticket] };
   }
   const party = input.party || mine.find((t) => t.party)?.party || 0;
+  const bottle = live(mine).find((t) => t.bottle)?.bottle;
   // Chi risponde non è più un invito in sospeso.
   const next = tickets.map((t) => {
     if (t.phone !== phone || (!t.invite && (!party || t.party === party))) return t;
@@ -228,10 +273,18 @@ export function applyIssue(
     const key = nameKey(name);
     let at = next.findIndex((t) => t.phone === phone && t.status !== 'annullato' && nameKey(t.name) === key);
     // Stesso codice, cambia solo il nome: l'invito intestato al soprannome, o l'«Ospite n» già pagato che ora ha un nome.
+    // Chi si è registrata sul sito e in chat scrive solo il nome di battesimo è sempre lei.
+    if (at < 0 && !payment) {
+      const words = key.split(' ');
+      at = next.findIndex((t) => t.origin === 'sito' && t.phone === phone && t.status === 'valido' && !isUnnamed(t) && words.every((w) => w.length > 2 && nameKey(t.name).split(' ').includes(w)));
+      if (at >= 0) name = next[at].name;
+    }
     const renamed = at < 0;
     if (renamed && fromInvite && pending) at = next.findIndex((t) => t.code === pending);
     else if (renamed && !payment) {
       at = next.findIndex((t) => t.phone === phone && t.status === 'valido' && Boolean(t.payment) && !t.sex && /^Ospite \d+ di /.test(t.name) && (Boolean(t.table) || sex !== 'D'));
+      // L'amica il cui nome arriva in chat prende il QR già dato sul sito, mai un secondo.
+      if (at < 0 && sex !== 'U') at = next.findIndex((t) => t.phone === phone && awaitsName(t) && !issued.includes(t));
     }
     const old = at >= 0 ? next[at] : null;
     // Un posto già pagato con un altro acquisto resta com'è.
@@ -253,6 +306,9 @@ export function applyIssue(
       ...(old?.cash ? { cash: old.cash } : {}),
       ...(status === 'valido' && unpaid && finalSex !== 'D' ? { door: true } : {}),
       ...(party ? { party } : {}),
+      ...(old?.origin ? { origin: old.origin } : {}),
+      ...(old?.lang ? { lang: old.lang } : {}),
+      ...(bottle ? { bottle } : {}),
       createdAt: old?.createdAt || now,
     };
     if (at >= 0) next[at] = ticket;
@@ -305,8 +361,10 @@ export async function issueTickets(event: IngressiEvent, input: IssueInput): Pro
     const before = cur?.tickets || [];
     const out = applyIssue(before, input, () => newCode(event), new Date().toISOString(), event);
     if (out.tickets.length > MAX_TICKETS) throw new Error('LISTA_PIENA');
-    issued = out.issued;
-    return out.tickets === before ? null : { tickets: out.tickets };
+    const tickets = input.bottle ? grantBottle(out.tickets, event, input.phone) : out.tickets;
+    const codes = new Set(out.issued.map((t) => t.code));
+    issued = tickets === out.tickets ? out.issued : tickets.filter((t) => codes.has(t.code));
+    return tickets === before ? null : { tickets };
   });
   return issued;
 }
@@ -388,6 +446,8 @@ export type DoorResult = {
   door?: boolean;
   /** Tavolo prenotato ancora da incassare: il totale, una volta sola per tutto il gruppo. */
   tableDue?: { eur: number; seats: number; inside: number };
+  /** Gruppo di donne con tavolo e bottiglia offerta: numero del gruppo, persone e quante erano già dentro. */
+  bottle?: { group: number; people: number; inside: number };
   eventName?: string;
 };
 
@@ -414,6 +474,10 @@ export async function checkIn(code: string, by: string, now = new Date()): Promi
   const info = tableDue(ticket) && tableInfo(event, ticket.table);
   const inside = list.filter((t) => t.phone === ticket.phone && t.table === ticket.table && t.code !== code && entered[t.code]).length;
   const due = info ? { tableDue: { eur: info.eur, seats: info.seats, inside } } : {};
+  if (ticket.bottle) {
+    const group = live(list).filter((t) => t.bottle === ticket.bottle);
+    Object.assign(due, { bottle: { group: ticket.bottle, people: Math.max(group.length, ...group.map((t) => t.party || 0)), inside: group.filter((t) => t.code !== code && entered[t.code]).length } });
+  }
   return seen ? { ...base, ...due, outcome: 'gia_entrato', at: seen.at } : { ...base, ...due, outcome: 'entra', at, late, door };
 }
 
@@ -439,20 +503,20 @@ export async function searchDoor(event: IngressiEvent, q: string) {
       return t.status !== 'annullato' && words.every((w) => parts.some((p) => p.startsWith(w)));
     })
     .slice(0, 25)
-    .map((t) => ({ code: t.code, name: t.name, sex: t.sex, table: t.table, status: t.status, door: paysAtDoor(t), due: tableDue(t), in: Boolean(entries[t.code]) }));
+    .map((t) => ({ code: t.code, name: t.name, sex: t.sex, table: t.table, status: t.status, door: paysAtDoor(t), due: tableDue(t), bottle: t.bottle, in: Boolean(entries[t.code]) }));
 }
 
 /** Persone, non QR: per ogni numero di telefono vale il maggiore tra quante ne ha dette in chat e i nomi in lista. */
 export function peopleTotals(tickets: Ticket[]) {
-  const bookings = new Map<string, { names: number; party: number; invite: boolean }>();
+  const bookings = new Map<string, { qr: number; names: number; party: number; invite: boolean }>();
   for (const t of tickets) {
     if (t.status === 'annullato') continue;
-    const b = bookings.get(t.phone) || { names: 0, party: 0, invite: true };
-    bookings.set(t.phone, { names: b.names + 1, party: Math.max(b.party, t.party || 0), invite: b.invite && Boolean(t.invite) });
+    const b = bookings.get(t.phone) || { qr: 0, names: 0, party: 0, invite: true };
+    bookings.set(t.phone, { qr: b.qr + 1, names: b.names + Number(!awaitsName(t)), party: Math.max(b.party, t.party || 0), invite: b.invite && Boolean(t.invite) });
   }
   const out = { totale: 0, confermate: 0, invitate: 0, senzaNome: 0, prenotazioni: bookings.size };
   for (const b of bookings.values()) {
-    const people = Math.max(b.names, b.party);
+    const people = Math.max(b.qr, b.party);
     out.totale += people;
     out.senzaNome += people - b.names;
     out[b.invite ? 'invitate' : 'confermate'] += people;
@@ -482,8 +546,6 @@ export function ticketStatusLabel(t: Ticket, entry?: Entry): string {
   return t.door ? 'Paga all’ingresso' : 'Atteso';
 }
 
-const isUnnamed = (t: Ticket) => /^Ospite \d+ di /.test(t.name);
-
 /** La prenotazione di una persona nella lista della serata, dai suoi numeri di telefono. */
 export function bookingOf(tickets: Ticket[], phones: string[], holder: string): GuestListBooking | null {
   const mine = new Set(phones.map((p) => normalizeWhatsappDigits(p)).filter(Boolean));
@@ -495,6 +557,21 @@ export function bookingOf(tickets: Ticket[], phones: string[], holder: string): 
     .sort((a, b) => Number(nameKey(b.name) === first) - Number(nameKey(a.name) === first));
   const { totale } = peopleTotals(live);
   return { guests, people: totale, missing: Math.max(0, totale - guests.length), invitedOnly: live.every((t) => t.invite) };
+}
+
+export type BottleGroup = { group: number; phone: string; referent: string; people: number; inside: number; guests: Ticket[] };
+
+/** I gruppi di donne col tavolo e la bottiglia offerta, in ordine di numero. */
+export function bottleGroups(tickets: Ticket[], entries: Record<string, Entry>): BottleGroup[] {
+  const groups = new Map<number, Ticket[]>();
+  for (const t of live(tickets)) if (t.bottle) groups.set(t.bottle, [...(groups.get(t.bottle) || []), t]);
+  return [...groups]
+    .map(([group, guests]) => ({
+      group, guests, phone: guests[0].phone, referent: guests[0].referent || guests[0].name,
+      people: Math.max(guests.length, ...guests.map((t) => t.party || 0)),
+      inside: guests.filter((t) => entries[t.code]).length,
+    }))
+    .sort((a, b) => a.group - b.group);
 }
 
 export type TableBooking = {
@@ -541,9 +618,9 @@ export function ingressiStats(tickets: Ticket[], entries: Record<string, Entry>)
     daDefinire: (t: Ticket) => !t.sex && !t.payment && !t.table,
     tavoli: (t: Ticket) => Boolean(t.table),
   };
-  const live = tickets.filter((t) => t.status === 'valido');
+  const valid = tickets.filter((t) => t.status === 'valido');
   const count = (f: (t: Ticket) => boolean) => {
-    const rows = live.filter(f);
+    const rows = valid.filter(f);
     return { attesi: rows.length, entrati: rows.filter((t) => entries[t.code]).length };
   };
   return {
@@ -554,13 +631,14 @@ export function ingressiStats(tickets: Ticket[], entries: Record<string, Entry>)
     daDefinire: count(groups.daDefinire),
     tavoli: count(groups.tavoli),
     allaPorta: count(paysAtDoor),
+    dalSito: count((t) => t.origin === 'sito'),
     daPagare: tickets.filter((t) => t.status === 'da_pagare').length,
   };
 }
 
 /* ---------- accesso di chi sta alla porta: PIN, senza vedere il CRM ---------- */
 export const DOOR_COOKIE = 'nlm_porta';
-const sign = (what: string) => crypto.createHmac('sha256', crmSyncSecret()).update(`ingressi:${what}`).digest();
+export const sign = (what: string) => crypto.createHmac('sha256', crmSyncSecret()).update(`ingressi:${what}`).digest();
 
 /** Otto cifre ricavate dal segreto del server: niente da salvare, si legge nel CRM. */
 export function doorPin(): string {
@@ -569,7 +647,7 @@ export function doorPin(): string {
 }
 export const doorToken = (): string => sign(`cookie:${doorPin()}`).toString('base64url');
 
-const same = (a: string, b: string): boolean => {
+export const same = (a: string, b: string): boolean => {
   const h = (v: string) => crypto.createHash('sha256').update(v).digest();
   return Boolean(b) && crypto.timingSafeEqual(h(a), h(b));
 };

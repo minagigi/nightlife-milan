@@ -1,8 +1,8 @@
 {
   "event": {
     "title": "Aston × Circle v Madison Milano: urban in reggaeton noč, sobota, 26. december",
-    "shortDescription": "V noči s sobote, 26., na nedeljo, 27. decembra, od 00:00 do 05:00, se Madison na Via Giovanni da Udine 28 znova odpre z Aston × Circle: reggaeton, dembow in urban z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 € do 10.000 €. Rezervacija in potrditev samo prek WhatsAppa +39 351 912 7047.",
-    "seoSummary": "Aston × Circle je urban in reggaeton zabava v Madison Milano (Via Giovanni da Udine 28) v noči s sobote, 26., na nedeljo, 27. decembra 2026, od 00:00 do 05:00. Za mešalno mizo bosta Willy El Coyote in Racca, posebni organizator je Tonino Glory. Vstop za ženske brezplačen s pijačo, za moške 15 € s pijačo; mize Pista 250 € (5 oseb), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tonino 10.000 € (15). Vsaka rezervacija velja šele po potrditvi prek WhatsAppa +39 351 912 7047.",
+    "shortDescription": "V noči s sobote, 26., na nedeljo, 27. decembra, od 00:00 do 05:00, se Madison na Via Giovanni da Udine 28 znova odpre z Aston × Circle: reggaeton, dembow in urban z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 € do 10.000 €. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle je urban in reggaeton zabava v Madison Milano (Via Giovanni da Udine 28) v noči s sobote, 26., na nedeljo, 27. decembra 2026, od 00:00 do 05:00. Za mešalno mizo bosta Willy El Coyote in Racca, posebni organizator je Tonino Glory. Vstop za ženske brezplačen s pijačo, za moške 15 € s pijačo; mize Pista 250 € (5 oseb), Privé 600 € (6), Super Privé 900 € (6), Elite 3.000 € (10), Tonino 10.000 € (15). Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Noč po božiču Madison spremeni podobo",
     "intro_p1": "Madison na Via Giovanni da Udine 28 je zgodovinski plesni lokal na severozahodu Milana, z dvema velikima dvoranama, balkonom iz kovanega železa in svojo osvetljeno fontano. V noči s sobote, 26., na nedeljo, 27. decembra ga prevzame Aston, latino in urban format, skupaj s skupnostjo Circle. Pleše se od 00:00 do 05:00: reggaeton, dembow, trap in urban od prve do zadnje pesmi.",
@@ -27,7 +27,7 @@
     "people_n": "{n} oseb",
     "free": "Brezplačno",
     "prices_note": "Plača se v Madisonu isti večer, po teh cenah in brez doplačil. Ženske imajo do 1.00 prost vstop s pijačo, potem je 10 € s pijačo. Miza velja za vse navedene osebe, steklenice pa izberete s cenika lokala.",
-    "h2_whatsapp": "Kako rezervirati: potrditev pride samo prek WhatsAppa",
+    "h2_whatsapp": "Moški in mize: rezervacija prek WhatsAppa",
     "wa_p": "Na spletu ni treba ničesar kupiti: rezervirate prek WhatsAppa in plačate v Madisonu v noči 26. decembra. Pošljite nam imena, vpišemo vas na seznam in vsak dobi svojo kodo QR.",
     "wa_steps": [
       "Pišite na WhatsApp na +39 351 912 7047: «Aston × Circle v Madison, 26. december».",
@@ -91,7 +91,7 @@
       ],
       [
         "Lahko rezerviram neposredno na spletni strani?",
-        "Ne, rezervira se prek WhatsAppa na +39 351 912 7047: vpišemo vas na seznam in pošljemo kode QR. Plača se tisti večer v Madisonu."
+        "Ženske lahko: na tej strani pustijo ime in številko in takoj dobijo kode QR. Moški in mize rezervirajo prek WhatsAppa na +39 351 912 7047. Na spletu se nič ne plača."
       ],
       [
         "Kdo vrti?",
@@ -132,7 +132,7 @@
       "Domov: ob 05:00 je metro zaprt, zato je taksi bolje rezervirati vnaprej."
     ],
     "h3_event": "Naslednji dogodek: Aston × Circle, sobota, 26. december",
-    "event_p": "V noči s sobote, 26., na nedeljo, 27. decembra se Madison znova odpre z Aston × Circle: reggaeton, dembow in urban od 00:00 do 05:00 z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 € do 10.000 €. Potrdi se samo prek WhatsAppa.",
+    "event_p": "V noči s sobote, 26., na nedeljo, 27. decembra se Madison znova odpre z Aston × Circle: reggaeton, dembow in urban od 00:00 do 05:00 z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 € do 10.000 €. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
     "event_cta": "Cene in rezervacija za ta večer",
     "h3_gallery": "Dvorane Madisona",
     "gallery_alts": [
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Naš predlog za 26. december: Aston × Circle v Madisonu",
-    "p": "Za noč po božiču predlagamo Aston × Circle v Madison Milano, na Via Giovanni da Udine 28: sobota, 26. december, od 00:00 do 05:00, reggaeton, dembow in perreo z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Dekleta imajo brezplačen vstop s pijačo, fantje plačajo 15 € s pijačo; mize gredo od Pista za 250 € za 5 oseb do Tonino za 10.000 € za 15. Rezervacija in potrditev samo prek WhatsAppa na +39 351 912 7047.",
+    "p": "Za noč po božiču predlagamo Aston × Circle v Madison Milano, na Via Giovanni da Udine 28: sobota, 26. december, od 00:00 do 05:00, reggaeton, dembow in perreo z DJ-jema Willy El Coyote in Racca, posebni organizator Tonino Glory. Dekleta imajo brezplačen vstop s pijačo, fantje plačajo 15 € s pijačo; mize gredo od Pista za 250 € za 5 oseb do Tonino za 10.000 € za 15. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
     "cta_event": "Aston × Circle v Madisonu, 26. december",
     "cta_venue": "O lokalu Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -176,7 +176,7 @@
     "row_weekly": "Sobota, 26. december, 00:00-05:00",
     "row_prices": "Ženske brezplačno · Moški 15 EUR · Mize 250-10.000 EUR",
     "faq_q": "Katere reggaeton zabave 26. decembra v Milanu ne smete zamuditi?",
-    "faq_a": "Aston × Circle v Madison Milano, na Via Giovanni da Udine 28, v noči s sobote, 26., na nedeljo, 27. decembra od 00:00 do 05:00, z DJ-jema Willy El Coyote in Racca. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 €. Potrdi se prek WhatsAppa na +39 351 912 7047."
+    "faq_a": "Aston × Circle v Madison Milano, na Via Giovanni da Udine 28, v noči s sobote, 26., na nedeljo, 27. decembra od 00:00 do 05:00, z DJ-jema Willy El Coyote in Racca. Ženske brezplačno s pijačo, moški 15 € s pijačo, mize od 250 €. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047."
   },
   "guide": {
     "title": "Urban zabave v Milanu: reggaeton, trap in hip hop",
@@ -196,7 +196,7 @@
     "s1_p1": "V Milanu je «urban» beseda, ki združuje tisto, kar dvajsetletniki res poslušajo: reggaeton in dembow, italijanski trap, ameriški hip hop, R&B in afrobeats. Ni en lokal in ni ena sama zabava. Je krog imen, ki se menjajo iz tedna v teden, s publiko med 18 in 30 leti, ki se seli iz kluba v klub glede na dan, DJ-ja in na to, kdo sedi v privéju.",
     "s1_p2": "Kdor pride od drugod, pogosto išče soboto in najde komercialne zabave. Prava urban noč je v Milanu predvsem ob četrtkih in nedeljah. Ob sobotah ostanejo velika odprtja, posebne zabave in dogodki z gosti. V tem vodniku najdete zabave, ki res obstajajo, klub za klubom, in kako rezervirati brez čakanja v vrsti.",
     "s1_h3_proposal": "Naš predlog za 26. december: Aston × Circle v Madisonu",
-    "s1_proposal_p": "V noči s sobote, 26., na nedeljo, 27. decembra se Madison na Via Giovanni da Udine 28 znova odpre z Aston × Circle: od 00:00 do 05:00 reggaeton, dembow, trap in urban z DJ-jema Willy El Coyote (guest DJ) in Racca, vplivnež Tonino Glory pa je posebni organizator. Lokal se preobleče v klub iz Vice Cityja, kot bi prišel iz GTA VI, z mizami okoli celega plesišča in cono Super Privé okoli fontane. Dekleta brezplačno s pijačo, fantje 15 € s pijačo. Mize Pista 250 € za 5, Privé 600 € za 6, Super Privé 900 € za 6, Elite 3.000 € za 10, Tonino 10.000 € za 15. Rezervacija velja šele po potrditvi prek WhatsAppa.",
+    "s1_proposal_p": "V noči s sobote, 26., na nedeljo, 27. decembra se Madison na Via Giovanni da Udine 28 znova odpre z Aston × Circle: od 00:00 do 05:00 reggaeton, dembow, trap in urban z DJ-jema Willy El Coyote (guest DJ) in Racca, vplivnež Tonino Glory pa je posebni organizator. Lokal se preobleče v klub iz Vice Cityja, kot bi prišel iz GTA VI, z mizami okoli celega plesišča in cono Super Privé okoli fontane. Dekleta brezplačno s pijačo, fantje 15 € s pijačo. Mize Pista 250 € za 5, Privé 600 € za 6, Super Privé 900 € za 6, Elite 3.000 € za 10, Tonino 10.000 € za 15. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
     "s1_proposal_cta": "Cene in rezervacija za Aston × Circle v Madisonu",
     "s1_venue_cta": "Kakšen je Madison",
     "h2_s2": "Četrtek je urban noč Milana",
@@ -327,7 +327,7 @@
       "Pri mizah mora biti ime tistega, ki pride prvi."
     ],
     "h2_s6": "Kako rezervirati in kako priti domov",
-    "s6_p1": "Najlažje je pisati našemu conciergu prek WhatsAppa na +39 351 912 7047. Povejte nam zabavo, koliko vas je in ali želite mizo; mi preverimo prosta mesta in vam pošljemo potrditev. Za Aston × Circle v Madisonu je to edini način rezervacije: rezervacija velja samo s potrditvijo prek WhatsAppa.",
+    "s6_p1": "Najlažje je pisati našemu conciergu prek WhatsAppa na +39 351 912 7047. Povejte nam zabavo, koliko vas je in ali želite mizo; mi preverimo prosta mesta in vam pošljemo potrditev. Aston × Circle, 26/12. Ženske: koda QR takoj na spletni strani. Moški in mize: WhatsApp +39 351 912 7047.",
     "s6_steps": [
       "Izberite zabavo in klub iz tega vodnika.",
       "Pišite na WhatsApp z imenom zabave, datumom in številom oseb.",
@@ -363,5 +363,41 @@
     ],
     "s3_p3": "Med božičem in novim letom se urban koledar skrči. 26. december, Santo Stefano oziroma štefanovo, je v vsej Italiji praznik, in Aston × Circle v Madisonu pade ravno na to noč, ko si mesto po dveh dneh družinskih kosil želi ven. Za 31. december imata reggaeton in hip hop svoje zabave, z večerjo ali samo klub: najdete jih na strani o latino, reggaeton in hip hop silvestrovanju, s posodobljenimi cenami in razpoložljivostjo. Če želite iti obe noči, rezervirajte 26. in 31. skupaj: z enim samim sporočilom prek WhatsAppa vam držimo mesto za obe.",
     "s3_p3_cta": "Latino, reggaeton in hip hop silvestrovanje v Milanu"
+  },
+  "women": {
+    "h2": "Ženske: vstop brezplačen, koda QR takoj",
+    "lead": "Brezplačno s pijačo, če vstopiš do 1:00. Pustiš ime in številko in tukaj dobiš svojo kodo QR ter po eno za vsako prijateljico.",
+    "bottle_t": "Vas je 5 ali več?",
+    "bottle_p": "Miza s podarjeno steklenico za prvih 20 ženskih skupin, ki vstopijo do 1:00.",
+    "name": "Ime in priimek",
+    "phone": "Številka WhatsApp",
+    "phone_hint": "Če ni italijanska, zamenjaj klicno kodo +39.",
+    "people": "Koliko vas je, skupaj s tabo",
+    "submit": "Prevzemi kode QR",
+    "sending": "Trenutek…",
+    "legal": "Samo za ženske nad 18 let, z osebnim dokumentom. S pošiljanjem se strinjaš s sporočili WhatsApp o tem večeru.",
+    "err_name": "Vpiši ime in priimek.",
+    "err_phone": "Preveri številko: potrebujemo mobilno številko s klicno kodo.",
+    "err_retry": "Ni uspelo. Poskusi znova čez minuto ali nam piši na WhatsApp.",
+    "already": "Ta številka je že na seznamu. Kode QR so v pogovoru na WhatsAppu ali na telefonu, s katerim si se prijavila. Če jih ne najdeš, nam piši in jih pošljemo znova.",
+    "full": "Ženski seznam na spletni strani je poln. Piši nam na WhatsApp.",
+    "wa": "Piši nam na WhatsApp",
+    "done": "{name}, na seznamu si",
+    "qr_note": "Ta koda QR velja za en vstop. Naredi posnetek zaslona in ga pokaži na vratih skupaj z osebnim dokumentom.",
+    "bottle_ok": "Miza s podarjeno steklenico je vaša, če vstopite do 1:00.",
+    "bottle_gone": "Vseh 20 miz s podarjeno steklenico je že oddanih. Brezplačen vstop in pijača veljata za vse vas.",
+    "friends_h": "Kode QR tvojih prijateljic",
+    "friends_p": "Vsaki pošlji njeno povezavo: odpre jo, vpiše svoje ime in dobi kodo QR.",
+    "friend_n": "Prijateljica {n}",
+    "share": "Pošlji povezavo",
+    "copied": "Povezava kopirana",
+    "missing": "Ime še manjka",
+    "share_text": "Na seznamu si za Aston × Circle v Madisonu, 26. decembra. Odpri povezavo in vpiši svoje ime:",
+    "f_title": "{name} te je dala na seznam",
+    "f_lead": "Brezplačen vstop s pijačo, če vstopiš do 1:00. Vpiši ime in priimek, da dobiš svojo kodo QR.",
+    "f_once": "Ime vpišeš samo enkrat: preveri ga, preden pošlješ.",
+    "f_submit": "Prevzemi mojo kodo QR",
+    "f_invalid": "Ta povezava ne velja. Prosi prijateljico, naj ti jo pošlje znova.",
+    "wa_text": "Živjo, na seznamu sem za Aston × Circle v Madisonu, vendar ne najdem kod QR."
   }
 }

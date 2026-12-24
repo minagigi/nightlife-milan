@@ -117,7 +117,10 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import AstonMadisonEventSection, { AstonMadisonQuickFacts } from '@/components/AstonMadisonEventSection';
-import { ASTON_MADISON_EVENT_ID, getAstonMadisonCopy } from '@/lib/astonMadison/content';
+import { getFooterCopy } from '@/lib/footerLocaleCopy';
+import { INGRESSI_EVENTS } from '@/lib/ingressi';
+import WomenForm from '@/components/ingressi/WomenForm';
+import { ASTON_MADISON_EVENT_ID, ASTON_MADISON_WA_NUMBER, getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import { ASTON_MADISON_GALLERY_KEYS, astonMadisonGalleryAlt, astonMadisonSchemaPatch } from '@/lib/astonMadison/schema';
 import { getEventBySlug, getVenueById, getPerformerById } from '@/lib/data';
 import { getWeeklyEventBySlug } from '@/lib/eventsConfig';
@@ -1817,6 +1820,13 @@ export default async function EventPage({ params }: Props) {
                     {ss17.tocTitle}
                   </p>
                   <ul className="flex gap-2 overflow-x-auto pb-1.5 text-xs font-bold md:flex-wrap md:overflow-visible md:pb-0">
+                    {isAstonMadison && (
+                      <li className="shrink-0">
+                        <a href="#donne" className="inline-flex min-h-[38px] items-center bg-[#F6F1E7] px-3.5 py-1.5 text-[#050505]">
+                          {getAstonMadisonCopy(locale).women.h2}
+                        </a>
+                      </li>
+                    )}
                     {standardSeoImages.gallery.length > 0 && (
                       <li className="shrink-0">
                         <a href="#galleria-seo-standard" className="inline-flex min-h-[38px] items-center bg-[#EAE3D5] px-3.5 py-1.5 text-[#050505]">
@@ -1902,6 +1912,19 @@ export default async function EventPage({ params }: Props) {
                 />
               </section>
             ) : null}
+
+            {/* Aston (Luigi, 24 dic 2026): registrazione veloce delle donne subito dopo le foto del locale. */}
+            {isAstonMadison && (
+              <WomenForm
+                event={INGRESSI_EVENTS[0].id}
+                locale={locale}
+                copy={getAstonMadisonCopy(locale).women}
+                closesAt={INGRESSI_EVENTS[0].freeUntil}
+                waNumber={ASTON_MADISON_WA_NUMBER}
+                invitePath={`${localePrefix(locale)}/ingressi`}
+                privacy={{ href: `${localePrefix(locale)}/privacy`, label: getFooterCopy(locale as LocaleCode).privacy }}
+              />
+            )}
 
             <figure
               data-capodanno-poster-detail

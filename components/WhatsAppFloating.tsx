@@ -294,7 +294,8 @@ export default function WhatsAppFloating({
     if (!bubbleOpen && timerRef.current === null) {
       timerRef.current = window.setTimeout(() => {
         timerRef.current = null;
-        if (!isDismissedInCurrentSession()) {
+        // Dove c'è il modulo delle donne (Aston, 24 dic 2026) il riquadro coprirebbe campi e QR: resta il tasto tondo.
+        if (!isDismissedInCurrentSession() && !document.getElementById('donne')) {
           setPageCtx(detectPageContext(window.location.pathname || pathname, capodannoCategorySlugs));
           syncVoiceDock();
           setBubbleOpen(true);

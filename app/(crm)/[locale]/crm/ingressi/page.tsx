@@ -4,7 +4,7 @@ import LeadView from './LeadView';
 import TablesView from './TablesView';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
-import { INGRESSI_EVENTS, doorPin, findEvent, ingressiStats, loadIngressi, nameKey, paysAtDoor, tableBookings, ticketStatusLabel, type Ticket } from '@/lib/ingressi';
+import { INGRESSI_EVENTS, awaitsName, bottleGroups, doorPin, findEvent, ingressiStats, loadIngressi, nameKey, paysAtDoor, tableBookings, ticketStatusLabel, womenLimits, type Ticket } from '@/lib/ingressi';
 import { cancelTicketAction, undoCheckInAction } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -25,6 +25,8 @@ const FILTERS = [
   ['venuti', 'Venuti'],
   ['non-venuti', 'Non venuti'],
   ['invitati', 'Invitati, non hanno risposto'],
+  ['dal-sito', 'Registrate dal sito'],
+  ['bottiglia', 'Gruppi di donne con bottiglia'],
   ['alla-porta', 'Pagano all’ingresso'],
   ['da-pagare', 'Da pagare online'],
   ['annullati', 'Annullati'],
@@ -61,6 +63,8 @@ export default async function IngressiPage({
       if (filter === 'venuti' && !inside) return false;
       if (filter === 'non-venuti' && (inside || t.status !== 'valido')) return false;
       if (filter === 'invitati' && !t.invite) return false;
+      if (filter === 'dal-sito' && t.origin !== 'sito') return false;
+      if (filter === 'bottiglia' && !t.bottle) return false;
       if (filter === 'alla-porta' && !paysAtDoor(t)) return false;
       if (filter === 'da-pagare' && t.status !== 'da_pagare') return false;
       if (filter === 'annullati' ? t.status !== 'annullato' : t.status === 'annullato') return false;
@@ -68,7 +72,8 @@ export default async function IngressiPage({
       const text = nameKey(`${t.name} ${t.referent}`);
       return needle.split(' ').every((w) => text.includes(w)) || (digits.length >= 4 && t.phone.includes(digits));
     })
-    .sort((a, b) => a.name.localeCompare(b.name, 'it'));
+    .sort((a, b) => (filter === 'bottiglia' ? (a.bottle || 0) - (b.bottle || 0) : 0) || a.name.localeCompare(b.name, 'it'));
+  const limits = womenLimits(event, tickets);
   const cards = [
     ['Col QR, in tutto', stats.totale],
     ['Donne', stats.donne],
@@ -76,6 +81,7 @@ export default async function IngressiPage({
     ...(stats.daDefinire.attesi ? [['Donna o uomo da definire', stats.daDefinire] as const] : []),
     ['Pagano all’ingresso', stats.allaPorta],
     ['Ai tavoli', stats.tavoli],
+    ['Registrate dal sito', stats.dalSito],
   ] as const;
 
   return (
@@ -95,7 +101,7 @@ export default async function IngressiPage({
           <p className="c360-card ing-avviso"><b>{toCollect === 1 ? 'Un tavolo' : `${toCollect} tavoli`} da incassare al locale.</b> <a href={`${crmPath}/ingressi?v=tavoli&e=${event.id}`}>Vedi i tavoli</a></p>
         )}
         {view === 'lead' && <LeadView crmPath={crmPath} query={query} />}
-        {view === 'tavoli' && <TablesView event={event} tickets={tickets} entries={entries} tables={tables} esito={query.esito} crmPath={crmPath} />}
+        {view === 'tavoli' && <TablesView event={event} tickets={tickets} entries={entries} tables={tables} bottles={bottleGroups(tickets, entries)} limits={limits} esito={query.esito} crmPath={crmPath} />}
         {view === 'lista' && (
           <>
             <section className="c360-card ing-tot" aria-label="Persone in lista">
@@ -120,6 +126,20 @@ export default async function IngressiPage({
                 <strong>{stats.daPagare}</strong>
                 <small>aspettiamo il pagamento online</small>
               </div>
+              {limits && (
+                <div>
+                  <span>Gruppi di donne con bottiglia</span>
+                  <strong>{limits.gruppi} di {limits.gruppiMax}</strong>
+                  <small><a href={`${crmPath}/ingressi?v=tavoli&e=${event.id}`}>Vedi i gruppi</a></small>
+                </div>
+              )}
+              {limits && (
+                <div>
+                  <span>QR donne usati</span>
+                  <strong>{limits.donne}</strong>
+                  <small>il sito si ferma a {limits.donneMax}</small>
+                </div>
+              )}
             </section>
 
             <section className="c360-card">
@@ -158,6 +178,9 @@ export default async function IngressiPage({
                       <div>
                         <b>{t.name}</b>
                         <span>{kind(t)}{t.referent && nameKey(t.referent) !== nameKey(t.name) ? `, con ${t.referent}` : ''}</span>
+                        {(t.origin === 'sito' || t.bottle) && (
+                          <span>{[t.origin === 'sito' ? 'Dal sito' : '', awaitsName(t) ? 'nome ancora da scrivere' : '', t.bottle ? `gruppo donne ${t.bottle}, tavolo con bottiglia offerta` : ''].filter(Boolean).join(', ')}</span>
+                        )}
                         {t.party ? <span>Prenotazione per {persone(t.party)}</span> : null}
                         <span>+{t.phone} · {t.code}</span>
                       </div>

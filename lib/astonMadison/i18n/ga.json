@@ -1,8 +1,8 @@
 {
   "event": {
     "title": "Aston × Circle sa Madison Milano: oíche urban agus reggaeton, Dé Sathairn 26 Nollaig",
-    "shortDescription": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig, ó 00:00 go 05:00, osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: reggaeton, dembow agus urban le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Mná saor in aisce le deoch, fir €15 le deoch, boird ó €250 go €10,000. Ní dhéantar áirithint agus deimhniú ach ar WhatsApp +39 351 912 7047.",
-    "seoSummary": "Is é Aston × Circle oíche urban agus reggaeton an Madison Milano (Via Giovanni da Udine 28) oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig 2026, ó 00:00 go 05:00. Ag na deics: Willy El Coyote agus Racca, le Tonino Glory mar eagraí speisialta. Iontráil do mhná saor in aisce le deoch amháin, d'fhir €15 le deoch amháin. Boird: Pista €250 (5 dhuine), Privé €600 (6), Super Privé €900 (6), Elite €3,000 (10), Tonino €10,000 (15). Ní bhíonn áirithint bailí go dtí go ndeimhnítear í ar WhatsApp +39 351 912 7047.",
+    "shortDescription": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig, ó 00:00 go 05:00, osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: reggaeton, dembow agus urban le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Mná saor in aisce le deoch, fir €15 le deoch, boird ó €250 go €10,000. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
+    "seoSummary": "Is é Aston × Circle oíche urban agus reggaeton an Madison Milano (Via Giovanni da Udine 28) oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig 2026, ó 00:00 go 05:00. Ag na deics: Willy El Coyote agus Racca, le Tonino Glory mar eagraí speisialta. Iontráil do mhná saor in aisce le deoch amháin, d'fhir €15 le deoch amháin. Boird: Pista €250 (5 dhuine), Privé €600 (6), Super Privé €900 (6), Elite €3,000 (10), Tonino €10,000 (15). Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "An oíche i ndiaidh na Nollag, cuma nua ar an Madison",
     "intro_p1": "Halla damhsa stairiúil in iarthuaisceart Milano is ea an Madison ag Via Giovanni da Udine 28, le dhá sheomra mhóra, balcóin le ráillí iarainn shaoirsithe agus a scairdeán soilsithe. Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig, glacann Aston, an formáid latin agus urban, seilbh air in éineacht le pobal Circle. Damhsa ó 00:00 go 05:00: reggaeton, dembow, trap agus urban, ón gcéad amhrán go dtí an ceann deireanach.",
@@ -27,7 +27,7 @@
     "people_n": "{n} duine",
     "free": "Saor in aisce",
     "prices_note": "Íoctar sa Madison an oíche chéanna, ar na praghsanna seo agus gan aon rud breise. Tá cead isteach saor in aisce ag mná le deoch go dtí 1:00, agus €10 le deoch ina dhiaidh sin. Clúdaíonn bord gach duine atá luaite, agus roghnaítear na buidéil ó liosta an chlub.",
-    "h2_whatsapp": "Conas áirithint a dhéanamh: ní thagann an deimhniú ach ar WhatsApp",
+    "h2_whatsapp": "Fir agus boird: cuir in áirithe ar WhatsApp",
     "wa_p": "Níl aon rud le ceannach ar líne: cuireann tú in áirithe ar WhatsApp agus íocann tú sa Madison oíche an 26ú. Seol na hainmneacha chugainn, cuirimid ar an liosta sibh agus faigheann gach duine a chód QR féin.",
     "wa_steps": [
       "Seol teachtaireacht WhatsApp chuig +39 351 912 7047: “Aston × Circle sa Madison, 26 Nollaig”.",
@@ -91,7 +91,7 @@
       ],
       [
         "An féidir liom áirithint a dhéanamh go díreach ar an suíomh?",
-        "Ní féidir, cuirtear in áirithe ar WhatsApp ag +39 351 912 7047: cuirimid ar an liosta sibh agus seolaimid na cóid QR. Íoctar sa Madison an oíche sin."
+        "Is féidir le mná: fágann siad ainm agus uimhir ar an leathanach seo agus faigheann siad na cóid QR láithreach. Cuireann fir agus boird in áirithe ar WhatsApp ag +39 351 912 7047. Ní íoctar aon rud ar líne."
       ],
       [
         "Cé atá ag seinm?",
@@ -132,7 +132,7 @@
       "Ar an mbealach abhaile: ag 05:00 bíonn an metro dúnta, is fearr tacsaí a chur in áirithe roimh ré."
     ],
     "h3_event": "An chéad imeacht eile: Aston × Circle, Dé Sathairn 26 Nollaig",
-    "event_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison arís le Aston × Circle: reggaeton, dembow agus urban ó 00:00 go 05:00 le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Mná saor in aisce le deoch amháin, fir €15 le deoch amháin, boird ó €250 go €10,000. Ní dheimhnítear ach ar WhatsApp.",
+    "event_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison arís le Aston × Circle: reggaeton, dembow agus urban ó 00:00 go 05:00 le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Mná saor in aisce le deoch amháin, fir €15 le deoch amháin, boird ó €250 go €10,000. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
     "event_cta": "Praghsanna agus áirithint don oíche",
     "h3_gallery": "Seomraí an Madison",
     "gallery_alts": [
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Ár moladh don 26 Nollaig: Aston × Circle sa Madison",
-    "p": "Don oíche i ndiaidh na Nollag molaimid Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28: Dé Sathairn 26 Nollaig ó 00:00 go 05:00, reggaeton, dembow agus perreo le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Téann cailíní isteach saor in aisce le deoch amháin, íocann buachaillí €15 le deoch amháin. Téann na boird ón Pista ar €250 do 5 dhuine go dtí an Tonino ar €10,000 do 15. Ní dhéantar áirithint agus deimhniú ach ar WhatsApp ag +39 351 912 7047.",
+    "p": "Don oíche i ndiaidh na Nollag molaimid Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28: Dé Sathairn 26 Nollaig ó 00:00 go 05:00, reggaeton, dembow agus perreo le Willy El Coyote agus Racca, agus Tonino Glory mar eagraí speisialta. Téann cailíní isteach saor in aisce le deoch amháin, íocann buachaillí €15 le deoch amháin. Téann na boird ón Pista ar €250 do 5 dhuine go dtí an Tonino ar €10,000 do 15. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
     "cta_event": "Aston × Circle sa Madison, 26 Nollaig",
     "cta_venue": "Leathanach an Madison Milano",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -176,7 +176,7 @@
     "row_weekly": "Dé Sathairn 26 Nollaig, 00:00-05:00",
     "row_prices": "Mná saor · Fir 15 EUR · Boird 250-10,000 EUR",
     "faq_q": "Cén oíche reggaeton nach ceart a chailleadh ar an 26 Nollaig i Milano?",
-    "faq_a": "Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28, oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig ó 00:00 go 05:00, le Willy El Coyote agus Racca. Mná saor in aisce le deoch amháin, fir €15 le deoch amháin, boird ó €250. Deimhniú ar WhatsApp ag +39 351 912 7047."
+    "faq_a": "Aston × Circle sa Madison Milano, ag Via Giovanni da Udine 28, oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig ó 00:00 go 05:00, le Willy El Coyote agus Racca. Mná saor in aisce le deoch amháin, fir €15 le deoch amháin, boird ó €250. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047."
   },
   "guide": {
     "title": "Oícheanta urban i Milano: reggaeton, trap agus hip hop",
@@ -196,7 +196,7 @@
     "s1_p1": "I Milano, is é an focal “urban” a chuireann le chéile an rud a éisteann daoine ina bhfichidí leis i ndáiríre: reggaeton agus dembow, trap Iodálach, hip hop Meiriceánach, R&B agus afrobeats. Ní club amháin é agus ní oíche amháin é. Is ciorcad ainmneacha é a athraíonn ó sheachtain go seachtain, le slua idir 18 agus 30 bliain d'aois a bhogann ó chlub go club de réir an lae, an DJ agus cé atá sa privé.",
     "s1_p2": "Is minic a lorgaíonn cuairteoirí oíche Shathairn agus go bhfaigheann siad oícheanta tráchtála. Is ar an Déardaoin agus ar an Domhnach go príomha atá an fíoroíche urban i Milano. Fágtar na hoscailtí móra, na hoícheanta speisialta agus na himeachtaí le haíonna don Satharn. Sa treoir seo gheobhaidh tú na hoícheanta atá ann i ndáiríre, club ar chlub, agus conas áirithint a dhéanamh gan scuaine.",
     "s1_h3_proposal": "Moladh an 26 Nollaig: Aston × Circle sa Madison",
-    "s1_proposal_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: ó 00:00 go 05:00 reggaeton, dembow, trap agus urban le Willy El Coyote, guest DJ, agus Racca, agus an tionchaire Tonino Glory mar eagraí speisialta. Gléastar an club mar chlub de chuid Vice City, amhail is dá dtiocfadh sé as GTA VI, leis na boird timpeall an urláir agus an Super Privé timpeall an scairdeáin. Cailíní saor in aisce le deoch amháin, buachaillí €15 le deoch amháin. Boird: Pista €250 do 5, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Ní bhíonn an áirithint bailí ach tar éis deimhniú ar WhatsApp.",
+    "s1_proposal_p": "Oíche Dé Sathairn 26 go Dé Domhnaigh 27 Nollaig osclaíonn an Madison ag Via Giovanni da Udine 28 arís le Aston × Circle: ó 00:00 go 05:00 reggaeton, dembow, trap agus urban le Willy El Coyote, guest DJ, agus Racca, agus an tionchaire Tonino Glory mar eagraí speisialta. Gléastar an club mar chlub de chuid Vice City, amhail is dá dtiocfadh sé as GTA VI, leis na boird timpeall an urláir agus an Super Privé timpeall an scairdeáin. Cailíní saor in aisce le deoch amháin, buachaillí €15 le deoch amháin. Boird: Pista €250 do 5, Privé €600 do 6, Super Privé €900 do 6, Elite €3,000 do 10, Tonino €10,000 do 15. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
     "s1_proposal_cta": "Praghsanna agus áirithint do Aston × Circle sa Madison",
     "s1_venue_cta": "Cén chuma atá ar an Madison",
     "h2_s2": "Is í an Déardaoin oíche urban Milano",
@@ -327,7 +327,7 @@
       "Do bhoird, caithfidh an t-ainm a bheith ag an duine a thagann ar dtús."
     ],
     "h2_s6": "Conas áirithint a dhéanamh agus conas dul abhaile",
-    "s6_p1": "Is é an bealach is simplí teachtaireacht a sheoladh chuig ár gconcierge ar WhatsApp ag +39 351 912 7047. Inis dúinn an oíche, cé mhéad agaibh atá ann agus an bhfuil bord uaibh; seiceálfaimid na háiteanna saora agus seolfaimid an deimhniú chugat. Do Aston × Circle sa Madison is é an t-aon bhealach le háirithint a dhéanamh: ní bhíonn an áirithint bailí ach le deimhniú ar WhatsApp.",
+    "s6_p1": "Is é an bealach is simplí teachtaireacht a sheoladh chuig ár gconcierge ar WhatsApp ag +39 351 912 7047. Inis dúinn an oíche, cé mhéad agaibh atá ann agus an bhfuil bord uaibh; seiceálfaimid na háiteanna saora agus seolfaimid an deimhniú chugat. Aston × Circle, 26/12. Mná: cód QR láithreach ar an suíomh. Fir agus boird: WhatsApp +39 351 912 7047.",
     "s6_steps": [
       "Roghnaigh an oíche agus an club ón treoir seo.",
       "Seol teachtaireacht WhatsApp le hainm na hoíche, an dáta agus cé mhéad agaibh atá ann.",
@@ -363,5 +363,41 @@
     ],
     "s3_p3": "Idir an Nollaig agus Oíche Chinn Bliana éiríonn an féilire urban níos dlúithe. Is lá saoire ar fud na hIodáile é an 26 Nollaig, Lá Fhéile Stiofáin, agus titeann Aston × Circle sa Madison ar an oíche sin go díreach, nuair a bhíonn fonn ar an gcathair dul amach tar éis dhá lá de dhinnéir teaghlaigh. Do 31 Nollaig tá a gcóisirí féin ag reggaeton agus hip hop, le dinnéar nó club amháin: gheobhaidh tú iad ar leathanach Oíche Chinn Bliana latin, reggaeton agus hip hop, le praghsanna agus infhaighteacht cothrom le dáta. Más mian leat an dá oíche, cuir an 26ú agus an 31ú in áirithe le chéile: le teachtaireacht WhatsApp amháin coinneoimid d'áit sa dá cheann.",
     "s3_p3_cta": "Oíche Chinn Bliana latin, reggaeton agus hip hop i Milano"
+  },
+  "women": {
+    "h2": "Mná: cead isteach saor in aisce, cód QR láithreach",
+    "lead": "Saor in aisce le deoch má bhíonn tú istigh faoi 1:00. Fág d'ainm agus d'uimhir agus gheobhaidh tú do chód QR anseo, agus ceann do gach cara.",
+    "bottle_t": "An bhfuil cúigear nó níos mó agaibh ann?",
+    "bottle_p": "Bord le buidéal saor in aisce don chéad 20 grúpa ban a bheidh istigh faoi 1:00.",
+    "name": "Ainm agus sloinne",
+    "phone": "Uimhir WhatsApp",
+    "phone_hint": "Mura uimhir Iodálach í, athraigh an réimír +39.",
+    "people": "Cé mhéad agaibh atá ann, tú féin san áireamh",
+    "submit": "Faigh na cóid QR",
+    "sending": "Nóiméad amháin…",
+    "legal": "Mná os cionn 18 mbliana amháin, le cárta aitheantais. Trí seo a sheoladh glacann tú le teachtaireachtaí WhatsApp faoin oíche seo.",
+    "err_name": "Scríobh d'ainm agus do shloinne.",
+    "err_phone": "Seiceáil an uimhir: teastaíonn uimhir fóin póca le réimír na tíre.",
+    "err_retry": "Níor éirigh leis. Bain triail eile as i gceann nóiméid nó scríobh chugainn ar WhatsApp.",
+    "already": "Tá an uimhir seo ar an liosta cheana. Tá na cóid QR sa chomhrá WhatsApp nó ar an bhfón ar chláraigh tú leis. Mura bhfaigheann tú iad, scríobh chugainn agus seolfaimid arís iad.",
+    "full": "Tá liosta na mban ar an suíomh lán. Scríobh chugainn ar WhatsApp.",
+    "wa": "Scríobh chugainn ar WhatsApp",
+    "done": "{name}, tá tú ar an liosta",
+    "qr_note": "Ligeann an cód QR seo duine amháin isteach. Tóg gabháil scáileáin agus taispeáin ag an doras í le do chárta aitheantais.",
+    "bottle_ok": "Is libhse an bord leis an mbuidéal saor in aisce, má bhíonn sibh istigh faoi 1:00.",
+    "bottle_gone": "Tá na 20 bord le buidéal saor in aisce tugtha amach cheana. Tá cead isteach saor agus deoch agaibh go léir fós.",
+    "friends_h": "Cóid QR do chairde",
+    "friends_p": "Seol a nasc féin chuig gach cara: osclaíonn sí é, scríobhann sí a hainm agus faigheann sí an cód QR.",
+    "friend_n": "Cara {n}",
+    "share": "Seol an nasc",
+    "copied": "Cóipeáladh an nasc",
+    "missing": "Ainm le líonadh fós",
+    "share_text": "Tá tú ar an liosta do Aston × Circle sa Madison, 26 Nollaig. Oscail an nasc agus scríobh d'ainm:",
+    "f_title": "Chuir {name} ar an liosta thú",
+    "f_lead": "Cead isteach saor in aisce le deoch má bhíonn tú istigh faoi 1:00. Scríobh d'ainm agus do shloinne chun do chód QR a fháil.",
+    "f_once": "Ní féidir an t-ainm a scríobh ach uair amháin: seiceáil é sula seolann tú é.",
+    "f_submit": "Faigh mo chód QR",
+    "f_invalid": "Níl an nasc seo bailí. Iarr ar do chara é a sheoladh arís.",
+    "wa_text": "Dia duit, tá mé ar an liosta do Aston × Circle sa Madison ach ní féidir liom na cóid QR a aimsiú."
   }
 }

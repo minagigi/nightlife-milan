@@ -1,8 +1,8 @@
 {
   "event": {
     "title": "Aston × Circle Madison Milanossa: urbania ja reggaetonia, lauantaina 26.12.",
-    "shortDescription": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00 Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi drinkin kanssa, miehet 15 € drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
-    "seoSummary": "Aston × Circle on Madison Milanon (Via Giovanni da Udine 28) urban- ja reggaetonbileet lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä klo 00:00-05:00. Dj-kopissa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naisille sisäänpääsy ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa; pöydät Pista 250 € (5 henkeä), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tonino 10 000 € (15). Jokainen varaus on voimassa vasta, kun se on vahvistettu WhatsAppissa +39 351 912 7047.",
+    "shortDescription": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00 Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi drinkin kanssa, miehet 15 € drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
+    "seoSummary": "Aston × Circle on Madison Milanon (Via Giovanni da Udine 28) urban- ja reggaetonbileet lauantain 26. ja sunnuntain 27. joulukuuta 2026 välisenä yönä klo 00:00-05:00. Dj-kopissa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naisille sisäänpääsy ilmainen yhden drinkin kanssa, miehille 15 € yhden drinkin kanssa; pöydät Pista 250 € (5 henkeä), Privé 600 € (6), Super Privé 900 € (6), Elite 3 000 € (10), Tonino 10 000 € (15). Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
     "kicker": "New Opening · Madison Milano",
     "h2_intro": "Joulun jälkeisenä yönä Madison vaihtaa nahkaa",
     "intro_p1": "Madison osoitteessa Via Giovanni da Udine 28 on Milanon luoteisosan legendaarinen tanssipaikka: kaksi isoa salia, takorautainen parveke ja valaistu suihkulähde. Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä sen ottaa haltuun Aston, latin- ja urbankonsepti, yhdessä Circle-yhteisön kanssa. Tanssitaan klo 00:00-05:00: reggaetonia, dembow'ta, trapia ja urbania ensimmäisestä biisistä viimeiseen.",
@@ -27,7 +27,7 @@
     "people_n": "{n} henkeä",
     "free": "Ilmainen",
     "prices_note": "Maksat Madisonissa samana iltana, näillä hinnoilla ja ilman lisämaksuja. Naiset pääsevät sisään ilmaiseksi juoman kera klo 1.00 asti, sen jälkeen 10 € juoman kera. Pöytä koskee kaikkia ilmoitettuja henkilöitä, ja pullot valitaan klubin hinnastosta.",
-    "h2_whatsapp": "Näin varaat: vahvistus tulee vain WhatsAppissa",
+    "h2_whatsapp": "Miehet ja pöydät: varaus WhatsAppissa",
     "wa_p": "Verkosta ei tarvitse ostaa mitään: varaat WhatsAppissa ja maksat Madisonissa 26. päivän yönä. Lähetä meille nimet, laitamme teidät listalle ja jokainen saa oman QR-koodin.",
     "wa_steps": [
       "Kirjoita WhatsAppissa numeroon +39 351 912 7047: ”Aston × Circle Madisonissa, 26. joulukuuta”.",
@@ -91,7 +91,7 @@
       ],
       [
         "Voinko varata suoraan sivustolta?",
-        "Et, varaus tehdään WhatsAppissa numerossa +39 351 912 7047: laitamme teidät listalle ja lähetämme QR-koodit. Maksat illalla Madisonissa."
+        "Naiset voivat: jätä nimi ja numero tälle sivulle, niin saat QR-koodit heti. Miehet ja pöydät varataan WhatsAppissa numerosta +39 351 912 7047. Verkossa ei makseta mitään."
       ],
       [
         "Kuka soittaa?",
@@ -132,7 +132,7 @@
       "Kotimatka: klo 05:00 metro on kiinni, joten taksi kannattaa tilata etukäteen."
     ],
     "h3_event": "Seuraava tapahtuma: Aston × Circle, lauantai 26. joulukuuta",
-    "event_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania klo 00:00-05:00, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Vahvistus vain WhatsAppissa.",
+    "event_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison avaa ovensa taas Aston × Circlelle: reggaetonia, dembow'ta ja urbania klo 00:00-05:00, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät 250 eurosta 10 000 euroon. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
     "event_cta": "Illan hinnat ja varaus",
     "h3_gallery": "Madisonin salit",
     "gallery_alts": [
@@ -168,7 +168,7 @@
   },
   "g119": {
     "h3": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
-    "p": "Joulun jälkeiseksi yöksi vinkkimme on Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28: lauantaina 26. joulukuuta klo 00:00-05:00 reggaetonia, dembow'ta ja perreota, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Tytöt pääsevät sisään ilmaiseksi yhden drinkin kanssa, pojat maksavat 15 € yhden drinkin kanssa; pöydät alkavat 250 euron Pistasta 5 hengelle ja ulottuvat 10 000 euron Toninoon 15 hengelle. Varaus ja vahvistus vain WhatsAppissa +39 351 912 7047.",
+    "p": "Joulun jälkeiseksi yöksi vinkkimme on Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28: lauantaina 26. joulukuuta klo 00:00-05:00 reggaetonia, dembow'ta ja perreota, soittamassa Willy El Coyote ja Racca, erikoisjärjestäjänä Tonino Glory. Tytöt pääsevät sisään ilmaiseksi yhden drinkin kanssa, pojat maksavat 15 € yhden drinkin kanssa; pöydät alkavat 250 euron Pistasta 5 hengelle ja ulottuvat 10 000 euron Toninoon 15 hengelle. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
     "cta_event": "Aston × Circle Madisonissa, 26. joulukuuta",
     "cta_venue": "Madison Milanon sivu",
     "row_district": "Via Giovanni da Udine 28 (Villapizzone)",
@@ -176,7 +176,7 @@
     "row_weekly": "Lauantai 26. joulukuuta, 00:00-05:00",
     "row_prices": "Naiset ilmaiseksi · Miehet 15 EUR · Pöydät 250-10 000 EUR",
     "faq_q": "Mitkä reggaetonbileet Milanossa 26. joulukuuta kannattaa ehdottomasti kokea?",
-    "faq_a": "Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28, lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00, soittamassa Willy El Coyote ja Racca. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät alkaen 250 €. Vahvistus WhatsAppissa +39 351 912 7047."
+    "faq_a": "Aston × Circle Madison Milanossa, osoitteessa Via Giovanni da Udine 28, lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä klo 00:00-05:00, soittamassa Willy El Coyote ja Racca. Naiset ilmaiseksi yhden drinkin kanssa, miehet 15 € yhden drinkin kanssa, pöydät alkaen 250 €. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047."
   },
   "guide": {
     "title": "Urbanbileet Milanossa: reggaeton, trap ja hiphop",
@@ -196,7 +196,7 @@
     "s1_p1": "Milanossa ”urban” on sana, joka kokoaa yhteen sen, mitä parikymppiset oikeasti kuuntelevat: reggaetonin ja dembow'n, italialaisen trapin, amerikkalaisen hiphopin, R&B:n ja afrobeatsin. Se ei ole yksi klubi eikä yhdet bileet. Se on nimien kierros, joka vaihtuu viikosta toiseen, ja 18-30-vuotias yleisö siirtyy klubilta toiselle päivän, DJ:n ja sen mukaan, kuka istuu privéssä.",
     "s1_p2": "Muualta tuleva etsii usein lauantaita ja päätyy kaupallisiin bileisiin. Oikea urbanyö on Milanossa ennen kaikkea torstaina ja sunnuntaina. Lauantaisin on isoja avajaisia, erikoisiltoja ja tapahtumia vieraineen. Tästä oppaasta löydät bileet, jotka oikeasti ovat olemassa, klubi kerrallaan, ja tiedät, miten varata jonottamatta.",
     "s1_h3_proposal": "Vinkkimme 26. joulukuuta: Aston × Circle Madisonissa",
-    "s1_proposal_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: klo 00:00-05:00 reggaetonia, dembow'ta, trapia ja urbania, soittamassa Willy El Coyote, guest DJ, ja Racca, ja erikoisjärjestäjänä vaikuttaja Tonino Glory. Klubi pukeutuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä, pöydät koko tanssilattian ympärillä ja Super Privé suihkulähteen ympärillä. Tytöt ilmaiseksi yhden drinkin kanssa, pojat 15 € yhden drinkin kanssa. Pöydät Pista 250 € 5:lle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Varaus on voimassa vasta WhatsApp-vahvistuksen jälkeen.",
+    "s1_proposal_p": "Lauantain 26. ja sunnuntain 27. joulukuuta välisenä yönä Madison osoitteessa Via Giovanni da Udine 28 avaa ovensa taas Aston × Circlelle: klo 00:00-05:00 reggaetonia, dembow'ta, trapia ja urbania, soittamassa Willy El Coyote, guest DJ, ja Racca, ja erikoisjärjestäjänä vaikuttaja Tonino Glory. Klubi pukeutuu Vice Cityn klubiksi, kuin suoraan GTA VI:stä, pöydät koko tanssilattian ympärillä ja Super Privé suihkulähteen ympärillä. Tytöt ilmaiseksi yhden drinkin kanssa, pojat 15 € yhden drinkin kanssa. Pöydät Pista 250 € 5:lle, Privé 600 € 6:lle, Super Privé 900 € 6:lle, Elite 3 000 € 10:lle, Tonino 10 000 € 15:lle. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
     "s1_proposal_cta": "Aston × Circle Madisonissa: hinnat ja varaus",
     "s1_venue_cta": "Millainen Madison on",
     "h2_s2": "Torstai on Milanon urbanyö",
@@ -327,7 +327,7 @@
       "Pöytävarauksissa nimen pitää olla sen, joka tulee ensimmäisenä."
     ],
     "h2_s6": "Näin varaat ja näin pääset kotiin",
-    "s6_p1": "Helpointa on kirjoittaa concierge-palvelullemme WhatsAppissa +39 351 912 7047. Kerrot meille bileet, montako teitä on ja haluatteko pöydän; me tarkistamme vapaat paikat ja lähetämme vahvistuksen. Aston × Circleen Madisonissa tämä on ainoa tapa varata: varaus on voimassa vain WhatsApp-vahvistuksella.",
+    "s6_p1": "Helpointa on kirjoittaa concierge-palvelullemme WhatsAppissa +39 351 912 7047. Kerrot meille bileet, montako teitä on ja haluatteko pöydän; me tarkistamme vapaat paikat ja lähetämme vahvistuksen. Aston × Circle, 26/12. Naiset: QR-koodi heti sivustolta. Miehet ja pöydät: WhatsApp +39 351 912 7047.",
     "s6_steps": [
       "Valitse bileet ja klubi tästä oppaasta.",
       "Kirjoita WhatsAppissa bileiden nimi, päivämäärä ja montako teitä on.",
@@ -363,5 +363,41 @@
     ],
     "s3_p3": "Joulun ja uudenvuoden välissä urbankalenteri tiivistyy. Joulukuun 26. päivä, Santo Stefano, on pyhäpäivä koko Italiassa, ja Aston × Circle Madisonissa osuu juuri sille yölle, kun kaupunki haluaa kahden päivän sukulounaiden jälkeen lähteä ulos. Uudenvuodenaatoksi reggaetonilla ja hiphopilla on omat juhlansa, illallisen kanssa tai pelkkä klubi: löydät ne latin-, reggaeton- ja hiphop-uudenvuoden sivulta, ajantasaisine hintoineen ja saatavuuksineen. Jos haluat molemmat yöt, varaa 26. ja 31. päivä yhdessä: yhdellä WhatsApp-viestillä pidämme sinulle paikan kumpanakin yönä.",
     "s3_p3_cta": "Latin-, reggaeton- ja hiphop-uusivuosi Milanossa"
+  },
+  "women": {
+    "h2": "Naisille ilmainen sisäänpääsy, QR-koodi heti",
+    "lead": "Ilmainen drinkin kanssa, kun tulet sisään viimeistään klo 1:00. Jätä nimi ja numero, niin saat tästä oman QR-koodisi ja yhden jokaiselle ystävälle.",
+    "bottle_t": "Onko teitä 5 tai enemmän?",
+    "bottle_p": "Pöytä ja ilmainen pullo 20 ensimmäiselle naisporukalle, kun tulette sisään viimeistään klo 1:00.",
+    "name": "Etu- ja sukunimi",
+    "phone": "WhatsApp-numero",
+    "phone_hint": "Jos numero ei ole italialainen, vaihda suuntanumero +39.",
+    "people": "Montako teitä on, sinä mukaan lukien",
+    "submit": "Hae QR-koodit",
+    "sending": "Hetki…",
+    "legal": "Vain täysi-ikäisille naisille, henkilöllisyystodistus mukaan. Lähettämällä hyväksyt tätä iltaa koskevat WhatsApp-viestit.",
+    "err_name": "Kirjoita etu- ja sukunimi.",
+    "err_phone": "Tarkista numero: tarvitsemme matkapuhelinnumeron maatunnuksella.",
+    "err_retry": "Se ei onnistunut. Yritä minuutin päästä uudelleen tai laita meille viesti WhatsAppissa.",
+    "already": "Tämä numero on jo listalla. QR-koodit ovat WhatsApp-keskustelussa tai puhelimessa, jolla ilmoittauduit. Jos et löydä niitä, laita viesti, niin lähetämme ne uudelleen.",
+    "full": "Sivuston naisten lista on täynnä. Laita meille viesti WhatsAppissa.",
+    "wa": "Laita viesti WhatsAppissa",
+    "done": "{name}, olet listalla",
+    "qr_note": "Tällä QR-koodilla pääsee sisään yksi henkilö. Ota kuvakaappaus ja näytä se ovella henkilöllisyystodistuksen kanssa.",
+    "bottle_ok": "Pöytä ja ilmainen pullo ovat teidän, kun tulette sisään viimeistään klo 1:00.",
+    "bottle_gone": "Kaikki 20 ilmaisen pullon pöytää on jo jaettu. Ilmainen sisäänpääsy ja drinkki kuuluvat silti teille kaikille.",
+    "friends_h": "Ystäviesi QR-koodit",
+    "friends_p": "Lähetä jokaiselle oma linkki: hän avaa sen, kirjoittaa nimensä ja saa QR-koodin.",
+    "friend_n": "Ystävä {n}",
+    "share": "Lähetä linkki",
+    "copied": "Linkki kopioitu",
+    "missing": "Nimi puuttuu vielä",
+    "share_text": "Olet Aston × Circle -illan listalla Madisonissa 26. joulukuuta. Avaa linkki ja kirjoita nimesi:",
+    "f_title": "{name} laittoi sinut listalle",
+    "f_lead": "Ilmainen sisäänpääsy ja drinkki, kun tulet sisään viimeistään klo 1:00. Kirjoita etu- ja sukunimesi, niin saat QR-koodin.",
+    "f_once": "Nimen voi kirjoittaa vain kerran: tarkista se ennen lähettämistä.",
+    "f_submit": "Hae oma QR-koodi",
+    "f_invalid": "Tämä linkki ei kelpaa. Pyydä ystävääsi lähettämään se uudelleen.",
+    "wa_text": "Hei, olen Madisonin Aston × Circle -illan listalla, mutta en löydä QR-koodeja."
   }
 }

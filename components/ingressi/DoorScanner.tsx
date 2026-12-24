@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import type { DoorResult } from '@/lib/ingressi';
 
-type Person = { code: string; name: string; sex: string; table: string; status: string; door?: boolean; due?: boolean; in: boolean };
+type Person = { code: string; name: string; sex: string; table: string; status: string; door?: boolean; due?: boolean; bottle?: number; in: boolean };
 type Detector = { detect(source: HTMLVideoElement): Promise<{ rawValue: string }[]> };
 type DetectorCtor = { new (o: { formats: string[] }): Detector; getSupportedFormats?(): Promise<string[]> };
 
@@ -41,6 +41,16 @@ function verdict(r: DoorResult): { tone: 'go' | 'wait' | 'stop'; title: string; 
   if (r.outcome === 'annullato') return { tone: 'stop', title: 'Biglietto annullato', note: 'Questo QR non vale più.' };
   if (r.outcome === 'fuori_orario') return { tone: 'wait', title: 'Biglietto valido', note: 'La serata non è in corso: l’ingresso non è stato segnato.' };
   return { tone: 'stop', title: 'Non in lista', note: 'Questo codice non esiste.' };
+}
+
+/** Gruppo di donne con tavolo e bottiglia offerta: si dice a ogni QR del gruppo, anche già usato. */
+function bottleNote(r: DoorResult): string {
+  if (!r.bottle || (r.outcome !== 'entra' && r.outcome !== 'gia_entrato' && r.outcome !== 'fuori_orario')) return '';
+  const { group, people, inside } = r.bottle;
+  const title = `Gruppo donne ${group}, tavolo con bottiglia offerta`;
+  if (r.late) return `${title}: valeva entrando entro l’1:00.`;
+  const others = inside === 0 ? 'è la prima a entrare' : inside === 1 ? 'una è già dentro' : `${inside} sono già dentro`;
+  return r.outcome === 'entra' ? `${title}. Sono in ${people}, ${others}.` : `${title}. Sono in ${people}.`;
 }
 
 export default function DoorScanner({
@@ -218,6 +228,7 @@ export default function DoorScanner({
           <p className="porta-verdetto">{v.title}</p>
           {result.name && <p className="porta-nome">{result.name}</p>}
           <p className="porta-nota">{v.note}</p>
+          {bottleNote(result) && <p className="porta-bottiglia">{bottleNote(result)}</p>}
           {result.tableDue && <button className="porta-main" onClick={collect} disabled={busy}>Incassati {euro(result.tableDue.eur)}</button>}
           <button className={result.tableDue ? 'porta-link' : 'porta-main'} onClick={next} autoFocus>Prossimo</button>
           {result.outcome === 'entra' && <button className="porta-link" onClick={undo}>Annulla questo ingresso</button>}
@@ -242,7 +253,7 @@ export default function DoorScanner({
               {people.length === 0 && <li>Nessun nome trovato.</li>}
               {people.map((p) => (
                 <li key={p.code}>
-                  <span><b>{p.name}</b><small>{p.table || 'Ingresso'} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.due ? 'tavolo da pagare' : p.door ? (p.sex ? 'paga in cassa' : 'donna gratis entro l’1:00, uomo paga in cassa') : 'atteso'}</small></span>
+                  <span><b>{p.name}</b><small>{p.table || (p.bottle ? `Gruppo donne ${p.bottle}, bottiglia offerta` : 'Ingresso')} · {p.in ? 'già entrato' : p.status === 'da_pagare' ? 'da pagare' : p.due ? 'tavolo da pagare' : p.door ? (p.sex ? 'paga in cassa' : 'donna gratis entro l’1:00, uomo paga in cassa') : 'atteso'}</small></span>
                   <button onClick={() => check(p.code)} disabled={busy}>Controlla</button>
                 </li>
               ))}
@@ -277,6 +288,7 @@ const CSS = `
 .porta-verdetto{font-size:40px;line-height:1.05;font-weight:800;margin:0}
 .porta-nome{font-size:28px;line-height:1.15;font-weight:700;margin:0;overflow-wrap:anywhere}
 .porta-nota{margin:0 0 14px;font-size:19px}
+.porta-bottiglia{margin:0 0 14px;padding:14px;border-radius:12px;background:#fff;color:#121114;font-size:19px;font-weight:700}
 .porta button.porta-link{border-color:rgba(255,255,255,.6);color:#fff}
 .porta-lista{list-style:none;margin:0;padding:0;display:grid}
 .porta-lista li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #34313a}

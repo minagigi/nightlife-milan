@@ -39,7 +39,17 @@ import srJson from './i18n/sr.json';
 import bsJson from './i18n/bs.json';
 import mkJson from './i18n/mk.json';
 
+/** Modulo delle donne nella pagina evento, QR e pagina dell'amica (24 dic 2026). */
+export type AstonWomenCopy = Record<
+  | 'h2' | 'lead' | 'bottle_t' | 'bottle_p' | 'name' | 'phone' | 'phone_hint' | 'people' | 'submit' | 'sending' | 'legal'
+  | 'err_name' | 'err_phone' | 'err_retry' | 'already' | 'full' | 'wa' | 'done' | 'qr_note' | 'bottle_ok' | 'bottle_gone'
+  | 'friends_h' | 'friends_p' | 'friend_n' | 'share' | 'copied' | 'missing' | 'share_text'
+  | 'f_title' | 'f_lead' | 'f_once' | 'f_submit' | 'f_invalid' | 'wa_text',
+  string
+>;
+
 export interface AstonMadisonCopy {
+  women: AstonWomenCopy;
   event: {
     title: string; shortDescription: string; seoSummary: string; kicker: string;
     h2_intro: string; intro_p1: string; intro_p2: string;

@@ -233,8 +233,10 @@ export async function updateCrmBlobJson<T>(
   mutate: (current: T | null) => T | null,
 ): Promise<T | null> {
   if (!singlePassBlobConfigured()) {
-    const next = mutate(await readPrivateJson<T>(pathname));
-    if (next !== null) await writePrivateJson(pathname, next);
+    // Lettura e scrittura nello stesso passo, come garantisce l'etag sul Blob vero.
+    const raw = memoryBlobs.get(pathname);
+    const next = mutate(raw ? (JSON.parse(raw) as T) : null);
+    if (next !== null) memoryBlobs.set(pathname, JSON.stringify(next));
     return next;
   }
   const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
