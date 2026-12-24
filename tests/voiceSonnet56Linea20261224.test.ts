@@ -15,7 +15,7 @@ test('Luis usa Sonnet 5.6 senza i parametri che il modello rifiuta', () => {
   for (const banned of ['temperature', 'top_p', 'top_k', 'tool_choice', 'thinking']) assert.ok(!(banned in out), banned);
   assert.ok(String(out.system[0].text).startsWith('# Chi sei\nSei Luis'));
   assert.ok(out.system[0].cache_control && !String(out.system[0].text).includes('Conoscenza'));
-  assert.equal(out.system[1].text, 'Conoscenza: Voya');
+  assert.match(String(out.system[1].text), /^Conoscenza: Voya\n\nUse absolutely minimal thinking/);
   assert.deepEqual(out.messages.map((m) => m.role), ['user', 'assistant', 'user']);
 });
 

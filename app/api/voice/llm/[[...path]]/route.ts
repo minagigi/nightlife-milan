@@ -74,6 +74,8 @@ export async function POST(request: Request) {
   const decoder = new TextDecoder();
   let buffer = '';
   let first = 0;
+  // Dove va il tempo: risposta di Anthropic, prompt letto, ragionamento iniziato. Solo millisecondi.
+  const marks: Record<string, number> = { answered: Date.now() - started };
   let usage: Record<string, unknown> = {};
   let stop = '';
   let complete = false;
@@ -92,6 +94,8 @@ export async function POST(request: Request) {
       if (event.type === 'message_start') usage = (event.message as { usage?: Record<string, unknown> })?.usage || {};
       if (event.type === 'message_delta') stop = String((event.delta as { stop_reason?: string })?.stop_reason || '');
       if (event.type === 'message_stop') complete = true;
+      if (event.type === 'message_start') marks.read = Date.now() - started;
+      if (event.type === 'content_block_start' && (event.content_block as { type?: string })?.type === 'thinking') marks.thinking ??= Date.now() - started;
       const chunk = map(event);
       if (chunk) out += `data: ${JSON.stringify(chunk)}\n\n`;
     }
@@ -116,6 +120,13 @@ export async function POST(request: Request) {
     clearTimeout(timer);
   }
   first = Date.now() - started;
+  const timing = {
+    ...marks,
+    first,
+    in: usage.input_tokens,
+    cached: usage.cache_read_input_tokens,
+    written: usage.cache_creation_input_tokens,
+  };
 
   const stream = new ReadableStream<Uint8Array>({
     start(controller) {
@@ -136,14 +147,11 @@ export async function POST(request: Request) {
         console.log(
           '[voice-llm]',
           JSON.stringify({
-            first,
+            ...timing,
             total: Date.now() - started,
             stop,
             turns: body.messages.length,
             sys: body.system.map((b) => String(b.text).length),
-            in: usage.input_tokens,
-            read: usage.cache_read_input_tokens,
-            write: usage.cache_creation_input_tokens,
           }),
         );
       } catch (error) {
@@ -160,6 +168,7 @@ export async function POST(request: Request) {
       'Content-Type': 'text/event-stream; charset=utf-8',
       'Cache-Control': 'no-store, no-transform',
       'X-Accel-Buffering': 'no',
+      'X-Luis-Timing': JSON.stringify(timing),
     },
   });
 }

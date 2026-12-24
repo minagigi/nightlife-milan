@@ -51,9 +51,10 @@ export function toAnthropic(request: ChatRequest) {
   const mark = prompt.lastIndexOf(STABLE_END);
   const cut = mark < 0 ? prompt.length : mark + STABLE_END.length;
   const system: Block[] = [
-    { type: 'text', text: `${prompt.slice(0, cut)}\n\n${FAST}`, cache_control: { type: 'ephemeral' } },
+    { type: 'text', text: prompt.slice(0, cut), cache_control: { type: 'ephemeral' } },
+    // La guida lo vuole in fondo a tutto: prima della conoscenza ripescata pesava meno.
+    { type: 'text', text: `${prompt.slice(cut).trim()}\n\n${FAST}`.trim() },
   ];
-  if (prompt.slice(cut).trim()) system.push({ type: 'text', text: prompt.slice(cut).trim() });
 
   const turns: Turn[] = [];
   const push = (role: Turn['role'], blocks: Block[]) => {
