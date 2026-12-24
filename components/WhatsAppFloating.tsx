@@ -188,6 +188,7 @@ export default function WhatsAppFloating({
   const [bubbleOpen, setBubbleOpen] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [overlayBlocking, setOverlayBlocking] = useState(false);
+  const [overForm, setOverForm] = useState(false);
   const [pageCtx, setPageCtx] = useState<{ kind: WhatsAppPageKind; subject: string }>({
     kind: 'general',
     subject: '',
@@ -219,6 +220,16 @@ export default function WhatsAppFloating({
       ro?.disconnect();
     };
   }, [pathname, syncVoiceDock]);
+
+  // Mentre il modulo delle donne (Aston) passa nella parte bassa dello schermo il tasto coprirebbe «Ricevi i QR».
+  useEffect(() => {
+    setOverForm(false);
+    const box = document.getElementById('donne');
+    if (!box || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => setOverForm(e.isIntersecting), { rootMargin: '-75% 0px 0px 0px' });
+    io.observe(box);
+    return () => io.disconnect();
+  }, [pathname]);
 
   const isInternalOrCheckout =
     /\/(?:crm|analytics|checkout)(?:\/|$)/i.test(pathname);
@@ -313,7 +324,7 @@ export default function WhatsAppFloating({
     return () => clearOpenTimer();
   }, [clearOpenTimer]);
 
-  if (isInternalOrCheckout || overlayBlocking) {
+  if (isInternalOrCheckout || overlayBlocking || overForm) {
     return null;
   }
 
