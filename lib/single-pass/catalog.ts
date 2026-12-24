@@ -6439,9 +6439,9 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     titleIt: 'Prevendita Ufficiale After Dinner Party + 2 Drink (dalle 23:30)',
     titleEn: 'Official After Dinner Party Presale + 2 Drinks (from 23:30)',
     descriptionIt:
-      'Biglietto individuale ufficiale After Dinner dalle 23:30 con priorità all’ingresso, 2 drink inclusi e DJ set hit anni 70/80/90 & 2000–oggi con DJ Matthew Brown e Roberto Milani fino alle 04:00 (35€ fino al 23/12, 40€ dal 24/12).',
+      'Biglietto individuale ufficiale After Dinner dalle 23:30 con priorità all’ingresso, 2 drink inclusi e DJ set hit anni 70/80/90 & 2000–oggi con DJ Matthew Brown e Roberto Milani fino alle 04:00 (40€ fino al 31/12, 50€ in cassa).',
     descriptionEn:
-      'Official individual After Dinner presale from 23:30 with priority admission, 2 drinks included and 70s/80s/90s & 2000s–today DJ sets by DJ Matthew Brown & Roberto Milani until 04:00 (€35 through Dec 23, €40 from Dec 24).',
+      'Official individual After Dinner presale from 23:30 with priority admission, 2 drinks included and 70s/80s/90s & 2000s–today DJ sets by DJ Matthew Brown & Roberto Milani until 04:00 (€40 through Dec 31, €50 at the door).',
     arrivalTime: '23:30',
     priceSchedule: [
       { untilISO: '2026-12-23T23:59:59+01:00', basePriceCents: 3500 },
