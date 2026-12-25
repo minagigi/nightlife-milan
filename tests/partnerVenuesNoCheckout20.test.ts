@@ -41,7 +41,6 @@ test('Partner & non-partner venues with verified prices enable internal checkout
     ['capodanno-55-milano', '55-milano'],
     ['capodanno-repvblic-milano', 'repvblic'],
     ['capodanno-bischeri-milano', 'bischeri'],
-    ['capodanno-gate-milano', 'gate'],
     ['capodanno-tom-the-ordinary-market-milano', 'tom-milano'],
     ['capodanno-il-gattopardo-milano', 'il-gattopardo'],
   ] as const).filter(([slug]) => !isTemporarilyHiddenCapodannoSlug(slug));
@@ -98,10 +97,10 @@ test('Upcoming verified Xceed inventory events for Just Me & Pineta unlock +20% 
   }
 });
 
-test('/single-pass storefront stays at 8 venues with +20% fee and past events stay disabled', () => {
+test('/single-pass storefront stays at 7 venues with +20% fee and past events stay disabled', () => {
   assert.deepEqual(
     STOREFRONT_VENUES.map((v) => v.id),
-    ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino', 'gate'],
+    ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino'], // 25 dic 2026: Gate sold out, solo WhatsApp
   );
   assert.equal(SINGLE_PASS_ONLY_VENUE_IDS.size, 0);
 

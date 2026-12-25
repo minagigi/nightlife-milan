@@ -201,7 +201,7 @@ export function buildS1ClosedVenuesHtml(locale: LocaleCode): string {
       'Fabrique Milano · Via Fantoli 9',
       `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
-      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 → 54 EUR ${ui.online})`,
+      `Gate Milano PERREO XL (20-50 EUR), Magazzini Generali (30 EUR), REPVBLIC (45 → 54 EUR ${ui.online})`,
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
@@ -278,7 +278,7 @@ export function buildS1ActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
       `20-50 → 24-54 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
-      linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
+      linkTag(capodannoEventPath('capodanno-gate-milano', locale), 'WhatsApp +39 351 912 7047', locale),
     ],
     [
       'Magazzini Generali Milano',

@@ -95,6 +95,7 @@ test('Excluded, hidden, TBA, piazza, Christmas and unconfirmed venues return nul
     'capodanno-pelledoca-milano',
     'capodanno-the-dome-milano',
     'capodanno-il-marchese-milano',
+    'capodanno-gate-milano',
   ]) {
     for (const loc of ['it', 'en'] as const) {
       const pack = getStructuredOfficialVenuePricing35(waSlug, loc);
@@ -124,7 +125,7 @@ test('Excluded, hidden, TBA, piazza, Christmas and unconfirmed venues return nul
 });
 
 test('Universal Capodanno 2027 model covers all active purchasable venues + Orthodox NYE JustMe across all 35 languages', () => {
-  assert.equal(STOREFRONT_VENUES.length, 8, 'STOREFRONT_VENUES must remain strictly 8 certified Single Pass venues');
+  assert.equal(STOREFRONT_VENUES.length, 7, 'STOREFRONT_VENUES must remain strictly 7 certified Single Pass venues');
 
   const unconfirmed = new Set([
     'capodanno-aria-club-milano',
@@ -148,7 +149,7 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
 
   // Plus Orthodox NYE JustMe canonical route
   const allTargetSlugs = [...activeSlugs, 'orthodox-new-year-justme-milan-2027'];
-  assert.ok(allTargetSlugs.length >= 65, `Expected at least 65 active Capodanno slugs, got ${allTargetSlugs.length}`);
+  assert.ok(allTargetSlugs.length >= 64, `Expected at least 64 active Capodanno slugs, got ${allTargetSlugs.length}`);
 
   const seenStorefrontVenues = new Set<string>();
 
@@ -248,7 +249,7 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
     }
   }
 
-  assert.equal(seenStorefrontVenues.size, 8, 'All 8 STOREFRONT_VENUES must be active and tested');
+  assert.equal(seenStorefrontVenues.size, 7, 'All 7 STOREFRONT_VENUES must be active and tested');
 
   // Informational non-card rows preserved on venues with on-request / at-the-door / à la carte tiers
   const stkPack = getStructuredOfficialVenuePricing35('capodanno-stk-milan', 'it');

@@ -225,7 +225,7 @@ export function buildClosedVenuesHtml(locale: LocaleCode): string {
       'Fabrique Milano · Via Fantoli 9',
       `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
-      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.listPriceLabel} · 54 EUR ${ui.online})`,
+      `Gate Milano PERREO XL (20-50 EUR), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.listPriceLabel} · 54 EUR ${ui.online})`,
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
@@ -344,8 +344,8 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Gate Milano (PERREO XL)',
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
-      `20-50 EUR (0% Xceed) · 24-60 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
-      linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
+      `20-50 EUR · ${ui.vip} 500-600 EUR`,
+      linkTag(capodannoEventPath('capodanno-gate-milano', locale), 'WhatsApp +39 351 912 7047', locale),
     ],
     [
       'Bischeri Milano',
@@ -922,7 +922,7 @@ function renderClubDressCodeOutfits2027Guide(locale: LocaleCode): RenderedGuide 
         tl.dressUrbanChic,
         lx.rowDrsGateMag,
         '20 - 50 EUR (18+)',
-        linkTag(gateUrl, tl.statusConfirmed, locale),
+        linkTag(gateUrl, 'WhatsApp +39 351 912 7047', locale),
       ],
     ],
     locale,

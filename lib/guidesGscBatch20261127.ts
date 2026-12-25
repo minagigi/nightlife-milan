@@ -472,7 +472,7 @@ function renderClubTechnoMilanoGuide(locale: LocaleCode): RenderedGuide {
       ['Amnesia Milano (31/12)', 'NYE 2027 programme and prices not published yet', tl.dressUrbanChic, linkTag(amnNye, tl.statusConfirmed, locale)],
       ['Tunnel Club Centrale (Railway Vaults)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(tunNye, tl.statusConfirmed, locale)],
       ['Super Club Tortona (Void Acoustics)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(supNye, tl.statusConfirmed, locale)],
-      ['Gate Milano Isola (NYE Special)', '20 - 50 EUR Release Tiers · VIP 500 / 600 EUR (10 pax)', tl.dressUrbanChic, linkTag(gateNye, tl.statusConfirmed, locale)],
+      ['Gate Milano Isola (NYE Special)', '20 - 50 EUR Release Tiers · VIP 500 / 600 EUR (10 pax)', tl.dressUrbanChic, linkTag(gateNye, 'WhatsApp +39 351 912 7047', locale)],
       ['Volt Club Milano (Via Molino delle Armi)', '0 EUR (Closed on NYE 2027)', tl.dressSmartChic, linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,

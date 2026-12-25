@@ -81,7 +81,7 @@ test('Super G Campiglio: ONLY Balcony Privé (800 €) is SOLD OUT on 28/12, 30/
 });
 
 test('Zangola Club 31/12: VIP Tables (2.000 €) are SOLD OUT across cart, Single Pass, GMC feed, Luis & 35 locales while Standing Entry (100 €) and other Zangola dates remain open', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 10);
+  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 25);
   assert.equal(SOLD_OUT_SINGLE_PASS_SKU_IDS.has('zangola-nye-table-2000'), true);
   assert.equal(isSoldOutSinglePassSku('zangola-nye-table-2000'), true);
   assert.equal(isSoldOutSinglePassSku('zangola-nye-standing-100'), false);

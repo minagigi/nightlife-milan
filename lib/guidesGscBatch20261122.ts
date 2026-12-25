@@ -328,7 +328,7 @@ function renderReggaetonGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Aston × Circle @ Madison Milano', am.row_district, am.row_music, `${am.row_weekly} · ${am.row_prices}`, '-', linkTag(astonHref, am.cta_event)],
-      ['PERREO XL @ Gate Milano', 'Via Valtellina 21 (Isola / Farini)', 'Reggaeton, Dembow, Latin Tech', '20-30 EUR · VIP 300-500 EUR', '20-50 EUR · VIP 500-600 EUR', linkTag(gateNye, tl.statusConfirmed)],
+      ['PERREO XL @ Gate Milano', 'Via Valtellina 21 (Isola / Farini)', 'Reggaeton, Dembow, Latin Tech', '20-30 EUR · VIP 300-500 EUR', '20-50 EUR · VIP 500-600 EUR', linkTag(gateNye, 'WhatsApp +39 351 912 7047')],
       ['Pineta Milano · Noche de Perreo', 'Via Messina 38 (Cenisio M5)', 'Reggaeton, Urban, Singing Dinner', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaClub, tl.statusConfirmed)],
       ['The Club Milano', 'Corso Garibaldi 97 (Moscova M2)', 'Hip-Hop, Reggaeton, Urban Hits', tl.theClubRates, '50 EUR · VIP 500-1.800 EUR', linkTag(theClubUrl, tl.statusConfirmed)],
       ['Tocqueville 13', 'Via Alessio di Tocqueville 13', 'Latin Urban, Perreo, Commercial', tl.tocquevilleRates, 'Lady 35 / Man 45 EUR · VIP 600-2.500 EUR', linkTag(tocqUrl, tl.statusConfirmed)],
@@ -789,7 +789,7 @@ function renderWeeklyCalendarGuide(locale: LocaleCode): RenderedGuide {
       [lx.wed, 'Bobino · The Club · Hollywood · Just Me', 'Navigli M2 · Moscova · Sempione', '18-25 EUR · VIP 180-320 EUR', linkTag(bobinoGuide, tl.statusConfirmed)],
       [lx.thu, '55 Milano · REPVBLIC · Pineta · Just Me', 'Sempione · Repubblica · Cenisio', '20-35 EUR · VIP 250-600 EUR', linkTag(fiftyFiveUrl, tl.statusConfirmed)],
       [lx.fri, 'Pineta · Voya 20F · Il Gattopardo · Just Me · REPVBLIC', 'Garibaldi · CityLife · Sempione', '20-50 EUR · VIP 300-1.500 EUR', linkTag(pinetaUrl, tl.statusConfirmed)],
-      [lx.sat, 'Just Me · Pineta · Gate Perreo XL · Voya · 55 · Bobino', 'Tutta Milano (18 Partner)', '20-50 EUR · VIP 300-2.500 EUR', linkTag(gateNye, tl.statusConfirmed)],
+      [lx.sat, 'Just Me · Pineta · Gate Perreo XL · Voya · 55 · Bobino', 'Tutta Milano (18 Partner)', '20-50 EUR · VIP 300-2.500 EUR', linkTag(gateNye, 'WhatsApp +39 351 912 7047')],
       [lx.sun, 'Just Me Sunday · Bobino · 55 Milano · Loolapaloosa', 'Sempione · Navigli · Corso Como', '15-25 EUR · VIP 200-320 EUR', linkTag(loolaGuide, tl.statusConfirmed)],
     ],
     true,

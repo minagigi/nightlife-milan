@@ -429,8 +429,8 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Gate Milano',
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
-      `24-60 EUR (${lx.online20Short}) · ${ui.vip} 500-600 EUR`,
-      linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
+      `20-50 EUR · ${ui.vip} 500-600 EUR`,
+      linkTag(capodannoEventPath('capodanno-gate-milano', locale), 'WhatsApp +39 351 912 7047', locale),
     ],
     [
       'Magazzini Generali Milano',
@@ -1202,7 +1202,7 @@ function buildTechnoAdditiveHtml(locale: LocaleCode): { p1Href: string; p1Html: 
       [
         'Gate Milano',
         lx.tec_row_gate,
-        `24-60 EUR (${lx.online20Short}) · VIP 500-600 EUR`,
+        '20-50 EUR · VIP 500-600 EUR',
         linkTag(gateNye, 'Gate Milano NYE 2027', locale),
       ],
       [

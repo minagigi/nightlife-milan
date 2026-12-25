@@ -473,7 +473,7 @@ const CLOSED_VENUE_META: Record<
     reasonIt: 'Fabrique Milano ha confermato ufficialmente che la venue non organizza la serata di Capodanno il 31 dicembre 2026.',
     reasonEn: 'Fabrique Milan has officially confirmed that the venue is not hosting a New Year’s Eve event on December 31, 2026.',
     alternatives: [
-      'capodanno-gate-milano',
+      'capodanno-tocqueville-13-milano',
       'capodanno-justme-milano-torre-branca',
       'capodanno-pineta-milano',
       'capodanno-magazzini-generali-milano',
@@ -527,7 +527,7 @@ const CLOSED_VENUE_META: Record<
     address: 'Viale Enrico Fermi 98, 20161 Milano',
     reasonIt: 'La direzione del Legend Club Milano ha confermato ufficialmente via email che non è previsto alcun evento la notte del 31 dicembre 2026: quella notte il locale è chiuso.',
     reasonEn: 'Legend Club Milano management officially confirmed by email that no New Year’s Eve event is scheduled for December 31, 2026: the club is closed that night.',
-    alternatives: ['capodanno-alcatraz-milano', 'capodanno-magazzini-generali-milano', 'capodanno-gate-milano'],
+    alternatives: ['capodanno-alcatraz-milano', 'capodanno-magazzini-generali-milano', 'capodanno-tocqueville-13-milano'],
   },
   'capodanno-nidaba-theatre-navigli': {
     name: 'Nidaba Theatre Navigli',
@@ -571,7 +571,7 @@ const CLOSED_VENUE_META: Record<
     alternatives: [
       'capodanno-tom-the-ordinary-market-milano',
       'capodanno-amnesia-milano',
-      'capodanno-gate-milano',
+      'capodanno-tocqueville-13-milano',
       'capodanno-magazzini-generali-milano',
       'capodanno-justme-milano-torre-branca',
       'capodanno-pineta-milano',
@@ -600,7 +600,7 @@ const CLOSED_VENUE_META: Record<
     alternatives: [
       'capodanno-magazzini-generali-milano',
       'capodanno-amnesia-milano',
-      'capodanno-gate-milano',
+      'capodanno-tocqueville-13-milano',
       'capodanno-tom-the-ordinary-market-milano',
       'capodanno-justme-milano-torre-branca',
       'capodanno-pineta-milano',

@@ -17,7 +17,7 @@ import { OCTOBER_EVENTS } from '../lib/octoberEvents';
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('Alessandro Conti 2027 Import: 7 Alpine NYE events in 35 locales (+20% checkout, 0% bank transfer, retro menus) + Aprica Minors + 25 Winter Dated Events', () => {
-  assert.equal(STOREFRONT_VENUES.length, 8, 'STOREFRONT_VENUES on /single-pass must remain strictly 8 venues');
+  assert.equal(STOREFRONT_VENUES.length, 7, 'STOREFRONT_VENUES on /single-pass must remain strictly 7 venues');
 
   const alpineSlugs = [
     'capodanno-the-box-courmayeur',

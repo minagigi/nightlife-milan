@@ -402,7 +402,7 @@ function renderLastMinuteNye2027Guide(locale: LocaleCode): RenderedGuide {
         'Isola · Ripamonti · Brera · Corso Como',
         lx.rowLstClubs,
         `20-70 EUR (Gate 0% Xceed) · ${ui.vip} 300-2.000 EUR`,
-        linkTag(gateUrl, tl.statusConfirmed, locale),
+        linkTag(gateUrl, 'WhatsApp +39 351 912 7047', locale),
       ],
     ],
     locale,
@@ -688,8 +688,8 @@ function renderCorsoComoGaribaldiClubs2027Guide(locale: LocaleCode): RenderedGui
         'Gate Milano (PERREO XL)',
         'Via Valtellina 21 · Garibaldi / Scalo Farini',
         lx.rowComGate,
-        `20-50 EUR (0% Xceed) · 24-60 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
-        linkTag(gateUrl, tl.statusConfirmed, locale),
+        `20-50 EUR · ${ui.vip} 500-600 EUR`,
+        linkTag(gateUrl, 'WhatsApp +39 351 912 7047', locale),
       ],
       [
         'Carlsberg ØL Milano',
@@ -742,7 +742,7 @@ function renderCorsoComoGaribaldiClubs2027Guide(locale: LocaleCode): RenderedGui
         lx.t2ComR4G,
         lx.t2ComR4R,
         'Via Valtellina 21 · M5 Monumentale / Garibaldi',
-        linkTag(gateUrl, tl.statusConfirmed, locale),
+        linkTag(gateUrl, 'WhatsApp +39 351 912 7047', locale),
       ],
       [
         lx.t2ComR5G,

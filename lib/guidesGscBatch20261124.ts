@@ -332,7 +332,7 @@ function renderAlcatrazGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Alcatraz Milano (3 Rooms)', 'Via Valtellina 25 (M3 Maciachini / M5)', '15-20 EUR · VIP 200-1.200 EUR', 'Multi-Room Arena (WhatsApp)', linkTag(alcNye, tl.statusConfirmed)],
-      ['Gate Milano · PERREO XL (50 m)', 'Via Valtellina 21 (Scalo Farini)', tl.gateRates, tl.gateRates, linkTag(gateNye, tl.statusConfirmed)],
+      ['Gate Milano · PERREO XL (50 m)', 'Via Valtellina 21 (Scalo Farini)', tl.gateRates, tl.gateRates, linkTag(gateNye, 'WhatsApp +39 351 912 7047')],
       ['Pineta Milano', 'Via Messina 38 (Cenisio M5 · 3 min)', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaNye, tl.statusConfirmed)],
       ['Hollywood Milano (7/7)', 'Corso Como 15 (Garibaldi M2/M5)', tl.hollywoodRates, tl.hollywoodRates, linkTag(hollyClub, tl.statusBenchmark)],
       ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', tl.tocquevilleRates, tl.tocquevilleRates, linkTag(tocqClub, tl.statusConfirmed)],

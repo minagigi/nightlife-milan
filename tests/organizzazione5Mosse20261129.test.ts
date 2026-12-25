@@ -132,10 +132,10 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
     assert.ok(fs.existsSync(absImg), `Missing Alpine master image: ${relImg}`);
   }
 
-  // 3. Mossa 3: Single-Pass 4 destination tabs keeping STOREFRONT_VENUES locked at 8
+  // 3. Mossa 3: Single-Pass 4 destination tabs keeping STOREFRONT_VENUES locked at 7
   assert.deepEqual(
     STOREFRONT_VENUES.map((v) => v.id),
-    ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino', 'gate'],
+    ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino'], // 25 dic 2026: Gate sold out, solo WhatsApp
   );
   assert.equal(ALPINE_STOREFRONT_VENUES.length, 6); // 8 - bormio-orchidee solo-WhatsApp - super-g-cervinia sold out (21 dic 2026)
   assert.equal(SPECIAL_HOLIDAY_STOREFRONT_VENUES.length, 2);

@@ -19,7 +19,7 @@ import {
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('CapodannoaMilano 2027 Import: 15 non-theatre venues (+20% checkout, 35 locales, 4x5 posters & 60 gallery masters) & strict zero theatres', () => {
-  assert.equal(STOREFRONT_VENUES.length, 8, 'STOREFRONT_VENUES on /single-pass must remain strictly 8 partner clubs');
+  assert.equal(STOREFRONT_VENUES.length, 7, 'STOREFRONT_VENUES on /single-pass must remain strictly 7 partner clubs');
 
   // Strict zero theatres from capodannoamilano.com + permanently excluded Stage Entertainment theatres
   for (const forbiddenSlug of [

@@ -27,7 +27,7 @@ test('esempi in euro: 60 diventa 72, 45 diventa 54', () => {
     assert.ok(sku, id);
     return singlePassOfferPrice(sku);
   };
-  assert.equal(prezzo('gate-vip-prive-share'), '72.00');
+  assert.equal(prezzo('pineta-dancefloor-share'), '72.00');
   assert.equal(prezzo('repvblic-early-bird'), '54.00');
 });
 

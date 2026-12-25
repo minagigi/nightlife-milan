@@ -8757,7 +8757,7 @@ export function validateAgeForSkus(skus: readonly SinglePassSku[], age: number):
     return {
       ok: false,
       errorCode: 'UNDER_21_JUSTME',
-      suggestedVenueIds: ['gate', 'pineta'],
+      suggestedVenueIds: ['pineta', 'repvblic'],
     };
   }
   if (age >= 50 && skus.some((s) => s.venueId === 'gate' || s.venueId === 'repvblic')) {

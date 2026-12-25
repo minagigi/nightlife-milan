@@ -215,7 +215,7 @@ function buildS3ClosedVenuesHtml(locale: LocaleCode): string {
       'Fabrique Milano · Via Fantoli 9',
       `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
-      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 → 54 EUR ${ui.online})`,
+      `Gate Milano PERREO XL (20-50 EUR), Magazzini Generali (30 EUR), REPVBLIC (45 → 54 EUR ${ui.online})`,
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
@@ -292,7 +292,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
       `20-50 EUR (0% Xceed) · 24-54 EUR (${ui.online}) · ${ui.vip} 500-600 EUR`,
-      linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
+      linkTag(capodannoEventPath('capodanno-gate-milano', locale), 'WhatsApp +39 351 912 7047', locale),
     ],
     [
       'Magazzini Generali Milano',
@@ -522,7 +522,7 @@ function renderReveillonMilao2027Guide(locale: LocaleCode): RenderedGuide {
       ['#4 REPVBLIC Milano', 'Piazza della Repubblica 12 · M3', 'House, Hip-Hop & Commercial', `45 → 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`, linkTag(repNye, tl.statusConfirmed, locale)],
       ['#5 55 Milano (La Dolce Vita)', 'Via Piero della Francesca 55 · Sempione', ui.loftDolceVita, `160 → 192 EUR ${ui.gala} · 100 → 120 EUR ${ui.buffet} · 30-50 → 36-60 EUR ${ui.club} (${ui.online})`, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['#6 Carlsberg ØL Milano', 'Bastioni di Porta Nuova 9 · Corso Como', ui.familyWelcome, `75 → 90 EUR ${ui.adults} · 40 → 48 EUR ${ui.kidsU12} (${ui.online})`, linkTag(carlNye, tl.statusConfirmed, locale)],
-      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 150 → 180 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR (24-54 EUR ${ui.online})`, linkTag(bisNye, tl.statusConfirmed, locale)],
+      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 150 → 180 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR`, linkTag(bisNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -678,7 +678,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
     [
       [`${lx.city} <= 50 EUR · ${lx.nye}`, 'M1, M2, M3, M4, M5', `${ui.buffet}, ${ui.club} & ${ui.presale}`, `0 - 50 EUR · ${ui.fee20} (${ui.online})`, linkTag(lowCat, lx.low_anc, locale)],
       ['Tempio del Futuro Perduto', 'Monumentale / Cenisio · Via Luigi Nono 9', 'Techno & Electronic (22:00-13:00)', `10 / 15 / 20 EUR (15 → 18 EUR ${ui.online})`, linkTag(tempioNye, tl.statusConfirmed, locale)],
-      ['Gate Milano (PERREO XL)', 'Isola / Scalo Farini · Via Valtellina 21', `${ui.reggaetonArena} (23:00-05:00)`, `20 / 25 / 35 / 45-50 EUR (24-54 EUR ${ui.online})`, linkTag(gateNye, tl.statusConfirmed, locale)],
+      ['Gate Milano (PERREO XL)', 'Isola / Scalo Farini · Via Valtellina 21', `${ui.reggaetonArena} (23:00-05:00)`, `20 / 25 / 35 / 45-50 EUR`, linkTag(gateNye, 'WhatsApp +39 351 912 7047', locale)],
       ['Black Hole Milano', 'Viale Umbria 118 · Porta Vittoria', 'Rock, Alternative & Club', `20 - 25 EUR ${ui.presale}`, linkTag(blackNye, tl.statusConfirmed, locale)],
       ['Alcatraz Milano', 'Via Valtellina 25 · Farini / Isola', 'Commercial, 90s/2000s, Reggaeton & Rock', `25 EUR ${ui.presale}`, linkTag(alcaNye, tl.statusConfirmed, locale)],
       ['The Beach Milano', 'Via Corelli 62 · Forlanini', `${ui.club} (00:15 / 23:30)`, `25 / 30 / 40 / 50 EUR ${ui.presale}`, linkTag(beachNye, tl.statusConfirmed, locale)],

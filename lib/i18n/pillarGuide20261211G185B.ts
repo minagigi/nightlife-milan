@@ -10,7 +10,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "De ce separarea dintre perreo pur, cluburi fashion hip-hop, salsa caraibiană și trap îți salvează noaptea",
     "lead_pre": "Nimic nu strică mai repede seara de 31 decembrie decât să rezervi o sală de salsa când cauți dembow sau să apari în trening la intrarea unui club din Corso Como: de aceea cunoscătorii pornesc de la aceste",
     "lead_post": ". În noaptea dintre ani Milano nu amestecă muzica urbană și latino într-un singur program generic, ci o împarte în patru circuite clare după sunet, vârstă și filtrul de la ușă: marele festival dedicat exclusiv stilurilor Reggaeton și dembow, cluburile fashion internaționale cu Hip-Hop, R&B și hituri urban, sălile caraibiene autentice construite pentru Salsa Cubana și Portoricana, Bachata Sensual și Merengue cu cină festivă, plus cluburile underground de Black Music, Trap și Afrobeats. Alegerea corectă a ringului din timp îi garantează grupului tău exact energia dorită până în zori.",
-    "deep_p2": "Tarifele oficiale verificate acoperă fiecare buget, de la bilete în tranșe orare până la separeuri cu sticle incluse. Cine caută un adevărat festival de perreo merge direct la PERREO XL la Gate Milano pe Via Valtellina 21 (zona Scalo Farini și Isola), cu bilete între 20 și 50 EUR preț de listă (24-60 EUR online cu comisionul (20%)) și mese VIP pe scenă. Iubitorii de cluburi elegante cu Hip-Hop, Reggaeton și R&B aleg între The Club Milano pe Corso Garibaldi 97, Hollywood Rythmoteque pe Corso Como 15, Tocqueville 13, 11Clubroom, Play Club pe Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club și Pista 2 de la Alcatraz, reținând că Fabrique este închis pe 31 decembrie.",
+    "deep_p2": "Tarifele oficiale verificate acoperă fiecare buget, de la bilete în tranșe orare până la separeuri cu sticle incluse. Cine caută un adevărat festival de perreo merge direct la PERREO XL la Gate Milano pe Via Valtellina 21 (zona Scalo Farini și Isola), cu bilete între 20 și 50 EUR preț de listă și mese VIP pe scenă. Iubitorii de cluburi elegante cu Hip-Hop, Reggaeton și R&B aleg între The Club Milano pe Corso Garibaldi 97, Hollywood Rythmoteque pe Corso Como 15, Tocqueville 13, 11Clubroom, Play Club pe Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club și Pista 2 de la Alcatraz, reținând că Fabrique este închis pe 31 decembrie.",
     "deep_p3": "Cuplurile și școlile de dans care vor un Revelion caraibian autentic se regăsesc la Ahynama Club Latino (reperul istoric de pe axa Viale Monza) și la Encanto Club Latino, unde intrarea după miezul nopții costă 30-35 EUR preț de listă (36-42 EUR online), iar pachetul complet cu cină festivă costă 90-110 EUR (108-132 EUR online). Cei care preferă vibrații underground de Black Music, Trap și Afrobeats departe de rigorile vestimentare ale saloanelor de modă aleg The Rocket Club pe Alzaia Naviglio Grande 98 (25-35 EUR) și BIKO Milano pe Via Ettore Ponti 40, unde streetwear-ul îngrijit este binevenit, pe când grupurilor formate doar din băieți le recomandăm mereu o masă VIP în cluburile fashion.",
     "h3_s1_t1": "Cluburi și prețuri verificate pentru Reggaeton, Hip-Hop, Salsa și Trap pe 31 decembrie",
     "thT1Formula": "Stil muzical, ținută și public",
@@ -31,7 +31,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Bilete 20-50 EUR (24-60 online), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL la Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 și 11Clubroom",
@@ -126,7 +126,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "De ce fanii Reggaeton rezervă din timp la PERREO XL",
     "s2_bullets": [
       "Selecție muzicală 100% Reggaeton, dembow și latin urban între 23:00 și 05:00 fără piese pop de umplutură sau pauze.",
-      "Bilete eșalonate între 20 și 50 EUR preț de listă (24-60 EUR online) pentru sosire înainte sau după miezul nopții.",
+      "Bilete eșalonate între 20 și 50 EUR preț de listă pentru sosire înainte sau după miezul nopții.",
       "Mese rezervate pentru grupuri de până la zece persoane pe ring (500 EUR) sau în zona VIP de pe scenă (600 EUR).",
       "Poziție excelentă pe Via Valtellina 21 lângă Isola și Garibaldi, cu acces deschis și pentru ținute streetwear îngrijite."
     ],
@@ -174,7 +174,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Защо разграничаването между чист регетон, фешън хип-хоп клубове, карибска салса и трап спасява вечерта",
     "lead_pre": "Нищо не разваля новогодишната нощ по-бързо от резервация в зала за салса, когато търсиш дембоу, или появяване с анцуг пред фешън клуб на Corso Como: затова опитните компании започват избора си от нашите",
     "lead_post": ". На 31 декември Милано не смесва урбан и латино културата в една обща комерсиална програма, а я разделя на четири напълно различни маршрута според музиката, възрастта и фейсконтрола на входа: големия фестивал за чист Reggaeton и dembow, международните фешън клубове с Hip-Hop, R&B и урбан хитове, автентичните карибски зали за Salsa Cubana и Portoricana, Bachata Sensual и Merengue с празнична вечеря, както и ъндърграунд клубовете за Black Music, Trap и Afrobeats. Навременният избор на правилната зала гарантира на твоята компания точния ритъм чак до сутринта.",
-    "deep_p2": "Проверените официални цени покриват всеки бюджет между предварителни билети по часови пояси и сепарета с бутилки. Почитателите на истинския perreo фестивал се насочват директно към PERREO XL в Gate Milano на Via Valtellina 21 (зона Scalo Farini и Isola), с билети от 20 до 50 EUR по ценова листа (24-60 EUR онлайн с таксата (20%)) и VIP маси на самата сцена. Тези, които предпочитат бляскава атмосфера с Hip-Hop, Reggaeton и R&B, избират между The Club Milano на Corso Garibaldi 97, Hollywood Rythmoteque на Corso Como 15, Tocqueville 13, 11Clubroom, Play Club на Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club и Зала 2 на Alcatraz, като помнят, че Fabrique е затворен на 31 декември.",
+    "deep_p2": "Проверените официални цени покриват всеки бюджет между предварителни билети по часови пояси и сепарета с бутилки. Почитателите на истинския perreo фестивал се насочват директно към PERREO XL в Gate Milano на Via Valtellina 21 (зона Scalo Farini и Isola), с билети от 20 до 50 EUR по ценова листа и VIP маси на самата сцена. Тези, които предпочитат бляскава атмосфера с Hip-Hop, Reggaeton и R&B, избират между The Club Milano на Corso Garibaldi 97, Hollywood Rythmoteque на Corso Como 15, Tocqueville 13, 11Clubroom, Play Club на Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club и Зала 2 на Alcatraz, като помнят, че Fabrique е затворен на 31 декември.",
     "deep_p3": "Двойките и танцовите школи, които търсят истинска карибска Нова година, намират своя дом в Ahynama Club Latino (историческата традиция по Viale Monza) и в Encanto Club Latino, където входът след вечеря струва 30-35 EUR по листа (36-42 EUR онлайн), а пълната празнична вечеря е 90-110 EUR (108-132 EUR онлайн). Ако пък предпочиташ ъндърграунд звучене с Black Music, Trap и Afrobeats далеч от строгия етикет на модните салони, избери The Rocket Club на Alzaia Naviglio Grande 98 (25-35 EUR) и BIKO Milano на Via Ettore Ponti 40, където поддържаният streetwear е добре дошъл, докато за изцяло мъжки компании във фешън клубовете силно препоръчваме резервация на VIP маса.",
     "h3_s1_t1": "Проверени клубове и цени за Reggaeton, Hip-Hop, Карибски танци и Trap на 31 декември",
     "thT1Formula": "Музикален профил, дрескод и публика",
@@ -195,7 +195,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Билети 20-50 EUR (24-60 онлайн), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL в Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 и 11Clubroom",
@@ -290,7 +290,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Защо феновете на истинския Reggaeton резервират рано PERREO XL",
     "s2_bullets": [
       "Програма със 100% Reggaeton, dembow и латино урбан от 23:00 до 05:00 без случайни поп парчета или паузи извън темата.",
-      "Стъпаловидни билети от 20 до 50 EUR по листа (24-60 EUR онлайн) за избор между посрещане вътре или късен вход след вечеря.",
+      "Стъпаловидни билети от 20 до 50 EUR по листа за избор между посрещане вътре или късен вход след вечеря.",
       "Резервирани маси за групи до десет гости на дансинга (500 EUR) или във VIP зоната на сцената (600 EUR) с приоритетен достъп.",
       "Удобна локация на Via Valtellina 21 близо до Isola и гара Garibaldi със свободен прием на поддържан streetwear стил."
     ],
@@ -338,7 +338,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Zašto jasna podjela na čisti perreo, modne hip-hop klubove, karipski ples i trap spašava Silvestrovo",
     "lead_pre": "Ništa ne pokvari Silvestrovo brže nego rezervirati dvoranu za salsu dok tražiš dembow ili se pojaviti u trenirci pred vratima kluba na Corso Comu: zato iskusni poznavatelji noći kreću od našeg pregleda za",
     "lead_post": ". U noći 31. prosinca Milano ne trpa cijelu urban i latino scenu u isti komercijalni koš, nego je dijeli na četiri potpuno različita kruga prema zvuku, dobi publike i selekciji na ulazu: veliki festival čistog Reggaetona i dembowa, međunarodne modne klubove uz Hip-Hop, R&B i urban hitove, autentične karipske podije posvećene stilovima Salsa Cubana i Portoricana, Bachata Sensual i Merengue uz svečanu večeru te underground klubove za Black Music, Trap i Afrobeats. Odabir pravog podija unaprijed jamči tvom društvu točno onaj ritam koji želite plesati sve do jutra.",
-    "deep_p2": "Provjereni službeni cjenici pokrivaju svaki budžet, od ulaznica po vremenskim razredima do separea s bocama. Tko želi pravi festival perrea ide ravno na PERREO XL u Gate Milanu u Via Valtellina 21 (zona Scalo Farini i Isola), uz ulaznice od 20 do 50 EUR s cjenika (24-60 EUR online s naknadom (20%)) i VIP stolove na pozornici. Ljubitelji glamuroznog izlaska uz Hip-Hop, Reggaeton i R&B biraju između The Club Milana na Corso Garibaldi 97, Hollywood Rythmotequea na Corso Como 15, Tocquevillea 13, 11Clubrooma, Play Cluba na Viale Monte Grappa 14, Aria Cluba San Siro, Lime Milana, Zoo Cluba i Piste 2 u Alcatrazu, uz važnu napomenu da je Fabrique zatvoren 31. prosinca.",
+    "deep_p2": "Provjereni službeni cjenici pokrivaju svaki budžet, od ulaznica po vremenskim razredima do separea s bocama. Tko želi pravi festival perrea ide ravno na PERREO XL u Gate Milanu u Via Valtellina 21 (zona Scalo Farini i Isola), uz ulaznice od 20 do 50 EUR s cjenika i VIP stolove na pozornici. Ljubitelji glamuroznog izlaska uz Hip-Hop, Reggaeton i R&B biraju između The Club Milana na Corso Garibaldi 97, Hollywood Rythmotequea na Corso Como 15, Tocquevillea 13, 11Clubrooma, Play Cluba na Viale Monte Grappa 14, Aria Cluba San Siro, Lime Milana, Zoo Cluba i Piste 2 u Alcatrazu, uz važnu napomenu da je Fabrique zatvoren 31. prosinca.",
     "deep_p3": "Parovi i plesne škole u potrazi za pravim karipskim dočekom okupljaju se u klubovima Ahynama Club Latino (duga tradicija poteza Viale Monza) i Encanto Club Latino, gdje ulaz poslije večere stoji 30-35 EUR s cjenika (36-42 EUR online), a cjelovita svečana večera 90-110 EUR (108-132 EUR online). Oni koji traže underground energiju uz Black Music, Trap i Afrobeats bez krutih pravila modnih salona biraju The Rocket Club na Alzaia Naviglio Grande 98 (25-35 EUR) i BIKO Milano u Via Ettore Ponti 40, gdje je uredan streetwear dobrodošao, dok isključivo muškim društvima u modnim klubovima uvijek savjetujemo rezervaciju VIP stola.",
     "h3_s1_t1": "Provjereni klubovi i cijene za Reggaeton, Hip-Hop, Karibe i Trap 31. prosinca",
     "thT1Formula": "Glazbeni smjer, odijevanje i publika",
@@ -359,7 +359,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Ulaznice 20-50 EUR (24-60 online), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL u Gate Milanu"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 i 11Clubroom",
@@ -454,7 +454,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Zašto ljubitelji čistog Reggaetona odmah zaključavaju PERREO XL",
     "s2_bullets": [
       "Glazbeni program sa 100% Reggaetona, dembowa i latin urbana od 23:00 do 05:00 bez pop popunjavanja i stanki.",
-      "Ulaznice po razredima od 20 do 50 EUR s cjenika (24-60 EUR online) za odbrojavanje u klubu ili dolazak poslije večere.",
+      "Ulaznice po razredima od 20 do 50 EUR s cjenika za odbrojavanje u klubu ili dolazak poslije večere.",
       "Rezervirani stolovi za ekipe do deset gostiju na podiju (500 EUR) ili u VIP zoni na pozornici (600 EUR) uz brzi ulaz.",
       "Izvrsna lokacija u Via Valtellina 21 blizu Isole i kolodvora Garibaldi uz otvoren ulaz i za njegovan streetwear stil."
     ],
@@ -502,7 +502,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Proč jasné rozlišení mezi čistým perreem, módními hip-hop kluby, karibskou salsou a trapem zachrání večer",
     "lead_pre": "Nic nezkazí silvestrovskou noc rychleji než zamluvit si sál na salsu, když hledáte dembow, nebo dorazit v teplákové soupravě ke dveřím klubu na Corso Como: proto znalci nočního města začínají výběr přes naše",
     "lead_post": ". O noci 31. prosince Milán nemíchá urban a latinskoamerickou hudbu do jednoho neurčitého kotle, ale dělí ji do čtyř jasně oddělených okruhů podle zvuku, věku publika a kontroly u vstupu: velký festival čistého Reggaetonu a dembow, mezinárodní módní kluby spojující Hip-Hop, R&B a urban hity, autentické karibské tančírny zaměřené na styly Salsa Cubana a Portoricana, Bachata Sensual a Merengue se slavnostní večeří a konečně undergroundové kluby pro Black Music, Trap a Afrobeats. Včasná volba správného sálu zaručí vaší partě přesně ten rytmus, na který chcete tančit až do svítání.",
-    "deep_p2": "Ověřené ceníky pokrývají každý rozpočet od časově odstupňovaných předprodejů až po boxy s lahvemi. Kdo hledá skutečný festival perrea, míří rovnou na PERREO XL v Gate Milano ve Via Valtellina 21 (oblast Scalo Farini a Isola) se vstupenkami za 20 až 50 EUR podle ceníku (24-60 EUR online s poplatkem (20%)) a VIP stoly přímo na pódiu. Milovníci elegantního klubového prostředí s Hip-Hopem, Reggaetonem a R&B volí mezi The Club Milano na Corso Garibaldi 97, Hollywood Rythmoteque na Corso Como 15, Tocqueville 13, 11Clubroom, Play Club na Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club a Pista 2 v Alcatrazu, přičemž Fabrique má 31. prosince zavřeno.",
+    "deep_p2": "Ověřené ceníky pokrývají každý rozpočet od časově odstupňovaných předprodejů až po boxy s lahvemi. Kdo hledá skutečný festival perrea, míří rovnou na PERREO XL v Gate Milano ve Via Valtellina 21 (oblast Scalo Farini a Isola) se vstupenkami za 20 až 50 EUR podle ceníku a VIP stoly přímo na pódiu. Milovníci elegantního klubového prostředí s Hip-Hopem, Reggaetonem a R&B volí mezi The Club Milano na Corso Garibaldi 97, Hollywood Rythmoteque na Corso Como 15, Tocqueville 13, 11Clubroom, Play Club na Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club a Pista 2 v Alcatrazu, přičemž Fabrique má 31. prosince zavřeno.",
     "deep_p3": "Páry a taneční školy hledající pravý karibský Silvestr nacházejí zázemí v podnicích Ahynama Club Latino (tradiční scéna u Viale Monza) a Encanto Club Latino, kde vstup po večeři stojí 30-35 EUR podle ceníku (36-42 EUR online) a kompletní slavnostní večeře 90-110 EUR (108-132 EUR online). Kdo dává přednost undergroundovým vibracím Black Music, Trapu a Afrobeats bez přísné etikety módních salonů, vybírá The Rocket Club na Alzaia Naviglio Grande 98 (25-35 EUR) a BIKO Milano ve Via Ettore Ponti 40, kde je upravený streetwear vítán, zatímco čistě pánským skupinám v módních klubech důrazně doporučujeme rezervaci VIP stolu.",
     "h3_s1_t1": "Ověřené kluby a ceny pro Reggaeton, Hip-Hop, Karibik a Trap na 31. prosince",
     "thT1Formula": "Hudební zaměření, dress code a publikum",
@@ -523,7 +523,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Vstupenky 20-50 EUR (24-60 online), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL v Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 a 11Clubroom",
@@ -618,7 +618,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Proč fanoušci čistého Reggaetonu zamlouvají PERREO XL s předstihem",
     "s2_bullets": [
       "Hudební dramaturgie 100% Reggaeton, dembow a latin urban od 23:00 do 05:00 bez popových vycpávek a žánrových odboček.",
-      "Odstupňované vstupenky za 20 až 50 EUR podle ceníku (24-60 EUR online) pro půlnoční odpočet v sále i příchod po večeři.",
+      "Odstupňované vstupenky za 20 až 50 EUR podle ceníku pro půlnoční odpočet v sále i příchod po večeři.",
       "Rezervované stoly až pro deset hostů na hlavním parketu (500 EUR) nebo ve VIP zóně na pódiu (600 EUR) s rychlým vstupem.",
       "Výborná poloha ve Via Valtellina 21 nedaleko čtvrti Isola a nádraží Garibaldi s otevřeným přístupem i pro upravený streetwear."
     ],
@@ -687,7 +687,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Billetter 20-50 EUR (24-60 online), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL hos Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 og 11Clubroom",
@@ -782,7 +782,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Derfor sikrer elskere af ren Reggaeton deres plads til PERREO XL tidligt",
     "s2_bullets": [
       "100 procent Reggaeton, dembow og latin urban fra 23:00 til 05:00 uden kommercielle fyldnumre eller stilbrud undervejs.",
-      "Trindelte billetter fra 20 til 50 EUR i listepris (24-60 EUR online) til enten nedtælling i salen eller ankomst efter middagen.",
+      "Trindelte billetter fra 20 til 50 EUR i listepris til enten nedtælling i salen eller ankomst efter middagen.",
       "Reserverede borde for op til ti gæster på gulvet (500 EUR) eller i VIP-området på scenen (600 EUR) med hurtig indgang.",
       "Stærk beliggenhed på Via Valtellina 21 tæt på Isola og Garibaldi med åben dør for gennemført og rent streetwear."
     ],
@@ -815,7 +815,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "s6_p1": "Hver eneste billet, caribisk nytårsmiddag og VIP-bord på Milanos latinske og urbane klubber følger én officiel betalingsregel på nightlifemilan.com: betaling sker udelukkende med kort, hvor (20%) Concierge-service og transaktionsgebyrer vises fuldt gennemskueligt før bekræftelse (den reducerede sats på (15%) gælder udelukkende femdages-bjergpakken World Winter Week Aprica). Dermed lander early bird-billetten på 20 EUR til PERREO XL på 24 EUR online, mens en middag til 100 EUR hos Encanto afregnes til 120 EUR online. Du kan betale direkte med betalingskort, Apple Pay, Google Pay, ratebetaling via Klarna og Scalapay eller bede om et officielt kortlink på WhatsApp +39 351 912 7047.",
     "s6_p2": "Det er let at komme sikkert frem og tilbage til dit valgte dansegulv, når du udnytter Milanos natlige trafikknudepunkter rigtigt. Gate Milano på Via Valtellina 21 og Alcatraz på Via Valtellina 25 ligger samlet ved Scalo Farini og Isola med kort afstand til M3 Maciachini, M5 Monumentale samt tog- og metroknudepunktet Garibaldi. Aria Club San Siro ligger lige over for endestationen på den lilla metrolinje M5 San Siro Stadio med store parkeringsarealer ved væddeløbsbanen til grupper med ædru chauffør. Klubberne ved Corso Como og Brera nås direkte fra M2/M5 Garibaldi og M2 Moscova, mens Rocket og BIKO betjenes af M2 Romolo og natlinjerne 90/91.",
     "faq1_q": "Hvad er forskellen på Gate Milano (PERREO XL) og klubber som Ahynama eller Encanto nytårsaften?",
-    "faq1_a": "PERREO XL hos Gate Milano på Via Valtellina 21 (billetter 20-50 EUR i listepris, 24-60 EUR online) er en energisk og ung festival dedikeret 100 procent til Reggaeton, dembow og klub-perreo frem til klokken fem om morgenen. Ahynama Club Latino og Encanto Club Latino (sen entré 30-35 EUR, nytårsmiddag 90-110 EUR i listepris) er derimod ægte caribiske dansesale skabt til cubansk og puertoricansk Salsa, Bachata Sensual og Merengue med latinsk animation hele natten.",
+    "faq1_a": "PERREO XL hos Gate Milano på Via Valtellina 21 (billetter 20-50 EUR i listepris) er en energisk og ung festival dedikeret 100 procent til Reggaeton, dembow og klub-perreo frem til klokken fem om morgenen. Ahynama Club Latino og Encanto Club Latino (sen entré 30-35 EUR, nytårsmiddag 90-110 EUR i listepris) er derimod ægte caribiske dansesale skabt til cubansk og puertoricansk Salsa, Bachata Sensual og Merengue med latinsk animation hele natten.",
     "faq2_q": "Hvordan skal man klæde sig på til Hip-Hop- og Reggaeton-klubber i Milano, og hvad gælder for rene herregrupper?",
     "faq2_a": "I fashion-klubberne i Brera og ved Corso Como (The Club Milano, Hollywood Rythmoteque, Tocqueville 13, 11Clubroom og Play Club) gælder en streng urban-chic dresscode: joggingtøj, træningsbukser og sportssæt afvises ved indgangen, og grupper kun med mænd bør altid reservere et VIP-bord for sikker adgang og flaskeservice. Velplejet streetwear med rene sneakers er til gengæld helt velkomment hos Gate Milano, The Rocket Club og BIKO Milano.",
     "faq3_q": "Holder Fabrique en Reggaeton- eller Hip-Hop-fest den 31. december, og hvordan betaler man sine billetter?",
@@ -851,7 +851,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Piletid 20-50 EUR (24-60 veebis), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL Gate Milanos"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 ja 11Clubroom",
@@ -946,7 +946,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Miks puhta Reggaetoni fännid lukustavad PERREO XL piletid esimesena",
     "s2_bullets": [
       "100% Reggaeton, dembow ja latin urban kella 23:00-st kuni 05:00-ni hommikul ilma teemaväliste raadiopopi pausideta ega täitepaladeta.",
-      "Astmelised piletid 20 kuni 50 EUR tavahinnas (24-60 EUR veebis) kas südaöiseks aastavahetuseks saalis või hilisemaks saabumiseks.",
+      "Astmelised piletid 20 kuni 50 EUR tavahinnas kas südaöiseks aastavahetuseks saalis või hilisemaks saabumiseks.",
       "Reserveeritud lauad kuni kümnele külalisele tantsupõrandal (500 EUR) või lava VIP-alal (600 EUR) koos eelisjärjekorras sissepääsuga.",
       "Mugav asukoht aadressil Via Valtellina 21 Isola ja Garibaldi lähedal, kuhu lubatakse sisse ka puhas hoolitsetud tänavamood."
     ],
@@ -979,7 +979,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "s6_p1": "Iga Milano ladina ja urban-klubi pilet, Kariibi õhtusöök või VIP-laud järgib platvormil nightlifemilan.com ühte ametlikku maksekorda: tasumine toimub eranditult pangakaardiga koos enne kinnitamist selgelt kuvatava (20%) Concierge-teenuse ja tehingutasudega (soodsam (15%) määr kehtib ainult viiepäevasele mägipaketile World Winter Week Aprica). Nii kujuneb PERREO XL 20 EUR pilet veebis 24 EUR-iks ning Encanto 100 EUR õhtusöök 120 EUR-iks. Kasutada saab Apple Payd, Google Payd, Klarna ja Scalapay osamakseid või ametlikku kaardimakse linki, mille saadab meie concierge WhatsAppis numbril +39 351 912 7047.",
     "s6_p2": "Valitud tantsupõrandale jõudmine ja öine kojusõit kulgevad stressivabalt, kui kasutad Milano öiseid transpordisõlmi. Gate Milano (Via Valtellina 21) ja Alcatraz (Via Valtellina 25) asuvad kõrvuti Scalo Farini ning Isola piirkonnas, kuhu pääseb kiiresti M3 Maciachini, M5 Monumentale ja Garibaldi raudtee- ning metroosõlme kaudu. Aria Club San Siro paikneb otse lilla M5 San Siro Stadio lõpp-peatuse vastas, kus hipodroomi ümbruses leidub ka avaralt parkimiskohti kaine juhiga seltskondadele. Corso Como ja Brera klubid toetuvad otse M2/M5 Garibaldi ning M2 Moscova peatustele, samas kui Rocketit ja BIKOt teenindavad M2 Romolo ning ööliinid 90/91.",
     "faq1_q": "Mis vahe on aastavahetusel Gate Milanol (PERREO XL) ja klubidel nagu Ahynama või Encanto?",
-    "faq1_a": "PERREO XL Gate Milanos aadressil Via Valtellina 21 (piletid 20-50 EUR tavahinnas ehk 24-60 EUR veebis) on nooruslik festival, mis keskendub kella viieni hommikul 100% Reggaetonile, dembow'le ja klubi-perreole. Ahynama Club Latino ning Encanto Club Latino (hiline pääse 30-35 EUR, pidulik õhtusöök 90-110 EUR tavahinnas) on seevastu ehtsad Kariibi tantsukeskused, mis on loodud Kuuba ja Puerto Rico Salsa, Bachata Sensuali ning Merengue paaristantsuks koos kogenud ladina animaatoritega.",
+    "faq1_a": "PERREO XL Gate Milanos aadressil Via Valtellina 21 (piletid 20-50 EUR tavahinnas) on nooruslik festival, mis keskendub kella viieni hommikul 100% Reggaetonile, dembow'le ja klubi-perreole. Ahynama Club Latino ning Encanto Club Latino (hiline pääse 30-35 EUR, pidulik õhtusöök 90-110 EUR tavahinnas) on seevastu ehtsad Kariibi tantsukeskused, mis on loodud Kuuba ja Puerto Rico Salsa, Bachata Sensuali ning Merengue paaristantsuks koos kogenud ladina animaatoritega.",
     "faq2_q": "Kuidas riietuda Milano Hip-Hopi ja Reggaetoni klubidesse ning mida peavad teadma ainult meestest koosnevad grupid?",
     "faq2_a": "Brera ja Corso Como fashion-klubides (The Club Milano, Hollywood Rythmoteque, Tocqueville 13, 11Clubroom ja Play Club) kehtib range urban-chic riietusreegel: spordidressid, treeningpüksid ja spordiriided saadetakse ukselt tagasi ning ainult meestest koosnevatel seltskondadel on sujuvaks sissepääsuks tungivalt soovitatav broneerida ette VIP-laud. Puhaste tossudega hoolitsetud tänavamood on seevastu igati teretulnud Gate Milanos, The Rocket Clubis ja BIKO Milanos.",
     "faq3_q": "Kas Fabrique korraldab 31. detsembril Reggaetoni või Hip-Hopi peo ja kuidas käib piletite eest tasumine?",
@@ -994,7 +994,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Miksi puhtaan perreon, muotiklubien hip-hopin, karibialaisen tanssin ja underground-trapin erottaminen pelastaa illan",
     "lead_pre": "Mikään ei pilaa vuoden viimeistä iltaa nopeammin kuin salsasalin varaaminen seurueelle, joka etsii raskasta dembow-bassoa, tai saapuminen verryttelyasussa Corso Comon tarkalle ovelle, ja juuri siksi yöelämän tuntijat aloittavat vertailun koosteestamme:",
     "lead_post": ". Joulukuun 31. päivänä Milano ei sekoita urban- ja latinalaista musiikkikenttää yhdeksi sekavaksi massaksi, vaan jakaa yön neljään selvästi erilliseen piiriin äänimaailman, ikäryhmän ja ovivalinnan mukaan. Tarjolla ovat suuri puhtaan Reggaetonin ja dembow'n festivaali, kansainväliset fashion-klubit Hip-Hopin, R&B:n ja urban-hittien parissa, aidot karibialaiset tanssisalit Kuuban ja Puerto Ricon Salsalle, Bachata Sensualille ja Merenguelle juhlaillallisen kera sekä Black Musicin, Trapin ja Afrobeatsin underground-klubit. Kun valitset oikean tanssilattian etukäteen, oma porukkasi saa täsmälleen haluamansa rytmin aamuun saakka.",
-    "deep_p2": "Vahvistetut hinnastot kattavat jokaisen budjetin aikaikkunoittain myytävistä ennakkolipuista omaan pullopalveluun VIP-pöydissä. Seurueet, jotka haluavat aidon perreo-festivaalin, suuntaavat suoraan PERREO XL -iltaan Gate Milanossa osoitteessa Via Valtellina 21 Scalo Farinin ja Isolan tuntumassa, missä liput maksavat 20-50 EUR listahintaan (24-60 EUR verkossa (20%) maksun kanssa) ja lavalta voi varata VIP-pöydän. Jos haussa on näyttävä muotiklubi Hip-Hopin, Reggaetonin ja R&B:n tahdissa, vaihtoehtoina ovat The Club Milano (Corso Garibaldi 97), Hollywood Rythmoteque (Corso Como 15), Tocqueville 13, 11Clubroom, Play Club (Viale Monte Grappa 14), Aria Club San Siro, Lime Milano, Zoo Club sekä Alcatrazin Pista 2, muistaen että Fabrique on suljettu 31. joulukuuta.",
+    "deep_p2": "Vahvistetut hinnastot kattavat jokaisen budjetin aikaikkunoittain myytävistä ennakkolipuista omaan pullopalveluun VIP-pöydissä. Seurueet, jotka haluavat aidon perreo-festivaalin, suuntaavat suoraan PERREO XL -iltaan Gate Milanossa osoitteessa Via Valtellina 21 Scalo Farinin ja Isolan tuntumassa, missä liput maksavat 20-50 EUR listahintaan ja lavalta voi varata VIP-pöydän. Jos haussa on näyttävä muotiklubi Hip-Hopin, Reggaetonin ja R&B:n tahdissa, vaihtoehtoina ovat The Club Milano (Corso Garibaldi 97), Hollywood Rythmoteque (Corso Como 15), Tocqueville 13, 11Clubroom, Play Club (Viale Monte Grappa 14), Aria Club San Siro, Lime Milano, Zoo Club sekä Alcatrazin Pista 2, muistaen että Fabrique on suljettu 31. joulukuuta.",
     "deep_p3": "Pariskunnat ja tanssikoulujen ryhmät, joille aito karibialainen uusivuosi merkitsee kunnollista paritanssia, kokoontuvat Viale Monzan perinteitä jatkavaan Ahynama Club Latinoon sekä Encanto Club Latinoon, jossa Illallisen jälkeinen sisäänpääsy maksaa 30-35 EUR listahintaan (36-42 EUR verkossa) ja täysi juhlaillallinen 90-110 EUR (108-132 EUR verkossa). Jos taas etsit vapaampaa underground-energiaa Black Musicin, Trapin ja Afrobeatsin parissa ilman muotikorttelin jäykkyyttä, valitse The Rocket Club osoitteessa Alzaia Naviglio Grande 98 (25-35 EUR) tai BIKO Milano osoitteessa Via Ettore Ponti 40, joihin huoliteltu katutyyli sopii mainiosti, kun taas pelkille miesporukoille fashion-klubeissa VIP-pöytä on aina varmin ratkaisu.",
     "h3_s1_t1": "Vahvistetut klubit ja hinnat Reggaetonille, Hip-Hopille, Karibialle ja Trapille 31. joulukuuta",
     "thT1Formula": "Musiikkilinja, pukeutuminen ja yleisö",
@@ -1015,7 +1015,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Liput 20-50 EUR (24-60 verkossa), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL Gate Milanossa"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 ja 11Clubroom",
@@ -1110,7 +1110,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Miksi puhtaan Reggaetonin ystävät varaavat PERREO XL -liput ajoissa",
     "s2_bullets": [
       "100-prosenttinen Reggaeton-, dembow- ja latin urban -ohjelmisto kello 23:00-05:00 läpi yön ilman teemaan kuulumattomia radion pop-taukoja.",
-      "Porrastetut ennakkoliput 20-50 EUR listahintaan (24-60 EUR verkossa) joko keskiyön lähtölaskentaan salissa tai myöhempään saapumiseen.",
+      "Porrastetut ennakkoliput 20-50 EUR listahintaan joko keskiyön lähtölaskentaan salissa tai myöhempään saapumiseen.",
       "Varatut pöydät jopa kymmenelle vieraalle tanssilattialla (500 EUR) tai korotetulla lavan VIP-alueella (600 EUR) nopeutetulla sisäänpääsyllä.",
       "Keskeinen sijainti osoitteessa Via Valtellina 21 aivan Isolan ja Garibaldin tuntumassa sekä ovi auki siistille katutyylille."
     ],
@@ -1143,7 +1143,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "s6_p1": "Jokainen Milanon latino- ja urban-klubien virallinen ennakkolippu, karibialainen juhlaillallinen sekä varattu VIP-pöytä noudattaa sivustolla nightlifemilan.com yhtä läpinäkyvää maksusääntöä: maksu suoritetaan ainoastaan maksukortilla verkkokassassa, jossa (20%) Concierge-palvelu sekä tapahtumamaksut näytetään avoimesti ennen lopullista vahvistusta (alennettu (15%) palvelumaksu koskee yksinomaan viiden päivän World Winter Week Aprica -tunturipakettia). Näin esimerkiksi PERREO XL -juhlan 20 EUR early bird -lippu maksaa verkossa 24 EUR ja Encanton 100 EUR juhlaillallinen maksaa verkossa 120 EUR. Valittavana ovat pankki- ja luottokortit, Apple Pay, Google Pay, Klarnan ja Scalapayn joustavat erämaksut sekä virallinen esitäytetty korttimaksulinkki suoraan WhatsAppissa numerosta +39 351 912 7047.",
     "s6_p2": "Liikkuminen valitsemallesi tanssilattialle ja turvallinen paluu hotellille sujuvat vaivattomasti hyödyntämällä Milanon yöllisiä raideliikenteen solmukohtia. Gate Milano (Via Valtellina 21) ja suuri Alcatraz (Via Valtellina 25) hallitsevat Scalo Farinin ja Isolan aluetta, jonne kävelee nopeasti M3 Maciachinin, M5 Monumentalen sekä Garibaldin keskeisen juna- ja metrokeskuksen asemilta. Aria Club San Siro sijaitsee suoraan violetin M5 San Siro Stadio -pääteaseman edustalla, ja viereisen raviradan ympäristössä on runsaasti helppoa pysäköintitilaa raittiin kuljettajan sopineille seurueille. Corso Comon ja Breran muotiklubit tukeutuvat M2/M5 Garibaldin ja M2 Moscovan asemiin, kun taas Rocketia ja BIKOa palvelevat M2 Romolo sekä läpi yön kulkevat kehälinjat 90/91.",
     "faq1_q": "Mitä eroa on Gate Milanolla (PERREO XL) ja Ahynaman tai Encanton kaltaisilla klubeilla, kun on uusivuosi?",
-    "faq1_a": "PERREO XL Gate Milanossa osoitteessa Via Valtellina 21 (liput 20-50 EUR listahintaan eli 24-60 EUR verkossa) on nuorekas festivaali, joka on omistettu aamuviiteen saakka 100-prosenttisesti Reggaetonille, dembow'lle ja energiselle klubi-perreolle. Ahynama Club Latino sekä Encanto Club Latino (Illallisen jälkeinen sisäänpääsy 30-35 EUR, juhlaillallinen 90-110 EUR listahintaan) ovat sen sijaan aitoja karibialaisia tanssisaleja Kuuban ja Puerto Ricon Salsan, Bachata Sensualin ja Merenguen paritanssiin kokeneiden animaattoreiden johdolla.",
+    "faq1_a": "PERREO XL Gate Milanossa osoitteessa Via Valtellina 21 (liput 20-50 EUR listahintaan) on nuorekas festivaali, joka on omistettu aamuviiteen saakka 100-prosenttisesti Reggaetonille, dembow'lle ja energiselle klubi-perreolle. Ahynama Club Latino sekä Encanto Club Latino (Illallisen jälkeinen sisäänpääsy 30-35 EUR, juhlaillallinen 90-110 EUR listahintaan) ovat sen sijaan aitoja karibialaisia tanssisaleja Kuuban ja Puerto Ricon Salsan, Bachata Sensualin ja Merenguen paritanssiin kokeneiden animaattoreiden johdolla.",
     "faq2_q": "Miten Milanon Hip-Hop- ja Reggaeton-klubeihin pukeudutaan ja mitä pelkän miesporukan tulee huomioida?",
     "faq2_a": "Breran ja Corso Comon fashion-klubeissa (The Club Milano, Hollywood Rythmoteque, Tocqueville 13, 11Clubroom ja Play Club) noudatetaan tarkkaa urban-chic-pukeutumista: verryttelyasut, verkkarit ja urheiluvaatteet estävät sisäänpääsyn, ja pelkästään miehistä koostuville seurueille suositellaan lämpimästi VIP-pöydän varausta sujuvaa sisäänpääsyä varten. Huoliteltu katutyyli puhtailla tennareilla on puolestaan täysin tervetullut Gate Milanossa, The Rocket Clubissa ja BIKO Milanossa.",
     "faq3_q": "Järjestääkö Fabrique Reggaeton- tai Hip-Hop-illan 31. joulukuuta ja miten liput maksetaan?",
@@ -1179,7 +1179,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Εισιτήρια 20-50 EUR (24-60 online), VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL στο Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 και 11Clubroom",
@@ -1274,7 +1274,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Γιατί όσοι ψάχνουν αμιγές Reggaeton κλείνουν πρώτοι το PERREO XL",
     "s2_bullets": [
       "Πρόγραμμα 100% Reggaeton, dembow και latin urban από τις 23:00 έως τις 05:00 χωρίς εμπορικά διαλείμματα εκτός κλίματος.",
-      "Κλιμακωτά εισιτήρια από 20 έως 50 EUR τιμή καταλόγου (24-60 EUR online) για αντίστροφη μέτρηση μέσα ή άφιξη μετά το δείπνο.",
+      "Κλιμακωτά εισιτήρια από 20 έως 50 EUR τιμή καταλόγου για αντίστροφη μέτρηση μέσα ή άφιξη μετά το δείπνο.",
       "Κρατημένα τραπέζια έως δέκα ατόμων στην πίστα (500 EUR) ή στη ζώνη VIP σκηνής (600 EUR) με προτεραιότητα εισόδου.",
       "Στρατηγική θέση στη Via Valtellina 21 κοντά σε Isola και Garibaldi με ανοιχτή πόρτα και στο προσεγμένο streetwear."
     ],
@@ -1307,7 +1307,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "s6_p1": "Κάθε εισιτήριο, καραϊβικό ρεβεγιόν ή τραπέζι VIP στα λάτιν και urban κλαμπ του Μιλάνου ακολουθεί έναν ενιαίο επίσημο κανόνα στο nightlifemilan.com: πληρωμή αποκλειστικά με κάρτα με την Υπηρεσία Concierge και τα τέλη συναλλαγής (20%) καθαρά υπολογισμένα πριν από την επιβεβαίωση (το μειωμένο ποσοστό (15%) αφορά αποκλειστικά το πενθήμερο αλπικό πακέτο World Winter Week Aprica). Έτσι το εισιτήριο των 20 EUR για το PERREO XL κλείνει στα 24 EUR online και ένα δείπνο 100 EUR στο Encanto κλείνει στα 120 EUR online. Υποστηρίζονται Apple Pay, Google Pay, δόσεις μέσω Klarna και Scalapay ή επίσημος σύνδεσμος πληρωμής με κάρτα στο WhatsApp +39 351 912 7047.",
     "s6_p2": "Η μετακίνηση χωρίς άγχος προς την πίστα που επιλέξατε είναι απλή αξιοποιώντας τους νυχτερινούς άξονες του Μιλάνου. Το Gate Milano (Via Valtellina 21) και το Alcatraz (Via Valtellina 25) καλύπτουν τον πόλο Scalo Farini και Isola, με γρήγορη πρόσβαση από M3 Maciachini, M5 Monumentale και τον σιδηροδρομικό και μετρό κόμβο Garibaldi. Το Aria Club San Siro βρίσκεται ακριβώς μπροστά στον τερματικό σταθμό της μωβ γραμμής M5 San Siro Stadio, με άνετους χώρους στάθμευσης στη ζώνη του Ιπποδρόμου για όσους ορίσουν νηφάλιο οδηγό. Τα κλαμπ σε Corso Como και Brera εξυπηρετούνται άμεσα από M2/M5 Garibaldi και M2 Moscova, ενώ τα Rocket και BIKO στηρίζονται στο M2 Romolo και στη νυχτερινή γραμμή 90/91.",
     "faq1_q": "Ποια είναι η διαφορά ανάμεσα στο Gate Milano (PERREO XL) και σε χώρους όπως το Ahynama ή το Encanto την Πρωτοχρονιά;",
-    "faq1_a": "Το PERREO XL στο Gate Milano στη Via Valtellina 21 (εισιτήρια 20-50 EUR τιμή καταλόγου, 24-60 EUR online) είναι ένα νεανικό φεστιβάλ αφιερωμένο 100% σε Reggaeton, dembow και club perreo μέχρι τις πέντε το πρωί. Αντίθετα, τα Ahynama Club Latino και Encanto Club Latino (είσοδος μετά το δείπνο 30-35 EUR, ρεβεγιόν 90-110 EUR τιμή καταλόγου) είναι αυθεντικοί καραϊβικοί χώροι σχεδιασμένοι ειδικά για χορό σε ζευγάρια με κουβανέζικη και πορτορικάνικη Salsa, Bachata Sensual και Merengue.",
+    "faq1_a": "Το PERREO XL στο Gate Milano στη Via Valtellina 21 (εισιτήρια 20-50 EUR τιμή καταλόγου) είναι ένα νεανικό φεστιβάλ αφιερωμένο 100% σε Reggaeton, dembow και club perreo μέχρι τις πέντε το πρωί. Αντίθετα, τα Ahynama Club Latino και Encanto Club Latino (είσοδος μετά το δείπνο 30-35 EUR, ρεβεγιόν 90-110 EUR τιμή καταλόγου) είναι αυθεντικοί καραϊβικοί χώροι σχεδιασμένοι ειδικά για χορό σε ζευγάρια με κουβανέζικη και πορτορικάνικη Salsa, Bachata Sensual και Merengue.",
     "faq2_q": "Πώς πρέπει να ντυθώ στα Hip-Hop και Reggaeton κλαμπ του Μιλάνου και τι ισχύει για παρέες μόνο ανδρών;",
     "faq2_a": "Στα fashion clubs σε Brera και Corso Como (The Club Milano, Hollywood Rythmoteque, Tocqueville 13, 11Clubroom και Play Club) ισχύει αυστηρό dress code urban-chic: απαγορεύονται οι αθλητικές φόρμες και τα ρούχα γυμναστηρίου, ενώ για αμιγώς ανδρικές παρέες συνιστάται έντονα η έγκαιρη κράτηση τραπεζιού VIP με φιάλες. Το προσεγμένο streetwear με καθαρά sneakers είναι αντίθετα απόλυτα ευπρόσδεκτο σε Gate Milano, The Rocket Club και BIKO Milano.",
     "faq3_q": "Κάνει βραδιά Reggaeton ή Hip-Hop το Fabrique στις 31 Δεκεμβρίου και πώς γίνεται η πληρωμή των εισιτηρίων;",
@@ -1322,7 +1322,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Miért menti meg az estét, ha szétválasztod a tiszta perreót, a hip-hop divatklubokat, a karibi salsát és az underground trapet",
     "lead_pre": "Semmi sem rontja el gyorsabban december 31-ét, mint amikor dembow ütemeket keresve egy salsaterembe foglalsz, vagy melegítőben állítasz be egy Corso Como-i divatklub elé, ezért a tapasztalt vendégek mindig előre válogatnak a hivatalos",
     "lead_post": "kínálatából. Szilveszter éjszakáján Milánó nem mossa össze egyetlen közös halmazba a latin és az urban zenét, hanem négy jól elkülönülő zenei körre bontja a kínálatot hangzás, korosztály és ajtópolitika szerint: a tiszta reggaetonra és dembow ritmusokra épülő fesztiválest, a nemzetközi hip-hop, R&B és urban slágereket játszó elegáns divatklubok, a valódi karibi táncestek kubai és Puerto Ricó-i salsával, bachata sensuallal, merenguével és ünnepi vacsorával, valamint a black music, trap és afrobeats vonalat képviselő underground klubok. Ha előre kiválasztod a társaságodnak való helyszínt, hajnali ötig pontosan a vágyott ritmusra táncolhattok.",
-    "deep_p2": "Az ellenőrzött árlisták minden pénztárcához igazodnak az idősávos elővételes jegyektől egészen a palackos asztalfoglalásokig. Aki valódi perreo fesztiválhangulatra vágyik, annak a PERREO XL a biztos választás a Via Valtellina 21 szám alatti Gate Milanóban (a Scalo Farini és az Isola negyed találkozásánál), ahol a jegyek 20 és 50 EUR listaár között mozognak (online kártyás fizetésnél 24-60 EUR a (20%) díjjal), színpadi VIP Privé asztalokkal kiegészítve. A csillogóbb hip-hop, reggaeton és R&B klubvilágot a Corso Garibaldi 97 alatti The Club Milano, a Corso Como 15 alatti Hollywood Rythmoteque, a Tocqueville 13, a 11Clubroom, a Viale Monte Grappa 14 alatti Play Club, az Aria Club San Siro, a Lime Milano, a Zoo Club és az Alcatraz Pista 2 terme képviseli, miközben a Fabrique december 31-én zárva tart.",
+    "deep_p2": "Az ellenőrzött árlisták minden pénztárcához igazodnak az idősávos elővételes jegyektől egészen a palackos asztalfoglalásokig. Aki valódi perreo fesztiválhangulatra vágyik, annak a PERREO XL a biztos választás a Via Valtellina 21 szám alatti Gate Milanóban (a Scalo Farini és az Isola negyed találkozásánál), ahol a jegyek 20 és 50 EUR listaár között mozognak, színpadi VIP Privé asztalokkal kiegészítve. A csillogóbb hip-hop, reggaeton és R&B klubvilágot a Corso Garibaldi 97 alatti The Club Milano, a Corso Como 15 alatti Hollywood Rythmoteque, a Tocqueville 13, a 11Clubroom, a Viale Monte Grappa 14 alatti Play Club, az Aria Club San Siro, a Lime Milano, a Zoo Club és az Alcatraz Pista 2 terme képviseli, miközben a Fabrique december 31-én zárva tart.",
     "deep_p3": "A tánciskolák és a párok, akik autentikus karibi szilvesztert keresnek, otthonra találnak az Ahynama Club Latinóban (a Viale Monza nagy hagyományú latin központjában) és az Encanto Club Latinóban, ahol a vacsora utáni belépő 30-35 EUR listaáron (online 36-42 EUR), a teljes szilveszteri vacsora pedig 90-110 EUR listaáron (online 108-132 EUR) érhető el. Akik viszont a divatklubok merev külsőségei helyett underground black music, trap és afrobeats energiát keresnek, az Alzaia Naviglio Grande 98 alatti The Rocket Club (25-35 EUR) és a Via Ettore Ponti 40 alatti BIKO Milano felé veszik az irányt, ahol az igényes streetwear szívesen látott viselet, míg a kizárólag fiúkból álló társaságoknak a divatklubokban erősen ajánlott a VIP Privé asztalfoglalás.",
     "h3_s1_t1": "Ellenőrzött klubok és árak reggaeton, hip-hop, karibi és trap szilveszterre",
     "thT1Formula": "Zenei irányzat, dress code és közönség",
@@ -1343,7 +1343,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Jegyek 20-50 EUR (online 24-60), Privé 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL a Gate Milanóban"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 és 11Clubroom",
@@ -1486,7 +1486,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Cén fáth a sábhálann sé an oíche má dhéanann tú idirdhealú idir perreo glan, clubanna faisin hip-hop, salsa Cairibeach agus trap",
     "lead_pre": "Ní mhilleann aon rud Oíche Chinn Bhliana níos tapúla ná halla salsa a chur in áirithe nuair atá dembow uait, nó teacht i gculaith spóirt chuig club faisin ar Corso Como, agus sin an fáth a dtosaíonn lucht eolais na hoíche lenár",
     "lead_post": ". Ar oíche an 31 Nollaig ní mheascann Milano an saol urban agus Laidineach in aon phota amháin, ach roinneann an chathair é ina cheithre chiorcad shoiléire de réir fuaime, aoise agus polasaí dorais: an fhéile mhór atá dírithe ar Reggaeton agus dembow glan, na clubanna faisin idirnáisiúnta ina gcastar Hip-Hop, R&B agus amhráin mhóra urban, na hallaí barántúla Cairibeacha le Salsa Cúbach agus Phórtó Ríceach, Bachata Sensual agus Merengue mar aon le cenone, agus na clubanna underground do Black Music, Trap agus Afrobeats. Nuair a roghnaíonn tú an t-urlár rince ceart roimh ré, faigheann do ghrúpa an rithim bheacht atá uathu go dtí breacadh an lae.",
-    "deep_p2": "Freastalaíonn na liostaí praghsanna fíoraithe ar gach buiséad, ó thicéid réamhdhíola de réir slinge ama go boird le seirbhís bhuidéil. Duine ar bith atá ag iarraidh féile cheart perreo, díríonn sé ar PERREO XL ag Gate Milano in Via Valtellina 21 (limistéar Scalo Farini agus Isola), le ticéid idir 20 agus 50 EUR ar an liosta (24-60 EUR ar líne leis an táille (20%)) agus boird VIP Privé ar an stáitse. Dóibh siúd ar fearr leo atmaisféar galánta Hip-Hop, Reggaeton agus R&B, tá The Club Milano in Corso Garibaldi 97, Hollywood Rythmoteque in Corso Como 15, Tocqueville 13, 11Clubroom, Play Club in Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club agus Pista 2 in Alcatraz ar fáil, agus Fabrique dúnta ar an 31 Nollaig.",
+    "deep_p2": "Freastalaíonn na liostaí praghsanna fíoraithe ar gach buiséad, ó thicéid réamhdhíola de réir slinge ama go boird le seirbhís bhuidéil. Duine ar bith atá ag iarraidh féile cheart perreo, díríonn sé ar PERREO XL ag Gate Milano in Via Valtellina 21 (limistéar Scalo Farini agus Isola), le ticéid idir 20 agus 50 EUR ar an liosta agus boird VIP Privé ar an stáitse. Dóibh siúd ar fearr leo atmaisféar galánta Hip-Hop, Reggaeton agus R&B, tá The Club Milano in Corso Garibaldi 97, Hollywood Rythmoteque in Corso Como 15, Tocqueville 13, 11Clubroom, Play Club in Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club agus Pista 2 in Alcatraz ar fáil, agus Fabrique dúnta ar an 31 Nollaig.",
     "deep_p3": "Aimsíonn lánúineacha agus scoileanna rince atá ar thóir fíor-Oíche Chinn Bhliana Chairibeach a mbaile féin ag Ahynama Club Latino (traidisiún mór Viale Monza) agus ag Encanto Club Latino, áit a gcosnaíonn cead isteach iar-dhinnéir 30-35 EUR ar an liosta (36-42 EUR ar líne) agus an cenone iomlán 90-110 EUR (108-132 EUR ar líne). Iad siúd atá ag lorg fuinnimh underground idir Black Music, Trap agus Afrobeats gan dúnghaois na gclubanna faisin, roghnaíonn siad The Rocket Club in Alzaia Naviglio Grande 98 (25-35 EUR) agus BIKO Milano in Via Ettore Ponti 40, áit a bhfuil fáilte roimh streetwear slachtmhar, fad a mholtar go láidir do ghrúpaí fear amháin bord VIP Privé a chur in áirithe sna clubanna faisin.",
     "h3_s1_t1": "Ionaid agus praghsanna fíoraithe do Reggaeton, Hip-Hop, Cairibeach agus Trap ar 31 Nollaig",
     "thT1Formula": "Anam ceoil, dress code agus lucht féachana",
@@ -1507,7 +1507,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Ticéid 20-50 EUR (24-60 ar líne), Privé 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL ag Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 & 11Clubroom",
@@ -1602,7 +1602,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Cén fáth a gcuireann lucht leanúna an Reggaeton PERREO XL in áirithe go luath",
     "s2_bullets": [
       "Clár ceoil 100% Reggaeton, dembow agus latin urban ó 23:00 go 05:00 gan líontóirí pop ná sosanna as téama.",
-      "Ticéid de réir sraithe ó 20 go 50 EUR ar an liosta (24-60 EUR ar líne) chun rogha a dhéanamh idir meán oíche istigh nó teacht tar éis dinnéir.",
+      "Ticéid de réir sraithe ó 20 go 50 EUR ar an liosta chun rogha a dhéanamh idir meán oíche istigh nó teacht tar éis dinnéir.",
       "Boird curtha in áirithe do suas le deichniúr aíonna idir an t-urlár (500 EUR) agus limistéar VIP Privé an stáitse (600 EUR) le bealach isteach tosaíochta.",
       "Suíomh straitéiseach in Via Valtellina 21 gar d'Isola agus do Garibaldi le fáilte ag an doras roimh streetwear slachtmhar freisin."
     ],
@@ -1650,7 +1650,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Kāpēc tīra perreo, hip-hop modes klubu, Karību salsas un underground trap atšķiršana izglābj vakaru",
     "lead_pre": "Nekas nesabojā Vecgada vakaru ātrāk kā salsas zāles rezervēšana, kad patiesībā meklējat dembow ritmus, vai ierašanās sporta tērpā pie Corso Como modes kluba durvīm, tāpēc pieredzējuši naktsdzīves cienītāji izvēli sāk ar mūsu",
     "lead_post": ". Naktī uz 1. janvāri Milāna nesajauc urban un latīņu mūziku vienā katlā, bet sadala pilsētu četros skaidri nodalītos maršrutos pēc skanējuma, vecuma un ieejas noteikumiem: lielajā tīra Reggaeton un dembow festivālā, starptautiskajos modes klubos ar Hip-Hop, R&B un urban hitiem, autentiskajās Karību deju zālēs ar Kubas un Puertoriko salsu, Bachata Sensual, Merengue un svētku vakariņām, kā arī underground klubos ar Black Music, Trap un Afrobeats. Laikus izvēloties īsto deju grīdu, jūsu kompānija garantē sev tieši to ritmu, ko vēlas dejot līdz pat rītausmai.",
-    "deep_p2": "Pārbaudītie cenrāži aptver ikvienu budžetu, sākot no iepriekšpārdošanas biļetēm pa laika joslām līdz galdiņiem ar pudeļu apkalpošanu. Tie, kuri vēlas īstu perreo festivālu, izvēlas PERREO XL klubā Gate Milano Via Valtellina 21 (pie Scalo Farini un Isola kvartāla), kur biļetes maksā no 20 līdz 50 EUR pēc cenrāža (24-60 EUR tiešsaistē ar (20%) maksu) un ir pieejami VIP Privé galdiņi uz skatuves. Savukārt spožo Hip-Hop, Reggaeton un R&B modes klubu atmosfēru piedāvā The Club Milano Corso Garibaldi 97, Hollywood Rythmoteque Corso Como 15, Tocqueville 13, 11Clubroom, Play Club Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club un Alcatraz Pista 2 zāle, atceroties, ka Fabrique 31. decembrī ir slēgts.",
+    "deep_p2": "Pārbaudītie cenrāži aptver ikvienu budžetu, sākot no iepriekšpārdošanas biļetēm pa laika joslām līdz galdiņiem ar pudeļu apkalpošanu. Tie, kuri vēlas īstu perreo festivālu, izvēlas PERREO XL klubā Gate Milano Via Valtellina 21 (pie Scalo Farini un Isola kvartāla), kur biļetes maksā no 20 līdz 50 EUR pēc cenrāža un ir pieejami VIP Privé galdiņi uz skatuves. Savukārt spožo Hip-Hop, Reggaeton un R&B modes klubu atmosfēru piedāvā The Club Milano Corso Garibaldi 97, Hollywood Rythmoteque Corso Como 15, Tocqueville 13, 11Clubroom, Play Club Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club un Alcatraz Pista 2 zāle, atceroties, ka Fabrique 31. decembrī ir slēgts.",
     "deep_p3": "Pāri un deju skolu grupas, kas meklē īstu Karību Vecgada vakaru, savu vietu atrod Ahynama Club Latino (vēsturiskajā Viale Monza tradīcijā) un Encanto Club Latino, kur pēcvakariņu ieeja maksā 30-35 EUR pēc cenrāža (36-42 EUR tiešsaistē), bet pilnas svētku vakariņas maksā 90-110 EUR (108-132 EUR tiešsaistē). Tie, kuri vēlas underground enerģiju ar Black Music, Trap un Afrobeats bez modes salonu stingrības, dodas uz The Rocket Club Alzaia Naviglio Grande 98 (25-35 EUR) un BIKO Milano Via Ettore Ponti 40, kur kopts streetwear ir laipni gaidīts, turpretī tikai puišu kompānijām modes klubos vienmēr ieteicams rezervēt VIP Privé galdiņu.",
     "h3_s1_t1": "Pārbaudīti klubi un cenas Reggaeton, Hip-Hop, Karību un Trap naktij 31. decembrī",
     "thT1Formula": "Muzikālais virziens, dress code un publika",
@@ -1671,7 +1671,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Biļetes 20-50 EUR (24-60 tiešsaistē), Privé 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL klubā Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 un 11Clubroom",
@@ -1766,7 +1766,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Kāpēc tīra Reggaeton cienītāji laikus rezervē PERREO XL",
     "s2_bullets": [
       "Simtprocentīga Reggaeton, dembow un latin urban programma no 23:00 līdz 05:00 bez popmūzikas starpspēlēm vai novirzēm no tēmas.",
-      "Pakāpeniskas biļetes no 20 līdz 50 EUR cenrādī (24-60 EUR tiešsaistē), ļaujot izvēlēties gadu miju klubā vai ierašanos pēc vakariņām.",
+      "Pakāpeniskas biļetes no 20 līdz 50 EUR cenrādī, ļaujot izvēlēties gadu miju klubā vai ierašanos pēc vakariņām.",
       "Rezervēti galdiņi līdz desmit viesiem deju zālē (500 EUR) vai skatuves VIP Privé zonā (600 EUR) ar prioritāru ieeju.",
       "Ērta atrašanās vieta Via Valtellina 21 netālu no Isola un Garibaldi stacijas, kur durvis ir atvērtas arī koptam streetwear stilam."
     ],
@@ -1814,7 +1814,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s1_intro": "Kodėl gryno perreo, hip-hop mados klubų, Karibų salsos ir underground trap atskyrimas išgelbsti vakarą",
     "lead_pre": "Niekas nesugadina gruodžio 31-osios greičiau nei užsakyta salsos salė ieškant dembow ritmų arba pasirodymas su sportiniu kostiumu prie Corso Como klubo durų, todėl miesto naktį pažįstantys svečiai pasirinkimą pradeda nuo mūsų",
     "lead_post": ". Naujųjų metų naktį Milanas nesuplaka urban ir lotyniškos muzikos į vieną bendrą katilą, o padalija miestą į keturias aiškias kryptis pagal skambesį, publikos amžių ir durų atranką: didįjį gryno Reggaeton ir dembow festivalį, tarptautinius mados klubus su Hip-Hop, R&B ir urban hitais, autentiškas Karibų šokių sales su Kubos bei Puerto Riko salsa, Bachata Sensual, Merengue ir šventine vakariene, taip pat underground klubus, skirtus Black Music, Trap ir Afrobeats. Iš anksto pasirinkę tinkamą šokių aikštelę, užsitikrinsite būtent tokį ritmą, kokio jūsų kompanija ieško iki pat aušros.",
-    "deep_p2": "Patikrinti kainynai apima kiekvieną biudžetą nuo išankstinių bilietų pagal laiko langus iki staliukų su gėrimų buteliais. Norintys tikro perreo festivalio renkasi PERREO XL klube Gate Milano adresu Via Valtellina 21 (Scalo Farini ir Isola zona), kur bilietai kainuoja 20-50 EUR kainyne (24-60 EUR internetu su (20%) mokesčiu) ir siūlomi VIP Privé staliukai ant scenos. Prabangesnę Hip-Hop, Reggaeton ir R&B mados klubų atmosferą kuria The Club Milano adresu Corso Garibaldi 97, Hollywood Rythmoteque adresu Corso Como 15, Tocqueville 13, 11Clubroom, Play Club adresu Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club ir Alcatraz Pista 2 salė, atmenant, kad Fabrique gruodžio 31 dieną nedirba.",
+    "deep_p2": "Patikrinti kainynai apima kiekvieną biudžetą nuo išankstinių bilietų pagal laiko langus iki staliukų su gėrimų buteliais. Norintys tikro perreo festivalio renkasi PERREO XL klube Gate Milano adresu Via Valtellina 21 (Scalo Farini ir Isola zona), kur bilietai kainuoja 20-50 EUR kainyne ir siūlomi VIP Privé staliukai ant scenos. Prabangesnę Hip-Hop, Reggaeton ir R&B mados klubų atmosferą kuria The Club Milano adresu Corso Garibaldi 97, Hollywood Rythmoteque adresu Corso Como 15, Tocqueville 13, 11Clubroom, Play Club adresu Viale Monte Grappa 14, Aria Club San Siro, Lime Milano, Zoo Club ir Alcatraz Pista 2 salė, atmenant, kad Fabrique gruodžio 31 dieną nedirba.",
     "deep_p3": "Poros ir šokių mokyklų grupės, ieškančios tikrų Karibų Naujųjų metų, renkasi Ahynama Club Latino (istorinę Viale Monza tradiciją) ir Encanto Club Latino, kur įėjimas po vakarienės kainuoja 30-35 EUR kainyne (36-42 EUR internetu), o pilna šventinė vakarienė kainuoja 90-110 EUR (108-132 EUR internetu). Tie, kurie ieško underground energijos tarp Black Music, Trap ir Afrobeats be mados salonų griežtumo, traukia į The Rocket Club adresu Alzaia Naviglio Grande 98 (25-35 EUR) ir BIKO Milano adresu Via Ettore Ponti 40, kur tvarkingas streetwear yra laukiamas, o vien vaikinų grupėms mados klubuose visada rekomenduojama užsisakyti VIP Privé staliuką.",
     "h3_s1_t1": "Patikrinti klubai ir kainos Reggaeton, Hip-Hop, Karibų ir Trap nakčiai gruodžio 31 d.",
     "thT1Formula": "Muzikinė kryptis, dress code ir publika",
@@ -1835,7 +1835,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
         "priceSummary": "Bilietai 20-50 EUR (24-60 internetu), Privé 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "PERREO XL klube Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       },
       {
         "venueLabel": "The Club, Hollywood, Tocqueville 13 ir 11Clubroom",
@@ -1930,7 +1930,7 @@ export const GSC_GUIDE_G185_LATINOREGGAETON_LEX_B: Record<OpusLocaleB, OpusWaveG
     "h3_s2_3": "Kodėl gryno Reggaeton gerbėjai iš anksto rezervuoja PERREO XL",
     "s2_bullets": [
       "Šimtaprocentinė Reggaeton, dembow ir latin urban programa nuo 23:00 iki 05:00 be atsitiktinių popmuzikos intarpų ar pauzių.",
-      "Pakopiniai bilietai nuo 20 iki 50 EUR kainyne (24-60 EUR internetu), leidžiantys rinktis vidurnaktį viduje arba atvykimą po vakarienės.",
+      "Pakopiniai bilietai nuo 20 iki 50 EUR kainyne, leidžiantys rinktis vidurnaktį viduje arba atvykimą po vakarienės.",
       "Rezervuoti staliukai iki dešimties svečių salėje (500 EUR) arba VIP Privé scenos zonoje (600 EUR) su pirmenybiniu įėjimu.",
       "Patogi vieta Via Valtellina 21 gatvėje netoli Isola ir Garibaldi mazgo, įleidžiant ir su tvarkingu streetwear įvaizdžiu."
     ],

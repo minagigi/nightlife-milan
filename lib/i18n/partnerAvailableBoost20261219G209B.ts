@@ -154,10 +154,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Arenă Reggaeton, Dembow și muzică urbană · Club & Mese VIP (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Rezervă acum · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -354,10 +354,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Регетон, Dembow и ърбан сцена · Клуб & VIP маси (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Резервирай · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -554,10 +554,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton, Dembow i urbana arena · Klub & VIP stolovi (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Rezerviraj · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -754,10 +754,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton, Dembow a urban scéna · Klub & VIP stoly (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Rezervovat · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -954,10 +954,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton-, Dembow- og urban-arena · Klub & VIP-borde (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Book direkte · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -1154,10 +1154,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaetoni, Dembow ja linnamuusika saal · Klubi & VIP-lauad (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Broneeri kohe · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -1354,10 +1354,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton-, Dembow- ja urban-areena · Klubi & VIP-pöydät (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Varaa verkossa · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -1554,10 +1554,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Σκηνή Reggaeton, Dembow και urban ήχων · Κλαμπ & Τραπέζια VIP (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Κράτηση online · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -1754,10 +1754,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton, Dembow és városi aréna · Klub & VIP-asztalok (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Foglalás · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -1954,10 +1954,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Halla Reggaeton, Dembow agus ceoil uirbigh · Club & Boird VIP (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Áirithint Ar Líne · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -2154,10 +2154,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton, Dembow un urbānā arēna · Klubs & VIP galdiņi (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Rezervēt · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [
@@ -2354,10 +2354,10 @@ export const PARTNER_GUIDE_G209_55_BOBINO_MIB_LEX_B: Record<OpusLocaleB, OpusWav
         "venueLabel": "Gate Milano · PERREO XL",
         "district": "Isola / Farini · Via Valtellina 21",
         "formulaNote": "PERREO XL · Reggaeton, Dembow ir miesto muzikos arena · Klubas & VIP staliukai (23:00-05:00)",
-        "priceSummary": "20-50 -> 24-60 EUR · VIP 500-600 -> 600-720 EUR",
+        "priceSummary": "20-50 EUR · VIP 500-600 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-gate-milano",
-        "anchorLabel": "Rezervuoti · Gate Milano"
+        "anchorLabel": "WhatsApp · Gate Milano"
       }
     ],
     "thT2": [

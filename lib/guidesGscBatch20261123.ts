@@ -1175,7 +1175,7 @@ function renderMantovaMascaraVanitaGuide(locale: LocaleCode): RenderedGuide {
       ['Coco Beach Club Lago di Garda', 'Lonato del Garda (BS)', 'Dinner Show & Mainroom Party', '15 - 25 EUR · Dinner 120-150 EUR', linkTag(cocoGardaUrl, tl.statusConfirmed)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato (BS) · Franciacorta Corridor', 'Period Villa Gala Dinner + DJ Set', '100 EUR (50 EUR Kids 3-10y)', linkTag(fenaroliUrl, tl.statusConfirmed)],
       ['Circus Beatclub Brescia', 'Brescia (BS) · Official Status', 'Closed on December 31, 2026', '0 EUR (Closed)', linkTag(bresciaClosedUrl, tl.statusClosed)],
-      ['Gate Milano · PERREO XL', 'Isola / Scalo Farini, Milano', 'Reggaeton, Dembow & Urban Arena', tl.gateRates, linkTag(gateNye, tl.statusConfirmed)],
+      ['Gate Milano · PERREO XL', 'Isola / Scalo Farini, Milano', 'Reggaeton, Dembow & Urban Arena', tl.gateRates, linkTag(gateNye, 'WhatsApp +39 351 912 7047')],
       ['Pineta Milano & Pelledoca Milano', 'Garibaldi & Forlanini, Milano', 'Singing Dinner Show & Multi-Genre', '40 - 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaNye, tl.statusConfirmed)],
     ],
     true,

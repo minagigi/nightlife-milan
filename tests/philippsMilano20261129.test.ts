@@ -32,7 +32,7 @@ const FORBIDDEN_RE =
   /\bstripe\b|diritti di prenotazione|bonific|bank\s*transfer|virement|überweisung|uberweisung|transferencia|\biban\b|\bswift\b|it23e0844|icraitrrcar|miproject|philippsclub|plein\.com|philippsmilano|65563/i;
 
 test("Philipp's Milano C11 NYE 2027 Full Integration: 35 locales, 12 SKUs (+20%, incl. 350 EUR Dinner Placee), 3 NYE Menu Cards, Official Flyer 4:5 & Zero Bonifici/Philipp's Contacts", () => {
-  assert.equal(STOREFRONT_VENUES.length, 8, 'STOREFRONT_VENUES must stay strictly at 8 IDs');
+  assert.equal(STOREFRONT_VENUES.length, 7, 'STOREFRONT_VENUES must stay strictly at 7 IDs');
   assert.equal(isConfirmedCapodannoSlug('capodanno-philipps-milano'), true);
   assert.equal(getVenueIdByEventSlug('capodanno-philipps-milano'), 'philipps-milano');
 

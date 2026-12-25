@@ -91,7 +91,7 @@ test('Catalog includes all confirmed Capodanno + partner venues + holidays + ver
   assert.equal(SINGLE_PASS_ONLY_VENUE_IDS.size, 0);
   assert.equal(DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has('voya-christmas'), false);
 
-  assert.equal(STOREFRONT_VENUES.length, 8);
+  assert.equal(STOREFRONT_VENUES.length, 7); // 25 dic 2026: Gate sold out, solo WhatsApp
   for (const v of STOREFRONT_VENUES) {
     const posterDiskPath = path.join(REPO_ROOT, 'public', v.posterSrc.replace(/^\//, ''));
     assert.ok(fs.existsSync(posterDiskPath), `Missing poster on disk: ${posterDiskPath}`);

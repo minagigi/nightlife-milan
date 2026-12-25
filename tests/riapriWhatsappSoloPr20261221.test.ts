@@ -45,8 +45,8 @@ import { buildVoiceWeeklyCatalog } from '../lib/voice/weeklyCatalog';
 const NOW_MS = Date.parse('2026-12-21T12:00:00+01:00');
 const NOW_DATE = new Date(NOW_MS);
 
-test('23 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 23);
+test('24 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
+  assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 24);
   assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
   assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
 
@@ -82,8 +82,8 @@ test('23 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges
   }
 });
 
-test('13 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size, 13);
+test('14 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
+  assert.equal(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size, 14);
 
   const storefrontIds = new Set([
     ...STOREFRONT_VENUES.map((v) => v.id),
@@ -180,6 +180,7 @@ test('Luis voice NYE & weekly catalogs expose strictly certified PR-commission v
     'capodanno-stk-milan',
     'capodanno-the-dome-milano',
     'capodanno-il-marchese-milano',
+    'capodanno-gate-milano',
     'capodanno-alcatraz-milano',
     'capodanno-blue-note-milano-concerto-gospel-jazz',
     'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
@@ -200,7 +201,6 @@ test('Luis voice NYE & weekly catalogs expose strictly certified PR-commission v
     'capodanno-bobino-milano',
     'capodanno-bischeri-milano',
     'capodanno-repvblic-milano',
-    'capodanno-gate-milano',
     'capodanno-philipps-milano',
     'capodanno-the-club-milano',
     'capodanno-tocqueville-13-milano',
@@ -320,7 +320,7 @@ test("The Plein Hotel / Philipp's Milano NYE 2027: 4 dinner SKUs are WhatsApp-on
     'philipps-nye-table-vip-stage-8p-10000',
   ];
 
-  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 10);
+  assert.equal(WHATSAPP_ONLY_REOPENED_SKU_IDS.size, 25);
   assert.equal(hasWhatsAppOnlyReopenedSkusForEventSlug('capodanno-philipps-milano'), true);
   assert.equal(isWhatsAppOnlyReopenedNye('capodanno-philipps-milano'), false);
   assert.equal(isSoldOutPricesVisibleNye('capodanno-philipps-milano'), false);

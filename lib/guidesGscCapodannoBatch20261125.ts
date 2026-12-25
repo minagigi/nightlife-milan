@@ -711,7 +711,7 @@ function renderRepvblicGuide(locale: LocaleCode): RenderedGuide {
     [
       ['REPVBLIC Milano', 'Piazza della Repubblica 12 (M3 Repubblica 50 m)', 'Tables 300 EUR (5) / 600 EUR (10-12)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
       ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (350 m Walk)', 'Historic Vaults Dinner & Bar', '75 EUR Adults · 40 EUR Kids U12', linkTag(carlGuide, tl.statusConfirmed, locale)],
-      ['Gate Milano (PERREO XL)', 'Via Valtellina 21 (Isola / Scalo Farini)', '15-25 EUR · Urban Arena', tl.gateRates, linkTag(gateNye, tl.statusConfirmed, locale)],
+      ['Gate Milano (PERREO XL)', 'Via Valtellina 21 (Isola / Scalo Farini)', '15-25 EUR · Urban Arena', tl.gateRates, linkTag(gateNye, 'WhatsApp +39 351 912 7047', locale)],
       ['The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova)', '20-25 EUR · VIP 300-1.200 EUR', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
     ],
     locale,

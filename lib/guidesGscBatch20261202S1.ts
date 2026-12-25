@@ -656,7 +656,7 @@ function renderRepvblicCapodannoGuide(locale: LocaleCode): RenderedGuide {
       ['Carlsberg Øl Milano (Pre-Club Dinner)', 'Bastioni di Porta Nuova 9 · 350 m Walk', 'Brick Vaults Cena Cantata', '75 EUR Adults · 40 EUR Kids U12', linkTag(carlNye, tl.statusConfirmed, locale)],
       ["Philipp's Milano (The Plein Hotel)", 'Via Daniele Manin 21 · Porta Nuova / Turati', 'Couture Dinner Show & Club', 'Confirmed Luxury Gala & Privé', linkTag(philippsNye, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 · M2 Moscova', '20-25 EUR · VIP 300-1.200 EUR', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
-      ['Gate Milano (PERREO XL)', 'Via Valtellina 21 · Isola / Scalo Farini', '15-25 EUR · Urban Arena', tl.gateRates, linkTag(gateNye, tl.statusConfirmed, locale)],
+      ['Gate Milano (PERREO XL)', 'Via Valtellina 21 · Isola / Scalo Farini', '15-25 EUR · Urban Arena', tl.gateRates, linkTag(gateNye, 'WhatsApp +39 351 912 7047', locale)],
     ],
     locale,
     true,
