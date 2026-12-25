@@ -94,6 +94,7 @@ test('Excluded, hidden, TBA, piazza, Christmas and unconfirmed venues return nul
     'capodanno-rotonda-della-besana-milano',
     'capodanno-pelledoca-milano',
     'capodanno-the-dome-milano',
+    'capodanno-il-marchese-milano',
   ]) {
     for (const loc of ['it', 'en'] as const) {
       const pack = getStructuredOfficialVenuePricing35(waSlug, loc);
@@ -147,7 +148,7 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
 
   // Plus Orthodox NYE JustMe canonical route
   const allTargetSlugs = [...activeSlugs, 'orthodox-new-year-justme-milan-2027'];
-  assert.ok(allTargetSlugs.length >= 66, `Expected at least 66 active Capodanno slugs, got ${allTargetSlugs.length}`);
+  assert.ok(allTargetSlugs.length >= 65, `Expected at least 65 active Capodanno slugs, got ${allTargetSlugs.length}`);
 
   const seenStorefrontVenues = new Set<string>();
 

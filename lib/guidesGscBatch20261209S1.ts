@@ -828,8 +828,8 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
         'Il Marchese Milano (Brera / Scala)',
         'Via dei Bossi 3 · M2 Lanza / M1 Cordusio',
         lx.rowBreMarchese,
-        `150 → 180 ${ui.gala} · 250 → 300 Champagne · 60 → 72 ${ui.club}`,
-        linkTag(marcheseUrl, tl.statusConfirmed, locale),
+        `150 EUR ${ui.gala} · 250 EUR Champagne · 60 EUR ${ui.club}`,
+        linkTag(marcheseUrl, 'WhatsApp +39 351 912 7047', locale),
       ],
       [
         'The Club Milano (Brera)',
@@ -889,8 +889,8 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
       [
         lx.t2BreR3F,
         lx.t2BreR3T,
-        '150 → 180 / 160 → 192 / 350 → 420 EUR',
-        linkTag(marcheseUrl, tl.statusConfirmed, locale),
+        '150 / 160 → 192 / 350 → 420 EUR',
+        linkTag(mibUrl, tl.statusConfirmed, locale),
       ],
       [
         lx.t2BreR4F,
