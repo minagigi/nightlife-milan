@@ -7,7 +7,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "ar": {
     "instalments": "يمكنك أيضًا الدفع بالتقسيط عبر {method}.",
     "feeTitle": "خدمة راقية تمنحك راحة البال",
-    "feeIntro": "مع Nightlife Milan تحظى بخدمة كونسيرج راقية: نستمع إلى احتياجاتك، ونقدّم لك المشورة، ونتولّى الحجز بالكامل. رسوم الحجز هي مقابل هذه الاستشارة الشخصية، وليست عربونًا ولا دفعة مقدّمة، ولا تُخصم من فاتورة المكان. وتسري على جميع الأماكن وجميع خدماتنا.",
+    "feeIntro": "مع Nightlife Milan تحظى بخدمة كونسيرج راقية: نستمع إلى احتياجاتك، ونقدّم لك المشورة، ونتولّى الحجز بالكامل. رسوم الحجز (خدمة الكونسيرج ورسوم المعاملات (Transaction Fees)) هي مقابل هذه الاستشارة الشخصية، وليست عربونًا ولا دفعة مقدّمة، ولا تُخصم من فاتورة المكان. وتسري على جميع الأماكن وجميع خدماتنا.",
     "feeTerms": "الشروط والأحكام موضّحة بجلاء أثناء عملية الشراء. وفي حال عدم الموافقة عليها، يُرجى عدم شراء أي استشارة.",
     "tyGreeting": "شكرًا لك، {name}",
     "tyReceipt": "سيصلك الإيصال بالبريد الإلكتروني على {email} وعبر WhatsApp على الرقم {phone}.",
@@ -54,7 +54,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "bg": {
     "instalments": "Можете да платите и на вноски с {method}.",
     "feeTitle": "Премиум услуга без стрес",
-    "feeIntro": "С Nightlife Milan получавате премиум консиерж услуга: изслушваме желанията Ви, съветваме Ви и се грижим за резервацията. Таксата за резервация е възнаграждението за тази лична консултация. Тя не е капаро, депозит или аванс и не се приспада от сметката в заведението. Важи за всички заведения и за всички наши услуги.",
+    "feeIntro": "С Nightlife Milan получавате премиум консиерж услуга: изслушваме желанията Ви, съветваме Ви и се грижим за резервацията. Таксата за резервация (Консиерж услуга и Transaction Fees) е възнаграждението за тази лична консултация. Тя не е капаро, депозит или аванс и не се приспада от сметката в заведението. Важи за всички заведения и за всички наши услуги.",
     "feeTerms": "Условията са ясно посочени по време на покупката. Ако не ги приемате, Ви молим да не закупувате никаква консултация.",
     "tyGreeting": "Благодарим Ви, {name}",
     "tyReceipt": "Ще получите потвърждение за плащането по имейл на {email} и в WhatsApp на номер {phone}.",
@@ -101,7 +101,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "bs": {
     "instalments": "Možete platiti i na rate putem {method}.",
     "feeTitle": "Premium usluga bez stresa",
-    "feeIntro": "Uz Nightlife Milan dobijate premium concierge uslugu: saslušamo vaše želje, savjetujemo vas i brinemo se o rezervaciji. Naknada za rezervaciju je cijena tog ličnog savjetovanja. Nije kapara ni avans i ne odbija se od računa u lokalu. Važi za sve lokale i sve naše usluge.",
+    "feeIntro": "Uz Nightlife Milan dobijate premium concierge uslugu: saslušamo vaše želje, savjetujemo vas i brinemo se o rezervaciji. Naknada za rezervaciju (Concierge usluga i Transaction Fees) je cijena tog ličnog savjetovanja. Nije kapara ni avans i ne odbija se od računa u lokalu. Važi za sve lokale i sve naše usluge.",
     "feeTerms": "Uslovi su jasno navedeni tokom kupovine. Ako ih ne prihvatate, molimo vas da ne kupujete nikakvo savjetovanje.",
     "tyGreeting": "Hvala, {name}",
     "tyReceipt": "Potvrdu o plaćanju ćete dobiti e-mailom na {email} i putem WhatsAppa na broj {phone}.",
@@ -148,7 +148,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "cs": {
     "instalments": "Zaplatit můžete i na splátky přes {method}.",
     "feeTitle": "Prémiová služba bez starostí",
-    "feeIntro": "S Nightlife Milan získáváte prémiovou službu concierge: vyslechneme vaše přání, poradíme vám a rezervaci zařídíme za vás. Rezervační poplatek je odměnou za toto osobní poradenství. Není zálohou ani platbou předem a neodečítá se z účtu v podniku. Platí pro všechny podniky a všechny naše služby.",
+    "feeIntro": "S Nightlife Milan získáváte prémiovou službu concierge: vyslechneme vaše přání, poradíme vám a rezervaci zařídíme za vás. Rezervační poplatek (Concierge služba a Transaction Fees) je odměnou za toto osobní poradenství. Není zálohou ani platbou předem a neodečítá se z účtu v podniku. Platí pro všechny podniky a všechny naše služby.",
     "feeTerms": "Podmínky jsou jasně uvedeny během nákupu. Pokud s nimi nesouhlasíte, žádné poradenství prosím nekupujte.",
     "tyGreeting": "Děkujeme, {name}",
     "tyReceipt": "Potvrzení o platbě vám pošleme e-mailem na adresu {email} a přes WhatsApp na číslo {phone}.",
@@ -195,7 +195,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "da": {
     "instalments": "Du kan også betale i rater med {method}.",
     "feeTitle": "En premiumservice uden besvær",
-    "feeIntro": "Hos Nightlife Milan får du en eksklusiv conciergeservice: Vi lytter til dine ønsker, rådgiver dig og sørger for reservationen. Bookinggebyret er betalingen for denne personlige rådgivning. Det er hverken et depositum eller en forudbetaling og trækkes ikke fra regningen på stedet. Gebyret gælder for alle steder og alle vores ydelser.",
+    "feeIntro": "Hos Nightlife Milan får du en eksklusiv conciergeservice: Vi lytter til dine ønsker, rådgiver dig og sørger for reservationen. Bookinggebyret (Concierge-service & Transaction Fees) er betalingen for denne personlige rådgivning. Det er hverken et depositum eller en forudbetaling og trækkes ikke fra regningen på stedet. Gebyret gælder for alle steder og alle vores ydelser.",
     "feeTerms": "Vilkår og betingelser fremgår tydeligt under købet. Hvis du ikke accepterer dem, beder vi dig undlade at købe rådgivning.",
     "tyGreeting": "Tak, {name}",
     "tyReceipt": "Du modtager din kvittering på e-mail til {email} og på WhatsApp på {phone}.",
@@ -242,7 +242,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "de": {
     "instalments": "Mit {method} können Sie auch in Raten zahlen.",
     "feeTitle": "Ein Premium-Service, ganz ohne Stress",
-    "feeIntro": "Mit Nightlife Milan genießen Sie einen erstklassigen Concierge-Service: Wir hören Ihnen zu, beraten Sie und kümmern uns um die Reservierung. Die Buchungsgebühr ist das Honorar für diese persönliche Beratung. Sie ist weder eine Anzahlung noch eine Vorauszahlung und wird nicht mit der Rechnung der Location verrechnet. Sie gilt für alle Locations und alle unsere Leistungen.",
+    "feeIntro": "Mit Nightlife Milan genießen Sie einen erstklassigen Concierge-Service: Wir hören Ihnen zu, beraten Sie und kümmern uns um die Reservierung. Die Buchungsgebühr (Concierge-Service & Transaction Fees) ist das Honorar für diese persönliche Beratung. Sie ist weder eine Anzahlung noch eine Vorauszahlung und wird nicht mit der Rechnung der Location verrechnet. Sie gilt für alle Locations und alle unsere Leistungen.",
     "feeTerms": "Die Geschäftsbedingungen werden beim Kauf klar und deutlich angezeigt. Wenn Sie ihnen nicht zustimmen, bitten wir Sie, keine Beratung zu kaufen.",
     "tyGreeting": "Vielen Dank, {name}",
     "tyReceipt": "Sie erhalten Ihren Zahlungsbeleg per E-Mail an {email} und per WhatsApp an {phone}.",
@@ -289,7 +289,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "el": {
     "instalments": "Μπορείτε να πληρώσετε και σε δόσεις με {method}.",
     "feeTitle": "Premium εξυπηρέτηση, χωρίς άγχος",
-    "feeIntro": "Με το Nightlife Milan αποκτάτε πρόσβαση σε μια premium υπηρεσία concierge: ακούμε τις ανάγκες σας, σας συμβουλεύουμε και αναλαμβάνουμε εμείς την κράτηση. Η χρέωση κράτησης είναι η αμοιβή για αυτή την εξατομικευμένη συμβουλευτική υπηρεσία. Δεν αποτελεί καπάρο ούτε προκαταβολή και δεν αφαιρείται από τον λογαριασμό του καταστήματος. Ισχύει για όλα τα μαγαζιά και για όλες τις υπηρεσίες μας.",
+    "feeIntro": "Με το Nightlife Milan αποκτάτε πρόσβαση σε μια premium υπηρεσία concierge: ακούμε τις ανάγκες σας, σας συμβουλεύουμε και αναλαμβάνουμε εμείς την κράτηση. Η χρέωση κράτησης (Υπηρεσία Concierge & Transaction Fees) είναι η αμοιβή για αυτή την εξατομικευμένη συμβουλευτική υπηρεσία. Δεν αποτελεί καπάρο ούτε προκαταβολή και δεν αφαιρείται από τον λογαριασμό του καταστήματος. Ισχύει για όλα τα μαγαζιά και για όλες τις υπηρεσίες μας.",
     "feeTerms": "Οι όροι και οι προϋποθέσεις αναγράφονται με σαφήνεια κατά την αγορά. Αν δεν τους αποδέχεστε, σας παρακαλούμε να μην αγοράσετε καμία συμβουλευτική υπηρεσία.",
     "tyGreeting": "Σας ευχαριστούμε, {name}",
     "tyReceipt": "Θα λάβετε την απόδειξη με email στο {email} και μέσω WhatsApp στον αριθμό {phone}.",
@@ -336,7 +336,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "en": {
     "instalments": "You can also pay in instalments with {method}.",
     "feeTitle": "A premium, stress-free service",
-    "feeIntro": "With Nightlife Milan you get a premium concierge service: we listen to what you need, advise you and take care of the booking. The booking fee is the price of this personal consultancy. It is neither a deposit nor an advance payment and is not deducted from the venue bill. It applies to every venue and to all our services.",
+    "feeIntro": "With Nightlife Milan you get a premium concierge service: we listen to what you need, advise you and take care of the booking. Our fee (Concierge Service & Transaction Fees) is the price of this personal consultancy. It is neither a deposit nor an advance payment and is not deducted from the venue bill. It applies to every venue and to all our services.",
     "feeTerms": "The terms and conditions are clearly shown during the purchase. If you do not accept them, please do not purchase any consultancy.",
     "tyGreeting": "Thank you, {name}",
     "tyReceipt": "You will receive your receipt by email at {email} and on WhatsApp at {phone}.",
@@ -383,7 +383,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "es": {
     "instalments": "También puede pagar a plazos con {method}.",
     "feeTitle": "Un servicio premium, sin complicaciones",
-    "feeIntro": "Con Nightlife Milan disfruta de un servicio de conserjería premium: escuchamos lo que necesita, le asesoramos y nos ocupamos de la reserva. La tarifa de reserva es el precio de este asesoramiento personalizado. No es un depósito ni un anticipo y no se descuenta de la cuenta del local. Se aplica a todos los locales y a todos nuestros servicios.",
+    "feeIntro": "Con Nightlife Milan disfruta de un servicio de conserjería premium: escuchamos lo que necesita, le asesoramos y nos ocupamos de la reserva. La tarifa de reserva (Servicio de Conciergerie y Transaction Fees) es el precio de este asesoramiento personalizado. No es un depósito ni un anticipo y no se descuenta de la cuenta del local. Se aplica a todos los locales y a todos nuestros servicios.",
     "feeTerms": "Los términos y condiciones se indican con claridad durante la compra. Si no los acepta, le invitamos a no contratar ningún asesoramiento.",
     "tyGreeting": "Gracias, {name}",
     "tyReceipt": "Recibirá el recibo por correo electrónico en {email} y por WhatsApp en el número {phone}.",
@@ -430,7 +430,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "et": {
     "instalments": "Saate tasuda ka osamaksetena: {method}.",
     "feeTitle": "Esmaklassiline teenus ilma muredeta",
-    "feeIntro": "Nightlife Milan pakub teile esmaklassilist concierge-teenust: kuulame teie soovid ära, anname nõu ja korraldame broneeringu. Broneerimistasu on selle personaalse nõustamise hind. See ei ole tagatisraha ega ettemaks ning seda ei arvata maha kohapealsest arvest. Tasu kehtib kõigi asutuste ja kõigi meie teenuste puhul.",
+    "feeIntro": "Nightlife Milan pakub teile esmaklassilist concierge-teenust: kuulame teie soovid ära, anname nõu ja korraldame broneeringu. Broneerimistasu (Concierge-teenus ja Transaction Fees) on selle personaalse nõustamise hind. See ei ole tagatisraha ega ettemaks ning seda ei arvata maha kohapealsest arvest. Tasu kehtib kõigi asutuste ja kõigi meie teenuste puhul.",
     "feeTerms": "Tingimused on ostu käigus selgelt välja toodud. Kui te nendega ei nõustu, palume teil nõustamisteenust mitte osta.",
     "tyGreeting": "Aitäh, {name}",
     "tyReceipt": "Saadame teile kviitungi e-posti aadressile {email} ja WhatsAppi numbrile {phone}.",
@@ -477,7 +477,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "fi": {
     "instalments": "Voit maksaa myös erissä: {method}.",
     "feeTitle": "Premium-palvelua ilman stressiä",
-    "feeIntro": "Nightlife Milanin kautta saat käyttöösi ensiluokkaisen concierge-palvelun: kuuntelemme toiveitasi, annamme neuvoja ja hoidamme varauksen puolestasi. Varausmaksu on tämän henkilökohtaisen neuvonnan hinta. Se ei ole varausennakko eikä ennakkomaksu, eikä sitä vähennetä paikan laskusta. Maksu koskee kaikkia paikkoja ja kaikkia palveluitamme.",
+    "feeIntro": "Nightlife Milanin kautta saat käyttöösi ensiluokkaisen concierge-palvelun: kuuntelemme toiveitasi, annamme neuvoja ja hoidamme varauksen puolestasi. Varausmaksu (Concierge-palvelu ja Transaction Fees) on tämän henkilökohtaisen neuvonnan hinta. Se ei ole varausennakko eikä ennakkomaksu, eikä sitä vähennetä paikan laskusta. Maksu koskee kaikkia paikkoja ja kaikkia palveluitamme.",
     "feeTerms": "Ehdot esitetään selkeästi oston yhteydessä. Jos et hyväksy niitä, pyydämme, ettet osta neuvontapalvelua.",
     "tyGreeting": "Kiitos, {name}",
     "tyReceipt": "Saat kuitin sähköpostitse osoitteeseen {email} ja WhatsAppissa numeroon {phone}.",
@@ -524,7 +524,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "fr": {
     "instalments": "Vous pouvez aussi payer en plusieurs fois avec {method}.",
     "feeTitle": "Un service premium, en toute sérénité",
-    "feeIntro": "Avec Nightlife Milan, vous bénéficiez d’un service de conciergerie premium : nous sommes à l’écoute de vos envies, nous vous conseillons et nous nous occupons de la réservation. Les frais de réservation rémunèrent ce conseil personnalisé. Il ne s’agit ni d’un acompte ni d’une avance, et ils ne sont pas déduits de l’addition de l’établissement. Ils s’appliquent à tous les établissements et à tous nos services.",
+    "feeIntro": "Avec Nightlife Milan, vous bénéficiez d’un service de conciergerie premium : nous sommes à l’écoute de vos envies, nous vous conseillons et nous nous occupons de la réservation. Les frais de réservation (Service de Conciergerie & Transaction Fees) rémunèrent ce conseil personnalisé. Il ne s’agit ni d’un acompte ni d’une avance, et ils ne sont pas déduits de l’addition de l’établissement. Ils s’appliquent à tous les établissements et à tous nos services.",
     "feeTerms": "Les conditions générales sont clairement indiquées lors de l’achat. Si vous ne les acceptez pas, nous vous invitons à n’acheter aucune prestation de conseil.",
     "tyGreeting": "Merci, {name}",
     "tyReceipt": "Vous recevrez votre reçu par e-mail à l’adresse {email} et sur WhatsApp au {phone}.",
@@ -571,7 +571,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "ga": {
     "instalments": "Is féidir leat íoc ina thráthchodanna freisin le {method}.",
     "feeTitle": "Seirbhís den scoth, gan strus",
-    "feeIntro": "Le Nightlife Milan faigheann tú seirbhís concierge den scoth: éistimid lena bhfuil uait, tugaimid comhairle duit agus déanaimid an áirithint ar do shon. Is í an táille áirithinte praghas na comhairle pearsanta sin. Ní éarlais ná réamhíocaíocht í agus ní bhaintear den bhille san ionad í. Baineann sí le gach ionad agus lenár seirbhísí uile.",
+    "feeIntro": "Le Nightlife Milan faigheann tú seirbhís concierge den scoth: éistimid lena bhfuil uait, tugaimid comhairle duit agus déanaimid an áirithint ar do shon. Is í an táille áirithinte (Seirbhís Concierge & Transaction Fees) praghas na comhairle pearsanta sin. Ní éarlais ná réamhíocaíocht í agus ní bhaintear den bhille san ionad í. Baineann sí le gach ionad agus lenár seirbhísí uile.",
     "feeTerms": "Tá na téarmaí agus na coinníollacha leagtha amach go soiléir le linn an cheannaigh. Mura nglacann tú leo, iarraimid ort gan aon seirbhís chomhairleach a cheannach.",
     "tyGreeting": "Go raibh maith agat, {name}",
     "tyReceipt": "Gheobhaidh tú an admháil ar ríomhphost ag {email} agus ar WhatsApp ag {phone}.",
@@ -618,7 +618,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "hr": {
     "instalments": "Možete platiti i na rate putem {method}.",
     "feeTitle": "Premium usluga bez stresa",
-    "feeIntro": "Uz Nightlife Milan dobivate premium concierge uslugu: saslušamo vaše želje, savjetujemo vas i brinemo se za rezervaciju. Naknada za rezervaciju cijena je tog osobnog savjetovanja. Nije kapara ni predujam i ne odbija se od računa u lokalu. Vrijedi za sve lokale i sve naše usluge.",
+    "feeIntro": "Uz Nightlife Milan dobivate premium concierge uslugu: saslušamo vaše želje, savjetujemo vas i brinemo se za rezervaciju. Naknada za rezervaciju (Concierge usluga i Transaction Fees) cijena je tog osobnog savjetovanja. Nije kapara ni predujam i ne odbija se od računa u lokalu. Vrijedi za sve lokale i sve naše usluge.",
     "feeTerms": "Uvjeti su jasno navedeni tijekom kupnje. Ako ih ne prihvaćate, molimo vas da ne kupujete nikakvo savjetovanje.",
     "tyGreeting": "Hvala, {name}",
     "tyReceipt": "Potvrdu o plaćanju primit ćete e-poštom na {email} i putem WhatsAppa na broj {phone}.",
@@ -665,7 +665,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "hu": {
     "instalments": "Részletekben is fizethet a következővel: {method}.",
     "feeTitle": "Prémium szolgáltatás, gondtalanul",
-    "feeIntro": "A Nightlife Milan prémium concierge szolgáltatást nyújt Önnek: meghallgatjuk igényeit, tanácsot adunk, és intézzük a foglalást. A foglalási díj ennek a személyre szabott tanácsadásnak az ára. Nem foglaló, nem előleg, és nem vonjuk le a szórakozóhely számlájából. Minden helyszínre és minden szolgáltatásunkra érvényes.",
+    "feeIntro": "A Nightlife Milan prémium concierge szolgáltatást nyújt Önnek: meghallgatjuk igényeit, tanácsot adunk, és intézzük a foglalást. A foglalási díj (Concierge-szolgáltatás és Transaction Fees) ennek a személyre szabott tanácsadásnak az ára. Nem foglaló, nem előleg, és nem vonjuk le a szórakozóhely számlájából. Minden helyszínre és minden szolgáltatásunkra érvényes.",
     "feeTerms": "A feltételeket a vásárlás során egyértelműen feltüntetjük. Ha nem fogadja el őket, kérjük, ne vásároljon tanácsadást.",
     "tyGreeting": "Köszönjük, {name}",
     "tyReceipt": "A fizetési bizonylatot e-mailben ({email}) és WhatsAppon ({phone}) is elküldjük.",
@@ -712,7 +712,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "is": {
     "instalments": "Þú getur líka skipt greiðslunni með {method}.",
     "feeTitle": "Fyrsta flokks þjónusta, áhyggjulaust",
-    "feeIntro": "Hjá Nightlife Milan færðu fyrsta flokks alhliða þjónustu: við hlustum á óskir þínar, veitum þér ráðgjöf og sjáum um bókunina. Bókunargjaldið er greiðsla fyrir þessa persónulegu ráðgjöf. Það er hvorki innborgun né fyrirframgreiðsla og dregst ekki frá reikningnum á staðnum. Gjaldið á við um alla staði og alla þjónustu okkar.",
+    "feeIntro": "Hjá Nightlife Milan færðu fyrsta flokks alhliða þjónustu: við hlustum á óskir þínar, veitum þér ráðgjöf og sjáum um bókunina. Bókunargjaldið (Concierge-þjónusta og Transaction Fees) er greiðsla fyrir þessa persónulegu ráðgjöf. Það er hvorki innborgun né fyrirframgreiðsla og dregst ekki frá reikningnum á staðnum. Gjaldið á við um alla staði og alla þjónustu okkar.",
     "feeTerms": "Skilmálar koma skýrt fram við kaupin. Ef þú samþykkir þá ekki biðjum við þig að kaupa ekki ráðgjöf.",
     "tyGreeting": "Takk fyrir, {name}",
     "tyReceipt": "Þú færð kvittunina senda í tölvupósti á {email} og á WhatsApp í númerið {phone}.",
@@ -759,7 +759,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "it": {
     "instalments": "Puoi pagare anche a rate con {method}.",
     "feeTitle": "Un servizio premium, senza stress",
-    "feeIntro": "Con Nightlife Milan accedi a un servizio di conciergerie premium: ascoltiamo le tue esigenze, ti consigliamo e ci occupiamo noi della prenotazione. La fee di prenotazione è il compenso di questa consulenza personalizzata. Non è un acconto né un anticipo e non viene scalata dal conto del locale. Vale per tutti i locali e per tutti i nostri servizi.",
+    "feeIntro": "Con Nightlife Milan accedi a un servizio di conciergerie premium: ascoltiamo le tue esigenze, ti consigliamo e ci occupiamo noi della prenotazione. La fee «Servizio di Conciergerie & Transaction Fees» è il compenso di questa consulenza personalizzata. Non è un acconto né un anticipo e non viene scalata dal conto del locale. Vale per tutti i locali e per tutti i nostri servizi.",
     "feeTerms": "I termini e le condizioni sono indicati con chiarezza durante l’acquisto. Se non li accetti, ti invitiamo a non acquistare alcuna consulenza.",
     "tyGreeting": "Grazie, {name}",
     "tyReceipt": "Riceverai la ricevuta via email a {email} e su WhatsApp al numero {phone}.",
@@ -806,7 +806,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "lt": {
     "instalments": "Taip pat galite mokėti dalimis per {method}.",
     "feeTitle": "Aukščiausios klasės paslauga be rūpesčių",
-    "feeIntro": "Su Nightlife Milan gaunate aukščiausios klasės konsjeržo paslaugą: išklausome jūsų pageidavimus, patariame ir pasirūpiname rezervacija. Rezervacijos mokestis yra atlygis už šią asmeninę konsultaciją. Tai nėra nei užstatas, nei avansas, ir jis neišskaičiuojamas iš sąskaitos klube ar restorane. Jis taikomas visoms vietoms ir visoms mūsų paslaugoms.",
+    "feeIntro": "Su Nightlife Milan gaunate aukščiausios klasės konsjeržo paslaugą: išklausome jūsų pageidavimus, patariame ir pasirūpiname rezervacija. Rezervacijos mokestis (Konsjeržo paslauga ir Transaction Fees) yra atlygis už šią asmeninę konsultaciją. Tai nėra nei užstatas, nei avansas, ir jis neišskaičiuojamas iš sąskaitos klube ar restorane. Jis taikomas visoms vietoms ir visoms mūsų paslaugoms.",
     "feeTerms": "Sąlygos aiškiai nurodomos perkant. Jei su jomis nesutinkate, prašome nepirkti jokios konsultacijos.",
     "tyGreeting": "Dėkojame, {name}",
     "tyReceipt": "Kvitą gausite el. paštu {email} ir per WhatsApp numeriu {phone}.",
@@ -853,7 +853,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "lv": {
     "instalments": "Varat maksāt arī pa daļām ar {method}.",
     "feeTitle": "Augstākās klases serviss bez raizēm",
-    "feeIntro": "Ar Nightlife Milan jūs saņemat augstākās klases konsjerža pakalpojumu: uzklausām jūsu vēlmes, sniedzam padomu un parūpējamies par rezervāciju. Rezervācijas maksa ir atlīdzība par šo personīgo konsultāciju. Tā nav ne drošības nauda, ne avanss, un to neatskaita no rēķina klubā vai restorānā. Tā attiecas uz visām vietām un visiem mūsu pakalpojumiem.",
+    "feeIntro": "Ar Nightlife Milan jūs saņemat augstākās klases konsjerža pakalpojumu: uzklausām jūsu vēlmes, sniedzam padomu un parūpējamies par rezervāciju. Rezervācijas maksa (Konsjerža serviss un Transaction Fees) ir atlīdzība par šo personīgo konsultāciju. Tā nav ne drošības nauda, ne avanss, un to neatskaita no rēķina klubā vai restorānā. Tā attiecas uz visām vietām un visiem mūsu pakalpojumiem.",
     "feeTerms": "Noteikumi ir skaidri norādīti pirkuma laikā. Ja tiem nepiekrītat, lūdzam neiegādāties nevienu konsultāciju.",
     "tyGreeting": "Paldies, {name}",
     "tyReceipt": "Čeku saņemsiet e-pastā {email} un WhatsApp uz numuru {phone}.",
@@ -900,7 +900,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "mk": {
     "instalments": "Можете да платите и на рати преку {method}.",
     "feeTitle": "Премиум услуга без стрес",
-    "feeIntro": "Со Nightlife Milan добивате премиум консиерж услуга: ги слушаме вашите желби, ве советуваме и се грижиме за резервацијата. Надоместокот за резервација е цената на ова лично советување. Не е капар ниту аванс и не се одзема од сметката во локалот. Важи за сите локали и за сите наши услуги.",
+    "feeIntro": "Со Nightlife Milan добивате премиум консиерж услуга: ги слушаме вашите желби, ве советуваме и се грижиме за резервацијата. Надоместокот за резервација (Консиерж услуга и Transaction Fees) е цената на ова лично советување. Не е капар ниту аванс и не се одзема од сметката во локалот. Важи за сите локали и за сите наши услуги.",
     "feeTerms": "Условите се јасно наведени при купувањето. Ако не ги прифаќате, ве молиме да не купувате никакво советување.",
     "tyGreeting": "Ви благодариме, {name}",
     "tyReceipt": "Потврдата за плаќање ќе ја добиете по е-пошта на {email} и преку WhatsApp на бројот {phone}.",
@@ -947,7 +947,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "mt": {
     "instalments": "Tista’ tħallas ukoll bin-nifs permezz ta’ {method}.",
     "feeTitle": "Servizz premium, mingħajr tħassib",
-    "feeIntro": "Ma’ Nightlife Milan ikollok servizz ta’ concierge premium: nisimgħu x’teħtieġ, nagħtuk parir u nieħdu ħsieb il-prenotazzjoni aħna. It-tariffa tal-prenotazzjoni hija l-ħlas għal din il-konsulenza personali. Mhijiex depożitu u lanqas ħlas bil-quddiem, u ma titnaqqasx mill-kont tal-post. Tapplika għall-postijiet kollha u għas-servizzi kollha tagħna.",
+    "feeIntro": "Ma’ Nightlife Milan ikollok servizz ta’ concierge premium: nisimgħu x’teħtieġ, nagħtuk parir u nieħdu ħsieb il-prenotazzjoni aħna. It-tariffa tal-prenotazzjoni (Servizz ta’ Concierge u Transaction Fees) hija l-ħlas għal din il-konsulenza personali. Mhijiex depożitu u lanqas ħlas bil-quddiem, u ma titnaqqasx mill-kont tal-post. Tapplika għall-postijiet kollha u għas-servizzi kollha tagħna.",
     "feeTerms": "It-termini u l-kundizzjonijiet huma murija b’mod ċar waqt ix-xiri. Jekk ma taċċettahomx, nitolbuk ma tixtri l-ebda konsulenza.",
     "tyGreeting": "Grazzi, {name}",
     "tyReceipt": "Se tirċievi l-irċevuta bl-email fuq {email} u fuq WhatsApp fuq in-numru {phone}.",
@@ -994,7 +994,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "nl": {
     "instalments": "U kunt ook gespreid betalen met {method}.",
     "feeTitle": "Premium service, zonder zorgen",
-    "feeIntro": "Met Nightlife Milan krijgt u een premium conciërgeservice: we luisteren naar uw wensen, adviseren u en regelen de reservering. De reserveringskosten zijn de vergoeding voor dit persoonlijke advies. Het is geen aanbetaling en geen voorschot, en het bedrag wordt niet verrekend met de rekening van de locatie. De kosten gelden voor alle locaties en al onze diensten.",
+    "feeIntro": "Met Nightlife Milan krijgt u een premium conciërgeservice: we luisteren naar uw wensen, adviseren u en regelen de reservering. De reserveringskosten (Conciërgeservice & Transaction Fees) zijn de vergoeding voor dit persoonlijke advies. Het is geen aanbetaling en geen voorschot, en het bedrag wordt niet verrekend met de rekening van de locatie. De kosten gelden voor alle locaties en al onze diensten.",
     "feeTerms": "De voorwaarden worden tijdens de aankoop duidelijk vermeld. Gaat u er niet mee akkoord, dan verzoeken we u geen advies aan te schaffen.",
     "tyGreeting": "Bedankt, {name}",
     "tyReceipt": "U ontvangt het betaalbewijs per e-mail op {email} en via WhatsApp op {phone}.",
@@ -1041,7 +1041,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "no": {
     "instalments": "Du kan også betale i avdrag med {method}.",
     "feeTitle": "En premiumtjeneste uten stress",
-    "feeIntro": "Med Nightlife Milan får du en eksklusiv conciergetjeneste: Vi lytter til ønskene dine, gir deg råd og ordner bestillingen. Bestillingsgebyret er prisen for denne personlige rådgivningen. Det er verken et depositum eller et forskudd og trekkes ikke fra regningen på stedet. Gebyret gjelder for alle steder og alle tjenestene våre.",
+    "feeIntro": "Med Nightlife Milan får du en eksklusiv conciergetjeneste: Vi lytter til ønskene dine, gir deg råd og ordner bestillingen. Bestillingsgebyret (Conciergeservice & Transaction Fees) er prisen for denne personlige rådgivningen. Det er verken et depositum eller et forskudd og trekkes ikke fra regningen på stedet. Gebyret gjelder for alle steder og alle tjenestene våre.",
     "feeTerms": "Vilkårene er tydelig oppgitt under kjøpet. Hvis du ikke godtar dem, ber vi deg om å ikke kjøpe noen rådgivning.",
     "tyGreeting": "Takk, {name}",
     "tyReceipt": "Du får kvitteringen på e-post til {email} og på WhatsApp til {phone}.",
@@ -1088,7 +1088,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "pl": {
     "instalments": "Możliwa jest także płatność w ratach z {method}.",
     "feeTitle": "Usługa premium, bez stresu",
-    "feeIntro": "Z Nightlife Milan korzystają Państwo z usługi concierge premium: poznajemy Państwa potrzeby, doradzamy i zajmujemy się rezerwacją. Opłata rezerwacyjna to wynagrodzenie za to indywidualne doradztwo. Nie jest zaliczką, zadatkiem ani przedpłatą i nie jest odliczana od rachunku w lokalu. Obowiązuje we wszystkich lokalach i przy wszystkich naszych usługach.",
+    "feeIntro": "Z Nightlife Milan korzystają Państwo z usługi concierge premium: poznajemy Państwa potrzeby, doradzamy i zajmujemy się rezerwacją. Opłata rezerwacyjna (Usługa Concierge i Transaction Fees) to wynagrodzenie za to indywidualne doradztwo. Nie jest zaliczką, zadatkiem ani przedpłatą i nie jest odliczana od rachunku w lokalu. Obowiązuje we wszystkich lokalach i przy wszystkich naszych usługach.",
     "feeTerms": "Warunki są jasno przedstawione podczas zakupu. Jeśli ich Państwo nie akceptują, prosimy nie kupować żadnej usługi doradczej.",
     "tyGreeting": "Dziękujemy, {name}",
     "tyReceipt": "Potwierdzenie płatności prześlemy e-mailem na adres {email} oraz na WhatsApp pod numer {phone}.",
@@ -1135,7 +1135,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "pt": {
     "instalments": "Também pode pagar em prestações com {method}.",
     "feeTitle": "Um serviço premium, sem preocupações",
-    "feeIntro": "Com a Nightlife Milan tem acesso a um serviço de concierge premium: ouvimos o que pretende, aconselhamos e tratamos da reserva. A taxa de reserva é o preço desta consultoria personalizada. Não é um sinal nem um adiantamento e não é descontada na conta do espaço. Aplica-se a todos os espaços e a todos os nossos serviços.",
+    "feeIntro": "Com a Nightlife Milan tem acesso a um serviço de concierge premium: ouvimos o que pretende, aconselhamos e tratamos da reserva. A taxa de reserva (Serviço de Concierge e Transaction Fees) é o preço desta consultoria personalizada. Não é um sinal nem um adiantamento e não é descontada na conta do espaço. Aplica-se a todos os espaços e a todos os nossos serviços.",
     "feeTerms": "Os termos e condições são indicados com clareza durante a compra. Se não os aceitar, pedimos que não adquira qualquer consultoria.",
     "tyGreeting": "Obrigado, {name}",
     "tyReceipt": "Irá receber o recibo por e-mail em {email} e por WhatsApp no número {phone}.",
@@ -1182,7 +1182,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "ro": {
     "instalments": "Puteți plăti și în rate cu {method}.",
     "feeTitle": "Un serviciu premium, fără griji",
-    "feeIntro": "Cu Nightlife Milan beneficiați de un serviciu de concierge premium: vă ascultăm dorințele, vă consiliem și ne ocupăm noi de rezervare. Taxa de rezervare reprezintă prețul acestei consultanțe personalizate. Nu este un avans, un acont sau o garanție și nu se scade din nota de plată a localului. Se aplică pentru toate localurile și pentru toate serviciile noastre.",
+    "feeIntro": "Cu Nightlife Milan beneficiați de un serviciu de concierge premium: vă ascultăm dorințele, vă consiliem și ne ocupăm noi de rezervare. Taxa de rezervare (Serviciu de Concierge & Transaction Fees) reprezintă prețul acestei consultanțe personalizate. Nu este un avans, un acont sau o garanție și nu se scade din nota de plată a localului. Se aplică pentru toate localurile și pentru toate serviciile noastre.",
     "feeTerms": "Termenii și condițiile sunt indicate clar în timpul achiziției. Dacă nu le acceptați, vă rugăm să nu achiziționați nicio consultanță.",
     "tyGreeting": "Vă mulțumim, {name}",
     "tyReceipt": "Veți primi confirmarea plății pe e-mail, la {email}, și pe WhatsApp, la numărul {phone}.",
@@ -1229,7 +1229,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "ru": {
     "instalments": "Можно оплатить и в рассрочку через {method}.",
     "feeTitle": "Премиальный сервис без лишних забот",
-    "feeIntro": "С Nightlife Milan вы получаете премиальный консьерж-сервис: мы выслушаем ваши пожелания, дадим рекомендации и возьмём бронирование на себя. Сбор за бронирование является оплатой этой персональной консультации. Это не задаток и не предоплата, и он не вычитается из счёта в заведении. Он действует для всех заведений и всех наших услуг.",
+    "feeIntro": "С Nightlife Milan вы получаете премиальный консьерж-сервис: мы выслушаем ваши пожелания, дадим рекомендации и возьмём бронирование на себя. Сбор за бронирование (Сервис консьержа и Transaction Fees) является оплатой этой персональной консультации. Это не задаток и не предоплата, и он не вычитается из счёта в заведении. Он действует для всех заведений и всех наших услуг.",
     "feeTerms": "Условия чётко указаны в процессе покупки. Если вы их не принимаете, просим не приобретать никаких консультаций.",
     "tyGreeting": "Спасибо, {name}",
     "tyReceipt": "Вы получите квитанцию на электронную почту {email} и в WhatsApp на номер {phone}.",
@@ -1276,7 +1276,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "sk": {
     "instalments": "Zaplatiť môžete aj na splátky cez {method}.",
     "feeTitle": "Prémiová služba bez starostí",
-    "feeIntro": "S Nightlife Milan získavate prémiovú službu concierge: vypočujeme si vaše želania, poradíme vám a rezerváciu vybavíme za vás. Rezervačný poplatok je odmenou za toto osobné poradenstvo. Nie je zálohou ani platbou vopred a neodpočítava sa z účtu v podniku. Platí pre všetky podniky a všetky naše služby.",
+    "feeIntro": "S Nightlife Milan získavate prémiovú službu concierge: vypočujeme si vaše želania, poradíme vám a rezerváciu vybavíme za vás. Rezervačný poplatok (Concierge služba a Transaction Fees) je odmenou za toto osobné poradenstvo. Nie je zálohou ani platbou vopred a neodpočítava sa z účtu v podniku. Platí pre všetky podniky a všetky naše služby.",
     "feeTerms": "Podmienky sú jasne uvedené počas nákupu. Ak s nimi nesúhlasíte, žiadne poradenstvo, prosím, nekupujte.",
     "tyGreeting": "Ďakujeme, {name}",
     "tyReceipt": "Potvrdenie o platbe vám pošleme e-mailom na adresu {email} a cez WhatsApp na číslo {phone}.",
@@ -1323,7 +1323,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "sl": {
     "instalments": "Plačate lahko tudi na obroke z {method}.",
     "feeTitle": "Vrhunska storitev brez skrbi",
-    "feeIntro": "Z Nightlife Milan vam je na voljo vrhunska storitev concierge: prisluhnemo vašim željam, vam svetujemo in poskrbimo za rezervacijo. Rezervacijska pristojbina je plačilo za to osebno svetovanje. Ni ara, predujem ali predplačilo in se ne odšteje od računa v lokalu. Velja za vse lokale in vse naše storitve.",
+    "feeIntro": "Z Nightlife Milan vam je na voljo vrhunska storitev concierge: prisluhnemo vašim željam, vam svetujemo in poskrbimo za rezervacijo. Rezervacijska pristojbina (Storitev Concierge in Transaction Fees) je plačilo za to osebno svetovanje. Ni ara, predujem ali predplačilo in se ne odšteje od računa v lokalu. Velja za vse lokale in vse naše storitve.",
     "feeTerms": "Pogoji so med nakupom jasno navedeni. Če se z njimi ne strinjate, vas prosimo, da ne kupite nobenega svetovanja.",
     "tyGreeting": "Hvala, {name}",
     "tyReceipt": "Potrdilo o plačilu boste prejeli po e-pošti na naslov {email} in prek WhatsAppa na številko {phone}.",
@@ -1370,7 +1370,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "sq": {
     "instalments": "Mund të paguani edhe me këste përmes {method}.",
     "feeTitle": "Një shërbim premium, pa stres",
-    "feeIntro": "Me Nightlife Milan përfitoni një shërbim concierge premium: dëgjojmë kërkesat tuaja, ju këshillojmë dhe merremi ne me rezervimin. Tarifa e rezervimit është pagesa për këtë konsulencë të personalizuar. Nuk është as kapar, as parapagim dhe nuk zbritet nga fatura e lokalit. Vlen për të gjitha lokalet dhe për të gjitha shërbimet tona.",
+    "feeIntro": "Me Nightlife Milan përfitoni një shërbim concierge premium: dëgjojmë kërkesat tuaja, ju këshillojmë dhe merremi ne me rezervimin. Tarifa e rezervimit (Shërbimi Concierge & Transaction Fees) është pagesa për këtë konsulencë të personalizuar. Nuk është as kapar, as parapagim dhe nuk zbritet nga fatura e lokalit. Vlen për të gjitha lokalet dhe për të gjitha shërbimet tona.",
     "feeTerms": "Termat dhe kushtet tregohen qartë gjatë blerjes. Nëse nuk i pranoni, ju lutemi të mos blini asnjë konsulencë.",
     "tyGreeting": "Faleminderit, {name}",
     "tyReceipt": "Mandatin e pagesës do ta merrni me email në {email} dhe në WhatsApp në numrin {phone}.",
@@ -1417,7 +1417,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "sr": {
     "instalments": "Možete platiti i na rate putem {method}.",
     "feeTitle": "Premium usluga bez stresa",
-    "feeIntro": "Uz Nightlife Milan dobijate premium concierge uslugu: saslušamo vaše želje, savetujemo vas i brinemo o rezervaciji. Naknada za rezervaciju je cena tog ličnog savetovanja. Nije kapara ni avans i ne odbija se od računa u lokalu. Važi za sve lokale i sve naše usluge.",
+    "feeIntro": "Uz Nightlife Milan dobijate premium concierge uslugu: saslušamo vaše želje, savetujemo vas i brinemo o rezervaciji. Naknada za rezervaciju (Concierge usluga i Transaction Fees) je cena tog ličnog savetovanja. Nije kapara ni avans i ne odbija se od računa u lokalu. Važi za sve lokale i sve naše usluge.",
     "feeTerms": "Uslovi su jasno navedeni tokom kupovine. Ako ih ne prihvatate, molimo vas da ne kupujete nikakvo savetovanje.",
     "tyGreeting": "Hvala, {name}",
     "tyReceipt": "Potvrdu o plaćanju ćete dobiti imejlom na {email} i putem WhatsApp poruke na broj {phone}.",
@@ -1464,7 +1464,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "sv": {
     "instalments": "Du kan också delbetala med {method}.",
     "feeTitle": "En premiumtjänst utan krångel",
-    "feeIntro": "Med Nightlife Milan får du en exklusiv conciergetjänst: vi lyssnar på dina önskemål, ger dig råd och tar hand om bokningen. Bokningsavgiften är priset för denna personliga rådgivning. Den är varken en deposition eller ett förskott och dras inte av från notan på stället. Avgiften gäller för alla ställen och alla våra tjänster.",
+    "feeIntro": "Med Nightlife Milan får du en exklusiv conciergetjänst: vi lyssnar på dina önskemål, ger dig råd och tar hand om bokningen. Bokningsavgiften (Conciergeservice & Transaction Fees) är priset för denna personliga rådgivning. Den är varken en deposition eller ett förskott och dras inte av från notan på stället. Avgiften gäller för alla ställen och alla våra tjänster.",
     "feeTerms": "Villkoren framgår tydligt vid köpet. Om du inte godkänner dem ber vi dig att inte köpa någon rådgivning.",
     "tyGreeting": "Tack, {name}",
     "tyReceipt": "Du får kvittot via e-post till {email} och på WhatsApp till {phone}.",
@@ -1511,7 +1511,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "tr": {
     "instalments": "{method} ile taksitli ödeme de yapabilirsiniz.",
     "feeTitle": "Premium ve zahmetsiz bir hizmet",
-    "feeIntro": "Nightlife Milan ile premium bir concierge hizmetinden yararlanırsınız: İsteklerinizi dinler, size önerilerde bulunur ve rezervasyonunuzla biz ilgileniriz. Rezervasyon ücreti, bu kişisel danışmanlığın bedelidir. Kapora veya ön ödeme değildir ve mekândaki hesabınızdan düşülmez. Tüm mekânlar ve tüm hizmetlerimiz için geçerlidir.",
+    "feeIntro": "Nightlife Milan ile premium bir concierge hizmetinden yararlanırsınız: İsteklerinizi dinler, size önerilerde bulunur ve rezervasyonunuzla biz ilgileniriz. Rezervasyon ücreti (Concierge Hizmeti ve Transaction Fees), bu kişisel danışmanlığın bedelidir. Kapora veya ön ödeme değildir ve mekândaki hesabınızdan düşülmez. Tüm mekânlar ve tüm hizmetlerimiz için geçerlidir.",
     "feeTerms": "Şartlar ve koşullar satın alma sırasında açıkça belirtilir. Kabul etmiyorsanız lütfen herhangi bir danışmanlık hizmeti satın almayın.",
     "tyGreeting": "Teşekkürler, {name}",
     "tyReceipt": "Ödeme belgeniz {email} adresine e-postayla ve {phone} numarasına WhatsApp üzerinden gönderilecek.",
@@ -1558,7 +1558,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "uk": {
     "instalments": "Можна оплатити й частинами через {method}.",
     "feeTitle": "Преміальний сервіс без зайвих клопотів",
-    "feeIntro": "З Nightlife Milan ви отримуєте преміальний консьєрж-сервіс: ми вислухаємо ваші побажання, порадимо й самі подбаємо про бронювання. Збір за бронювання є оплатою цієї персональної консультації. Це не завдаток і не передоплата, і він не вираховується з рахунку в закладі. Він діє для всіх закладів і всіх наших послуг.",
+    "feeIntro": "З Nightlife Milan ви отримуєте преміальний консьєрж-сервіс: ми вислухаємо ваші побажання, порадимо й самі подбаємо про бронювання. Збір за бронювання (Консьєрж-сервіс та Transaction Fees) є оплатою цієї персональної консультації. Це не завдаток і не передоплата, і він не вираховується з рахунку в закладі. Він діє для всіх закладів і всіх наших послуг.",
     "feeTerms": "Умови чітко вказані під час покупки. Якщо ви їх не приймаєте, просимо не купувати жодної консультації.",
     "tyGreeting": "Дякуємо, {name}",
     "tyReceipt": "Ви отримаєте квитанцію на електронну пошту {email} та у WhatsApp на номер {phone}.",
@@ -1605,7 +1605,7 @@ const CUSTOMER_COPY_35: Readonly<Record<LocaleCode, CustomerCopy>> = {
   "zh": {
     "instalments": "您也可以使用 {method} 分期付款。",
     "feeTitle": "尊享服务，轻松无忧",
-    "feeIntro": "选择 Nightlife Milan，即可享受高端礼宾服务：我们倾听您的需求，为您提供建议，并代您完成预订。预订服务费是这项专属咨询服务的费用，既不是定金，也不是预付款，不会从场所账单中抵扣。该费用适用于所有场所及我们的全部服务。",
+    "feeIntro": "选择 Nightlife Milan，即可享受高端礼宾服务：我们倾听您的需求，为您提供建议，并代您完成预订。预订服务费（礼宾服务与电子交易费 (Transaction Fees)）是这项专属咨询服务的费用，既不是定金，也不是预付款，不会从场所账单中抵扣。该费用适用于所有场所及我们的全部服务。",
     "feeTerms": "条款与条件在购买过程中均有清晰说明。如果您不接受，请勿购买任何咨询服务。",
     "tyGreeting": "感谢您，{name}",
     "tyReceipt": "收据将发送至您的邮箱 {email}，并通过 WhatsApp 发送至 {phone}。",

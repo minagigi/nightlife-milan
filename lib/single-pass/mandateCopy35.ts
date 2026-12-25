@@ -1,6 +1,6 @@
 import { DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/localeRegistry';
 
-export const CURRENT_TERMS_VERSION = '2026-12-04.2';
+export const CURRENT_TERMS_VERSION = '2026-12-25.1';
 
 export type MandateLocaleCopy = {
   checkboxBeforeLink: string;
@@ -20,7 +20,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Termini e Condizioni',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prezzo del locale',
-    bookingFeeLabel: 'Corrispettivo del servizio di concierge (Booking fee)',
+    bookingFeeLabel: 'Servizio di Conciergerie & Transaction Fees',
     totalLabel: 'Totale',
     conciergeBadge: 'Nightlife Milan · Servizio Concierge e Prenotazione Crittografata',
     thankYouMandateSubtitle:
@@ -32,7 +32,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Terms & Conditions',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Venue price',
-    bookingFeeLabel: 'Concierge service fee (Booking fee)',
+    bookingFeeLabel: 'Concierge Service & Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Concierge Service & Encrypted Checkout',
     thankYouMandateSubtitle:
@@ -44,7 +44,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Términos y Condiciones',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Precio del local',
-    bookingFeeLabel: 'Contraprestación del servicio de concierge (Booking fee)',
+    bookingFeeLabel: 'Servicio de Conciergerie y Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Servicio Concierge y Pago Cifrado',
     thankYouMandateSubtitle:
@@ -56,7 +56,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Conditions Générales',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prix de l’établissement',
-    bookingFeeLabel: 'Rémunération du service de conciergerie (Booking fee)',
+    bookingFeeLabel: 'Service de Conciergerie & Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Service de Conciergerie et Paiement Chiffré',
     thankYouMandateSubtitle:
@@ -68,7 +68,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Allgemeinen Geschäftsbedingungen',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Preis des Lokals',
-    bookingFeeLabel: 'Vergütung für den Concierge-Service (Booking fee)',
+    bookingFeeLabel: 'Concierge-Service & Transaction Fees',
     totalLabel: 'Gesamtbetrag',
     conciergeBadge: 'Nightlife Milan · Concierge-Service und Verschlüsselte Zahlung',
     thankYouMandateSubtitle:
@@ -80,7 +80,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Termos e Condições',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Preço do estabelecimento',
-    bookingFeeLabel: 'Remuneração do serviço de concierge (Booking fee)',
+    bookingFeeLabel: 'Serviço de Concierge e Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Serviço Concierge e Pagamento Encriptado',
     thankYouMandateSubtitle:
@@ -92,7 +92,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Algemene Voorwaarden',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prijs van de locatie',
-    bookingFeeLabel: 'Vergoeding voor de conciërgeservice (Booking fee)',
+    bookingFeeLabel: 'Conciërgeservice & Transaction Fees',
     totalLabel: 'Totaal',
     conciergeBadge: 'Nightlife Milan · Conciërgeservice en Versleutelde Betaling',
     thankYouMandateSubtitle:
@@ -104,7 +104,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Условия и положения',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена заведения',
-    bookingFeeLabel: 'Вознаграждение за консьерж-сервис (Booking fee)',
+    bookingFeeLabel: 'Сервис консьержа и Transaction Fees',
     totalLabel: 'Итого',
     conciergeBadge: 'Nightlife Milan · Консьерж-сервис и Защищённая Оплата',
     thankYouMandateSubtitle:
@@ -116,7 +116,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Şartlar ve Koşulları',
     checkboxAfterLink: ' kabul ediyorum.',
     venuePriceLabel: 'Mekân fiyatı',
-    bookingFeeLabel: 'Concierge hizmet bedeli (Booking fee)',
+    bookingFeeLabel: 'Concierge Hizmeti ve Transaction Fees',
     totalLabel: 'Toplam',
     conciergeBadge: 'Nightlife Milan · Concierge Hizmeti ve Şifreli Ödeme',
     thankYouMandateSubtitle:
@@ -128,7 +128,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: '《条款与条件》',
     checkboxAfterLink: '。',
     venuePriceLabel: '场所价格',
-    bookingFeeLabel: '礼宾服务费 (Booking fee)',
+    bookingFeeLabel: '礼宾服务与电子交易费 (Transaction Fees)',
     totalLabel: '总计',
     conciergeBadge: 'Nightlife Milan · 礼宾服务与加密结账',
     thankYouMandateSubtitle:
@@ -140,7 +140,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'الشروط والأحكام',
     checkboxAfterLink: '.',
     venuePriceLabel: 'سعر المكان',
-    bookingFeeLabel: 'مقابل خدمة الكونسيرج (Booking fee)',
+    bookingFeeLabel: 'خدمة الكونسيرج ورسوم المعاملات (Transaction Fees)',
     totalLabel: 'الإجمالي',
     conciergeBadge: 'Nightlife Milan · خدمة الكونسيرج والدفع المشفر',
     thankYouMandateSubtitle:
@@ -152,7 +152,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Общите условия',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена на заведението',
-    bookingFeeLabel: 'Възнаграждение за консиерж услугата (Booking fee)',
+    bookingFeeLabel: 'Консиерж услуга и Transaction Fees',
     totalLabel: 'Общо',
     conciergeBadge: 'Nightlife Milan · Консиерж услуга и Криптирано Плащане',
     thankYouMandateSubtitle:
@@ -164,7 +164,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Uvjete i odredbe',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cijena lokala',
-    bookingFeeLabel: 'Naknada za uslugu conciergea (Booking fee)',
+    bookingFeeLabel: 'Concierge usluga i Transaction Fees',
     totalLabel: 'Ukupno',
     conciergeBadge: 'Nightlife Milan · Usluga Conciergea i Šifrirano Plaćanje',
     thankYouMandateSubtitle:
@@ -176,7 +176,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Obchodní podmínky',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena podniku',
-    bookingFeeLabel: 'Odměna za službu concierge (Booking fee)',
+    bookingFeeLabel: 'Concierge služba a Transaction Fees',
     totalLabel: 'Celkem',
     conciergeBadge: 'Nightlife Milan · Služba Concierge a Šifrovaná Platba',
     thankYouMandateSubtitle:
@@ -188,7 +188,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Vilkår og betingelser',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Stedets pris',
-    bookingFeeLabel: 'Vederlag for conciergeservice (Booking fee)',
+    bookingFeeLabel: 'Concierge-service & Transaction Fees',
     totalLabel: 'I alt',
     conciergeBadge: 'Nightlife Milan · Conciergeservice og Krypteret Betaling',
     thankYouMandateSubtitle:
@@ -200,7 +200,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Kasutustingimused',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Toimumiskoha hind',
-    bookingFeeLabel: 'Concierge-teenuse tasu (Booking fee)',
+    bookingFeeLabel: 'Concierge-teenus ja Transaction Fees',
     totalLabel: 'Kokku',
     conciergeBadge: 'Nightlife Milan · Concierge-teenus ja Krüpteeritud Makse',
     thankYouMandateSubtitle:
@@ -212,7 +212,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Käyttöehdot',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Tapahtumapaikan hinta',
-    bookingFeeLabel: 'Concierge-palvelun korvaus (Booking fee)',
+    bookingFeeLabel: 'Concierge-palvelu ja Transaction Fees',
     totalLabel: 'Yhteensä',
     conciergeBadge: 'Nightlife Milan · Concierge-palvelu ja Salattu Maksu',
     thankYouMandateSubtitle:
@@ -224,7 +224,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Όρους και Προϋποθέσεις',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Τιμή χώρου',
-    bookingFeeLabel: 'Αμοιβή υπηρεσίας concierge (Booking fee)',
+    bookingFeeLabel: 'Υπηρεσία Concierge & Transaction Fees',
     totalLabel: 'Σύνολο',
     conciergeBadge: 'Nightlife Milan · Υπηρεσία Concierge και Κρυπτογραφημένη Πληρωμή',
     thankYouMandateSubtitle:
@@ -236,7 +236,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Általános Szerződési Feltételeket',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Helyszín ára',
-    bookingFeeLabel: 'Concierge-szolgáltatás díja (Booking fee)',
+    bookingFeeLabel: 'Concierge-szolgáltatás és Transaction Fees',
     totalLabel: 'Összesen',
     conciergeBadge: 'Nightlife Milan · Concierge-szolgáltatás és Titkosított Fizetés',
     thankYouMandateSubtitle:
@@ -248,7 +248,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Téarmaí agus Coinníollacha',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Praghas an ionaid',
-    bookingFeeLabel: 'Táille seirbhíse concierge (Booking fee)',
+    bookingFeeLabel: 'Seirbhís Concierge & Transaction Fees',
     totalLabel: 'Iomlán',
     conciergeBadge: 'Nightlife Milan · Seirbhís Concierge agus Íocaíocht Chriptithe',
     thankYouMandateSubtitle:
@@ -260,7 +260,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Noteikumiem un nosacījumiem',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Norises vietas cena',
-    bookingFeeLabel: 'Atlīdzība par konsjerža pakalpojumu (Booking fee)',
+    bookingFeeLabel: 'Konsjerža serviss un Transaction Fees',
     totalLabel: 'Kopā',
     conciergeBadge: 'Nightlife Milan · Konsjerža Pakalpojums un Šifrēts Maksājums',
     thankYouMandateSubtitle:
@@ -272,7 +272,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Taisyklėmis ir sąlygomis',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Vietos kaina',
-    bookingFeeLabel: 'Atlygis už konsjeržo paslaugą (Booking fee)',
+    bookingFeeLabel: 'Konsjeržo paslauga ir Transaction Fees',
     totalLabel: 'Iš viso',
     conciergeBadge: 'Nightlife Milan · Konsjeržo Paslauga ir Šifruotas Mokėjimas',
     thankYouMandateSubtitle:
@@ -284,7 +284,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Termini u Kundizzjonijiet',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prezz tal-post',
-    bookingFeeLabel: 'Ħlas għas-servizz ta’ concierge (Booking fee)',
+    bookingFeeLabel: 'Servizz ta’ Concierge u Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Servizz Concierge u Ħlas Kriptat',
     thankYouMandateSubtitle:
@@ -296,7 +296,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Regulamin',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokalu',
-    bookingFeeLabel: 'Wynagrodzenie za usługę concierge (Booking fee)',
+    bookingFeeLabel: 'Usługa Concierge i Transaction Fees',
     totalLabel: 'Suma',
     conciergeBadge: 'Nightlife Milan · Usługa Concierge i Szyfrowana Płatność',
     thankYouMandateSubtitle:
@@ -308,7 +308,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Termenii și Condițiile',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prețul localului',
-    bookingFeeLabel: 'Remunerația serviciului de concierge (Booking fee)',
+    bookingFeeLabel: 'Serviciu de Concierge & Transaction Fees',
     totalLabel: 'Total',
     conciergeBadge: 'Nightlife Milan · Serviciu Concierge și Plată Criptată',
     thankYouMandateSubtitle:
@@ -320,7 +320,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Obchodné podmienky',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena podniku',
-    bookingFeeLabel: 'Odmena za službu concierge (Booking fee)',
+    bookingFeeLabel: 'Concierge služba a Transaction Fees',
     totalLabel: 'Spolu',
     conciergeBadge: 'Nightlife Milan · Služba Concierge a Šifrovaná Platba',
     thankYouMandateSubtitle:
@@ -332,7 +332,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Splošne pogoje poslovanja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokala',
-    bookingFeeLabel: 'Nadomestilo za storitev concierge (Booking fee)',
+    bookingFeeLabel: 'Storitev Concierge in Transaction Fees',
     totalLabel: 'Skupaj',
     conciergeBadge: 'Nightlife Milan · Storitev Concierge in Šifrirano Plačilo',
     thankYouMandateSubtitle:
@@ -344,7 +344,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Allmänna villkor',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Lokalens pris',
-    bookingFeeLabel: 'Ersättning för conciergetjänst (Booking fee)',
+    bookingFeeLabel: 'Conciergeservice & Transaction Fees',
     totalLabel: 'Totalt',
     conciergeBadge: 'Nightlife Milan · Conciergetjänst och Krypterad Betalning',
     thankYouMandateSubtitle:
@@ -356,7 +356,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Vilkår og betingelser',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Utestedets pris',
-    bookingFeeLabel: 'Vederlag for conciergetjeneste (Booking fee)',
+    bookingFeeLabel: 'Conciergeservice & Transaction Fees',
     totalLabel: 'Totalt',
     conciergeBadge: 'Nightlife Milan · Conciergetjeneste og Kryptert Betaling',
     thankYouMandateSubtitle:
@@ -368,7 +368,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Skilmála',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Verð staðar',
-    bookingFeeLabel: 'Þóknun fyrir concierge-þjónustu (Booking fee)',
+    bookingFeeLabel: 'Concierge-þjónusta og Transaction Fees',
     totalLabel: 'Samtals',
     conciergeBadge: 'Nightlife Milan · Concierge-þjónusta og Dulkóðuð Greiðsla',
     thankYouMandateSubtitle:
@@ -380,7 +380,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Умови та положення',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Ціна закладу',
-    bookingFeeLabel: 'Винагорода за консьєрж-сервіс (Booking fee)',
+    bookingFeeLabel: 'Консьєрж-сервіс та Transaction Fees',
     totalLabel: 'Разом',
     conciergeBadge: 'Nightlife Milan · Консьєрж-сервіс і Захищена Оплата',
     thankYouMandateSubtitle:
@@ -392,7 +392,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Kushtet dhe Afatet',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Çmimi i lokalit',
-    bookingFeeLabel: 'Shpërblimi i shërbimit concierge (Booking fee)',
+    bookingFeeLabel: 'Shërbimi Concierge & Transaction Fees',
     totalLabel: 'Totali',
     conciergeBadge: 'Nightlife Milan · Shërbim Concierge dhe Pagesë e Kriptuar',
     thankYouMandateSubtitle:
@@ -404,7 +404,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Uslove korišćenja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokala',
-    bookingFeeLabel: 'Naknada za concierge uslugu (Booking fee)',
+    bookingFeeLabel: 'Concierge usluga i Transaction Fees',
     totalLabel: 'Ukupno',
     conciergeBadge: 'Nightlife Milan · Concierge Usluga i Šifrovano Plaćanje',
     thankYouMandateSubtitle:
@@ -416,7 +416,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Uslove poslovanja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cijena objekta',
-    bookingFeeLabel: 'Naknada za concierge uslugu (Booking fee)',
+    bookingFeeLabel: 'Concierge usluga i Transaction Fees',
     totalLabel: 'Ukupno',
     conciergeBadge: 'Nightlife Milan · Concierge Usluga i Šifrovano Plaćanje',
     thankYouMandateSubtitle:
@@ -428,7 +428,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
     checkboxTermsLink: 'Условите за користење',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена на локалот',
-    bookingFeeLabel: 'Надоместок за консиерж услугата (Booking fee)',
+    bookingFeeLabel: 'Консиерж услуга и Transaction Fees',
     totalLabel: 'Вкупно',
     conciergeBadge: 'Nightlife Milan · Консиерж Услуга и Криптирано Плаќање',
     thankYouMandateSubtitle:

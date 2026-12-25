@@ -577,7 +577,7 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 · Torre Branca (4 min)', tl.justMeRates, '80 EUR Club · 300 EUR Gala · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['55 Milano (1.000 mq Loft)', 'Via Piero della Francesca 55 (8 min)', tl.fiftyFiveRates, '30 EUR Club · 100 Buffet · 160 Gala · VIP 200-350 EUR', linkTag(ffNye, tl.statusConfirmed)],
       ['Il Gattopardo Milano (Ex Chiesa)', 'Via Piero della Francesca 47 (8 min)', '20-25 EUR · VIP 200-1.400 EUR', '600 EUR / pax Minimum Spend', linkTag(gattoNye, tl.statusConfirmed)],
-      ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (M5 Portello · 5 min)', tl.voyaRates, '300 EUR Base (360 EUR Booking Fees Incl.)', linkTag(voyaNye, tl.statusConfirmed)],
+      ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (M5 Portello · 5 min)', tl.voyaRates, '300 EUR Base (360 EUR Concierge Service & Transaction Fees Incl.)', linkTag(voyaNye, tl.statusConfirmed)],
       ['Arco della Pace & Castello Square', 'Piazza Sempione / Castello Sforzesco', 'Outdoor Pedestrian Promenade', '0 EUR · free public celebration, city programme not announced yet', linkTag(capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale), tl.statusConfirmed)],
     ],
     true,

@@ -1,3 +1,4 @@
+import { CONCIERGE_FEES_HEAD_35 } from '@/lib/single-pass/i18n35';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -109,7 +110,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
     '447 Broadway, 2nd Floor #2242, New York, NY 10013, USA',
   );
   assert.equal(MAGISTER_MIDA_COMPANY.ein, '36-5071848');
-  assert.equal(MAGISTER_MIDA_COMPANY.lastUpdatedIso, '2026-12-04');
+  assert.equal(MAGISTER_MIDA_COMPANY.lastUpdatedIso, '2026-12-25');
   assert.equal('filingId' in MAGISTER_MIDA_COMPANY, false);
 
   const itTerms = getMagisterMidaLegalDocument('it', 'terms');
@@ -131,7 +132,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
   );
   assert.equal(
     sec2.paragraphs[3],
-    "2.4 Prima del pagamento sono indicati separatamente: (a) il prezzo del locale o della biglietteria, comprese le sue eventuali commissioni; (b) il corrispettivo del servizio di concierge (Booking fee); (c) il totale. La somma di cui alla lettera (a) è ricevuta per eseguire l'acquisto per conto del cliente ed è destinata al locale o alla biglietteria, senza ricarico.",
+    "2.4 Prima del pagamento sono indicati separatamente: (a) il prezzo del locale o della biglietteria, comprese le sue eventuali commissioni; (b) il corrispettivo del servizio di concierge («Servizio di Conciergerie & Transaction Fees»); (c) il totale. La somma di cui alla lettera (a) è ricevuta per eseguire l'acquisto per conto del cliente ed è destinata al locale o alla biglietteria, senza ricarico.",
   );
   assert.equal(
     sec2.paragraphs[4],
@@ -170,7 +171,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
   assert.equal(itRefundText.includes('ordini gestiti da Nightlife Milan'), false);
   assert.ok(
     itRefundText.includes(
-      "Al biglietto o alla prenotazione si applicano le condizioni del locale o della biglietteria mostrate prima dell'acquisto. Il rimborso della Booking fee è regolato separatamente dai presenti Termini. Se l'evento è annullato dal locale e non riprogrammato, resta il rimborso integrale già previsto, compresa la Booking fee. Restano salvi i diritti di legge del consumatore.",
+      "Al biglietto o alla prenotazione si applicano le condizioni del locale o della biglietteria mostrate prima dell'acquisto. Il rimborso della fee «Servizio di Conciergerie & Transaction Fees» è regolato separatamente dai presenti Termini. Se l'evento è annullato dal locale e non riprogrammato, resta il rimborso integrale già previsto, compresa la fee «Servizio di Conciergerie & Transaction Fees». Restano salvi i diritti di legge del consumatore.",
     ),
   );
 
@@ -197,7 +198,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
         `Clause 2.${i + 1} prefix missing in ${loc}`,
       );
     }
-    assert.ok(mandateSec.body.includes('Booking fee'), `Booking fee missing in ${loc} 2.4`);
+    assert.ok(mandateSec.body.includes(CONCIERGE_FEES_HEAD_35[loc]), `Fee name missing in ${loc} 2.4`);
 
     for (const doc of [tDoc, pDoc, cDoc, rDoc]) {
       const raw = JSON.stringify(doc);
@@ -212,7 +213,8 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
 
     assert.ok(JSON.stringify(pDoc).includes('concierge@nightlifemilan.com'));
     assert.ok(JSON.stringify(cDoc).includes('concierge@nightlifemilan.com'));
-    assert.ok(JSON.stringify(rDoc).includes('Booking fee'));
+    assert.ok(JSON.stringify(rDoc).includes(CONCIERGE_FEES_HEAD_35[loc]));
+    for (const doc of [tDoc, rDoc]) assert.equal(/booking fee/i.test(JSON.stringify(doc)), false, `Old fee name in ${loc} ${doc.kind}`);
 
     if (loc !== 'en') {
       assert.notEqual(tDoc.sections[1].body, enTerms.sections[1].body, `EN fallback in ${loc} terms`);
@@ -238,7 +240,7 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
       full.includes('Magister Mida LLC') && full.includes('Nightlife Milan') && !full.includes('(Nightlife Milan)'),
       `Missing entity in ${loc} checkbox`,
     );
-    assert.ok(m.bookingFeeLabel.includes('Booking fee'), `Missing Booking fee in ${loc}`);
+    assert.ok(m.bookingFeeLabel === CONCIERGE_FEES_HEAD_35[loc], `Fee name differs from Stripe line in ${loc}`);
     assert.ok(m.venuePriceLabel.length >= 2, `Empty venuePriceLabel in ${loc}`);
     assert.ok(m.totalLabel.length >= 2, `Empty totalLabel in ${loc}`);
     if (loc !== 'en') {
@@ -378,12 +380,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     };
     assert.equal(jsonOk.ok, true);
     assert.ok(jsonOk.orderId);
-    assert.equal(jsonOk.termsVersion, '2026-12-04.2');
+    assert.equal(jsonOk.termsVersion, '2026-12-25.1');
     assert.ok(jsonOk.termsAcceptedAt);
 
     const savedOrder = await getOrderById(jsonOk.orderId);
     assert.ok(savedOrder);
-    assert.equal(savedOrder.termsVersion, '2026-12-04.2');
+    assert.equal(savedOrder.termsVersion, '2026-12-25.1');
     assert.ok(savedOrder.termsAcceptedAt);
     const parsedTs = Date.parse(savedOrder.termsAcceptedAt);
     assert.ok(parsedTs >= beforeMs - 1000 && parsedTs <= afterMs + 1000);
@@ -392,12 +394,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const summaries = await listAllOrderSummaries();
     const summary = summaries.find((s) => s.id === jsonOk.orderId);
     assert.ok(summary);
-    assert.equal(summary.termsVersion, '2026-12-04.2');
+    assert.equal(summary.termsVersion, '2026-12-25.1');
     assert.equal(summary.termsAcceptedAt, savedOrder.termsAcceptedAt);
 
     assert.ok(capturedStripeBodies.length >= 1);
     const piParams = new URLSearchParams(capturedStripeBodies[0]);
-    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-04.2');
+    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-25.1');
     assert.equal(piParams.get('metadata[terms_accepted_at]'), savedOrder.termsAcceptedAt);
 
     // 5d. Legacy unpaid order resumed via /pay requires termsAccepted and records it upon acceptance
@@ -438,7 +440,7 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const resumeJson2 = (await resumeAccept.json()) as { termsAccepted?: boolean };
     assert.equal(resumeJson2.termsAccepted, true);
     const updatedLegacy = await getOrderById(legacyOrder.id);
-    assert.equal(updatedLegacy?.termsVersion, '2026-12-04.2');
+    assert.equal(updatedLegacy?.termsVersion, '2026-12-25.1');
     assert.ok(updatedLegacy?.termsAcceptedAt);
   } finally {
     globalThis.fetch = origFetch;
@@ -522,8 +524,8 @@ test('6) Confirmation email covers all 35 locales with exact mandate confirmatio
     const pack = ORDER_EMAIL_COPY_35[loc];
     assert.ok(emailMsg.html.includes(pack.mandateIntro.replace(/&/g, '&amp;')), `HTML missing mandateIntro in ${loc}`);
     assert.ok(emailMsg.text.includes(pack.mandateIntro), `Text missing mandateIntro in ${loc}`);
-    assert.ok(emailMsg.html.includes('Booking fee'), `HTML missing Booking fee in ${loc}`);
-    assert.ok(emailMsg.text.includes('Booking fee'), `Text missing Booking fee in ${loc}`);
+    assert.ok(emailMsg.html.includes(CONCIERGE_FEES_HEAD_35[loc].replace(/&/g, '&amp;')), `HTML missing fee name in ${loc}`);
+    assert.ok(emailMsg.text.includes(CONCIERGE_FEES_HEAD_35[loc]), `Text missing fee name in ${loc}`);
     assert.equal(/\bstripe\b/i.test(emailMsg.html), false, `Forbidden Stripe word in ${loc} HTML`);
     assert.equal(/\bstripe\b/i.test(emailMsg.text), false, `Forbidden Stripe word in ${loc} Text`);
     if (loc === 'ar') {

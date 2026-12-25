@@ -49,7 +49,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan è il marchio con cui Magister Mida LLC, società a responsabilità limitata (USA), offre un servizio di concierge e assistenza alla prenotazione. Magister Mida LLC non organizza gli eventi e non gestisce i locali.`,
           `2.2 Con l'acquisto di un servizio sul sito (accesso, aperitivo, cena o tavolo), il cliente incarica Nightlife Milan (brand di Magister Mida LLC) di acquistare il biglietto o effettuare la prenotazione in suo nome e per suo conto, presso la biglietteria ufficiale o il canale di prenotazione autorizzato del locale selezionato.`,
           `2.3 Il contratto relativo a ingresso, consumazioni, cena, tavolo ed evento si conclude tra il cliente e il locale o l'organizzatore. Il contratto con Magister Mida LLC riguarda il servizio di concierge, del quale la società resta responsabile.`,
-          `2.4 Prima del pagamento sono indicati separatamente: (a) il prezzo del locale o della biglietteria, comprese le sue eventuali commissioni; (b) il corrispettivo del servizio di concierge (Booking fee); (c) il totale. La somma di cui alla lettera (a) è ricevuta per eseguire l'acquisto per conto del cliente ed è destinata al locale o alla biglietteria, senza ricarico.`,
+          `2.4 Prima del pagamento sono indicati separatamente: (a) il prezzo del locale o della biglietteria, comprese le sue eventuali commissioni; (b) il corrispettivo del servizio di concierge («Servizio di Conciergerie & Transaction Fees»); (c) il totale. La somma di cui alla lettera (a) è ricevuta per eseguire l'acquisto per conto del cliente ed è destinata al locale o alla biglietteria, senza ricarico.`,
           `2.5 Il cliente riceve: (a) il biglietto o la conferma, con la ricevuta, il documento fiscale o la fattura, ove prevista, emessi dal locale, dall'organizzatore o dalla biglietteria per la loro prestazione; (b) separatamente, la fattura di Magister Mida LLC per il solo servizio di concierge.`,
           `2.6 Se il locale non prevede un biglietto, il servizio consiste nella prenotazione. Il cliente riceve la conferma e la fattura del servizio di concierge; le consumazioni si pagano al locale, salvo diversa indicazione prima dell'acquisto.`,
           `2.7 Restano salvi i diritti inderogabili del consumatore.`,
@@ -75,7 +75,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Annullamenti, indisponibilità e rinvio alla Politica di Rimborso',
         paragraphs: [
-          `Qualora al momento dell'esecuzione dell'incarico la formula richiesta non risulti più disponibile presso il locale o la biglietteria ufficiale, Magister Mida LLC dispone il rimborso integrale del 100% delle somme versate, compresa la Booking fee, sullo stesso metodo di pagamento.`,
+          `Qualora al momento dell'esecuzione dell'incarico la formula richiesta non risulti più disponibile presso il locale o la biglietteria ufficiale, Magister Mida LLC dispone il rimborso integrale del 100% delle somme versate, compresa la fee «Servizio di Conciergerie & Transaction Fees», sullo stesso metodo di pagamento.`,
           `Per ogni altra ipotesi di annullamento, riprogrammazione o rinuncia si applica quanto stabilito nella Politica di Rimborso parte integrante dei presenti Termini.`,
         ],
       },
@@ -159,22 +159,22 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Ambito e incarichi gestiti da Magister Mida LLC',
         paragraphs: [
           `La presente Politica di Rimborso disciplina tutti gli incarichi gestiti da Magister Mida LLC tramite il sito nightlifemilan.com e il servizio di concierge Nightlife Milan.`,
-          `Al biglietto o alla prenotazione si applicano le condizioni del locale o della biglietteria mostrate prima dell'acquisto. Il rimborso della Booking fee è regolato separatamente dai presenti Termini. Se l'evento è annullato dal locale e non riprogrammato, resta il rimborso integrale già previsto, compresa la Booking fee. Restano salvi i diritti di legge del consumatore.`,
+          `Al biglietto o alla prenotazione si applicano le condizioni del locale o della biglietteria mostrate prima dell'acquisto. Il rimborso della fee «Servizio di Conciergerie & Transaction Fees» è regolato separatamente dai presenti Termini. Se l'evento è annullato dal locale e non riprogrammato, resta il rimborso integrale già previsto, compresa la fee «Servizio di Conciergerie & Transaction Fees». Restano salvi i diritti di legge del consumatore.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Evento annullato dal locale o indisponibilità originaria',
         paragraphs: [
-          `Se l'evento viene annullato dal locale o dall'organizzatore e non viene riprogrammato, oppure qualora il biglietto o il tavolo richiesto risulti esaurito prima del perfezionamento presso la biglietteria o il locale, il cliente riceve il rimborso integrale del 100% dell'importo pagato, compresa la Booking fee, sullo stesso metodo di pagamento utilizzato.`,
+          `Se l'evento viene annullato dal locale o dall'organizzatore e non viene riprogrammato, oppure qualora il biglietto o il tavolo richiesto risulti esaurito prima del perfezionamento presso la biglietteria o il locale, il cliente riceve il rimborso integrale del 100% dell'importo pagato, compresa la fee «Servizio di Conciergerie & Transaction Fees», sullo stesso metodo di pagamento utilizzato.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Rinuncia del cliente, no-show e disciplina della Booking fee',
+        heading: '3. Rinuncia del cliente, no-show e disciplina della fee «Servizio di Conciergerie & Transaction Fees»',
         paragraphs: [
           `Ai sensi dell'art. 59, comma 1, lett. n) del Codice del Consumo e dell'art. 16, lett. l) della Direttiva 2011/83/UE, alle prestazioni riguardanti il tempo libero con data o periodo di esecuzione specifici si applicano le condizioni di modifica o annullamento del locale o della biglietteria mostrate prima dell'acquisto.`,
-          `Una volta che Magister Mida LLC ha eseguito l'incarico di acquisto o prenotazione in nome e per conto del cliente, la Booking fee remunera il servizio di concierge già prestato e non è rimborsabile in caso di rinuncia volontaria, mancata presentazione (no-show) o diniego d'ingresso per mancato rispetto dei requisiti del locale (età, documento o dress code), salvo il caso di evento annullato dal locale e non riprogrammato e salvi i diritti inderogabili del consumatore.`,
+          `Una volta che Magister Mida LLC ha eseguito l'incarico di acquisto o prenotazione in nome e per conto del cliente, la fee «Servizio di Conciergerie & Transaction Fees» remunera il servizio di concierge già prestato e non è rimborsabile in caso di rinuncia volontaria, mancata presentazione (no-show) o diniego d'ingresso per mancato rispetto dei requisiti del locale (età, documento o dress code), salvo il caso di evento annullato dal locale e non riprogrammato e salvi i diritti inderogabili del consumatore.`,
         ],
       },
       {
@@ -226,7 +226,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan is the brand under which Magister Mida LLC, a limited liability company (USA), provides a concierge and booking assistance service. Magister Mida LLC does not organize the events and does not operate the venues.`,
           `2.2 By purchasing a service on the website (admission, aperitivo, dinner, or table), the client instructs and authorizes Nightlife Milan (a brand of Magister Mida LLC) to purchase the ticket or place the reservation in the client's name and on the client's behalf through the official box office or authorized booking channel of the selected venue.`,
           `2.3 The contract governing admission, drinks, dinner, table service, and the event itself is concluded directly between the client and the venue or event organizer. The contract with Magister Mida LLC covers solely the concierge service, for which the company remains responsible.`,
-          `2.4 Prior to payment, the following amounts are displayed separately: (a) the venue or box-office price, including any applicable box-office fees; (b) the consideration for the concierge service (Booking fee); (c) the total amount. The sum under point (a) is collected to execute the purchase on the client's behalf and is remitted to the venue or box office without markup.`,
+          `2.4 Prior to payment, the following amounts are displayed separately: (a) the venue or box-office price, including any applicable box-office fees; (b) the consideration for the concierge service (“Concierge Service & Transaction Fees”); (c) the total amount. The sum under point (a) is collected to execute the purchase on the client's behalf and is remitted to the venue or box office without markup.`,
           `2.5 The client receives: (a) the ticket or booking confirmation, together with the receipt, fiscal document, or invoice, where applicable, issued by the venue, organizer, or box office for its service; (b) separately, the invoice issued by Magister Mida LLC solely for the concierge service.`,
           `2.6 Where the venue does not issue a ticket, the service consists of placing the reservation. The client receives the booking confirmation and Magister Mida LLC's invoice for the concierge service; food and beverages are paid directly at the venue unless expressly stated otherwise prior to purchase.`,
           `2.7 Mandatory statutory consumer rights remain unaffected.`,
@@ -252,7 +252,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Cancellations, Unavailability and Refund Policy',
         paragraphs: [
-          `If the requested formula is no longer available from the venue or official box office when executing the mandate, Magister Mida LLC issues a full 100% refund of all sums paid, including the Booking fee, to the original payment method.`,
+          `If the requested formula is no longer available from the venue or official box office when executing the mandate, Magister Mida LLC issues a full 100% refund of all sums paid, including the fee “Concierge Service & Transaction Fees”, to the original payment method.`,
           `All other cancellation, rescheduling, and refund terms are governed by our Refund Policy, which forms an integral part of these Terms.`,
         ],
       },
@@ -336,22 +336,22 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Scope and Mandates Handled by Magister Mida LLC',
         paragraphs: [
           `This Refund Policy applies to all mandates handled by Magister Mida LLC through nightlifemilan.com and the Nightlife Milan concierge service.`,
-          `The conditions of the venue or box office displayed prior to purchase apply to the ticket or reservation. Refund of the Booking fee is governed separately by these Terms. If the event is cancelled by the venue and not rescheduled, the full refund already provided for remains in place, including the Booking fee. Statutory consumer rights remain unaffected.`,
+          `The conditions of the venue or box office displayed prior to purchase apply to the ticket or reservation. Refund of the fee “Concierge Service & Transaction Fees” is governed separately by these Terms. If the event is cancelled by the venue and not rescheduled, the full refund already provided for remains in place, including the fee “Concierge Service & Transaction Fees”. Statutory consumer rights remain unaffected.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Event Cancellation by the Venue or Initial Unavailability',
         paragraphs: [
-          `If an event is cancelled by the venue or organizer and not rescheduled, or if the requested ticket or table allocation proves unavailable when executing the mandate, the client receives a full 100% refund of the total amount paid, including the Booking fee, credited to the original payment method.`,
+          `If an event is cancelled by the venue or organizer and not rescheduled, or if the requested ticket or table allocation proves unavailable when executing the mandate, the client receives a full 100% refund of the total amount paid, including the fee “Concierge Service & Transaction Fees”, credited to the original payment method.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Client Cancellation, No-Show and Booking Fee Rules',
+        heading: '3. Client Cancellation, No-Show and Fee Rules (“Concierge Service & Transaction Fees”)',
         paragraphs: [
           `Pursuant to Directive 2011/83/EU Art. 16(l) and Italian Consumer Code Art. 59(1)(n) regarding leisure services scheduled for a specific date, any voluntary change or cancellation of the ticket or reservation is subject to the venue or box-office rules disclosed prior to purchase.`,
-          `Once Magister Mida LLC has executed the purchase or booking mandate on the client's behalf, the Booking fee remunerates the completed concierge service and is non-refundable in case of voluntary cancellation, no-show, or denied admission due to failure to meet venue requirements (ID, age, or dress code), except where the event is cancelled by the venue and not rescheduled and without prejudice to mandatory statutory consumer rights.`,
+          `Once Magister Mida LLC has executed the purchase or booking mandate on the client's behalf, the fee “Concierge Service & Transaction Fees” remunerates the completed concierge service and is non-refundable in case of voluntary cancellation, no-show, or denied admission due to failure to meet venue requirements (ID, age, or dress code), except where the event is cancelled by the venue and not rescheduled and without prejudice to mandatory statutory consumer rights.`,
         ],
       },
       {
@@ -403,7 +403,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan es la marca bajo la cual Magister Mida LLC, sociedad de responsabilidad limitada (USA), ofrece un servicio de concierge y asistencia en reservas. Magister Mida LLC no organiza los eventos ni gestiona los locales.`,
           `2.2 Al adquirir un servicio en el sitio web (acceso, aperitivo, cena o mesa), el cliente encarga y apodera a Nightlife Milan (marca de Magister Mida LLC) para comprar la entrada o efectuar la reserva en su nombre y por su cuenta en la taquilla oficial o en el canal de reserva autorizado del local seleccionado.`,
           `2.3 El contrato relativo al acceso, consumiciones, cena, mesa y evento se celebra directamente entre el cliente y el local o el organizador. El contrato con Magister Mida LLC tiene por objeto el servicio de concierge, del cual la sociedad sigue siendo responsable.`,
-          `2.4 Antes del pago se indican por separado: (a) el precio del local o de la taquilla, incluidas sus eventuales comisiones; (b) la contraprestación por el servicio de concierge (Booking fee); (c) el total. El importe de la letra (a) se recibe para ejecutar la compra por cuenta del cliente y se destina íntegramente al local o a la taquilla, sin sobreprecio.`,
+          `2.4 Antes del pago se indican por separado: (a) el precio del local o de la taquilla, incluidas sus eventuales comisiones; (b) la contraprestación por el servicio de concierge («Servicio de Conciergerie y Transaction Fees»); (c) el total. El importe de la letra (a) se recibe para ejecutar la compra por cuenta del cliente y se destina íntegramente al local o a la taquilla, sin sobreprecio.`,
           `2.5 El cliente recibe: (a) la entrada o la confirmación, junto con el recibo, comprobante fiscal o factura, cuando proceda, emitidos por el local, el organizador o la taquilla por su prestación; (b) por separado, la factura de Magister Mida LLC únicamente por el servicio de concierge.`,
           `2.6 Si el local no prevé emisión de entrada, el servicio consiste en la reserva. El cliente recibe la confirmación y la factura del servicio de concierge; las consumiciones se abonan en el local, salvo indicación distinta antes de la compra.`,
           `2.7 Quedan a salvo los derechos irrenunciables del consumidor.`,
@@ -429,7 +429,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Cancelaciones, falta de disponibilidad y Política de Reembolso',
         paragraphs: [
-          `Si al ejecutar el encargo el cupo solicitado hubiera quedado agotado en el local o taquilla oficial, Magister Mida LLC efectuará el reembolso íntegro del 100%, incluida la Booking fee, en el mismo medio de pago.`,
+          `Si al ejecutar el encargo el cupo solicitado hubiera quedado agotado en el local o taquilla oficial, Magister Mida LLC efectuará el reembolso íntegro del 100%, incluida la tarifa «Servicio de Conciergerie y Transaction Fees», en el mismo medio de pago.`,
           `En los demás supuestos rige la Política de Reembolso que forma parte integrante de estos Términos.`,
         ],
       },
@@ -510,21 +510,21 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Ámbito y encargos gestionados por Magister Mida LLC',
         paragraphs: [
           `La presente Política de Reembolso regula los encargos gestionados por Magister Mida LLC a través de nightlifemilan.com.`,
-          `A la entrada o a la reserva se aplican las condiciones del local o de la taquilla mostradas antes de la compra. El reembolso de la Booking fee se regula por separado en los presentes Términos. Si el evento es cancelado por el local y no se reprograma, se mantiene el reembolso íntegro ya previsto, incluida la Booking fee. Quedan a salvo los derechos legales del consumidor.`,
+          `A la entrada o a la reserva se aplican las condiciones del local o de la taquilla mostradas antes de la compra. El reembolso de la tarifa «Servicio de Conciergerie y Transaction Fees» se regula por separado en los presentes Términos. Si el evento es cancelado por el local y no se reprograma, se mantiene el reembolso íntegro ya previsto, incluida la tarifa «Servicio de Conciergerie y Transaction Fees». Quedan a salvo los derechos legales del consumidor.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Evento cancelado por el local o falta de disponibilidad inicial',
         paragraphs: [
-          `Si el local u organizador cancela el evento sin reprogramarlo, o si no hubiera disponibilidad al tramitar el encargo, se reembolsa el 100% del importe abonado, incluida la Booking fee, en el mismo método de pago.`,
+          `Si el local u organizador cancela el evento sin reprogramarlo, o si no hubiera disponibilidad al tramitar el encargo, se reembolsa el 100% del importe abonado, incluida la tarifa «Servicio de Conciergerie y Transaction Fees», en el mismo método de pago.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Desistimiento en servicios con fecha específica y Booking fee',
+        heading: '3. Desistimiento en servicios con fecha específica y tarifa «Servicio de Conciergerie y Transaction Fees»',
         paragraphs: [
-          `Conforme al art. 16.l de la Directiva 2011/83/UE sobre servicios de esparcimiento con fecha concreta, cualquier cambio o cancelación voluntaria queda sujeto a las condiciones del local o taquilla mostradas antes de la compra. Una vez ejecutado el encargo por Magister Mida LLC, la Booking fee remunera el servicio de concierge prestado y no es reembolsable por cancelación voluntaria, no presentación o denegación de acceso imputable al cliente, salvo cancelación del evento sin reprogramación y dejando a salvo los derechos legales del consumidor.`,
+          `Conforme al art. 16.l de la Directiva 2011/83/UE sobre servicios de esparcimiento con fecha concreta, cualquier cambio o cancelación voluntaria queda sujeto a las condiciones del local o taquilla mostradas antes de la compra. Una vez ejecutado el encargo por Magister Mida LLC, la tarifa «Servicio de Conciergerie y Transaction Fees» remunera el servicio de concierge prestado y no es reembolsable por cancelación voluntaria, no presentación o denegación de acceso imputable al cliente, salvo cancelación del evento sin reprogramación y dejando a salvo los derechos legales del consumidor.`,
         ],
       },
       {
@@ -576,7 +576,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan est la marque sous laquelle Magister Mida LLC, société à responsabilité limitée (USA), propose un service de conciergerie et d’assistance à la réservation. Magister Mida LLC n’organise pas les événements et n’exploite pas les établissements.`,
           `2.2 En achetant une prestation sur le site (entrée, apéritif, dîner ou table), le client donne mandat à Nightlife Milan (marque de Magister Mida LLC) d’acheter le billet ou d’effectuer la réservation en son nom et pour son compte auprès de la billetterie officielle ou du canal de réservation autorisé de l’établissement choisi.`,
           `2.3 Le contrat portant sur l’entrée, les consommations, le dîner, la table et l’événement est conclu directement entre le client et l’établissement ou l’organisateur. Le contrat conclu avec Magister Mida LLC porte sur le service de conciergerie, dont la société demeure responsable.`,
-          `2.4 Avant le paiement sont indiqués séparément : (a) le prix de l’établissement ou de la billetterie, y compris ses éventuels frais ; (b) la rémunération du service de conciergerie (Booking fee) ; (c) le total. La somme visée au point (a) est perçue pour exécuter l’achat pour le compte du client et est intégralement destinée à l’établissement ou à la billetterie, sans majoration.`,
+          `2.4 Avant le paiement sont indiqués séparément : (a) le prix de l’établissement ou de la billetterie, y compris ses éventuels frais ; (b) la rémunération du service de conciergerie (« Service de Conciergerie & Transaction Fees ») ; (c) le total. La somme visée au point (a) est perçue pour exécuter l’achat pour le compte du client et est intégralement destinée à l’établissement ou à la billetterie, sans majoration.`,
           `2.5 Le client reçoit : (a) le billet ou la confirmation, accompagnés du reçu, du justificatif fiscal ou de la facture, lorsqu’elle est prévue, émis par l’établissement, l’organisateur ou la billetterie au titre de leur prestation ; (b) séparément, la facture de Magister Mida LLC portant uniquement sur le service de conciergerie.`,
           `2.6 Lorsque l’établissement ne prévoit pas de billet, la prestation consiste en la réservation. Le client reçoit la confirmation ainsi que la facture du service de conciergerie ; les consommations se règlent directement auprès de l’établissement, sauf indication contraire avant l’achat.`,
           `2.7 Demeurent réservés les droits impératifs du consommateur.`,
@@ -602,7 +602,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Annulations, indisponibilité et Politique de Remboursement',
         paragraphs: [
-          `Si la formule demandée n’est plus disponible auprès de l’établissement ou de la billetterie lors de l’exécution du mandat, Magister Mida LLC procède au remboursement intégral à 100 %, Booking fee incluse, sur le moyen de paiement initial.`,
+          `Si la formule demandée n’est plus disponible auprès de l’établissement ou de la billetterie lors de l’exécution du mandat, Magister Mida LLC procède au remboursement intégral à 100 %, frais « Service de Conciergerie & Transaction Fees » inclus, sur le moyen de paiement initial.`,
           `Les autres cas d’annulation ou de remboursement sont régis par la Politique de Remboursement faisant partie intégrante des présentes.`,
         ],
       },
@@ -683,21 +683,21 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Champ d’application et mandats gérés par Magister Mida LLC',
         paragraphs: [
           `La présente Politique de Remboursement régit les mandats gérés par Magister Mida LLC via nightlifemilan.com.`,
-          `Au billet ou à la réservation s’appliquent les conditions de l’établissement ou de la billetterie affichées avant l’achat. Le remboursement de la Booking fee est régi séparément par les présentes Conditions. Si l’événement est annulé par l’établissement et non reprogrammé, le remboursement intégral déjà prévu demeure acquis, y compris la Booking fee. Les droits légaux du consommateur demeurent réservés.`,
+          `Au billet ou à la réservation s’appliquent les conditions de l’établissement ou de la billetterie affichées avant l’achat. Le remboursement des frais « Service de Conciergerie & Transaction Fees » est régi séparément par les présentes Conditions. Si l’événement est annulé par l’établissement et non reprogrammé, le remboursement intégral déjà prévu demeure acquis, y compris les frais « Service de Conciergerie & Transaction Fees ». Les droits légaux du consommateur demeurent réservés.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Annulation de l’événement par l’établissement ou indisponibilité initiale',
         paragraphs: [
-          `En cas d’annulation de l’événement par l’établissement sans report, ou d’indisponibilité constatée lors de l’exécution du mandat, le client bénéficie d’un remboursement intégral de 100 % des sommes versées, Booking fee incluse, sur le moyen de paiement d’origine.`,
+          `En cas d’annulation de l’événement par l’établissement sans report, ou d’indisponibilité constatée lors de l’exécution du mandat, le client bénéficie d’un remboursement intégral de 100 % des sommes versées, frais « Service de Conciergerie & Transaction Fees » inclus, sur le moyen de paiement d’origine.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Renonciation du client, non-présentation et régime de la Booking fee',
+        heading: '3. Renonciation du client, non-présentation et régime des frais « Service de Conciergerie & Transaction Fees »',
         paragraphs: [
-          `Conformément à l’article 16, point l), de la Directive 2011/83/UE applicable aux prestations de loisirs à date déterminée, toute demande volontaire de modification ou d’annulation du billet ou de la réservation relève des conditions de l’établissement ou de la billetterie indiquées avant l’achat. Une fois le mandat exécuté par Magister Mida LLC, la Booking fee rémunère le service de conciergerie accompli et n’est pas remboursable en cas de désistement volontaire, non-présentation (no-show) ou refus d’admission imputable au client, sauf annulation non reprogrammée de l’événement et sous réserve des droits légaux du consommateur.`,
+          `Conformément à l’article 16, point l), de la Directive 2011/83/UE applicable aux prestations de loisirs à date déterminée, toute demande volontaire de modification ou d’annulation du billet ou de la réservation relève des conditions de l’établissement ou de la billetterie indiquées avant l’achat. Une fois le mandat exécuté par Magister Mida LLC, les frais « Service de Conciergerie & Transaction Fees » rémunèrent le service de conciergerie accompli et ne sont pas remboursables en cas de désistement volontaire, non-présentation (no-show) ou refus d’admission imputable au client, sauf annulation non reprogrammée de l’événement et sous réserve des droits légaux du consommateur.`,
         ],
       },
       {
@@ -749,7 +749,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan ist die Marke, unter der die Magister Mida LLC, eine Gesellschaft mit beschränkter Haftung (USA), einen Concierge-Service und Unterstützung bei Reservierungen anbietet. Magister Mida LLC veranstaltet keine Events und betreibt keine Lokale.`,
           `2.2 Mit dem Erwerb einer Leistung auf der Website (Eintritt, Aperitivo, Dinner oder Tisch) beauftragt und bevollmächtigt der Kunde Nightlife Milan (Marke der Magister Mida LLC), das Ticket oder die Reservierung in seinem Namen und für seine Rechnung bei der offiziellen Vorverkaufsstelle oder über den autorisierten Buchungskanal des gewählten Lokals zu erwerben bzw. vorzunehmen.`,
           `2.3 Der Vertrag über Eintritt, Getränke, Dinner, Tisch und Veranstaltung kommt unmittelbar zwischen dem Kunden und dem Lokal oder Veranstalter zustande. Der Vertrag mit der Magister Mida LLC betrifft ausschließlich den Concierge-Service, für den die Gesellschaft verantwortlich bleibt.`,
-          `2.4 Vor der Zahlung werden getrennt ausgewiesen: (a) der Preis des Lokals oder der Vorverkaufsstelle einschließlich etwaiger eigener Gebühren; (b) die Vergütung für den Concierge-Service (Booking fee); (c) der Gesamtbetrag. Der Betrag gemäß Buchstabe (a) wird zur Ausführung des Kaufs für Rechnung des Kunden entgegengenommen und ohne Aufschlag an das Lokal oder die Vorverkaufsstelle weitergeleitet.`,
+          `2.4 Vor der Zahlung werden getrennt ausgewiesen: (a) der Preis des Lokals oder der Vorverkaufsstelle einschließlich etwaiger eigener Gebühren; (b) die Vergütung für den Concierge-Service („Concierge-Service & Transaction Fees“); (c) der Gesamtbetrag. Der Betrag gemäß Buchstabe (a) wird zur Ausführung des Kaufs für Rechnung des Kunden entgegengenommen und ohne Aufschlag an das Lokal oder die Vorverkaufsstelle weitergeleitet.`,
           `2.5 Der Kunde erhält: (a) das Ticket oder die Bestätigung samt Quittung, Steuerbeleg oder Rechnung, sofern vorgesehen, ausgestellt vom Lokal, Veranstalter oder der Vorverkaufsstelle für deren Leistung; (b) gesondert die Rechnung der Magister Mida LLC ausschließlich für den Concierge-Service.`,
           `2.6 Sieht das Lokal kein Ticket vor, besteht die Leistung in der Reservierung. Der Kunde erhält die Bestätigung sowie die Rechnung über den Concierge-Service; Speisen und Getränke werden vor Ort im Lokal bezahlt, sofern vor dem Kauf nichts anderes angegeben ist.`,
           `2.7 Zwingende gesetzliche Verbraucherrechte bleiben unberührt.`,
@@ -775,7 +775,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Stornierungen, Nichtverfügbarkeit und Erstattungsrichtlinie',
         paragraphs: [
-          `Sollte das gewählte Kontingent bei Auftragsausführung im Lokal oder an der offiziellen Kasse nicht mehr verfügbar sein, erstattet Magister Mida LLC 100 % des gezahlten Gesamtbetrags einschließlich der Booking fee auf das ursprüngliche Zahlungsmittel zurück.`,
+          `Sollte das gewählte Kontingent bei Auftragsausführung im Lokal oder an der offiziellen Kasse nicht mehr verfügbar sein, erstattet Magister Mida LLC 100 % des gezahlten Gesamtbetrags einschließlich der Gebühr „Concierge-Service & Transaction Fees“ auf das ursprüngliche Zahlungsmittel zurück.`,
           `Im Übrigen gilt die Erstattungsrichtlinie als integraler Bestandteil dieser Bedingungen.`,
         ],
       },
@@ -856,21 +856,21 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Geltungsbereich und von Magister Mida LLC betreute Aufträge',
         paragraphs: [
           `Diese Erstattungsrichtlinie gilt für sämtliche von Magister Mida LLC über nightlifemilan.com betreuten Aufträge.`,
-          `Für das Ticket oder die Reservierung gelten die vor dem Kauf angezeigten Bedingungen des Lokals oder der Vorverkaufsstelle. Die Erstattung der Booking fee wird in diesen Bedingungen gesondert geregelt. Wird die Veranstaltung vom Lokal abgesagt und nicht neu angesetzt, bleibt es bei der bereits vorgesehenen vollständigen Rückerstattung einschließlich der Booking fee. Gesetzliche Verbraucherrechte bleiben unberührt.`,
+          `Für das Ticket oder die Reservierung gelten die vor dem Kauf angezeigten Bedingungen des Lokals oder der Vorverkaufsstelle. Die Erstattung der Gebühr „Concierge-Service & Transaction Fees“ wird in diesen Bedingungen gesondert geregelt. Wird die Veranstaltung vom Lokal abgesagt und nicht neu angesetzt, bleibt es bei der bereits vorgesehenen vollständigen Rückerstattung einschließlich der Gebühr „Concierge-Service & Transaction Fees“. Gesetzliche Verbraucherrechte bleiben unberührt.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Veranstaltungsabsage durch das Lokal oder anfängliche Nichtverfügbarkeit',
         paragraphs: [
-          `Wird die Veranstaltung vom Lokal oder Veranstalter ersatzlos abgesagt oder ist das gewünschte Paket bei Auftragsausführung ausgebucht, erhält der Kunde eine vollständige Rückerstattung von 100 % einschließlich der Booking fee auf das ursprüngliche Zahlungsmittel.`,
+          `Wird die Veranstaltung vom Lokal oder Veranstalter ersatzlos abgesagt oder ist das gewünschte Paket bei Auftragsausführung ausgebucht, erhält der Kunde eine vollständige Rückerstattung von 100 % einschließlich der Gebühr „Concierge-Service & Transaction Fees“ auf das ursprüngliche Zahlungsmittel.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Kundenstornierung, Nichterscheinen (No-Show) und Booking fee',
+        heading: '3. Kundenstornierung, Nichterscheinen (No-Show) und Gebühr „Concierge-Service & Transaction Fees“',
         paragraphs: [
-          `Gemäß Art. 16 lit. l der Richtlinie 2011/83/EU für termingebundene Freizeitdienstleistungen richten sich freiwillige Umbuchungen oder Stornierungen des Tickets bzw. der Reservierung nach den vor dem Kauf angezeigten Bedingungen des Lokals oder der Vorverkaufsstelle. Nach Ausführung des Auftrags durch Magister Mida LLC vergütet die Booking fee die erbrachte Concierge-Leistung und ist bei freiwilligem Rücktritt, Nichterscheinen oder berechtigter Einlassverweigerung nicht erstattungsfähig, außer bei ersatzloser Veranstaltungsabsage durch das Lokal und unbeschadet zwingender Verbraucherrechte.`,
+          `Gemäß Art. 16 lit. l der Richtlinie 2011/83/EU für termingebundene Freizeitdienstleistungen richten sich freiwillige Umbuchungen oder Stornierungen des Tickets bzw. der Reservierung nach den vor dem Kauf angezeigten Bedingungen des Lokals oder der Vorverkaufsstelle. Nach Ausführung des Auftrags durch Magister Mida LLC vergütet die Gebühr „Concierge-Service & Transaction Fees“ die erbrachte Concierge-Leistung und ist bei freiwilligem Rücktritt, Nichterscheinen oder berechtigter Einlassverweigerung nicht erstattungsfähig, außer bei ersatzloser Veranstaltungsabsage durch das Lokal und unbeschadet zwingender Verbraucherrechte.`,
         ],
       },
       {
@@ -922,7 +922,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan é a marca sob a qual a Magister Mida LLC, sociedade de responsabilidade limitada (USA), presta um serviço de concierge e assistência à reserva. A Magister Mida LLC não organiza os eventos nem explora os estabelecimentos.`,
           `2.2 Com a aquisição de um serviço no site (acesso, aperitivo, jantar ou mesa), o cliente mandata a Nightlife Milan (marca da Magister Mida LLC) para adquirir o bilhete ou efetuar a reserva em seu nome e por sua conta, junto da bilheteira oficial ou do canal de reserva autorizado do estabelecimento selecionado.`,
           `2.3 O contrato relativo à entrada, consumos, jantar, mesa e evento celebra-se entre o cliente e o estabelecimento ou organizador. O contrato com a Magister Mida LLC respeita ao serviço de concierge, pelo qual a sociedade permanece responsável.`,
-          `2.4 Antes do pagamento são indicados separadamente: (a) o preço do estabelecimento ou da bilheteira, incluindo eventuais comissões próprias; (b) a remuneração do serviço de concierge (Booking fee); (c) o total. O montante da alínea (a) é recebido para executar a compra por conta do cliente e destina-se ao estabelecimento ou à bilheteira, sem margem adicional.`,
+          `2.4 Antes do pagamento são indicados separadamente: (a) o preço do estabelecimento ou da bilheteira, incluindo eventuais comissões próprias; (b) a remuneração do serviço de concierge («Serviço de Concierge e Transaction Fees»); (c) o total. O montante da alínea (a) é recebido para executar a compra por conta do cliente e destina-se ao estabelecimento ou à bilheteira, sem margem adicional.`,
           `2.5 O cliente recebe: (a) o bilhete ou a confirmação, com o recibo, documento fiscal ou fatura, quando aplicável, emitidos pelo estabelecimento, organizador ou bilheteira pela respetiva prestação; (b) separadamente, a fatura da Magister Mida LLC apenas pelo serviço de concierge.`,
           `2.6 Se o estabelecimento não previr bilhete, o serviço consiste na reserva. O cliente recebe a confirmação e a fatura do serviço de concierge; os consumos são pagos no estabelecimento, salvo indicação diversa antes da compra.`,
           `2.7 Ficam salvaguardados os direitos imperativos do consumidor.`,
@@ -948,7 +948,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Cancelamentos, indisponibilidade e Política de Reembolso',
         paragraphs: [
-          `Caso a opção solicitada já não esteja disponível junto do estabelecimento ou bilheteira oficial no momento da execução do mandato, a Magister Mida LLC procede ao reembolso integral de 100%, incluindo a Booking fee, no mesmo método de pagamento.`,
+          `Caso a opção solicitada já não esteja disponível junto do estabelecimento ou bilheteira oficial no momento da execução do mandato, a Magister Mida LLC procede ao reembolso integral de 100%, incluindo a taxa «Serviço de Concierge e Transaction Fees», no mesmo método de pagamento.`,
           `Nos restantes casos aplica-se a Política de Reembolso parte integrante destes Termos.`,
         ],
       },
@@ -1029,21 +1029,21 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Âmbito e mandatos geridos pela Magister Mida LLC',
         paragraphs: [
           `A presente Política de Reembolso aplica-se aos mandatos geridos pela Magister Mida LLC através de nightlifemilan.com.`,
-          `Ao bilhete ou à reserva aplicam-se as condições do estabelecimento ou da bilheteira apresentadas antes da compra. O reembolso da Booking fee é regulado separadamente pelos presentes Termos. Se o evento for cancelado pelo estabelecimento e não for reagendado, mantém-se o reembolso integral já previsto, incluindo a Booking fee. Ficam salvaguardados os direitos legais do consumidor.`,
+          `Ao bilhete ou à reserva aplicam-se as condições do estabelecimento ou da bilheteira apresentadas antes da compra. O reembolso da taxa «Serviço de Concierge e Transaction Fees» é regulado separadamente pelos presentes Termos. Se o evento for cancelado pelo estabelecimento e não for reagendado, mantém-se o reembolso integral já previsto, incluindo a taxa «Serviço de Concierge e Transaction Fees». Ficam salvaguardados os direitos legais do consumidor.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Cancelamento do evento pelo estabelecimento ou indisponibilidade inicial',
         paragraphs: [
-          `Se o evento for cancelado pelo estabelecimento sem reagendamento, ou em caso de indisponibilidade aquando da execução do mandato, o cliente recebe o reembolso integral de 100%, incluindo a Booking fee, no método de pagamento original.`,
+          `Se o evento for cancelado pelo estabelecimento sem reagendamento, ou em caso de indisponibilidade aquando da execução do mandato, o cliente recebe o reembolso integral de 100%, incluindo a taxa «Serviço de Concierge e Transaction Fees», no método de pagamento original.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Desistência do cliente, não comparência e Booking fee',
+        heading: '3. Desistência do cliente, não comparência e taxa «Serviço de Concierge e Transaction Fees»',
         paragraphs: [
-          `Nos termos do art. 16.º, alínea l), da Diretiva 2011/83/UE relativa a serviços de lazer com data específica, alterações ou cancelamentos voluntários regem-se pelas condições do estabelecimento ou bilheteira indicadas antes da compra. Executado o mandato pela Magister Mida LLC, a Booking fee remunera o serviço de concierge prestado e não é reembolsável em caso de desistência voluntária, não comparência (no-show) ou recusa de entrada imputável ao cliente, salvo cancelamento não reagendado do evento e sem prejuízo dos direitos legais do consumidor.`,
+          `Nos termos do art. 16.º, alínea l), da Diretiva 2011/83/UE relativa a serviços de lazer com data específica, alterações ou cancelamentos voluntários regem-se pelas condições do estabelecimento ou bilheteira indicadas antes da compra. Executado o mandato pela Magister Mida LLC, a taxa «Serviço de Concierge e Transaction Fees» remunera o serviço de concierge prestado e não é reembolsável em caso de desistência voluntária, não comparência (no-show) ou recusa de entrada imputável ao cliente, salvo cancelamento não reagendado do evento e sem prejuízo dos direitos legais do consumidor.`,
         ],
       },
       {
@@ -1095,7 +1095,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
           `2.1 Nightlife Milan is het merk waaronder Magister Mida LLC, een vennootschap met beperkte aansprakelijkheid (USA), een conciërgeservice en ondersteuning bij reserveringen aanbiedt. Magister Mida LLC organiseert geen evenementen en exploiteert geen locaties.`,
           `2.2 Door een dienst op de website af te nemen (toegang, aperitivo, diner of tafel) geeft de klant opdracht en volmacht aan Nightlife Milan (merk van Magister Mida LLC) om op zijn naam en voor zijn rekening het ticket te kopen of de reservering te plaatsen bij het officiële ticketkantoor of het geautoriseerde reserveringskanaal van de gekozen locatie.`,
           `2.3 De overeenkomst met betrekking tot toegang, consumpties, diner, tafel en evenement komt rechtstreeks tot stand tussen de klant en de locatie of organisator. De overeenkomst met Magister Mida LLC betreft uitsluitend de conciërgeservice, waarvoor de vennootschap verantwoordelijk blijft.`,
-          `2.4 Vóór betaling worden afzonderlijk vermeld: (a) de prijs van de locatie of het ticketkantoor, inclusief eventuele eigen kosten; (b) de vergoeding voor de conciërgeservice (Booking fee); (c) het totaalbedrag. Het bedrag onder (a) wordt ontvangen om de aankoop voor rekening van de klant uit te voeren en is zonder opslag bestemd voor de locatie of het ticketkantoor.`,
+          `2.4 Vóór betaling worden afzonderlijk vermeld: (a) de prijs van de locatie of het ticketkantoor, inclusief eventuele eigen kosten; (b) de vergoeding voor de conciërgeservice (“Conciërgeservice & Transaction Fees”); (c) het totaalbedrag. Het bedrag onder (a) wordt ontvangen om de aankoop voor rekening van de klant uit te voeren en is zonder opslag bestemd voor de locatie of het ticketkantoor.`,
           `2.5 De klant ontvangt: (a) het ticket of de bevestiging, met het betalingsbewijs, fiscaal document of de factuur, indien van toepassing, uitgereikt door de locatie, organisator of het ticketkantoor voor hun prestatie; (b) afzonderlijk de factuur van Magister Mida LLC uitsluitend voor de conciërgeservice.`,
           `2.6 Indien de locatie geen ticket uitgeeft, bestaat de dienst uit de reservering. De klant ontvangt de bevestiging en de factuur voor de conciërgeservice; consumpties worden ter plaatse aan de locatie voldaan, tenzij vóór aankoop anders is aangegeven.`,
           `2.7 Dwingendrechtelijke consumentenrechten blijven onverlet.`,
@@ -1121,7 +1121,7 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         id: 'cancellations-refunds-reference',
         heading: '5. Annuleringen, onbeschikbaarheid en Restitutiebeleid',
         paragraphs: [
-          `Indien het gekozen arrangement bij uitvoering van de opdracht niet langer beschikbaar blijkt bij de locatie of het officiële ticketkantoor, betaalt Magister Mida LLC 100% van het betaalde bedrag, inclusief de Booking fee, terug via dezelfde betaalmethode.`,
+          `Indien het gekozen arrangement bij uitvoering van de opdracht niet langer beschikbaar blijkt bij de locatie of het officiële ticketkantoor, betaalt Magister Mida LLC 100% van het betaalde bedrag, inclusief de fee “Conciërgeservice & Transaction Fees”, terug via dezelfde betaalmethode.`,
           `Voor overige situaties geldt het Restitutiebeleid dat integraal deel uitmaakt van deze Voorwaarden.`,
         ],
       },
@@ -1202,21 +1202,21 @@ export const PACK_WEST_EU: Record<WestEuLocale, LegalLocaleBundle> = {
         heading: '1. Toepassingsgebied en opdrachten beheerd door Magister Mida LLC',
         paragraphs: [
           `Dit Restitutiebeleid is van toepassing op alle opdrachten beheerd door Magister Mida LLC via nightlifemilan.com.`,
-          `Op het ticket of de reservering zijn de vóór aankoop getoonde voorwaarden van de locatie of het ticketkantoor van toepassing. De terugbetaling van de Booking fee wordt afzonderlijk geregeld in deze Voorwaarden. Indien het evenement door de locatie wordt geannuleerd en niet wordt verplaatst, blijft de reeds voorziene volledige terugbetaling gelden, inclusief de Booking fee. De wettelijke rechten van de consument blijven onverlet.`,
+          `Op het ticket of de reservering zijn de vóór aankoop getoonde voorwaarden van de locatie of het ticketkantoor van toepassing. De terugbetaling van de fee “Conciërgeservice & Transaction Fees” wordt afzonderlijk geregeld in deze Voorwaarden. Indien het evenement door de locatie wordt geannuleerd en niet wordt verplaatst, blijft de reeds voorziene volledige terugbetaling gelden, inclusief de fee “Conciërgeservice & Transaction Fees”. De wettelijke rechten van de consument blijven onverlet.`,
         ],
       },
       {
         id: 'refund-cancellation-unavailability',
         heading: '2. Annulering door de locatie of aanvankelijke onbeschikbaarheid',
         paragraphs: [
-          `Wanneer het evenement door de locatie zonder nieuwe datum wordt geannuleerd, of bij onbeschikbaarheid tijdens de uitvoering van de opdracht, ontvangt de klant een volledige terugbetaling van 100%, inclusief de Booking fee, via dezelfde betaalmethode.`,
+          `Wanneer het evenement door de locatie zonder nieuwe datum wordt geannuleerd, of bij onbeschikbaarheid tijdens de uitvoering van de opdracht, ontvangt de klant een volledige terugbetaling van 100%, inclusief de fee “Conciërgeservice & Transaction Fees”, via dezelfde betaalmethode.`,
         ],
       },
       {
         id: 'refund-withdrawal-venue-rules',
-        heading: '3. Annulering door de klant, no-show en Booking fee',
+        heading: '3. Annulering door de klant, no-show en fee “Conciërgeservice & Transaction Fees”',
         paragraphs: [
-          `Overeenkomstig art. 16 sub l van Richtlijn 2011/83/EU voor vrijetijdsdiensten op een specifieke datum gelden voor vrijwillige wijzigingen of annuleringen de vóór aankoop getoonde voorwaarden van de locatie of het ticketkantoor. Zodra Magister Mida LLC de opdracht heeft uitgevoerd, vormt de Booking fee de vergoeding voor de geleverde conciërgeservice en wordt deze niet gerestitueerd bij vrijwillige annulering, no-show of toegangsweigering wegens het niet naleven van locatievoorwaarden, behoudens niet-verplaatste annulering van het evenement en onverminderd dwingendrechtelijke consumentenrechten.`,
+          `Overeenkomstig art. 16 sub l van Richtlijn 2011/83/EU voor vrijetijdsdiensten op een specifieke datum gelden voor vrijwillige wijzigingen of annuleringen de vóór aankoop getoonde voorwaarden van de locatie of het ticketkantoor. Zodra Magister Mida LLC de opdracht heeft uitgevoerd, vormt de fee “Conciërgeservice & Transaction Fees” de vergoeding voor de geleverde conciërgeservice en wordt deze niet gerestitueerd bij vrijwillige annulering, no-show of toegangsweigering wegens het niet naleven van locatievoorwaarden, behoudens niet-verplaatste annulering van het evenement en onverminderd dwingendrechtelijke consumentenrechten.`,
         ],
       },
       {

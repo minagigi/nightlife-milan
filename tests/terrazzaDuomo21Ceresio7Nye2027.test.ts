@@ -435,9 +435,9 @@ test('Post-payment emails generate localized customer confirmation/refund notice
   assert.ok(custMail.html.includes('verifica della disponibilità col locale'));
   assert.ok(custMail.html.includes('rimborso completo'));
   assert.ok(custMail.html.includes('Prezzo del locale (EUR)'));
-  assert.ok(custMail.html.includes('Corrispettivo del servizio di concierge (Booking fee)'));
+  assert.ok(custMail.html.includes('Servizio di Conciergerie &amp; Transaction Fees'));
   assert.ok(custMail.text.includes('Prezzo del locale:'));
-  assert.ok(custMail.text.includes('Corrispettivo del servizio di concierge (Booking fee)'));
+  assert.ok(custMail.text.includes('Servizio di Conciergerie & Transaction Fees'));
   assert.ok(custMail.html.includes('Via Silvio Pellico 2'));
   assert.ok(custMail.html.includes('Intolleranza al lattosio'));
   assert.equal(/\bstripe\b/i.test(custMail.html), false);
@@ -700,7 +700,7 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.ok(partnerSavedOrder);
     const partnerMail = buildSinglePassOrderEmail(partnerSavedOrder);
     assert.equal(
-      partnerMail.html.includes('Corrispettivo del servizio di concierge (Booking fee)'),
+      partnerMail.html.includes('Servizio di Conciergerie &amp; Transaction Fees'),
       true,
       'Partner +20% email must include concierge booking fee row',
     );
