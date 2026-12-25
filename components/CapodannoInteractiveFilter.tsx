@@ -208,7 +208,7 @@ export default function CapodannoInteractiveFilter({
                 <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
                   {event.city} ({event.province})
                 </span>
-                {!isRepvblicNyeSlug(event.slug) && !isGateNyeSlug(event.slug) && (
+                {(soldOutPricesVisible || (!isRepvblicNyeSlug(event.slug) && !isGateNyeSlug(event.slug))) && (
                   <span
                     className="bg-[#25D366] px-2 py-0.5 font-mono text-[10px] font-extrabold uppercase text-[#050505]"
                     data-selling-fast-badge
