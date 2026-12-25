@@ -27,13 +27,13 @@ export async function rememberVoicePrefix(lang: string, body: Body): Promise<voi
   }
 }
 
-export async function warmVoiceModel(lang: string): Promise<void> {
+export async function warmVoiceModel(lang: string): Promise<Record<string, unknown> | null> {
   const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return;
+  if (!key) return null;
   const started = Date.now();
   try {
     const stored = await readCrmBlobJson<Stored>(path(lang));
-    if (!stored) return;
+    if (!stored) return null;
     const response = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
@@ -42,8 +42,17 @@ export async function warmVoiceModel(lang: string): Promise<void> {
       cache: 'no-store',
     });
     const out = (await response.json().catch(() => ({}))) as { usage?: Record<string, unknown>; error?: { message?: string } };
-    console.log('[voice-warm]', response.status, Date.now() - started, out.usage?.cache_read_input_tokens, out.usage?.cache_creation_input_tokens, String(out.error?.message || '').slice(0, 160));
+    const result = {
+      status: response.status,
+      ms: Date.now() - started,
+      cached: out.usage?.cache_read_input_tokens,
+      written: out.usage?.cache_creation_input_tokens,
+      error: String(out.error?.message || '').slice(0, 160),
+    };
+    console.log('[voice-warm]', JSON.stringify(result));
+    return result;
   } catch (error) {
     console.error('[voice-warm] failed', error instanceof Error ? error.name : 'unknown');
+    return null;
   }
 }

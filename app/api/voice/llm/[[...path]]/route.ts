@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import { after } from 'next/server';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { createChunkMapper, toAnthropic, usageChunk, voiceLlmGate, type ChatRequest } from '@/lib/voice/llmBridge';
-import { rememberVoicePrefix } from '@/lib/voice/warm';
+import { rememberVoicePrefix, warmVoiceModel } from '@/lib/voice/warm';
 import { readVoiceWaToken } from '@/lib/voice/whatsappToken';
 
 export const runtime = 'nodejs';
@@ -30,6 +30,14 @@ function fromAgent(request: Request): boolean {
   const want = Buffer.from(voiceLlmGate(apiKey));
   const got = Buffer.from(request.headers.get('x-luis-gate') || '');
   return want.length === got.length && crypto.timingSafeEqual(want, got);
+}
+
+/** Controllo della preparazione anticipata: solo chi ha la chiave dell'agente, risponde con conteggi e nessun testo. */
+export async function GET(request: Request) {
+  if (!fromAgent(request)) return fail(401, 'BAD_GATE');
+  if (!perCall.take('warm')) return fail(429, 'TOO_MANY');
+  const lang = new URL(request.url).searchParams.get('lang') || 'it';
+  return Response.json((await warmVoiceModel(lang)) || { status: 0 }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
 export async function POST(request: Request) {
