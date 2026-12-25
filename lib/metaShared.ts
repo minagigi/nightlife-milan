@@ -4,7 +4,10 @@
  */
 export const META_PIXEL_ID = '1530072455683852';
 
-/** Eventi che il browser può specchiare sul server. Purchase non c'è: parte solo dal server. */
+/**
+ * Eventi che il browser può specchiare sul server.
+ * Purchase delle vendite parte solo dal server; dal browser è ammesso solo sulle pagine lista (isMetaListPath).
+ */
 export const META_MIRRORED_EVENTS = [
   'PageView',
   'Contact',
@@ -14,6 +17,7 @@ export const META_MIRRORED_EVENTS = [
   'ViewCart',
   'InitiateCheckout',
   'AddPaymentInfo',
+  'Purchase',
 ] as const;
 export type MetaMirroredEvent = (typeof META_MIRRORED_EVENTS)[number];
 
@@ -24,6 +28,7 @@ const STANDARD_EVENTS: ReadonlySet<string> = new Set([
   'AddToCart',
   'InitiateCheckout',
   'AddPaymentInfo',
+  'Purchase',
 ]);
 export const isStandardMetaEvent = (name: string): boolean => STANDARD_EVENTS.has(name);
 
@@ -37,6 +42,24 @@ export const META_EVENT_BY_SITE_EVENT: Readonly<Record<string, MetaMirroredEvent
   begin_checkout: 'InitiateCheckout',
   add_payment_info: 'AddPaymentInfo',
 };
+
+/**
+ * Pagine evento dove mettersi in lista è la conversione delle campagne (Luigi, 25 dic 2026):
+ * modulo compilato o clic su WhatsApp mandano a Meta Purchase, Lead e Contact insieme, una volta a persona.
+ * Purchase vale 0 €: è un'iscrizione, non un incasso, e non deve gonfiare le vendite vere.
+ */
+const LIST_PATH_RE = /\/aston-circle-madison-[^/]*26-12-2026[^/]*\/?$/;
+export const META_LIST_KEY = 'aston-26-12-2026';
+export const META_LIST_EVENTS = ['Purchase', 'Lead', 'Contact'] as const satisfies readonly MetaMirroredEvent[];
+export const isMetaListPath = (pathname: string): boolean => LIST_PATH_RE.test(pathname || '');
+export const isMetaListSignup = (siteEvent: string, pathname: string): boolean =>
+  (siteEvent === 'booking_form_submit' || siteEvent === 'whatsapp_click') && isMetaListPath(pathname);
+export const metaListPurchaseData = (): MetaCustomData => ({
+  value: 0,
+  currency: 'EUR',
+  content_name: 'Lista Aston 26/12/2026',
+  content_category: 'lista',
+});
 
 export type MetaCustomData = {
   value?: number;

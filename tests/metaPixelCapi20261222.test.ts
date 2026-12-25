@@ -11,7 +11,18 @@ import {
   normalizePhone,
   sha256,
 } from '../lib/metaCapi';
-import { META_EVENT_BY_SITE_EVENT, buildFbc, isMetaBrowserSafeUrl, isMetaSafeReferrer } from '../lib/metaShared';
+import {
+  META_EVENT_BY_SITE_EVENT,
+  META_LIST_EVENTS,
+  buildFbc,
+  isMetaBrowserSafeUrl,
+  isMetaListPath,
+  isMetaListSignup,
+  isMetaSafeReferrer,
+  metaListPurchaseData,
+} from '../lib/metaShared';
+import { astonMadisonEventPath } from '../lib/astonMadison/paths';
+import { enabledLocaleCodes } from '../lib/i18n/localeRegistry';
 import { buildExternalSaleOrder } from '../lib/crmExternalSales';
 import type { SinglePassOrder } from '../lib/single-pass/types';
 
@@ -135,4 +146,16 @@ test('privacy e cookie policy dichiarano Google e Meta in 35 lingue', () => {
     }
   }
   assert.equal(seen.size, locales.length);
+});
+
+test('lista Aston: modulo e WhatsApp mandano Purchase, Lead e Contact in tutte le lingue, solo su quella pagina', () => {
+  assert.deepEqual([...META_LIST_EVENTS].sort(), ['Contact', 'Lead', 'Purchase']);
+  for (const loc of enabledLocaleCodes) {
+    const path = astonMadisonEventPath(loc);
+    assert.ok(isMetaListPath(path) && isMetaListPath(encodeURI(path)), path);
+    assert.ok(isMetaListSignup('booking_form_submit', path) && isMetaListSignup('whatsapp_click', path), path);
+  }
+  assert.equal(isMetaListSignup('whatsapp_click', '/it/just-me'), false);
+  assert.equal(isMetaListSignup('add_to_cart', astonMadisonEventPath('it')), false);
+  assert.equal(metaListPurchaseData().value, 0);
 });

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse, after } from 'next/server';
 import { clientIpFromRequest } from '@/lib/clientIp';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { cleanFbCookie, sendMetaEvents } from '@/lib/metaCapi';
-import { META_COOKIE_MAX_AGE, META_MIRRORED_EVENTS, isMetaSensitivePath, type MetaCustomData } from '@/lib/metaShared';
+import { META_COOKIE_MAX_AGE, META_MIRRORED_EVENTS, isMetaListPath, isMetaSensitivePath, metaListPurchaseData, type MetaCustomData } from '@/lib/metaShared';
 
 export const runtime = 'nodejs';
 
@@ -56,6 +56,10 @@ export async function POST(request: NextRequest) {
     if (!body.name || !NAMES.has(body.name) || !/^[\w-]{10,64}$/.test(body.eventId || '')) return done();
     if (!path.startsWith('/') || /[?#]/.test(path) || isMetaSensitivePath(path)) return done();
 
+    // Dal browser un Purchase vale solo come iscrizione in lista, sempre a 0 €: le vendite le manda onOrderPaid.
+    const isPurchase = body.name === 'Purchase';
+    if (isPurchase && !isMetaListPath(path)) return done();
+
     const fbp = cleanFbCookie(request.cookies.get('_fbp')?.value);
     const fbc = cleanFbCookie(request.cookies.get('_fbc')?.value);
     const event = {
@@ -70,7 +74,7 @@ export async function POST(request: NextRequest) {
         ...(fbp ? { fbp } : {}),
         ...(fbc ? { fbc } : {}),
       },
-      custom_data: cleanData(body.data),
+      custom_data: isPurchase ? metaListPurchaseData() : cleanData(body.data),
     };
     after(() => sendMetaEvents([event]));
     // Safari accorcia i cookie scritti da JavaScript dopo un clic pubblicitario: li riscrive il server.

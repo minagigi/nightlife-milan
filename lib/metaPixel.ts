@@ -4,13 +4,17 @@ import { isAnalyticsAllowed } from './analyticsBotGuard';
 import {
   META_COOKIE_MAX_AGE,
   META_EVENT_BY_SITE_EVENT,
+  META_LIST_EVENTS,
+  META_LIST_KEY,
   META_PIXEL_ID,
   buildFbc,
   cleanFbCookie,
   isMetaBrowserSafeUrl,
+  isMetaListSignup,
   isMetaSafeReferrer,
   isMetaSensitivePath,
   isStandardMetaEvent,
+  metaListPurchaseData,
   type MetaCustomData,
   type MetaMirroredEvent,
 } from './metaShared';
@@ -148,6 +152,17 @@ function newEventId(): string {
     : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 }
 
+/** Vero solo la prima volta che questa persona si mette in lista: modulo e poi WhatsApp contano una conversione. */
+function firstListSignup(): boolean {
+  try {
+    if (localStorage.getItem('nlm_meta_lista') === META_LIST_KEY) return false;
+    localStorage.setItem('nlm_meta_lista', META_LIST_KEY);
+  } catch {
+    // memoria del browser spenta: meglio contare che perdere la conversione
+  }
+  return true;
+}
+
 /** Evento del sito -> Meta, dal browser e dal server con lo stesso event_id (Meta ne conta uno). */
 export function trackMetaSiteEvent(siteEvent: string, data: MetaCustomData = {}): void {
   try {
@@ -155,11 +170,17 @@ export function trackMetaSiteEvent(siteEvent: string, data: MetaCustomData = {})
     if (!name || !isMetaAllowed() || isMetaSensitivePath(window.location.pathname)) return;
     ensureMetaCookies();
     ensureMetaPixelLoaded();
-    const eventId = newEventId();
-    if (initialized && browserSafe()) {
-      window.fbq?.(isStandardMetaEvent(name) ? 'track' : 'trackCustom', name, data, { eventID: eventId });
+    const names = isMetaListSignup(siteEvent, window.location.pathname)
+      ? firstListSignup() ? META_LIST_EVENTS : []
+      : [name];
+    for (const n of names) {
+      const eventId = newEventId();
+      const payload = n === 'Purchase' ? metaListPurchaseData() : data;
+      if (initialized && browserSafe()) {
+        window.fbq?.(isStandardMetaEvent(n) ? 'track' : 'trackCustom', n, payload, { eventID: eventId });
+      }
+      sendToServer(n, eventId, payload);
     }
-    sendToServer(name, eventId, data);
   } catch {
     // il tracking non deve mai rompere la UI
   }
