@@ -25,6 +25,7 @@
  * `isSoldOutPricesVisibleNye`, quindi lì questi eventi non risultano esauriti (regola del 19 dic 2026).
  */
 export const SOLD_OUT_25DIC_CAPODANNO_SLUGS: readonly string[] = [
+  'capodanno-aria-club-milano',
   'capodanno-frezza-milano-cascina-romana',
   'capodanno-church-81-milano',
   'capodanno-zelig-cabaret-milano',
@@ -384,6 +385,12 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
     'capodanno-pineta-milano',
     'capodanno-tocqueville-13-milano',
     'capodanno-repvblic-milano',
+  ],
+  // 25 dic 2026: Aria esaurita, prima alternativa il Pineta.
+  'capodanno-aria-club-milano': [
+    'capodanno-pineta-milano',
+    'capodanno-justme-milano-torre-branca',
+    'capodanno-tocqueville-13-milano',
   ],
   'capodanno-pelledoca-milano': [
     'capodanno-bischeri-milano',
