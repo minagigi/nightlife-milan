@@ -44,6 +44,7 @@ import {
   getWhatsAppReopenedPartnerAlternativeSlugs,
   hasWhatsAppOnlyReopenedSkusForEventSlug,
   isSoldOutPricesVisibleNye,
+  isSoldOutBadgeNye,
   isWhatsAppOnlyReopenedNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
@@ -144,7 +145,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isWhatsAppOnlyReopened = !isUnavailableForNye && isWhatsAppOnlyReopenedNye(event.slug);
   // Eventuali sold out col listino in vista (attualmente 0: i 20 ex-sold out sono riaperti solo-WhatsApp).
   const isSoldOutPricesVisible = !isUnavailableForNye && isSoldOutPricesVisibleNye(event.slug);
-  const soldOutAlternative = isSoldOutPricesVisible
+  const hasSoldOutBadge = !isUnavailableForNye && isSoldOutBadgeNye(event.slug);
+  const soldOutAlternative = hasSoldOutBadge
     ? getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(event.slug))
     : undefined;
   const lastTablesForNye =
@@ -193,7 +195,10 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const dress = localized.dressCode;
   const tiers = localized.tiers;
   const highlights = localized.highlights;
-  const sourceBasis = localized.sourceBasis;
+  // Sugli esauriti cade la parte che invita a comprare online: restano locale e fonte.
+  const sourceBasis = hasSoldOutBadge
+    ? `${event.venueName} (${event.address})`
+    : localized.sourceBasis;
   const canonicalPath = capodannoEventPath(event.slug, locale);
   const officialPosterSrc = getCapodannoOfficialPosterSrc(event.slug);
   const matchedPublicVenue =
@@ -260,7 +265,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
 
   const related = CAPODANNO_EVENTS.filter(
     (item) =>
-      !item.closedForNye && !item.soldOutForNye && !isSoldOutPricesVisibleNye(item.slug) && item.category === event.category && item.slug !== event.slug
+      !item.closedForNye && !item.soldOutForNye && !isSoldOutBadgeNye(item.slug) && item.category === event.category && item.slug !== event.slug
   ).slice(0, 6);
 
   const displayHours = formatCapodannoHours35(event.hours, locale);
@@ -274,7 +279,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     dressCode: dress,
     priceSummary: localized.priceSummary,
     sourceBasis,
-    paymentSteps: paymentTerms.steps,
+    paymentSteps: hasSoldOutBadge ? [] : paymentTerms.steps,
+    soldOut: hasSoldOutBadge,
   });
 
   const faqs =
@@ -285,7 +291,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     event.priceFromEur > 0 ||
     event.category === 'piazza';
 
-  const offerAvailability = isUnavailableForNye || isSoldOutPricesVisible
+  const offerAvailability = isUnavailableForNye || hasSoldOutBadge
     ? 'https://schema.org/SoldOut'
     : 'https://schema.org/InStock';
 
@@ -468,7 +474,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
                     {event.city} ({event.province})
                   </span>
-                  {!isPartyOnly && !isUnavailableForNye && !isSoldOutPricesVisible && event.priceFromEur > 0 && !lastTablesForNye && (
+                  {!isPartyOnly && !isUnavailableForNye && !hasSoldOutBadge && event.priceFromEur > 0 && !lastTablesForNye && (
                     <span
                       className="bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase text-[#050505]"
                       data-almost-sold-out-badge
@@ -485,7 +491,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                       {lastTablesLabel}
                     </span>
                   )}
-                  {(isUnavailableForNye || isSoldOutPricesVisible) && (
+                  {(isUnavailableForNye || hasSoldOutBadge) && (
                     <span
                       className="border border-amber-400/60 bg-amber-950/90 px-3 py-1 text-xs font-extrabold uppercase text-amber-100"
                       data-sold-out-for-nye-badge
@@ -657,14 +663,14 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                             </a>
                           </li>
                         )}
-                        <li className="shrink-0">
+                        {!isWhatsAppOnlyReopened && (<li className="shrink-0">
                           <a
                             href="#termini-pagamento"
                             className="inline-flex min-h-[38px] items-center border border-[#F6F1E7]/22 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#F6F1E7]"
                           >
                             {paymentTerms.tocLabel}
                           </a>
-                        </li>
+                        </li>)}
                       </>
                     )}
                     <li className="shrink-0">
@@ -708,7 +714,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
           </div>
         </div>
 
-        <BnplPaymentStrip locale={locale} placement="after-hero" />
+        {!hasSoldOutBadge && <BnplPaymentStrip locale={locale} placement="after-hero" />}
 
         {/* CAPITOLO 02 · NOTTE #050505: Immagini della Serata in Carosello 2s & Locandina Ufficiale */}
         <div className="border-t border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]">
@@ -1032,7 +1038,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
               </>
             ) : (
               <>
-                {isSoldOutPricesVisible ? (
+                {hasSoldOutBadge ? (
                   <div
                     role="status"
                     data-sold-out-prices-visible
@@ -1086,7 +1092,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     venueName={event.venueName}
                     sourceBasis={sourceBasis}
                     sellingFastBadge={
-                      !isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0
+                      !isPartyOnly && !hasSoldOutBadge && event.priceFromEur > 0
                         ? scarcity.sellingFastBadge
                         : undefined
                     }
@@ -1113,7 +1119,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                             {ui.pricesHeadingPrefix} · {event.venueName}
                           </h2>
                         </div>
-                        {!isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0 && (
+                        {!isPartyOnly && !hasSoldOutBadge && event.priceFromEur > 0 && (
                           <span
                             className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase text-[#F6F1E7]"
                             data-selling-fast-badge

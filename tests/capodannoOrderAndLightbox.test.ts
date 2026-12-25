@@ -1,3 +1,4 @@
+import { isSoldOutBadgeNye } from '../lib/capodanno/soldOutPricesVisibleNye';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -67,15 +68,17 @@ test('Capodanno 2027 ordering places all 19 head+partner venues before non-partn
 
   // Verify open hub ordering starts with every open partner before any non-partner
   const hubEvents = getCapodannoEventsForMode('capodanno-2027');
-  const partnerSet = new Set<string>(CAPODANNO_PARTNER_PRIORITY_SLUGS);
+  // 25 dic 2026: le esaurite chiudono la lista, le aperte tengono l'ordine dei partner.
+  const openPartners = CAPODANNO_PARTNER_PRIORITY_SLUGS.filter((slug) => !isSoldOutBadgeNye(slug));
+  const partnerSet = new Set<string>(openPartners);
   const firstNonPartnerIndex = hubEvents.findIndex((ev) => !partnerSet.has(ev.slug));
-  assert.ok(firstNonPartnerIndex >= CAPODANNO_PARTNER_PRIORITY_SLUGS.length, `Expected all 19 partners before first non-partner (got index ${firstNonPartnerIndex})`);
+  assert.ok(firstNonPartnerIndex >= openPartners.length, `Expected all 19 partners before first non-partner (got index ${firstNonPartnerIndex})`);
 
-  const first19Slugs = hubEvents.slice(0, CAPODANNO_PARTNER_PRIORITY_SLUGS.length).map((e) => e.slug);
-  assert.deepEqual(first19Slugs, [...CAPODANNO_PARTNER_PRIORITY_SLUGS]);
+  const first19Slugs = hubEvents.slice(0, openPartners.length).map((e) => e.slug);
+  assert.deepEqual(first19Slugs, openPartners);
 
   // Verify tail 2 slugs sit at the end of the open hub
-  const lastTwoHubSlugs = hubEvents.slice(-2).map((e) => e.slug);
+  const lastTwoHubSlugs = hubEvents.filter((e) => !isSoldOutBadgeNye(e.slug)).slice(-2).map((e) => e.slug);
   assert.deepEqual(lastTwoHubSlugs, [...CAPODANNO_TAIL_2_SLUGS]);
 
   // Verify global CAPODANNO_EVENTS ordering keeps all active partners ahead of STK, Radio Rooftop (and Terrazza Duomo 21 when active)

@@ -1,3 +1,5 @@
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { toSoldOutCopy35 } from '@/lib/capodanno/soldOutCopy35';
 import { getSingleOver4050CatMeta35 } from '@/lib/capodanno/singleOver4050Cat35';
 import { capodannoNavigation } from '@/lib/capodanno/routes';
 import {
@@ -825,7 +827,10 @@ export function getCapodannoLocalizedEventContent(
   event: CapodannoEventItem,
   locale: string,
 ): CapodannoLocalizedEventContent {
-  const content = resolveCapodannoLocalizedEventContent(event, locale);
+  const resolved = resolveCapodannoLocalizedEventContent(event, locale);
+  const content = isSoldOutBadgeNye(event.slug)
+    ? toSoldOutCopy35(resolved, getEventLayoutSectionsCopy35(locale).s17.nyeConditions)
+    : resolved;
   const mountainDress = getMountainNoDressCode35(event.slug, locale);
   if (!mountainDress) return content;
   const eveningAttire = getEventLayoutSectionsCopy35(locale).s17.nyeConditions[1];

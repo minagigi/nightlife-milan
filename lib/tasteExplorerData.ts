@@ -778,12 +778,12 @@ export function buildTasteExplorerData(
         id: 'sirmione',
         name: 'Terme di Sirmione · Aquaria Thermal Garden',
         district: 'Sirmione (BS) · Piazza Don A. Piatti 1',
-        rate: '198 EUR',
-        status: clean(l.statusConfirmed),
-        incl: clean(l.rowSirmioneIncl),
-        slug: 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
-        actionLabel: clean(l.bookAction),
-        filters: ['all', 'open-2027'],
+        rate: clean(l.statusSoldOut),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowHotelsSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-terme-di-sirmione-aquaria-lago-di-garda'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'qc-milano',
@@ -875,7 +875,10 @@ export function buildTasteExplorerData(
       },
     ];
 
-    const items: TasteExplorerItem[] = specs.map((sp) => {
+    const soldOutStatus = clean(l.statusSoldOut);
+    const items: TasteExplorerItem[] = specs
+      .toSorted((a, b) => Number(a.status === soldOutStatus) - Number(b.status === soldOutStatus))
+      .map((sp) => {
       const media = EXPLORER_VENUE_PHOTOS[sp.id] || {
         src: '/images/venues/editorial/qc-terme-san-pellegrino-card.webp',
         caption: sp.name,

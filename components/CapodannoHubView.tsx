@@ -1,4 +1,5 @@
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 
 import EventVenueMap from '@/components/EventVenueMap';
@@ -88,7 +89,9 @@ const OFFICIAL_21_PARTNER_VENUES: ReadonlyArray<{
   { venueId: 'v-11clubroom', brandName: '11Clubroom', capodannoSlug: 'capodanno-11clubroom-milano', district: 'Corso Como · Via Tocqueville 11' },
   { venueId: 'v-gattopardo', brandName: 'Il Gattopardo', capodannoSlug: 'capodanno-il-gattopardo-milano', district: 'Sempione · Via Piero della Francesca 47' },
   { venueId: 'v-justme-garda', brandName: 'JustMe Garda Lake', capodannoSlug: 'capodanno-justme-garda-lake', district: 'Lago di Garda · Lonato del Garda (BS)' },
-].filter((p) => !isTemporarilyHiddenVenueId(p.venueId));
+]
+  .filter((p) => !isTemporarilyHiddenVenueId(p.venueId))
+  .toSorted((a, b) => Number(isSoldOutBadgeNye(a.capodannoSlug)) - Number(isSoldOutBadgeNye(b.capodannoSlug)));
 
 export default function CapodannoHubView({ locale, mode, canonicalPath }: Props) {
   const isIt = locale === 'it';
@@ -245,7 +248,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                     price: String(ev.priceFromEur),
                     priceCurrency: 'EUR',
                     availability:
-                      ev.soldOutForNye || ev.closedForNye || isSoldOutPricesVisibleNye(ev.slug)
+                      ev.soldOutForNye || ev.closedForNye || isSoldOutBadgeNye(ev.slug)
                         ? 'https://schema.org/SoldOut'
                         : 'https://schema.org/InStock',
                     validFrom: '2026-10-01T00:00:00+02:00',
@@ -608,9 +611,11 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                 const clubSlug = getLocalizedVenueSlug35(partner.venueId, locCode);
                 const clubHref = `${prefix}/${clubsDir}/${clubSlug}`;
                 const ev = events.find((item) => item.slug === partner.capodannoSlug);
-                const priceSummary = ev
-                  ? getCapodannoLocalizedEventContent(ev, locale).priceSummary
-                  : '';
+                const priceSummary = !ev
+                  ? ''
+                  : isSoldOutBadgeNye(ev.slug)
+                    ? getWords35(locale).soldOutNye2027Badge
+                    : getCapodannoLocalizedEventContent(ev, locale).priceSummary;
                 const partnerPhoto = getVenueCardPhoto4x5({ id: partner.venueId });
                 return (
                   <article

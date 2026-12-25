@@ -1,3 +1,5 @@
+import { llmsT } from '@/lib/llms/llmsI18n';
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import type { Metadata } from 'next';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PageContextualToc from '@/components/PageContextualToc';
@@ -33,7 +35,7 @@ export default async function October2026EventsPage({params}:Props){
   const baseCards:OctoberCalendarCard[]=await Promise.all(OCTOBER_EVENTS.filter((event) => isFutureOrLiveEvent({ startISO: event.startISO, endISO: event.endISO }, nowMs)).map(async event=>{
     const text=await readOctoberEventCopy(event,code);
     const endMs = computeEventEffectiveEndMs({ startISO: event.startISO, endISO: event.endISO });
-    return {id:event.id,href:`${prefix}/${eventsDir}/${text.slug}`,title:text.title,summary:text.summary,dateKey:event.startISO.slice(0,10),dateLabel:formatOctoberEventDate(code,event.startISO),venueId:event.venue.id,venueName:event.venue.name,image:{...event.image,alt:text.imageAlt},statusBadge:scarcity.almostSoldOutBadge,openEventCtaLabel:scarcity.openEventCardCta,booking:event.affiliateStatus==='verified'&&event.affiliateUrl?{href:event.affiliateUrl,label:text.labels.offers,affiliate:true}:undefined,endMs};
+    return {id:event.id,href:`${prefix}/${eventsDir}/${text.slug}`,title:text.title,summary:text.summary,dateKey:event.startISO.slice(0,10),dateLabel:formatOctoberEventDate(code,event.startISO),venueId:event.venue.id,venueName:event.venue.name,image:{...event.image,alt:text.imageAlt},statusBadge:isSoldOutClub(event.venue.id)?llmsT(code,'sold_out'):scarcity.almostSoldOutBadge,openEventCtaLabel:scarcity.openEventCardCta,booking:!isSoldOutClub(event.venue.id)&&event.affiliateStatus==='verified'&&event.affiliateUrl?{href:event.affiliateUrl,label:text.labels.offers,affiliate:true}:undefined,endMs};
   }));
   const supplementalInv = (await getDateSensitiveInventory(code)).filter(
     (item) => item.id.startsWith('priority-') && isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, nowMs),
@@ -48,13 +50,14 @@ export default async function October2026EventsPage({params}:Props){
     venueId: item.venueId || item.venueName,
     venueName: item.venueName,
     image: { src: item.image, width: 1080, height: 1350, alt: item.title },
-    statusBadge: scarcity.almostSoldOutBadge,
+    statusBadge: item.soldOutLabel ?? scarcity.almostSoldOutBadge,
     openEventCtaLabel: scarcity.openEventCardCta,
     booking: item.affiliateUrl ? { href: item.affiliateUrl, label: 'Xceed', affiliate: true } : undefined,
     endMs: computeEventEffectiveEndMs({ startISO: item.dateISO, endISO: item.endDateISO }),
   }));
   const cards: OctoberCalendarCard[] = [...baseCards, ...supplementalCards].sort(
     (a, b) =>
+      Number(isSoldOutClub(a.venueId)) - Number(isSoldOutClub(b.venueId)) ||
       a.dateKey.localeCompare(b.dateKey) ||
       getVenuePriorityRank(a.venueId || a.venueName) - getVenuePriorityRank(b.venueId || b.venueName) ||
       a.id.localeCompare(b.id),

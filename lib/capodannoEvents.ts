@@ -1,3 +1,4 @@
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getAutodromoPriceFromEur } from '@/lib/capodanno/autodromoMonzaNye35';
 import {
   CAPODANNO_HEAD_12_SLUGS,
@@ -1360,6 +1361,8 @@ export function isPartnerCapodannoSlug(slug: string): boolean {
   return PARTNER_CAPODANNO_SLUGS.has(slug);
 }
 
+const SOLD_OUT_RANK_OFFSET = 20_000;
+
 const SEED_ORDER_INDEX: ReadonlyMap<string, number> = new Map(
   SEEDS.map((rawSeed: any[], idx: number) => [String(rawSeed[0]), idx]),
 );
@@ -1371,10 +1374,12 @@ export function getCapodannoPriorityRank(
   city?: string,
 ): number {
   const base = getBaseCapodannoPriorityRank(slug, mode, province, city);
+  // Prima tutto ciò che è disponibile, poi i sold out nello stesso ordine di sempre.
+  const soldOutOffset = isSoldOutBadgeNye(slug) ? SOLD_OUT_RANK_OFFSET : 0;
   if (base === 300 || base === 440 || base === 700) {
-    return base + (SEED_ORDER_INDEX.get(slug) ?? 0) * 0.001;
+    return soldOutOffset + base + (SEED_ORDER_INDEX.get(slug) ?? 0) * 0.001;
   }
-  return base;
+  return soldOutOffset + base;
 }
 
 // CAPODANNOAMILANO_2027_META_START

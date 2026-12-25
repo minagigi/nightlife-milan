@@ -1,3 +1,4 @@
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import Link from '@/components/LocalizedLink';
 import type { ReactNode } from 'react';
 import Image from 'next/image';
@@ -112,7 +113,8 @@ export default async function OctoberEventPage({
     width: event.image.width,
     height: event.image.height,
   });
-  const hasXceed = Boolean(
+  const isSoldOutVenue = isSoldOutClub(event.venue.id);
+  const hasXceed = !isSoldOutVenue && Boolean(
     event.affiliateStatus === 'verified' && event.affiliateUrl && hasAdmission,
   );
   const scriptFont = getScriptFont(locale);
@@ -134,7 +136,7 @@ export default async function OctoberEventPage({
           className="inline-flex bg-[#EAE3D5] px-2.5 py-0.5 font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#050505]"
           data-almost-sold-out-badge
         >
-          {scarcity.almostSoldOutBadge}
+          {isSoldOutVenue ? soldOut : scarcity.almostSoldOutBadge}
         </span>
       </div>
       {hasXceed ? (
@@ -679,7 +681,7 @@ export default async function OctoberEventPage({
                         {octoberSourceConflict(event, locale)}
                       </p>
                     ) : null}
-                    {event.admissionStatus === 'sold_out' ? (
+                    {event.admissionStatus === 'sold_out' || isSoldOutVenue ? (
                       <p className="mt-3 font-bold text-[#991B1B]" data-october-sold-out>
                         {soldOut}
                       </p>

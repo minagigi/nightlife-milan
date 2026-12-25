@@ -1,3 +1,5 @@
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import Image from 'next/image';
 import { ArrowRight, Car, MessageCircle, Sparkles } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
@@ -21,7 +23,8 @@ export default function BrianzaWeekendCarouselSection({ locale }: { locale: stri
 
   const openBrianzaEvents = CAPODANNO_BRIANZA_HEAD_SLUGS.map((slug) =>
     getCapodannoEventBySlug(slug),
-  ).filter((ev): ev is NonNullable<typeof ev> => Boolean(ev && !ev.closedForNye && !ev.soldOutForNye));
+  ).filter((ev): ev is NonNullable<typeof ev> => Boolean(ev && !ev.closedForNye && !ev.soldOutForNye))
+    .toSorted((a, b) => Number(isSoldOutBadgeNye(a.slug)) - Number(isSoldOutBadgeNye(b.slug)));
 
   return (
     <section
@@ -142,7 +145,9 @@ export default function BrianzaWeekendCarouselSection({ locale }: { locale: stri
                             {ev.city} ({ev.province})
                           </span>
                           <span className="font-display text-xl font-bold tabular-nums text-[#F6F1E7]">
-                            {formatCapodannoPriceBadge35(ev, locale)}
+                            {isSoldOutBadgeNye(ev.slug)
+                              ? getWords35(locale).soldOutNye2027Badge
+                              : formatCapodannoPriceBadge35(ev, locale)}
                           </span>
                         </div>
                         <p className="font-mono text-xs uppercase tracking-wider text-[#C2B9AA]">

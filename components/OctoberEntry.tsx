@@ -1,3 +1,5 @@
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import { CalendarDays, ArrowRight, Sparkles } from 'lucide-react';
@@ -146,7 +148,11 @@ export function HomeHalloweenAndCapodannoSections({
     'capodanno-mib-milano-piazza-affari': '12 · GRAND GALA · PIAZZA AFFARI',
   };
 
-  const capodannoPriorityCards = CAPODANNO_HEAD_12_SLUGS.map((slug, idx) => {
+  // Le schede esaurite vanno in fondo; il numero in testa al badge segue la nuova posizione.
+  const capodannoHeadSlugs = CAPODANNO_HEAD_12_SLUGS.toSorted(
+    (a, b) => Number(isSoldOutBadgeNye(a)) - Number(isSoldOutBadgeNye(b)),
+  );
+  const capodannoPriorityCards = capodannoHeadSlugs.map((slug, idx) => {
     const ev = getCapodannoEventBySlug(slug);
     if (!ev) return null;
     const loc = getCapodannoLocalizedEventContent(ev, locale);
@@ -154,10 +160,10 @@ export function HomeHalloweenAndCapodannoSections({
     const isPastPricing = ev.sourceBasisIt.startsWith('Prezzi passati:');
     return {
       slug: ev.slug,
-      rank: (isIt ? headRankBadgesIt[slug] : headRankBadgesEn[slug]) || `${num} · ${ev.city.toUpperCase()}`,
+      rank: `${num} · ${(isIt ? headRankBadgesIt[slug] : headRankBadgesEn[slug])?.replace(/^\d+ · /, '') || ev.city.toUpperCase()}`,
       venue: ev.venueName,
       title: loc.title,
-      priceLabel: loc.priceSummary,
+      priceLabel: isSoldOutBadgeNye(slug) ? getWords35(locale).soldOutNye2027Badge : loc.priceSummary,
       posterSrc: ev.image,
       href: capodannoEventPath(ev.slug, locale),
       highlight: slug === 'capodanno-voya-rooftop-milano' || slug === 'capodanno-carlsberg-ol-milano',
@@ -361,7 +367,7 @@ export function HomeHalloweenAndCapodannoSections({
                           className="inline-flex border border-[#EAE3D5]/40 bg-[#050505] px-3 py-1 text-[13px] font-bold text-[#F6F1E7]"
                           data-selling-fast-badge
                         >
-                          {scarcity.sellingFastBadge}
+                          {isSoldOutBadgeNye(card.slug) ? card.priceLabel : scarcity.sellingFastBadge}
                         </span>
                       </div>
                     )}

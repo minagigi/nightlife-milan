@@ -1,4 +1,5 @@
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
+import { isSoldOutBadgeNye, isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { Metadata } from 'next';
 import Image from 'next/image';
 import {
@@ -210,7 +211,9 @@ export default async function AlpsApresSkiHubPage({
   const isNyeUpcoming = isFutureOrLiveEvent(CAPODANNO_2027_WINDOW, nowMs);
 
   const nyeCards: AlpineEventCardViewModel[] = isNyeUpcoming
-    ? ALPINE_NYE_SPECS.flatMap((spec) => {
+    ? ALPINE_NYE_SPECS.toSorted(
+        (a, b) => Number(isSoldOutBadgeNye(a.slug)) - Number(isSoldOutBadgeNye(b.slug)),
+      ).flatMap((spec) => {
         const ev = getCapodannoEventBySlug(spec.slug);
         if (!ev || ev.closedForNye || ev.soldOutForNye || isSoldOutPricesVisibleNye(ev.slug)) return [];
         const locEv = getCapodannoLocalizedEventContent(ev, locale);
@@ -226,7 +229,9 @@ export default async function AlpsApresSkiHubPage({
             province: ev.province,
             altitudeBadge: spec.altitudeBadge,
             whenLabel: `${datePart} · ${formatCapodannoHours35(ev.hours, locale)}`,
-            priceBadge: formatCapodannoPriceBadge35(ev, locale),
+            priceBadge: isSoldOutBadgeNye(ev.slug)
+              ? getWords35(locale).soldOutNye2027Badge
+              : formatCapodannoPriceBadge35(ev, locale),
             title: locEv.title,
             summary: locEv.description,
             genresLabel: locEv.musicAndFormat,

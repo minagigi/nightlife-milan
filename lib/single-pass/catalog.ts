@@ -1,3 +1,4 @@
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import {
   isSoldOutSinglePassSku,
   isSoldOutSinglePassVenue,
@@ -8366,6 +8367,7 @@ export function getConfirmedSkusForInventoryEvent(
 ): SinglePassSku[] {
   const event = INVENTORY_BY_ID.get(eventId);
   if (!isConfirmedUpcomingInventoryEvent(event, nowMs)) return [];
+  if (isSoldOutClub(event.venue.id)) return [];
 
   const deduped = new Map<string, SinglePassSku>();
   event.offers.forEach((offer, idx) => {
@@ -8421,6 +8423,7 @@ export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePass
 
   const event = INVENTORY_BY_ID.get(eventId);
   if (!isConfirmedUpcomingInventoryEvent(event, nowMs)) return null;
+  if (isSoldOutClub(event.venue.id)) return null;
   const offer = event.offers[offerIndex];
   if (!offer || offer.availability !== 'available') return null;
   if (isTerrazza21SingleTicket(event, offer)) return null;

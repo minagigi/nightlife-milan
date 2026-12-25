@@ -1,3 +1,4 @@
+import { isSoldOutBadgeNye } from '../lib/capodanno/soldOutPricesVisibleNye';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,10 +22,10 @@ test('Capodanno 2027 Money Club Milano (The Lights): dati della locandina uffici
   assert.ok(CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(SLUG), 'orari non dichiarati: schema con sola data');
 
   // Posizione: tra gli altri eventi aperti, mai nei primi 12, prima di Ortodosso e Garda Lake
-  const order = CAPODANNO_EVENTS.map((e) => e.slug);
+  const order = CAPODANNO_EVENTS.filter((e) => !isSoldOutBadgeNye(e.slug)).map((e) => e.slug);
   const idx = order.indexOf(SLUG);
   assert.ok(!CAPODANNO_HEAD_12_SLUGS.includes(SLUG));
-  assert.ok(idx > order.indexOf(CAPODANNO_HEAD_12_SLUGS[CAPODANNO_HEAD_12_SLUGS.length - 1]));
+  assert.ok(idx > order.indexOf(CAPODANNO_HEAD_12_SLUGS[CAPODANNO_HEAD_12_SLUGS.length - 1]), 'aperto e dopo i primi 12');
   assert.ok(idx < order.indexOf('capodanno-ortodosso-justme-milano'));
   assert.equal(order[order.length - 1], 'capodanno-justme-garda-lake');
 

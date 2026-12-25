@@ -1,3 +1,4 @@
+import { isSoldOutClub } from './soldOutVenues';
 import { GUE_JUST_ME_EVENT_PROFILE } from './gueJustMe';
 import { getLocalizedEventSeed } from './localizedEventContent';
 import { type Event, type Venue } from './types';
@@ -85,6 +86,8 @@ export function compareEventDiscoveryItems(a: EventDiscoveryItem, b: EventDiscov
     rainActive && b.event.id === 'just-singing-in-the-rain-2026'
       ? 0
       : masterFor(b.event)?.priority ?? 99;
+  const soldOut = Number(isSoldOutClub(a.venue?.id)) - Number(isSoldOutClub(b.venue?.id));
+  if (soldOut !== 0) return soldOut;
   if (priorityA !== priorityB) return priorityA - priorityB;
   return new Date(a.event.dateISO).getTime() - new Date(b.event.dateISO).getTime();
 }

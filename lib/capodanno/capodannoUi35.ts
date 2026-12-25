@@ -1353,6 +1353,8 @@ export function getCapodannoDetailFaqs35(params: {
   priceSummary: string;
   sourceBasis: string;
   paymentSteps: readonly string[];
+  /** Serata esaurita: cade la domanda su cosa succede dopo l'ordine online. */
+  soldOut?: boolean;
 }): Array<{ q: string; a: string }> {
   const w = getWords35(params.locale);
   const s17 = getEventLayoutSectionsCopy35(params.locale).s17;
@@ -1374,12 +1376,16 @@ export function getCapodannoDetailFaqs35(params: {
     },
     {
       q: w.detailFaqQ3Tpl.replace('{venue}', params.venueName),
-      a: `${params.venueName} (${params.address}, ${params.city} · ${params.priceSummary}): ${w.freeAdviceTpl}. ${params.paymentSteps.join(' ')}`,
+      a: `${params.venueName} (${params.address}, ${params.city} · ${params.priceSummary}): ${w.freeAdviceTpl}. ${params.paymentSteps.join(' ')}`.trim(),
     },
-    {
-      q: interpolateLayoutTpl(s17.nyeFaq4QTpl, { venue: params.venueName }),
-      a: interpolateLayoutTpl(s17.nyeFaq4ATpl, { venue: params.venueName }),
-    },
+    ...(params.soldOut
+      ? []
+      : [
+          {
+            q: interpolateLayoutTpl(s17.nyeFaq4QTpl, { venue: params.venueName }),
+            a: interpolateLayoutTpl(s17.nyeFaq4ATpl, { venue: params.venueName }),
+          },
+        ]),
   ];
 }
 

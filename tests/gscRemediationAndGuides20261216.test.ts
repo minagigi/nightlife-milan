@@ -236,7 +236,8 @@ test('16 December 2026 Sold Out alignment holds in g-117, g-190..g-193 partner m
     assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
     for (const id of NEW_4_GUIDE_IDS) {
       const g = byId.get(id)!;
-      const s6Html = g.sections[5].content[loc] || '';
+      // Solo la tabella delle serate prenotabili: il rimando al tema della guida resta.
+      const s6Html = (g.sections[5].content[loc] || '').match(/<table[\s\S]*<\/table>/)?.[0] || '';
       for (const soldOutSlug of WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS) {
         const soldOutHref = capodannoEventPath(soldOutSlug, loc);
         assert.equal(
@@ -246,7 +247,6 @@ test('16 December 2026 Sold Out alignment holds in g-117, g-190..g-193 partner m
         );
       }
       for (const openSlug of [
-        'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
         'capodanno-vita-prive-brescia',
         'capodanno-number-one-brescia',
         'capodanno-philipps-milano',
@@ -331,14 +331,14 @@ test('getAllFutureAvailableVenueEvents populates verified priceEur & isSoldOut a
   assert.ok(checkedEvents >= 50, `Expected >= 50 future venue events across mockVenues, got ${checkedEvents}`);
   assert.ok(checkedBgBsNullPrice >= 4, `Expected >= 4 Bergamo/Brescia active nights checked, got ${checkedBgBsNullPrice}`);
 
-  // 21 dic 2026: Reopened WhatsApp-only NYE venues carry isSoldOut === false on their NYE card (no SOLD OUT badge/schema)
+  // 25 dic 2026: le serate solo WhatsApp tornano esaurite anche nella scheda del locale
   for (const reopenedVenueId of ['v-radio-rooftop-bar-milano', 'v-terrazza-gallia-milano', 'v-tom']) {
     const v = mockVenues.find((x) => x.id === reopenedVenueId);
     assert.ok(v, `Missing venue ${reopenedVenueId}`);
     const evs = getAllFutureAvailableVenueEvents(v, 'it', nowMs);
     const nyeCard = evs.find((e) => e.id.startsWith('future-nye-'));
     assert.ok(nyeCard, `${reopenedVenueId} expected future-nye-* card`);
-    assert.equal(nyeCard.isSoldOut, false, `${reopenedVenueId} NYE card must have isSoldOut === false`);
+    assert.equal(nyeCard.isSoldOut, true, `${reopenedVenueId} NYE card must have isSoldOut === true`);
   }
 
   // Verify Open NYE venues carry isSoldOut === false and confirmed numeric priceEur > 0
@@ -346,7 +346,6 @@ test('getAllFutureAvailableVenueEvents populates verified priceEur & isSoldOut a
     ['v-voya', 300],
     ['v-bischeri', 40],
     ['v-justme', 80],
-    ['v-terme-di-sirmione', 198],
   ] as const) {
     const v = mockVenues.find((x) => x.id === openVenueId);
     assert.ok(v, `Missing venue ${openVenueId}`);

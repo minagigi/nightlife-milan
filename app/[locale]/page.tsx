@@ -1,3 +1,5 @@
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PageContextualToc from '@/components/PageContextualToc';
 import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
@@ -417,6 +419,8 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
     isSpecial: ev.isSpecial ?? false,
   }));
 
+  const soldOutLast = (a: { slug: string }, b: { slug: string }) =>
+    Number(isSoldOutBadgeNye(a.slug)) - Number(isSoldOutBadgeNye(b.slug));
   const capodannoCarouselSlugs = [
     ...CAPODANNO_HEAD_12_SLUGS,
     ...CAPODANNO_REMAINING_PARTNER_SLUGS,
@@ -425,6 +429,7 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
   const capodannoSlides: V01CapodannoSlide[] = capodannoCarouselSlugs
     .map((slug) => getCapodannoEventBySlug(slug))
     .filter((ev): ev is NonNullable<typeof ev> => Boolean(ev))
+    .toSorted(soldOutLast)
     .map((ev) => {
       const locEv = getCapodannoLocalizedEventContent(ev, locale);
       return {
@@ -433,7 +438,9 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
         title: locEv.title,
         subtitle: locEv.subtitle,
         image: ev.image,
-        priceBadge: formatCapodannoPriceBadge35(ev, locale),
+        priceBadge: isSoldOutBadgeNye(ev.slug)
+          ? getWords35(locale).soldOutNye2027Badge
+          : formatCapodannoPriceBadge35(ev, locale),
         href: capodannoEventPath(ev.slug, locale),
         musicAndFormat: locEv.musicAndFormat,
         city: ev.city,
@@ -455,6 +462,7 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
   const alpineSlides: V01CapodannoSlide[] = alpineCarouselSlugs
     .map((slug) => getCapodannoEventBySlug(slug))
     .filter((ev): ev is NonNullable<typeof ev> => Boolean(ev))
+    .toSorted(soldOutLast)
     .map((ev) => {
       const locEv = getCapodannoLocalizedEventContent(ev, locale);
       return {
@@ -463,7 +471,9 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
         title: locEv.title,
         subtitle: locEv.subtitle,
         image: ev.image,
-        priceBadge: formatCapodannoPriceBadge35(ev, locale),
+        priceBadge: isSoldOutBadgeNye(ev.slug)
+          ? getWords35(locale).soldOutNye2027Badge
+          : formatCapodannoPriceBadge35(ev, locale),
         href: capodannoEventPath(ev.slug, locale),
         musicAndFormat: locEv.musicAndFormat,
         city: ev.city,

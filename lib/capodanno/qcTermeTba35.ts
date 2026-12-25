@@ -79,7 +79,7 @@ const DICT: Record<LocaleCode, QcTermePack> = {
     sirmioneTitle: 'Capodanno Terme di Sirmione 2027 · SPA New Year sul Lago di Garda',
     sirmioneSub: 'Piazza Don A. Piatti 1, 25019 Sirmione (BS) · 31 Dicembre 19:00 – 03:00 · 198€ confermato',
     sirmioneDesc:
-      'Unica proposta termale della Lombardia già confermata e prenotabile online per la notte del 31 dicembre 2026: alle Terme di Sirmione SPA & Thermal Garden (ex Aquaria) vivi SPA New Year dalle 19:00 alle 03:00 a 198€ a persona con piscine termali, saune, aufguss e scrub gratuiti, live music e DJ set, countdown in vasca, brindisi con panettone e pasticceria, New Year Gift e kit accoglienza incluso.',
+      'Notte del 31 dicembre 2026 alle terme sul Lago di Garda: alle Terme di Sirmione SPA & Thermal Garden (ex Aquaria) vivi SPA New Year dalle 19:00 alle 03:00 a 198€ a persona con piscine termali, saune, aufguss e scrub gratuiti, live music e DJ set, countdown in vasca, brindisi con panettone e pasticceria, New Year Gift e kit accoglienza incluso.',
     sirmioneFormat: 'SPA New Year fino alle 03:00 · Piscine termali, Aufguss & Scrub, Live Music & DJ Set, Countdown in Pool',
     sirmionePriceSummary: 'SPA New Year 198€ (Terme & Saune fino alle 03:00, Live Music & DJ Set, Brindisi in Vasca)',
     sirmioneTierLabel: 'SPA New Year (31 dicembre 2026 fino alle 03:00)',
@@ -136,7 +136,7 @@ const DICT: Record<LocaleCode, QcTermePack> = {
     sirmioneTitle: 'Terme di Sirmione NYE 2027 · SPA New Year on Lake Garda',
     sirmioneSub: 'Piazza Don A. Piatti 1, 25019 Sirmione (BS) · Dec 31 19:00 – 03:00 · Verified €198',
     sirmioneDesc:
-      'The only thermal spa in Lombardy already confirmed and immediately bookable online for December 31, 2026: celebrate SPA New Year at Terme di Sirmione · SPA & Thermal Garden (formerly Aquaria) from 19:00 to 03:00 at €198 per person featuring outdoor thermal pools, saunas, free aufguss and scrubs, live music, DJ set, pool countdown, festive toast with pastries & panettone, New Year gift, and welcome kit.',
+      'New Year’s Eve at the thermal baths on Lake Garda, December 31, 2026: celebrate SPA New Year at Terme di Sirmione · SPA & Thermal Garden (formerly Aquaria) from 19:00 to 03:00 at €198 per person featuring outdoor thermal pools, saunas, free aufguss and scrubs, live music, DJ set, pool countdown, festive toast with pastries & panettone, New Year gift, and welcome kit.',
     sirmioneFormat: 'SPA New Year until 03:00 · Thermal pools, Aufguss & Scrubs, Live Music & DJ Set, Pool Countdown',
     sirmionePriceSummary: 'SPA New Year €198 (Thermal Pools & Saunas until 03:00, Live Music & DJ Set, Pool Countdown)',
     sirmioneTierLabel: 'SPA New Year (December 31, 2026 until 03:00)',
@@ -234,14 +234,14 @@ function buildShortPack(
     faqA2: `${sirmioneAltNote}. ${waitlistBadge}.`,
     sirmioneTitle: `${nyeWord} Terme di Sirmione 2027 · SPA New Year (198€)`,
     sirmioneSub: `Piazza Don A. Piatti 1, Sirmione (BS) · 19:00 – 03:00 · 198€`,
-    sirmioneDesc: `${sirmioneAltNote}. SPA New Year (19:00 – 03:00): Live Music, DJ Set, Aufguss, Scrub, Countdown. ${waitlistBadge}.`,
+    sirmioneDesc: `SPA New Year (19:00 – 03:00): Live Music, DJ Set, Aufguss, Scrub, Countdown. ${waitlistBadge}.`,
     sirmioneFormat: `SPA New Year 19:00 – 03:00 · Live Music & DJ Set · Aufguss & Scrub`,
     sirmionePriceSummary: `SPA New Year 198€ (19:00 – 03:00)`,
     sirmioneTierLabel: `SPA New Year (31/12 · 19:00 – 03:00)`,
     sirmioneTierDetails: `Terme di Sirmione SPA New Year (19:00 – 03:00), Aufguss, Scrub, Live Music & DJ Set. ${waitlistBadge}.`,
     sirmioneHighlights: [
       `SPA New Year 198€ (19:00 – 03:00)`,
-      sirmioneAltNote,
+      `Aufguss, Scrub, Countdown (19:00 – 03:00)`,
       `${gardaPairing} · WhatsApp +39 351 912 7047`,
     ],
     sirmioneSource: `${sirmioneAltNote}. ${waitlistBadge}.`,
@@ -252,7 +252,7 @@ function buildShortPack(
     sirmioneBannerDesc: `${gardaPairing}. ${waitlistBadge}.`,
     sirmioneBannerCta: gardaCta,
     sirmioneFaqQ: `Terme di Sirmione SPA New Year 2027 (198€)?`,
-    sirmioneFaqA: `${sirmioneAltNote}. 19:00 – 03:00 · Aufguss, Scrub, Live Music, DJ Set.`,
+    sirmioneFaqA: `19:00 – 03:00 · Aufguss, Scrub, Live Music, DJ Set.`,
   };
 }
 

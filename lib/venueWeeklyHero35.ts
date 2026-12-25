@@ -1,4 +1,6 @@
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { llmsT } from '@/lib/llms/llmsI18n';
+import { isSoldOutClub } from '@/lib/soldOutVenues';
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/localeRegistry';
@@ -1026,7 +1028,7 @@ export function resolveVenueWeeklyHeroSchedule(
           badgeLabel: badgePrefix,
           title: locCode === 'it' ? capEv.titleIt : capEv.titleEn,
           timeLabel: formatCapodannoHours35(capEv.hours || '20:30 - 05:00', locCode),
-          priceLabel: isSoldOutPricesVisibleNye(capEv.slug)
+          priceLabel: isSoldOutBadgeNye(capEv.slug)
             ? getWords35(locCode).soldOutNye2027Badge
             : capEv.priceFromEur > 0
               ? `€${capEv.priceFromEur}`
@@ -1177,7 +1179,9 @@ export function resolveVenueWeeklyHeroSchedule(
   return {
     mode: 'weekly-active',
     todayRomeKey,
-    cards,
+    cards: isSoldOutClub(venue.id)
+      ? cards.map((card) => ({ ...card, priceLabel: llmsT(locCode, 'sold_out') }))
+      : cards,
     winterPartners: [],
   };
 }

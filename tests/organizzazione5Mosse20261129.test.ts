@@ -1,3 +1,4 @@
+import { isSoldOutBadgeNye } from '../lib/capodanno/soldOutPricesVisibleNye';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -37,16 +38,21 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub, Single-Pass Tabs, Header/Home & Brianza/Clubs', () => {
   // 1. Mossa 1: 5 contiguous bands in Capodanno 2027 preserving 0..19 & slice(-2)
-  const openNye = getCapodannoEventsForMode('capodanno-2027');
+  const allNye = getCapodannoEventsForMode('capodanno-2027');
+  // 25 dic 2026: le esaurite stanno tutte in fondo; le fasce valgono per le serate disponibili.
+  const openNye = allNye.filter((e) => !isSoldOutBadgeNye(e.slug));
+  assert.deepEqual(allNye.slice(0, openNye.length), openNye);
   // 135 dal 9/12/2026: Plastic chiuso (6/12) e un locale rimosso su diffida (9/12) escono dal hub
-  assert.ok(openNye.length >= 135, `Expected >= 135 open NYE events, got ${openNye.length}`);
+  assert.ok(allNye.length >= 135, `Expected >= 135 open NYE events, got ${allNye.length}`);
+  const openRemaining = CAPODANNO_REMAINING_PARTNER_SLUGS.filter((s) => !isSoldOutBadgeNye(s));
+  const openHead = CAPODANNO_HEAD_12_SLUGS.filter((s) => !isSoldOutBadgeNye(s));
   assert.deepEqual(
-    openNye.slice(0, 12).map((e) => e.slug),
-    [...CAPODANNO_HEAD_12_SLUGS],
+    openNye.slice(0, openHead.length).map((e) => e.slug),
+    openHead,
   );
   assert.deepEqual(
-    openNye.slice(12, 12 + CAPODANNO_REMAINING_PARTNER_SLUGS.length).map((e) => e.slug),
-    [...CAPODANNO_REMAINING_PARTNER_SLUGS],
+    openNye.slice(openHead.length, openHead.length + openRemaining.length).map((e) => e.slug),
+    openRemaining,
   );
   assert.deepEqual(
     openNye.slice(-2).map((e) => e.slug),
@@ -66,7 +72,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
     `Expected 5 contiguous clusters, got ${JSON.stringify(clusterRuns)}`,
   );
 
-  const alpineInOpen = openNye
+  const alpineInOpen = allNye
     .filter((e) => getCapodannoHubClusterForEvent(e) === 'alpine-mountain')
     .map((e) => e.slug);
   assert.equal(

@@ -419,7 +419,9 @@ test('PILLAR_HEADLINE_35 & buildTasteExplorerData preserve SEO headlines, honest
     const termeExp = buildTasteExplorerData('terme', loc, `https://nightlifemilan.com/${loc}/guides/test-terme`);
     assert.equal(termeExp.items.length, 9, `Expected 9 Terme/Lake entries for ${loc}`);
     const sirmione = termeExp.items.find((i) => i.id === 'sirmione');
-    assert.ok(sirmione && sirmione.rate === '198 EUR', `Sirmione (${loc}) missing 198 EUR`);
+    // 25 dic 2026: Sirmione esaurita, il pulsante porta a una serata disponibile
+    assert.ok(sirmione && !/198/.test(sirmione.rate), `Sirmione (${loc}) still on sale`);
+    assert.ok(!sirmione.primaryHref.includes('sirmione'), `Sirmione (${loc}) must link an open night`);
     const qc = termeExp.items.find((i) => i.id === 'qc-milano');
     assert.ok(qc && !/\b198\b|\b300\b|\b500\b/i.test(qc.rate), `QC Terme (${loc}) leaked non-TBA price: ${qc?.rate}`);
   }

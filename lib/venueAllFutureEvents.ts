@@ -1,4 +1,6 @@
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { llmsT } from '@/lib/llms/llmsI18n';
+import { isSoldOutClub } from '@/lib/soldOutVenues';
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import { getCapodannoLocalizedEventTitle } from '@/lib/capodanno/i18n';
@@ -254,7 +256,7 @@ export function getAllFutureAvailableVenueEvents(
     const capHref = capodannoEventPath(openCapEv.slug, locCode);
     const startMs = parseRomeAwareTimestampMs(CAPODANNO_2027_WINDOW.startISO);
     const endMs = computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW);
-    const capIsSoldOut = isSoldOutPricesVisibleNye(openCapEv.slug);
+    const capIsSoldOut = isSoldOutBadgeNye(openCapEv.slug);
     const capPriceEur =
       typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
         ? openCapEv.priceFromEur
@@ -686,6 +688,15 @@ export function getAllFutureAvailableVenueEvents(
     }
   }
 
-  collected.sort((a, b) => a.sortMs - b.sortMs || a.id.localeCompare(b.id));
-  return collected;
+  const soldOutClub = isSoldOutClub(venue.id);
+  const cards = soldOutClub
+    ? collected.map((card) =>
+        card.isSoldOut ? card : { ...card, isSoldOut: true, priceLabel: llmsT(locCode, 'sold_out') },
+      )
+    : collected;
+  // Prima le date disponibili, poi le esaurite; dentro ogni gruppo in ordine di data.
+  return cards.toSorted(
+    (a, b) =>
+      Number(Boolean(a.isSoldOut)) - Number(Boolean(b.isSoldOut)) || a.sortMs - b.sortMs || a.id.localeCompare(b.id),
+  );
 }

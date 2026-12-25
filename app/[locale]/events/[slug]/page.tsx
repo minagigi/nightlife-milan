@@ -1,3 +1,5 @@
+import { llmsT } from '@/lib/llms/llmsI18n';
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import CapodannoHubView from '@/components/CapodannoHubView';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import EventConciergeEndSection from '@/components/EventConciergeEndSection';
@@ -849,6 +851,7 @@ export default async function EventPage({ params }: Props) {
 
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
+    const isWeeklySoldOut = isSoldOutClub(weeklyEvent.clubSlug);
     const isTerrazza21 = isTerrazza21Weekly(weeklyEvent);
     const venuePhotos = isTerrazza21 ? { customAssetKeys: TERRAZZA21_ASSET_KEYS } : weeklyVenuePhotos(weeklyEvent);
     const priceText = (raw: string) =>
@@ -908,10 +911,10 @@ export default async function EventPage({ params }: Props) {
             },
             ...(isTerrazza21 ? {} : { offers: {
               '@type': 'Offer',
-              url: weeklyEvent.xceedLink || weeklyWaHref,
+              url: isWeeklySoldOut ? weeklyWaHref : weeklyEvent.xceedLink || weeklyWaHref,
               price: weeklyPrice,
               priceCurrency: 'EUR',
-              availability: 'https://schema.org/InStock',
+              availability: isWeeklySoldOut ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
               validFrom: '2026-09-01T00:00:00+02:00',
             } }),
             performer: {
@@ -1027,7 +1030,11 @@ export default async function EventPage({ params }: Props) {
                         {ws17.pricesLabel}
                       </dt>
                       <dd className="mt-0.5 font-display text-xl font-extrabold text-[#F6F1E7]">
-                        {priceText(weeklyEvent.pricing.club)}
+                        {isWeeklySoldOut ? (
+                          <span data-weekly-sold-out>{llmsT(locale, 'sold_out')}</span>
+                        ) : (
+                          priceText(weeklyEvent.pricing.club)
+                        )}
                       </dd>
                     </div>
                     <div className="py-3">

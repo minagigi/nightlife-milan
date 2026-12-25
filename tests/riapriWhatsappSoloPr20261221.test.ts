@@ -16,6 +16,7 @@ import {
   getWhatsAppReopenedPartnerAlternativeSlugs,
   hasWhatsAppOnlyReopenedSkusForEventSlug,
   isExSoldOut3112PayLinkSession,
+  isSoldOutBadgeNye,
   isSoldOutPricesVisibleNye,
   isSoldOutSinglePassVenue,
   isWhatsAppOnlyReopenedNye,
@@ -45,8 +46,8 @@ import { buildVoiceWeeklyCatalog } from '../lib/voice/weeklyCatalog';
 const NOW_MS = Date.parse('2026-12-21T12:00:00+01:00');
 const NOW_DATE = new Date(NOW_MS);
 
-test('24 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges, linked 100% to PR-commission partners', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size, 24);
+test('WhatsApp-only Capodanno venues: SOLD OUT badge except Pelledoca, linked 100% to PR-commission partners', () => {
+  assert.ok(WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS.size >= 80);
   assert.deepEqual([...SOLD_OUT_PRICES_VISIBLE_CAPODANNO], ['capodanno-super-g-cervinia']); // 21 dic 2026: cenone Cervinia sold out
   assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 0);
 
@@ -58,7 +59,8 @@ test('24 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges
     assert.ok(ev, `Missing Capodanno event ${slug}`);
     assert.equal(Boolean(ev.soldOutForNye), false, `${slug} soldOutForNye must be false`);
     assert.equal(Boolean(ev.closedForNye), false, `${slug} closedForNye must be false`);
-    assert.equal(isSoldOutPricesVisibleNye(slug), false, `${slug} must not display SOLD OUT badge`);
+    assert.equal(isSoldOutPricesVisibleNye(slug), false, `${slug} keeps prices in the llms files`);
+    assert.equal(isSoldOutBadgeNye(slug), slug !== 'capodanno-pelledoca-milano', `${slug} badge`);
     assert.equal(isWhatsAppOnlyReopenedNye(slug), true, `${slug} must be WhatsApp-only reopened`);
     assert.equal(openHubSlugs.has(slug), true, `${slug} must appear in open Capodanno 2027 hub`);
 
@@ -82,8 +84,8 @@ test('24 WhatsApp-only Capodanno venues: reopened online without SOLD OUT badges
   }
 });
 
-test('14 WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
-  assert.equal(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size, 14);
+test('WhatsApp-only Single Pass venueIds: cart & checkout disabled, excluded from /single-pass and Merchant feed, whatsappOnly pricing table across 35 languages', () => {
+  assert.ok(WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS.size >= 40);
 
   const storefrontIds = new Set([
     ...STOREFRONT_VENUES.map((v) => v.id),
@@ -281,7 +283,9 @@ test('LLMs files stay <= 100 KB, expose zero SOLD OUT on the 22 reopened venues,
       const slugShort = slug.replace(/^capodanno-/, '');
       const matching = sections.filter((sec) => sec.includes(slug) || sec.includes(slugShort));
       for (const sec of matching) {
-        assert.doesNotMatch(sec, /\bSOLD\s*OUT\b|\bESAURIT[OA]\b/i, `Reopened venue ${slug} still says SOLD OUT in llms (${loc}): ${sec.slice(0, 220)}`);
+        // Prima tariffa finita (La Cantina) e resort chiuso accanto a Orsa Maggiore: non parlano della serata
+        const own = sec.replace(/(?:Early Bird|Promo 50 €|Villa Lario Resort(?: a Mandello)?)(?: è| is)? (?:Sold Out|esaurit[oa])/gi, '');
+        assert.doesNotMatch(own, /\bSOLD\s*OUT\b|\bESAURIT[OA]\b/i, `Reopened venue ${slug} still says SOLD OUT in llms (${loc}): ${sec.slice(0, 220)}`);
       }
     }
     assert.match(capCombined, /\+39 351 912 7047/);

@@ -1,3 +1,4 @@
+import { markSoldOutGuideRows } from '@/lib/guides/soldOutGuideRows';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import {
@@ -348,9 +349,10 @@ export default function GuideEditorialTemplate({
         const rawNormalizedSec = normalizeGuideSectionHtml(
           getLocalizedText(section.content, locale),
         );
-        const secContent = salesContext
-          ? enhanceGuideSectionForSales(rawNormalizedSec, salesContext, locale)
-          : rawNormalizedSec;
+        const secContent = markSoldOutGuideRows(
+          salesContext ? enhanceGuideSectionForSales(rawNormalizedSec, salesContext, locale) : rawNormalizedSec,
+          locale,
+        );
         const isLight = index % 2 === 0;
         const isLastDark = !isLight && index === guide.sections.length - 1 && index >= 3;
         const secPlate =

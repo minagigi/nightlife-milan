@@ -1,3 +1,5 @@
+import { isSoldOutClub, SOLD_OUT_VENUE_RANK } from './soldOutVenues';
+
 /**
  * Browser-safe date-window helpers. They intentionally depend only on ISO
  * strings and the platform Intl implementation: public pages can move forward
@@ -11,6 +13,7 @@ export type DateSensitiveEvent = {
   dateISO: string;
   /** Exact source end instant. Missing or invalid values fall back to the start-day policy. */
   endDateISO?: string | null;
+  venueId?: string | null;
   /** Omitted for source records whose verification is deliberately immutable. */
   verificationExpiresAt?: string | null;
 };
@@ -98,7 +101,11 @@ export function getDateSensitiveEvents<T extends DateSensitiveEvent>(
       if (right.id === '000-just-singing-in-the-rain-2026' && left.id !== '000-just-singing-in-the-rain-2026') {
         return 1;
       }
-      return Date.parse(left.dateISO) - Date.parse(right.dateISO) || left.id.localeCompare(right.id);
+      return (
+        Number(isSoldOutClub(left.venueId)) - Number(isSoldOutClub(right.venueId)) ||
+        Date.parse(left.dateISO) - Date.parse(right.dateISO) ||
+        left.id.localeCompare(right.id)
+      );
     });
 }
 
@@ -164,6 +171,7 @@ const PRIORITY_VENUE_ORDER: Record<string, number> = {
 
 export function getVenuePriorityRank(venueIdOrName?: string | null): number {
   if (!venueIdOrName) return 99;
+  if (isSoldOutClub(venueIdOrName)) return SOLD_OUT_VENUE_RANK;
   const key = venueIdOrName.trim().toLowerCase();
   if (key in PRIORITY_VENUE_ORDER) return PRIORITY_VENUE_ORDER[key];
   for (const [k, rank] of Object.entries(PRIORITY_VENUE_ORDER)) {

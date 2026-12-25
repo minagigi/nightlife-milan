@@ -18,7 +18,7 @@ import { CAPODANNO_END_TIME_UNKNOWN_SLUGS } from '@/lib/capodanno/capodannoUnkno
 import { isGateNyeSlug } from '@/lib/capodanno/gate35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getHumanCarouselCopy } from '@/lib/i18n/humanCarouselCopy35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
@@ -176,7 +176,7 @@ export default function CapodannoInteractiveFilter({
     const dress = localized.dressCode;
     const tiers = localized.tiers;
     const detailHref = capodannoEventPath(event.slug, locale);
-    const soldOutPricesVisible = isSoldOutPricesVisibleNye(event.slug);
+    const soldOutPricesVisible = isSoldOutBadgeNye(event.slug);
     const lastTables =
       event.soldOutForNye || event.closedForNye || soldOutPricesVisible ? undefined : getCapodannoLastTables(event.slug);
     return (

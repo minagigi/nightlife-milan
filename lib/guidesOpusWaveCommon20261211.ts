@@ -1,4 +1,6 @@
 // Shared renderer & sanitizer for the 2026-12-11 3-Wave Capodanno 2027 Pillar Guides (g-174..g-185)
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { CAPODANNO_EVENTS } from '@/lib/capodannoEvents';
 import { localePrefix, type LocaleCode } from './i18n/localeRegistry';
 import {
   ALL_35_LOCALES,
@@ -265,14 +267,19 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
     ['Autodromo Nazionale Monza · Gran Gala', 'Parco di Monza · Via S. Maria delle Selve 17, Biassono', `${ui.gala} & 2-Stage ${ui.club} (19:30-04:30)`, `${autoGala} / ${autoToast} / ${autoParty} EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-autodromo-monza', locale), tl.statusConfirmed, locale)],
     ['StoPesce Gluten-Free Agrate Brianza', 'Agrate Brianza (MB) · Via Guglielmo Marconi', `${ui.gala} 100% Gluten-Free & ${ui.familyWelcome}`, `99 EUR ${ui.adults} · 45 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-stopesce-agrate-brianza', locale), tl.statusConfirmed, locale)],
     ['Nepentha Club Piazza Diaz & Apollo Club Navigli', 'Piazza Armando Diaz 1 & Via Giosuè Borsi 9, Milano', `${ui.gala}, Piano Bar & ${ui.club}`, `90-150 / 30-50 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 600-1.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-nepentha-milano-duomo', locale), tl.statusConfirmed, locale)],
-    ['Magazzini Generali, Superclub & Rocket Navigli', 'Via Pietrasanta 16, Via Tortona 27 & Alzaia Naviglio Grande 98', `We Love 2000, House & Urban ${ui.club}`, `30-80 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 300-900 EUR`, opusLinkTag(capodannoEventPath('capodanno-magazzini-generali-milano', locale), tl.statusConfirmed, locale)],
+    ['Magazzini Generali Milano', 'Via Pietrasanta 16, Milano', `We Love 2000, House & Urban ${ui.club}`, `30-80 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 300-900 EUR`, opusLinkTag(capodannoEventPath('capodanno-magazzini-generali-milano', locale), tl.statusConfirmed, locale)],
     ['Tocqueville 13 Milano (DomPerignon Party)', 'Corso Como · Via Alessio di Tocqueville 13', `House, Hip-Hop & DomPerignon ${ui.club}`, `35-45 -> 42-54 EUR (${ui.online}) · ${ui.vip} 600-2.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), tl.statusConfirmed, locale)],
     ['The Club Brera & Hollywood Corso Como', 'Corso Garibaldi 97 & Corso Como 15, Milano', 'Hip-Hop, Reggaeton, House & VIP Bottle Service', `50-90 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 900-2.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-the-club-milano', locale), tl.statusConfirmed, locale)],
     ['Livigno (Stalet, Kosmo, Mottolino), Valmalenco & Super G Alpi', 'Alta Valtellina, Madonna di Campiglio, Cortina & Courmayeur', `Après-Ski, ${ui.gala} & Alpine ${ui.vip}`, `70-350 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 2.000-3.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-livigno-valtellina-stalet-kosmo-mottolino', locale), tl.statusConfirmed, locale)],
     ['Le Rotonde Garlasco, Number One Corte Franca & Oltrepò', 'Garlasco (PV), Corte Franca (BS), Cremona & Lodi', `Multi-Room ${ui.club}, ${ui.gala} & ${ui.vip}`, `15-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-pavia-le-rotonde-di-garlasco-oltrepo', locale), tl.statusConfirmed, locale)],
-    ['Number One Brescia, Qi Clubbing & Shed Club Busto Arsizio', 'Corte Franca (BS), Erbusco (BS) & Busto Arsizio (VA)', `${ui.gala}, ${ui.club} & ${ui.vip}`, `40-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-number-one-brescia', locale), tl.statusConfirmed, locale)],
+    ['Number One Brescia & Qi Clubbing', 'Corte Franca (BS) & Erbusco (BS)', `${ui.gala}, ${ui.club} & ${ui.vip}`, `40-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-number-one-brescia', locale), tl.statusConfirmed, locale)],
   ];
-  return makeTable([tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus], rows, locale, true);
+  // Matrice delle serate acquistabili: le esaurite non compaiono.
+  const soldOutPaths = CAPODANNO_EVENTS.filter((ev) => isSoldOutBadgeNye(ev.slug)).map(
+    (ev) => `href="${capodannoEventPath(ev.slug, locale)}"`,
+  );
+  const openRows = rows.filter((row) => !soldOutPaths.some((href) => row[row.length - 1].includes(href)));
+  return makeTable([tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus], openRows, locale, true);
 }
 
 const OPUS_RENDER_CACHE = new Map<string, RenderedOpusGuide>();

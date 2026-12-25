@@ -1,3 +1,4 @@
+import { isSoldOutBadgeNye } from '../lib/capodanno/soldOutPricesVisibleNye';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,8 +36,9 @@ test('Capodanno in Autodromo Monza 2027: 35 lingue, early bird fino al 12/12 poi
   const idx = order.indexOf(SLUG);
   assert.ok(!CAPODANNO_HEAD_12_SLUGS.includes(SLUG));
   assert.ok(idx > order.indexOf(CAPODANNO_HEAD_12_SLUGS[CAPODANNO_HEAD_12_SLUGS.length - 1]));
-  assert.ok(idx < order.indexOf('capodanno-ortodosso-justme-milano'));
-  assert.equal(order[order.length - 1], 'capodanno-justme-garda-lake');
+  // 25 dic 2026: serata esaurita, sta dopo tutte quelle disponibili
+  assert.ok(isSoldOutBadgeNye(SLUG));
+  assert.ok(idx > order.indexOf('capodanno-justme-garda-lake'));
 
   const forbidden = ['335 529 0025', '329 408 4336', '3294084336', 'TicketSms', 'ticketsms', 'capodannoautodromo.it', '—'];
   for (const locale of ALL_35_LOCALES) {

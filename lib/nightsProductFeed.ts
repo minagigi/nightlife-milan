@@ -9,6 +9,7 @@
  * - Altre serate: una riga per serata con il prezzo di partenza.
  * Prezzo = totale con la fee del 20%; solo i biglietti venduti su Xceed restano al prezzo di Xceed.
  */
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
 import { buildMerchantFeedItems, getMerchantFeedBaseUrl, type MerchantFeedItem } from '@/lib/googleMerchantFeed';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
@@ -114,6 +115,7 @@ function datedItems(
   for (const event of OCTOBER_EVENTS_INVENTORY.events) {
     const endMs = Date.parse(event.endISO || '') || Date.parse(event.startISO) + 8 * 3600_000;
     if (endMs <= nowMs || event.excluded || event.sourceConflict || event.admissionStatus === 'sold_out') continue;
+    if (isSoldOutClub(event.venue.id)) continue;
     if (!include(event) || isTemporarilyHiddenEventRecord(event)) continue;
     if (OPEN_WINE_RE.test(`${event.officialName} ${event.shortName || ''}`)) continue;
 
@@ -190,6 +192,7 @@ export function buildNightsFeedItems(nowMs = Date.now()): MerchantFeedItem[] {
 
   const summer = SUMMER_MONTHS.has(new Date(nowMs).getMonth());
   for (const ev of weeklyEvents) {
+    if (isSoldOutClub(ev.clubSlug)) continue;
     if (only55Saturday(venueKey(ev.clubSlug), ev.dayOfWeek)) continue;
     if (covered.has(`${venueKey(ev.clubSlug)}|${ev.dayOfWeek}`)) continue;
     if ((ev.seasonalSummerOnly || /\(Summer Season/i.test(ev.name)) && !summer) continue;

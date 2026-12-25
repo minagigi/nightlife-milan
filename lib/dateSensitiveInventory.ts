@@ -1,3 +1,5 @@
+import { llmsT } from './llms/llmsI18n';
+import { isSoldOutClub } from './soldOutVenues';
 import { dayOfWeekForKey, romeDayKeyOffset } from './calendarEvents';
 import { weeklyEvents } from './eventsConfig';
 import { getVenuePriorityRank } from './dateSensitiveView';
@@ -49,6 +51,8 @@ export type DateSensitiveEventPresentation = {
   affiliateUrl?: string | null;
   /** Serata speciale one-off: sta sopra le serate regolari ed è contrassegnata in card. */
   isSpecial?: boolean;
+  /** Presente solo sulle serate esaurite: testo del badge, niente prezzo né biglietteria. */
+  soldOutLabel?: string;
 };
 
 export type DateSensitiveCarouselPresentation = DateSensitiveEventPresentation & {
@@ -319,6 +323,12 @@ function getSpecialModulePresentations(locale: string, venueId?: string, include
   return out;
 }
 
+function markSoldOut<T extends DateSensitiveEventPresentation>(item: T, locale: string): T {
+  if (!isSoldOutClub(item.venueId)) return item;
+  const soldOutLabel = llmsT(locale, 'sold_out');
+  return { ...item, soldOutLabel, price: null, affiliateUrl: null, labels: { ...item.labels, price: soldOutLabel } };
+}
+
 export async function getDateSensitiveInventory(locale: string, venueId?: string): Promise<DateSensitiveEventPresentation[]> {
   const nowMs = Date.now();
   const ttlBucket = Math.floor(nowMs / CACHE_TTL_BUCKET_MS);
@@ -344,7 +354,8 @@ export async function getDateSensitiveInventory(locale: string, venueId?: string
           Date.parse(left.dateISO) - Date.parse(right.dateISO) ||
           left.id.localeCompare(right.id),
       )
-      .slice(0, MAX_SERIALIZED_EVENTS);
+      .slice(0, MAX_SERIALIZED_EVENTS)
+      .map((item) => markSoldOut(item, locale));
   })();
 
   inventoryCache.set(cacheKey, promise);
@@ -442,7 +453,8 @@ export async function getDateSensitiveCarouselInventory(
           Date.parse(left.dateISO) - Date.parse(right.dateISO) ||
           left.id.localeCompare(right.id),
       )
-      .slice(0, MAX_SERIALIZED_EVENTS);
+      .slice(0, MAX_SERIALIZED_EVENTS)
+      .map((item) => markSoldOut(item, locale));
   };
 
   const promise = compute();

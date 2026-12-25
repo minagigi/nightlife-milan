@@ -19,7 +19,119 @@
  *    qualsiasi inserimento nel carrello (`/single-pass`, `localStorage`, guide, API checkout e pay-link).
  */
 
-/** I 24 slug Capodanno riaperti online con prezzi visibili e prenotazione solo tramite WhatsApp Concierge. */
+/**
+ * Serate esaurite dal 25 dic 2026: niente carrello, si passa dalla chat WhatsApp. Prezzi in vista, badge SOLD OUT, pulsante WhatsApp, in fondo agli elenchi.
+ * Le feste gratuite in piazza restano fuori: non vendono nulla. llms.txt continua a leggere solo
+ * `isSoldOutPricesVisibleNye`, quindi lì questi eventi non risultano esauriti (regola del 19 dic 2026).
+ */
+export const SOLD_OUT_25DIC_CAPODANNO_SLUGS: readonly string[] = [
+  'capodanno-frezza-milano-cascina-romana',
+  'capodanno-church-81-milano',
+  'capodanno-zelig-cabaret-milano',
+  'capodanno-stk-milan',
+  'capodanno-jazz-cafe-milano',
+  'capodanno-teatro-manzoni-milano',
+  'capodanno-armani-prive-milano',
+  'capodanno-alcatraz-milano',
+  'capodanno-nepentha-milano-duomo',
+  'capodanno-caciara-milano',
+  'capodanno-piperita-milano',
+  'capodanno-stessa-direzione-milano',
+  'capodanno-il-fortino-milano',
+  'capodanno-serendepico-milano',
+  'capodanno-hierbas-milano',
+  'capodanno-new-york-lounge-milano',
+  'capodanno-agriturismo-dolce-luna-milano',
+  'capodanno-cascina-corten-milano',
+  'capodanno-amnesia-milano',
+  'capodanno-lime-milano',
+  'capodanno-loolapaloosa-milano',
+  'capodanno-the-sanctuary-milano',
+  'capodanno-play-club-milano',
+  'capodanno-apollo-club-milano',
+  'capodanno-santeria-toscana-31',
+  'capodanno-spirit-de-milan',
+  'capodanno-old-fashion-triennale',
+  'capodanno-apophis-club-milano',
+  'capodanno-tunnel-club-milano',
+  'capodanno-rocket-club-milano-navigli',
+  'capodanno-superclub-milano-tortona',
+  'capodanno-black-hole-milano',
+  'capodanno-biko-milano',
+  'capodanno-oneway-club-milano',
+  'capodanno-la-cripta-club-milano',
+  'capodanno-attico-tobago-milano',
+  'capodanno-ahynama-club-latino-milano',
+  'capodanno-encanto-club-latino-milano',
+  'capodanno-ciq-milano-corvetto',
+  'capodanno-q-club-milano',
+  'capodanno-cost-22-milano-corso-como',
+  'capodanno-sio-cafe-milano-bicocca',
+  'capodanno-arci-bellezza-milano',
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino',
+  'capodanno-teatro-alla-scala-milano',
+  'capodanno-teatro-manzoni-carcano-milano',
+  'capodanno-blue-note-milano-concerto-gospel-jazz',
+  'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'capodanno-stopesce-agrate-brianza',
+  'capodanno-la-cantina-paderno',
+  'capodanno-carroponte-sesto-san-giovanni',
+  'capodanno-beach-garden-milano',
+  'capodanno-circolo-magnolia-idroscalo',
+  'capodanno-zoo-club-milano',
+  'capodanno-mood-live-milano',
+  'capodanno-tambourine-seregno-brianza',
+  'capodanno-le-jardin-milano-idroscalo',
+  'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
+  'capodanno-in-castello-tolcinasco-malpaga-chignolo-po',
+  'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'capodanno-autodromo-monza',
+  'capodanno-varese-shed-club-palace-grand-hotel',
+  'capodanno-pavia-le-rotonde-di-garlasco-oltrepo',
+  'capodanno-mantova-mascara-all-music-vanita',
+  'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
+];
+
+/** Locali del catalogo Single Pass degli stessi eventi: carrello e checkout spenti. */
+export const SOLD_OUT_25DIC_SINGLE_PASS_VENUE_IDS: readonly string[] = [
+  'frezza-milano',
+  'church-81-milano',
+  'zelig-cabaret',
+  'stk-milan',
+  'jazz-cafe',
+  'teatro-manzoni',
+  'teatri-milano',
+  'teatro-scala',
+  'alcatraz',
+  'nepentha-milano',
+  'caciara-milano',
+  'piperita-milano',
+  'stessa-direzione',
+  'il-fortino-milano',
+  'serendepico-milano',
+  'hierbas-milano',
+  'new-york-lounge',
+  'dolce-luna-milano',
+  'cascina-corten',
+  'black-hole',
+  'blue-note',
+  'livigno-kosmo-stalet',
+  'stopesce-agrate',
+  'la-cantina-paderno',
+  'carro-social-club',
+  'beach-garden-milano',
+  'mood-live-garden',
+  'le-jardin-milano',
+  'terme-sirmione',
+  'coco-beach',
+  'autodromo-monza',
+  'le-rotonde',
+  'mascara-mantova',
+  'orsa-maggiore',
+];
+
+/** Serate con prezzi visibili, senza carrello, richiesta solo al Concierge WhatsApp; il badge lo decide isSoldOutBadgeNye. */
 export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-qc-terme-milano-porta-romana',
@@ -45,6 +157,7 @@ export const WHATSAPP_ONLY_REOPENED_CAPODANNO_SLUGS: ReadonlySet<string> = new S
   'capodanno-the-dome-milano',
   'capodanno-il-marchese-milano',
   'capodanno-gate-milano',
+  ...SOLD_OUT_25DIC_CAPODANNO_SLUGS,
 ]);
 
 /**
@@ -72,6 +185,7 @@ export const WHATSAPP_ONLY_REOPENED_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> =
   'the-dome',
   'il-marchese-milano',
   'gate',
+  ...SOLD_OUT_25DIC_SINGLE_PASS_VENUE_IDS,
 ]);
 
 /** Locali del catalogo Single Pass sold out (badge SOLD OUT): carrello, checkout e pay-link spenti. */
@@ -278,8 +392,120 @@ const WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG: Readonly<Record<string, re
   ],
 };
 
+/** Alternative per gli eventi di `SOLD_OUT_25DIC_CAPODANNO_SLUGS`, per zona e genere: solo locali aperti. */
+const SOLD_OUT_25DIC_ALTERNATIVES: Readonly<Record<string, readonly string[]>> = Object.fromEntries(
+  (
+    [
+      [
+        ['capodanno-justme-garda-lake', 'capodanno-vita-prive-brescia', 'capodanno-number-one-brescia'],
+        [
+          'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
+          'capodanno-lago-di-garda-sesto-senso-coco-beach',
+          'capodanno-mantova-mascara-all-music-vanita',
+        ],
+      ],
+      [
+        ['capodanno-world-winter-week-aprica', 'capodanno-chiesa-valmalenco-baita-campanacci', 'capodanno-super-g-madonna-di-campiglio'],
+        [
+          'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+        ],
+      ],
+      [
+        ['capodanno-monza-brianza-noir-club-parco-di-monza', 'capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano'],
+        [
+          'capodanno-stopesce-agrate-brianza',
+          'capodanno-tambourine-seregno-brianza',
+          'capodanno-autodromo-monza',
+          'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+          'capodanno-la-cantina-paderno',
+          'capodanno-carroponte-sesto-san-giovanni',
+          'capodanno-varese-shed-club-palace-grand-hotel',
+        ],
+      ],
+      [
+        ['capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano', 'capodanno-voya-rooftop-milano'],
+        [
+          'capodanno-pavia-le-rotonde-di-garlasco-oltrepo',
+          'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
+          'capodanno-in-castello-tolcinasco-malpaga-chignolo-po',
+        ],
+      ],
+      [
+        ['capodanno-bischeri-milano', 'capodanno-55-milano', 'capodanno-voya-rooftop-milano'],
+        [
+          'capodanno-frezza-milano-cascina-romana',
+          'capodanno-stk-milan',
+          'capodanno-jazz-cafe-milano',
+          'capodanno-stessa-direzione-milano',
+          'capodanno-il-fortino-milano',
+          'capodanno-hierbas-milano',
+          'capodanno-agriturismo-dolce-luna-milano',
+          'capodanno-cascina-corten-milano',
+          'capodanno-church-81-milano',
+          'capodanno-serendepico-milano',
+          'capodanno-teatro-manzoni-milano',
+          'capodanno-teatro-manzoni-carcano-milano',
+          'capodanno-teatro-alla-scala-milano',
+          'capodanno-zelig-cabaret-milano',
+          'capodanno-blue-note-milano-concerto-gospel-jazz',
+          'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino',
+        ],
+      ],
+      [
+        ['capodanno-repvblic-milano', 'capodanno-tocqueville-13-milano', 'capodanno-magazzini-generali-milano'],
+        [
+          'capodanno-amnesia-milano',
+          'capodanno-tunnel-club-milano',
+          'capodanno-rocket-club-milano-navigli',
+          'capodanno-apophis-club-milano',
+          'capodanno-the-sanctuary-milano',
+          'capodanno-black-hole-milano',
+          'capodanno-circolo-magnolia-idroscalo',
+          'capodanno-santeria-toscana-31',
+          'capodanno-biko-milano',
+        ],
+      ],
+      [
+        ['capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano', 'capodanno-repvblic-milano'],
+        [
+          'capodanno-armani-prive-milano',
+          'capodanno-alcatraz-milano',
+          'capodanno-nepentha-milano-duomo',
+          'capodanno-caciara-milano',
+          'capodanno-piperita-milano',
+          'capodanno-new-york-lounge-milano',
+          'capodanno-lime-milano',
+          'capodanno-loolapaloosa-milano',
+          'capodanno-play-club-milano',
+          'capodanno-apollo-club-milano',
+          'capodanno-spirit-de-milan',
+          'capodanno-old-fashion-triennale',
+          'capodanno-superclub-milano-tortona',
+          'capodanno-oneway-club-milano',
+          'capodanno-la-cripta-club-milano',
+          'capodanno-attico-tobago-milano',
+          'capodanno-ahynama-club-latino-milano',
+          'capodanno-encanto-club-latino-milano',
+          'capodanno-ciq-milano-corvetto',
+          'capodanno-q-club-milano',
+          'capodanno-cost-22-milano-corso-como',
+          'capodanno-sio-cafe-milano-bicocca',
+          'capodanno-arci-bellezza-milano',
+          'capodanno-beach-garden-milano',
+          'capodanno-zoo-club-milano',
+          'capodanno-mood-live-milano',
+          'capodanno-le-jardin-milano-idroscalo',
+        ],
+      ],
+    ] as ReadonlyArray<readonly [readonly string[], readonly string[]]>
+  ).flatMap(([alternatives, slugs]) => slugs.map((slug) => [slug, alternatives] as const)),
+);
+
 export function getWhatsAppReopenedPartnerAlternativeSlugs(slug: string): readonly string[] {
-  return WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG[slug] ?? [SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG];
+  return (
+    WHATSAPP_REOPENED_PARTNER_ALTERNATIVES_BY_SLUG[slug] ??
+    SOLD_OUT_25DIC_ALTERNATIVES[slug] ?? [SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG]
+  );
 }
 
 export function getWhatsAppReopenedPartnerAlternativeSlug(slug: string): string {
@@ -296,6 +522,19 @@ export function isWhatsAppOnlyReopenedNye(slug: string): boolean {
 
 export function isSoldOutPricesVisibleNye(slug: string): boolean {
   return SOLD_OUT_PRICES_VISIBLE_CAPODANNO.has(slug);
+}
+
+/**
+ * Pelledoca è solo WhatsApp per le cene, ma il locale non è esaurito: niente badge e resta al suo posto.
+ */
+const WHATSAPP_ONLY_WITHOUT_SOLD_OUT_BADGE: ReadonlySet<string> = new Set(['capodanno-pelledoca-milano']);
+
+/** Badge SOLD OUT sulle pagine del sito e posizione in fondo agli elenchi. Non usarla per llms.txt. */
+export function isSoldOutBadgeNye(slug: string): boolean {
+  return (
+    isSoldOutPricesVisibleNye(slug) ||
+    (isWhatsAppOnlyReopenedNye(slug) && !WHATSAPP_ONLY_WITHOUT_SOLD_OUT_BADGE.has(slug))
+  );
 }
 
 export function isWhatsAppOnlySinglePassVenue(venueId: string | undefined | null): boolean {

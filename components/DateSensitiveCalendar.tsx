@@ -163,7 +163,7 @@ function DateSensitiveGalleryCard({
               data-selling-fast-badge
               data-almost-sold-out-badge
             >
-              {scarcity.almostSoldOutBadge}
+              {event.soldOutLabel ?? scarcity.almostSoldOutBadge}
             </span>
             <h3 className="font-display text-lg font-bold leading-snug text-[#F6F1E7] transition-colors group-hover:text-[#F6F1E7] sm:text-2xl">{event.title}</h3>
             <time dateTime={event.dateISO} className="mt-2 block font-sans tabular-nums text-[13px] font-semibold uppercase tracking-[0.04em] text-[#C2B9AA]">{dateLabel}</time>
@@ -300,8 +300,13 @@ export default function DateSensitiveCalendar({
       .sort((a, b) => Date.parse(a.dateISO) - Date.parse(b.dateISO) || a.id.localeCompare(b.id));
     return venueEvents.length > 0 ? [{ key: `priority-${venueId}`, label, isDay: false, events: venueEvents }] : [];
   });
+  const soldOutVisible = visible.filter(event => event.soldOutLabel && !event.isSpecial);
+  const soldOutGroups: Array<{ key: string; label: string; isDay: boolean; events: DateSensitiveEventPresentation[] }> =
+    soldOutVisible.length > 0
+      ? [{ key: 'sold-out', label: soldOutVisible[0].soldOutLabel || '', isDay: false, events: soldOutVisible }]
+      : [];
   const nonPriorityVisible = visible
-    .filter(event => !event.isSpecial)
+    .filter(event => !event.isSpecial && !event.soldOutLabel)
     .filter(event => getVenuePriorityRank(event.venueId || event.venueName) > 5)
     .sort((a, b) => Date.parse(a.dateISO) - Date.parse(b.dateISO) || a.id.localeCompare(b.id));
   const consolidatedOtherGroups: Array<{ key: string; label: string; isDay: boolean; events: DateSensitiveEventPresentation[] }> = (() => {
@@ -334,7 +339,7 @@ export default function DateSensitiveCalendar({
     }
     return bands;
   })();
-  const groups = [...specialGroups, ...priorityGroups, ...consolidatedOtherGroups];
+  const groups = [...specialGroups, ...priorityGroups, ...consolidatedOtherGroups, ...soldOutGroups];
   const gallery = variant === 'gallery';
   const noPrefetch = false;
   const schema = useMemo(() => JSON.stringify({

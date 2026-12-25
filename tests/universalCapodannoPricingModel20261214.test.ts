@@ -149,7 +149,8 @@ test('Universal Capodanno 2027 model covers all active purchasable venues + Orth
 
   // Plus Orthodox NYE JustMe canonical route
   const allTargetSlugs = [...activeSlugs, 'orthodox-new-year-justme-milan-2027'];
-  assert.ok(allTargetSlugs.length >= 64, `Expected at least 64 active Capodanno slugs, got ${allTargetSlugs.length}`);
+  // 25 dic 2026: restano acquistabili solo le serate disponibili, le altre sono esaurite.
+  assert.ok(allTargetSlugs.length >= 30, `Expected at least 30 active Capodanno slugs, got ${allTargetSlugs.length}`);
 
   const seenStorefrontVenues = new Set<string>();
 

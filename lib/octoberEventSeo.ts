@@ -1,3 +1,4 @@
+import { isSoldOutClub } from '@/lib/soldOutVenues';
 import { getLocalizedEventSlug35, localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import type { Metadata } from 'next';
@@ -122,7 +123,7 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
           name: offer.name,
           price: offer.price,
           priceCurrency: 'EUR',
-          availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
+          availability: isPastOctoberEvent || isSoldOutClub(event.venue.id) ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
           validFrom: '2026-09-01T00:00:00+02:00',
           url: (event.affiliateStatus === 'verified' && event.affiliateUrl ? offer.url : null) || canonical,
         })) }),

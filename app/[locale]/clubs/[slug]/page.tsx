@@ -1,4 +1,4 @@
-import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { isSoldOutBadgeNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
@@ -2102,7 +2102,7 @@ export default async function ClubPage({ params }: Props) {
             const capTitle = getCapodannoLocalizedEventTitle(openCapEvent, locCode);
             const capSummary = capContent.priceSummary;
             const capHref = capodannoEventPath(openCapEvent.slug, locCode);
-            const badgeText = isSoldOutPricesVisibleNye(openCapEvent.slug)
+            const badgeText = isSoldOutBadgeNye(openCapEvent.slug)
               ? getWords35(locCode).soldOutNye2027Badge
               : openCapEvent.partner
               ? nyeBannerCopy.partnerBadge
