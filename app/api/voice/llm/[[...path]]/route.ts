@@ -1,6 +1,8 @@
 import crypto from 'node:crypto';
+import { after } from 'next/server';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { createChunkMapper, toAnthropic, usageChunk, voiceLlmGate, type ChatRequest } from '@/lib/voice/llmBridge';
+import { rememberVoicePrefix } from '@/lib/voice/warm';
 import { readVoiceWaToken } from '@/lib/voice/whatsappToken';
 
 export const runtime = 'nodejs';
@@ -15,6 +17,9 @@ const MAX_BODY = 600_000;
 const FIRST_WORD_MS = 4500;
 /** A frase iniziata, un silenzio così lungo di Anthropic è un guasto. */
 const STALL_MS = 8000;
+
+/** La parte comune si conserva solo se nome, ora e minuti del cliente ne sono usciti davvero. */
+const perCallDataOut = (text: string) => (text.match(/«Dati di questa telefonata»/g) || []).length === 4;
 
 const fail = (status: number, code: string, detail = '') =>
   Response.json({ error: { message: detail || code, type: code } }, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -71,6 +76,8 @@ export async function POST(request: Request) {
     // Chi arriva qui ha già passato la porta dell'agente: il motivo serve a riparare.
     return fail(502, 'LLM_REFUSED', `${upstream.status} ${detail?.type || ''} ${String(detail?.message || '').slice(0, 200)}`);
   }
+
+  if (perCallDataOut(String(body.system[0].text))) after(() => rememberVoicePrefix(caller.lang, body));
 
   const id = `chatcmpl-${crypto.randomUUID()}`;
   const map = createChunkMapper(id);

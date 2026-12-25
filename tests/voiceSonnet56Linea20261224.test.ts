@@ -20,6 +20,18 @@ test('Luis usa Sonnet 5.6 senza i parametri che il modello rifiuta', () => {
   assert.match(String(out.messages.at(-1)?.content.at(-1)?.text), /^<app_note>.*senza ragionare/);
 });
 
+test('due telefonate diverse hanno la stessa parte in cache, e nome e ora arrivano comunque a Luis', () => {
+  const prompt = (ora: string, nome: string, minuti: number) =>
+    `# Chi sei\nSei Luis. Adesso è: ${ora}.\nha già ricevuto un messaggio di benvenuto (sì). Il numero ce l'hai.\n- Questa chiamata può durare al massimo ${minuti} minuti. Non dirlo.\n` +
+    `Il cliente si chiama ${nome} e l'hai già salutato per nome.\n# Fine disponibilità di oggi\n\nConoscenza: Voya`;
+  const one = toAnthropic({ messages: [{ role: 'system', content: prompt('venerdì 25 dicembre 2026 alle ore 12:19', 'Anna D\'Amico', 15) }] });
+  const two = toAnthropic({ messages: [{ role: 'system', content: prompt('sabato 26 dicembre 2026 alle ore 09:02', 'Li', 4) }] });
+  assert.equal(one.system[0].text, two.system[0].text);
+  assert.doesNotMatch(String(one.system[0].text), /Anna|12:19|15 minuti/);
+  assert.equal(String(one.system[0].text).match(/«Dati di questa telefonata»/g)?.length, 4);
+  assert.match(String(one.system[1].text), /Adesso è: venerdì 25 dicembre 2026 alle ore 12:19\n[\s\S]*15 minuti\n- Il cliente si chiama: Anna D'Amico\n\nConoscenza: Voya/);
+});
+
 test('ogni strumento ha il suo esito subito dopo, anche se il cliente ha parlato prima', () => {
   const out = toAnthropic({
     messages: [

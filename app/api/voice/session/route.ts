@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+import { NextResponse, after } from 'next/server';
 import { clientIpFromRequest } from '@/lib/clientIp';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { checkOriginOrReject } from '@/lib/single-pass/apiHelpers';
@@ -8,6 +8,7 @@ import { buildVoiceWeeklyCatalog } from '@/lib/voice/weeklyCatalog';
 import { VOICE_BUDGET_SEC, readVoiceCall, reserveVoiceMinutes, voiceQuotaKeys } from '@/lib/voice/limit';
 import { voiceCallLang, voiceGreeting } from '@/lib/voice/callLang';
 import { voiceResume } from '@/lib/voice/resumeLine';
+import { warmVoiceModel } from '@/lib/voice/warm';
 import { makeVoiceWaToken, readVoiceWaToken } from '@/lib/voice/whatsappToken';
 import {
   enqueueWhatsappOutboxItem,
@@ -151,6 +152,7 @@ export async function POST(request: Request) {
       const code = { blocked: 'VOICE_BLOCKED', daily: 'VOICE_DAILY', quota: 'VOICE_QUOTA' }[quota.reason];
       return reply({ code, retryAt: quota.retryAt }, 429);
     }
+    after(() => warmVoiceModel(lang));
     const { cards, text } = buildVoiceNyeCatalog(lang);
     const welcome = await enqueueWhatsappOutboxItem({
       kind: 'customer_message',

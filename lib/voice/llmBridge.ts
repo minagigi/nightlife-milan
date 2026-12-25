@@ -9,6 +9,29 @@ const MAX_TOKENS = 2048;
 /** Tutto fino a questa riga è uguale per l'intera chiamata: sta in cache. Dopo c'è solo la conoscenza ripescata a ogni turno. */
 const STABLE_END = '# Fine disponibilità di oggi';
 
+/**
+ * Dati della singola telefonata scritti in mezzo al prompt. Ora e nome diversi facevano rileggere 47.000 token alla prima
+ * risposta di ogni chiamata (25 dic 2026, la pausa dopo il saluto): si spostano in fondo e la parte lunga resta uguale per tutti.
+ */
+const PER_CALL: Array<[RegExp, string, string]> = [
+  [/(Adesso è: )([^\n]{4,80}?)(\.\n)/, 'Adesso è', 'vedi «Dati di questa telefonata»'],
+  [/(messaggio di benvenuto \()([^)\n]{0,40})(\))/, 'Messaggio di benvenuto già arrivato su WhatsApp', 'vedi «Dati di questa telefonata»'],
+  [/(può durare al massimo )(\d{1,3} minuti)(\.)/, 'Durata massima della chiamata', 'i minuti scritti in «Dati di questa telefonata»'],
+  [/(Il cliente si chiama )([^\n]{1,90}?)( e l'hai già salutato)/, 'Il cliente si chiama', '(nome in «Dati di questa telefonata»)'],
+];
+
+export function splitPerCall(stable: string): { text: string; facts: string } {
+  let text = stable;
+  const facts: string[] = [];
+  for (const [find, label, instead] of PER_CALL) {
+    text = text.replace(find, (_all, before: string, value: string, tail: string) => {
+      facts.push(`- ${label}: ${value}`);
+      return before + instead + tail;
+    });
+  }
+  return { text, facts: facts.length ? `# Dati di questa telefonata\n${facts.join('\n')}` : '' };
+}
+
 /** Testo della guida Anthropic per ridurre l'attesa con Sonnet 5.6 (il ragionamento non si può spegnere). */
 const FAST =
   'Use absolutely minimal thinking, however long or hard the request is. Go on instinct and reply immediately. Even one line of thinking is a noticeable delay. The one exception is arithmetic that takes several steps: always work that out in your thinking, using only numbers. Your reply should still be complete.';
@@ -68,10 +91,11 @@ export function toAnthropic(request: ChatRequest) {
 
   const mark = prompt.lastIndexOf(STABLE_END);
   const cut = mark < 0 ? prompt.length : mark + STABLE_END.length;
+  const stable = splitPerCall(prompt.slice(0, cut));
   const system: Block[] = [
-    { type: 'text', text: prompt.slice(0, cut), cache_control: { type: 'ephemeral' } },
+    { type: 'text', text: stable.text, cache_control: { type: 'ephemeral', ttl: '1h' } },
     // La guida lo vuole in fondo a tutto: prima della conoscenza ripescata pesava meno.
-    { type: 'text', text: `${prompt.slice(cut).trim()}\n\n${FAST}`.trim() },
+    { type: 'text', text: [stable.facts, prompt.slice(cut).trim(), FAST].filter(Boolean).join('\n\n') },
   ];
 
   const turns: Turn[] = [];

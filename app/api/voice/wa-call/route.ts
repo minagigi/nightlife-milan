@@ -1,10 +1,11 @@
-import { NextResponse } from 'next/server';
+import { NextResponse, after } from 'next/server';
 import { verifyCrmMachineBearer } from '@/lib/crmApiAuth';
 import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 import { buildVoiceWeeklyCatalog } from '@/lib/voice/weeklyCatalog';
 import { reserveVoiceMinutes } from '@/lib/voice/limit';
 import { voiceCallLang } from '@/lib/voice/callLang';
+import { warmVoiceModel } from '@/lib/voice/warm';
 import { makeVoiceWaToken } from '@/lib/voice/whatsappToken';
 import { isBlockedWhatsappRecipient, normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 
@@ -52,6 +53,7 @@ export async function POST(request: Request) {
       timeStyle: 'short',
       timeZone: 'Europe/Rome',
     }).format(new Date());
+    after(() => warmVoiceModel(lang));
     const token = makeVoiceWaToken(digits, callLang, fullName || 'Cliente WhatsApp', quota.call);
     return reply({
       lang: callLang,
