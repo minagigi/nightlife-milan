@@ -11,6 +11,7 @@ import {
 } from '@/lib/crmCustomer360';
 import { isBlockedWhatsappRecipient, normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import { normalizeEmail } from '@/lib/metaCapi';
+import { runCrmEvents, type CrmEventsResult } from '@/lib/metaCrmEvents';
 import { readIndexedOrderSummariesOnly, updateCrmBlobJson } from '@/lib/single-pass/store';
 
 /**
@@ -222,6 +223,8 @@ export type MetaLeadsSyncResult = {
   failed: number;
   /** Contatti recenti per il Concierge WhatsApp: così non richiede ciò che la persona ha già scritto. */
   leads: FormLead[];
+  /** Fasi dei contatti rimandate a Meta (lib/metaCrmEvents.ts). */
+  crmEvents?: CrmEventsResult;
 };
 
 export async function syncMetaLeads(now = Date.now()): Promise<MetaLeadsSyncResult> {
@@ -271,12 +274,15 @@ export async function syncMetaLeads(now = Date.now()): Promise<MetaLeadsSyncResu
       processed: [...new Set([...(cur?.processed || []), ...done])].slice(-MAX_REMEMBERED),
     }));
   }
+  const reachable = leads.filter((l) => l.whatsapp && !isBlockedWhatsappRecipient(l.whatsapp));
+  const crmEvents = await runCrmEvents(reachable, now);
   return {
     configured: true,
     read: leads.length,
     saved: done.length - skipped,
     skipped,
     failed,
-    leads: leads.filter((l) => l.whatsapp && !isBlockedWhatsappRecipient(l.whatsapp)),
+    leads: reachable,
+    crmEvents,
   };
 }

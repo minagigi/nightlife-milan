@@ -24,7 +24,7 @@ export type MetaServerEvent = {
   action_source: 'website' | 'chat' | 'system_generated';
   event_source_url?: string;
   user_data: Record<string, string | string[]>;
-  custom_data?: MetaCustomData & { order_id?: string };
+  custom_data?: MetaCustomData & { order_id?: string; event_source?: 'crm'; lead_event_source?: string };
 };
 
 export const sha256 = (value: string): string => crypto.createHash('sha256').update(value).digest('hex');
@@ -61,12 +61,19 @@ export function buildCustomerData(customer: {
 
 export { cleanFbCookie };
 
-export async function sendMetaEvents(events: MetaServerEvent[]): Promise<boolean> {
+export type MetaSendResult = { ok: boolean; status: number; code?: number };
+
+/** `lead_id` va scritto come numero, ma 17 cifre superano gli interi sicuri di JavaScript: si toglie solo l'apice. */
+export const metaEventsBody = (events: MetaServerEvent[]): string =>
+  JSON.stringify({ data: events }).replace(/"lead_id":"(\d{15,17})"/g, '"lead_id":$1');
+
+export async function postMetaEvents(events: MetaServerEvent[], attempts = 3): Promise<MetaSendResult> {
   const token = (process.env.META_CAPI_TOKEN || '').trim();
+  let last: MetaSendResult = { ok: false, status: 0 };
   // Solo in produzione: le anteprime di Vercel non devono contare vendite.
-  if (!token || !events.length || process.env.VERCEL_ENV !== 'production') return false;
-  const body = JSON.stringify({ data: events });
-  for (let attempt = 0; attempt < 3; attempt += 1) {
+  if (!token || !events.length || process.env.VERCEL_ENV !== 'production') return last;
+  const body = metaEventsBody(events);
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
     try {
       const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${META_PIXEL_ID}/events`, {
         method: 'POST',
@@ -74,17 +81,21 @@ export async function sendMetaEvents(events: MetaServerEvent[]): Promise<boolean
         body,
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
-      if (res.ok) return true;
+      if (res.ok) return { ok: true, status: res.status };
       const err = (await res.json().catch(() => null)) as { error?: { code?: number; error_subcode?: number } } | null;
       // Solo codici: il testo dell'errore può contenere dati dell'evento.
       console.error('[meta-capi]', events[0].event_name, res.status, err?.error?.code, err?.error?.error_subcode);
-      if (res.status < 500) return false;
+      last = { ok: false, status: res.status, code: err?.error?.code };
+      if (res.status < 500) return last;
     } catch (error) {
+      last = { ok: false, status: 0 };
       console.error('[meta-capi]', events[0].event_name, error instanceof Error ? error.name : 'unknown');
     }
   }
-  return false;
+  return last;
 }
+
+export const sendMetaEvents = async (events: MetaServerEvent[]): Promise<boolean> => (await postMetaEvents(events)).ok;
 
 /** Costruisce il Purchase di un ordine pagato, o null se non va mandato. Funzione pura. */
 export function buildPurchaseEvent(
