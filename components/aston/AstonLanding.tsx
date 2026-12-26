@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Sofia_Sans_Extra_Condensed } from 'next/font/google';
 import EventVenueMap from '@/components/EventVenueMap';
 import type React from 'react';
 import WomenForm from '@/components/ingressi/WomenForm';
@@ -11,9 +10,8 @@ import type { LocaleCode } from '@/lib/i18n/localeRegistry';
 import { INGRESSI_EVENTS } from '@/lib/ingressi';
 import { ASTON_MADISON_BOTTLES, ASTON_MADISON_PRICES, ASTON_MADISON_WA_NUMBER, getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import { astonGuidePath, madisonClubPath } from '@/lib/astonMadison/paths';
+import { sofia } from './font';
 import s from './landing.module.css';
-
-const sofia = Sofia_Sans_Extra_Condensed({ subsets: ['latin'], weight: '900', style: 'italic', variable: '--font-aston', display: 'swap' });
 
 const DIR = '/images/events/aston-madison-2026/landing';
 const MAPS = 'https://www.google.com/maps/search/?api=1&query=Madison%20Milano%2C%20Via%20Giovanni%20da%20Udine%2028%2C%20Milano';
@@ -21,8 +19,8 @@ const GROUPS = ['champagne', 'tequila', 'vodka', 'gin', 'rum_whisky'] as const;
 const LINEUP = [
   { name: 'Willy El Coyote', href: 'https://www.instagram.com/djwillyelcoyote/', key: 'lineup_willy', img: 'dj-willy' },
   { name: 'Racca', href: 'https://www.instagram.com/raccadj/', key: 'lineup_racca', img: 'dj-racca' },
-  // Di Tonino non c'è una foto nostra: si vede il suo Super Privé.
-  { name: 'Tonino Glory', href: 'https://www.instagram.com/tonino_glory/', key: 'lineup_tonino', img: 'prive' },
+  // Di Tonino non c'è una foto nostra: la foto è del Super Privé, e il titolo lo dice. Il suo nome apre la frase.
+  { name: 'Super Privé', href: 'https://www.instagram.com/tonino_glory/', key: 'lineup_tonino', img: 'prive' },
 ] as const;
 
 /** Foto e riga di «cosa succede» che racconta: ogni foto sta accanto alla sua frase. */
@@ -46,7 +44,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
   const nf = new Intl.NumberFormat(getIntlLocale(locale), { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' } as Intl.NumberFormatOptions);
   const waHref = `https://wa.me/${ASTON_MADISON_WA_NUMBER}?text=${encodeURIComponent('Aston × Circle · Madison Milano · 26/12/2026')}`;
   // Giorno e locale nella prima schermata: chi lascia il numero sa dove e quando.
-  const when = new Intl.DateTimeFormat(locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date('2026-12-26T12:00:00Z'));
+  const when = new Intl.DateTimeFormat(locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).formatRange(new Date('2026-12-26T12:00:00Z'), new Date('2026-12-27T12:00:00Z'));
   const links = [
     { href: madisonClubPath(locale), label: c.venue_cta },
     { href: astonGuidePath('g-119', locale), label: c.guide_cta_reggaeton },
@@ -159,7 +157,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
               <thead><tr><th scope="col">{c.th_formula}</th><th scope="col">{c.th_people}</th><th scope="col">{c.th_price}</th></tr></thead>
               <tbody>
                 {ASTON_MADISON_PRICES.map((r) => (
-                  <tr key={r.key} data-in="left"><td>{c[r.key]}</td><td>{r.people}</td><td>{r.eur === 0 ? c.free : nf.format(r.eur)}</td></tr>
+                  <tr key={r.key} data-in="left"><td>{c[r.key]}{r.eur === 0 && <bdi className={s.until}>00:00-01:00</bdi>}</td><td>{r.people}</td><td>{r.eur === 0 ? c.free : nf.format(r.eur)}</td></tr>
                 ))}
               </tbody>
             </table>

@@ -177,6 +177,7 @@ video.media[data-on='true'], canvas.media[data-on='true'] { opacity: 1; }
 .table td:last-child { font-family: var(--display); font-weight: 900; font-style: italic; font-size: 1.9rem; line-height: 0.9; color: #ffd046; }
 .table tbody tr:first-child td { background: #ffbd5c; color: var(--ink); }
 .table tbody tr:first-child td:last-child { color: var(--ink); text-transform: uppercase; }
+.until { display: block; font-size: 0.9375rem; }
 .steps { margin: 20px 0 0; padding-inline-start: 1.3em; list-style: decimal; }
 .steps li { padding: 6px 0 6px 4px; }
 .fold { border-top: 1px solid rgb(255 244 226 / 0.35); }
@@ -288,4 +289,17 @@ video.media[data-on='true'], canvas.media[data-on='true'] { opacity: 1; }
   .palm, .big1, .big2, .sky, .cast, .water i, .send::after { animation: none; }
   .page [data-in] { transition: none; }
   .bar, .send, .cta, .wa { transition: none; }
+}
+
+/* La pagina che si apre alle amiche: stesso tramonto, stesso modulo */
+.friend { background: #d92c93; }
+.friend .ticket { min-height: 60svh; padding-bottom: 44px; }
+.friend .inner { width: 100%; max-width: 512px; margin-inline: auto; }
+.friend h1 { font-size: clamp(2.3rem, 10.5vw, 3.6rem); color: #fff; filter: drop-shadow(0 3px 0 rgb(42 15 99 / 0.85)); }
+.friend .stage { height: clamp(250px, 44svh, 440px); }
+.friend .cast { max-width: 620px; margin-inline: auto; }
+.friend .sky { object-position: 50% 0; }
+@media (min-width: 900px) {
+  .friend .stage { height: 400px; }
+  .friend .ticket { align-content: start; }
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import s from '@/components/aston/landing.module.css';
 import PassCard from '@/components/ingressi/PassCard';
 import type { AstonWomenCopy } from '@/lib/astonMadison/content';
 
@@ -38,18 +39,18 @@ export default function FriendPass({ code, name: initial, offer, copy: c }: {
     }
   };
 
-  const lead = <p className="mb-6 mt-3 text-base leading-relaxed text-[#24201B]">{name ? offer : c.f_lead}</p>;
+  const lead = <p className="mb-5 mt-1 text-lg font-bold leading-snug">{name ? offer : c.f_lead}</p>;
   if (name) return <div role="status">{lead}<PassCard code={code} name={name} note={c.qr_note} /></div>;
   return (
     <form method="post" onSubmit={submit} noValidate className="space-y-4">
       {lead}
       <div>
-        <label htmlFor="amica-nome" className="text-base font-semibold">{c.name}</label>
-        <input id="amica-nome" name="name" autoComplete="name" autoCapitalize="words" maxLength={60} required aria-invalid={Boolean(problem)} aria-describedby={problem ? 'amica-err amica-nota' : 'amica-nota'} className="mt-1.5 block min-h-[52px] w-full rounded-none border border-[#050505]/55 bg-white px-4 text-lg text-[#050505] focus:outline-2 focus:outline-offset-2 focus:outline-[#050505] aria-[invalid=true]:border-[#B91C1C]" />
-        {problem && <p id="amica-err" role="alert" className="mt-1.5 text-sm font-semibold text-[#B91C1C]">{problem}</p>}
-        <p id="amica-nota" className="mt-1.5 text-sm text-[#4A453E]">{c.f_once}</p>
+        <label htmlFor="amica-nome" className="font-extrabold">{c.name}</label>
+        <input id="amica-nome" name="name" autoComplete="name" autoCapitalize="words" maxLength={60} required aria-invalid={Boolean(problem)} aria-describedby={problem ? 'amica-err amica-nota' : 'amica-nota'} className={s.field} />
+        {problem && <p id="amica-err" role="alert" className={s.err}>{problem}</p>}
+        <p id="amica-nota" className="mt-1.5 text-[0.95rem] font-semibold leading-snug">{c.f_once}</p>
       </div>
-      <button disabled={busy} className="min-h-[60px] w-full bg-[#050505] px-6 text-lg font-bold text-[#F6F1E7] disabled:opacity-60">{busy ? c.sending : c.f_submit}</button>
+      <button disabled={busy} aria-busy={busy} className={s.send}>{busy ? c.sending : c.f_submit}</button>
     </form>
   );
 }
