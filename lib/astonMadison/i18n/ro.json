@@ -365,6 +365,10 @@
     "s3_p3_cta": "Revelion latino, reggaeton și hip hop în Milano"
   },
   "women": {
+    "hero_a": "Intrare gratuită pentru fete",
+    "hero_b": "+ băutură gratis",
+    "hero_sub": "Seară Urban & Reggaeton. Gratis până la 1:00.",
+    "steps": ["Scrie numele și numărul", "Primești codul tău QR", "Intră gratis până la 1:00"],
     "h2": "Fete: intrare gratuită, codul QR pe loc",
     "lead": "Gratis cu o băutură dacă intri până la 1:00. Lași numele și numărul și primești aici codul tău QR și câte unul pentru fiecare prietenă.",
     "bottle_t": "Sunteți 5 sau mai multe?",
@@ -373,7 +377,7 @@
     "phone": "Număr de WhatsApp",
     "phone_hint": "Dacă nu e italian, schimbă prefixul +39.",
     "people": "Câte sunteți, cu tine cu tot",
-    "submit": "Primește codurile QR",
+    "submit": "Înscrie-te pe listă",
     "sending": "O clipă…",
     "legal": "Doar pentru femei de peste 18 ani, cu act de identitate. Prin trimitere accepți să primești mesaje pe WhatsApp despre această seară.",
     "err_name": "Scrie numele și prenumele.",

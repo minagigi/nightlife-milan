@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin, reggaeton un hip hop Jaungads Milānā"
   },
   "women": {
+    "hero_a": "Sievietēm ieeja bez maksas",
+    "hero_b": "+ bezmaksas dzēriens",
+    "hero_sub": "Urban & Reggaeton nakts. Bez maksas līdz plkst. 1:00.",
+    "steps": ["Ieraksti vārdu un numuru", "Saņem savu QR kodu", "Ienāc bez maksas līdz plkst. 1:00"],
     "h2": "Meitenēm ieeja bez maksas, QR kods uzreiz",
     "lead": "Bez maksas ar dzērienu, ja ienāc līdz 1:00. Atstāj vārdu un numuru un šeit saņem savu QR kodu un pa vienam katrai draudzenei.",
     "bottle_t": "Vai jūs esat 5 vai vairāk?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp numurs",
     "phone_hint": "Ja numurs nav Itālijas, nomaini kodu +39.",
     "people": "Cik jūs esat, tevi ieskaitot",
-    "submit": "Saņemt QR kodus",
+    "submit": "Pieraksties sarakstā",
     "sending": "Mirklīti…",
     "legal": "Tikai sievietēm no 18 gadu vecuma, ar dokumentu. Nosūtot tu piekrīti saņemt WhatsApp ziņas par šo vakaru.",
     "err_name": "Ieraksti vārdu un uzvārdu.",

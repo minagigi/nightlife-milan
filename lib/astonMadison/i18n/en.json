@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin, reggaeton and hip hop New Year's Eve in Milan"
   },
   "women": {
+    "hero_a": "Free entry for women",
+    "hero_b": "+ free drink",
+    "hero_sub": "Urban & Reggaeton night. Free until 1:00 am.",
+    "steps": ["Enter your name and number", "Get your QR code", "Get in free by 1:00 am"],
     "h2": "Women: free entry, QR code right away",
     "lead": "Free with a drink if you're in by 1:00 am. Leave your name and number and get your QR code here, plus one for each friend.",
     "bottle_t": "Five of you or more?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp number",
     "phone_hint": "Not an Italian number? Change the +39 prefix.",
     "people": "How many of you, including yourself",
-    "submit": "Get the QR codes",
+    "submit": "Get on the list",
     "sending": "One moment…",
     "legal": "Women aged 18 and over only, with ID. By submitting you agree to receive WhatsApp messages about this night.",
     "err_name": "Enter your first and last name.",

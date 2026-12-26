@@ -365,6 +365,10 @@
     "s3_p3_cta": "Oud en Nieuw met latin, reggaeton en hiphop in Milaan"
   },
   "women": {
+    "hero_a": "Gratis entree voor vrouwen",
+    "hero_b": "+ gratis drankje",
+    "hero_sub": "Urban & Reggaeton-avond. Gratis tot 1:00 uur.",
+    "steps": ["Vul je naam en nummer in", "Krijg je QR-code", "Kom voor 1:00 uur gratis binnen"],
     "h2": "Vrouwen: gratis entree, meteen je QR-code",
     "lead": "Gratis met een drankje als je voor 1:00 uur binnen bent. Laat je naam en nummer achter en je krijgt hier je QR-code, plus één voor elke vriendin.",
     "bottle_t": "Zijn jullie met 5 of meer?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp-nummer",
     "phone_hint": "Geen Italiaans nummer? Pas dan +39 aan.",
     "people": "Met hoeveel zijn jullie, jezelf meegeteld",
-    "submit": "Krijg de QR-codes",
+    "submit": "Zet jezelf op de lijst",
     "sending": "Een moment…",
     "legal": "Alleen voor vrouwen vanaf 18 jaar, met legitimatie. Door te versturen ga je akkoord met WhatsApp-berichten over deze avond.",
     "err_name": "Vul je voor- en achternaam in.",

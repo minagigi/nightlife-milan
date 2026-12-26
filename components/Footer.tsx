@@ -127,7 +127,7 @@ export default function Footer({ lang, editorialFields = {} }: FooterProps) {
 
   return (
     <div className="mt-auto w-full">
-      <HideOnCheckout>
+      <HideOnCheckout alsoOn="/aston-circle-madison">
         <NewsletterHub
           lang={lang}
           privacyHref={localizeInternalHref(links.privacy, lang)}

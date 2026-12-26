@@ -365,6 +365,10 @@
     "s3_p3_cta": "Nouvel An latino, reggaeton et hip hop à Milan"
   },
   "women": {
+    "hero_a": "Entrée gratuite pour les filles",
+    "hero_b": "+ verre offert",
+    "hero_sub": "Soirée Urban & Reggaeton. Gratuit jusqu'à 1h00.",
+    "steps": ["Écris ton nom et ton numéro", "Reçois ton QR code", "Entre gratuitement avant 1h00"],
     "h2": "Filles : entrée gratuite, QR tout de suite",
     "lead": "Gratuit avec un verre si tu entres avant 1h00. Tu laisses ton nom et ton numéro, et tu reçois ici ton QR et un pour chaque amie.",
     "bottle_t": "Vous êtes 5 ou plus ?",
@@ -373,7 +377,7 @@
     "phone": "Numéro WhatsApp",
     "phone_hint": "S'il n'est pas italien, change l'indicatif +39.",
     "people": "Combien vous êtes, toi comprise",
-    "submit": "Recevoir les QR",
+    "submit": "Inscris-toi sur la liste",
     "sending": "Un instant…",
     "legal": "Réservé aux femmes majeures, avec une pièce d'identité. En envoyant, tu acceptes de recevoir des messages WhatsApp sur cette soirée.",
     "err_name": "Écris ton prénom et ton nom.",

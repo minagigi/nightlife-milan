@@ -365,6 +365,10 @@
     "s3_p3_cta": "Capodanno latino, reggaeton e hip hop a Milano"
   },
   "women": {
+    "hero_a": "Ingresso donna gratis",
+    "hero_b": "+ drink gratis",
+    "hero_sub": "Serata Urban & Reggaeton. Gratis fino all'1:00.",
+    "steps": ["Scrivi nome e numero", "Ricevi il tuo QR", "Entra gratis entro l'1:00"],
     "h2": "Donne: ingresso gratis, QR subito",
     "lead": "Gratis con un drink entrando entro l'1:00. Lasci nome e numero e ricevi qui il tuo QR, più uno per ogni amica.",
     "bottle_t": "Siete in 5 o più?",
@@ -373,7 +377,7 @@
     "phone": "Numero WhatsApp",
     "phone_hint": "Se non è italiano, cambia il prefisso +39.",
     "people": "Quante siete, te compresa",
-    "submit": "Ricevi i QR",
+    "submit": "Mettiti in lista",
     "sending": "Un momento…",
     "legal": "Solo donne maggiorenni, con un documento. Inviando accetti di ricevere messaggi WhatsApp su questa serata.",
     "err_name": "Scrivi nome e cognome.",

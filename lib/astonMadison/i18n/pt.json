@@ -365,6 +365,10 @@
     "s3_p3_cta": "Réveillon latino, reggaeton e hip hop em Milão"
   },
   "women": {
+    "hero_a": "Entrada grátis para mulheres",
+    "hero_b": "+ bebida grátis",
+    "hero_sub": "Noite Urban & Reggaeton. Grátis até à 1:00.",
+    "steps": ["Escreva seu nome e número", "Receba seu QR", "Entre grátis até a 1h00"],
     "h2": "Mulheres: entrada grátis e QR na hora",
     "lead": "Grátis com um drink para quem entra até a 1h00. Você deixa nome e número e recebe aqui o seu QR e um para cada amiga.",
     "bottle_t": "Vocês são 5 ou mais?",
@@ -373,7 +377,7 @@
     "phone": "Número do WhatsApp",
     "phone_hint": "Se não for italiano, troque o prefixo +39.",
     "people": "Quantas vocês são, contando com você",
-    "submit": "Receber os QR",
+    "submit": "Entre na lista",
     "sending": "Um momento…",
     "legal": "Só mulheres maiores de 18 anos, com documento. Ao enviar, você aceita receber mensagens no WhatsApp sobre esta noite.",
     "err_name": "Escreva seu nome e sobrenome.",

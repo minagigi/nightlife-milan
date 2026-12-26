@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latino, reggaeton a hip hop Silvester v Miláne"
   },
   "women": {
+    "hero_a": "Ženy majú vstup zdarma",
+    "hero_b": "+ drink zdarma",
+    "hero_sub": "Urban & Reggaeton noc. Zdarma do 1:00.",
+    "steps": ["Napíš meno a číslo", "Dostaneš svoj QR kód", "Príď do 1:00 a máš vstup zadarmo"],
     "h2": "Ženy: vstup zadarmo, QR kód hneď",
     "lead": "Zadarmo s drinkom, ak prídeš do 1:00. Necháš meno a číslo a tu dostaneš svoj QR kód a jeden pre každú kamarátku.",
     "bottle_t": "Je vás 5 alebo viac?",
@@ -373,7 +377,7 @@
     "phone": "Číslo na WhatsApp",
     "phone_hint": "Ak nie je talianske, zmeň predvoľbu +39.",
     "people": "Koľko vás bude aj s tebou",
-    "submit": "Získať QR kódy",
+    "submit": "Zapíš sa na zoznam",
     "sending": "Moment…",
     "legal": "Len pre ženy nad 18 rokov, s dokladom. Odoslaním súhlasíš so správami na WhatsAppe o tomto večere.",
     "err_name": "Napíš meno a priezvisko.",

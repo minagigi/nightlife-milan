@@ -221,7 +221,7 @@ export default function WhatsAppFloating({
     };
   }, [pathname, syncVoiceDock]);
 
-  // Mentre il modulo delle donne (Aston) passa nella parte bassa dello schermo il tasto coprirebbe «Ricevi i QR».
+  // Mentre il modulo delle donne (Aston) passa nella parte bassa dello schermo il tasto coprirebbe «Mettiti in lista».
   useEffect(() => {
     setOverForm(false);
     const box = document.getElementById('donne');

@@ -365,6 +365,10 @@
     "s3_p3_cta": "Oíche Chinn Bliana latin, reggaeton agus hip hop i Milano"
   },
   "women": {
+    "hero_a": "Cead isteach saor do mhná",
+    "hero_b": "+ deoch saor in aisce",
+    "hero_sub": "Oíche Urban & Reggaeton. Saor in aisce go dtí 1:00.",
+    "steps": ["Scríobh d'ainm agus d'uimhir", "Faigh do chód QR", "Tar isteach saor in aisce faoi 1:00"],
     "h2": "Mná: cead isteach saor in aisce, cód QR láithreach",
     "lead": "Saor in aisce le deoch má bhíonn tú istigh faoi 1:00. Fág d'ainm agus d'uimhir agus gheobhaidh tú do chód QR anseo, agus ceann do gach cara.",
     "bottle_t": "An bhfuil cúigear nó níos mó agaibh ann?",
@@ -373,7 +377,7 @@
     "phone": "Uimhir WhatsApp",
     "phone_hint": "Mura uimhir Iodálach í, athraigh an réimír +39.",
     "people": "Cé mhéad agaibh atá ann, tú féin san áireamh",
-    "submit": "Faigh na cóid QR",
+    "submit": "Cuir d'ainm ar an liosta",
     "sending": "Nóiméad amháin…",
     "legal": "Mná os cionn 18 mbliana amháin, le cárta aitheantais. Trí seo a sheoladh glacann tú le teachtaireachtaí WhatsApp faoin oíche seo.",
     "err_name": "Scríobh d'ainm agus do shloinne.",

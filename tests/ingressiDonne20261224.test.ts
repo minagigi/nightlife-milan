@@ -158,8 +158,13 @@ test('modulo e pagina dell’amica in 35 lingue, senza più «solo su WhatsApp»
     assert.deepEqual(Object.keys(d.women), keys, f);
     for (const k of keys) {
       const want = k === 'done' || k === 'f_title' ? ['{name}'] : k === 'friend_n' ? ['{n}'] : [];
-      assert.ok(d.women[k].trim() && !d.women[k].includes('—'), `${f} ${k}`);
-      assert.deepEqual(d.women[k].match(/\{\w+\}/g) || [], want, `${f} ${k}`);
+      // «steps» sono i tre passi sotto il modulo: valgono le stesse regole, uno per uno.
+      const texts: string[] = [d.women[k]].flat();
+      assert.equal(texts.length, k === 'steps' ? 3 : 1, `${f} ${k}`);
+      for (const text of texts) {
+        assert.ok(text.trim() && !text.includes('—'), `${f} ${k}`);
+        assert.deepEqual(text.match(/\{\w+\}/g) || [], want, `${f} ${k}`);
+      }
     }
     const line = d.event.shortDescription.slice(-35);
     for (const text of [d.event.seoSummary, d.g119.p, d.g119.faq_a, d.guide.s1_proposal_p, d.guide.s6_p1, d.venue.event_p]) assert.ok(text.endsWith(line), f);

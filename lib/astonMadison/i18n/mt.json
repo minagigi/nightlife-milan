@@ -365,6 +365,10 @@
     "s3_p3_cta": "L-Ewwel tas-Sena latin, reggaeton u hip hop f'Milan"
   },
   "women": {
+    "hero_a": "Dħul b'xejn għan-nisa",
+    "hero_b": "+ xarba b'xejn",
+    "hero_sub": "Lejla Urban & Reggaeton. B'xejn sas-1:00.",
+    "steps": ["Ikteb ismek u n-numru", "Ħu l-QR tiegħek", "Idħol b'xejn sas-1:00"],
     "h2": "Nisa: dħul b'xejn, QR minnufih",
     "lead": "B'xejn b'xarba jekk tkun ġewwa sas-1:00. Ħalli ismek u n-numru tiegħek u hawn tirċievi l-QR tiegħek u wieħed għal kull ħabiba.",
     "bottle_t": "Intom 5 jew aktar?",
@@ -373,7 +377,7 @@
     "phone": "Numru tal-WhatsApp",
     "phone_hint": "Jekk mhux Taljan, ibdel il-prefiss +39.",
     "people": "Kemm intom, inkluża int",
-    "submit": "Ħu l-QR",
+    "submit": "Niżżel ismek fil-lista",
     "sending": "Mument…",
     "legal": "Għal nisa li għalqu t-18-il sena biss, b'dokument tal-identità. Meta tibgħat taċċetta li tirċievi messaġġi fuq WhatsApp dwar din il-lejla.",
     "err_name": "Ikteb ismek u kunjomok.",

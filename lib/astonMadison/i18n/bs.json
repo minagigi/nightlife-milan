@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latino, reggaeton i hip hop doček Nove godine u Milanu"
   },
   "women": {
+    "hero_a": "Besplatan ulaz za djevojke",
+    "hero_b": "+ besplatno piće",
+    "hero_sub": "Urban & Reggaeton večer. Besplatno do 1:00.",
+    "steps": ["Upiši ime i broj", "Dobijaš svoj QR kod", "Uđi besplatno do 1:00"],
     "h2": "Djevojke: ulaz besplatan, QR odmah",
     "lead": "Besplatno uz piće ako uđeš do 1:00. Ostavi ime i broj i ovdje dobijaš svoj QR i po jedan za svaku prijateljicu.",
     "bottle_t": "Ima vas 5 ili više?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp broj",
     "phone_hint": "Ako broj nije italijanski, promijeni pozivni broj +39.",
     "people": "Koliko vas je, zajedno s tobom",
-    "submit": "Preuzmi QR kodove",
+    "submit": "Upiši se na spisak",
     "sending": "Samo trenutak…",
     "legal": "Samo za punoljetne djevojke, uz lični dokument. Slanjem pristaješ na WhatsApp poruke o ovoj večeri.",
     "err_name": "Upiši ime i prezime.",

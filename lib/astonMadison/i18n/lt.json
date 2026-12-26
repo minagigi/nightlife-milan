@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin, reggaeton ir hip hop Naujieji metai Milane"
   },
   "women": {
+    "hero_a": "Moterims įėjimas nemokamas",
+    "hero_b": "+ nemokamas gėrimas",
+    "hero_sub": "Urban & Reggaeton vakaras. Nemokamai iki 1:00.",
+    "steps": ["Įrašyk vardą ir numerį", "Gauk savo QR kodą", "Įeik nemokamai iki 1:00"],
     "h2": "Merginoms įėjimas nemokamas, QR kodas iškart",
     "lead": "Nemokamai su gėrimu, jei įeisi iki 1:00. Palik vardą ir numerį ir čia gausi savo QR kodą bei po vieną kiekvienai draugei.",
     "bottle_t": "Jūsų 5 ar daugiau?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp numeris",
     "phone_hint": "Jei numeris ne itališkas, pakeisk kodą +39.",
     "people": "Kiek jūsų bus kartu su tavimi",
-    "submit": "Gauti QR kodus",
+    "submit": "Įsirašyk į sąrašą",
     "sending": "Akimirką…",
     "legal": "Tik moterims nuo 18 metų, su dokumentu. Išsiųsdama sutinki gauti WhatsApp žinutes apie šį vakarą.",
     "err_name": "Įrašyk vardą ir pavardę.",

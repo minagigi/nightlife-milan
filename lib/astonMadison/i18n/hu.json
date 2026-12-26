@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin, reggaeton és hip hop szilveszter Milánóban"
   },
   "women": {
+    "hero_a": "Nőknek ingyenes belépés",
+    "hero_b": "+ ingyen ital",
+    "hero_sub": "Urban & Reggaeton est. Ingyenes 1:00-ig.",
+    "steps": ["Írd be a neved és a számod", "Megkapod a QR-kódodat", "Gyere be ingyen 1:00-ig"],
     "h2": "Lányoknak ingyenes belépő, QR-kód azonnal",
     "lead": "Ingyenes egy itallal, ha 1:00-ig bent vagy. Add meg a neved és a számod, és itt megkapod a QR-kódodat, meg egyet-egyet minden barátnődnek.",
     "bottle_t": "Öten vagytok, vagy többen?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp-szám",
     "phone_hint": "Ha nem olasz szám, írd át a +39-es előhívót.",
     "people": "Hányan vagytok veled együtt",
-    "submit": "Kérem a QR-kódokat",
+    "submit": "Iratkozz fel a listára",
     "sending": "Egy pillanat…",
     "legal": "Csak 18 éven felüli nőknek, igazolvánnyal. A küldéssel elfogadod, hogy WhatsApp-üzeneteket kapj erről az estéről.",
     "err_name": "Írd be a teljes neved.",

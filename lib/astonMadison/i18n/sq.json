@@ -365,6 +365,10 @@
     "s3_p3_cta": "Viti i Ri latin, reggaeton dhe hip hop në Milano"
   },
   "women": {
+    "hero_a": "Hyrje falas për vajzat",
+    "hero_b": "+ pije falas",
+    "hero_sub": "Natë Urban & Reggaeton. Falas deri në 1:00.",
+    "steps": ["Shkruaj emrin dhe numrin", "Merr QR-në tënde", "Hyr falas deri në 1:00"],
     "h2": "Vajzat: hyrje falas, QR menjëherë",
     "lead": "Falas me një pije nëse hyn deri në 1:00. Lër emrin dhe numrin dhe merr këtu QR-në tënde dhe nga një për çdo shoqe.",
     "bottle_t": "Jeni 5 ose më shumë?",
@@ -373,7 +377,7 @@
     "phone": "Numri i WhatsApp-it",
     "phone_hint": "Nëse nuk është italian, ndrysho prefiksin +39.",
     "people": "Sa jeni, bashkë me ty",
-    "submit": "Merr QR-të",
+    "submit": "Regjistrohu në listë",
     "sending": "Një moment…",
     "legal": "Vetëm për femra mbi 18 vjeç, me dokument. Duke e dërguar pranon të marrësh mesazhe në WhatsApp për këtë mbrëmje.",
     "err_name": "Shkruaj emrin dhe mbiemrin.",

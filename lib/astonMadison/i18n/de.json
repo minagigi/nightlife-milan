@@ -365,6 +365,10 @@
     "s3_p3_cta": "Silvester mit Latin, Reggaeton und Hip-Hop in Mailand"
   },
   "women": {
+    "hero_a": "Freier Eintritt für Frauen",
+    "hero_b": "+ Gratis-Drink",
+    "hero_sub": "Urban & Reggaeton Night. Gratis bis 1:00 Uhr.",
+    "steps": ["Name und Nummer eintragen", "QR-Code bekommen", "Bis 1:00 Uhr gratis rein"],
     "h2": "Frauen: freier Eintritt, QR-Code sofort",
     "lead": "Gratis mit einem Drink, wenn du bis 1:00 Uhr da bist. Name und Nummer eintragen, und du bekommst hier deinen QR-Code und einen für jede Freundin.",
     "bottle_t": "Seid ihr zu fünft oder mehr?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp-Nummer",
     "phone_hint": "Keine italienische Nummer? Dann ändere die Vorwahl +39.",
     "people": "Wie viele seid ihr, dich mitgezählt",
-    "submit": "QR-Codes holen",
+    "submit": "Setz dich auf die Liste",
     "sending": "Einen Moment…",
     "legal": "Nur für Frauen ab 18, mit Ausweis. Mit dem Absenden stimmst du WhatsApp-Nachrichten zu diesem Abend zu.",
     "err_name": "Trag deinen Vor- und Nachnamen ein.",

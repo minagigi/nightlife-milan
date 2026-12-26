@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin-, reggaeton- og hipphopp-áramót í Mílanó"
   },
   "women": {
+    "hero_a": "Frítt inn fyrir konur",
+    "hero_b": "+ frír drykkur",
+    "hero_sub": "Urban & Reggaeton kvöld. Frítt til kl. 1:00.",
+    "steps": ["Skrifaðu nafn og númer", "Fáðu QR-kóðann þinn", "Frítt inn fyrir kl. 1:00"],
     "h2": "Konur: frítt inn og QR-kóði strax",
     "lead": "Frítt með drykk ef þú ert komin inn fyrir 1:00. Skildu eftir nafn og númer og þú færð QR-kóðann þinn hér og einn fyrir hverja vinkonu.",
     "bottle_t": "Eruð þið 5 eða fleiri?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp-númer",
     "phone_hint": "Ef númerið er ekki ítalskt skaltu breyta landsnúmerinu +39.",
     "people": "Hvað eruð þið margar, að þér meðtalinni",
-    "submit": "Fá QR-kóðana",
+    "submit": "Skráðu þig á listann",
     "sending": "Augnablik…",
     "legal": "Aðeins fyrir konur 18 ára og eldri, með skilríki. Með því að senda samþykkir þú að fá WhatsApp-skilaboð um þetta kvöld.",
     "err_name": "Skrifaðu fullt nafn.",

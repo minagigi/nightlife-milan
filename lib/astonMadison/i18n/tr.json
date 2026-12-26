@@ -365,6 +365,10 @@
     "s3_p3_cta": "Milano'da latin, reggaeton ve hip hop yılbaşı"
   },
   "women": {
+    "hero_a": "Kadınlara giriş ücretsiz",
+    "hero_b": "+ ücretsiz içki",
+    "hero_sub": "Urban & Reggaeton gecesi. Saat 1:00'e kadar ücretsiz.",
+    "steps": ["Adını ve numaranı yaz", "QR kodunu al", "Saat 1:00'e kadar ücretsiz gir"],
     "h2": "Kadınlara giriş ücretsiz, QR hemen burada",
     "lead": "Saat 1:00'e kadar girersen bir içkiyle birlikte ücretsiz. Adını ve numaranı bırak, kendi QR kodunu ve her arkadaşın için bir tane buradan al.",
     "bottle_t": "5 kişi veya daha fazla mısınız?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp numarası",
     "phone_hint": "İtalyan numarası değilse +39 kodunu değiştir.",
     "people": "Sen dahil kaç kişisiniz",
-    "submit": "QR kodlarını al",
+    "submit": "Listeye yazıl",
     "sending": "Bir saniye…",
     "legal": "Yalnızca 18 yaşından büyük kadınlar, kimlikle. Göndererek bu geceyle ilgili WhatsApp mesajları almayı kabul edersin.",
     "err_name": "Adını ve soyadını yaz.",

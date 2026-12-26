@@ -365,6 +365,10 @@
     "s3_p3_cta": "Ladina, reggaetoni ja hiphopi aastavahetus Milanos"
   },
   "women": {
+    "hero_a": "Naistele sissepääs tasuta",
+    "hero_b": "+ tasuta jook",
+    "hero_sub": "Urban & Reggaeton õhtu. Tasuta kella 1:00-ni.",
+    "steps": ["Kirjuta nimi ja number", "Saad oma QR-koodi", "Tasuta sisse kella 1:00-ni"],
     "h2": "Naised: tasuta sissepääs, QR-kood kohe",
     "lead": "Tasuta koos joogiga, kui jõuad sisse kella 1:00-ks. Jäta nimi ja number ning saad siit oma QR-koodi ja ühe igale sõbrannale.",
     "bottle_t": "Kas teid on 5 või rohkem?",
@@ -373,7 +377,7 @@
     "phone": "WhatsAppi number",
     "phone_hint": "Kui number pole Itaalia oma, muuda suunakoodi +39.",
     "people": "Mitu teid on koos sinuga",
-    "submit": "Võta QR-koodid",
+    "submit": "Pane end nimekirja",
     "sending": "Üks hetk…",
     "legal": "Ainult vähemalt 18-aastastele naistele, dokument kaasas. Saates nõustud selle peo kohta WhatsAppi sõnumeid saama.",
     "err_name": "Kirjuta ees- ja perekonnanimi.",

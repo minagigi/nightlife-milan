@@ -365,6 +365,10 @@
     "s3_p3_cta": "Latin-, reggaeton- og hiphop-nytår i Milano"
   },
   "women": {
+    "hero_a": "Gratis entré for kvinder",
+    "hero_b": "+ gratis drink",
+    "hero_sub": "Urban & Reggaeton-aften. Gratis indtil kl. 1:00.",
+    "steps": ["Skriv navn og nummer", "Få din QR-kode", "Kom gratis ind senest kl. 1:00"],
     "h2": "Kvinder: gratis entré, QR-kode med det samme",
     "lead": "Gratis med en drink, hvis du er inde senest kl. 1:00. Skriv navn og nummer, så får du din QR-kode her og en til hver veninde.",
     "bottle_t": "Er I 5 eller flere?",
@@ -373,7 +377,7 @@
     "phone": "WhatsApp-nummer",
     "phone_hint": "Er det ikke italiensk, så ret landekoden +39.",
     "people": "Hvor mange er I, dig selv medregnet",
-    "submit": "Få QR-koderne",
+    "submit": "Skriv dig på listen",
     "sending": "Et øjeblik…",
     "legal": "Kun for kvinder over 18 år, med id. Når du sender, siger du ja til WhatsApp-beskeder om denne aften.",
     "err_name": "Skriv for- og efternavn.",

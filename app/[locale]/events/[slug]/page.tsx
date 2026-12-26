@@ -122,6 +122,7 @@ import AstonMadisonEventSection, { AstonMadisonQuickFacts } from '@/components/A
 import { getFooterCopy } from '@/lib/footerLocaleCopy';
 import { INGRESSI_EVENTS } from '@/lib/ingressi';
 import WomenForm from '@/components/ingressi/WomenForm';
+import AstonLanding from '@/components/aston/AstonLanding';
 import { ASTON_MADISON_EVENT_ID, ASTON_MADISON_WA_NUMBER, getAstonMadisonCopy } from '@/lib/astonMadison/content';
 import { ASTON_MADISON_GALLERY_KEYS, astonMadisonGalleryAlt, astonMadisonSchemaPatch } from '@/lib/astonMadison/schema';
 import { getEventBySlug, getVenueById, getPerformerById } from '@/lib/data';
@@ -1683,6 +1684,28 @@ export default async function EventPage({ params }: Props) {
     (event.pricing.entry === null
       ? eventText(locale, 'On request', 'Su richiesta', 'Sob consulta')
       : entryText || ss17.pricesLabel);
+
+  // Aston (Luigi, 26 dic 2026): pagina d'arrivo delle inserzioni, con offerta e modulo in prima schermata.
+  if (isAstonMadison) {
+    return (
+      <>
+        {[eventSchema, breadcrumbSchema].map((schema, i) => (
+          <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+        ))}
+        <AstonLanding
+          locale={locale as LocaleCode}
+          title={title}
+          prefix={localePrefix(locale)}
+          privacy={{ href: `${localePrefix(locale)}/privacy`, label: getFooterCopy(locale as LocaleCode).privacy }}
+          crumbs={[
+            { href: localePrefix(locale) || '/', label: 'Nightlife Milan' },
+            { href: `${localePrefix(locale)}/${getLocalizedDir35('events', locale)}`, label: getTocLabel35(locale, 'related') },
+            { href: venueHref, label: venueName },
+          ]}
+        />
+      </>
+    );
+  }
 
   return (
     <>

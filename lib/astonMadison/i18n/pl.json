@@ -365,6 +365,10 @@
     "s3_p3_cta": "Sylwester latino, reggaeton i hip hop w Mediolanie"
   },
   "women": {
+    "hero_a": "Kobiety wchodzą za darmo",
+    "hero_b": "+ darmowy drink",
+    "hero_sub": "Noc Urban & Reggaeton. Za darmo do 1:00.",
+    "steps": ["Wpisz imię i numer", "Odbierz swój kod QR", "Wejdź za darmo do 1:00"],
     "h2": "Kobiety: wstęp za darmo, kod QR od razu",
     "lead": "Za darmo z drinkiem, jeśli wejdziesz do 1:00. Zostaw imię i numer, a tutaj dostaniesz swój kod QR i po jednym dla każdej koleżanki.",
     "bottle_t": "Jest was 5 lub więcej?",
@@ -373,7 +377,7 @@
     "phone": "Numer WhatsApp",
     "phone_hint": "Jeśli numer nie jest włoski, zmień prefiks +39.",
     "people": "Ile was będzie, razem z tobą",
-    "submit": "Odbierz kody QR",
+    "submit": "Zapisz się na listę",
     "sending": "Chwileczkę…",
     "legal": "Tylko dla pełnoletnich kobiet, z dokumentem. Wysyłając, zgadzasz się na wiadomości na WhatsAppie o tej imprezie.",
     "err_name": "Wpisz imię i nazwisko.",
