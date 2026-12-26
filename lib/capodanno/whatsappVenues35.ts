@@ -278,7 +278,7 @@ const IT: WaLocaleDict = {
     'DJ set internazionale House & Commerciale fino alle 05:00',
   ],
   gattopardoSource: 'Listino ufficiale confermato Il Gattopardo Milano (22:30–05:00): tavoli a 600€ a persona di minimum spending con prepagamento 100% (prenotazione + biglietto + bottiglie); Cupole e Tavolo Centrale su richiesta.',
-  gardaDesc: 'Capodanno sul Lago di Garda al JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda / Desenzano · format Just Me in Rouge): dalle 20:30 Gran Cenone servito (130€, esaurito) o Buffet in piedi (70€), dalle 22:30 Ticket Club con 1 drink (25€), oltre a tavoli Dance Floor (650€), Privé Ploom (900€), Stool (1.200€), Armand (1.200€) e VIP (2.000€). Tariffe di riferimento soggette a conferma.',
+  gardaDesc: 'Capodanno sul Lago di Garda al JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda / Desenzano · format Just Me in Rouge): dalle 20:30 Gran Cenone servito (130€, esaurito) o Buffet in piedi (70€), dalle 22:30 Ticket Club con 1 drink (25€), oltre a tavoli Dance Floor (650€), Privé Ploom (900€), Stool (1.200€), Armand (1.200€) e VIP (2.000€).',
   gardaFormat: 'Just Me in Rouge · Dinner Live & Singing Show + Club fino alle 05:00 (21+)',
   gardaClub: 'Ingresso Club + 1 Drink (dalle 22:30)',
   gardaBuffet: 'Buffet di Gala in Piedi (dalle 20:30)',
@@ -440,7 +440,7 @@ const EN: WaLocaleDict = {
     'International House & Commercial DJ set through 05:00',
   ],
   gattopardoSource: 'Confirmed 2027 rate card for Il Gattopardo Milan (22:30–05:00): €600 per person minimum spend VIP tables (100% prepayment covering ticket, booking & bottles); Dome & Center tables upon request.',
-  gardaDesc: 'Lake Garda New Year’s Eve at JustMe Garda Lake (Lonato / Desenzano · Just Me in Rouge): from 20:30 Gala Dinner (€130, sold out) or Standing Buffet (€70), from 22:30 Club Entry + 1 Drink (€25), plus Dance Floor (€650), Privé Ploom (€900), Stool (€1,200), Armand (€1,200) and VIP (€2,000) tables. Benchmark rates subject to venue confirmation.',
+  gardaDesc: 'Lake Garda New Year’s Eve at JustMe Garda Lake (Lonato / Desenzano · Just Me in Rouge): from 20:30 Gala Dinner (€130, sold out) or Standing Buffet (€70), from 22:30 Club Entry + 1 Drink (€25), plus Dance Floor (€650), Privé Ploom (€900), Stool (€1,200), Armand (€1,200) and VIP (€2,000) tables.',
   gardaFormat: 'Just Me in Rouge · Dinner Live & Singing Show + Club until 05:00 (21+)',
   gardaClub: 'Club Entry + 1 Drink (from 22:30)',
   gardaBuffet: 'Standing Gala Buffet (from 20:30)',
@@ -654,7 +654,7 @@ function buildNativeDict(s: NativeLocaleSeed): WaLocaleDict {
       `00:30 – 05:00 · House & Commercial`,
     ],
     gattopardoSource: `${s.confirmedTag} · Il Gattopardo ${s.milano}: 600€ ${s.perPerson}.`,
-    gardaDesc: `${s.nyePrefix} · JustMe Garda Lake (Just Me in Rouge · ${s.dec31}): 25€ · 70€ · 650€–2.000€. ${s.benchmarkTag}.`,
+    gardaDesc: `${s.nyePrefix} · JustMe Garda Lake (Just Me in Rouge · ${s.dec31}): 25€ · 70€ · 650€–2.000€.`,
     gardaFormat: 'Just Me in Rouge · 20:30 – 05:00 (21+)',
     gardaClub: `${s.afterDinnerLabel} (22:30)`,
     gardaBuffet: `${s.buffetLabel} (20:30)`,
@@ -1627,28 +1627,30 @@ function buildArmaniTba(t: WaLocaleDict): CapodannoLocalizedEventContent {
   };
 }
 
+// Listino Garda ufficiale (Xceed, 26 dic 2026): via la coda «tariffa da confermare» delle altre schede.
+const senzaConferma = (d: string) => d.split(' · ')[0].replace(/[.。]?$/, '.');
+
 function buildGarda(t: WaLocaleDict): CapodannoLocalizedEventContent {
   const tiers: CapodannoEventTier[] = [
-    { label: t.gardaClub, price: `${t.fromWord} 25€`, details: t.clubDetails },
-    { label: t.gardaBuffet, price: '70€', details: t.buffetDetails },
-    { label: t.gardaGala, price: '130€ · Sold out', details: t.galaDetails },
+    { label: t.gardaClub, price: '25€', details: senzaConferma(t.clubDetails) },
+    { label: t.gardaBuffet, price: '70€', details: senzaConferma(t.buffetDetails) },
+    { label: t.gardaGala, price: '130€ · Sold out', details: senzaConferma(t.galaDetails) },
     { label: t.gardaTables, price: '650€ – 2.000€', details: 'Dance Floor 650€ · Privé Ploom 900€ · Stool 1.200€ · Armand 1.200€ · VIP 2.000€' },
   ];
   return {
     title: `${t.nyePrefix} JustMe Garda Lake · Just Me in Rouge`,
-    subtitle: `Via Lavagnone 13, Lonato del Garda (BS) · 20:30 – 05:00 · ${t.benchmarkTag}`,
+    subtitle: `Via Lavagnone 13, Lonato del Garda (BS) · 20:30 – 05:00`,
     description: t.gardaDesc,
     musicAndFormat: t.gardaFormat,
     dressCode: t.dressCodeElegant,
-    priceSummary: `${t.fromWord} 25€ · 70€ · 130€ · VIP 650€–2.000€`,
+    priceSummary: `25€ · 70€ · 130€ (sold out) · VIP 650€–2.000€`,
     tiers,
     highlights: [
       'JustMe Garda Lake · Via Lavagnone 13, Lonato del Garda / Desenzano',
       t.gardaFormat,
-      t.benchmarkTag,
       t.whatsappBook,
     ],
-    sourceBasis: t.benchmarkDisclaimer,
+    sourceBasis: `${t.whatsappBook}.`,
     offerPricesEur: [25, 70, 650, 900, 1200, 2000],
   };
 }
