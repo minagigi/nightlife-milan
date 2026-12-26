@@ -603,7 +603,7 @@ function renderJustMeGardaLake2027Guide(locale: LocaleCode): RenderedGuide {
     [
       ['JustMe Garda Lake (Just Me in Rouge)', 'Via Lavagnone 13 · Lonato del Garda (A4 Desenzano)', `${ui.gala}, ${ui.buffet} & ${ui.vip}`, `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 650-2.000 EUR`, linkTag(garNye, lx.gar_anc, locale)],
       ['Terme di Sirmione · Aquaria SPA', 'Piazza Don A. Piatti 1 · Sirmione (15 min)', 'SPA 19:00 - 03:00', '198 EUR (19:00 - 03:00)', linkTag(sirmioneNye, tl.statusConfirmed, locale)],
-      ['Coco Beach & Sesto Senso Garda', 'Via Catullo 5 · Lonato / Desenzano (BS)', `${ui.gala} & ${ui.club}`, `15-25 EUR ${ui.club} · 120-150 EUR ${ui.gala}`, linkTag(cocoNye, tl.statusBenchmark, locale)],
+      ['Coco Beach & Sesto Senso Garda', 'Via Catullo 5 · Lonato / Desenzano (BS)', `${ui.gala} & ${ui.club}`, `15-25 EUR ${ui.club} · 150 EUR ${ui.gala}`, linkTag(cocoNye, tl.statusBenchmark, locale)],
       ['Villa Fenaroli Palace Hotel', 'Via Giuseppe Mazzini 14 · Rezzato (BS)', ui.nobleVillaGala, `100 EUR ${ui.adults} · 50 EUR ${ui.kids310}`, linkTag(fenaroliNye, tl.statusConfirmed, locale)],
       ['Number One Disco Franciacorta', 'Via Provinciale 1/B · Corte Franca (BS)', '22:00 - 05:30', `${ui.presale} & ${ui.vip} · WhatsApp +39 351 912 7047`, linkTag(num1Nye, tl.statusConfirmed, locale)],
       ['Just Me Milano · Torre Branca', 'Viale Luigi Camoens 2 · Parco Sempione', 'The Great Gatsby · Torre Branca', `80 → 96 EUR ${ui.club} · 300 → 360 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 600-5.000 EUR`, linkTag(jmMiNye, tl.statusConfirmed, locale)],

@@ -1190,8 +1190,8 @@ const CAPODANNO_FLAGSHIP_EVENTS_FALLBACK = [
     priceFromEur: 40,
     titleIt: 'Capodanno MIB Milano 2027 · Gran Galà in Piazza Affari',
     titleEn: 'MIB Milan NYE 2027 · Grand Gala at Piazza Affari',
-    summaryIt: 'Dopo 00:00 40€ · Brindisi 50€ · Buffet 70€ · Cenone 160€ · Tavoli 300–1.200€',
-    summaryEn: 'After 00:00 €40 · Toast €50 · Buffet €70 · Gala Dinner €160 · Tables €300–€1,200',
+    summaryIt: 'Dopo 00:00 40€ · Brindisi 50€ · Buffet 80€ · Cenone 160€ · Tavoli 300–1.200€',
+    summaryEn: 'After 00:00 €40 · Toast €50 · Buffet €80 · Gala Dinner €160 · Tables €300–€1,200',
     searchTerms: 'capodanno mib milano piazza affari via gaetano negri 10 duomo',
   },
   {

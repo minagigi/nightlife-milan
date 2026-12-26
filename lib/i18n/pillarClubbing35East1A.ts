@@ -849,7 +849,7 @@ export const CLUBBING_PILLAR_EAST_1A: Record<'bg' | 'hr' | 'cs' | 'el' | 'hu', C
         'Magazzini Generali: 2000-es évek bulija 30 EUR áron, VIP asztalok 900 EUR-ig',
         'Pelledoca Milano: fix 120 EUR menü DOCG borokkal és diszkónyitással 00:30-kor',
         'TOM. The Ordinary Market: House és Nu-Disco; szilveszteri árak WhatsAppon',
-        'JustMe Garda Lake: partner klub Sirmione mellett már 20 EUR-tól hajnal 05:00-ig',
+        'JustMe Garda Lake: partner klub Sirmione mellett már 25 EUR-tól hajnal 05:00-ig',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Klubok Milánó Kalauz',

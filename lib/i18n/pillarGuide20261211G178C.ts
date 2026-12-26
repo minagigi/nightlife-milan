@@ -10,7 +10,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s1_intro": "Distanza qasira, għażla wiesgħa u għaxar għażliet ta' prezz",
     "lead_pre": "Min jiġi minn Milan u jfittex lejl ta' Sena l-Ġdida ħdejn l-ilma jibda mill-aqwa għażla ta' dan il-lag, jiġifieri",
     "lead_post": "f'Via Lavagnone 13, Lonato del Garda, ftit passi mill-ħruġ ta' Desenzano tal-A4. Il-format jismu Just Me in Rouge Dinner & Dance u jqassam erba' formuli: id-dopocena għal 25 EUR, ir-Royal Buffet għal 70 EUR, il-Gran Cenone servut għal 130 EUR u t-Tavoli VIP Privé minn 650 sa 2.000 EUR. Ir-riżervazzjoni ssir biss bil-karta fuq nightlifemilan.com, bis-Servizz ta' Konċerġerija u Spejjeż tat-Tranżazzjoni (20%) fil-checkout, u jaħdmu Apple Pay, Google Pay, Klarna u Scalapay.",
-    "deep_p2": "Il-Lago di Garda huwa l-ikbar lag tal-Italja u l-ġenb tal-ilsien t'isfel tiegħu, bejn Desenzano, Sirmione u Peschiera, jiġbor f'ċirku żgħir kważi kull tip ta' lejl ta' Sena l-Ġdida li wieħed jista' jixtieq. Min iħobb id-danza jsib il-pista ta' Lonato, min iħobb il-kwiet jipprenota l-ilma sħun tat-Terme di Sirmione, u min irid jiċċelebra bl-eleganza jaqbad villa jew lukanda b'veduta fuq il-lag. Dak li jgħodd hu li l-prezzijiet jibdew minn 20 EUR u jilħqu l-livell VIP, hekk li l-grupp kollu, kemm jekk huwa żgħir kemm jekk kbir, isib postu mingħajr kompromessi.",
+    "deep_p2": "Il-Lago di Garda huwa l-ikbar lag tal-Italja u l-ġenb tal-ilsien t'isfel tiegħu, bejn Desenzano, Sirmione u Peschiera, jiġbor f'ċirku żgħir kważi kull tip ta' lejl ta' Sena l-Ġdida li wieħed jista' jixtieq. Min iħobb id-danza jsib il-pista ta' Lonato, min iħobb il-kwiet jipprenota l-ilma sħun tat-Terme di Sirmione, u min irid jiċċelebra bl-eleganza jaqbad villa jew lukanda b'veduta fuq il-lag. Dak li jgħodd hu li l-prezzijiet jibdew minn 25 EUR u jilħqu l-livell VIP, hekk li l-grupp kollu, kemm jekk huwa żgħir kemm jekk kbir, isib postu mingħajr kompromessi.",
     "deep_p3": "It-tieni pass huwa li tagħżel il-ġenb tal-lag skont il-kumpanija tiegħek. Il-kosta ta' Desenzano u Lonato taqbel mal-klabbers u mal-gruppi tal-ħbieb, għax hemm ħafna parkeġġ, taxis u lukandi viċin. Sirmione, fuq il-peniżola, hija l-għażla tal-koppji u tal-familji li jixtiequ passiġġata fiċ-ċentru storiku u l-ilma termali taħt is-sema. Peschiera, lejn il-lvant, tgħaqqad it-tren u l-awtostrada għal min jiġi minn Verona. Il-postijiet jispiċċaw malajr f'Diċembru, għalhekk l-aħjar li tiddeċiedi dalwaqt u tirriżerva l-karta tal-pagament qabel ma jibda l-aħħar ġimgħa tas-sena.",
     "h3_s1_t1": "Postijiet ewlenin tal-Garda għall-31 ta' Diċembru 2027",
     "thT1Formula": "Formula u nota",
@@ -131,13 +131,13 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Il-format Just Me in Rouge Dinner & Dance",
     "s2_p1": "Just Me in Rouge Dinner & Dance huwa l-format uffiċjali li jgħaqqad il-cena u r-rqs f'lejl wieħed fuq l-indirizz ta' Via Lavagnone 13, f'Lonato del Garda, fil-qrib ta' Desenzano. Il-lejl jibda bil-mistednin bilqiegħda għal cenone jew buffet, u mbagħad il-pista tinfetaħ bil-mużika u d-DJ sa wara nofsillejl. Min jiġi biss għar-rqs jidħol bid-dopocena, min irid jiekol bla ma jinqala' mit-tavla jieħu r-Royal Buffet, u min irid is-servizz sħiħ jagħżel il-Gran Cenone servut. Dan jagħmel il-lejl adattat għal koppji, familji kbar u gruppi ta' kollegi.",
     "h3_s2_2": "L-erba' formuli u kif tagħżel waħda",
-    "s2_p2": "Id-dopocena jiswa 20 EUR u jaqbel ma' min diġà kiel id-dar jew f'restorant ta' Desenzano. Ir-Royal Buffet jiswa 70 EUR u jgħaqqad ħafna platti f'ambjent ħieles, ideali għal grupp b'gosti differenti. Il-Gran Cenone servut jiswa 130 EUR u jiġi servut mal-mejda, b'ritmu miżmum sa nofsillejl. It-Tavoli VIP Privé jibdew minn 650 EUR u jilħqu 2.000 EUR skont il-pożizzjoni u n-numru ta' mistednin. Fil-checkout online jiżdied is-Servizz ta' Konċerġerija u Spejjeż tat-Tranżazzjoni (20%), u l-ħlas isir bil-karta biss fuq nightlifemilan.com.",
+    "s2_p2": "Id-dopocena jiswa 25 EUR u jaqbel ma' min diġà kiel id-dar jew f'restorant ta' Desenzano. Ir-Royal Buffet jiswa 70 EUR u jgħaqqad ħafna platti f'ambjent ħieles, ideali għal grupp b'gosti differenti. Il-Gran Cenone servut jiswa 130 EUR u jiġi servut mal-mejda, b'ritmu miżmum sa nofsillejl. It-Tavoli VIP Privé jibdew minn 650 EUR u jilħqu 2.000 EUR skont il-pożizzjoni u n-numru ta' mistednin. Fil-checkout online jiżdied is-Servizz ta' Konċerġerija u Spejjeż tat-Tranżazzjoni (20%), u l-ħlas isir bil-karta biss fuq nightlifemilan.com.",
     "h3_s2_3": "Punti prattiċi dwar JustMe Garda Lake",
     "s2_bullets": [
       "L-aħjar wasla bil-karozza hija mill-ħruġ ta' Desenzano tal-A4 Serenissima, bil-parkeġġ viċin tal-post u l-miżura li tasal qabel ix-xaħam tal-folla.",
       "Għal tavla VIP tiddeċiedi l-pożizzjoni skont in-numru ta' mistednin, u dan il-livell jibda minn 650 EUR u jilħaq 2.000 EUR għall-gruppi kbar.",
       "Il-ħlas isir biss bil-karta fuq nightlifemilan.com, bis-Servizz ta' Konċerġerija u Spejjeż tat-Tranżazzjoni (20%) li jidher fil-checkout qabel il-konferma.",
-      "Id-dopocena għal 20 EUR huwa l-aktar mod ekonomiku biex tidħol fil-lejl bla ma tpoġġi l-baġit tal-grupp taħt pressjoni."
+      "Id-dopocena għal 25 EUR huwa l-aktar mod ekonomiku biex tidħol fil-lejl bla ma tpoġġi l-baġit tal-grupp taħt pressjoni."
     ],
     "h2_s3": "Terme di Sirmione: is-SPA New Year taħt il-ġranet tal-kesħa",
     "h3_s3_1": "Sigħat, vaski u dak li hemm inkluż",
@@ -183,7 +183,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s1_intro": "Krátka cesta, široký výber a ceny od 25 EUR po VIP",
     "lead_pre": "Kto sa z Milána chystá osláviť Silvestra pri vode, začína najlepšou voľbou celého jazera, ktorou je klub",
     "lead_post": "na adrese Via Lavagnone 13 v Lonato del Garda, hneď pri výjazde Desenzano z diaľnice A4. Formát sa volá Just Me in Rouge Dinner & Dance a ponúka štyri úrovne: vstup po večeri za 25 EUR, Royal Buffet za 70 EUR, servírovaný Gran Cenone za 130 EUR a súkromné VIP stoly Privé od 650 do 2.000 EUR. Rezervácia prebieha výhradne kartou na nightlifemilan.com so Službou konciérža a poplatkami za transakciu (20%) pri platbe, pričom fungujú Apple Pay, Google Pay, Klarna aj Scalapay.",
-    "deep_p2": "Lago di Garda je najväčšie talianske jazero a jeho dolná časť medzi Desenzanom, Sirmione a Peschierou ponúka na jednom malom území takmer všetko, čo si človek na silvestrovskú noc môže priať. Milovníci tanca nájdu parket v Lonate, hľadači pokoja si zarezervujú teplú vodu v Terme di Sirmione a tí, ktorí chcú oslavovať elegantne, siahnu po vile alebo hoteli s výhľadom na jazero. Dôležité je, že ceny začínajú na 20 EUR a končia na úrovni VIP, takže sa nájde miesto pre malú aj veľkú partiu bez zbytočných kompromisov a dlhého hľadania alternatív.",
+    "deep_p2": "Lago di Garda je najväčšie talianske jazero a jeho dolná časť medzi Desenzanom, Sirmione a Peschierou ponúka na jednom malom území takmer všetko, čo si človek na silvestrovskú noc môže priať. Milovníci tanca nájdu parket v Lonate, hľadači pokoja si zarezervujú teplú vodu v Terme di Sirmione a tí, ktorí chcú oslavovať elegantne, siahnu po vile alebo hoteli s výhľadom na jazero. Dôležité je, že ceny začínajú na 25 EUR a končia na úrovni VIP, takže sa nájde miesto pre malú aj veľkú partiu bez zbytočných kompromisov a dlhého hľadania alternatív.",
     "deep_p3": "Druhým krokom je výber brehu podľa toho, s kým cestujete. Pobrežie Desenzana a Lonata sedí klubovým nadšencom a partiám priateľov, lebo je tu veľa parkovania, taxíkov a ubytovania v blízkosti. Sirmione na polostrove je voľbou párov a rodín, ktoré chcú prechádzku po historickom centre a termálnu vodu pod otvoreným nebom. Peschiera na východe spája vlak a diaľnicu pre tých, čo prichádzajú z Verony. V decembri sa miesta míňajú rýchlo, preto sa oplatí rozhodnúť čoskoro a rezervovať kartou ešte pred posledným týždňom roka, keď je dopyt najvyšší.",
     "h3_s1_t1": "Hlavné miesta Gardy na 31. december 2027",
     "thT1Formula": "Formát a poznámka",
@@ -262,7 +262,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Partia priateľov, ktorí chcú tancovať",
         "col2": "Vyberte si vstup po večeri alebo Royal Buffet v Lonate a nechajte si pripravený taxík späť do hotela v Desenzane.",
-        "col3": "Od 20 EUR + (20%) kartou",
+        "col3": "Od 25 EUR + (20%) kartou",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Rezervovať JustMe Garda Lake"
@@ -304,13 +304,13 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Formát Just Me in Rouge Dinner & Dance",
     "s2_p1": "Just Me in Rouge Dinner & Dance je oficiálny formát, ktorý spája večeru a tanec v jedinej noci na adrese Via Lavagnone 13 v Lonato del Garda, hneď pri Desenzane. Večer začína večerou alebo bufetom pri stoloch a potom sa otvorí parket s hudbou a DJ až hlboko po polnoci. Kto chce len tancovať, vstúpi po večeri, kto chce jesť bez servisu, zvolí Royal Buffet, a kto chce plný zážitok, vyberie servírovaný Gran Cenone. Vďaka tomu sa noc hodí pre páry, veľké rodiny aj partie kolegov z práce, ktoré chcú osláviť koniec roka spolu.",
     "h3_s2_2": "Štyri formuly a ako si vybrať",
-    "s2_p2": "Vstup po večeri stojí 20 EUR a hodí sa pre tých, čo už jedli doma alebo v reštaurácii v Desenzane. Royal Buffet stojí 70 EUR a ponúka veľa jedál vo voľnom režime, ideálne pre skupinu s rôznymi chuťami. Servírovaný Gran Cenone stojí 130 EUR a prináša obsluhu pri stole v pokojnom tempe až do polnoci. Súkromné VIP stoly Privé začínajú na 650 EUR a dosahujú 2.000 EUR podľa polohy a počtu hostí. Pri online platbe sa pripočíta Služba konciérža a poplatky za transakciu (20%), platí sa výhradne kartou na nightlifemilan.com.",
+    "s2_p2": "Vstup po večeri stojí 25 EUR a hodí sa pre tých, čo už jedli doma alebo v reštaurácii v Desenzane. Royal Buffet stojí 70 EUR a ponúka veľa jedál vo voľnom režime, ideálne pre skupinu s rôznymi chuťami. Servírovaný Gran Cenone stojí 130 EUR a prináša obsluhu pri stole v pokojnom tempe až do polnoci. Súkromné VIP stoly Privé začínajú na 650 EUR a dosahujú 2.000 EUR podľa polohy a počtu hostí. Pri online platbe sa pripočíta Služba konciérža a poplatky za transakciu (20%), platí sa výhradne kartou na nightlifemilan.com.",
     "h3_s2_3": "Praktické body o JustMe Garda Lake",
     "s2_bullets": [
       "Najlepšia cesta autom vedie cez výjazd Desenzano z diaľnice A4 Serenissima, s parkovaním v okolí areálu a príchodom ešte pred hlavným nárazom davu.",
       "Pri VIP stole sa poloha určuje podľa počtu hostí, pričom táto úroveň začína na 650 EUR a pre väčšie skupiny dosahuje až 2.000 EUR.",
       "Platba prebieha výhradne kartou na nightlifemilan.com a Služba konciérža a poplatky za transakciu (20%) sú viditeľné v pokladni pred potvrdením.",
-      "Vstup po večeri za 20 EUR je najúspornejší spôsob, ako sa dostať do noci bez toho, aby rozpočet skupiny prišiel pod tlak."
+      "Vstup po večeri za 25 EUR je najúspornejší spôsob, ako sa dostať do noci bez toho, aby rozpočet skupiny prišiel pod tlak."
     ],
     "h2_s3": "Terme di Sirmione: SPA New Year v ľadovej noci",
     "h3_s3_1": "Hodiny, bazény a čo je v cene",
@@ -356,7 +356,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s1_intro": "Kratka pot, širok izbor in cene od 25 EUR do VIP",
     "lead_pre": "Kdor se iz Milana odpravlja na silvestrovanje ob vodi, naj začne z najboljšo izbiro tega jezera, ki je lokal",
     "lead_post": "na naslovu Via Lavagnone 13 v kraju Lonato del Garda, tik ob izvozu Desenzano z avtoceste A4. Format se imenuje Just Me in Rouge Dinner & Dance in ponuja štiri stopnje: vstop po večerji za 25 EUR, Royal Buffet za 70 EUR, postrežen Gran Cenone za 130 EUR in zasebne VIP mize Privé od 650 do 2.000 EUR. Rezervacija poteka izključno s kartico na nightlifemilan.com s Storitvijo concierge in stroški transakcije (20%) pri plačilu, delujejo pa Apple Pay, Google Pay, Klarna in Scalapay.",
-    "deep_p2": "Lago di Garda je največje italijansko jezero, njegov spodnji del med krajema Desenzano, Sirmione in Peschiera pa na majhnem prostoru ponuja skoraj vse, kar si lahko želimo za silvestrsko noč. Ljubitelji plesa najdejo plesišče v Lonatu, iskalci miru rezervirajo toplo vodo v Terme di Sirmione, kdor pa želi slaviti elegantno, poseže po vili ali hotelu s pogledom na jezero. Pomembno je, da se cene začnejo pri 20 EUR in dosežejo raven VIP, tako da je prostor za majhno in veliko družbo brez nepotrebnih kompromisov in dolgega iskanja nadomestnih rešitev.",
+    "deep_p2": "Lago di Garda je največje italijansko jezero, njegov spodnji del med krajema Desenzano, Sirmione in Peschiera pa na majhnem prostoru ponuja skoraj vse, kar si lahko želimo za silvestrsko noč. Ljubitelji plesa najdejo plesišče v Lonatu, iskalci miru rezervirajo toplo vodo v Terme di Sirmione, kdor pa želi slaviti elegantno, poseže po vili ali hotelu s pogledom na jezero. Pomembno je, da se cene začnejo pri 25 EUR in dosežejo raven VIP, tako da je prostor za majhno in veliko družbo brez nepotrebnih kompromisov in dolgega iskanja nadomestnih rešitev.",
     "deep_p3": "Drugi korak je izbira brega glede na to, s kom potujete. Obala Desenzana in Lonata ustreza ljubiteljem klubov in družbam prijateljev, saj je tam veliko parkirišč, taksijev in nastanitev v bližini. Sirmione na polotoku je izbira parov in družin, ki si želijo sprehod po zgodovinskem središču in termalno vodo pod odprtim nebom. Peschiera na vzhodu povezuje vlak in avtocesto za tiste, ki prihajajo iz Verone. Decembra se mesta razprodajo hitro, zato se splača odločiti čim prej in rezervirati s kartico še pred zadnjim tednom leta, ko je povpraševanje največje.",
     "h3_s1_t1": "Glavni kraji Garde za 31. december 2027",
     "thT1Formula": "Format in opomba",
@@ -435,7 +435,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Družba prijateljev, ki želi plesati",
         "col2": "Izberite vstop po večerji ali Royal Buffet v Lonatu in imejte pripravljen taksi nazaj do hotela v Desenzanu.",
-        "col3": "Od 20 EUR + (20%) s kartico",
+        "col3": "Od 25 EUR + (20%) s kartico",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Rezerviraj JustMe Garda Lake"
@@ -477,13 +477,13 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Format Just Me in Rouge Dinner & Dance",
     "s2_p1": "Just Me in Rouge Dinner & Dance je uradni format, ki v eni noči združuje večerjo in ples na naslovu Via Lavagnone 13 v kraju Lonato del Garda, tik ob Desenzanu. Večer se začne z večerjo ali bifejem za mizami, nato pa se odpre plesišče z glasbo in DJ-jem do dolgo čez polnoč. Kdor želi samo plesati, vstopi po večerji, kdor želi jesti brez postrežbe, izbere Royal Buffet, kdor pa želi poln užitek, vzame postreženi Gran Cenone. Zato je noč primerna za pare, velike družine in skupine sodelavcev, ki želijo skupaj proslaviti konec leta.",
     "h3_s2_2": "Štiri formule in kako izbrati",
-    "s2_p2": "Vstop po večerji stane 20 EUR in je primeren za tiste, ki so že jedli doma ali v restavraciji v Desenzanu. Royal Buffet stane 70 EUR in ponuja veliko jedi v svobodnem ritmu, idealno za skupino z različnimi okusi. Postreženi Gran Cenone stane 130 EUR in prinaša postrežbo ob mizi v mirnem tempu do polnoči. Zasebne VIP mize Privé se začnejo pri 650 EUR in dosežejo 2.000 EUR glede na lego in število gostov. Pri spletnem plačilu se doda Storitev concierge in stroški transakcije (20%), plačilo pa poteka izključno s kartico na nightlifemilan.com.",
+    "s2_p2": "Vstop po večerji stane 25 EUR in je primeren za tiste, ki so že jedli doma ali v restavraciji v Desenzanu. Royal Buffet stane 70 EUR in ponuja veliko jedi v svobodnem ritmu, idealno za skupino z različnimi okusi. Postreženi Gran Cenone stane 130 EUR in prinaša postrežbo ob mizi v mirnem tempu do polnoči. Zasebne VIP mize Privé se začnejo pri 650 EUR in dosežejo 2.000 EUR glede na lego in število gostov. Pri spletnem plačilu se doda Storitev concierge in stroški transakcije (20%), plačilo pa poteka izključno s kartico na nightlifemilan.com.",
     "h3_s2_3": "Praktične točke o JustMe Garda Lake",
     "s2_bullets": [
       "Najboljša pot z avtomobilom vodi skozi izvoz Desenzano z avtoceste A4 Serenissima, s parkiranjem v bližini prizorišča in prihodom pred glavnim naletom množice.",
       "Pri VIP mizi se lega določi glede na število gostov, ta raven pa se začne pri 650 EUR in za večje skupine doseže do 2.000 EUR.",
       "Plačilo poteka izključno s kartico na nightlifemilan.com, Storitev concierge in stroški transakcije (20%) pa sta vidna na blagajni pred potrditvijo.",
-      "Vstop po večerji za 20 EUR je najcenejši način, da vstopite v noč, ne da bi proračun skupine prišel pod pritisk."
+      "Vstop po večerji za 25 EUR je najcenejši način, da vstopite v noč, ne da bi proračun skupine prišel pod pritisk."
     ],
     "h2_s3": "Terme di Sirmione: SPA New Year v mrzli noči",
     "h3_s3_1": "Ure, bazeni in kaj je všteto",
@@ -529,7 +529,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s1_intro": "Kort resa, brett utbud och priser från 25 EUR till VIP",
     "lead_pre": "Den som reser från Milano för att fira nyår vid vattnet bör börja med sjöns bästa val, nämligen klubben",
     "lead_post": "på Via Lavagnone 13 i Lonato del Garda, precis vid avfarten Desenzano på motorvägen A4. Formatet heter Just Me in Rouge Dinner & Dance och har fyra nivåer: inträde efter middagen för 25 EUR, Royal Buffet för 70 EUR, serverad Gran Cenone för 130 EUR och privata VIP-bord Privé från 650 till 2.000 EUR. Bokning sker enbart med kort på nightlifemilan.com, med Conciergetjänst och transaktionsavgifter (20%) i kassan, och Apple Pay, Google Pay, Klarna och Scalapay fungerar.",
-    "deep_p2": "Gardasjön är Italiens största sjö, och den södra delen mellan Desenzano, Sirmione och Peschiera samlar på ett litet område nästan allt man kan önska sig av en nyårsnatt. Den som älskar att dansa hittar dansgolvet i Lonato, den som vill ha lugn bokar det varma vattnet i Terme di Sirmione, och den som vill fira elegant väljer en villa eller ett hotell med sjöutsikt. Det viktiga är att priserna börjar på 20 EUR och når VIP-nivå, så att både små och stora sällskap får plats utan onödiga kompromisser eller långa letanden efter alternativ.",
+    "deep_p2": "Gardasjön är Italiens största sjö, och den södra delen mellan Desenzano, Sirmione och Peschiera samlar på ett litet område nästan allt man kan önska sig av en nyårsnatt. Den som älskar att dansa hittar dansgolvet i Lonato, den som vill ha lugn bokar det varma vattnet i Terme di Sirmione, och den som vill fira elegant väljer en villa eller ett hotell med sjöutsikt. Det viktiga är att priserna börjar på 25 EUR och når VIP-nivå, så att både små och stora sällskap får plats utan onödiga kompromisser eller långa letanden efter alternativ.",
     "deep_p3": "Nästa steg är att välja strand efter vem man reser med. Kusten kring Desenzano och Lonato passar klubbvänner och vänkretsar, eftersom det finns gott om parkering, taxi och boende i närheten. Sirmione på halvön är paren och familjernas val, med en promenad i den historiska kärnan och termiskt vatten under bar himmel. Peschiera i öster knyter ihop tåg och motorväg för dem som kommer från Verona. I december tar platserna slut snabbt, så det lönar sig att bestämma sig tidigt och boka med kort innan sista veckan på året, när efterfrågan är som störst.",
     "h3_s1_t1": "Gardasjöns främsta platser för den 31 december 2027",
     "thT1Formula": "Format och notering",
@@ -650,13 +650,13 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Formatet Just Me in Rouge Dinner & Dance",
     "s2_p1": "Just Me in Rouge Dinner & Dance är det officiella formatet som förenar middag och dans under en och samma natt på Via Lavagnone 13 i Lonato del Garda, alldeles intill Desenzano. Kvällen börjar med middag eller buffé vid borden, därefter öppnas dansgolvet med musik och DJ långt efter midnatt. Den som bara vill dansa kommer in efter middagen, den som vill äta utan service väljer Royal Buffet, och den som vill ha hela upplevelsen tar den serverade Gran Cenone. Därför passar natten både par, stora familjer och arbetskamrater som vill fira årsskiftet tillsammans.",
     "h3_s2_2": "De fyra formlerna och hur du väljer",
-    "s2_p2": "Inträdet efter middagen kostar 20 EUR och passar den som redan ätit hemma eller på en restaurang i Desenzano. Royal Buffet kostar 70 EUR och erbjuder många rätter i ett fritt tempo, perfekt för en grupp med olika smaker. Den serverade Gran Cenone kostar 130 EUR och ger service vid bordet i lugn takt fram till midnatt. De privata VIP-borden Privé börjar på 650 EUR och når 2.000 EUR beroende på läge och antal gäster. Vid onlinebetalning tillkommer Conciergetjänst och transaktionsavgifter (20%), och betalningen sker enbart med kort på nightlifemilan.com.",
+    "s2_p2": "Inträdet efter middagen kostar 25 EUR och passar den som redan ätit hemma eller på en restaurang i Desenzano. Royal Buffet kostar 70 EUR och erbjuder många rätter i ett fritt tempo, perfekt för en grupp med olika smaker. Den serverade Gran Cenone kostar 130 EUR och ger service vid bordet i lugn takt fram till midnatt. De privata VIP-borden Privé börjar på 650 EUR och når 2.000 EUR beroende på läge och antal gäster. Vid onlinebetalning tillkommer Conciergetjänst och transaktionsavgifter (20%), och betalningen sker enbart med kort på nightlifemilan.com.",
     "h3_s2_3": "Praktiska punkter om JustMe Garda Lake",
     "s2_bullets": [
       "Bästa vägen med bil går via avfarten Desenzano på motorvägen A4 Serenissima, med parkering nära lokalen och ankomst före den största folkmassan.",
       "Vid ett VIP-bord bestäms läget efter antalet gäster, och den nivån börjar på 650 EUR och når 2.000 EUR för större grupper.",
       "Betalningen sker enbart med kort på nightlifemilan.com, och Conciergetjänst och transaktionsavgifter (20%) syns i kassan före bekräftelsen.",
-      "Inträde efter middagen för 20 EUR är det mest ekonomiska sättet att komma in i natten utan att gruppens budget sätts under press."
+      "Inträde efter middagen för 25 EUR är det mest ekonomiska sättet att komma in i natten utan att gruppens budget sätts under press."
     ],
     "h2_s3": "Terme di Sirmione: SPA New Year en kall natt",
     "h3_s3_1": "Tider, pooler och vad som ingår",
@@ -797,7 +797,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Klubbfolk som vil danse til morgengry",
         "col2": "Kombiner middag og dopocena på JustMe, eller reis videre mot klubbene i Brescia og Franciacorta",
-        "col3": "20 EUR + (20%) kortbetaling",
+        "col3": "25 EUR + (20%) kortbetaling",
         "targetKind": "event",
         "targetSlug": "capodanno-franciacorta-number-one-villa-fenaroli",
         "anchorLabel": "Se klubbene i Franciacorta"
@@ -813,7 +813,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Reisende som ennå ikke har bestemt seg",
         "col2": "Sammenlign alle nyttårsplaner for 2027 i Lombardia og velg ut fra budsjett, sted og antall personer",
-        "col3": "Fra 20 EUR + (20%) kortbetaling",
+        "col3": "Fra 25 EUR + (20%) kortbetaling",
         "targetKind": "category",
         "targetSlug": "capodanno-2027",
         "anchorLabel": "Se nyttår 2027"
@@ -823,7 +823,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Hva kvelden består av",
     "s2_p1": "Just Me in Rouge Dinner & Dance er det offisielle nyttårsformatet på JustMe Garda Lake, og navnet sier mye om stemningen: rød scenografi, middag og dans i en og samme kveld. Lokalet ligger i Via Lavagnone 13 i Lonato del Garda, bare noen minutter fra Desenzano. Gjestene velger selv hvor mye av kvelden de vil ha. Noen kommer til middagen klokken åtte, andre først til dopocena, når salen forvandles til dansegulv og DJ-en tar over. Musikken følger fra bordene til midnatt og videre, med skål ved tolvslaget og dans til langt over klokken to.",
     "h3_s2_2": "De fire formlene og hva de koster",
-    "s2_p2": "Dopocena-inngangen til 20 EUR er den billigste måten å komme inn på, og den passer for dem som spiser et annet sted. Royal Buffet til 70 EUR gir et rikt bord med flere retter før dansen. Gran Cenone servert til 130 EUR er den komplette kvelden med bordservering og eget sete hele natten. Tavoli VIP Privé koster fra 650 til 2.000 EUR og er laget for grupper som vil ha eget bord og flasker. Online legges Servizio di Conciergerie & Transaction Fees (20%) til i kassen, og betalingen skjer bare med kort på nightlifemilan.com.",
+    "s2_p2": "Dopocena-inngangen til 25 EUR er den billigste måten å komme inn på, og den passer for dem som spiser et annet sted. Royal Buffet til 70 EUR gir et rikt bord med flere retter før dansen. Gran Cenone servert til 130 EUR er den komplette kvelden med bordservering og eget sete hele natten. Tavoli VIP Privé koster fra 650 til 2.000 EUR og er laget for grupper som vil ha eget bord og flasker. Online legges Servizio di Conciergerie & Transaction Fees (20%) til i kassen, og betalingen skjer bare med kort på nightlifemilan.com.",
     "h3_s2_3": "Fire ting å huske",
     "s2_bullets": [
       "Adressen er Via Lavagnone 13 i Lonato del Garda, med utkjørsel Desenzano på A4 som nærmeste punkt for alle som kommer fra Milano.",
@@ -838,7 +838,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "s3_p2": "Høydepunktet kommer ved midnatt, når alle gjestene samles ved vannet i badekåpe og skåler med innsjøen og lysene i Sirmione som bakgrunn. Det er en helt annen form for feiring enn en vanlig diskotekkveld, og mange velger den nettopp derfor. Antall plasser er begrenset, siden termehagen ikke kan ta imot ubegrenset mange, så vi anbefaler å bestille tidlig. Betalingen skjer med kort på nightlifemilan.com, med Servizio di Conciergerie & Transaction Fees (20%) i kassen. Ta med badetøy, sandaler og en ekstra genser for turen mellom bassengene og garderoben.",
     "h3_s3_3": "SPA eller diskotek",
     "s3_bullets": [
-      "SPA New Year koster 198 EUR og varer fra 19:00 til 03:00, mens JustMe starter med dopocena fra 20 EUR for dem som vil danse.",
+      "SPA New Year koster 198 EUR og varer fra 19:00 til 03:00, mens JustMe starter med dopocena fra 25 EUR for dem som vil danse.",
       "Termehagen passer best for par og små grupper som vil slappe av, mens JustMe passer for større vennegrupper og dansekvelder.",
       "Skålen ved midnatt skjer i badekåpe ved de dampende bassengene, og dette er en opplevelse du ikke finner i noen vanlig klubb.",
       "Antall plasser er begrenset, så bestill tidlig på nightlifemilan.com med kort, eller spør om hjelp på WhatsApp +39 351 912 7047."
@@ -970,7 +970,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Næturlífsfólk sem vill dansa fram á morgun",
         "col2": "Sameinaðu kvöldverð og aðgang eftir kvöldverð hjá JustMe eða haltu áfram til klúbbanna í Brescia og Franciacorta",
-        "col3": "20 EUR + (20%) kortagreiðsla",
+        "col3": "25 EUR + (20%) kortagreiðsla",
         "targetKind": "event",
         "targetSlug": "capodanno-franciacorta-number-one-villa-fenaroli",
         "anchorLabel": "Sjá klúbba í Franciacorta"
@@ -986,7 +986,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Ferðalangar sem hafa ekki ákveðið sig",
         "col2": "Berðu saman allar áætlanir fyrir gamlárskvöld 2027 í Langbarðalandi og veldu eftir kostnaði, stað og fjölda",
-        "col3": "Frá 20 EUR + (20%) kortagreiðsla",
+        "col3": "Frá 25 EUR + (20%) kortagreiðsla",
         "targetKind": "category",
         "targetSlug": "capodanno-2027",
         "anchorLabel": "Sjá gamlárskvöld 2027"
@@ -996,7 +996,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Úr hverju kvöldið er gert",
     "s2_p1": "Just Me in Rouge Dinner & Dance er opinbert áramótakvöld JustMe Garda Lake og nafnið lýsir andrúmsloftinu vel: rauð leikmynd, kvöldverður og dans á sama kvöldi. Staðurinn er við Via Lavagnone 13 í Lonato del Garda, aðeins fáeinar mínútur frá Desenzano. Gestir velja sjálfir hversu stóran hluta kvöldsins þeir vilja njóta. Sumir koma í kvöldverðinn klukkan átta, aðrir aðeins í eftirkvöldverðinn þegar salurinn breytist í dansgólf og plötusnúðurinn tekur við. Tónlistin fylgir gestum frá borðunum fram yfir miðnætti, með skál á slaginu tólf og dansi langt fram yfir klukkan tvö.",
     "h3_s2_2": "Fjórir möguleikar og hvað þeir kosta",
-    "s2_p2": "Aðgangur eftir kvöldverð á 20 EUR er ódýrasta leiðin inn og hentar þeim sem borða annars staðar. Royal Buffet á 70 EUR býður ríkulegt borð með mörgum réttum áður en dansinn hefst. Gran Cenone með þjónustu á 130 EUR er heildarkvöldið með borðhaldi og eigin sæti alla nóttina. Tavoli VIP Privé kosta frá 650 til 2.000 EUR og eru ætluð hópum sem vilja eigið borð og flöskur. Á netinu bætist þjónustugjald og færslugjald (20%) við í greiðslusíðunni og greitt er eingöngu með korti á nightlifemilan.com.",
+    "s2_p2": "Aðgangur eftir kvöldverð á 25 EUR er ódýrasta leiðin inn og hentar þeim sem borða annars staðar. Royal Buffet á 70 EUR býður ríkulegt borð með mörgum réttum áður en dansinn hefst. Gran Cenone með þjónustu á 130 EUR er heildarkvöldið með borðhaldi og eigin sæti alla nóttina. Tavoli VIP Privé kosta frá 650 til 2.000 EUR og eru ætluð hópum sem vilja eigið borð og flöskur. Á netinu bætist þjónustugjald og færslugjald (20%) við í greiðslusíðunni og greitt er eingöngu með korti á nightlifemilan.com.",
     "h3_s2_3": "Fjögur atriði til að muna",
     "s2_bullets": [
       "Heimilisfangið er Via Lavagnone 13 í Lonato del Garda og afreinin Desenzano á A4 er næsti punktur fyrir alla sem koma frá Mílanó.",
@@ -1011,7 +1011,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "s3_p2": "Hápunkturinn kemur á miðnætti þegar allir gestir safnast saman við vatnið í baðsloppum og skála með Gardavatn og ljósin í Sirmione í bakgrunni. Þetta er allt önnur tegund af fögnuði en venjulegt diskótekkvöld og margir velja hana einmitt þess vegna. Sætafjöldi er takmarkaður því heilsulindargarðurinn rúmar ekki ótakmarkaðan fjölda og því mælum við með snemmbúinni pöntun. Greitt er með korti á nightlifemilan.com og þjónustugjald og færslugjald (20%) bætist við í greiðslusíðunni. Taktu með sundföt, sandala og auka peysu fyrir göngu milli lauganna og búningsklefans.",
     "h3_s3_3": "Heilsulind eða skemmtistaður",
     "s3_bullets": [
-      "SPA New Year kostar 198 EUR og stendur frá 19:00 til 03:00 en JustMe hefst með eftirkvöldverði frá 20 EUR fyrir þá sem vilja dansa.",
+      "SPA New Year kostar 198 EUR og stendur frá 19:00 til 03:00 en JustMe hefst með eftirkvöldverði frá 25 EUR fyrir þá sem vilja dansa.",
       "Heilsulindargarðurinn hentar best pörum og litlum hópum sem vilja slaka á en JustMe hentar stærri vinahópum og dansgleði.",
       "Skálin á miðnætti fer fram í baðslopp við rjúkandi laugarnar og slíka upplifun er ekki að finna á venjulegum skemmtistað.",
       "Sætafjöldi er takmarkaður og því er best að panta snemma á nightlifemilan.com með korti eða fá aðstoð á WhatsApp +39 351 912 7047."
@@ -1143,7 +1143,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Любителі клубів, які хочуть танцювати до ранку",
         "col2": "Поєднайте вечерю та вхід після вечері в JustMe або їдьте далі до клубів Брешії та Франчакорти",
-        "col3": "20 EUR + (20%) оплата карткою",
+        "col3": "25 EUR + (20%) оплата карткою",
         "targetKind": "event",
         "targetSlug": "capodanno-franciacorta-number-one-villa-fenaroli",
         "anchorLabel": "Дивитися клуби Франчакорти"
@@ -1159,7 +1159,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Мандрівники, які ще не визначилися",
         "col2": "Порівняйте всі новорічні плани 2027 у Ломбардії та оберіть за бюджетом, місцем і кількістю людей",
-        "col3": "Від 20 EUR + (20%) оплата карткою",
+        "col3": "Від 25 EUR + (20%) оплата карткою",
         "targetKind": "category",
         "targetSlug": "capodanno-2027",
         "anchorLabel": "Дивитися Новий рік 2027"
@@ -1169,7 +1169,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "З чого складається вечір",
     "s2_p1": "Just Me in Rouge Dinner & Dance є офіційним новорічним форматом JustMe Garda Lake, і сама назва добре передає атмосферу: червоні декорації, вечеря й танці в один вечір. Заклад розташований за адресою Via Lavagnone 13 у Лонато-дель-Гарда, лише за кілька хвилин від Дезенцано. Гості самі обирають, яку частину вечора хочуть отримати. Дехто приходить на вечерю о восьмій, інші лише на вхід після вечері, коли зал перетворюється на танцпол, а за пульт стає DJ. Музика супроводжує гостей від столів до півночі й далі, з тостом рівно о дванадцятій та танцями далеко за другу годину.",
     "h3_s2_2": "Чотири формати та їхня вартість",
-    "s2_p2": "Вхід після вечері за 20 EUR є найдоступнішим способом потрапити на вечір і підходить тим, хто вечеряє в іншому місці. Royal Buffet за 70 EUR пропонує багатий стіл із різними стравами перед танцями. Gran Cenone з обслуговуванням за 130 EUR це повний вечір із подачею за столом і власним місцем на всю ніч. Tavoli VIP Privé коштують від 650 до 2.000 EUR і створені для груп, які хочуть власний стіл і пляшки. Під час онлайн-оплати додається сервіс консьєржа та комісія за транзакцію (20%), а платити можна лише карткою на nightlifemilan.com.",
+    "s2_p2": "Вхід після вечері за 25 EUR є найдоступнішим способом потрапити на вечір і підходить тим, хто вечеряє в іншому місці. Royal Buffet за 70 EUR пропонує багатий стіл із різними стравами перед танцями. Gran Cenone з обслуговуванням за 130 EUR це повний вечір із подачею за столом і власним місцем на всю ніч. Tavoli VIP Privé коштують від 650 до 2.000 EUR і створені для груп, які хочуть власний стіл і пляшки. Під час онлайн-оплати додається сервіс консьєржа та комісія за транзакцію (20%), а платити можна лише карткою на nightlifemilan.com.",
     "h3_s2_3": "Чотири речі, які варто запам'ятати",
     "s2_bullets": [
       "Адреса Via Lavagnone 13 у Лонато-дель-Гарда, а з'їзд Дезенцано на автостраді A4 є найближчою точкою для всіх, хто їде з Мілана.",
@@ -1184,7 +1184,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "s3_p2": "Кульмінація настає опівночі, коли всі гості збираються біля води у халатах і підіймають келихи на тлі озера Гарда та вогнів Сірміоне. Це зовсім інший спосіб святкувати, ніж звичайна вечірка в клубі, і багато хто обирає його саме через це. Кількість місць обмежена, адже термальний сад не може прийняти необмежену кількість людей, тому радимо бронювати рано. Оплата карткою на nightlifemilan.com, а сервіс консьєржа та комісія за транзакцію (20%) додаються під час оплати. Візьміть купальник, сандалі та додатковий светр для переходу між басейнами та роздягальнею.",
     "h3_s3_3": "SPA чи нічний клуб",
     "s3_bullets": [
-      "SPA New Year коштує 198 EUR і триває з 19:00 до 03:00, а JustMe починається зі входу після вечері від 20 EUR для тих, хто хоче танцювати.",
+      "SPA New Year коштує 198 EUR і триває з 19:00 до 03:00, а JustMe починається зі входу після вечері від 25 EUR для тих, хто хоче танцювати.",
       "Термальний сад найкраще підходить парам і невеликим компаніям, які хочуть розслабитися, а JustMe більше підходить великим компаніям друзів і танцям.",
       "Тост опівночі відбувається в халаті біля басейнів, що димляться, і такого досвіду ви не знайдете в жодному звичайному клубі.",
       "Кількість місць обмежена, тому бронюйте рано на nightlifemilan.com карткою або запитайте допомогу у WhatsApp +39 351 912 7047."
@@ -1316,7 +1316,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Dashamirë të klubeve që duan të vallëzojnë deri në mëngjes",
         "col2": "Kombino darkën dhe hyrjen pas darkës te JustMe ose vazhdo drejt klubeve të Brescias dhe Franciacortës",
-        "col3": "20 EUR + (20%) pagesë me kartë",
+        "col3": "25 EUR + (20%) pagesë me kartë",
         "targetKind": "event",
         "targetSlug": "capodanno-franciacorta-number-one-villa-fenaroli",
         "anchorLabel": "Shiko klubet e Franciacortës"
@@ -1332,7 +1332,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
       {
         "col1": "Udhëtarë që ende nuk kanë vendosur",
         "col2": "Krahaso të gjitha planet e Vitit të Ri 2027 në Lombardi dhe zgjidh sipas buxhetit, vendit dhe numrit të personave",
-        "col3": "Nga 20 EUR + (20%) pagesë me kartë",
+        "col3": "Nga 25 EUR + (20%) pagesë me kartë",
         "targetKind": "category",
         "targetSlug": "capodanno-2027",
         "anchorLabel": "Shiko Vitin e Ri 2027"
@@ -1342,7 +1342,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Nga se përbëhet mbrëmja",
     "s2_p1": "Just Me in Rouge Dinner & Dance është formati zyrtar i Vitit të Ri në JustMe Garda Lake, dhe emri e përshkruan mirë atmosferën: skenografi e kuqe, darkë dhe vallëzim në të njëjtën mbrëmje. Vendi ndodhet në Via Lavagnone 13 në Lonato del Garda, vetëm disa minuta nga Desenzano. Të ftuarit zgjedhin vetë se sa pjesë të mbrëmjes duan të jetojnë. Disa vijnë për darkën në orën tetë, të tjerë vetëm për hyrjen pas darkës, kur salla shndërrohet në pistë vallëzimi dhe DJ merr drejtimin. Muzika i shoqëron të ftuarit nga tavolinat deri në mesnatë e më tej, me dolli në orën dymbëdhjetë dhe vallëzim shumë pas orës dy.",
     "h3_s2_2": "Katër formulat dhe sa kushtojnë",
-    "s2_p2": "Hyrja pas darkës për 20 EUR është mënyra më e lirë për të hyrë dhe u përshtatet atyre që hanë diku tjetër. Royal Buffet për 70 EUR ofron një tryezë të pasur me shumë gatime para vallëzimit. Gran Cenone me shërbim në tavolinë për 130 EUR është mbrëmja e plotë me shërbim dhe vend të caktuar gjatë gjithë natës. Tavoli VIP Privé kushtojnë nga 650 deri në 2.000 EUR dhe janë krijuar për grupe që duan tavolinë private dhe shishe. Në internet, Shërbimi i Konsjerzhit dhe tarifat e transaksionit (20%) shtohen në arkë dhe pagesa bëhet vetëm me kartë në nightlifemilan.com.",
+    "s2_p2": "Hyrja pas darkës për 25 EUR është mënyra më e lirë për të hyrë dhe u përshtatet atyre që hanë diku tjetër. Royal Buffet për 70 EUR ofron një tryezë të pasur me shumë gatime para vallëzimit. Gran Cenone me shërbim në tavolinë për 130 EUR është mbrëmja e plotë me shërbim dhe vend të caktuar gjatë gjithë natës. Tavoli VIP Privé kushtojnë nga 650 deri në 2.000 EUR dhe janë krijuar për grupe që duan tavolinë private dhe shishe. Në internet, Shërbimi i Konsjerzhit dhe tarifat e transaksionit (20%) shtohen në arkë dhe pagesa bëhet vetëm me kartë në nightlifemilan.com.",
     "h3_s2_3": "Katër gjëra për t'u mbajtur mend",
     "s2_bullets": [
       "Adresa është Via Lavagnone 13 në Lonato del Garda, ndërsa dalja Desenzano e A4 është pika më e afërt për të gjithë ata që vijnë nga Milano.",
@@ -1357,7 +1357,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "s3_p2": "Kulmi vjen në mesnatë, kur të gjithë të ftuarit mblidhen pranë ujit me peshqir banje dhe ngrenë gotat përballë liqenit Garda dhe dritave të Sirmionës. Është një mënyrë krejt tjetër festimi nga një mbrëmje e zakonshme në diskotekë, dhe shumë njerëz e zgjedhin pikërisht për këtë arsye. Numri i vendeve është i kufizuar, sepse kopshti termal nuk mund të presë një numër të pakufizuar personash, prandaj këshillojmë rezervim të hershëm. Pagesa bëhet me kartë në nightlifemilan.com dhe Shërbimi i Konsjerzhit dhe tarifat e transaksionit (20%) shtohen në arkë. Merr rroba banje, sandale dhe një xhaketë shtesë për shëtitjen mes pishinave dhe dhomës së zhveshjes.",
     "h3_s3_3": "SPA apo diskotekë",
     "s3_bullets": [
-      "SPA New Year kushton 198 EUR dhe zgjat nga 19:00 deri në 03:00, ndërsa JustMe fillon me hyrje pas darkës nga 20 EUR për ata që duan të vallëzojnë.",
+      "SPA New Year kushton 198 EUR dhe zgjat nga 19:00 deri në 03:00, ndërsa JustMe fillon me hyrje pas darkës nga 25 EUR për ata që duan të vallëzojnë.",
       "Kopshti termal u përshtatet më së miri çifteve dhe grupeve të vogla që duan të çlodhen, ndërsa JustMe u përshtatet grupeve të mëdha miqsh dhe mbrëmjeve me vallëzim.",
       "Dollia e mesnatës bëhet me peshqir banje pranë pishinave që nxjerrin avull dhe një përvojë të tillë nuk e gjen në asnjë klub të zakonshëm.",
       "Numri i vendeve është i kufizuar, prandaj rezervo herët në nightlifemilan.com me kartë ose kërko ndihmë në WhatsApp +39 351 912 7047."
@@ -1861,7 +1861,7 @@ export const GSC_GUIDE_G178_LAGODIGARDA_LEX_C: Record<OpusLocaleC, OpusWaveGuide
     "h3_s2_1": "Just Me in Rouge Dinner & Dance",
     "s2_p1": "Just Me in Rouge е официјален формат кој ги спојува вечерата и танцот во една непрекината ноќ, со црвена сценографија и музика која расте кон полноќ. Гостите кои избираат вечера седат на маси, а потоа остануваат во истиот простор кога подиумот ќе се отвори, па нема селидба ниту чекање такси во полноќ. Локацијата е на адреса Via Lavagnone 13, во зоната Лонато дел Гарда и Дезенцано, близу излезот Дезенцано на автопатот A4, што го олеснува доаѓањето со возило од Милано, Бергамо, Брешија и Верона. Секоја формула има јасна цена и секогаш се плаќа со картичка.",
     "h3_s2_2": "Четири формули и цени",
-    "s2_p2": "Првата формула е влез по вечерата за 20 EUR, наменет за оние кои пристигнуваат околу полноќ. Втората е Royal Buffet за 70 EUR, со широк избор на јадења и слободно темпо на вечерата. Третата е Gran Cenone со послужување за 130 EUR, за гости кои сакаат класичен пречек на маса со услуга. Четвртата се Tavoli VIP Privé, од 650 до 2.000 EUR, според големината на масата и положбата во салата. При онлајн плаќање на nightlifemilan.com се додава Servizio di Conciergerie & Transaction Fees (20%), прикажан на каса пред да ја потврдите резервацијата со картичка.",
+    "s2_p2": "Првата формула е влез по вечерата за 25 EUR, наменет за оние кои пристигнуваат околу полноќ. Втората е Royal Buffet за 70 EUR, со широк избор на јадења и слободно темпо на вечерата. Третата е Gran Cenone со послужување за 130 EUR, за гости кои сакаат класичен пречек на маса со услуга. Четвртата се Tavoli VIP Privé, од 650 до 2.000 EUR, според големината на масата и положбата во салата. При онлајн плаќање на nightlifemilan.com се додава Servizio di Conciergerie & Transaction Fees (20%), прикажан на каса пред да ја потврдите резервацијата со картичка.",
     "h3_s2_3": "Што треба да се запамети за JustMe Garda Lake",
     "s2_bullets": [
       "Адресата е Via Lavagnone 13 во Лонато дел Гарда, покрај излезот Дезенцано на автопатот A4, па доаѓањето од Милано е едноставно.",

@@ -1706,7 +1706,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
       "55 Milano: najviše energije i najširi izbor cijena, od buffeta 100 EUR (120 EUR online) do VIP stolova od 350 EUR.",
       "Bobino Legends: najtoplija salonska atmosfera, cenone 120 EUR (144 EUR online) i party poslije večere od 35 do 50 EUR.",
       "Just Me i Voya: najsvečanije večeri po 300 EUR (360 EUR online), jedna ispod Torre Branca, druga na 85 metara visine.",
-      "MIB, I Bischeri, Nepentha i Blue Note: pristupačnije ili tematske opcije, od buffeta 70 EUR (84 EUR online) do gospela 115 EUR."
+      "MIB, I Bischeri, Nepentha i Blue Note: pristupačnije ili tematske opcije, od buffeta 80 EUR (96 EUR online) do gospela 115 EUR."
     ],
     "h2_s4": "Za samce koji dolaze izvana: cenone sa sobom u Milanu i Comu",
     "h3_s4_1": "Paketi sa sobom u Milanu od 149 do 270 EUR",
@@ -1879,7 +1879,7 @@ export const GSC_GUIDE_G174_SINGLE4050_LEX_C: Record<OpusLocaleC, OpusWaveGuideL
       "55 Milano: најмногу енергија и најширок избор на цени, од бафет 100 EUR (120 EUR онлајн) до VIP маси од 350 EUR.",
       "Bobino Legends: најтопла салонска атмосфера, вечера 120 EUR (144 EUR онлајн) и забава по вечерата од 35 до 50 EUR.",
       "Just Me и Voya: најсвечените вечери по 300 EUR (360 EUR онлајн), едната под Torre Branca, другата на 85 метри висина.",
-      "MIB, I Bischeri, Nepentha и Blue Note: поприфатливи или тематски опции, од бафет 70 EUR (84 EUR онлајн) до госпел 115 EUR."
+      "MIB, I Bischeri, Nepentha и Blue Note: поприфатливи или тематски опции, од бафет 80 EUR (96 EUR онлајн) до госпел 115 EUR."
     ],
     "h2_s4": "За самци што доаѓаат однадвор: вечера со соба во Милано и Комо",
     "h3_s4_1": "Пакети со соба во Милано од 149 до 270 EUR",

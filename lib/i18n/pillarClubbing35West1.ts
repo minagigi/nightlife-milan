@@ -849,7 +849,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali: We Love 2000 für 30 EUR mit Gadgets und Tischen bis 900 EUR',
         'Pelledoca Milano: festes 120 EUR Silvestermenü inklusive Weine und Clubzugang',
         'TOM. The Ordinary Market: House & Nu-Disco; Silvesterpreise auf direkte Anfrage',
-        'JustMe Garda Lake: Partnerclub am Gardasee nahe Therme Sirmione ab 20 EUR',
+        'JustMe Garda Lake: Partnerclub am Gardasee nahe Therme Sirmione ab 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Clubs Mailand 35-Sprachen-Hub',
@@ -1037,7 +1037,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali: festa anos 2000 por 30 EUR e mesas até 900 EUR',
         'Pelledoca Milano: jantar completo a 120 EUR com vinhos e boate às 00:30',
         'TOM. The Ordinary Market: House & Nu-Disco; valores de Réveillon via WhatsApp',
-        'JustMe Garda Lake: opção parceira perto de Sirmione a partir de 20 EUR',
+        'JustMe Garda Lake: opção parceira perto de Sirmione a partir de 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Hub Boates Reggaeton Milão',

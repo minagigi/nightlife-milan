@@ -652,7 +652,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Reggaetoni ja Dembowi fännidele juhib PERREO XL @ Gate Milano astmeliste 20–50 EUR piletite ja 500/600 EUR laudadega ning 150 m kaugusel San Siro staadionist paikneb Aria Club Milano (nädalalauad 250–500+ EUR).',
       navigliEastDetail: 'Naviglil pakub Bobino Milano "BOBINO LEGENDS" õhtut (Õhtusöök 120 EUR, piletid 40–50 EUR, lauad 200–250 EUR) Bischeri läheduses (150 EUR õhtusöök / 40 EUR sissepääs); idas pakuvad Magazzini Generali We Love 2000 (30 EUR) ja Pelledoca kindlat 120 EUR gaalamenüüd.',
-      gardaTomDetail: 'TOM. The Ordinary Market hoiab 2027 hinnad TBA staatusega WhatsAppi päringuks; JustMe Garda Lake Sirmione lähedal algab 20 EUR klubipiletist kuni 2.000 EUR VIP laudadeni.',
+      gardaTomDetail: 'TOM. The Ordinary Market hoiab 2027 hinnad TBA staatusega WhatsAppi päringuks; JustMe Garda Lake Sirmione lähedal algab 25 EUR klubipiletist kuni 2.000 EUR VIP laudadeni.',
       bullets: [
         'PERREO XL @ Gate Milano: Via Valtellina 21 juhtiv Reggaetoni keskus alates 20 EUR',
         'Aria Club Milano: parim valik pärast San Siro mänge ja kontserte',
@@ -840,7 +840,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Do Reggaeton agus Dembow tá PERREO XL @ Gate Milano ar thús cadhnaíochta le ticéid 20–50 EUR agus boird 500/600 EUR in éineacht le Aria Club Milano 150 m ó staid San Siro (boird 250–500+ EUR).',
       navigliEastDetail: 'Ar Navigli cuireann Bobino Milano "BOBINO LEGENDS" (Dinnéar 120 EUR, iontráil 40–50 EUR, boird 200–250 EUR) agus Bischeri (Dinnéar 150 EUR / iontráil 40 EUR) ar fáil; soir cuireann Magazzini Generali We Love 2000 (30 EUR) agus Pelledoca Gala 120 EUR i láthair.',
-      gardaTomDetail: 'Coinníonn TOM. The Ordinary Market praghsanna 2027 i stát TBA ar iarratas Concierge; osclaíonn JustMe Garda Lake in aice le Sirmione ó 20 EUR club go 2.000 EUR VIP.',
+      gardaTomDetail: 'Coinníonn TOM. The Ordinary Market praghsanna 2027 i stát TBA ar iarratas Concierge; osclaíonn JustMe Garda Lake in aice le Sirmione ó 25 EUR club go 2.000 EUR VIP.',
       bullets: [
         'PERREO XL @ Gate Milano: príomhionad Reggaeton ag Via Valtellina 21 ó 20 EUR',
         'Aria Club Milano: foirfe tar éis cluichí San Siro le coinneáil boird go 01:30',

@@ -586,8 +586,8 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     eventSlug: 'capodanno-mib-milano-piazza-affari',
     partner: false,
     name: 'MIB Milano · Gran Galà Piazza Affari',
-    taglineIt: 'Cenone 160€ · Buffet 70€ · Brindisi 50€ · Dopo 00:00 40€ · Tavoli 300–1.200€',
-    taglineEn: 'Dinner €160 · Buffet €70 · Toast €50 · After 00:00 €40 · Tables €300–€1,200',
+    taglineIt: 'Cenone 160€ · Buffet 80€ · Brindisi 50€ · Dopo 00:00 40€ · Tavoli 300–1.200€',
+    taglineEn: 'Dinner €160 · Buffet €80 · Toast €50 · After 00:00 €40 · Tables €300–€1,200',
     district: 'Piazza Affari / Duomo',
     address: 'Via Gaetano Negri 10, 20123 Milano',
     hours: '20:00 – 05:30',
@@ -964,8 +964,8 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     eventSlug: 'capodanno-lago-di-garda-sesto-senso-coco-beach',
     partner: false,
     name: 'Coco Beach Club Lago di Garda · NYE 2027',
-    taglineIt: 'Dinner Show 120€/150€ · Winter Garden 15€ · Main Room 20€/25€',
-    taglineEn: 'Dinner Show €120/€150 · Winter Garden €15 · Main Room €20/€25',
+    taglineIt: 'Dinner Show 150€ · Winter Garden 15€ · Main Room 20€/25€',
+    taglineEn: 'Dinner Show €150 · Winter Garden €15 · Main Room €20/€25',
     district: 'Lago di Garda / Lonato',
     address: 'Via Catullo 5, 25017 Lonato del Garda (BS)',
     hours: '20:30 – 05:00',
@@ -2800,6 +2800,8 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     requiresDietary: true,
+    // 26 dic 2026: esaurito, il prezzo resta visibile
+    saleEndsISO: '2026-12-26T00:00:00+01:00',
     confirmed: true,
   },
   {
@@ -2829,7 +2831,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionEn:
       'Official skip-the-line ticket from 22:30 including 1 drink, midnight countdown and clubbing until 05:00.',
     arrivalTime: '22:30',
-    basePriceCents: 2000,
+    basePriceCents: 2500,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     confirmed: true,
@@ -2848,7 +2850,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     basePriceCents: 44000,
     guestsPerUnit: 6,
     genderPolicy: 'equal',
-    // 26 dic 2026: esaurito su Xceed, il prezzo resta visibile
+    // 26 dic 2026: esaurito, il prezzo resta visibile
     saleEndsISO: '2026-12-26T00:00:00+01:00',
     confirmed: true,
   },
@@ -6735,7 +6737,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     requiresDietary: true,
     venueOfficialOnly: true,
     eventDateLabel: '2026-12-31',
-    // 26 dic 2026: esaurito su Xceed, il prezzo resta visibile
+    // 26 dic 2026: esaurito, il prezzo resta visibile
     saleEndsISO: '2026-12-26T00:00:00+01:00',
     confirmed: true,
   },

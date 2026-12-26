@@ -285,7 +285,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
         'Magazzini Generali: 2000ler partisi 30 EUR ve 900 EUR sahne masaları',
         'Pelledoca Milano: DOCG şaraplar dahil 120 EUR sabit yılbaşı galası',
         'TOM. The Ordinary Market: House & Nu-Disco; yılbaşı tarifesi talep üzerine',
-        'JustMe Garda Lake: Sirmione kaplıcalarına 15 dk mesafede 20 EUR kulüp keyfi',
+        'JustMe Garda Lake: Sirmione kaplıcalarına 15 dk mesafede 25 EUR kulüp keyfi',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Kulüpleri Milano Rehberi',

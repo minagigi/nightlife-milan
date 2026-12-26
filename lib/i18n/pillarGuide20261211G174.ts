@@ -1708,7 +1708,7 @@ const GSC_GUIDE_G174_SINGLE4050_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
       "55 Milano 适合想要空间感与怀旧音乐的 30至55岁客人，VIP 桌从 350 EUR起，但单身客人通常选择共享餐桌更划算。",
       "Bobino Milano的salotto 氛围最接近成年人的私人聚会，晚餐后派对入场 35至50 EUR，线上 42至60 EUR。",
       "Just Me Milano与Voya Rooftop 价格较高，各为 300 EUR，线上 360 EUR，但提供景观、烟火与更私密的用餐体验。",
-      "MIB Milano、I Bischeri与Blue Note 价格更亲民，分别从 70 EUR、150 EUR与115 EUR起，适合第一次独自跨年的人。"
+      "MIB Milano、I Bischeri与Blue Note 价格更亲民，分别从 80 EUR、150 EUR与115 EUR起，适合第一次独自跨年的人。"
     ],
     "h2_s4": "从外地来米兰的单身客人：晚宴加房间的完整方案",
     "h3_s4_1": "米兰市内的酒店套餐",
@@ -1881,7 +1881,7 @@ const GSC_GUIDE_G174_SINGLE4050_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
       "55 Milano يناسب من يحب المساحة والموسيقى الحنينية بين 30 و55 عاماً، وطاولات VIP من 350 EUR لكن المقعد المشترك أوفر للعازب.",
       "Bobino Milano أقرب ما يكون إلى سهرة خاصة للكبار، ودخول الحفلة بعد العشاء من 35 إلى 50 EUR أو من 42 إلى 60 EUR إلكترونياً.",
       "Just Me Milano وVoya Rooftop أعلى سعراً، كل منهما 300 EUR أو 360 EUR إلكترونياً، لكنهما يقدمان إطلالة وألعاباً نارية وخصوصية أكبر.",
-      "MIB Milano وI Bischeri وBlue Note أنسب سعراً، فتبدأ من 70 EUR و150 EUR و115 EUR، وهي مناسبة لمن يجرب رأس السنة وحده لأول مرة."
+      "MIB Milano وI Bischeri وBlue Note أنسب سعراً، فتبدأ من 80 EUR و150 EUR و115 EUR، وهي مناسبة لمن يجرب رأس السنة وحده لأول مرة."
     ],
     "h2_s4": "للعزاب القادمين من خارج ميلانو: عشاء وغرفة في باقة واحدة",
     "h3_s4_1": "باقات الفنادق داخل ميلانو",
@@ -2054,7 +2054,7 @@ const GSC_GUIDE_G174_SINGLE4050_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexicon>
       "55 Milano pasuje osobom od 30 do 55 lat, które lubią przestrzeń i nostalgiczną muzykę; stoły VIP od 350 EUR, ale single wybierają zwykle tańszy wspólny stół.",
       "Bobino Milano to najbliższy odpowiednik prywatnego wieczoru dla dorosłych, z wejściem na imprezę po kolacji za 40-50 EUR, online 48-60 EUR.",
       "Just Me Milano i Voya Rooftop są droższe, po 300 EUR, online 360 EUR, ale dają widok, fajerwerki i większą prywatność przy stole.",
-      "MIB Milano, I Bischeri i Blue Note są przystępniejsze, od 70 EUR, 150 EUR i 115 EUR, więc dobrze nadają się na pierwszy sylwester w pojedynkę."
+      "MIB Milano, I Bischeri i Blue Note są przystępniejsze, od 80 EUR, 150 EUR i 115 EUR, więc dobrze nadają się na pierwszy sylwester w pojedynkę."
     ],
     "h2_s4": "Dla singli spoza Mediolanu: kolacja i pokój w jednym pakiecie",
     "h3_s4_1": "Pakiety hotelowe w samym Mediolanie",

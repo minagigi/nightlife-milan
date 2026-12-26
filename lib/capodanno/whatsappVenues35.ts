@@ -1627,7 +1627,7 @@ function buildArmaniTba(t: WaLocaleDict): CapodannoLocalizedEventContent {
   };
 }
 
-// Listino Garda ufficiale (Xceed, 26 dic 2026): via la coda «tariffa da confermare» delle altre schede.
+// Listino Garda ufficiale (26 dic 2026): via la coda «tariffa da confermare» delle altre schede.
 const senzaConferma = (d: string) => d.split(' · ')[0].replace(/[.。]?$/, '.');
 
 function buildGarda(t: WaLocaleDict): CapodannoLocalizedEventContent {

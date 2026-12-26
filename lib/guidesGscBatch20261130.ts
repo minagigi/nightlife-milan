@@ -836,7 +836,7 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
         'Coco Beach / Sesto Senso (Lonato BS)',
         'Lonato del Garda (BS) · A4 Desenzano',
         pt.berT3Coco,
-        `15-25 EUR ${ui.club} · 120-150 EUR ${ui.gala}`,
+        `15-25 EUR ${ui.club} · 150 EUR ${ui.gala}`,
         linkTag(cocoNye, tl.statusConfirmed, locale),
       ],
       [

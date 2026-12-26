@@ -7,7 +7,7 @@ import type {
 } from '@/lib/capodanno/repvblic35';
 
 const MOOD_MENU_IMG = '/images/events/capodanno-2027-menus/mood-live-garden-club-nye-2027-buffet-65.webp';
-const COCO_MENU_IMG = '/images/events/capodanno-2027-menus/coco-beach-nye-2027-menu-gala-120.webp';
+const COCO_MENU_IMG = '/images/events/capodanno-2027-menus/coco-beach-nye-2027-menu-gala-150.webp';
 
 interface WaNov22Dict {
   nyePrefix: string;
@@ -243,7 +243,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
   const isIt = locale === 'it';
   const addr = 'Via Catullo 5, 25017 Lonato del Garda (BS)';
   const menu: CapodannoMenuCard = {
-    id: 'coco-beach-gala-120',
+    id: 'coco-beach-gala-150',
     title: isIt ? 'Menu Cenone di Gala · Coco Beach Club 2027' : 'Gala Dinner Menu · Coco Beach Club NYE 2027',
     price: isIt ? '150€' : '€150',
     subtitle: isIt ? `Dalle 20:30 · ${addr} · 1 bottiglia vino ogni 3 ospiti & fuochi sul lago` : `From 20:30 · ${addr} · 1 wine bottle per 3 guests & lakeside fireworks`,
@@ -317,7 +317,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
       : `${d.nyePrefix} Coco Beach Club Lake Garda · Dinner Show, Wintergarden & Mainroom`,
     subtitle: `Coco Beach Club · ${addr} · ${d.dec31} · 20:30 – 05:00`,
     description: isIt
-      ? 'Capodanno 2027 ufficiale al Coco Beach Club di Lonato del Garda (Via Catullo 5): Dinner Show di Gala dalle 20:30 a 120€ promo entro il 9 dicembre (150€ dal 10 dicembre) con menu completo di mare e terra, 1 bottiglia di vino ogni 3 persone, panettone Italo Vezzoli, Franciacorta Berlucchi Satèn e fuochi d’artificio sul lago; Wintergarden Open Air dalle 23:00 con DJ Ayub a 15€; Mainroom dalle 00:00 con DJ Simone Cattaneo (20€ Donna / 25€ Uomo) e Tavoli VIP a 640€ min spending con 8 ingressi. Nota: lo storico Sesto Senso è oggi JustMe Garda Lake con scheda dedicata.'
+      ? 'Capodanno 2027 ufficiale al Coco Beach Club di Lonato del Garda (Via Catullo 5): Dinner Show di Gala dalle 20:30 a 150€ con menu completo di mare e terra, 1 bottiglia di vino ogni 3 persone, panettone Italo Vezzoli, Franciacorta Berlucchi Satèn e fuochi d’artificio sul lago; Wintergarden Open Air dalle 23:00 con DJ Ayub a 15€; Mainroom dalle 00:00 con DJ Simone Cattaneo (20€ Donna / 25€ Uomo) e Tavoli VIP a 640€ min spending con 8 ingressi. Nota: lo storico Sesto Senso è oggi JustMe Garda Lake con scheda dedicata.'
       : `Official NYE 2027 at Coco Beach Club (${addr}): 20:30 Gala Dinner Show at €150 with 1 wine bottle per 3 guests, Italo Vezzoli panettone, Berlucchi Satèn & lakeside fireworks; 23:00 Wintergarden Open Air with DJ Ayub (€15); 00:00 Mainroom with DJ Simone Cattaneo (€20 Lady / €25 Man); VIP Tables €640 min spend with 8 entries. Note: former Sesto Senso is now JustMe Garda Lake.`,
     musicAndFormat: isIt
       ? 'Dinner Show (20:30) · Wintergarden Open Air con DJ Ayub (23:00) · Mainroom con DJ Simone Cattaneo (00:00)'
@@ -329,7 +329,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
     tiers: [
       {
         label: isIt ? 'Gala Dinner Show (20:30 · promo entro 09/12 / dal 10/12)' : 'Gala Dinner Show (20:30 · promo by Dec 9 / from Dec 10)',
-        price: isIt ? '120€ / 150€' : '€120 / €150',
+        price: isIt ? '150€' : '€150',
         details: isIt
           ? 'Entrée 6 assaggi, antipasto polpo, bis di primi, branzino e gamberi, panettone Italo Vezzoli, Berlucchi Satèn, 1 vino ogni 3 e fuochi'
           : '6 entrée bites, octopus starter, two first courses, sea bass & prawns, Italo Vezzoli panettone, Berlucchi Satèn, wine 1/3 & fireworks',
@@ -485,8 +485,8 @@ function buildCircusClosed(locale: string, d: WaNov22Dict): CapodannoLocalizedEv
       ? 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Chiuso il 31/12'
       : 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Closed Dec 31',
     description: isIt
-      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 120€) e JustMe Garda Lake.'
-      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €120 Gala) and JustMe Garda Lake.',
+      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 150€) e JustMe Garda Lake.'
+      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €150 Gala) and JustMe Garda Lake.',
     musicAndFormat: isIt
       ? 'Avviso Ufficiale: Circus Beatclub Brescia Chiuso il 31/12 · Art Club Desenzano in aggiornamento'
       : 'Official Notice: Circus Beatclub Brescia Closed Dec 31 · Art Club Desenzano TBA',
@@ -513,7 +513,7 @@ function buildCircusClosed(locale: string, d: WaNov22Dict): CapodannoLocalizedEv
     highlights: [
       isIt ? 'Circus Beatclub Brescia: ufficialmente CHIUSO il 31 dicembre 2026' : 'Circus Beatclub Brescia: officially CLOSED on December 31, 2026',
       isIt ? 'Art Club Desenzano: listino 2027 in attesa di annuncio' : 'Art Club Desenzano: NYE 2027 rate card TBA',
-      isIt ? 'Alternative aperte confermate: Coco Beach Club (15€–120€) e JustMe Garda Lake' : 'Confirmed open alternatives: Coco Beach Club (€15–€120) & JustMe Garda Lake',
+      isIt ? 'Alternative aperte confermate: Coco Beach Club (15€–150€) e JustMe Garda Lake' : 'Confirmed open alternatives: Coco Beach Club (€15–€150) & JustMe Garda Lake',
       d.waBook,
     ],
     sourceBasis: isIt

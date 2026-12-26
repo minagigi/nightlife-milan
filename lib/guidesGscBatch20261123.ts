@@ -1172,7 +1172,7 @@ function renderMantovaMascaraVanitaGuide(locale: LocaleCode): RenderedGuide {
       ['Mascara All Music (4 Rooms + Sala Vanità)', 'Mantova (MN) · Viale della Favorita 17', 'Live, Revival, Besame Urban & Latin', '20-35 / 50 / 75 / 95 EUR', linkTag(mascaraUrl, tl.statusConfirmed)],
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · 40 min from Mantova', 'Thermal Pools until 03:00 + DJ Set', '198 EUR Confirmed', linkTag(sirmioneUrl, tl.statusConfirmed)],
       ['JustMe Garda Lake (Official Partner)', 'Lonato del Garda (BS) · Via Lavagnone 13', 'Resort Gala Dinner & Clubbing', tl.gardaRates, linkTag(justMeGardaUrl, tl.statusConfirmed)],
-      ['Coco Beach Club Lago di Garda', 'Lonato del Garda (BS)', 'Dinner Show & Mainroom Party', '15 - 25 EUR · Dinner 120-150 EUR', linkTag(cocoGardaUrl, tl.statusConfirmed)],
+      ['Coco Beach Club Lago di Garda', 'Lonato del Garda (BS)', 'Dinner Show & Mainroom Party', '15 - 25 EUR · Dinner 150 EUR', linkTag(cocoGardaUrl, tl.statusConfirmed)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato (BS) · Franciacorta Corridor', 'Period Villa Gala Dinner + DJ Set', '100 EUR (50 EUR Kids 3-10y)', linkTag(fenaroliUrl, tl.statusConfirmed)],
       ['Circus Beatclub Brescia', 'Brescia (BS) · Official Status', 'Closed on December 31, 2026', '0 EUR (Closed)', linkTag(bresciaClosedUrl, tl.statusClosed)],
       ['Gate Milano · PERREO XL', 'Isola / Scalo Farini, Milano', 'Reggaeton, Dembow & Urban Arena', tl.gateRates, linkTag(gateNye, 'WhatsApp +39 351 912 7047')],
