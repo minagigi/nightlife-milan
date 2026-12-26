@@ -272,7 +272,8 @@ video.media[data-on='true'], canvas.media[data-on='true'] { opacity: 1; }
   .name h3 { font-size: clamp(5rem, 10vw, 11rem); }
   .who .name { margin-inline: -70px 0; padding-inline-start: 0; }
   .who:nth-child(even) .name { margin-inline: 0 -70px; padding-inline-start: var(--x); }
-  .name p { padding-inline-start: 74px; }
+  .name p { padding-inline-start: 104px; }
+  .shot[data-img='dj-willy'] img { object-position: 50% 0; }
   .who:nth-child(even) .name p { padding-inline-start: 4px; }
   .cols .big { font-size: clamp(3.4rem, 5.6vw, 5.8rem); }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 110px); align-items: start; }

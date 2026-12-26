@@ -66,7 +66,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
               <span className={s.fit} style={{ '--n': w.hero_a.length } as React.CSSProperties}>{w.hero_a}</span>{' '}
               <span className={`${s.fit} ${s.neon}`} style={{ '--n': w.hero_b.length } as React.CSSProperties}>{w.hero_b}</span>
             </h2>
-            <p><b className={s.when}>{when} · <bdi>Madison Milano</bdi></b> {w.hero_sub} <Countdown to={list.freeUntil} /></p>
+            <p><b className={s.when}>{when} · <bdi>00:00</bdi> · <bdi>Madison Milano</bdi></b> {w.hero_sub} <Countdown to={list.freeUntil} /></p>
           </div>
           <Image src={`${DIR}/gruppo.webp`} alt="" width={1500} height={1057} priority quality={80} sizes="(min-width: 900px) 66vw, 130vw" className={s.cast} />
         </div>
@@ -118,7 +118,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
         <h2>{c.h2_lineup}</h2>
         {LINEUP.map((p, i) => (
           <div key={p.name} className={s.who}>
-            <div className={s.shot} data-in={i % 2 ? 'left' : 'right'}><Image src={`${DIR}/${p.img}.webp`} alt="" width={760} height={900} quality={80} sizes="(min-width: 900px) 50vw, 100vw" /></div>
+            <div className={s.shot} data-img={p.img} data-in={i % 2 ? 'left' : 'right'}><Image src={`${DIR}/${p.img}.webp`} alt="" width={760} height={900} quality={80} sizes="(min-width: 900px) 50vw, 100vw" /></div>
             <div className={s.name}>
               <h3 className={s.display} data-in="neon"><a href={p.href} target="_blank" rel="noopener noreferrer" className={s.neon}>{p.name}</a></h3>
               <p>{c[p.key]}</p>
