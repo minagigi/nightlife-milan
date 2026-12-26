@@ -1302,6 +1302,20 @@ export default async function Customer360Page({
                   </p>
                   {profile.conciergeLead.request && <p>{profile.conciergeLead.request}</p>}
                   {profile.conciergeLead.lastMessage && <p className="c360-muted">Ultimo messaggio: “{profile.conciergeLead.lastMessage}”</p>}
+                  {profile.conciergeLead.memory && (
+                    <>
+                      <h3>Cosa ricorda il bot</h3>
+                      <p className="c360-muted" style={{ margin: 0 }}>Aggiornato {dateTime(profile.conciergeLead.memory.updatedAt)}</p>
+                      {profile.conciergeLead.memory.summary && <p>{profile.conciergeLead.memory.summary}</p>}
+                      {profile.conciergeLead.memory.facts.length > 0 && (
+                        <ul style={{ margin: 0, paddingLeft: 18 }}>
+                          {profile.conciergeLead.memory.facts.map((f) => (
+                            <li key={f}>{f}</li>
+                          ))}
+                        </ul>
+                      )}
+                    </>
+                  )}
                 </div>
               )}
             </section>

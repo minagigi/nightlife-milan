@@ -3,6 +3,7 @@
 import crypto from 'node:crypto';
 import { BlobWriteConflictError } from '@/lib/blobGuardedUpdate';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { newestBotMemory, type BotMemoryNote } from '@/lib/crmBotMemoryNote';
 import { keepOtherNights, type ChatBooking } from '@/lib/crmChatBooking';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import {
@@ -112,6 +113,8 @@ export type CrmConciergeLead = {
   booking?: ChatBooking;
   /** Le altre serate di cui ha parlato: in scheda si vedono solo se prenotate. */
   otherNights?: ChatBooking[];
+  /** Riassunto e fatti che il bot tiene per rispondere: la stessa memoria, vista dallo staff. */
+  memory?: BotMemoryNote;
   stripeLinks?: Array<{
     id: string;
     url?: string;
@@ -247,6 +250,7 @@ export async function readMergedCustomerProfile(
       ? {
           ...latestLead,
           firstContactAt: leads.map((l) => l.firstContactAt).filter(Boolean).sort()[0] || latestLead.firstContactAt,
+          memory: newestBotMemory(...leads.map((l) => l.memory)),
           stripeLinks: uniqBy(leads.flatMap((l) => l.stripeLinks || []), (l) => l.id),
           otherNights: uniqBy(
             leads.flatMap((l) => keepOtherNights(l === latestLead ? { otherNights: l.otherNights } : l, latestLead.booking)),

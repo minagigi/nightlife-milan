@@ -86,6 +86,7 @@ import {
 } from '@/lib/crmWhatsappOutbox';
 import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { readCrmDatabase } from '@/lib/crmStore';
+import { newestBotMemory, readBotMemoryNote } from '@/lib/crmBotMemoryNote';
 import { keepOtherNights, readChatBooking } from '@/lib/crmChatBooking';
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
@@ -1686,6 +1687,8 @@ export type ConciergeLeadInput = {
   bookingName?: string;
   /** Serata di cui parla in chat, quante persone sono e chi si aggiunge. */
   booking?: unknown;
+  /** Memoria del bot: { summary, facts, updatedAt }. */
+  memory?: unknown;
   firstContactAt?: string | null;
   lastContactAt?: string | null;
   lastMessage?: string;
@@ -1846,6 +1849,7 @@ async function applyOneConciergeLead(
         if (isLatest) applyBookingName(p, lead.bookingName, digits, orderNames, lead.lastContactAt);
         const links = new Map((prev.stripeLinks || []).map((l) => [l.id, l]));
         const told = readChatBooking(lead.booking);
+        const memory = newestBotMemory(prev.memory, readBotMemoryNote(lead.memory));
         const booking = isLatest ? told : prev.booking;
         const otherNights = keepOtherNights(isLatest ? prev : { booking: told, otherNights: prev.otherNights }, booking);
         for (const l of lead.stripeLinks || []) {
@@ -1859,6 +1863,7 @@ async function applyOneConciergeLead(
           request: (lead.request || prev.request || '').slice(0, 1000),
           ...(booking ? { booking } : {}),
           ...(otherNights.length ? { otherNights } : {}),
+          ...(memory ? { memory } : {}),
           stripeLinks: [...links.values()].slice(-30),
         };
         // Fase dal bot: link inviato e, se il bot ha visto il pagamento (paidAt), pagato.
