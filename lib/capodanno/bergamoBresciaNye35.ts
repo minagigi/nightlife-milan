@@ -548,7 +548,7 @@ export function getBergamoBresciaNyeContent(
       title,
       subtitle,
       description: isIt
-        ? 'Capodanno 2027 «Capodanno a Rio» da Capogiro Joyclub in Via Trento 14 a Curno (Bergamo, pubblico adulto 25+): Cena a Buffet dalle 20:30 con drink, brindisi di mezzanotte e accesso completo a Main Room e Voice Bar karaoke dal vivo a 45€ in promo entro il 22 dicembre (poi 55€), più Tavoli VIP Privé dalle 23:15 a 390€ fino a 6 ospiti. Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        ? 'Capodanno 2027 «Capodanno a Rio» da Capogiro Joyclub in Via Trento 14 a Curno (Bergamo, pubblico adulto 25+): Cena a Buffet dalle 20:30 con drink, brindisi di mezzanotte e accesso completo a Main Room e Voice Bar karaoke dal vivo a 55€, più Tavoli VIP Privé dalle 23:15 a 390€ fino a 6 ospiti. Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
         : 'Celebrate New Year’s Eve 2027 \"Capodanno a Rio\" at Capogiro Joyclub on Via Trento 14 in Curno (Bergamo, adult 25+ crowd): 20:30 Gala Buffet Dinner + drink, midnight toast, Main Room & live karaoke Voice Bar at €55, plus €390 VIP Privé Bottle Tables for up to 6 guests. Direct online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
       musicAndFormat: music,
       dressCode: dress,

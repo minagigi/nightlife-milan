@@ -87,7 +87,7 @@ function buildMibContent(p: MibPack): CapodannoLocalizedEventContent {
     schedule,
     menusHeading: p.menusHeading,
     menus,
-    offerPricesEur: [160, 70, 50, 40, 250, 300],
+    offerPricesEur: [160, 80, 50, 40, 250, 300],
   };
 }
 
@@ -95,18 +95,18 @@ const IT_PACK: MibPack = {
   title: 'Capodanno MIB Milano 2027 · Gran Galà Dinner & Club in Piazza Affari',
   subtitle: `MIB Milano · ${MIB_ADDR} · Giovedì 31 Dicembre 2026 · 20:00 – 05:30`,
   description:
-    'Capodanno 2027 al MIB Milano in Via Gaetano Negri 10, affacciato su Piazza Affari a pochi passi dal Duomo: il Gran Galà Dinner & Club del 31 dicembre 2026 (20:00 – 05:30, 18+) unisce alta ristorazione tra mare e terra, Live Music & Piano Bar con Kent Funk dalle 20:30 e DJ Set House & Hip Hop dalle 23:30 fino all’alba. Scegli tra Cenone Servito a 160€ (con Piemonte Chardonnay o Monferrato Nebbiolo DOC Pepe Rocco, 1 bottiglia ogni 2 ospiti, e brindisi Franciacorta Brut Conti Ducco), Cena Buffet a 70€, Ingresso Brindisi dalle 23:30 a 50€, Ingresso Dopo Mezzanotte a 40€ e Tavoli riservati Basic 300€ (4 pax), Privé 600€ (6 pax), Superprivé 1.200€ (10 pax) o Tavolo Cena 250€ (5 pax).',
+    'Capodanno 2027 al MIB Milano in Via Gaetano Negri 10, affacciato su Piazza Affari a pochi passi dal Duomo: il Gran Galà Dinner & Club del 31 dicembre 2026 (20:00 – 05:30, 18+) unisce alta ristorazione tra mare e terra, Live Music & Piano Bar con Kent Funk dalle 20:30 e DJ Set House & Hip Hop dalle 23:30 fino all’alba. Scegli tra Cenone Servito a 160€ (con Piemonte Chardonnay o Monferrato Nebbiolo DOC Pepe Rocco, 1 bottiglia ogni 2 ospiti, e brindisi Franciacorta Brut Conti Ducco), Cena Buffet a 80€, Ingresso Brindisi dalle 23:30 a 50€, Ingresso Dopo Mezzanotte a 40€ e Tavoli riservati Basic 300€ (4 pax), Privé 600€ (6 pax), Superprivé 1.200€ (10 pax) o Tavolo Cena 250€ (5 pax).',
   musicAndFormat:
     'Live Music & Piano Bar by Kent Funk (dalle 20:30) · DJ Set House & Hip Hop (dalle 23:30 alle 05:30) · 18+',
   dressCode: 'Elegante di San Silvestro (selezione curata all’ingresso)',
   priceSummary:
-    'Cenone Servito 160€ · Buffet 70€ · Brindisi 23:30 50€ · Dopo 00:00 40€ · Tavoli 250€ / 300€ / 600€ / 1.200€',
+    'Cenone Servito 160€ · Buffet 80€ · Brindisi 23:30 50€ · Dopo 00:00 40€ · Tavoli 250€ / 300€ / 600€ / 1.200€',
   galaLabel: 'Cenone Servito di Gala (ingresso dalle 20:00)',
   galaPrice: '160€ a persona',
   galaDesc:
     'Welcome drink con flûte di bollicine, guardaroba, menù servito completo mare e terra (tartare di gambero di Mazara, carpaccio in crosta di sale, paccheri al granchio, tortelloni al Castelmagno DOP, filetto di vitello o ricciola al pistacchio di Bronte), 1 bottiglia di vino ogni 2 persone, calice di Franciacorta Brut Conti Ducco per il brindisi di mezzanotte e serata club.',
   buffetLabel: 'Cenone a Buffet Gran Galà (ingresso dalle 20:00)',
-  buffetPrice: '70€ a persona',
+  buffetPrice: '80€ a persona',
   buffetDesc:
     'Ingresso dalle 20:00 per la cena buffet con 1 bicchiere di vino, 1 consumazione, 1 calice di bollicine per il brindisi di mezzanotte, panettone e pandoro artigianali e serata club (seduta non garantita).',
   toastLabel: 'Ingresso Formula Brindisi (dalle 23:30)',
@@ -167,18 +167,18 @@ const EN_PACK: MibPack = {
   title: 'MIB Milano NYE 2027 · Grand Gala Dinner & Club at Piazza Affari',
   subtitle: `MIB Milano · ${MIB_ADDR} · Thursday, Dec 31, 2026 · 20:00 – 05:30`,
   description:
-    'Celebrate New Year’s Eve 2027 at MIB Milano on Via Gaetano Negri 10, right on Piazza Affari steps from the Duomo: the December 31, 2026 Grand Gala Dinner & Club (20:00 – 05:30, ages 18+) pairs fine seafood-and-land dining with Live Music & Piano Bar by Kent Funk from 20:30 and House & Hip Hop DJ sets from 23:30 until 05:30. Official options: Seated Gala Dinner €160 (including 1 bottle of Pepe Rocco Chardonnay or Nebbiolo DOC per 2 guests + Franciacorta Brut Conti Ducco midnight toast), Buffet Dinner €70, 23:30 Midnight Toast Entry €50, After-Midnight Entry €40, Dinner Guest Table €250 (5 guests), Dancefloor Basic Table €300 (4 guests), Privé €600 (6 guests), and Superprivé €1,200 (10 guests).',
+    'Celebrate New Year’s Eve 2027 at MIB Milano on Via Gaetano Negri 10, right on Piazza Affari steps from the Duomo: the December 31, 2026 Grand Gala Dinner & Club (20:00 – 05:30, ages 18+) pairs fine seafood-and-land dining with Live Music & Piano Bar by Kent Funk from 20:30 and House & Hip Hop DJ sets from 23:30 until 05:30. Official options: Seated Gala Dinner €160 (including 1 bottle of Pepe Rocco Chardonnay or Nebbiolo DOC per 2 guests + Franciacorta Brut Conti Ducco midnight toast), Buffet Dinner €80, 23:30 Midnight Toast Entry €50, After-Midnight Entry €40, Dinner Guest Table €250 (5 guests), Dancefloor Basic Table €300 (4 guests), Privé €600 (6 guests), and Superprivé €1,200 (10 guests).',
   musicAndFormat:
     '20:30 Live Music & Piano Bar with Kent Funk · 23:30 – 05:30 DJ Set: House & Hip Hop · Ages 18+',
   dressCode: 'New Year’s Eve Elegant attire (curated door selection)',
   priceSummary:
-    'Seated Dinner €160 · Buffet €70 · 23:30 Toast €50 · After 00:00 €40 · Tables €250 / €300 / €600 / €1,200',
+    'Seated Dinner €160 · Buffet €80 · 23:30 Toast €50 · After 00:00 €40 · Tables €250 / €300 / €600 / €1,200',
   galaLabel: 'Served Gala Dinner (entry from 20:00)',
   galaPrice: '€160 per person',
   galaDesc:
     'Welcome sparkling glass, coat check, full served menu (Mazara red prawn tartare, salt-crusted beef carpaccio, Gragnano paccheri with crab, Castelmagno DOP pumpkin tortelloni, veal fillet or Bronte pistachio amberjack), 1 bottle of wine per 2 guests, Franciacorta Brut Conti Ducco midnight toast, and club night.',
   buffetLabel: 'Grand Gala Buffet Dinner (entry from 20:00)',
-  buffetPrice: '€70 per person',
+  buffetPrice: '€80 per person',
   buffetDesc:
     'Entry from 20:00 for the NYE buffet dinner including 1 glass of wine, 1 drink, 1 sparkling flute for the midnight toast, artisan panettone & pandoro, and party access (unseated formula).',
   toastLabel: 'Midnight Toast Admission (from 23:30)',
@@ -274,10 +274,10 @@ const PACKS: Record<string, MibPack> = {
   es: makeTranslatedPack(
     'Nochevieja 2027 MIB Milán · Gran Gala Dinner & Club en Piazza Affari',
     `MIB Milano · ${MIB_ADDR} · Jueves 31 Diciembre 2026 · 20:00 – 05:30`,
-    'Nochevieja 2027 en MIB Milano (Via Gaetano Negri 10, Piazza Affari, junto al Duomo): Gran Gala Dinner & Club de 20:00 a 05:30 con Live Music & Piano Bar de Kent Funk (20:30) y DJ Set House & Hip Hop (23:30). Cena Servida 160€ (vino Pepe Rocco 1 bot./2 pers. y Franciacorta Conti Ducco), Buffet 70€, Brindis 23:30 50€, Post 00:00 40€ y Mesas VIP 250€ / 300€ / 600€ / 1.200€.',
+    'Nochevieja 2027 en MIB Milano (Via Gaetano Negri 10, Piazza Affari, junto al Duomo): Gran Gala Dinner & Club de 20:00 a 05:30 con Live Music & Piano Bar de Kent Funk (20:30) y DJ Set House & Hip Hop (23:30). Cena Servida 160€ (vino Pepe Rocco 1 bot./2 pers. y Franciacorta Conti Ducco), Buffet 80€, Brindis 23:30 50€, Post 00:00 40€ y Mesas VIP 250€ / 300€ / 600€ / 1.200€.',
     '20:30 Live Music & Piano Bar Kent Funk · 23:30 – 05:30 DJ Set House & Hip Hop · 18+',
     'Elegante de Nochevieja',
-    'Cena Gala 160€ · Buffet 70€ · Brindis 23:30 50€ · Post 00:00 40€ · Mesas 250€ / 300€ / 600€ / 1.200€',
+    'Cena Gala 160€ · Buffet 80€ · Brindis 23:30 50€ · Post 00:00 40€ · Mesas 250€ / 300€ / 600€ / 1.200€',
     'Cena de Gala Servida (desde 20:00)',
     'Cena Buffet Gran Gala (desde 20:00)',
     'Entrada Fórmula Brindis (desde 23:30)',
@@ -289,10 +289,10 @@ const PACKS: Record<string, MibPack> = {
   fr: makeTranslatedPack(
     'Nouvel An 2027 MIB Milan · Grand Gala Dinner & Club à Piazza Affari',
     `MIB Milano · ${MIB_ADDR} · Jeudi 31 Décembre 2026 · 20:00 – 05:30`,
-    'Réveillon 2027 au MIB Milano (Via Gaetano Negri 10, Piazza Affari, à deux pas du Duomo) : Grand Gala Dinner & Club de 20h00 à 05h30 avec Live Music & Piano Bar par Kent Funk dès 20h30 et DJ Set House & Hip Hop dès 23h30. Dîner Assis 160€ (vin Pepe Rocco 1 bout./2 pers. et Franciacorta Conti Ducco), Buffet 70€, Entrée Toast 23h30 50€, Après Minuit 40€ et Tables VIP 250€ / 300€ / 600€ / 1.200€.',
+    'Réveillon 2027 au MIB Milano (Via Gaetano Negri 10, Piazza Affari, à deux pas du Duomo) : Grand Gala Dinner & Club de 20h00 à 05h30 avec Live Music & Piano Bar par Kent Funk dès 20h30 et DJ Set House & Hip Hop dès 23h30. Dîner Assis 160€ (vin Pepe Rocco 1 bout./2 pers. et Franciacorta Conti Ducco), Buffet 80€, Entrée Toast 23h30 50€, Après Minuit 40€ et Tables VIP 250€ / 300€ / 600€ / 1.200€.',
     '20h30 Live Music & Piano Bar Kent Funk · 23h30 – 05h30 DJ Set House & Hip Hop · 18+',
     'Tenue élégante du Nouvel An',
-    'Dîner Assis 160€ · Buffet 70€ · Toast 23h30 50€ · Après 00h00 40€ · Tables 250€ / 300€ / 600€ / 1.200€',
+    'Dîner Assis 160€ · Buffet 80€ · Toast 23h30 50€ · Après 00h00 40€ · Tables 250€ / 300€ / 600€ / 1.200€',
     'Dîner de Gala Servi à Table (dès 20h00)',
     'Dîner Buffet Grand Gala (dès 20h00)',
     'Entrée Formule Toast de Minuit (dès 23h30)',
@@ -304,10 +304,10 @@ const PACKS: Record<string, MibPack> = {
   de: makeTranslatedPack(
     'Silvester 2027 MIB Mailand · Grand Gala Dinner & Club an der Piazza Affari',
     `MIB Milano · ${MIB_ADDR} · Donnerstag 31. Dezember 2026 · 20:00 – 05:30`,
-    'Silvester 2027 im MIB Milano (Via Gaetano Negri 10, Piazza Affari nahe Dom): Grand Gala Dinner & Club von 20:00 bis 05:30 Uhr mit Live Music & Piano Bar von Kent Funk (ab 20:30) und House & Hip Hop DJ Set (ab 23:30). Gala-Menü 160€ (inkl. 1 Flasche Wein pro 2 Gäste & Franciacorta Conti Ducco), Buffet 70€, 23:30 Toast-Eintritt 50€, Nach Mitternacht 40€ sowie VIP-Tische 250€ / 300€ / 600€ / 1.200€.',
+    'Silvester 2027 im MIB Milano (Via Gaetano Negri 10, Piazza Affari nahe Dom): Grand Gala Dinner & Club von 20:00 bis 05:30 Uhr mit Live Music & Piano Bar von Kent Funk (ab 20:30) und House & Hip Hop DJ Set (ab 23:30). Gala-Menü 160€ (inkl. 1 Flasche Wein pro 2 Gäste & Franciacorta Conti Ducco), Buffet 80€, 23:30 Toast-Eintritt 50€, Nach Mitternacht 40€ sowie VIP-Tische 250€ / 300€ / 600€ / 1.200€.',
     '20:30 Live Piano Bar Kent Funk · 23:30 – 05:30 House & Hip Hop DJ Set · 18+',
     'Abendgarderobe / Silvester Elegant',
-    'Gala-Dinner 160€ · Buffet 70€ · 23:30 Toast 50€ · Ab 00:00 40€ · Tische 250€ / 300€ / 600€ / 1.200€',
+    'Gala-Dinner 160€ · Buffet 80€ · 23:30 Toast 50€ · Ab 00:00 40€ · Tische 250€ / 300€ / 600€ / 1.200€',
     'Serviertes Silvester-Galadinner (ab 20:00)',
     'Silvester-Buffetdinner (ab 20:00)',
     'Mitternachtstoast-Eintritt (ab 23:30)',
@@ -319,10 +319,10 @@ const PACKS: Record<string, MibPack> = {
   pt: makeTranslatedPack(
     'Réveillon 2027 MIB Milão · Grand Gala Dinner & Club na Piazza Affari',
     `MIB Milano · ${MIB_ADDR} · Quinta 31 de Dezembro 2026 · 20:00 – 05:30`,
-    'Réveillon 2027 no MIB Milano (Via Gaetano Negri 10, Piazza Affari, ao lado do Duomo): Grand Gala Dinner & Club das 20:00 às 05:30 com Live Music & Piano Bar de Kent Funk (20:30) e DJ Set House & Hip Hop (23:30). Ceia Servida 160€ (vinho Pepe Rocco e Franciacorta Conti Ducco), Buffet 70€, Brinde 23:30 50€, Pós 00:00 40€ e Mesas VIP 250€ / 300€ / 600€ / 1.200€.',
+    'Réveillon 2027 no MIB Milano (Via Gaetano Negri 10, Piazza Affari, ao lado do Duomo): Grand Gala Dinner & Club das 20:00 às 05:30 com Live Music & Piano Bar de Kent Funk (20:30) e DJ Set House & Hip Hop (23:30). Ceia Servida 160€ (vinho Pepe Rocco e Franciacorta Conti Ducco), Buffet 80€, Brinde 23:30 50€, Pós 00:00 40€ e Mesas VIP 250€ / 300€ / 600€ / 1.200€.',
     '20:30 Live Music & Piano Bar Kent Funk · 23:30 – 05:30 DJ Set House & Hip Hop · 18+',
     'Traje elegante de Ano Novo',
-    'Ceia 160€ · Buffet 70€ · Brinde 23:30 50€ · Pós 00:00 40€ · Mesas 250€ / 300€ / 600€ / 1.200€',
+    'Ceia 160€ · Buffet 80€ · Brinde 23:30 50€ · Pós 00:00 40€ · Mesas 250€ / 300€ / 600€ / 1.200€',
     'Ceia de Gala Servida (20:00)',
     'Ceia Buffet de Gala (20:00)',
     'Ingresso Fórmula Brinde (23:30)',
@@ -337,7 +337,7 @@ const PACKS: Record<string, MibPack> = {
     'Oudejaarsavond 2027 bij MIB Milano (Via Gaetano Negri 10, Piazza Affari bij de Duomo): Grand Gala Dinner & Club van 20:00 tot 05:30 met Live Piano Bar door Kent Funk (20:30) en House & Hip Hop DJ Set (23:30). Galadiner €160, Buffet €80, 23:30 Toast €50, Na 00:00 €40 en VIP-tafels €250 / €300 / €600 / €1.200.',
     '20:30 Live Piano Bar Kent Funk · 23:30 – 05:30 House & Hip Hop DJ Set · 18+',
     'Feestelijk & Elegant Oudjaarsavond',
-    'Galadiner €160 · Buffet €70 · 23:30 Toast €50 · Na 00:00 €40 · Tafels €250–€1.200',
+    'Galadiner €160 · Buffet €80 · 23:30 Toast €50 · Na 00:00 €40 · Tafels €250–€1.200',
     'Uitgeserveerd Galadiner (vanaf 20:00)',
     'Galabuffet Diner (vanaf 20:00)',
     'Middernacht Toast Entree (vanaf 23:30)',
@@ -349,10 +349,10 @@ const PACKS: Record<string, MibPack> = {
   ru: makeTranslatedPack(
     'Новый Год 2027 MIB Милан · Гранд-Гала Ужин и Клуб на Пьяцца Аффари',
     `MIB Milano · ${MIB_ADDR} · Четверг 31 декабря 2026 · 20:00 – 05:30`,
-    'Новогодняя ночь 2027 в MIB Milano (Via Gaetano Negri 10, Piazza Affari рядом с Дуомо): гала-ужин 160€ (вино Pepe Rocco и Franciacorta Brut Conti Ducco), буфет 70€, вход на тост с 23:30 за 50€, после полуночи 40€, живая музыка Kent Funk и DJ-сет House & Hip Hop до 05:30. VIP-столы: 250€ / 300€ / 600€ / 1.200€.',
+    'Новогодняя ночь 2027 в MIB Milano (Via Gaetano Negri 10, Piazza Affari рядом с Дуомо): гала-ужин 160€ (вино Pepe Rocco и Franciacorta Brut Conti Ducco), буфет 80€, вход на тост с 23:30 за 50€, после полуночи 40€, живая музыка Kent Funk и DJ-сет House & Hip Hop до 05:30. VIP-столы: 250€ / 300€ / 600€ / 1.200€.',
     '20:30 Живая музыка Kent Funk · 23:30 – 05:30 DJ Set House & Hip Hop · 18+',
     'Элегантный новогодний дресс-код',
-    'Ужин 160€ · Буфет 70€ · Тост 23:30 50€ · После 00:00 40€ · Столы 250€ / 300€ / 600€ / 1.200€',
+    'Ужин 160€ · Буфет 80€ · Тост 23:30 50€ · После 00:00 40€ · Столы 250€ / 300€ / 600€ / 1.200€',
     'Гала-ужин с подачей (с 20:00)',
     'Новогодний буфет (с 20:00)',
     'Вход на полуночный тост (с 23:30)',
@@ -364,10 +364,10 @@ const PACKS: Record<string, MibPack> = {
   tr: makeTranslatedPack(
     'Yılbaşı 2027 MIB Milano · Piazza Affari Grand Gala Yemek & Kulüp',
     `MIB Milano · ${MIB_ADDR} · 31 Aralık 2026 Perşembe · 20:00 – 05:30`,
-    'Duomo yakınındaki Piazza Affari’de MIB Milano (Via Gaetano Negri 10) Yılbaşı 2027 gecesi: Kent Funk canlı piyano bar (20:30) ve House & Hip Hop DJ performansı (23:30–05:30). Gala Yemeği 160€ (Franciacorta Conti Ducco dahil), Açık Büfe 70€, 23:30 Kadeh Kaldırma 50€, 00:00 Sonrası 40€ ve VIP Masalar 250€ / 300€ / 600€ / 1.200€.',
+    'Duomo yakınındaki Piazza Affari’de MIB Milano (Via Gaetano Negri 10) Yılbaşı 2027 gecesi: Kent Funk canlı piyano bar (20:30) ve House & Hip Hop DJ performansı (23:30–05:30). Gala Yemeği 160€ (Franciacorta Conti Ducco dahil), Açık Büfe 80€, 23:30 Kadeh Kaldırma 50€, 00:00 Sonrası 40€ ve VIP Masalar 250€ / 300€ / 600€ / 1.200€.',
     '20:30 Canlı Müzik Kent Funk · 23:30 – 05:30 House & Hip Hop DJ Set · 18+',
     'Şık Yılbaşı Gecesi Kıyafeti',
-    'Gala Yemeği 160€ · Büfe 70€ · 23:30 Giriş 50€ · 00:00 Sonrası 40€ · Masalar 250€–1.200€',
+    'Gala Yemeği 160€ · Büfe 80€ · 23:30 Giriş 50€ · 00:00 Sonrası 40€ · Masalar 250€–1.200€',
     'Servisli Gala Yemeği (20:00)',
     'Yılbaşı Açık Büfe Yemeği (20:00)',
     'Gece Yarısı Kutlama Girişi (23:30)',
@@ -379,10 +379,10 @@ const PACKS: Record<string, MibPack> = {
   zh: makeTranslatedPack(
     '2027跨年夜米兰 MIB Milano · Piazza Affari 盛大晚宴与俱乐部派对',
     `MIB Milano · ${MIB_ADDR} · 2026年12月31日周四 · 20:00 – 05:30`,
-    '毗邻米兰大教堂金融广场 Piazza Affari 的 MIB Milano（Via Gaetano Negri 10）2027跨年盛典：20:30 Kent Funk 现场音乐钢琴吧，23:30 至 05:30 House 与 Hip Hop DJ 派对。正装晚宴 160€（含每2人1瓶葡萄酒及 Conti Ducco Franciacorta 祝酒），自助晚宴 70€，23:30 祝酒入场 50€，午夜后入场 40€，VIP卡座 250€ / 300€ / 600€ / 1,200€。',
+    '毗邻米兰大教堂金融广场 Piazza Affari 的 MIB Milano（Via Gaetano Negri 10）2027跨年盛典：20:30 Kent Funk 现场音乐钢琴吧，23:30 至 05:30 House 与 Hip Hop DJ 派对。正装晚宴 160€（含每2人1瓶葡萄酒及 Conti Ducco Franciacorta 祝酒），自助晚宴 80€，23:30 祝酒入场 50€，午夜后入场 40€，VIP卡座 250€ / 300€ / 600€ / 1,200€。',
     '20:30 Kent Funk 现场音乐 · 23:30 – 05:30 House & Hip Hop DJ 派对 · 18+',
     '优雅跨年正装要求',
-    '晚宴160€ · 自助70€ · 23:30祝酒50€ · 午夜后40€ · VIP卡座 250€ / 300€ / 600€ / 1,200€',
+    '晚宴160€ · 自助80€ · 23:30祝酒50€ · 午夜后40€ · VIP卡座 250€ / 300€ / 600€ / 1,200€',
     '跨年正装侍餐晚宴（20:00入场）',
     '跨年自助晚宴（20:00入场）',
     '23:30 午夜祝酒派对入场',
@@ -397,7 +397,7 @@ const PACKS: Record<string, MibPack> = {
     'احتفل بليلة رأس السنة 2027 في MIB Milano (Via Gaetano Negri 10، Piazza Affari قرب الدومو): عشاء غالا فاخر 160€ مع موسيقى حية Kent Funk الساعة 20:30 وسهرة DJ House & Hip Hop من 23:30 حتى 05:30، بوفيه 80€، دخول نخب منتصف الليل 50€، دخول بعد منتصف الليل 40€ وطاولات VIP بسعر 250€ / 300€ / 600€ / 1,200€.',
     '20:30 موسيقى حية Kent Funk · 23:30 – 05:30 دي جي هاوس وهيب هوب · +18',
     'إطلالة مسائية أنيقة لليلة رأس السنة',
-    'العشاء 160€ · البوفيه 70€ · دخول 23:30 بسعر 50€ · بعد 00:00 بسعر 40€ · الطاولات 250€–1,200€',
+    'العشاء 160€ · البوفيه 80€ · دخول 23:30 بسعر 50€ · بعد 00:00 بسعر 40€ · الطاولات 250€–1,200€',
     'عشاء غالا مخدوم على الطاولة (من 20:00)',
     'عشاء بوفيه رأس السنة (من 20:00)',
     'دخول نخب منتصف الليل (من 23:30)',
