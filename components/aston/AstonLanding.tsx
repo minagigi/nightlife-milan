@@ -22,11 +22,11 @@ const LINEUP = [
   { name: 'Willy El Coyote', href: 'https://www.instagram.com/djwillyelcoyote/', key: 'lineup_willy', img: 'dj-willy' },
   { name: 'Racca', href: 'https://www.instagram.com/raccadj/', key: 'lineup_racca', img: 'dj-racca' },
   // Di Tonino non c'è una foto nostra: si vede il suo Super Privé.
-  { name: 'Tonino Glory', href: 'https://www.instagram.com/tonino_glory/', key: 'lineup_tonino', img: 'p-fontana' },
+  { name: 'Tonino Glory', href: 'https://www.instagram.com/tonino_glory/', key: 'lineup_tonino', img: 'prive' },
 ] as const;
 
-/** Foto, riga di «cosa succede», testo alternativo. */
-const SHOTS = [['consolle', 0, 4], ['ballerine', 1, 2], ['set', 2, 3], ['fontana', 3, 1]] as const;
+/** Foto e riga di «cosa succede» che racconta: ogni foto sta accanto alla sua frase. */
+const SHOTS = [['pista', 0], ['ballerine', 1], ['photobooth', 2]] as const;
 
 /**
  * Pagina d'arrivo delle inserzioni Aston × Circle (Luigi, 26 dic 2026: «una vera e propria landing page
@@ -80,6 +80,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
 
       <section className={s.how} aria-label={w.h2}>
         <ol>{w.steps.map((x) => <li key={x} className={s.display} data-in="left">{x}</li>)}</ol>
+        <div className={s.door}><Image src={`${DIR}/ingresso.webp`} alt="" width={1200} height={1350} quality={80} sizes="(min-width: 900px) 46vw, 100vw" /></div>
       </section>
 
       {/* La scena firma: scorrendo cala la sera, le palme si aprono, Milano si accende e il logo diventa neon. */}
@@ -107,7 +108,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
       </div>
 
       <section className={s.five} data-event-section="aston-madison-gruppi">
-        <Image src={`${DIR}/cinque.webp`} alt="" width={1200} height={1250} quality={80} sizes="(min-width: 900px) 50vw, 100vw" className={s.fivePic} />
+        <Image src={`${DIR}/tavolo.webp`} alt="" width={1200} height={1600} quality={80} sizes="(min-width: 900px) 50vw, 100vw" className={s.fivePic} />
         <div className={s.fiveText}>
           <h2 className={s.display} data-in="left">{w.bottle_t}</h2>
           <p className={`${s.display} ${s.neon}`} data-in="left">{w.bottle_p}</p>
@@ -119,7 +120,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
         <h2>{c.h2_lineup}</h2>
         {LINEUP.map((p, i) => (
           <div key={p.name} className={s.who}>
-            <div className={s.shot} data-in={i % 2 ? 'left' : 'right'}><Image src={`${DIR}/${p.img}.webp`} alt="" width={760} height={900} unoptimized /></div>
+            <div className={s.shot} data-in={i % 2 ? 'left' : 'right'}><Image src={`${DIR}/${p.img}.webp`} alt="" width={760} height={900} quality={80} sizes="(min-width: 900px) 50vw, 100vw" /></div>
             <div className={s.name}>
               <h3 className={s.display} data-in="neon"><a href={p.href} target="_blank" rel="noopener noreferrer" className={s.neon}>{p.name}</a></h3>
               <p>{c[p.key]}</p>
@@ -140,9 +141,9 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
         </div>
         {/* Una foto, una frase: le stesse voci di «cosa succede» diventano didascalie. */}
         <div className={s.shots} id="galleria-seo-standard" role="region" aria-label={c.h2_night} tabIndex={0}>
-          {SHOTS.map(([img, line, alt]) => (
+          {SHOTS.map(([img, line]) => (
             <figure key={img} data-in="up">
-              <Image src={`${DIR}/p-${img}.webp`} alt={c.img_alt[alt]} width={760} height={912} quality={75} sizes="(max-width: 640px) 80vw, 400px" />
+              <Image src={`${DIR}/${img}.webp`} alt={c.night_bullets[line]} width={1000} height={1200} quality={78} sizes="(max-width: 640px) 80vw, 440px" />
               <figcaption>{c.night_bullets[line]}</figcaption>
             </figure>
           ))}
