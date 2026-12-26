@@ -66,7 +66,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
               <span className={s.fit} style={{ '--n': w.hero_a.length } as React.CSSProperties}>{w.hero_a}</span>{' '}
               <span className={`${s.fit} ${s.neon}`} style={{ '--n': w.hero_b.length } as React.CSSProperties}>{w.hero_b}</span>
             </h2>
-            <p><b className={s.when}>{when} · <bdi>00:00</bdi> · <bdi>Madison Milano</bdi></b> {w.hero_sub} <Countdown to={list.freeUntil} /></p>
+            <p><b className={s.when}>{when} · <bdi>00:00</bdi><br /><bdi>Madison Milano</bdi></b> {w.hero_sub} <Countdown to={list.freeUntil} /></p>
           </div>
           <Image src={`${DIR}/gruppo.webp`} alt="" width={1500} height={1057} priority quality={80} sizes="(min-width: 900px) 66vw, 130vw" className={s.cast} />
         </div>
