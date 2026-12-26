@@ -330,7 +330,7 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 70 → 84 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
+      `160 → 192 EUR ${ui.gala} · 80 → 96 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -358,7 +358,7 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Lonato del Garda (BS) · Via Lavagnone 13',
       `${ui.gala}, ${ui.buffet} & ${ui.vip}`,
-      `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 440-2.000 EUR`,
+      `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 650-2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
   ];

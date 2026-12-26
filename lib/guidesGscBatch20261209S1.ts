@@ -849,7 +849,7 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
         'MIB Milano (Piazza Affari)',
         'Via Gaetano Negri 10 · 8 min Via Brera',
         lx.rowBreMib,
-        `160 → 192 ${ui.gala} · 70 → 84 ${ui.buffet} · 40-50 → 48-60 ${ui.club}`,
+        `160 → 192 ${ui.gala} · 80 → 96 ${ui.buffet} · 40-50 → 48-60 ${ui.club}`,
         linkTag(mibUrl, tl.statusConfirmed, locale),
       ],
       [

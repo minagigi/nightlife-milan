@@ -95,7 +95,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Zabytkowa Willa · 23:00-05:00 Areny Franciacorta',
     ber_t4_r4_c4: 'Kluby WA · Villa Fenaroli 100/50 EUR (sprawdzenie WA, online pauza)',
     ber_t4_r5_c3: '19:00-03:00 Termy · 20:30-05:00 Resort i Klub Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Przewodnik Sylwester Varese 2027 (Noc 31 Grudnia 2026): Giardini Estensi, Zamknięcie Palace Hotelu i Szybka Trasa A8 do La Cantina Paderno',
     var_add_p1_pre: 'Planowanie Sylwestra 2027 w Varese w czwartek 31 grudnia 2026 łączy darmowe odliczanie na Piazza Monte Grappa i w Giardini Estensi (0 EUR, ponieważ Palace Grand Hotel Varese jest zamknięty na renowację do maja 2027) z najwygodniejszą imprezą pod dachem wzdłuż trasy A8 / Milano-Meda poza ZTL:',
@@ -209,7 +209,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Vilă Istorică · 23:00-05:00 Arene Franciacorta',
     ber_t4_r4_c4: 'Cluburi WA · Villa Fenaroli 100/50 EUR (verif. WA, online suspendat)',
     ber_t4_r5_c3: '19:00-03:00 Terme · 20:30-05:00 Resort și Club Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Ghid Revelion Varese 2027 (Noaptea de 31 Decembrie 2026): Giardini Estensi, Închiderea Palace Hotel și Ruta A8 spre La Cantina Paderno',
     var_add_p1_pre: 'Planificarea Revelionului 2027 în Varese în noaptea de joi 31 decembrie 2026 îmbină numărătoarea gratuită din Piazza Monte Grappa și Giardini Estensi (0 EUR, întrucât Palace Grand Hotel Varese este închis pentru restaurare până în mai 2027) cu cea mai comodă petrecere la interior de pe axa A8 / Milano-Meda în afara ZTL:',
@@ -323,7 +323,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Historická Vila · 23:00-05:00 Arény Franciacorta',
     ber_t4_r4_c4: 'Kluby WA · Villa Fenaroli 100/50 EUR (WA overenie, online pauza)',
     ber_t4_r5_c3: '19:00-03:00 Termály · 20:30-05:00 Rezort a Klub Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Sprievodca Silvester Varese 2027 (Noc 31. Decembra 2026): Giardini Estensi, Uzavretie Palace Hotela a Rýchla Trasa A8 do La Cantina Paderno',
     var_add_p1_pre: 'Plánovanie Silvestra 2027 vo Varese vo štvrtok 31. decembra 2026 spája bezplatné odpočítavanie na Piazza Monte Grappa a v Giardini Estensi (0 EUR, keďže Palace Grand Hotel Varese je zatvorený na rekonštrukciu do mája 2027) s najpohodlnejšou vnútornou oslavou na osi A8 / Milano-Meda mimo ZTL:',
@@ -437,7 +437,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Zgodovinska Vila · 23:00-05:00 Arene Franciacorta',
     ber_t4_r4_c4: 'Klubi WA · Villa Fenaroli 100/50 EUR (WA pregled, splet pavza)',
     ber_t4_r5_c3: '19:00-03:00 Terme · 20:30-05:00 Resort in Klub Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Vodnik Silvestrovo Varese 2027 (Noč 31. Decembra 2026): Giardini Estensi, Zaprtje Palace Hotela in Hitra Pot A8 do La Cantina Paderno',
     var_add_p1_pre: 'Načrtovanje silvestrovanja 2027 v Vareseju v četrtek 31. decembra 2026 združuje brezplačno odštevanje na Piazza Monte Grappa in v Giardini Estensi (0 EUR, saj je Palace Grand Hotel Varese zaradi prenove zaprt do maja 2027) z najudobnejšo zabavo v zaprtem prostoru ob osi A8 / Milano-Meda zunaj ZTL:',
@@ -551,7 +551,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Historisk Villa · 23:00-05:00 Franciacorta-Arenor',
     ber_t4_r4_c4: 'Klubbar WA · Villa Fenaroli 100/50 EUR (WA-koll, online pausat)',
     ber_t4_r5_c3: '19:00-03:00 Termer · 20:30-05:00 Resort & Klubb Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Nyårsguide Varese 2027 (Natten 31 December 2026): Giardini Estensi, Stängt Palace Hotel & Snabb A8-Väg till La Cantina Paderno',
     var_add_p1_pre: 'Nyårsafton 2027 i Varese torsdagen den 31 december 2026 förenar gratis nedräkning på Piazza Monte Grappa och i Giardini Estensi (0 EUR, medan Palace Grand Hotel Varese är stängt för renovering till maj 2027) med det bekvämaste inomhusfirandet längs A8 / Milano-Meda utanför ZTL:',
@@ -665,7 +665,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Historisk Villa · 23:00-05:00 Franciacorta-Arenaer',
     ber_t4_r4_c4: 'Klubber WA · Villa Fenaroli 100/50 EUR (WA-sjekk, nett pauset)',
     ber_t4_r5_c3: '19:00-03:00 Termer · 20:30-05:00 Resort og Klubb Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Nyttårsguide Varese 2027 (Natten 31. Desember 2026): Giardini Estensi, Stengt Palace Hotel og Rask A8-Rute til La Cantina Paderno',
     var_add_p1_pre: 'Nyttårsaften 2027 i Varese torsdag 31. desember 2026 kombinerer gratis nedtelling på Piazza Monte Grappa og i Giardini Estensi (0 EUR, mens Palace Grand Hotel Varese er stengt for restaurering frem til mai 2027) med den enkleste innendørsfesten langs A8 / Milano-Meda utenfor ZTL:',
@@ -779,7 +779,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Söguleg Villa · 23:00-05:00 Franciacorta-Höllin',
     ber_t4_r4_c4: 'Klúbbar WA · Villa Fenaroli 100/50 EUR (WA-athugun, net í bið)',
     ber_t4_r5_c3: '19:00-03:00 Böð · 20:30-05:00 Garda Dvalarstaður og Klúbbur',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Áramótaleiðarvísir Varese 2027 (Nóttin 31. Desember 2026): Giardini Estensi, Lokun Palace Hótels og Hröð A8-Leið í La Cantina Paderno',
     var_add_p1_pre: 'Skipulag gamlárskvölds 2027 í Varese fimmtudaginn 31. desember 2026 tengir ókeypis niðurtalningu á Piazza Monte Grappa og í Giardini Estensi (0 EUR, þar sem Palace Grand Hotel Varese er lokað vegna endurbóta til maí 2027) við þægilegustu inniveisluna á A8 / Milano-Meda ásnum utan ZTL:',
@@ -893,7 +893,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Історична Вілла · 23:00-05:00 Арени Франчакорти',
     ber_t4_r4_c4: 'Клуби WA · Villa Fenaroli 100/50 EUR (перевірка WA, онлайн пауза)',
     ber_t4_r5_c3: '19:00-03:00 Терми · 20:30-05:00 Курорт і Клуб Гарда',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Гід Новий Рік Варезе 2027 (Ніч 31 Грудня 2026): Giardini Estensi, Закриття Palace Hotel і Швидкий Шлях A8 до La Cantina Paderno',
     var_add_p1_pre: 'Планування Нового року 2027 у Варезе в ніч на четвер 31 грудня 2026 поєднує безкоштовний відлік на Piazza Monte Grappa та в Giardini Estensi (0 EUR, адже Palace Grand Hotel Varese зачинений на реставрацію до травня 2027) із найзручнішим критим святом уздовж A8 / Milano-Meda поза ZTL:',
@@ -1007,7 +1007,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Vilë Historike · 23:00-05:00 Arena Franciacorta',
     ber_t4_r4_c4: 'Klube WA · Villa Fenaroli 100/50 EUR (verif. WA, online pezull)',
     ber_t4_r5_c3: '19:00-03:00 Terme · 20:30-05:00 Resort dhe Klub Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Udhëzuesi Viti i Ri Varese 2027 (Nata e 31 Dhjetorit 2026): Giardini Estensi, Mbyllja e Palace Hotel dhe Rruga A8 drejt La Cantina Paderno',
     var_add_p1_pre: 'Planifikimi i Vitit të Ri 2027 në Varese natën e enjte 31 dhjetor 2026 bashkon numërimin falas në Piazza Monte Grappa dhe Giardini Estensi (0 EUR, pasi Palace Grand Hotel Varese qëndron i mbyllur për restaurim deri në maj 2027) me festën më komode të brendshme përgjatë aksit A8 / Milano-Meda jashtë ZTL:',
@@ -1121,7 +1121,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Историјска Вила · 23:00-05:00 Арене Франчакорта',
     ber_t4_r4_c4: 'Клубови WA · Villa Fenaroli 100/50 EUR (WA провера, онлајн пауза)',
     ber_t4_r5_c3: '19:00-03:00 Терме · 20:30-05:00 Ресорт и Клуб Гарда',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Водич Нова Година Варезе 2027 (Ноћ 31. Децембра 2026): Giardini Estensi, Затворени Palace Hotel и Брза Рута A8 до La Cantina Paderno',
     var_add_p1_pre: 'Дочек 2027 у Варезеу у четвртак 31. децембра 2026 спаја бесплатно одбројавање на Piazza Monte Grappa и у Giardini Estensi (0 EUR, док је Palace Grand Hotel Varese затворен због рестаурације до маја 2027) са најпрактичнијом затвореном прославом дуж правца A8 / Milano-Meda изван ZTL:',
@@ -1235,7 +1235,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Historijska Vila · 23:00-05:00 Arene Franciacorta',
     ber_t4_r4_c4: 'Klubovi WA · Villa Fenaroli 100/50 EUR (WA provjera, online pauza)',
     ber_t4_r5_c3: '19:00-03:00 Terme · 20:30-05:00 Resort i Klub Garda',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Vodič Nova Godina Varese 2027 (Noć 31. Decembra 2026): Giardini Estensi, Zatvoreni Palace Hotel i Brza Ruta A8 do La Cantina Paderno',
     var_add_p1_pre: 'Doček Nove godine 2027 u Vareseu u četvrtak 31. decembra 2026 spaja besplatno odbrojavanje na Piazza Monte Grappa i u Giardini Estensi (0 EUR, jer je Palace Grand Hotel Varese zatvoren zbog obnove do maja 2027) sa najpraktičnijom zatvorenom zabavom duž ose A8 / Milano-Meda izvan ZTL:',
@@ -1349,7 +1349,7 @@ export const GSC_BATCH_20261208_S3_ADDENDUM_LEX_C: Record<LocaleC, Gsc20261208S3
     ber_t4_r4_c3: '19:30 Историска Вила · 23:00-05:00 Арени Франчакорта',
     ber_t4_r4_c4: 'Клубови WA · Villa Fenaroli 100/50 EUR (WA проверка, онлајн пауза)',
     ber_t4_r5_c3: '19:00-03:00 Терми · 20:30-05:00 Ресорт и Клуб Гарда',
-    ber_t4_r5_c4: 'JustMe Garda 20/70/130 → 24/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
+    ber_t4_r5_c4: 'JustMe Garda 25/70/130 → 30/84/156 EUR · Sirmione 198 EUR · QC/Bolgia TBA',
 
     var_add_h3: 'Водич Нова Година Варезе 2027 (Ноќ 31 Декември 2026): Giardini Estensi, Затворен Palace Hotel и Брза Рута A8 до La Cantina Paderno',
     var_add_p1_pre: 'Новогодишната прослава 2027 во Варезе во четврток 31 декември 2026 го поврзува бесплатното одбројување на Piazza Monte Grappa и во Giardini Estensi (0 EUR, додека Palace Grand Hotel Varese е затворен за реставрација до мај 2027) со најпрактичната затворена забава по оската A8 / Milano-Meda надвор од ZTL:',

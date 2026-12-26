@@ -1216,8 +1216,8 @@ const CAPODANNO_FLAGSHIP_EVENTS_FALLBACK = [
     priceFromEur: 20,
     titleIt: 'Capodanno 2027 JustMe Garda Lake · Just Me in Rouge Dinner & Dance',
     titleEn: 'NYE 2027 JustMe Garda Lake · Just Me in Rouge Dinner & Dance',
-    summaryIt: 'Ticket da 20€ · Royal Buffet 70€ · Gran Cenone 130€ · Tavoli VIP da 440€',
-    summaryEn: 'Ticket from €20 · Royal Buffet €70 · Gala Dinner €130 · VIP Tables from €440',
+    summaryIt: 'Ticket da 25€ · Royal Buffet 70€ · Gran Cenone 130€ · Tavoli VIP da 650€',
+    summaryEn: 'Ticket from €25 · Royal Buffet €70 · Gala Dinner €130 · VIP Tables from €650',
     searchTerms: 'capodanno just me garda lake lago di garda desenzano lonato rouge ',
   },
 ] as const;

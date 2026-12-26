@@ -542,24 +542,24 @@ export function getBergamoBresciaNyeContent(
   if (slug === 'capodanno-capogiro-curno-bergamo') {
     const isIt = loc === 'it';
     const priceSummary = isIt
-      ? 'Cena a Buffet + Serata 25+: 45€ (promo entro 22/12, poi 55€) · Tavolo VIP Privé con Bottiglie (fino a 6 pax): 390€'
-      : 'Gala Buffet + 25+ Club Party: €45 (early bird by Dec 22, then €55) · VIP Privé Bottle Table (up to 6 guests): €390';
+      ? 'Cena a Buffet + Serata 25+: 55€ · Tavolo VIP Privé con Bottiglie (fino a 6 pax): 390€'
+      : 'Gala Buffet + 25+ Club Party: €55 · VIP Privé Bottle Table (up to 6 guests): €390';
     return {
       title,
       subtitle,
       description: isIt
         ? 'Capodanno 2027 «Capodanno a Rio» da Capogiro Joyclub in Via Trento 14 a Curno (Bergamo, pubblico adulto 25+): Cena a Buffet dalle 20:30 con drink, brindisi di mezzanotte e accesso completo a Main Room e Voice Bar karaoke dal vivo a 45€ in promo entro il 22 dicembre (poi 55€), più Tavoli VIP Privé dalle 23:15 a 390€ fino a 6 ospiti. Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
-        : 'Celebrate New Year’s Eve 2027 \"Capodanno a Rio\" at Capogiro Joyclub on Via Trento 14 in Curno (Bergamo, adult 25+ crowd): 20:30 Gala Buffet Dinner + drink, midnight toast, Main Room & live karaoke Voice Bar at €45 early bird until Dec 22 (then €55), plus €390 VIP Privé Bottle Tables for up to 6 guests. Direct online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+        : 'Celebrate New Year’s Eve 2027 \"Capodanno a Rio\" at Capogiro Joyclub on Via Trento 14 in Curno (Bergamo, adult 25+ crowd): 20:30 Gala Buffet Dinner + drink, midnight toast, Main Room & live karaoke Voice Bar at €55, plus €390 VIP Privé Bottle Tables for up to 6 guests. Direct online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
       musicAndFormat: music,
       dressCode: dress,
       priceSummary,
-      offerPricesEur: [45, 55, 390],
+      offerPricesEur: [55, 390],
       tiers: [
         {
           label: isIt
             ? 'Cena a Buffet Capodanno a Rio + Serata & Voice Bar (20:30 · Adulti 25+)'
             : 'Capodanno a Rio Gala Buffet + Club & Voice Bar Party (20:30 · 25+)',
-          price: isIt ? '45€ (entro 22/12) · poi 55€' : '€45 (by Dec 22) · then €55',
+          price: isIt ? '55€' : '€55',
           details: isIt
             ? 'Cena a buffet con drink, brindisi di mezzanotte e serata completa tra Main Room 25+ e Voice Bar karaoke dal vivo.'
             : 'Gala buffet dinner with drink, midnight sparkling toast, and full night across the 25+ Main Room and live karaoke Voice Bar.',
@@ -581,8 +581,8 @@ export function getBergamoBresciaNyeContent(
         'nightlifemilan.com & WhatsApp Concierge +39 351 912 7047',
       ],
       sourceBasis: isIt
-        ? 'Listino ufficiale confermato Capodanno a Rio 2027 Capogiro Joyclub Curno (Via Trento 14, BG): Buffet+Club 45€ entro 22/12 (poi 55€) e Tavolo VIP 390€ (6 pax). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
-        : 'Confirmed official Capodanno a Rio 2027 rate card for Capogiro Joyclub Curno (Via Trento 14, BG): €45 Buffet+Club until Dec 22 (then €55) and €390 VIP Table (6 guests). Direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+        ? 'Listino ufficiale confermato Capodanno a Rio 2027 Capogiro Joyclub Curno (Via Trento 14, BG): Buffet+Club 55€ e Tavolo VIP 390€ (6 pax). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Confirmed official Capodanno a Rio 2027 rate card for Capogiro Joyclub Curno (Via Trento 14, BG): €55 Buffet+Club and €390 VIP Table (6 guests). Direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
       scheduleHeading: p.schedHeading,
       schedule: scheduleSteps,
       customFaqs: [

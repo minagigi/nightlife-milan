@@ -333,7 +333,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 70 → 84 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
+      `160 → 192 EUR ${ui.gala} · 80 → 96 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -354,7 +354,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Lonato del Garda (BS) · Via Lavagnone 13',
       `${ui.gala}, ${ui.buffet} & ${ui.vip}`,
-      `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 440-2.000 EUR`,
+      `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 650-2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
   ];
@@ -586,13 +586,13 @@ function renderJustMeGardaLake2027Guide(locale: LocaleCode): RenderedGuide {
   const gardaTiersTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
-      [`${ui.club} (22:30)`, 'JustMe Garda Lake · Via Lavagnone 13, Lonato (BS)', `24 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, lx.gar_anc, locale)],
+      [`${ui.club} (22:30)`, 'JustMe Garda Lake · Via Lavagnone 13, Lonato (BS)', `30 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, lx.gar_anc, locale)],
       [`${ui.buffet} (20:30)`, 'JustMe Garda Lake · Just Me in Rouge', `84 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
       [`${ui.gala} (20:30)`, 'JustMe Garda Lake · Via Lavagnone 13', `156 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
-      [`${ui.vip} · Terrace`, 'JustMe Garda Lake · Lonato (BS)', `440 → 528 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
-      [`${ui.vip} · Dance Floor`, 'JustMe Garda Lake · Lonato (BS)', `500 → 600 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
-      [`${ui.vip} · Privé Ploom & Stool`, 'JustMe Garda Lake · Lonato (BS)', `700 / 800 → 840 / 960 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
-      [`${ui.vip} · Armand & VIP`, 'JustMe Garda Lake · Lonato (BS)', `900 / 2.000 → 1.080 / 2.400 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.vip} · Terrace`, 'JustMe Garda Lake · Lonato (BS)', `440 → 528 EUR · sold out`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.vip} · Dance Floor`, 'JustMe Garda Lake · Lonato (BS)', `650 → 780 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.vip} · Privé Ploom & Stool`, 'JustMe Garda Lake · Lonato (BS)', `900 / 1.200 → 1.080 / 1.440 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.vip} · Armand & VIP`, 'JustMe Garda Lake · Lonato (BS)', `1.200 / 2.000 → 1.440 / 2.400 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -601,7 +601,7 @@ function renderJustMeGardaLake2027Guide(locale: LocaleCode): RenderedGuide {
   const gardaBresciaCompare = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      ['JustMe Garda Lake (Just Me in Rouge)', 'Via Lavagnone 13 · Lonato del Garda (A4 Desenzano)', `${ui.gala}, ${ui.buffet} & ${ui.vip}`, `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 440-2.000 EUR`, linkTag(garNye, lx.gar_anc, locale)],
+      ['JustMe Garda Lake (Just Me in Rouge)', 'Via Lavagnone 13 · Lonato del Garda (A4 Desenzano)', `${ui.gala}, ${ui.buffet} & ${ui.vip}`, `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 650-2.000 EUR`, linkTag(garNye, lx.gar_anc, locale)],
       ['Terme di Sirmione · Aquaria SPA', 'Piazza Don A. Piatti 1 · Sirmione (15 min)', 'SPA 19:00 - 03:00', '198 EUR (19:00 - 03:00)', linkTag(sirmioneNye, tl.statusConfirmed, locale)],
       ['Coco Beach & Sesto Senso Garda', 'Via Catullo 5 · Lonato / Desenzano (BS)', `${ui.gala} & ${ui.club}`, `15-25 EUR ${ui.club} · 120-150 EUR ${ui.gala}`, linkTag(cocoNye, tl.statusBenchmark, locale)],
       ['Villa Fenaroli Palace Hotel', 'Via Giuseppe Mazzini 14 · Rezzato (BS)', ui.nobleVillaGala, `100 EUR ${ui.adults} · 50 EUR ${ui.kids310}`, linkTag(fenaroliNye, tl.statusConfirmed, locale)],

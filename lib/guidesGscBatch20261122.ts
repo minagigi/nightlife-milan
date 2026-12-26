@@ -624,7 +624,7 @@ function renderBormioGuide(locale: LocaleCode): RenderedGuide {
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Piazza Don A. Piatti 1', l.statusConfirmed, '198 EUR', l.rowSirmioneIncl, linkTag(sirmioneUrl, l.bookAction, locale)],
       ['QC Terme San Pellegrino', 'Val Brembana (BG) · Viale Vittoria 53', l.statusTba, l.tbaLabel, l.rowQcSpIncl, linkTag(qcSpUrl, l.waitlistAction, locale)],
       ['QC Termemilano Porta Romana', 'Milano (MI) · P.le Medaglie d\'Oro 2', l.statusTba, l.tbaLabel, l.rowQcMiIncl, linkTag(qcMiUrl, l.waitlistAction, locale)],
-      [`JustMe Garda Lake (${ui.club} & ${ui.gala})`, 'Lonato del Garda (BS) · Via Lavagnone 13', l.statusPartner, `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online})`, tp.garda.highlights.slice(0, 2).join(' · '), linkTag(justMeGardaUrl, l.bookAction, locale)],
+      [`JustMe Garda Lake (${ui.club} & ${ui.gala})`, 'Lonato del Garda (BS) · Via Lavagnone 13', l.statusPartner, `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online})`, tp.garda.highlights.slice(0, 2).join(' · '), linkTag(justMeGardaUrl, l.bookAction, locale)],
       ['Albergo Terminus Como', 'Como (CO) · Lungo Lario Trieste 14', l.statusConfirmed, '240 EUR', l.rowTerminusIncl, linkTag(terminusUrl, l.bookAction, locale)],
       ['Hotel Barchetta Excelsior Como', 'Como (CO) · Piazza Cavour 1', l.statusConfirmed, '175 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction, locale)],
       ['Voya Rooftop Milano (85 m)', 'Milano (MI) · Viale Achille Papa 30', l.statusPartner, `300 → 360 EUR · ${lxPot.kidsU11} 100 → 120 EUR (${ui.online})`, l.rowVoyaIncl, linkTag(voyaUrl, l.bookAction, locale)],

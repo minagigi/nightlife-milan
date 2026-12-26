@@ -88,7 +88,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'For Reggaeton, Dembow, Latin Urban and Hip-Hop dancers, PERREO XL @ Gate Milano (Via Valtellina 21, Scalo Farini / Garibaldi) leads NYE 2027 with confirmed tiered tickets from 20 EUR to 45–50 EUR (before/after midnight splits) plus 500 EUR Main Floor and 600 EUR VIP Privé tables for up to 10 guests (23:00–05:00). Over in San Siro at Piazzale dello Sport 14 (150 meters from the stadium), Aria Club Milano bridges summer-garden energy and indoor arena sound (weekly 250–500+ EUR tables; NYE prior benchmarks 45–55 EUR club, 65 EUR buffet, 130 EUR dinner, 300–1,000 EUR VIP).',
       navigliEastDetail: 'Along the Navigli canals, Bobino Milano (Piazzale Stazione Genova 4, Porta Genova) presents "BOBINO LEGENDS" NYE 2027 from 20:30 to 04:00 (Seated Dinner 120 EUR; After Dinner waves 40 EUR / 50 EUR walk-in with 2 drinks; tables 200–250 EUR), while nearby Bischeri Milano (Viale Gorizia 8) offers Served Land or Seafood Dinner at 150 EUR and 2-drink after-dinner at 40 EUR. South and east of the center, Magazzini Generali (Via Pietrasanta 16) pairs Ale Zeus Casino Night Buffet (80 EUR, 20:30) with We Love 2000 (30 EUR + 1 drink + gadget kit, 23:00; tables 300/600/900 EUR), and Pelledoca Milano (Viale Forlanini 121) serves a fixed 120 EUR Gala Dinner with Cantine Volpi wines and club opening at 00:30.',
-      gardaTomDetail: 'At Colonne di San Lorenzo (Via Molino delle Armi 16), underground-chic TOM. The Ordinary Market blends bistro dining with House, Nu-Disco and Hip-Hop; its 2027 NYE prices remain TBA upon direct Concierge request to ensure zero unconfirmed quotes. Outside Milan in Lonato del Garda (Via Lavagnone 13, 15 minutes from Sirmione thermal baths), sister partner JustMe Garda Lake welcomes 21+ guests from 20:30 to 05:00 (Club 20 EUR, Standing Buffet 70 EUR, Gala Dinner 130 EUR, VIP tables 440–2,000 EUR).',
+      gardaTomDetail: 'At Colonne di San Lorenzo (Via Molino delle Armi 16), underground-chic TOM. The Ordinary Market blends bistro dining with House, Nu-Disco and Hip-Hop; its 2027 NYE prices remain TBA upon direct Concierge request to ensure zero unconfirmed quotes. Outside Milan in Lonato del Garda (Via Lavagnone 13, 15 minutes from Sirmione thermal baths), sister partner JustMe Garda Lake welcomes 21+ guests from 20:30 to 05:00 (Club 25 EUR, Standing Buffet 70 EUR, Gala Dinner 130 EUR, VIP tables 650–2,000 EUR).',
       bullets: [
         'PERREO XL @ Gate Milano: Milan’s premier Reggaeton & Dembow warehouse at Via Valtellina 21 with 20–50 EUR NYE entry',
         'Aria Club Milano: Closest luxury arena to San Siro Stadium with extended table hold after football matches and concerts',
@@ -97,7 +97,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali: Historic concert-club warehouse hosting We Love 2000 (30 EUR) & 80 EUR dinner show',
         'Pelledoca Milano (Via Forlanini 121): Fixed 120 EUR Gala menu including DOCG wines, cotechino and midnight club access',
         'TOM. The Ordinary Market: Bistro-meets-underground club; 2027 December 31 tariffs handled TBA on direct request',
-        'JustMe Garda Lake: Partner Lake Garda destination starting from 20 EUR entry and 440 EUR VIP terrace tables',
+        'JustMe Garda Lake: Partner Lake Garda destination starting from 25 EUR entry and 650 EUR VIP terrace tables',
       ],
       ctas: {
         reggaetonHub: 'Explore Reggaeton Clubs Milan 35-Locale Hub',
@@ -105,7 +105,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         ariaClub: 'Aria Club Milano Profile',
         bobinoNye: 'Bobino Legends NYE (40–120 EUR)',
         magazziniNye: 'Magazzini Generali We Love 2000',
-        gardaNye: 'JustMe Garda Lake NYE (from 20 EUR)',
+        gardaNye: 'JustMe Garda Lake NYE (from 25 EUR)',
       },
     },
     doorPolicyAndClosed: {
@@ -173,7 +173,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Confirmed: Presale Lady 35 EUR / Man 45 EUR (1 drink) · Door 70 EUR · Tables 600–2,500 EUR',
       tomRates: 'NYE 2027 TBA / Official prices confirmed directly on WhatsApp request',
       gattopardoRates: 'Weekly entry 20+ EUR / Tables 300–1,200 EUR · NYE: 600 EUR/pax min. spend (100% prepay)',
-      gardaRates: 'NYE Confirmed: Club + Drink 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2,000 EUR',
+      gardaRates: 'NYE Confirmed: Club + Drink 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2,000 EUR',
       dressSmartChic: 'Smart Chic / Collar Recommended',
       dressBlackTie: 'Strict Black Tie / Evening Elegant',
       dressUrbanChic: 'Urban Chic / Clean Clubwear',
@@ -276,7 +276,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Sul fronte Reggaeton, Dembow, Latin Urban e Hip-Hop, PERREO XL @ Gate Milano (Via Valtellina 21, Garibaldi / Scalo Farini) schiera per Capodanno 2027 biglietti confermati a fasce da 20 EUR a 45–50 EUR (prima e dopo la mezzanotte) e Tavoli Pista 500 EUR / Privé VIP 600 EUR fino a 10 persone dalle 23:00 alle 05:00. In zona San Siro a 150 metri dallo stadio (Piazzale dello Sport 14), Aria Club Milano abbina grande giardino e sound system urbano con tavoli settimanali da 250–500+ EUR e riferimenti di Capodanno 45–55 EUR dopocena, 65 EUR buffet, 130 EUR cenone e 300–1.000 EUR VIP.',
       navigliEastDetail: 'Sui Navigli a Porta Genova, Bobino Milano (Piazzale Stazione Genova 4) firma la notte "BOBINO LEGENDS" (20:30–04:00) con Dinner 120 EUR, After Dinner a scaglioni 40 EUR / 50 EUR (con 2 drink), Tavolo Cena 200 EUR e Tavolo Dopocena 250 EUR; in Viale Gorizia 8 Bischeri Milano propone Cenone Servito di Terra o Mare a 150 EUR e dopocena alle 23:30 con 2 drink a 40 EUR. A sud e ad est, Magazzini Generali (Via Pietrasanta 16) abbina il Casino Night Buffet di Ale Zeus a 80 EUR (20:30) con We Love 2000 a 30 EUR (23:00 con 1 drink e gadget) e tavoli 300/600/900 EUR, mentre Pelledoca Milano (Viale Forlanini 121) offre il Gran Cenone fisso a 120 EUR con vini Cantine Volpi e apertura discoteca alle 00:30.',
-      gardaTomDetail: 'Alle Colonne di San Lorenzo (Via Molino delle Armi 16), TOM. The Ordinary Market fonde bistrò di design e pista underground House/Nu-Disco: le tariffe ufficiali del 31 dicembre 2027 sono al momento TBA su richiesta al Concierge, evitando prezzi provvisori non confermati. Fuori città a Lonato del Garda (Via Lavagnone 13, 15 minuti dalle Terme di Sirmione), il club gemello JustMe Garda Lake apre alle 20:30 fino alle 05:00 con ingresso + drink da 20 EUR, Buffet 70 EUR, Gran Cenone 130 EUR e Tavoli VIP 440–2.000 EUR.',
+      gardaTomDetail: 'Alle Colonne di San Lorenzo (Via Molino delle Armi 16), TOM. The Ordinary Market fonde bistrò di design e pista underground House/Nu-Disco: le tariffe ufficiali del 31 dicembre 2027 sono al momento TBA su richiesta al Concierge, evitando prezzi provvisori non confermati. Fuori città a Lonato del Garda (Via Lavagnone 13, 15 minuti dalle Terme di Sirmione), il club gemello JustMe Garda Lake apre alle 20:30 fino alle 05:00 con ingresso + drink da 25 EUR, Buffet 70 EUR, Gran Cenone 130 EUR e Tavoli VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: epicentro Reggaeton & Dembow in Via Valtellina 21 con prevendite 20–50 EUR',
         'Aria Club Milano: la scelta numero uno nel post-partita di San Siro e concerti con attesa tavolo fino alle 01:30',
@@ -285,7 +285,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali: grande pista anni 2000 con Ale Zeus Dinner Show alle 20:30 e We Love 2000 alle 23:00',
         'Pelledoca Milano (Viale Forlanini 121): classico cenone servito da 120 EUR con vini DOCG inclusi e discoteca notturna',
         'TOM. The Ordinary Market: atmosfere House e Nu-Disco; listino 31 dicembre 2027 confermato su richiesta Concierge',
-        'JustMe Garda Lake: perfetta estensione sul Lago di Garda da 20 EUR ingresso club fino ai tavoli VIP da 2.000 EUR',
+        'JustMe Garda Lake: perfetta estensione sul Lago di Garda da 25 EUR ingresso club fino ai tavoli VIP da 2.000 EUR',
       ],
       ctas: {
         reggaetonHub: 'Hub Serate Reggaeton Milano 35 Lingue',
@@ -361,7 +361,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Confermato: Prevendita Lady 35 EUR / Man 45 EUR (1 drink) · Ingresso 70 EUR · Tavoli 600–2.500 EUR',
       tomRates: 'Capodanno 2027 TBA / Tariffe confermate direttamente su richiesta WhatsApp',
       gattopardoRates: 'Sett. ingresso da 20 EUR / Tavoli 300–1.200 EUR · NYE: 600 EUR/persona min. spend (100% prepag.)',
-      gardaRates: 'NYE Confermato: Club + Drink 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Confermato: Club + Drink 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Camicia Consigliata',
       dressBlackTie: 'Black Tie / Elegante Rigoroso',
       dressUrbanChic: 'Urban Chic / Clubwear Curato',
@@ -464,7 +464,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Para Reggaeton y Dembow destacan PERREO XL @ Gate Milano (Via Valtellina 21, entradas Nochevieja 20–50 EUR, mesas 500/600 EUR) y Aria Club Milano en San Siro (a 150 m del estadio, ref. 45–55 EUR entrada, 130 EUR cena).',
       navigliEastDetail: 'En Navigli, Bobino Milano confirma "BOBINO LEGENDS" (Cena 120 EUR, entrada 40–50 EUR, mesas 200–250 EUR) y Bischeri Milano Cena 150 EUR / entrada 40 EUR. Al sur y este, Magazzini Generali presenta Casino Night 80 EUR y We Love 2000 30 EUR; Pelledoca ofrece Gala 120 EUR con vinos y disco desde 00:30.',
-      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) mantiene tarifas Nochevieja 2027 TBA bajo consulta; JustMe Garda Lake en Lonato del Garda ofrece entrada 20 EUR, buffet 70 EUR, gala 130 EUR y VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) mantiene tarifas Nochevieja 2027 TBA bajo consulta; JustMe Garda Lake en Lonato del Garda ofrece entrada 25 EUR, buffet 70 EUR, gala 130 EUR y VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: templo Reggaeton en Via Valtellina 21 con tramos de 20 a 50 EUR',
         'Aria Club Milano: ideal tras partidos en San Siro con reserva de mesa extendida',
@@ -473,7 +473,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali: We Love 2000 por 30 EUR y mesas 300/600/900 EUR',
         'Pelledoca Milano (Viale Forlanini 121): menú fijo 120 EUR con vinos DOCG incluidos',
         'TOM. The Ordinary Market: House & Nu-Disco; precios 2027 bajo petición al Concierge',
-        'JustMe Garda Lake: escapada nocturna asociada desde 20 EUR cerca de Sirmione',
+        'JustMe Garda Lake: escapada nocturna asociada desde 25 EUR cerca de Sirmione',
       ],
       ctas: {
         reggaetonHub: 'Hub Discotecas Reggaeton Milán',
@@ -549,7 +549,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Confirmado: Preventa Mujer 35 EUR / Hombre 45 EUR (1 copa) · Puerta 70 EUR · Mesas 600–2.500 EUR',
       tomRates: 'Nochevieja 2027 TBA / Precios verificados vía WhatsApp',
       gattopardoRates: 'Sem. desde 20 EUR / Mesas 300–1.200 EUR · NYE: 600 EUR/pax min. spend',
-      gardaRates: 'NYE Confirmado: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Confirmado: Club 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Camisa',
       dressBlackTie: 'Black Tie / Etiqueta',
       dressUrbanChic: 'Urban Chic / Arreglado',
@@ -652,7 +652,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Pour le Reggaeton et le Dembow, PERREO XL @ Gate Milano (Via Valtellina 21) propose des billets par tranches de 20 à 50 EUR et tables 500/600 EUR, tandis qu’Aria Club Milano à San Siro (150 m du stade) affiche des tables hebdo 250–500+ EUR.',
       navigliEastDetail: 'Sur les Navigli, Bobino Milano confirme "BOBINO LEGENDS" (Dîner 120 EUR, entrée 40–50 EUR, tables 200–250 EUR) et Bischeri Milano Dîner 150 EUR / entrée 40 EUR. À l’est, Magazzini Generali combine Casino Night 80 EUR et We Love 2000 30 EUR ; Pelledoca offre Dîner 120 EUR avec vins DOCG.',
-      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) garde ses tarifs 2027 TBA sur demande Concierge ; JustMe Garda Lake près de Sirmione propose club 20 EUR, buffet 70 EUR, gala 130 EUR et VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) garde ses tarifs 2027 TBA sur demande Concierge ; JustMe Garda Lake près de Sirmione propose club 25 EUR, buffet 70 EUR, gala 130 EUR et VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano : référence Reggaeton et Urban Via Valtellina 21 dès 20 EUR',
         'Aria Club Milano : emplacement stratégique à 150 m du stade San Siro après match',
@@ -661,7 +661,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
         'Magazzini Generali : We Love 2000 à 30 EUR et tables jusqu’à 900 EUR',
         'Pelledoca Milano (Viale Forlanini 121) : menu fixe 120 EUR et club dès 00h30',
         'TOM. The Ordinary Market : House & Nu-Disco ; tarifs 31/12 confirmés sur demande',
-        'JustMe Garda Lake : option partenaire Lac de Garde dès 20 EUR jusqu’à 05h00',
+        'JustMe Garda Lake : option partenaire Lac de Garde dès 25 EUR jusqu’à 05h00',
       ],
       ctas: {
         reggaetonHub: 'Hub Clubs Reggaeton Milan 35 Langues',
@@ -737,7 +737,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Confirmé : Prévente Femme 35 EUR / Homme 45 EUR (1 conso) · Porte 70 EUR · Tables 600–2.500 EUR',
       tomRates: 'Nouvel An 2027 TBA / Tarifs confirmés sur demande WhatsApp',
       gattopardoRates: 'Hebdo dès 20 EUR / Tables 300–1.200 EUR · NYE : 600 EUR/pers. min. spend',
-      gardaRates: 'NYE Confirmé : Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Confirmé : Club 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Chemise',
       dressBlackTie: 'Black Tie / Tenue de Soirée',
       dressUrbanChic: 'Urban Chic / Soigné',
@@ -840,7 +840,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Bei Reggaeton und Urban glänzt PERREO XL @ Gate Milano (Via Valtellina 21) mit gestaffelten Tickets 20–50 EUR und Tischen 500/600 EUR neben Aria Club Milano 150 m vom Stadion San Siro (Wochentische 250–500+ EUR).',
       navigliEastDetail: 'Am Navigli-Kanal punktet Bobino Milano ("BOBINO LEGENDS" 40–50 EUR Party, 120 EUR Dinner, 200–250 EUR Tische) neben Bischeri Milano (150 EUR Dinner / 40 EUR Club). Weiter südöstlich bieten Magazzini Generali We Love 2000 (30 EUR) plus Buffet (80 EUR) und Pelledoca das 120 EUR Menü mit Club ab 00:30.',
-      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) führt Silvester 2027 als TBA auf direkte Concierge-Anfrage; JustMe Garda Lake bei Sirmione bietet Eintritt ab 20 EUR, Buffet 70 EUR, Gala 130 EUR und VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) führt Silvester 2027 als TBA auf direkte Concierge-Anfrage; JustMe Garda Lake bei Sirmione bietet Eintritt ab 25 EUR, Buffet 70 EUR, Gala 130 EUR und VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: Mailands führende Reggaeton-Warehouse-Party ab 20 EUR',
         'Aria Club Milano: ideal nach San-Siro-Spielen mit Tischreservierung bis 01:30',
@@ -925,7 +925,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Bestätigt: Vorverkauf Damen 35 EUR / Herren 45 EUR (1 Drink) · Abendkasse 70 EUR · Tische 600–2.500 EUR',
       tomRates: 'Silvester 2027 TBA / Preise direkt per WhatsApp bestätigt',
       gattopardoRates: 'Woche ab 20 EUR / Tische 300–1.200 EUR · NYE: 600 EUR/Pers. Mindestverzehr',
-      gardaRates: 'NYE Bestätigt: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Bestätigt: Club 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Hemd',
       dressBlackTie: 'Black Tie / Abendgarderobe',
       dressUrbanChic: 'Urban Chic / Gepflegt',
@@ -1028,7 +1028,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'No ritmo Reggaeton e Urban destacam-se PERREO XL @ Gate Milano (Via Valtellina 21, ingressos 20–50 EUR, mesas 500/600 EUR) e Aria Club Milano a 150 m do estádio San Siro (mesas semanais 250–500+ EUR).',
       navigliEastDetail: 'Em Navigli, Bobino Milano traz "BOBINO LEGENDS" (Jantar 120 EUR, entrada 40–50 EUR, mesas 200–250 EUR) e Bischeri Milano Jantar 150 EUR / entrada 40 EUR. A leste, Magazzini Generali apresenta We Love 2000 (30 EUR) e Buffet (80 EUR); Pelledoca traz menu de gala fixo a 120 EUR.',
-      gardaTomDetail: 'TOM. The Ordinary Market mantém preços de 2027 TBA sob consulta ao Concierge; JustMe Garda Lake em Lonato oferece entrada 20 EUR, buffet 70 EUR, gala 130 EUR e VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market mantém preços de 2027 TBA sob consulta ao Concierge; JustMe Garda Lake em Lonato oferece entrada 25 EUR, buffet 70 EUR, gala 130 EUR e VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: principal pista Reggaeton e Dembow na Via Valtellina 21 desde 20 EUR',
         'Aria Club Milano: ideal no pós-jogo do estádio San Siro com reserva estendida',
@@ -1113,7 +1113,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Confirmado: Pré-venda Mulher 35 EUR / Homem 45 EUR (1 drink) · Porta 70 EUR · Mesas 600–2.500 EUR',
       tomRates: 'Réveillon 2027 TBA / Valores confirmados via WhatsApp',
       gattopardoRates: 'Sem. desde 20 EUR / Mesas 300–1.200 EUR · NYE: 600 EUR/pax min. spend',
-      gardaRates: 'NYE Confirmado: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Confirmado: Club 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Camisa',
       dressBlackTie: 'Black Tie / Rigoroso',
       dressUrbanChic: 'Urban Chic / Arrumado',
@@ -1216,7 +1216,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Voor Reggaeton en Dembow schittert PERREO XL @ Gate Milano (Via Valtellina 21, tickets 20–50 EUR, tafels 500/600 EUR) naast Aria Club Milano op 150 m van het San Siro-stadion (wekelijkse tafels 250–500+ EUR).',
       navigliEastDetail: 'Bij de Navigli presenteert Bobino Milano "BOBINO LEGENDS" (Diner 120 EUR, club 40–50 EUR, tafels 200–250 EUR) naast Bischeri Milano (150 EUR diner / 40 EUR entree). Oostelijk bieden Magazzini Generali We Love 2000 (30 EUR) plus buffet (80 EUR) en Pelledoca een vast galadiner à 120 EUR.',
-      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) houdt Oud & Nieuw 2027 TBA op aanvraag; JustMe Garda Lake nabij Sirmione opent met entree vanaf 20 EUR, buffet 70 EUR, gala 130 EUR en VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market (Via Molino delle Armi 16) houdt Oud & Nieuw 2027 TBA op aanvraag; JustMe Garda Lake nabij Sirmione opent met entree vanaf 25 EUR, buffet 70 EUR, gala 130 EUR en VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: toonaangevende Reggaeton-club aan Via Valtellina 21 vanaf 20 EUR',
         'Aria Club Milano: ideaal na voetbalwedstrijden en concerten bij San Siro',
@@ -1301,7 +1301,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       tocquevilleRates: 'NYE Bevestigd: Voorverkoop Dames 35 EUR / Heren 45 EUR (1 drankje) · Deur 70 EUR · Tafels 600–2.500 EUR',
       tomRates: 'Oud & Nieuw 2027 TBA / Prijzen direct via WhatsApp bevestigd',
       gattopardoRates: 'Week vanaf 20 EUR / Tafels 300–1.200 EUR · NYE: 600 EUR/p.p. minimum spend',
-      gardaRates: 'NYE Bevestigd: Club 20 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Bevestigd: Club 25 EUR, Buffet 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Overhemd',
       dressBlackTie: 'Black Tie / Avondkleding',
       dressUrbanChic: 'Urban Chic / Verzorgd',

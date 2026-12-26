@@ -245,7 +245,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
   const menu: CapodannoMenuCard = {
     id: 'coco-beach-gala-120',
     title: isIt ? 'Menu Cenone di Gala · Coco Beach Club 2027' : 'Gala Dinner Menu · Coco Beach Club NYE 2027',
-    price: isIt ? '120€ entro 09/12 · 150€ dal 10/12' : '€120 by Dec 9 · €150 from Dec 10',
+    price: isIt ? '150€' : '€150',
     subtitle: isIt ? `Dalle 20:30 · ${addr} · 1 bottiglia vino ogni 3 ospiti & fuochi sul lago` : `From 20:30 · ${addr} · 1 wine bottle per 3 guests & lakeside fireworks`,
     courses: isIt
       ? [
@@ -300,13 +300,13 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
   };
   const schedule: CapodannoScheduleStep[] = isIt
     ? [
-        { time: '20:30', label: 'Gala Dinner Show (120€ promo entro 09/12 · 150€ dal 10/12) con vino 1 ogni 3' },
+        { time: '20:30', label: 'Gala Dinner Show (150€) con vino 1 ogni 3' },
         { time: '23:00', label: 'Wintergarden Open Air Countdown con DJ Ayub (15€ con drink, brindisi e fuochi)' },
         { time: '00:00', label: 'Fuochi d’artificio sul Lago di Garda, Panettone Italo Vezzoli & apertura Mainroom con DJ Simone Cattaneo (20€ Donna / 25€ Uomo)' },
         { time: '00:00 – 05:00', label: 'Tavoli VIP (640€ min spending + 8 ingressi) e clubbing fino alle 05:00' },
       ]
     : [
-        { time: '20:30', label: 'Gala Dinner Show (€120 promo by Dec 9 · €150 from Dec 10) with wine 1/3' },
+        { time: '20:30', label: 'Gala Dinner Show (€150) with wine 1/3' },
         { time: '23:00', label: 'Wintergarden Open Air Countdown with DJ Ayub (€15 with drink, toast & fireworks)' },
         { time: '00:00', label: 'Lake Garda fireworks, Italo Vezzoli panettone & Mainroom opening with DJ Simone Cattaneo (€20 Lady / €25 Man)' },
         { time: '00:00 – 05:00', label: 'VIP Tables (€640 min spend + 8 admissions) & clubbing until 05:00' },
@@ -318,14 +318,14 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
     subtitle: `Coco Beach Club · ${addr} · ${d.dec31} · 20:30 – 05:00`,
     description: isIt
       ? 'Capodanno 2027 ufficiale al Coco Beach Club di Lonato del Garda (Via Catullo 5): Dinner Show di Gala dalle 20:30 a 120€ promo entro il 9 dicembre (150€ dal 10 dicembre) con menu completo di mare e terra, 1 bottiglia di vino ogni 3 persone, panettone Italo Vezzoli, Franciacorta Berlucchi Satèn e fuochi d’artificio sul lago; Wintergarden Open Air dalle 23:00 con DJ Ayub a 15€; Mainroom dalle 00:00 con DJ Simone Cattaneo (20€ Donna / 25€ Uomo) e Tavoli VIP a 640€ min spending con 8 ingressi. Nota: lo storico Sesto Senso è oggi JustMe Garda Lake con scheda dedicata.'
-      : `Official NYE 2027 at Coco Beach Club (${addr}): 20:30 Gala Dinner Show at €120 promo by Dec 9 (€150 from Dec 10) with 1 wine bottle per 3 guests, Italo Vezzoli panettone, Berlucchi Satèn & lakeside fireworks; 23:00 Wintergarden Open Air with DJ Ayub (€15); 00:00 Mainroom with DJ Simone Cattaneo (€20 Lady / €25 Man); VIP Tables €640 min spend with 8 entries. Note: former Sesto Senso is now JustMe Garda Lake.`,
+      : `Official NYE 2027 at Coco Beach Club (${addr}): 20:30 Gala Dinner Show at €150 with 1 wine bottle per 3 guests, Italo Vezzoli panettone, Berlucchi Satèn & lakeside fireworks; 23:00 Wintergarden Open Air with DJ Ayub (€15); 00:00 Mainroom with DJ Simone Cattaneo (€20 Lady / €25 Man); VIP Tables €640 min spend with 8 entries. Note: former Sesto Senso is now JustMe Garda Lake.`,
     musicAndFormat: isIt
       ? 'Dinner Show (20:30) · Wintergarden Open Air con DJ Ayub (23:00) · Mainroom con DJ Simone Cattaneo (00:00)'
       : 'Dinner Show (20:30) · Wintergarden Open Air with DJ Ayub (23:00) · Mainroom with DJ Simone Cattaneo (00:00)',
     dressCode: isIt ? 'Elegante / Lake Garda Glam' : 'Lake Garda Glam / Smart Elegant',
     priceSummary: isIt
-      ? 'Wintergarden 23:00 15€ · Mainroom 00:00 Donna 20€ / Uomo 25€ · Dinner Show 120€ (entro 09/12) / 150€ · Tavoli 640€ (8 pax)'
-      : 'Wintergarden 23:00 €15 · Mainroom 00:00 Lady €20 / Man €25 · Dinner Show €120 (by Dec 9) / €150 · Tables €640 (8 guests)',
+      ? 'Wintergarden 23:00 15€ · Mainroom 00:00 Donna 20€ / Uomo 25€ · Dinner Show 150€ · Tavoli 640€ (8 pax)'
+      : 'Wintergarden 23:00 €15 · Mainroom 00:00 Lady €20 / Man €25 · Dinner Show €150 · Tables €640 (8 guests)',
     tiers: [
       {
         label: isIt ? 'Gala Dinner Show (20:30 · promo entro 09/12 / dal 10/12)' : 'Gala Dinner Show (20:30 · promo by Dec 9 / from Dec 10)',
@@ -352,7 +352,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
     ],
     highlights: [
       `Location: Coco Beach Club (${addr})`,
-      isIt ? 'Gala Dinner 20:30: 120€ entro 09/12 (150€ dal 10/12) + fuochi sul lago' : 'Gala Dinner 20:30: €120 by Dec 9 (€150 from Dec 10) + lake fireworks',
+      isIt ? 'Gala Dinner 20:30: 150€ + fuochi sul lago' : 'Gala Dinner 20:30: €150 + lake fireworks',
       isIt ? 'Lineup: DJ Ayub (Wintergarden 23:00 · 15€) & DJ Simone Cattaneo (Mainroom 00:00 · 20€/25€)' : 'Lineup: DJ Ayub (Wintergarden 23:00 · €15) & DJ Simone Cattaneo (Mainroom 00:00 · €20/€25)',
       isIt ? 'Tavoli VIP: 640€ min spending (8 ingressi) · Prenota su nightlifemilan.com' : 'VIP Tables: €640 min spend (8 guests) · Book on nightlifemilan.com',
     ],
@@ -363,7 +363,7 @@ function buildCocoBeach(locale: string, d: WaNov22Dict): CapodannoLocalizedEvent
     schedule,
     menusHeading: d.menusHeading,
     menus: [menu],
-    offerPricesEur: [15, 20, 25, 120, 150, 640],
+    offerPricesEur: [15, 20, 25, 150, 640],
   };
 }
 

@@ -887,7 +887,7 @@ function renderPiazzaCavourComoGuide(locale: LocaleCode): RenderedGuide {
         'Lago di Garda · Terme di Sirmione & JustMe Garda',
         'Sirmione & Lonato del Garda (BS)',
         px.t2GardaFormula,
-        `Sirmione 198 EUR · JustMe 20/70/130 → 24/84/156 EUR`,
+        `Sirmione 198 EUR · JustMe 25/70/130 → 30/84/156 EUR`,
         linkTag(sirmioneUrl, l.bookAction, locale, true),
       ],
     ],

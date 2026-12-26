@@ -8,7 +8,7 @@
 //   Villa Fenaroli / Villa Borromeo, Sheraton San Siro, Terrazza Gallia, Radio Rooftop & TOM SOLD OUT
 // - Open & bookable immediately by card online: Terme di Sirmione Thermal SPA (198 EUR list, (20%) online, 19:00-03:00),
 //   World Winter Week Aprica (399-419 EUR list, (15%) online), Livigno (Stalet, Kosmo, Mottolino) & Super G Alpi
-//   (VIP 3.000 / 2.000 EUR list, (20%) online), Orsa Maggiore Lecco & JustMe Garda Lake (130 / 70 / 20 EUR list, (20%) online),
+//   (VIP 3.000 / 2.000 EUR list, (20%) online), Orsa Maggiore Lecco & JustMe Garda Lake (130 / 70 / 25 EUR list, (20%) online),
 //   Voya Rooftop Milano 20F (300 -> 360 EUR online (20%)), Bobino Navigli & Number One Brescia.
 
 import type { LocaleCode } from './localeRegistry';
@@ -92,7 +92,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Request a pre-filled online card checkout link on WhatsApp +39 351 912 7047 with guest names and preferred formula',
     ],
     h3_s5_1: 'Lake Como Hotels & Villa Fenaroli Sold Out: Orsa Maggiore Lecco & JustMe Garda Open',
-    s5_p1: 'Following the December 13-16 hotel closure wave, Hotel Barchetta Excelsior Como, Albergo Terminus Como, the Como hub (Made Club, Villa Erba, and Palace Hotel Como), Villa Fenaroli, and Villa Borromeo are completely Sold Out. Couples seeking an authentic lakeside New Year gala can book Orsa Maggiore Lecco directly on the Lario waterfront (Via Lungo Lario Piave 5, 100-140 EUR list price, (20%) online, 19:00-05:00) or pair Lake Garda wellness with JustMe Garda Lake in Lonato (130 EUR Gala, 70 EUR Buffet, 20 EUR Club list prices, (20%) online), while Number One Brescia in Corte Franca remains open for clubbing.',
+    s5_p1: 'Following the December 13-16 hotel closure wave, Hotel Barchetta Excelsior Como, Albergo Terminus Como, the Como hub (Made Club, Villa Erba, and Palace Hotel Como), Villa Fenaroli, and Villa Borromeo are completely Sold Out. Couples seeking an authentic lakeside New Year gala can book Orsa Maggiore Lecco directly on the Lario waterfront (Via Lungo Lario Piave 5, 100-140 EUR list price, (20%) online, 19:00-05:00) or pair Lake Garda wellness with JustMe Garda Lake in Lonato (130 EUR Gala, 70 EUR Buffet, 25 EUR Club list prices, (20%) online), while Number One Brescia in Corte Franca remains open for clubbing.',
     h3_s5_2: 'Milan Sheraton, Gallia, Radio Rooftop & TOM Sold Out: Voya Rooftop 20F & Bobino Open',
     s5_p2: 'Inside Milan, Terrazza Gallia (Sold Out Dec 5), Sheraton San Siro / Melia / Ripamonti hotel packages (Sold Out Dec 13), Radio Rooftop on the 10th floor (Sold Out Dec 16), and TOM. The Ordinary Market (Sold Out Dec 16 for NYE) no longer accept December 31 bookings. Voya Rooftop Milano on the 20th floor at 85 meters height is the open panoramic gala benchmark at 300 -> 360 EUR online (6-course seafood dinner, wine pairing 1 bottle per 4 guests, midnight toast, and DJ set until 05:00), while Bobino Milano on the Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) welcomes guests steps from TOM alongside Just Me Torre Branca and Pineta Milano.',
     s5_highlights: [
@@ -112,7 +112,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Which lakefront and rooftop NYE galas are open now that Como hotels, Villa Fenaroli, Radio Rooftop, and TOM are Sold Out?',
-      'Hotel Barchetta Excelsior, Albergo Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop, and TOM are all Sold Out. Verified open alternatives are Orsa Maggiore Lecco on Lake Como-Lario, JustMe Garda Lake (130 / 70 / 20 EUR list), Voya Rooftop Milano 20th floor (300 -> 360 EUR online), and Bobino Navigli.',
+      'Hotel Barchetta Excelsior, Albergo Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop, and TOM are all Sold Out. Verified open alternatives are Orsa Maggiore Lecco on Lake Como-Lario, JustMe Garda Lake (130 / 70 / 25 EUR list), Voya Rooftop Milano 20th floor (300 -> 360 EUR online), and Bobino Navigli.',
     ],
     faq6: [
       'How does card payment work for Capodanno 2027 thermal, alpine, and rooftop bookings on nightlifemilan.com?',
@@ -151,7 +151,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Richiedi su WhatsApp +39 351 912 7047 il link di checkout carta gia precompilato coi tuoi dati su nightlifemilan.com',
     ],
     h3_s5_1: 'Hotel di Como e Villa Fenaroli Sold Out: Aperti Orsa Maggiore Lecco e JustMe Garda',
-    s5_p1: 'Con la chiusura degli alberghi tra il 13 e il 16 dicembre 2026, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la scheda collettiva di Como (Made Club, Villa Erba e Palace Hotel), Villa Fenaroli e Villa Borromeo sono tutti Sold Out. Le coppie che desiderano cenone e musica direttamente sul lago trovano posti confermati a Orsa Maggiore Lecco sul Lungolago Lario (Via Lungo Lario Piave 5, 100-140 EUR di listino, (20%) online, 19:00-05:00) oppure sul Lago di Garda con JustMe Garda Lake a Lonato (130 EUR Gala, 70 EUR Buffet, 20 EUR Club di listino, (20%) online), mentre in Franciacorta resta aperta la serata club del Number One Brescia a Corte Franca.',
+    s5_p1: 'Con la chiusura degli alberghi tra il 13 e il 16 dicembre 2026, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la scheda collettiva di Como (Made Club, Villa Erba e Palace Hotel), Villa Fenaroli e Villa Borromeo sono tutti Sold Out. Le coppie che desiderano cenone e musica direttamente sul lago trovano posti confermati a Orsa Maggiore Lecco sul Lungolago Lario (Via Lungo Lario Piave 5, 100-140 EUR di listino, (20%) online, 19:00-05:00) oppure sul Lago di Garda con JustMe Garda Lake a Lonato (130 EUR Gala, 70 EUR Buffet, 25 EUR Club di listino, (20%) online), mentre in Franciacorta resta aperta la serata club del Number One Brescia a Corte Franca.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop e TOM Sold Out a Milano: Voya 20° Piano e Bobino Aperti',
     s5_p2: 'Su Milano citta sono ufficialmente Sold Out Terrazza Gallia (dal 5 dicembre), i pacchetti hotel Sheraton San Siro, Melia e Ripamonti (dal 13 dicembre), Radio Rooftop al decimo piano (dal 16 dicembre) e il Capodanno al TOM. The Ordinary Market (dal 16 dicembre). La grande alternativa panoramica aperta in vetta allo skyline e Voya Rooftop Milano al 20° piano a 85 metri d’altezza con formula unica 300 -> 360 EUR online (menu di mare a 6 portate, vini inclusi 1 bottiglia ogni 4 ospiti, brindisi e DJ set fino alle 05:00), mentre sui Navigli a pochi passi dal TOM e aperto Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) accanto a Just Me Torre Branca e Pineta Milano.',
     s5_highlights: [
@@ -171,7 +171,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Quali alternative vista lago o rooftop sono aperte dopo il Sold Out di Como, Villa Fenaroli, Radio Rooftop e TOM?',
-      'Con Hotel Barchetta, Albergo Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop e TOM tutti Sold Out, le mete aperte con pagamento immediato a carta sono Orsa Maggiore Lecco sul Lario, JustMe Garda Lake (130 / 70 / 20 EUR listino), Voya Rooftop Milano al 20° piano (300 -> 360 EUR online) e Bobino Milano sui Navigli.',
+      'Con Hotel Barchetta, Albergo Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop e TOM tutti Sold Out, le mete aperte con pagamento immediato a carta sono Orsa Maggiore Lecco sul Lario, JustMe Garda Lake (130 / 70 / 25 EUR listino), Voya Rooftop Milano al 20° piano (300 -> 360 EUR online) e Bobino Milano sui Navigli.',
     ],
     faq6: [
       'Come funziona il pagamento per le terme, la montagna e i cenoni di Capodanno 2027 su nightlifemilan.com?',
@@ -210,7 +210,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Solicita en WhatsApp +39 351 912 7047 tu enlace de pago con tarjeta ya precompletado en nightlifemilan.com',
     ],
     h3_s5_1: 'Hoteles de Como y Villa Fenaroli Sold Out: Orsa Maggiore Lecco y JustMe Garda Abiertos',
-    s5_p1: 'Tras el cierre hotelero del 13 al 16 de diciembre, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la ficha agrupada de Como (Made Club, Villa Erba y Palace Hotel), Villa Fenaroli y Villa Borromeo están completamente Sold Out. Las parejas que buscan cena de gala frente al lago disponen de plazas reales en Orsa Maggiore Lecco sobre el paseo del Lario (Via Lungo Lario Piave 5, 100-140 EUR lista, (20%) online, 19:00-05:00) o en JustMe Garda Lake en Lonato (130 / 70 / 20 EUR lista, (20%) online), mientras Number One Brescia sigue abierto en Corte Franca.',
+    s5_p1: 'Tras el cierre hotelero del 13 al 16 de diciembre, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la ficha agrupada de Como (Made Club, Villa Erba y Palace Hotel), Villa Fenaroli y Villa Borromeo están completamente Sold Out. Las parejas que buscan cena de gala frente al lago disponen de plazas reales en Orsa Maggiore Lecco sobre el paseo del Lario (Via Lungo Lario Piave 5, 100-140 EUR lista, (20%) online, 19:00-05:00) o en JustMe Garda Lake en Lonato (130 / 70 / 25 EUR lista, (20%) online), mientras Number One Brescia sigue abierto en Corte Franca.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop y TOM Sold Out en Milán: Voya Piso 20 y Bobino Abiertos',
     s5_p2: 'En Milán capital están oficialmente Sold Out Terrazza Gallia (5 dic), los paquetes hoteleros Sheraton San Siro, Meliá y Ripamonti (13 dic), Radio Rooftop en la planta 10 (16 dic) y TOM. The Ordinary Market (16 dic). La gran gala panorámica abierta es Voya Rooftop Milano en la planta 20 a 85 metros de altura por 300 -> 360 EUR online (menú marino de 6 tiempos, vinos incluidos 1 botella cada 4 personas, brindis y DJ set hasta las 05:00), mientras Bobino Milano en Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) recibe a quienes buscaban TOM junto a Just Me Torre Branca y Pineta Milano.',
     s5_highlights: [
@@ -230,7 +230,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       '¿Qué cenas de lago o rooftop siguen abiertas tras agotarse Como, Villa Fenaroli, Radio Rooftop y TOM?',
-      'Con Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop y TOM agotados, las alternativas abiertas con pago inmediato con tarjeta son Orsa Maggiore Lecco en el Lario, JustMe Garda Lake (130 / 70 / 20 EUR lista), Voya Rooftop Milano piso 20 (300 -> 360 EUR online) y Bobino Navigli.',
+      'Con Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop y TOM agotados, las alternativas abiertas con pago inmediato con tarjeta son Orsa Maggiore Lecco en el Lario, JustMe Garda Lake (130 / 70 / 25 EUR lista), Voya Rooftop Milano piso 20 (300 -> 360 EUR online) y Bobino Navigli.',
     ],
     faq6: [
       '¿Cómo se pagan las reservas de Nochevieja 2027 en nightlifemilan.com?',
@@ -269,7 +269,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Demandez sur WhatsApp +39 351 912 7047 votre lien de paiement par carte prérempli sur nightlifemilan.com',
     ],
     h3_s5_1: 'Hôtels de Côme et Villa Fenaroli Complets : Orsa Maggiore Lecco et JustMe Garda Ouverts',
-    s5_p1: 'À la suite des fermetures hôtelières des 13 et 16 décembre, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la fiche groupée de Côme (Made Club, Villa Erba et Palace Hotel), Villa Fenaroli et Villa Borromeo affichent tous Sold Out. Les voyageurs souhaitant réveillonner au bord de l’eau disposent de places confirmées à Orsa Maggiore Lecco sur la rive du Lario (Via Lungo Lario Piave 5, 100-140 EUR catalogue, (20 %) en ligne, 19h00-05h00) ou sur le lac de Garde au JustMe Garda Lake à Lonato (130 / 70 / 20 EUR catalogue, (20 %) en ligne), tandis que Number One Brescia reste ouvert à Corte Franca.',
+    s5_p1: 'À la suite des fermetures hôtelières des 13 et 16 décembre, Hotel Barchetta Excelsior Como, Albergo Terminus Como, la fiche groupée de Côme (Made Club, Villa Erba et Palace Hotel), Villa Fenaroli et Villa Borromeo affichent tous Sold Out. Les voyageurs souhaitant réveillonner au bord de l’eau disposent de places confirmées à Orsa Maggiore Lecco sur la rive du Lario (Via Lungo Lario Piave 5, 100-140 EUR catalogue, (20 %) en ligne, 19h00-05h00) ou sur le lac de Garde au JustMe Garda Lake à Lonato (130 / 70 / 25 EUR catalogue, (20 %) en ligne), tandis que Number One Brescia reste ouvert à Corte Franca.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop et TOM Complets à Milan : Voya 20e Étage et Bobino Ouverts',
     s5_p2: 'Dans Milan intra-muros, Terrazza Gallia (complet le 5 déc), Sheraton San Siro, Meliá et Ripamonti (complets le 13 déc), Radio Rooftop au 10e étage (complet le 16 déc) et TOM. The Ordinary Market (complet le 16 déc) ne prennent plus de réservations pour le 31 décembre. La référence panoramique ouverte au sommet de la skyline est Voya Rooftop Milano au 20e étage à 85 mètres de hauteur au tarif unique de 300 -> 360 EUR en ligne (menu marin 6 services, vins inclus 1 bouteille pour 4 convives, coupe de minuit et DJ set jusqu’à 05h00), tandis que Bobino Milano sur les Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) accueille les clients à deux pas du TOM aux côtés du Just Me Torre Branca et du Pineta Milano.',
     s5_highlights: [
@@ -289,7 +289,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Quelles soirées vue lac ou rooftop restent ouvertes après le Sold Out de Côme, Villa Fenaroli, Radio Rooftop et TOM ?',
-      'Alors que Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop et TOM sont complets, vous pouvez réserver par carte Orsa Maggiore Lecco sur le Lario, JustMe Garda Lake (130 / 70 / 20 EUR catalogue), Voya Rooftop Milano 20e étage (300 -> 360 EUR en ligne) et Bobino Navigli.',
+      'Alors que Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop et TOM sont complets, vous pouvez réserver par carte Orsa Maggiore Lecco sur le Lario, JustMe Garda Lake (130 / 70 / 25 EUR catalogue), Voya Rooftop Milano 20e étage (300 -> 360 EUR en ligne) et Bobino Navigli.',
     ],
     faq6: [
       'Comment fonctionne le paiement par carte pour le réveillon 2027 sur nightlifemilan.com ?',
@@ -328,7 +328,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Vorausgefüllten Kartenzahlungslink über WhatsApp +39 351 912 7047 auf nightlifemilan.com anfordern',
     ],
     h3_s5_1: 'Comer Hotels & Villa Fenaroli Sold Out: Orsa Maggiore Lecco & JustMe Garda Offen',
-    s5_p1: 'Durch den Ausverkauf der Hotels zwischen dem 13. und 16. Dezember sind Hotel Barchetta Excelsior Como, Albergo Terminus Como, das Sammelprofil Como (Made Club, Villa Erba und Palace Hotel), Villa Fenaroli und Villa Borromeo vollständig Sold Out. Paare mit Wunsch nach Seeblick buchen jetzt Orsa Maggiore Lecco direkt an der Uferpromenade des Lario (Via Lungo Lario Piave 5, 100-140 EUR Liste, (20 %) online, 19:00-05:00) oder JustMe Garda Lake in Lonato (130 / 70 / 20 EUR Liste, (20 %) online), während in der Franciacorta der Clubabend im Number One Brescia offen bleibt.',
+    s5_p1: 'Durch den Ausverkauf der Hotels zwischen dem 13. und 16. Dezember sind Hotel Barchetta Excelsior Como, Albergo Terminus Como, das Sammelprofil Como (Made Club, Villa Erba und Palace Hotel), Villa Fenaroli und Villa Borromeo vollständig Sold Out. Paare mit Wunsch nach Seeblick buchen jetzt Orsa Maggiore Lecco direkt an der Uferpromenade des Lario (Via Lungo Lario Piave 5, 100-140 EUR Liste, (20 %) online, 19:00-05:00) oder JustMe Garda Lake in Lonato (130 / 70 / 25 EUR Liste, (20 %) online), während in der Franciacorta der Clubabend im Number One Brescia offen bleibt.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM in Mailand Sold Out: Voya 20. Stock & Bobino Offen',
     s5_p2: 'In Mailand sind Terrazza Gallia (5. Dez), die Hotelpakete Sheraton San Siro, Meliá und Ripamonti (13. Dez), Radio Rooftop im 10. Stock (16. Dez) sowie TOM. The Ordinary Market (16. Dez) offiziell Sold Out. Die führende offene Skyline-Gala ist das Voya Rooftop Milano im 20. Stock auf 85 Metern Höhe zum Komplettpreis von 300 -> 360 EUR online (6-Gänge-Meeresmenü, Weinbegleitung 1 Flasche je 4 Gäste, Mitternachtstoast und DJ-Set bis 05:00 Uhr); wenige Schritte vom TOM entfernt empfängt das Bobino Milano an den Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) neben Just Me Torre Branca und Pineta Milano.',
     s5_highlights: [
@@ -348,7 +348,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Welche See- und Rooftop-Galas sind offen, nachdem Como, Villa Fenaroli, Radio Rooftop und TOM Sold Out sind?',
-      'Da Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop und TOM ausgebucht sind, empfehlen sich mit sofortiger Kartenzahlung Orsa Maggiore Lecco am Lario, JustMe Garda Lake (130 / 70 / 20 EUR Liste), Voya Rooftop Milano im 20. Stock (300 -> 360 EUR online) und Bobino Navigli.',
+      'Da Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop und TOM ausgebucht sind, empfehlen sich mit sofortiger Kartenzahlung Orsa Maggiore Lecco am Lario, JustMe Garda Lake (130 / 70 / 25 EUR Liste), Voya Rooftop Milano im 20. Stock (300 -> 360 EUR online) und Bobino Navigli.',
     ],
     faq6: [
       'Wie erfolgt die Zahlung für Silvester 2027 auf nightlifemilan.com?',
@@ -387,7 +387,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Peça no WhatsApp +39 351 912 7047 o seu link de pagamento por cartão já preenchido em nightlifemilan.com',
     ],
     h3_s5_1: 'Hotéis de Como e Villa Fenaroli Sold Out: Orsa Maggiore Lecco e JustMe Garda Abertos',
-    s5_p1: 'Após o esgotamento hoteleiro entre 13 e 16 de dezembro, Hotel Barchetta Excelsior Como, Albergo Terminus Como, o polo de Como (Made Club, Villa Erba e Palace Hotel), Villa Fenaroli e Villa Borromeo estão todos Sold Out. Casais que procuram ceia à beira do lago encontram lugares confirmados no Orsa Maggiore Lecco na orla do Lario (Via Lungo Lario Piave 5, 100-140 EUR tabela, (20%) online, 19:00-05:00) ou no JustMe Garda Lake em Lonato (130 / 70 / 20 EUR tabela, (20%) online), enquanto o Number One Brescia segue aberto em Corte Franca.',
+    s5_p1: 'Após o esgotamento hoteleiro entre 13 e 16 de dezembro, Hotel Barchetta Excelsior Como, Albergo Terminus Como, o polo de Como (Made Club, Villa Erba e Palace Hotel), Villa Fenaroli e Villa Borromeo estão todos Sold Out. Casais que procuram ceia à beira do lago encontram lugares confirmados no Orsa Maggiore Lecco na orla do Lario (Via Lungo Lario Piave 5, 100-140 EUR tabela, (20%) online, 19:00-05:00) ou no JustMe Garda Lake em Lonato (130 / 70 / 25 EUR tabela, (20%) online), enquanto o Number One Brescia segue aberto em Corte Franca.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop e TOM Sold Out em Milão: Voya 20º Andar e Bobino Abertos',
     s5_p2: 'Em Milão, Terrazza Gallia (5 dez), Sheraton San Siro, Meliá e Ripamonti (13 dez), Radio Rooftop no 10º andar (16 dez) e TOM. The Ordinary Market (16 dez) estão oficialmente Sold Out. A grande ceia panorâmica aberta no topo do skyline é o Voya Rooftop Milano no 20º andar a 85 metros de altura por 300 -> 360 EUR online (menu do mar em 6 etapas, vinhos incluídos 1 garrafa a cada 4 convidados, brinde e DJ set até 05:00), enquanto o Bobino Milano nos Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) atende a poucos passos do TOM ao lado do Just Me Torre Branca e Pineta Milano.',
     s5_highlights: [
@@ -407,7 +407,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Quais festas no lago ou rooftop estão abertas após esgotarem Como, Villa Fenaroli, Radio Rooftop e TOM?',
-      'Com Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop e TOM esgotados, restam abertos para pagamento imediato com cartão Orsa Maggiore Lecco no Lario, JustMe Garda Lake (130 / 70 / 20 EUR tabela), Voya Rooftop Milano 20º andar (300 -> 360 EUR online) e Bobino Navigli.',
+      'Com Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop e TOM esgotados, restam abertos para pagamento imediato com cartão Orsa Maggiore Lecco no Lario, JustMe Garda Lake (130 / 70 / 25 EUR tabela), Voya Rooftop Milano 20º andar (300 -> 360 EUR online) e Bobino Navigli.',
     ],
     faq6: [
       'Como funciona o pagamento com cartão para o Réveillon 2027 em nightlifemilan.com?',
@@ -446,7 +446,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Vraag via WhatsApp +39 351 912 7047 een vooraf ingevulde betaallink aan op nightlifemilan.com',
     ],
     h3_s5_1: 'Como-Hotels & Villa Fenaroli Uitverkocht: Orsa Maggiore Lecco & JustMe Garda Open',
-    s5_p1: 'Na de hoteluitverkoop van 13 tot 16 december zijn Hotel Barchetta Excelsior Como, Albergo Terminus Como, het Como-overzicht (Made Club, Villa Erba en Palace Hotel), Villa Fenaroli en Villa Borromeo allemaal Sold Out. Wie aan het meer wil dineren en feesten vindt bevestigde plaatsen bij Orsa Maggiore Lecco aan het Lario-waterfront (Via Lungo Lario Piave 5, 100-140 EUR lijstprijs, (20%) online, 19:00-05:00) of bij JustMe Garda Lake in Lonato (130 / 70 / 20 EUR lijstprijs, (20%) online), terwijl Number One Brescia in Corte Franca open blijft.',
+    s5_p1: 'Na de hoteluitverkoop van 13 tot 16 december zijn Hotel Barchetta Excelsior Como, Albergo Terminus Como, het Como-overzicht (Made Club, Villa Erba en Palace Hotel), Villa Fenaroli en Villa Borromeo allemaal Sold Out. Wie aan het meer wil dineren en feesten vindt bevestigde plaatsen bij Orsa Maggiore Lecco aan het Lario-waterfront (Via Lungo Lario Piave 5, 100-140 EUR lijstprijs, (20%) online, 19:00-05:00) of bij JustMe Garda Lake in Lonato (130 / 70 / 25 EUR lijstprijs, (20%) online), terwijl Number One Brescia in Corte Franca open blijft.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM in Milaan Uitverkocht: Voya 20e Verdieping & Bobino Open',
     s5_p2: 'In Milaan stad zijn Terrazza Gallia (5 dec), Sheraton San Siro, Meliá en Ripamonti (13 dec), Radio Rooftop op de 10e verdieping (16 dec) en TOM. The Ordinary Market (16 dec) officieel Sold Out. Het geopende skyline-alternatief is Voya Rooftop Milano op de 20e verdieping op 85 meter hoogte voor 300 -> 360 EUR online (6-gangen zeevruchtenmenu, wijn 1 fles per 4 gasten, middernachttoast en DJ-set tot 05:00), terwijl Bobino Milano aan de Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) direct nabij TOM open is naast Just Me Torre Branca en Pineta Milano.',
     s5_highlights: [
@@ -466,7 +466,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Welke diners aan het meer of op een rooftop zijn open nu Como, Villa Fenaroli, Radio Rooftop en TOM uitverkocht zijn?',
-      'Nu Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop en TOM Sold Out zijn, kun je direct per kaart terecht bij Orsa Maggiore Lecco aan het Lario-meer, JustMe Garda Lake (130 / 70 / 20 EUR lijst), Voya Rooftop Milano 20e verdieping (300 -> 360 EUR online) en Bobino Navigli.',
+      'Nu Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop en TOM Sold Out zijn, kun je direct per kaart terecht bij Orsa Maggiore Lecco aan het Lario-meer, JustMe Garda Lake (130 / 70 / 25 EUR lijst), Voya Rooftop Milano 20e verdieping (300 -> 360 EUR online) en Bobino Navigli.',
     ],
     faq6: [
       'Hoe werkt de kaartbetaling voor Oud & Nieuw 2027 op nightlifemilan.com?',
@@ -505,7 +505,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Запросите в WhatsApp +39 351 912 7047 предзаполненную ссылку на оплату картой через nightlifemilan.com',
     ],
     h3_s5_1: 'Отели Комо и Villa Fenaroli Sold Out: открыты Orsa Maggiore Lecco и JustMe Garda',
-    s5_p1: 'После закрытия продаж 13-16 декабря отели Hotel Barchetta Excelsior Como, Albergo Terminus Como, сводная страница Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo полностью Sold Out. Пары, желающие встретить Новый год у воды, могут забронировать Orsa Maggiore Lecco прямо на набережной Ларио (Via Lungo Lario Piave 5, 100-140 EUR прайс, (20%) онлайн, 19:00-05:00) или JustMe Garda Lake в Лонато (130 / 70 / 20 EUR прайс, (20%) онлайн), а во Франчакорте открыта клубная ночь Number One Brescia.',
+    s5_p1: 'После закрытия продаж 13-16 декабря отели Hotel Barchetta Excelsior Como, Albergo Terminus Como, сводная страница Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo полностью Sold Out. Пары, желающие встретить Новый год у воды, могут забронировать Orsa Maggiore Lecco прямо на набережной Ларио (Via Lungo Lario Piave 5, 100-140 EUR прайс, (20%) онлайн, 19:00-05:00) или JustMe Garda Lake в Лонато (130 / 70 / 25 EUR прайс, (20%) онлайн), а во Франчакорте открыта клубная ночь Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop и TOM в Милане Sold Out: открыты Voya 20 этаж и Bobino',
     s5_p2: 'В самом Милане полностью распроданы Terrazza Gallia (5 дек), отельные пакеты Sheraton San Siro, Melia и Ripamonti (13 дек), Radio Rooftop на 10-м этаже (16 дек) и новогодняя ночь в TOM. The Ordinary Market (16 дек). Главный открытый панорамный гала-ужин — Voya Rooftop Milano на 20-м этаже на высоте 85 метров по тарифу 300 -> 360 EUR онлайн (рыбное меню из 6 подач, вино 1 бутылка на 4 гостей, тост в полночь и DJ-сет до 05:00), а на Навильи рядом с TOM открыт Bobino Milano (120 -> 144 EUR гала-ужин, 40-50 -> 48-60 EUR клуб) вместе с Just Me Torre Branca и Pineta Milano.',
     s5_highlights: [
@@ -525,7 +525,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Какие площадки у озера и на крышах Милана открыты после Sold Out отелей Комо, Villa Fenaroli, Radio Rooftop и TOM?',
-      'После полного закрытия продаж в Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM для мгновенной оплаты картой открыты Orsa Maggiore Lecco на озере Ларио, JustMe Garda Lake (130 / 70 / 20 EUR прайс), Voya Rooftop Milano на 20-м этаже (300 -> 360 EUR онлайн) и Bobino Navigli.',
+      'После полного закрытия продаж в Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM для мгновенной оплаты картой открыты Orsa Maggiore Lecco на озере Ларио, JustMe Garda Lake (130 / 70 / 25 EUR прайс), Voya Rooftop Milano на 20-м этаже (300 -> 360 EUR онлайн) и Bobino Navigli.',
     ],
     faq6: [
       'Как оплачиваются новогодние бронирования 2027 на nightlifemilan.com?',
@@ -564,7 +564,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'WhatsApp +39 351 912 7047 hattından bilgilerinizle önceden doldurulmuş nightlifemilan.com kart ödeme bağlantısı isteyin',
     ],
     h3_s5_1: 'Como Otelleri ve Villa Fenaroli Sold Out: Orsa Maggiore Lecco ve JustMe Garda Açık',
-    s5_p1: '13-16 Aralık tarihlerindeki otel kapanışlarıyla Hotel Barchetta Excelsior Como, Albergo Terminus Como, Como toplu sayfası (Made Club, Villa Erba ve Palace Hotel), Villa Fenaroli ve Villa Borromeo tamamen Sold Out olmuştur. Göl kıyısında gala yemeği ve eğlence arayan çiftler Lario sahilindeki Orsa Maggiore Lecco (Via Lungo Lario Piave 5, 100-140 EUR liste, (20%) online, 19:00-05:00) veya Garda Gölü’ndeki JustMe Garda Lake Lonato (130 / 70 / 20 EUR liste, (20%) online) seçeneklerini kartla onaylayabilir; Franciacorta’da ise Number One Brescia kulüp gecesi açıktır.',
+    s5_p1: '13-16 Aralık tarihlerindeki otel kapanışlarıyla Hotel Barchetta Excelsior Como, Albergo Terminus Como, Como toplu sayfası (Made Club, Villa Erba ve Palace Hotel), Villa Fenaroli ve Villa Borromeo tamamen Sold Out olmuştur. Göl kıyısında gala yemeği ve eğlence arayan çiftler Lario sahilindeki Orsa Maggiore Lecco (Via Lungo Lario Piave 5, 100-140 EUR liste, (20%) online, 19:00-05:00) veya Garda Gölü’ndeki JustMe Garda Lake Lonato (130 / 70 / 25 EUR liste, (20%) online) seçeneklerini kartla onaylayabilir; Franciacorta’da ise Number One Brescia kulüp gecesi açıktır.',
     h3_s5_2: 'Milano’da Sheraton, Gallia, Radio Rooftop ve TOM Sold Out: Voya 20. Kat ve Bobino Açık',
     s5_p2: 'Milano merkezde Terrazza Gallia (5 Aralık), Sheraton San Siro, Melia ve Ripamonti otel paketleri (13 Aralık), 10. kattaki Radio Rooftop (16 Aralık) ve TOM. The Ordinary Market (16 Aralık) tamamen Sold Out olmuştur. Panoramik skyline galası için açık olan zirve adresi 85 metre yükseklikteki 20. kat Voya Rooftop Milano’dur (300 -> 360 EUR online, 6 aşamalı deniz ürünleri menüsü, her 4 kişiye 1 şişe şarap, gece yarısı kadehi ve 05:00’e kadar DJ set); TOM’a birkaç adım mesafedeki Navigli’de ise Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) ile Just Me Torre Branca ve Pineta Milano açıktır.',
     s5_highlights: [
@@ -584,7 +584,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Como otelleri, Villa Fenaroli, Radio Rooftop ve TOM tükendikten sonra hangi göl ve rooftop galaları açık?',
-      'Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ve TOM kapandığı için anında kartla ödeme ile Orsa Maggiore Lecco, JustMe Garda Lake (130 / 70 / 20 EUR liste), 20. kattaki Voya Rooftop Milano (300 -> 360 EUR online) ve Bobino Navigli açıktır.',
+      'Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ve TOM kapandığı için anında kartla ödeme ile Orsa Maggiore Lecco, JustMe Garda Lake (130 / 70 / 25 EUR liste), 20. kattaki Voya Rooftop Milano (300 -> 360 EUR online) ve Bobino Navigli açıktır.',
     ],
     faq6: [
       'nightlifemilan.com üzerinde Yılbaşı 2027 ödemeleri nasıl yapılır?',
@@ -623,7 +623,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       '联系WhatsApp +39 351 912 7047获取已在nightlifemilan.com预填姓名的在线刷卡链接',
     ],
     h3_s5_1: '科莫湖酒店与Villa Fenaroli庄园全部售罄：莱科Orsa Maggiore与加尔达JustMe开放预订',
-    s5_p1: '随着12月13日至16日酒店配额告罄，科莫Hotel Barchetta Excelsior、Albergo Terminus、科莫合集页（Made Club、Villa Erba与Palace Hotel）、Villa Fenaroli以及Villa Borromeo均已全部售罄。渴望在湖畔享跨年晚宴的情侣与团队可立即预订莱科湖滨大道的Orsa Maggiore Lecco（Via Lungo Lario Piave 5，牌价100-140 EUR，在线(20%)，19:00-05:00）或加尔达湖畔洛纳托的JustMe Garda Lake（晚宴130 EUR、自助餐70 EUR、派对20 EUR牌价，在线(20%)），弗朗恰科塔产区的Number One Brescia俱乐部之夜同样正常开放。',
+    s5_p1: '随着12月13日至16日酒店配额告罄，科莫Hotel Barchetta Excelsior、Albergo Terminus、科莫合集页（Made Club、Villa Erba与Palace Hotel）、Villa Fenaroli以及Villa Borromeo均已全部售罄。渴望在湖畔享跨年晚宴的情侣与团队可立即预订莱科湖滨大道的Orsa Maggiore Lecco（Via Lungo Lario Piave 5，牌价100-140 EUR，在线(20%)，19:00-05:00）或加尔达湖畔洛纳托的JustMe Garda Lake（晚宴130 EUR、自助餐70 EUR、派对25 EUR牌价，在线(20%)），弗朗恰科塔产区的Number One Brescia俱乐部之夜同样正常开放。',
     h3_s5_2: '米兰Sheraton、Gallia、Radio Rooftop与TOM售罄：Voya二十层全景晚宴与Bobino开放',
     s5_p2: '在米兰市区，Terrazza Gallia（12月5日售罄）、Sheraton San Siro / Melia / Ripamonti酒店套票（12月13日售罄）、十层Radio Rooftop（12月16日售罄）以及TOM. The Ordinary Market跨年场（12月16日售罄）均已停止接单。目前米兰高空全景跨年首选是位于85米高空二十层的Voya Rooftop Milano，在线统一结算价300 -> 360 EUR（六道式海鲜盛宴、每4位宾客含1瓶葡萄酒、零点祝酒及持续至05:00的DJ派对）；而紧邻TOM的运河区Bobino Milano（晚宴120 -> 144 EUR，派对40-50 -> 48-60 EUR）与Just Me铁塔俱乐部、Pineta Milano均正常开放。',
     s5_highlights: [
@@ -643,7 +643,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       '科莫酒店、Villa Fenaroli、Radio Rooftop和TOM售罄后，还有哪些湖景或高空跨年晚宴开放？',
-      '在Barchetta、Terminus、Palace Hotel Como、Villa Fenaroli、Sheraton San Siro、Terrazza Gallia、Radio Rooftop与TOM全部售罄后，可立即在线刷卡预订莱科湖畔Orsa Maggiore Lecco、加尔达湖JustMe Garda Lake（130 / 70 / 20 EUR牌价）、米兰二十层Voya Rooftop（在线300 -> 360 EUR）及运河区Bobino Milano。',
+      '在Barchetta、Terminus、Palace Hotel Como、Villa Fenaroli、Sheraton San Siro、Terrazza Gallia、Radio Rooftop与TOM全部售罄后，可立即在线刷卡预订莱科湖畔Orsa Maggiore Lecco、加尔达湖JustMe Garda Lake（130 / 70 / 25 EUR牌价）、米兰二十层Voya Rooftop（在线300 -> 360 EUR）及运河区Bobino Milano。',
     ],
     faq6: [
       '在nightlifemilan.com预订2027跨年活动如何付款？',
@@ -682,7 +682,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'اطلب عبر واتساب +39 351 912 7047 رابط دفع بالبطاقة معبأ مسبقاً ببياناتك على nightlifemilan.com',
     ],
     h3_s5_1: 'نفاد فنادق كومو وفيلا فينارولي: الحجز متاح في Orsa Maggiore ليكو وJustMe غاردا',
-    s5_p1: 'عقب إغلاق حجوزات الفنادق بين 13 و16 ديسمبر، أصبحت فنادق Hotel Barchetta Excelsior Como وAlbergo Terminus Como وصفحة كومو المشتركة (Made Club وVilla Erba وPalace Hotel) وفيلا فينارولي وفيلا بوروميو مكتملة العدد بالكامل. يستطيع الأزواج والمجموعات حجز عشاء وحفل رأس السنة مباشرة على ضفاف البحيرة في Orsa Maggiore Lecco على كورنيش لاريو (Via Lungo Lario Piave 5، سعر القائمة 100-140 EUR، (20%) عبر الموقع، 19:00-05:00) أو في JustMe Garda Lake بمدينة لوناتو (130 / 70 / 20 EUR قائمة، (20%))، كما تستمر سهرة Number One Brescia مفتوحة في فرانشاكورتا.',
+    s5_p1: 'عقب إغلاق حجوزات الفنادق بين 13 و16 ديسمبر، أصبحت فنادق Hotel Barchetta Excelsior Como وAlbergo Terminus Como وصفحة كومو المشتركة (Made Club وVilla Erba وPalace Hotel) وفيلا فينارولي وفيلا بوروميو مكتملة العدد بالكامل. يستطيع الأزواج والمجموعات حجز عشاء وحفل رأس السنة مباشرة على ضفاف البحيرة في Orsa Maggiore Lecco على كورنيش لاريو (Via Lungo Lario Piave 5، سعر القائمة 100-140 EUR، (20%) عبر الموقع، 19:00-05:00) أو في JustMe Garda Lake بمدينة لوناتو (130 / 70 / 25 EUR قائمة، (20%))، كما تستمر سهرة Number One Brescia مفتوحة في فرانشاكورتا.',
     h3_s5_2: 'اكتمال شيراتون وغاليا وRadio Rooftop وTOM في ميلانو: توفر Voya الطابق 20 وBobino',
     s5_p2: 'داخل مدينة ميلانو نفدت بالكامل مقاعد Terrazza Gallia (5 ديسمبر) وباقات فنادق Sheraton San Siro وMelia وRipamonti (13 ديسمبر) وRadio Rooftop في الطابق العاشر (16 ديسمبر) وسهرة TOM. The Ordinary Market (16 ديسمبر). الوجهة البانورامية المفتوحة على أفق المدينة هي Voya Rooftop Milano في الطابق العشرين على ارتفاع 85 متراً بسعر شامل 300 -> 360 EUR عبر الإنترنت (قائمة بحرية من 6 أطباق مع نبيذ زجاجة لكل 4 ضيوف ونخب منتصف الليل ودي جي حتى 05:00)، بينما يستقبل Bobino Milano في منطقة نافيلي (120 -> 144 EUR غالا، 40-50 -> 48-60 EUR نادي) الضيوف على بُعد خطوات من TOM إلى جانب Just Me Torre Branca وPineta Milano.',
     s5_highlights: [
@@ -702,7 +702,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'ما هي السهرات المطلة على البحيرة أو الأسطح المتاحة بعد نفاد فنادق كومو وفيلا فينارولي وRadio Rooftop وTOM؟',
-      'بعد اكتمال العدد في Barchetta وTerminus وPalace Hotel Como وVilla Fenaroli وSheraton San Siro وTerrazza Gallia وRadio Rooftop وTOM، تتوفر للحجز الفوري بالبطاقة سهرات Orsa Maggiore Lecco على بحيرة لاريو وJustMe Garda Lake (130 / 70 / 20 EUR) وVoya Rooftop Milano الطابق 20 (300 -> 360 EUR) وBobino نافيلي.',
+      'بعد اكتمال العدد في Barchetta وTerminus وPalace Hotel Como وVilla Fenaroli وSheraton San Siro وTerrazza Gallia وRadio Rooftop وTOM، تتوفر للحجز الفوري بالبطاقة سهرات Orsa Maggiore Lecco على بحيرة لاريو وJustMe Garda Lake (130 / 70 / 25 EUR) وVoya Rooftop Milano الطابق 20 (300 -> 360 EUR) وBobino نافيلي.',
     ],
     faq6: [
       'كيف يتم الدفع لحجوزات رأس السنة 2027 على موقع nightlifemilan.com؟',
@@ -741,7 +741,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
       'Poproś na WhatsApp +39 351 912 7047 o gotowy, wypełniony link do płatności kartą na nightlifemilan.com',
     ],
     h3_s5_1: 'Hotele w Como i Villa Fenaroli Sold Out: Orsa Maggiore Lecco i JustMe Garda Otwarte',
-    s5_p1: 'Po zamknięciu puli hotelowej między 13 a 16 grudnia Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbiorcza karta Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli oraz Villa Borromeo mają status Sold Out. Pary szukające kolacji sylwestrowej nad samym jeziorem mogą zarezerwować Orsa Maggiore Lecco na promenadzie Lario (Via Lungo Lario Piave 5, 100-140 EUR cennik, (20%) online, 19:00-05:00) lub JustMe Garda Lake w Lonato (130 / 70 / 20 EUR cennik, (20%) online), natomiast we Franciacorcie otwarta pozostaje noc klubowa w Number One Brescia.',
+    s5_p1: 'Po zamknięciu puli hotelowej między 13 a 16 grudnia Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbiorcza karta Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli oraz Villa Borromeo mają status Sold Out. Pary szukające kolacji sylwestrowej nad samym jeziorem mogą zarezerwować Orsa Maggiore Lecco na promenadzie Lario (Via Lungo Lario Piave 5, 100-140 EUR cennik, (20%) online, 19:00-05:00) lub JustMe Garda Lake w Lonato (130 / 70 / 25 EUR cennik, (20%) online), natomiast we Franciacorcie otwarta pozostaje noc klubowa w Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop i TOM w Mediolanie Sold Out: Voya 20. Piętro i Bobino Otwarte',
     s5_p2: 'W Mediolanie wyprzedane są już Terrazza Gallia (od 5 grudnia), pakiety hotelowe Sheraton San Siro, Meliá i Ripamonti (od 13 grudnia), Radio Rooftop na 10. piętrze (od 16 grudnia) oraz Sylwester w TOM. The Ordinary Market (od 16 grudnia). Główną otwartą galą panoramiczną nad panoramą miasta jest Voya Rooftop Milano na 20. piętrze na wysokości 85 metrów w cenie 300 -> 360 EUR online (6-daniowe menu morskie, wino 1 butelka na 4 gości, toast o północy i DJ set do 05:00), a tuż obok TOM przy Navigli działa Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) wraz z Just Me Torre Branca i Pineta Milano.',
     s5_highlights: [
@@ -761,7 +761,7 @@ export const TERME_SOLDOUT_20261216_A: Record<OpusLocaleA, TermeSoldOut20261216L
     ],
     faq5: [
       'Jakie kolacje nad jeziorem lub na dachu w Mediolanie są otwarte po wyprzedaniu Como, Villa Fenaroli, Radio Rooftop i TOM?',
-      'Po zamknięciu sprzedaży w Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM dostępne z natychmiastową płatnością kartą są Orsa Maggiore Lecco nad jeziorem Lario, JustMe Garda Lake (130 / 70 / 20 EUR cennik), Voya Rooftop Milano 20. piętro (300 -> 360 EUR online) oraz Bobino Navigli.',
+      'Po zamknięciu sprzedaży w Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM dostępne z natychmiastową płatnością kartą są Orsa Maggiore Lecco nad jeziorem Lario, JustMe Garda Lake (130 / 70 / 25 EUR cennik), Voya Rooftop Milano 20. piętro (300 -> 360 EUR online) oraz Bobino Navigli.',
     ],
     faq6: [
       'Jak wygląda płatność za rezerwacje sylwestrowe 2027 na nightlifemilan.com?',
@@ -803,7 +803,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Solicită pe WhatsApp +39 351 912 7047 linkul de plată cu cardul deja precompletat pe nightlifemilan.com',
     ],
     h3_s5_1: 'Hotelurile din Como și Villa Fenaroli Sold Out: Orsa Maggiore Lecco și JustMe Garda Deschise',
-    s5_p1: 'După epuizarea locurilor hoteliere între 13 și 16 decembrie, Hotel Barchetta Excelsior Como, Albergo Terminus Como, pagina grupată Como (Made Club, Villa Erba și Palace Hotel), Villa Fenaroli și Villa Borromeo sunt toate Sold Out. Cuplurile care caută o cină festivă pe malul apei găsesc locuri confirmate la Orsa Maggiore Lecco pe faleza Lario (Via Lungo Lario Piave 5, 100-140 EUR listă, (20%) online, 19:00-05:00) sau la JustMe Garda Lake în Lonato (130 / 70 / 20 EUR listă, (20%) online), iar în Franciacorta rămâne deschis clubul Number One Brescia.',
+    s5_p1: 'După epuizarea locurilor hoteliere între 13 și 16 decembrie, Hotel Barchetta Excelsior Como, Albergo Terminus Como, pagina grupată Como (Made Club, Villa Erba și Palace Hotel), Villa Fenaroli și Villa Borromeo sunt toate Sold Out. Cuplurile care caută o cină festivă pe malul apei găsesc locuri confirmate la Orsa Maggiore Lecco pe faleza Lario (Via Lungo Lario Piave 5, 100-140 EUR listă, (20%) online, 19:00-05:00) sau la JustMe Garda Lake în Lonato (130 / 70 / 25 EUR listă, (20%) online), iar în Franciacorta rămâne deschis clubul Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop și TOM Sold Out în Milano: Voya Etajul 20 și Bobino Deschise',
     s5_p2: 'În Milano sunt oficial Sold Out Terrazza Gallia (din 5 dec), pachetele Sheraton San Siro, Meliá și Ripamonti (din 13 dec), Radio Rooftop la etajul 10 (din 16 dec) și Revelionul la TOM. The Ordinary Market (din 16 dec). Gala panoramică deschisă deasupra orașului este Voya Rooftop Milano la etajul 20, la 85 de metri înălțime, cu tarif unic 300 -> 360 EUR online (meniu marin cu 6 feluri, vin inclus o sticlă la 4 oaspeți, șampanie la miezul nopții și DJ set până la 05:00), iar pe Navigli, la câțiva pași de TOM, este deschis Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) alături de Just Me Torre Branca și Pineta Milano.',
     s5_highlights: [
@@ -823,7 +823,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Ce seri pe lac sau pe rooftop sunt deschise după epuizarea hotelurilor din Como, Villa Fenaroli, Radio Rooftop și TOM?',
-      'Cum Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop și TOM sunt Sold Out, poți rezerva imediat cu cardul Orsa Maggiore Lecco pe lacul Lario, JustMe Garda Lake (130 / 70 / 20 EUR listă), Voya Rooftop Milano etajul 20 (300 -> 360 EUR online) și Bobino Navigli.',
+      'Cum Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop și TOM sunt Sold Out, poți rezerva imediat cu cardul Orsa Maggiore Lecco pe lacul Lario, JustMe Garda Lake (130 / 70 / 25 EUR listă), Voya Rooftop Milano etajul 20 (300 -> 360 EUR online) și Bobino Navigli.',
     ],
     faq6: [
       'Cum se plătesc rezervările de Revelion 2027 pe nightlifemilan.com?',
@@ -862,7 +862,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Поискайте по WhatsApp +39 351 912 7047 попълнен линк за картово плащане в nightlifemilan.com',
     ],
     h3_s5_1: 'Хотелите в Комо и Villa Fenaroli са Sold Out: отворени са Orsa Maggiore Lecco и JustMe Garda',
-    s5_p1: 'След изчерпването на хотелите между 13 и 16 декември Hotel Barchetta Excelsior Como, Albergo Terminus Como, общата страница за Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo са изцяло Sold Out. Двойките, които търсят празнична вечеря край езерото, могат да резервират Orsa Maggiore Lecco на крайбрежната алея Ларио (Via Lungo Lario Piave 5, 100-140 EUR цена, (20%) онлайн, 19:00-05:00) или JustMe Garda Lake в Лонато (130 / 70 / 20 EUR цена, (20%) онлайн), а във Франчакорта остава отворена клубната вечер в Number One Brescia.',
+    s5_p1: 'След изчерпването на хотелите между 13 и 16 декември Hotel Barchetta Excelsior Como, Albergo Terminus Como, общата страница за Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo са изцяло Sold Out. Двойките, които търсят празнична вечеря край езерото, могат да резервират Orsa Maggiore Lecco на крайбрежната алея Ларио (Via Lungo Lario Piave 5, 100-140 EUR цена, (20%) онлайн, 19:00-05:00) или JustMe Garda Lake в Лонато (130 / 70 / 25 EUR цена, (20%) онлайн), а във Франчакорта остава отворена клубната вечер в Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop и TOM в Милано са Sold Out: Voya 20 етаж и Bobino са отворени',
     s5_p2: 'В Милано официално Sold Out са Terrazza Gallia (от 5 дек), хотелските пакети Sheraton San Siro, Meliá и Ripamonti (от 13 дек), Radio Rooftop на 10-ия етаж (от 16 дек) и TOM. The Ordinary Market (от 16 дек). Водещата отворена панорамна гала вечеря е Voya Rooftop Milano на 20-ия етаж на 85 метра височина на цена 300 -> 360 EUR онлайн (6-степенно морско меню, вино 1 бутилка на 4 гости, полунощен тост и DJ сет до 05:00 ч.), а на Навили до самия TOM работи Bobino Milano (120 -> 144 EUR гала, 40-50 -> 48-60 EUR клуб) заедно с Just Me Torre Branca и Pineta Milano.',
     s5_highlights: [
@@ -882,7 +882,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Кои гала вечери край езеро или на покрив са отворени след Sold Out на Комо, Villa Fenaroli, Radio Rooftop и TOM?',
-      'След изчерпването на Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM, за директна покупка с карта са отворени Orsa Maggiore Lecco на Ларио, JustMe Garda Lake (130 / 70 / 20 EUR цена), Voya Rooftop Milano 20 етаж (300 -> 360 EUR онлайн) и Bobino Navigli.',
+      'След изчерпването на Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM, за директна покупка с карта са отворени Orsa Maggiore Lecco на Ларио, JustMe Garda Lake (130 / 70 / 25 EUR цена), Voya Rooftop Milano 20 етаж (300 -> 360 EUR онлайн) и Bobino Navigli.',
     ],
     faq6: [
       'Как се извършва плащането за Нова година 2027 в nightlifemilan.com?',
@@ -921,7 +921,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Zatražite na WhatsApp +39 351 912 7047 unaprijed ispunjenu poveznicu za plaćanje karticom na nightlifemilan.com',
     ],
     h3_s5_1: 'Hoteli u Comu i Villa Fenaroli Sold Out: Otvoreni Orsa Maggiore Lecco i JustMe Garda',
-    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. prosinca, Hotel Barchetta Excelsior Como, Albergo Terminus Como, skupna stranica Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo u potpunosti su Sold Out. Parovi koji žele svečanu večeru uz jezero imaju potvrđena mjesta u Orsa Maggiore Lecco na šetnici Lario (Via Lungo Lario Piave 5, 100-140 EUR cjenik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 20 EUR cjenik, (20%) online), dok u Franciacorti ostaje otvoren klupski doček Number One Brescia.',
+    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. prosinca, Hotel Barchetta Excelsior Como, Albergo Terminus Como, skupna stranica Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo u potpunosti su Sold Out. Parovi koji žele svečanu večeru uz jezero imaju potvrđena mjesta u Orsa Maggiore Lecco na šetnici Lario (Via Lungo Lario Piave 5, 100-140 EUR cjenik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 25 EUR cjenik, (20%) online), dok u Franciacorti ostaje otvoren klupski doček Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop i TOM u Milanu Sold Out: Voya 20. Kat i Bobino Otvoreni',
     s5_p2: 'U Milanu su službeno rasprodani Terrazza Gallia (5. pro), hotelski paketi Sheraton San Siro, Meliá i Ripamonti (13. pro), Radio Rooftop na 10. katu (16. pro) te doček u klubu TOM. The Ordinary Market (16. pro). Vodeća otvorena panoramska gala večera je Voya Rooftop Milano na 20. katu na 85 metara visine po cijeni 300 -> 360 EUR online (riblji slijed od 6 jela, vino 1 boca na 4 gosta, ponoćni pjenušac i DJ set do 05:00), dok na Navigliima par koraka od TOM-a radi Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) uz Just Me Torre Branca i Pinetu Milano.',
     s5_highlights: [
@@ -941,7 +941,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Koje su večere uz jezero ili na krovu Milana otvorene nakon što su Como, Villa Fenaroli, Radio Rooftop i TOM rasprodani?',
-      'Budući da su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervirati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 20 EUR cjenik), Voya Rooftop Milano 20. kat (300 -> 360 EUR online) i Bobino Navigli.',
+      'Budući da su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervirati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 25 EUR cjenik), Voya Rooftop Milano 20. kat (300 -> 360 EUR online) i Bobino Navigli.',
     ],
     faq6: [
       'Kako funkcionira plaćanje novogodišnjih rezervacija 2027. na nightlifemilan.com?',
@@ -980,7 +980,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Napište na WhatsApp +39 351 912 7047 o předvyplněný odkaz k platbě kartou na nightlifemilan.com',
     ],
     h3_s5_1: 'Hotely v Comu a Villa Fenaroli Sold Out: Otevřené Orsa Maggiore Lecco a JustMe Garda',
-    s5_p1: 'Po vyprodání hotelových kapacit mezi 13. a 16. prosincem jsou Hotel Barchetta Excelsior Como, Albergo Terminus Como, souhrnná stránka Como (Made Club, Villa Erba a Palace Hotel), Villa Fenaroli i Villa Borromeo kompletně Sold Out. Páry hledající galavečeři přímo u jezera mají volná místa v Orsa Maggiore Lecco na promenádě Lario (Via Lungo Lario Piave 5, 100-140 EUR ceník, (20 %) online, 19:00-05:00) nebo v JustMe Garda Lake v Lonatu (130 / 70 / 20 EUR ceník, (20 %) online), zatímco ve Franciacortě zůstává otevřen klub Number One Brescia.',
+    s5_p1: 'Po vyprodání hotelových kapacit mezi 13. a 16. prosincem jsou Hotel Barchetta Excelsior Como, Albergo Terminus Como, souhrnná stránka Como (Made Club, Villa Erba a Palace Hotel), Villa Fenaroli i Villa Borromeo kompletně Sold Out. Páry hledající galavečeři přímo u jezera mají volná místa v Orsa Maggiore Lecco na promenádě Lario (Via Lungo Lario Piave 5, 100-140 EUR ceník, (20 %) online, 19:00-05:00) nebo v JustMe Garda Lake v Lonatu (130 / 70 / 25 EUR ceník, (20 %) online), zatímco ve Franciacortě zůstává otevřen klub Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop a TOM v Miláně Sold Out: Voya 20. Patro a Bobino Volné',
     s5_p2: 'V Miláně jsou oficiálně Sold Out Terrazza Gallia (5. pro), hotelové balíčky Sheraton San Siro, Meliá a Ripamonti (13. pro), Radio Rooftop v 10. patře (16. pro) i Silvestr v TOM. The Ordinary Market (16. pro). Hlavním otevřeným panoramatickým galavečerem nad městem je Voya Rooftop Milano ve 20. patře ve výšce 85 metrů za 300 -> 360 EUR online (šestichodové mořské menu, víno 1 lahev na 4 hosty, půlnoční přípitek a DJ set do 05:00), zatímco na Navigli pár kroků od TOM funguje Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) vedle Just Me Torre Branca a Pineta Milano.',
     s5_highlights: [
@@ -1000,7 +1000,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Které galavečeře u jezera nebo na střeše v Miláně jsou volné po vyprodání Coma, Villy Fenaroli, Radio Rooftopu a TOM?',
-      'Po vyprodání hotelů Barchetta, Terminus, Palace Hotel Como, Villy Fenaroli, Sheratonu San Siro, Terrazzy Gallia, Radio Rooftopu a TOM můžete ihned kartou rezervovat Orsa Maggiore Lecco na jezeře Lario, JustMe Garda Lake (130 / 70 / 20 EUR ceník), Voya Rooftop Milano 20. patro (300 -> 360 EUR online) a Bobino Navigli.',
+      'Po vyprodání hotelů Barchetta, Terminus, Palace Hotel Como, Villy Fenaroli, Sheratonu San Siro, Terrazzy Gallia, Radio Rooftopu a TOM můžete ihned kartou rezervovat Orsa Maggiore Lecco na jezeře Lario, JustMe Garda Lake (130 / 70 / 25 EUR ceník), Voya Rooftop Milano 20. patro (300 -> 360 EUR online) a Bobino Navigli.',
     ],
     faq6: [
       'Jak probíhá platba za silvestrovské rezervace 2027 na nightlifemilan.com?',
@@ -1039,7 +1039,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Anmod på WhatsApp +39 351 912 7047 om et forudfyldt kortbetalingslink på nightlifemilan.com',
     ],
     h3_s5_1: 'Como-Hoteller & Villa Fenaroli Udsolgt: Orsa Maggiore Lecco & JustMe Garda Åbne',
-    s5_p1: 'Efter hotellukningerne mellem 13. og 16. december er Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlesiden for Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo alle Sold Out. Par, der ønsker nytårsmiddag direkte ved vandet, finder åbne pladser hos Orsa Maggiore Lecco ved Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR liste, (20%) online, 19:00-05:00) eller hos JustMe Garda Lake i Lonato (130 / 70 / 20 EUR liste, (20%) online), mens Number One Brescia i Corte Franca holder klubnatten åben.',
+    s5_p1: 'Efter hotellukningerne mellem 13. og 16. december er Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlesiden for Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo alle Sold Out. Par, der ønsker nytårsmiddag direkte ved vandet, finder åbne pladser hos Orsa Maggiore Lecco ved Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR liste, (20%) online, 19:00-05:00) eller hos JustMe Garda Lake i Lonato (130 / 70 / 25 EUR liste, (20%) online), mens Number One Brescia i Corte Franca holder klubnatten åben.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM Udsolgt i Milano: Voya 20. Etage & Bobino Åbne',
     s5_p2: 'I Milano er Terrazza Gallia (5. dec), Sheraton San Siro, Meliá og Ripamonti (13. dec), Radio Rooftop på 10. etage (16. dec) samt TOM. The Ordinary Market (16. dec) officielt Sold Out. Den store åbne skyline-galla er Voya Rooftop Milano på 20. etage i 85 meters højde til 300 -> 360 EUR online (6-retters fisk- og skaldyrsmenu, vin 1 flaske pr. 4 gæster, midnatsskål og DJ-set til kl. 05:00), mens Bobino Milano ved Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) ligger få skridt fra TOM ved siden af Just Me Torre Branca og Pineta Milano.',
     s5_highlights: [
@@ -1059,7 +1059,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Hvilke sø- og rooftop-fester er åbne, nu hvor Como-hoteller, Villa Fenaroli, Radio Rooftop og TOM er udsolgt?',
-      'Da Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM er Sold Out, kan du straks booke med kort hos Orsa Maggiore Lecco ved Lario, JustMe Garda Lake (130 / 70 / 20 EUR liste), Voya Rooftop Milano 20. etage (300 -> 360 EUR online) og Bobino Navigli.',
+      'Da Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM er Sold Out, kan du straks booke med kort hos Orsa Maggiore Lecco ved Lario, JustMe Garda Lake (130 / 70 / 25 EUR liste), Voya Rooftop Milano 20. etage (300 -> 360 EUR online) og Bobino Navigli.',
     ],
     faq6: [
       'Hvordan betaler man for nytårsreservationer 2027 på nightlifemilan.com?',
@@ -1098,7 +1098,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Küsi WhatsAppist +39 351 912 7047 eeltäidetud kaardimakse linki portaalis nightlifemilan.com',
     ],
     h3_s5_1: 'Como Hotellid ja Villa Fenaroli Sold Out: Orsa Maggiore Lecco ja JustMe Garda Avatud',
-    s5_p1: 'Pärast hotellikohtade täitumist 13.-16. detsembril on Hotel Barchetta Excelsior Como, Albergo Terminus Como, Como koondleht (Made Club, Villa Erba ja Palace Hotel), Villa Fenaroli ning Villa Borromeo kõik Sold Out. Järveäärset galaõhtusööki otsivad paarid saavad kinnitada kohad Orsa Maggiore Leccos Lario rannapromenaadil (Via Lungo Lario Piave 5, 100-140 EUR hinnakiri, (20%) online, 19:00-05:00) või JustMe Garda Lake klubis Lonatos (130 / 70 / 20 EUR hinnakiri, (20%) online), samal ajal kui Franciacortas püsib avatud Number One Brescia.',
+    s5_p1: 'Pärast hotellikohtade täitumist 13.-16. detsembril on Hotel Barchetta Excelsior Como, Albergo Terminus Como, Como koondleht (Made Club, Villa Erba ja Palace Hotel), Villa Fenaroli ning Villa Borromeo kõik Sold Out. Järveäärset galaõhtusööki otsivad paarid saavad kinnitada kohad Orsa Maggiore Leccos Lario rannapromenaadil (Via Lungo Lario Piave 5, 100-140 EUR hinnakiri, (20%) online, 19:00-05:00) või JustMe Garda Lake klubis Lonatos (130 / 70 / 25 EUR hinnakiri, (20%) online), samal ajal kui Franciacortas püsib avatud Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop ja TOM Milanos Sold Out: Voya 20. Korrus ja Bobino Avatud',
     s5_p2: 'Milanos on ametlikult Sold Out Terrazza Gallia (5. dets), Sheraton San Siro, Meliá ja Ripamonti hotellipaketid (13. dets), 10. korruse Radio Rooftop (16. dets) ning TOM. The Ordinary Market (16. dets). Avatud panoraamvaatega tippgala on 20. korrusel 85 meetri kõrgusel asuv Voya Rooftop Milano hinnaga 300 -> 360 EUR online (6-käiguline mereannimenüü, vein 1 pudel 4 külalise kohta, südaöine vahuvein ja DJ-sett kella 05:00-ni), ning Navigli kanalite ääres otse TOM-i kõrval ootab Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) koos Just Me Torre Branca ja Pineta Milanoga.',
     s5_highlights: [
@@ -1118,7 +1118,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Millised järvevaatega või katuseterrassi peod on avatud pärast Como, Villa Fenaroli, Radio Rooftopi ja TOM-i väljamüümist?',
-      'Kuna Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ja TOM on Sold Out, saab kohe kaardiga broneerida Orsa Maggiore Lecco Lario kaldal, JustMe Garda Lake (130 / 70 / 20 EUR hinnakiri), Voya Rooftop Milano 20. korruse (300 -> 360 EUR online) ja Bobino Navigli.',
+      'Kuna Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ja TOM on Sold Out, saab kohe kaardiga broneerida Orsa Maggiore Lecco Lario kaldal, JustMe Garda Lake (130 / 70 / 25 EUR hinnakiri), Voya Rooftop Milano 20. korruse (300 -> 360 EUR online) ja Bobino Navigli.',
     ],
     faq6: [
       'Kuidas käib aastavahetuse 2027 eest tasumine lehel nightlifemilan.com?',
@@ -1157,7 +1157,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Pyydä WhatsAppissa +39 351 912 7047 esitäytetty korttimaksulinkki nightlifemilan.com-kassaan',
     ],
     h3_s5_1: 'Comon Hotellit ja Villa Fenaroli Sold Out: Orsa Maggiore Lecco ja JustMe Garda Avoinna',
-    s5_p1: 'Hotellikiintiöiden täytyttyä 13.-16. joulukuuta Hotel Barchetta Excelsior Como, Albergo Terminus Como, Comon koontisivu (Made Club, Villa Erba ja Palace Hotel), Villa Fenaroli ja Villa Borromeo ovat kaikki Sold Out. Järvenrantagaalaa etsivät pariskunnat saavat vahvistetut paikat Orsa Maggiore Leccosta Larion rantabulevardilta (Via Lungo Lario Piave 5, 100-140 EUR lista, (20 %) verkossa, klo 19.00-05.00) tai Gardajärven JustMe Garda Lakesta Lonatossa (130 / 70 / 20 EUR lista, (20 %) verkossa), ja Franciacortassa Number One Brescia jatkaa avoinna.',
+    s5_p1: 'Hotellikiintiöiden täytyttyä 13.-16. joulukuuta Hotel Barchetta Excelsior Como, Albergo Terminus Como, Comon koontisivu (Made Club, Villa Erba ja Palace Hotel), Villa Fenaroli ja Villa Borromeo ovat kaikki Sold Out. Järvenrantagaalaa etsivät pariskunnat saavat vahvistetut paikat Orsa Maggiore Leccosta Larion rantabulevardilta (Via Lungo Lario Piave 5, 100-140 EUR lista, (20 %) verkossa, klo 19.00-05.00) tai Gardajärven JustMe Garda Lakesta Lonatossa (130 / 70 / 25 EUR lista, (20 %) verkossa), ja Franciacortassa Number One Brescia jatkaa avoinna.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop ja TOM Milanossa Sold Out: Voya 20. Kerros ja Bobino Auki',
     s5_p2: 'Milanossa Terrazza Gallia (5.12.), Sheraton San Siron, Melián ja Ripamontin hotellipaketit (13.12.), 10. kerroksen Radio Rooftop (16.12.) sekä TOM. The Ordinary Market (16.12.) ovat virallisesti Sold Out. Kaupungin avoin näköalagaala on 20. kerroksen Voya Rooftop Milano 85 metrin korkeudessa hintaan 300 -> 360 EUR verkossa (kuuden ruokalajin merimenu, viini 1 pullo 4 hengelle, keskiyön kuohuviini ja DJ klo 05.00 asti), ja Naviglin varrella aivan TOMin vieressä palvelee Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) yhdessä Just Me Torre Brancan ja Pineta Milanon kanssa.',
     s5_highlights: [
@@ -1177,7 +1177,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Mitkä järvenranta- ja kattoterassigaalat ovat auki Comon, Villa Fenarolin, Radio Rooftopin ja TOMin myytyä loppuun?',
-      'Koska Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ja TOM ovat Sold Out, voit varata heti kortilla Orsa Maggiore Leccon Lario-järveltä, JustMe Garda Laken (130 / 70 / 20 EUR lista), Voya Rooftop Milanon 20. kerroksesta (300 -> 360 EUR verkossa) tai Bobino Naviglin.',
+      'Koska Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ja TOM ovat Sold Out, voit varata heti kortilla Orsa Maggiore Leccon Lario-järveltä, JustMe Garda Laken (130 / 70 / 25 EUR lista), Voya Rooftop Milanon 20. kerroksesta (300 -> 360 EUR verkossa) tai Bobino Naviglin.',
     ],
     faq6: [
       'Miten uudenvuoden 2027 varaukset maksetaan nightlifemilan.com-sivustolla?',
@@ -1216,7 +1216,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Ζητήστε στο WhatsApp +39 351 912 7047 προσυμπληρωμένο σύνδεσμο πληρωμής με κάρτα στο nightlifemilan.com',
     ],
     h3_s5_1: 'Ξενοδοχεία Κόμο & Villa Fenaroli Sold Out: Ανοιχτά τα Orsa Maggiore Lecco & JustMe Garda',
-    s5_p1: 'Μετά το κλείσιμο των ξενοδοχείων στις 13-16 Δεκεμβρίου, τα Hotel Barchetta Excelsior Como, Albergo Terminus Como, η ενιαία σελίδα Κόμο (Made Club, Villa Erba και Palace Hotel), η Villa Fenaroli και η Villa Borromeo είναι όλα Sold Out. Ζευγάρια που αναζητούν ρεβεγιόν δίπλα στη λίμνη βρίσκουν επιβεβαιωμένες θέσεις στο Orsa Maggiore Lecco στην παραλία του Lario (Via Lungo Lario Piave 5, 100-140 EUR κατάλογος, (20%) online, 19:00-05:00) ή στο JustMe Garda Lake στο Lonato (130 / 70 / 20 EUR κατάλογος, (20%) online), ενώ στη Franciacorta παραμένει ανοιχτό το Number One Brescia.',
+    s5_p1: 'Μετά το κλείσιμο των ξενοδοχείων στις 13-16 Δεκεμβρίου, τα Hotel Barchetta Excelsior Como, Albergo Terminus Como, η ενιαία σελίδα Κόμο (Made Club, Villa Erba και Palace Hotel), η Villa Fenaroli και η Villa Borromeo είναι όλα Sold Out. Ζευγάρια που αναζητούν ρεβεγιόν δίπλα στη λίμνη βρίσκουν επιβεβαιωμένες θέσεις στο Orsa Maggiore Lecco στην παραλία του Lario (Via Lungo Lario Piave 5, 100-140 EUR κατάλογος, (20%) online, 19:00-05:00) ή στο JustMe Garda Lake στο Lonato (130 / 70 / 25 EUR κατάλογος, (20%) online), ενώ στη Franciacorta παραμένει ανοιχτό το Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM στο Μιλάνο Sold Out: Ανοιχτά Voya 20ός Όροφος & Bobino',
     s5_p2: 'Στο Μιλάνο είναι επίσημα Sold Out τα Terrazza Gallia (5 Δεκ), τα ξενοδοχειακά πακέτα Sheraton San Siro, Meliá και Ripamonti (13 Δεκ), το Radio Rooftop στον 10ο όροφο (16 Δεκ) και το TOM. The Ordinary Market (16 Δεκ). Η κορυφαία ανοιχτή πανοραμική βραδιά είναι το Voya Rooftop Milano στον 20ό όροφο στα 85 μέτρα ύψος με ενιαία τιμή 300 -> 360 EUR online (θαλασσινό μενού 6 πιάτων, κρασί 1 φιάλη ανά 4 άτομα, πρόποση μεσάνυχτων και DJ set έως τις 05:00), ενώ στα Navigli λίγα βήματα από το TOM λειτουργεί το Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) δίπλα στα Just Me Torre Branca και Pineta Milano.',
     s5_highlights: [
@@ -1236,7 +1236,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Ποια ρεβεγιόν σε λίμνη ή rooftop παραμένουν ανοιχτά μετά το Sold Out σε Κόμο, Villa Fenaroli, Radio Rooftop και TOM;',
-      'Επειδή τα Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop και TOM έχουν εξαντληθεί, μπορείτε να κλείσετε άμεσα με κάρτα τα Orsa Maggiore Lecco στη λίμνη Lario, JustMe Garda Lake (130 / 70 / 20 EUR κατάλογος), Voya Rooftop Milano 20ός όροφος (300 -> 360 EUR online) και Bobino Navigli.',
+      'Επειδή τα Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop και TOM έχουν εξαντληθεί, μπορείτε να κλείσετε άμεσα με κάρτα τα Orsa Maggiore Lecco στη λίμνη Lario, JustMe Garda Lake (130 / 70 / 25 EUR κατάλογος), Voya Rooftop Milano 20ός όροφος (300 -> 360 EUR online) και Bobino Navigli.',
     ],
     faq6: [
       'Πώς γίνεται η πληρωμή για τις κρατήσεις Πρωτοχρονιάς 2027 στο nightlifemilan.com;',
@@ -1275,7 +1275,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Kérjen a WhatsApp +39 351 912 7047 számon előre kitöltött bankkártyás fizetési linket a nightlifemilan.com felületére',
     ],
     h3_s5_1: 'Comói Hotelek és Villa Fenaroli Sold Out: Orsa Maggiore Lecco és JustMe Garda Nyitva',
-    s5_p1: 'A december 13-16. közötti szállodai teltház nyomán a Hotel Barchetta Excelsior Como, az Albergo Terminus Como, a comói gyűjtőoldal (Made Club, Villa Erba és Palace Hotel), a Villa Fenaroli és a Villa Borromeo mind Sold Out. Tóparti gálavacsorához szabad helyek várják a párokat az Orsa Maggiore Lecco étterem-klubban a Lario-parton (Via Lungo Lario Piave 5, 100-140 EUR listaár, (20%) online, 19:00-05:00) vagy a lonatói JustMe Garda Lake klubban (130 / 70 / 20 EUR listaár, (20%) online), miközben Franciacortában nyitva tart a Number One Brescia.',
+    s5_p1: 'A december 13-16. közötti szállodai teltház nyomán a Hotel Barchetta Excelsior Como, az Albergo Terminus Como, a comói gyűjtőoldal (Made Club, Villa Erba és Palace Hotel), a Villa Fenaroli és a Villa Borromeo mind Sold Out. Tóparti gálavacsorához szabad helyek várják a párokat az Orsa Maggiore Lecco étterem-klubban a Lario-parton (Via Lungo Lario Piave 5, 100-140 EUR listaár, (20%) online, 19:00-05:00) vagy a lonatói JustMe Garda Lake klubban (130 / 70 / 25 EUR listaár, (20%) online), miközben Franciacortában nyitva tart a Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop és TOM Milánóban Sold Out: Voya 20. Emelet és Bobino Nyitva',
     s5_p2: 'Milánóban hivatalosan Sold Out a Terrazza Gallia (dec. 5.), a Sheraton San Siro, Meliá és Ripamonti hotelcsomag (dec. 13.), a 10. emeleti Radio Rooftop (dec. 16.) és a TOM. The Ordinary Market (dec. 16.). A város nyitott panorámagálája a 85 méter magasan lévő 20. emeleti Voya Rooftop Milano 300 -> 360 EUR online áron (6 fogásos tengeri menü, 4 főre 1 palack bor, éjféli pezsgő és DJ szett 05:00-ig), míg a Navigli csatornánál pár lépésre a TOM-tól nyitva áll a Bobino Milano (120 -> 144 EUR gála, 40-50 -> 48-60 EUR klub) a Just Me Torre Branca és a Pineta Milano mellett.',
     s5_highlights: [
@@ -1295,7 +1295,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Mely tóparti vagy tetőteraszos gálák nyitottak Como, a Villa Fenaroli, a Radio Rooftop és a TOM teltháza után?',
-      'Mivel a Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop és TOM Sold Out, kártyával azonnal foglalható az Orsa Maggiore Lecco a Lario-parton, a JustMe Garda Lake (130 / 70 / 20 EUR listaár), a 20. emeleti Voya Rooftop Milano (300 -> 360 EUR online) és a Bobino Navigli.',
+      'Mivel a Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop és TOM Sold Out, kártyával azonnal foglalható az Orsa Maggiore Lecco a Lario-parton, a JustMe Garda Lake (130 / 70 / 25 EUR listaár), a 20. emeleti Voya Rooftop Milano (300 -> 360 EUR online) és a Bobino Navigli.',
     ],
     faq6: [
       'Hogyan működik a 2027-es szilveszteri foglalások fizetése a nightlifemilan.com oldalon?',
@@ -1334,7 +1334,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Iarr ar WhatsApp +39 351 912 7047 nasc íocaíochta cárta réamhlíonta ar nightlifemilan.com',
     ],
     h3_s5_1: 'Óstáin Como & Villa Fenaroli Sold Out: Orsa Maggiore Lecco & JustMe Garda Oscailte',
-    s5_p1: 'Tar éis dhúnadh na n-óstán idir 13 agus 16 Nollaig, tá Hotel Barchetta Excelsior Como, Albergo Terminus Como, leathanach Como (Made Club, Villa Erba agus Palace Hotel), Villa Fenaroli agus Villa Borromeo go léir Sold Out. Is féidir le lánúineacha atá ag lorg dinnéar galánta cois locha Orsa Maggiore Lecco ar phromanáid Lario (Via Lungo Lario Piave 5, 100-140 EUR liosta, (20%) ar líne, 19:00-05:00) nó JustMe Garda Lake in Lonato (130 / 70 / 20 EUR liosta, (20%) ar líne) a chur in áirithe, agus fanann Number One Brescia oscailte i Franciacorta.',
+    s5_p1: 'Tar éis dhúnadh na n-óstán idir 13 agus 16 Nollaig, tá Hotel Barchetta Excelsior Como, Albergo Terminus Como, leathanach Como (Made Club, Villa Erba agus Palace Hotel), Villa Fenaroli agus Villa Borromeo go léir Sold Out. Is féidir le lánúineacha atá ag lorg dinnéar galánta cois locha Orsa Maggiore Lecco ar phromanáid Lario (Via Lungo Lario Piave 5, 100-140 EUR liosta, (20%) ar líne, 19:00-05:00) nó JustMe Garda Lake in Lonato (130 / 70 / 25 EUR liosta, (20%) ar líne) a chur in áirithe, agus fanann Number One Brescia oscailte i Franciacorta.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM i Milano Sold Out: Voya Urlár 20 & Bobino Oscailte',
     s5_p2: 'Laistigh de Milano tá Terrazza Gallia (5 Noll), pacáistí óstáin Sheraton San Siro, Meliá agus Ripamonti (13 Noll), Radio Rooftop ar an 10ú hurlár (16 Noll) agus TOM. The Ordinary Market (16 Noll) go léir Sold Out. Is é Voya Rooftop Milano ar an 20ú hurlár ag airde 85 méadar an gala lánléargais oscailte ag 300 -> 360 EUR ar líne (biachlár mara 6 chúrsa, fíon buidéal amháin in aghaidh 4 aoi, tósta meán oíche agus tacar DJ go 05:00), agus ar na Navigli cúpla coiscéim ó TOM tá Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) oscailte taobh le Just Me Torre Branca agus Pineta Milano.',
     s5_highlights: [
@@ -1354,7 +1354,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Cé na dinnéir cois locha nó ar dhíon atá oscailte anois agus Como, Villa Fenaroli, Radio Rooftop agus TOM díolta amach?',
-      'Ós rud é go bhfuil Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop agus TOM Sold Out, is féidir leat Orsa Maggiore Lecco ar Loch Lario, JustMe Garda Lake (130 / 70 / 20 EUR liosta), Voya Rooftop Milano urlár 20 (300 -> 360 EUR ar líne) agus Bobino Navigli a chur in áirithe láithreach le cárta.',
+      'Ós rud é go bhfuil Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop agus TOM Sold Out, is féidir leat Orsa Maggiore Lecco ar Loch Lario, JustMe Garda Lake (130 / 70 / 25 EUR liosta), Voya Rooftop Milano urlár 20 (300 -> 360 EUR ar líne) agus Bobino Navigli a chur in áirithe láithreach le cárta.',
     ],
     faq6: [
       'Conas a íoctar as áirithintí Oíche Chinn Bliana 2027 ar nightlifemilan.com?',
@@ -1393,7 +1393,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Pieprasiet WhatsApp +39 351 912 7047 iepriekš aizpildītu kartes maksājuma saiti vietnē nightlifemilan.com',
     ],
     h3_s5_1: 'Komo Viesnīcas un Villa Fenaroli Sold Out: Orsa Maggiore Lecco un JustMe Garda Atvērti',
-    s5_p1: 'Pēc viesnīcu izpārdošanas no 13. līdz 16. decembrim Hotel Barchetta Excelsior Como, Albergo Terminus Como, Komo kopsavilkuma lapa (Made Club, Villa Erba un Palace Hotel), Villa Fenaroli un Villa Borromeo ir pilnībā Sold Out. Pāri, kas meklē svētku vakariņas ezera krastā, var rezervēt Orsa Maggiore Lecco Lario promenādē (Via Lungo Lario Piave 5, 100-140 EUR cenrādis, (20%) tiešsaistē, 19:00-05:00) vai JustMe Garda Lake Lonato pilsētā (130 / 70 / 20 EUR cenrādis, (20%) tiešsaistē), savukārt Frančakortā atvērts paliek klubs Number One Brescia.',
+    s5_p1: 'Pēc viesnīcu izpārdošanas no 13. līdz 16. decembrim Hotel Barchetta Excelsior Como, Albergo Terminus Como, Komo kopsavilkuma lapa (Made Club, Villa Erba un Palace Hotel), Villa Fenaroli un Villa Borromeo ir pilnībā Sold Out. Pāri, kas meklē svētku vakariņas ezera krastā, var rezervēt Orsa Maggiore Lecco Lario promenādē (Via Lungo Lario Piave 5, 100-140 EUR cenrādis, (20%) tiešsaistē, 19:00-05:00) vai JustMe Garda Lake Lonato pilsētā (130 / 70 / 25 EUR cenrādis, (20%) tiešsaistē), savukārt Frančakortā atvērts paliek klubs Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop un TOM Milānā Sold Out: Voya 20. Stāvs un Bobino Atvērti',
     s5_p2: 'Milānā oficiāli Sold Out ir Terrazza Gallia (5. dec.), Sheraton San Siro, Meliá un Ripamonti viesnīcu paketes (13. dec.), 10. stāva Radio Rooftop (16. dec.) un TOM. The Ordinary Market (16. dec.). Galvenās atvērtās panorāmas vakariņas ir Voya Rooftop Milano 20. stāvā 85 metru augstumā par 300 -> 360 EUR tiešsaistē (6 kārtu jūras velšu ēdienkarte, vīns 1 pudele uz 4 viesiem, pusnakts tosts un DJ sets līdz 05:00), bet pie Navigli kanāliem dažus soļus no TOM strādā Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) līdzās Just Me Torre Branca un Pineta Milano.',
     s5_highlights: [
@@ -1413,7 +1413,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Kuras ezera krasta vai jumta terases vakariņas ir atvērtas pēc Komo, Villa Fenaroli, Radio Rooftop un TOM izpārdošanas?',
-      'Tā kā Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop un TOM ir Sold Out, ar karti uzreiz var rezervēt Orsa Maggiore Lecco pie Lario ezera, JustMe Garda Lake (130 / 70 / 20 EUR cenrādis), Voya Rooftop Milano 20. stāvu (300 -> 360 EUR tiešsaistē) un Bobino Navigli.',
+      'Tā kā Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop un TOM ir Sold Out, ar karti uzreiz var rezervēt Orsa Maggiore Lecco pie Lario ezera, JustMe Garda Lake (130 / 70 / 25 EUR cenrādis), Voya Rooftop Milano 20. stāvu (300 -> 360 EUR tiešsaistē) un Bobino Navigli.',
     ],
     faq6: [
       'Kā notiek samaksa par Jaungada 2027 rezervācijām vietnē nightlifemilan.com?',
@@ -1452,7 +1452,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
       'Parašykite į WhatsApp +39 351 912 7047 dėl iš anksto užpildytos mokėjimo kortele nuorodos nightlifemilan.com svetainėje',
     ],
     h3_s5_1: 'Komo Viešbučiai ir Villa Fenaroli Sold Out: Orsa Maggiore Lecco ir JustMe Garda Atviri',
-    s5_p1: 'Gruodžio 13-16 d. išpardavus viešbučius, Hotel Barchetta Excelsior Como, Albergo Terminus Como, bendras Komo puslapis (Made Club, Villa Erba ir Palace Hotel), Villa Fenaroli bei Villa Borromeo yra visiškai Sold Out. Poros, ieškančios šventinės vakarienės prie ežero, randa laisvų vietų Orsa Maggiore Lecco ant Lario krantinės (Via Lungo Lario Piave 5, 100-140 EUR kaina, (20 %) internetu, 19:00-05:00) arba JustMe Garda Lake klube Lonate (130 / 70 / 20 EUR kaina, (20 %) internetu), o Frančakortoje toliau veikia klubas Number One Brescia.',
+    s5_p1: 'Gruodžio 13-16 d. išpardavus viešbučius, Hotel Barchetta Excelsior Como, Albergo Terminus Como, bendras Komo puslapis (Made Club, Villa Erba ir Palace Hotel), Villa Fenaroli bei Villa Borromeo yra visiškai Sold Out. Poros, ieškančios šventinės vakarienės prie ežero, randa laisvų vietų Orsa Maggiore Lecco ant Lario krantinės (Via Lungo Lario Piave 5, 100-140 EUR kaina, (20 %) internetu, 19:00-05:00) arba JustMe Garda Lake klube Lonate (130 / 70 / 25 EUR kaina, (20 %) internetu), o Frančakortoje toliau veikia klubas Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop ir TOM Milane Sold Out: Voya 20 Aukštas ir Bobino Atviri',
     s5_p2: 'Milane oficialiai Sold Out yra Terrazza Gallia (gruodžio 5 d.), Sheraton San Siro, Meliá ir Ripamonti viešbučių paketai (gruodžio 13 d.), 10 aukšto Radio Rooftop (gruodžio 16 d.) bei TOM. The Ordinary Market (gruodžio 16 d.). Pagrindinė atvira panoraminė šventė virš miesto yra Voya Rooftop Milano 20 aukšte, 85 metrų aukštyje, už 300 -> 360 EUR internetu (6 patiekalų jūros gėrybių meniu, vynas 1 butelis 4 svečiams, vidurnakčio taurė ir DJ programa iki 05:00), o prie Navigli kanalų vos už kelių žingsnių nuo TOM veikia Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) kartu su Just Me Torre Branca ir Pineta Milano.',
     s5_highlights: [
@@ -1472,7 +1472,7 @@ export const TERME_SOLDOUT_20261216_B: Record<OpusLocaleB, TermeSoldOut20261216L
     ],
     faq5: [
       'Kokios vakarienės prie ežero ar ant stogo atviros išpardavus Komo viešbučius, Villa Fenaroli, Radio Rooftop ir TOM?',
-      'Kadangi Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ir TOM yra Sold Out, kortele iš karto galite užsisakyti Orsa Maggiore Lecco prie Lario ežero, JustMe Garda Lake (130 / 70 / 20 EUR kaina), Voya Rooftop Milano 20 aukštą (300 -> 360 EUR internetu) ir Bobino Navigli.',
+      'Kadangi Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop ir TOM yra Sold Out, kortele iš karto galite užsisakyti Orsa Maggiore Lecco prie Lario ežero, JustMe Garda Lake (130 / 70 / 25 EUR kaina), Voya Rooftop Milano 20 aukštą (300 -> 360 EUR internetu) ir Bobino Navigli.',
     ],
     faq6: [
       'Kaip apmokami Naujųjų metų 2027 užsakymai svetainėje nightlifemilan.com?',
@@ -1514,7 +1514,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Itlob fuq WhatsApp +39 351 912 7047 link ta’ ħlas bil-kard mimli minn qabel fuq nightlifemilan.com',
     ],
     h3_s5_1: 'Lukandi ta’ Como u Villa Fenaroli Sold Out: Orsa Maggiore Lecco u JustMe Garda Miftuħa',
-    s5_p1: 'Wara li għalqu l-lukandi bejn it-13 u s-16 ta’ Diċembru, Hotel Barchetta Excelsior Como, Albergo Terminus Como, il-paġna ta’ Como (Made Club, Villa Erba u Palace Hotel), Villa Fenaroli u Villa Borromeo huma kollha Sold Out. Koppji li jixtiequ ikla gala ħdejn il-lag jistgħu jibbukkjaw Orsa Maggiore Lecco fuq ix-xatt ta’ Lario (Via Lungo Lario Piave 5, 100-140 EUR lista, (20%) online, 19:00-05:00) jew JustMe Garda Lake f’Lonato (130 / 70 / 20 EUR lista, (20%) online), filwaqt li fi Franciacorta jibqa’ miftuħ Number One Brescia.',
+    s5_p1: 'Wara li għalqu l-lukandi bejn it-13 u s-16 ta’ Diċembru, Hotel Barchetta Excelsior Como, Albergo Terminus Como, il-paġna ta’ Como (Made Club, Villa Erba u Palace Hotel), Villa Fenaroli u Villa Borromeo huma kollha Sold Out. Koppji li jixtiequ ikla gala ħdejn il-lag jistgħu jibbukkjaw Orsa Maggiore Lecco fuq ix-xatt ta’ Lario (Via Lungo Lario Piave 5, 100-140 EUR lista, (20%) online, 19:00-05:00) jew JustMe Garda Lake f’Lonato (130 / 70 / 25 EUR lista, (20%) online), filwaqt li fi Franciacorta jibqa’ miftuħ Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop u TOM f’Milan Sold Out: Voya 20 Sular u Bobino Miftuħa',
     s5_p2: 'Ġewwa Milan huma uffiċjalment Sold Out Terrazza Gallia (5 Diċ), Sheraton San Siro, Meliá u Ripamonti (13 Diċ), Radio Rooftop fl-10 sular (16 Diċ) u TOM. The Ordinary Market (16 Diċ). L-alternattiva panoramika miftuħa fuq is-skyline hija Voya Rooftop Milano fl-20 sular f’għoli ta’ 85 metru bi prezz ta’ 300 -> 360 EUR online (menu tal-ħut b’6 platti, inbid flixkun kull 4 persuni, brindisi u DJ set sal-05:00), filwaqt li fuq in-Navigli ftit passi minn TOM jinsab miftuħ Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) ma’ Just Me Torre Branca u Pineta Milano.',
     s5_highlights: [
@@ -1534,7 +1534,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Liema ċeni ħdejn il-lag jew fuq rooftop huma miftuħa wara li Como, Villa Fenaroli, Radio Rooftop u TOM saru Sold Out?',
-      'Peress li Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop u TOM huma Sold Out, tista’ tibbukkja mill-ewwel bil-kard Orsa Maggiore Lecco fuq il-Lag Lario, JustMe Garda Lake (130 / 70 / 20 EUR lista), Voya Rooftop Milano 20 sular (300 -> 360 EUR online) u Bobino Navigli.',
+      'Peress li Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop u TOM huma Sold Out, tista’ tibbukkja mill-ewwel bil-kard Orsa Maggiore Lecco fuq il-Lag Lario, JustMe Garda Lake (130 / 70 / 25 EUR lista), Voya Rooftop Milano 20 sular (300 -> 360 EUR online) u Bobino Navigli.',
     ],
     faq6: [
       'Kif isir il-ħlas għall-prenotazzjonijiet tal-Ewwel tas-Sena 2027 fuq nightlifemilan.com?',
@@ -1573,7 +1573,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Požiadajte cez WhatsApp +39 351 912 7047 o predvyplnený odkaz na platbu kartou na nightlifemilan.com',
     ],
     h3_s5_1: 'Hotely v Come a Villa Fenaroli Sold Out: Otvorené Orsa Maggiore Lecco a JustMe Garda',
-    s5_p1: 'Po vypredaní hotelov medzi 13. a 16. decembrom sú Hotel Barchetta Excelsior Como, Albergo Terminus Como, súhrnná karta Como (Made Club, Villa Erba a Palace Hotel), Villa Fenaroli aj Villa Borromeo úplne Sold Out. Páry hľadajúce slávnostnú večeru pri jazere majú voľné miesta v Orsa Maggiore Lecco na promenáde Lario (Via Lungo Lario Piave 5, 100-140 EUR cenník, (20 %) online, 19:00-05:00) alebo v JustMe Garda Lake v Lonate (130 / 70 / 20 EUR cenník, (20 %) online), pričom vo Franciacorte zostáva otvorený klub Number One Brescia.',
+    s5_p1: 'Po vypredaní hotelov medzi 13. a 16. decembrom sú Hotel Barchetta Excelsior Como, Albergo Terminus Como, súhrnná karta Como (Made Club, Villa Erba a Palace Hotel), Villa Fenaroli aj Villa Borromeo úplne Sold Out. Páry hľadajúce slávnostnú večeru pri jazere majú voľné miesta v Orsa Maggiore Lecco na promenáde Lario (Via Lungo Lario Piave 5, 100-140 EUR cenník, (20 %) online, 19:00-05:00) alebo v JustMe Garda Lake v Lonate (130 / 70 / 25 EUR cenník, (20 %) online), pričom vo Franciacorte zostáva otvorený klub Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop a TOM v Miláne Sold Out: Voya 20. Poschodie a Bobino Voľné',
     s5_p2: 'V Miláne sú oficiálne Sold Out Terrazza Gallia (5. dec), hotelové balíky Sheraton San Siro, Meliá a Ripamonti (13. dec), Radio Rooftop na 10. poschodí (16. dec) aj Silvester v TOM. The Ordinary Market (16. dec). Hlavným otvoreným panoramatickým galavečerom nad mestom je Voya Rooftop Milano na 20. poschodí vo výške 85 metrov za 300 -> 360 EUR online (šesťchodové morské menu, víno 1 fľaša na 4 hostí, polnočný prípitok a DJ set do 05:00), kým na Navigli len pár krokov od TOM funguje Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) popri Just Me Torre Branca a Pineta Milano.',
     s5_highlights: [
@@ -1593,7 +1593,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Ktoré večere pri jazere alebo na streche sú voľné po vypredaní Coma, Villy Fenaroli, Radio Rooftopu a TOM?',
-      'Po vypredaní hotelov Barchetta, Terminus, Palace Hotel Como, Villy Fenaroli, Sheratonu San Siro, Terrazzy Gallia, Radio Rooftopu a TOM môžete ihneď kartou rezervovať Orsa Maggiore Lecco na jazere Lario, JustMe Garda Lake (130 / 70 / 20 EUR cenník), Voya Rooftop Milano 20. poschodie (300 -> 360 EUR online) a Bobino Navigli.',
+      'Po vypredaní hotelov Barchetta, Terminus, Palace Hotel Como, Villy Fenaroli, Sheratonu San Siro, Terrazzy Gallia, Radio Rooftopu a TOM môžete ihneď kartou rezervovať Orsa Maggiore Lecco na jazere Lario, JustMe Garda Lake (130 / 70 / 25 EUR cenník), Voya Rooftop Milano 20. poschodie (300 -> 360 EUR online) a Bobino Navigli.',
     ],
     faq6: [
       'Ako sa platia silvestrovské rezervácie 2027 na nightlifemilan.com?',
@@ -1632,7 +1632,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Na WhatsApp +39 351 912 7047 zahtevajte vnaprej izpolnjeno povezavo za kartično plačilo na nightlifemilan.com',
     ],
     h3_s5_1: 'Hoteli v Comu in Villa Fenaroli Sold Out: Odprta Orsa Maggiore Lecco in JustMe Garda',
-    s5_p1: 'Po razprodaji hotelov med 13. in 16. decembrom so Hotel Barchetta Excelsior Como, Albergo Terminus Como, skupna stran Como (Made Club, Villa Erba in Palace Hotel), Villa Fenaroli in Villa Borromeo povsem Sold Out. Pari, ki želijo slavnostno večerjo ob jezeru, imajo potrjena mesta v Orsa Maggiore Lecco na obali Laria (Via Lungo Lario Piave 5, 100-140 EUR cenik, (20 %) online, 19:00-05:00) ali v JustMe Garda Lake v Lonatu (130 / 70 / 20 EUR cenik, (20 %) online), v Franciacorti pa ostaja odprt klub Number One Brescia.',
+    s5_p1: 'Po razprodaji hotelov med 13. in 16. decembrom so Hotel Barchetta Excelsior Como, Albergo Terminus Como, skupna stran Como (Made Club, Villa Erba in Palace Hotel), Villa Fenaroli in Villa Borromeo povsem Sold Out. Pari, ki želijo slavnostno večerjo ob jezeru, imajo potrjena mesta v Orsa Maggiore Lecco na obali Laria (Via Lungo Lario Piave 5, 100-140 EUR cenik, (20 %) online, 19:00-05:00) ali v JustMe Garda Lake v Lonatu (130 / 70 / 25 EUR cenik, (20 %) online), v Franciacorti pa ostaja odprt klub Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop in TOM v Milanu Sold Out: Voya 20. Nadstropje in Bobino Odprta',
     s5_p2: 'V Milanu so uradno razprodani Terrazza Gallia (5. dec), hotelski paketi Sheraton San Siro, Meliá in Ripamonti (13. dec), Radio Rooftop v 10. nadstropju (16. dec) ter silvestrovanje v TOM. The Ordinary Market (16. dec). Vodilna odprta panoramska gala večerja je Voya Rooftop Milano v 20. nadstropju na višini 85 metrov po ceni 300 -> 360 EUR online (6-hodni morski meni, vino 1 steklenica na 4 goste, polnočna penina in DJ set do 05:00), ob kanalih Navigli le nekaj korakov od TOM pa deluje Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) poleg Just Me Torre Branca in Pinete Milano.',
     s5_highlights: [
@@ -1652,7 +1652,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Katere večerje ob jezeru ali na strehi so odprte po razprodaji Coma, Ville Fenaroli, Radio Rooftopa in TOM?',
-      'Ker so Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop in TOM Sold Out, lahko takoj s kartico rezervirate Orsa Maggiore Lecco ob jezeru Lario, JustMe Garda Lake (130 / 70 / 20 EUR cenik), Voya Rooftop Milano 20. nadstropje (300 -> 360 EUR online) in Bobino Navigli.',
+      'Ker so Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop in TOM Sold Out, lahko takoj s kartico rezervirate Orsa Maggiore Lecco ob jezeru Lario, JustMe Garda Lake (130 / 70 / 25 EUR cenik), Voya Rooftop Milano 20. nadstropje (300 -> 360 EUR online) in Bobino Navigli.',
     ],
     faq6: [
       'Kako poteka plačilo silvestrskih rezervacij 2027 na nightlifemilan.com?',
@@ -1691,7 +1691,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Begär en förifylld kortbetalningslänk via WhatsApp +39 351 912 7047 på nightlifemilan.com',
     ],
     h3_s5_1: 'Como-Hotell & Villa Fenaroli Slutsålda: Orsa Maggiore Lecco & JustMe Garda Öppna',
-    s5_p1: 'Efter hotellstängningarna den 13-16 december är Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlingssidan för Como (Made Club, Villa Erba och Palace Hotel), Villa Fenaroli och Villa Borromeo alla Sold Out. Par som vill fira vid sjökanten har öppna platser på Orsa Maggiore Lecco längs Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR lista, (20 %) online, 19:00-05:00) eller JustMe Garda Lake i Lonato (130 / 70 / 20 EUR lista, (20 %) online), medan Number One Brescia i Corte Franca håller klubbnatten öppen.',
+    s5_p1: 'Efter hotellstängningarna den 13-16 december är Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlingssidan för Como (Made Club, Villa Erba och Palace Hotel), Villa Fenaroli och Villa Borromeo alla Sold Out. Par som vill fira vid sjökanten har öppna platser på Orsa Maggiore Lecco längs Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR lista, (20 %) online, 19:00-05:00) eller JustMe Garda Lake i Lonato (130 / 70 / 25 EUR lista, (20 %) online), medan Number One Brescia i Corte Franca håller klubbnatten öppen.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM Slutsålda i Milano: Voya Våning 20 & Bobino Öppna',
     s5_p2: 'I Milano är Terrazza Gallia (5 dec), Sheraton San Siro, Meliá och Ripamonti (13 dec), Radio Rooftop på våning 10 (16 dec) samt TOM. The Ordinary Market (16 dec) officiellt Sold Out. Stadens stora öppna panoramagala är Voya Rooftop Milano på våning 20 på 85 meters höjd för 300 -> 360 EUR online (6-rätters skaldjursmeny, vin 1 flaska per 4 gäster, tolvslagsskål och DJ-set till 05:00), medan Bobino Milano vid Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) välkomnar gäster ett stenkast från TOM bredvid Just Me Torre Branca och Pineta Milano.',
     s5_highlights: [
@@ -1711,7 +1711,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Vilka nyårsgalor vid sjön eller på rooftop är öppna nu när Como, Villa Fenaroli, Radio Rooftop och TOM är slutsålda?',
-      'När Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop och TOM är Sold Out kan du boka direkt med kort på Orsa Maggiore Lecco vid Lario, JustMe Garda Lake (130 / 70 / 20 EUR lista), Voya Rooftop Milano våning 20 (300 -> 360 EUR online) och Bobino Navigli.',
+      'När Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop och TOM är Sold Out kan du boka direkt med kort på Orsa Maggiore Lecco vid Lario, JustMe Garda Lake (130 / 70 / 25 EUR lista), Voya Rooftop Milano våning 20 (300 -> 360 EUR online) och Bobino Navigli.',
     ],
     faq6: [
       'Hur betalar man för nyårsbokningar 2027 på nightlifemilan.com?',
@@ -1750,7 +1750,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Be på WhatsApp +39 351 912 7047 om en forhåndsutfylt kortbetalingslenke på nightlifemilan.com',
     ],
     h3_s5_1: 'Como-Hoteller & Villa Fenaroli Utsolgt: Orsa Maggiore Lecco & JustMe Garda Åpne',
-    s5_p1: 'Etter hotellstengingene 13.-16. desember er Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlesiden for Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo alle Sold Out. Par som ønsker nyttårsmiddag ved sjøen finner åpne plasser hos Orsa Maggiore Lecco langs Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR liste, (20 %) på nett, 19:00-05:00) eller hos JustMe Garda Lake i Lonato (130 / 70 / 20 EUR liste, (20 %) på nett), mens Number One Brescia i Corte Franca holder klubbkvelden åpen.',
+    s5_p1: 'Etter hotellstengingene 13.-16. desember er Hotel Barchetta Excelsior Como, Albergo Terminus Como, samlesiden for Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo alle Sold Out. Par som ønsker nyttårsmiddag ved sjøen finner åpne plasser hos Orsa Maggiore Lecco langs Lario-promenaden (Via Lungo Lario Piave 5, 100-140 EUR liste, (20 %) på nett, 19:00-05:00) eller hos JustMe Garda Lake i Lonato (130 / 70 / 25 EUR liste, (20 %) på nett), mens Number One Brescia i Corte Franca holder klubbkvelden åpen.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM Utsolgt i Milano: Voya 20. Etasje & Bobino Åpne',
     s5_p2: 'I Milano er Terrazza Gallia (5. des), Sheraton San Siro, Meliá og Ripamonti (13. des), Radio Rooftop i 10. etasje (16. des) samt TOM. The Ordinary Market (16. des) offisielt Sold Out. Byens store åpne panoramagalla er Voya Rooftop Milano i 20. etasje på 85 meters høyde til 300 -> 360 EUR på nett (6-retters sjømatmeny, vin 1 flaske per 4 gjester, midnattsskål og DJ-sett til kl. 05:00), mens Bobino Milano ved Navigli (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) ligger få skritt fra TOM ved siden av Just Me Torre Branca og Pineta Milano.',
     s5_highlights: [
@@ -1770,7 +1770,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Hvilke feiringer ved sjøen eller på takterrasse er åpne nå som Como, Villa Fenaroli, Radio Rooftop og TOM er utsolgt?',
-      'Ettersom Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM er Sold Out, kan du straks bestille med kort hos Orsa Maggiore Lecco ved Lario, JustMe Garda Lake (130 / 70 / 20 EUR liste), Voya Rooftop Milano 20. etasje (300 -> 360 EUR på nett) og Bobino Navigli.',
+      'Ettersom Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM er Sold Out, kan du straks bestille med kort hos Orsa Maggiore Lecco ved Lario, JustMe Garda Lake (130 / 70 / 25 EUR liste), Voya Rooftop Milano 20. etasje (300 -> 360 EUR på nett) og Bobino Navigli.',
     ],
     faq6: [
       'Hvordan betaler man for nyttårsreservasjoner 2027 på nightlifemilan.com?',
@@ -1809,7 +1809,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Biddu á WhatsApp +39 351 912 7047 um forútfylltan kortagreiðsluhlekk á nightlifemilan.com',
     ],
     h3_s5_1: 'Como-Hótel & Villa Fenaroli Uppseld: Orsa Maggiore Lecco & JustMe Garda Opin',
-    s5_p1: 'Eftir lokun hótela dagana 13.-16. desember eru Hotel Barchetta Excelsior Como, Albergo Terminus Como, safnsíða Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo öll Sold Out. Pör sem leita að áramótakvöldverði við vatnsbakkann eiga laus sæti hjá Orsa Maggiore Lecco við Lario-göngugötuna (Via Lungo Lario Piave 5, 100-140 EUR listi, (20%) á netinu, 19:00-05:00) eða hjá JustMe Garda Lake í Lonato (130 / 70 / 20 EUR listi, (20%) á netinu), en Number One Brescia í Corte Franca er áfram opið.',
+    s5_p1: 'Eftir lokun hótela dagana 13.-16. desember eru Hotel Barchetta Excelsior Como, Albergo Terminus Como, safnsíða Como (Made Club, Villa Erba og Palace Hotel), Villa Fenaroli og Villa Borromeo öll Sold Out. Pör sem leita að áramótakvöldverði við vatnsbakkann eiga laus sæti hjá Orsa Maggiore Lecco við Lario-göngugötuna (Via Lungo Lario Piave 5, 100-140 EUR listi, (20%) á netinu, 19:00-05:00) eða hjá JustMe Garda Lake í Lonato (130 / 70 / 25 EUR listi, (20%) á netinu), en Number One Brescia í Corte Franca er áfram opið.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop & TOM Uppseld í Mílanó: Voya 20. Hæð & Bobino Opin',
     s5_p2: 'Í Mílanó eru Terrazza Gallia (5. des), Sheraton San Siro, Meliá og Ripamonti (13. des), Radio Rooftop á 10. hæð (16. des) og TOM. The Ordinary Market (16. des) opinberlega Sold Out. Helsta opna útsýnisveislan yfir borginni er Voya Rooftop Milano á 20. hæð í 85 metra hæð á 300 -> 360 EUR á netinu (6 rétta sjávarréttaseðill, vín 1 flaska á 4 gesti, miðnæturkampa og DJ til kl. 05:00), en við Navigli örfáum skrefum frá TOM er Bobino Milano opið (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) ásamt Just Me Torre Branca og Pineta Milano.',
     s5_highlights: [
@@ -1829,7 +1829,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Hvaða áramótakvöldverðir við vatn eða á þaksvölum eru opnir nú þegar Como, Villa Fenaroli, Radio Rooftop og TOM eru uppseld?',
-      'Þar sem Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM eru Sold Out geturðu bókað strax með korti Orsa Maggiore Lecco við Lario, JustMe Garda Lake (130 / 70 / 20 EUR listi), Voya Rooftop Milano 20. hæð (300 -> 360 EUR á netinu) og Bobino Navigli.',
+      'Þar sem Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop og TOM eru Sold Out geturðu bókað strax með korti Orsa Maggiore Lecco við Lario, JustMe Garda Lake (130 / 70 / 25 EUR listi), Voya Rooftop Milano 20. hæð (300 -> 360 EUR á netinu) og Bobino Navigli.',
     ],
     faq6: [
       'Hvernig fer greiðsla fram fyrir áramótabókanir 2027 á nightlifemilan.com?',
@@ -1868,7 +1868,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Запитайте у WhatsApp +39 351 912 7047 попередньо заповнене посилання на оплату карткою на nightlifemilan.com',
     ],
     h3_s5_1: 'Готелі Комо та Villa Fenaroli Sold Out: відкриті Orsa Maggiore Lecco та JustMe Garda',
-    s5_p1: 'Після закриття продажів 13-16 грудня готелі Hotel Barchetta Excelsior Como, Albergo Terminus Como, зведена сторінка Комо (Made Club, Villa Erba та Palace Hotel), Villa Fenaroli й Villa Borromeo повністю Sold Out. Пари, які бажають зустріти Новий рік біля води, можуть забронювати Orsa Maggiore Lecco просто на набережній Ларіо (Via Lungo Lario Piave 5, 100-140 EUR прайс, (20%) онлайн, 19:00-05:00) або JustMe Garda Lake у Лонато (130 / 70 / 20 EUR прайс, (20%) онлайн), а у Франчакорті відкрита клубна ніч Number One Brescia.',
+    s5_p1: 'Після закриття продажів 13-16 грудня готелі Hotel Barchetta Excelsior Como, Albergo Terminus Como, зведена сторінка Комо (Made Club, Villa Erba та Palace Hotel), Villa Fenaroli й Villa Borromeo повністю Sold Out. Пари, які бажають зустріти Новий рік біля води, можуть забронювати Orsa Maggiore Lecco просто на набережній Ларіо (Via Lungo Lario Piave 5, 100-140 EUR прайс, (20%) онлайн, 19:00-05:00) або JustMe Garda Lake у Лонато (130 / 70 / 25 EUR прайс, (20%) онлайн), а у Франчакорті відкрита клубна ніч Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop і TOM у Мілані Sold Out: відкриті Voya 20 поверх і Bobino',
     s5_p2: 'У самому Мілані повністю розпродані Terrazza Gallia (5 груд), готельні пакети Sheraton San Siro, Meliá та Ripamonti (13 груд), Radio Rooftop на 10-му поверсі (16 груд) та новорічна ніч у TOM. The Ordinary Market (16 груд). Головна відкрита панорамна гала-вечеря — Voya Rooftop Milano на 20-му поверсі на висоті 85 метрів за тарифом 300 -> 360 EUR онлайн (морське меню з 6 страв, вино 1 пляшка на 4 гостей, келих опівночі та DJ-сет до 05:00), а на Навільї поруч із TOM відкритий Bobino Milano (120 -> 144 EUR гала-вечеря, 40-50 -> 48-60 EUR клуб) разом із Just Me Torre Branca та Pineta Milano.',
     s5_highlights: [
@@ -1888,7 +1888,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Які локації біля озера або на дахах Мілана відкриті після Sold Out готелів Комо, Villa Fenaroli, Radio Rooftop і TOM?',
-      'Після закриття продажів у Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop і TOM для миттєвої оплати карткою відкриті Orsa Maggiore Lecco на озері Ларіо, JustMe Garda Lake (130 / 70 / 20 EUR прайс), Voya Rooftop Milano 20 поверх (300 -> 360 EUR онлайн) та Bobino Navigli.',
+      'Після закриття продажів у Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop і TOM для миттєвої оплати карткою відкриті Orsa Maggiore Lecco на озері Ларіо, JustMe Garda Lake (130 / 70 / 25 EUR прайс), Voya Rooftop Milano 20 поверх (300 -> 360 EUR онлайн) та Bobino Navigli.',
     ],
     faq6: [
       'Як оплачуються новорічні бронювання 2027 на nightlifemilan.com?',
@@ -1927,7 +1927,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Kërkoni në WhatsApp +39 351 912 7047 lidhjen e paraplotësuar të pagesës me kartë në nightlifemilan.com',
     ],
     h3_s5_1: 'Hotelet e Comos dhe Villa Fenaroli Sold Out: Orsa Maggiore Lecco dhe JustMe Garda të Hapura',
-    s5_p1: 'Pas mbylljes së hoteleve më 13-16 dhjetor, Hotel Barchetta Excelsior Como, Albergo Terminus Como, faqja e përbashkët e Comos (Made Club, Villa Erba dhe Palace Hotel), Villa Fenaroli dhe Villa Borromeo janë të gjitha Sold Out. Çiftet që kërkojnë darkë gala buzë ujit gjejnë vende të sigurta tek Orsa Maggiore Lecco në shëtitoren e Larios (Via Lungo Lario Piave 5, 100-140 EUR listë, (20%) online, 19:00-05:00) ose tek JustMe Garda Lake në Lonato (130 / 70 / 20 EUR listë, (20%) online), ndërsa në Franciacorta mbetet hapur klubi Number One Brescia.',
+    s5_p1: 'Pas mbylljes së hoteleve më 13-16 dhjetor, Hotel Barchetta Excelsior Como, Albergo Terminus Como, faqja e përbashkët e Comos (Made Club, Villa Erba dhe Palace Hotel), Villa Fenaroli dhe Villa Borromeo janë të gjitha Sold Out. Çiftet që kërkojnë darkë gala buzë ujit gjejnë vende të sigurta tek Orsa Maggiore Lecco në shëtitoren e Larios (Via Lungo Lario Piave 5, 100-140 EUR listë, (20%) online, 19:00-05:00) ose tek JustMe Garda Lake në Lonato (130 / 70 / 25 EUR listë, (20%) online), ndërsa në Franciacorta mbetet hapur klubi Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop dhe TOM në Milano Sold Out: Voya Kati 20 dhe Bobino të Hapura',
     s5_p2: 'Në Milano janë zyrtarisht Sold Out Terrazza Gallia (5 dhj), paketat Sheraton San Siro, Meliá dhe Ripamonti (13 dhj), Radio Rooftop në katin e 10-të (16 dhj) dhe TOM. The Ordinary Market (16 dhj). Alternativa panoramike e hapur mbi qytet është Voya Rooftop Milano në katin e 20-të në 85 metra lartësi me çmim unik 300 -> 360 EUR online (menu deti me 6 pjata, verë 1 shishe për 4 mysafirë, dolli mesnate dhe DJ set deri në 05:00), kurse në Navigli pak hapa nga TOM funksionon Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) krahas Just Me Torre Branca dhe Pineta Milano.',
     s5_highlights: [
@@ -1947,7 +1947,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Cilat darka buzë liqenit ose në rooftop janë të hapura pas mbylljes së Comos, Villa Fenaroli, Radio Rooftop dhe TOM?',
-      'Meqenëse Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop dhe TOM janë Sold Out, mund të rezervoni menjëherë me kartë Orsa Maggiore Lecco në Lario, JustMe Garda Lake (130 / 70 / 20 EUR listë), Voya Rooftop Milano kati 20 (300 -> 360 EUR online) dhe Bobino Navigli.',
+      'Meqenëse Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop dhe TOM janë Sold Out, mund të rezervoni menjëherë me kartë Orsa Maggiore Lecco në Lario, JustMe Garda Lake (130 / 70 / 25 EUR listë), Voya Rooftop Milano kati 20 (300 -> 360 EUR online) dhe Bobino Navigli.',
     ],
     faq6: [
       'Si kryhet pagesa për rezervimet e Vitit të Ri 2027 në nightlifemilan.com?',
@@ -1986,7 +1986,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Zatražite na WhatsApp +39 351 912 7047 unapred popunjen link za plaćanje karticom na nightlifemilan.com',
     ],
     h3_s5_1: 'Hoteli u Komu i Villa Fenaroli Sold Out: Otvoreni Orsa Maggiore Lecco i JustMe Garda',
-    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. decembra, Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbirna stranica Komo (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo potpuno su Sold Out. Parovi koji žele gala večeru pored jezera imaju potvrđena mesta u Orsa Maggiore Lecco na šetalištu Lario (Via Lungo Lario Piave 5, 100-140 EUR cenovnik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 20 EUR cenovnik, (20%) online), dok u Frančakorti ostaje otvoren klub Number One Brescia.',
+    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. decembra, Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbirna stranica Komo (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo potpuno su Sold Out. Parovi koji žele gala večeru pored jezera imaju potvrđena mesta u Orsa Maggiore Lecco na šetalištu Lario (Via Lungo Lario Piave 5, 100-140 EUR cenovnik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 25 EUR cenovnik, (20%) online), dok u Frančakorti ostaje otvoren klub Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop i TOM u Milanu Sold Out: Voya 20. Sprat i Bobino Otvoreni',
     s5_p2: 'U Milanu su zvanično rasprodati Terrazza Gallia (5. dec), hotelski paketi Sheraton San Siro, Meliá i Ripamonti (13. dec), Radio Rooftop na 10. spratu (16. dec) i doček u TOM. The Ordinary Market (16. dec). Vodeća otvorena panoramska gala večera je Voya Rooftop Milano na 20. spratu na visini od 85 metara po ceni 300 -> 360 EUR online (morski meni od 6 sledova, vino 1 boca na 4 gosta, ponoćni šampanjac i DJ set do 05:00), dok na Naviljima par koraka od TOM-a radi Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) uz Just Me Torre Branca i Pinetu Milano.',
     s5_highlights: [
@@ -2006,7 +2006,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Koje su večere pored jezera ili na krovu u Milanu otvorene nakon rasprodaje Koma, Ville Fenaroli, Radio Rooftopa i TOM-a?',
-      'Pošto su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervisati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 20 EUR cenovnik), Voya Rooftop Milano 20. sprat (300 -> 360 EUR online) i Bobino Navigli.',
+      'Pošto su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervisati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 25 EUR cenovnik), Voya Rooftop Milano 20. sprat (300 -> 360 EUR online) i Bobino Navigli.',
     ],
     faq6: [
       'Kako funkcioniše plaćanje za novogodišnje rezervacije 2027. na nightlifemilan.com?',
@@ -2045,7 +2045,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Zatražite na WhatsApp +39 351 912 7047 unaprijed popunjen link za kartično plaćanje na nightlifemilan.com',
     ],
     h3_s5_1: 'Hoteli u Comu i Villa Fenaroli Sold Out: Otvoreni Orsa Maggiore Lecco i JustMe Garda',
-    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. decembra, Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbirna stranica Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo potpuno su Sold Out. Parovi koji žele svečanu večeru uz jezero imaju potvrđena mjesta u Orsa Maggiore Lecco na šetalištu Lario (Via Lungo Lario Piave 5, 100-140 EUR cjenovnik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 20 EUR cjenovnik, (20%) online), dok u Franciacorti ostaje otvoren klub Number One Brescia.',
+    s5_p1: 'Nakon popunjavanja hotela od 13. do 16. decembra, Hotel Barchetta Excelsior Como, Albergo Terminus Como, zbirna stranica Como (Made Club, Villa Erba i Palace Hotel), Villa Fenaroli i Villa Borromeo potpuno su Sold Out. Parovi koji žele svečanu večeru uz jezero imaju potvrđena mjesta u Orsa Maggiore Lecco na šetalištu Lario (Via Lungo Lario Piave 5, 100-140 EUR cjenovnik, (20%) online, 19:00-05:00) ili u JustMe Garda Lake u Lonatu (130 / 70 / 25 EUR cjenovnik, (20%) online), dok u Franciacorti ostaje otvoren klub Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop i TOM u Milanu Sold Out: Voya 20. Sprat i Bobino Otvoreni',
     s5_p2: 'U Milanu su zvanično rasprodani Terrazza Gallia (5. dec), hotelski paketi Sheraton San Siro, Meliá i Ripamonti (13. dec), Radio Rooftop na 10. spratu (16. dec) te doček u TOM. The Ordinary Market (16. dec). Vodeća otvorena panoramska gala večera je Voya Rooftop Milano na 20. spratu na 85 metara visine po cijeni 300 -> 360 EUR online (morski meni od 6 slijedova, vino 1 boca na 4 gosta, ponoćni pjenušac i DJ set do 05:00), dok na Navigliima par koraka od TOM-a radi Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) uz Just Me Torre Branca i Pinetu Milano.',
     s5_highlights: [
@@ -2065,7 +2065,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Koje su večere uz jezero ili na krovu Milana otvorene nakon rasprodaje Coma, Ville Fenaroli, Radio Rooftopa i TOM-a?',
-      'Budući da su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervisati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 20 EUR cjenovnik), Voya Rooftop Milano 20. sprat (300 -> 360 EUR online) i Bobino Navigli.',
+      'Budući da su Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop i TOM Sold Out, odmah karticom možete rezervisati Orsa Maggiore Lecco na jezeru Lario, JustMe Garda Lake (130 / 70 / 25 EUR cjenovnik), Voya Rooftop Milano 20. sprat (300 -> 360 EUR online) i Bobino Navigli.',
     ],
     faq6: [
       'Kako funkcioniše plaćanje novogodišnjih rezervacija 2027. na nightlifemilan.com?',
@@ -2104,7 +2104,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
       'Побарајте на WhatsApp +39 351 912 7047 пополнет линк за плаќање со картичка на nightlifemilan.com',
     ],
     h3_s5_1: 'Хотелите во Комо и Villa Fenaroli се Sold Out: отворени се Orsa Maggiore Lecco и JustMe Garda',
-    s5_p1: 'По распродажбата на хотелите од 13 до 16 декември, Hotel Barchetta Excelsior Como, Albergo Terminus Como, збирната страница за Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo се целосно Sold Out. Паровите кои сакаат свечена вечера покрај езеро имаат потврдени места во Orsa Maggiore Lecco на шеталиштето Ларио (Via Lungo Lario Piave 5, 100-140 EUR ценовник, (20%) онлајн, 19:00-05:00) или во JustMe Garda Lake во Лонато (130 / 70 / 20 EUR ценовник, (20%) онлајн), додека во Франчакорта останува отворен клубот Number One Brescia.',
+    s5_p1: 'По распродажбата на хотелите од 13 до 16 декември, Hotel Barchetta Excelsior Como, Albergo Terminus Como, збирната страница за Комо (Made Club, Villa Erba и Palace Hotel), Villa Fenaroli и Villa Borromeo се целосно Sold Out. Паровите кои сакаат свечена вечера покрај езеро имаат потврдени места во Orsa Maggiore Lecco на шеталиштето Ларио (Via Lungo Lario Piave 5, 100-140 EUR ценовник, (20%) онлајн, 19:00-05:00) или во JustMe Garda Lake во Лонато (130 / 70 / 25 EUR ценовник, (20%) онлајн), додека во Франчакорта останува отворен клубот Number One Brescia.',
     h3_s5_2: 'Sheraton, Gallia, Radio Rooftop и TOM во Милано се Sold Out: Voya 20 кат и Bobino се отворени',
     s5_p2: 'Во Милано се официјално распродадени Terrazza Gallia (5 дек), хотелските пакети Sheraton San Siro, Meliá и Ripamonti (13 дек), Radio Rooftop на 10-тиот кат (16 дек) и дочекот во TOM. The Ordinary Market (16 дек). Водечката отворена панорамска гала вечера е Voya Rooftop Milano на 20-тиот кат на 85 метри висина по цена 300 -> 360 EUR онлајн (морско мени од 6 јадења, вино 1 шише на 4 гости, полноќна чаша и DJ сет до 05:00), додека на Навиљи на неколку чекори од TOM работи Bobino Milano (120 -> 144 EUR Gala, 40-50 -> 48-60 EUR Club) заедно со Just Me Torre Branca и Pineta Milano.',
     s5_highlights: [
@@ -2124,7 +2124,7 @@ export const TERME_SOLDOUT_20261216_C: Record<OpusLocaleC, TermeSoldOut20261216L
     ],
     faq5: [
       'Кои вечери покрај езеро или на покрив во Милано се отворени по распродажбата на Комо, Villa Fenaroli, Radio Rooftop и TOM?',
-      'Бидејќи Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM се Sold Out, веднаш со картичка можете да ги резервирате Orsa Maggiore Lecco на езерото Ларио, JustMe Garda Lake (130 / 70 / 20 EUR ценовник), Voya Rooftop Milano 20 кат (300 -> 360 EUR онлајн) и Bobino Navigli.',
+      'Бидејќи Barchetta, Terminus, Palace Hotel Como, Villa Fenaroli, Sheraton San Siro, Terrazza Gallia, Radio Rooftop и TOM се Sold Out, веднаш со картичка можете да ги резервирате Orsa Maggiore Lecco на езерото Ларио, JustMe Garda Lake (130 / 70 / 25 EUR ценовник), Voya Rooftop Milano 20 кат (300 -> 360 EUR онлајн) и Bobino Navigli.',
     ],
     faq6: [
       'Како се врши плаќањето за новогодишните резервации 2027 на nightlifemilan.com?',

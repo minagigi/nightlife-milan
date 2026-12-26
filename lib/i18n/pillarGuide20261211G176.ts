@@ -75,7 +75,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "TOM. The Ordinary Market and MIB",
         "district": "Via Molino delle Armi 16 and Piazza Affari",
         "formulaNote": "Central tiers shared by TOM. and MIB Piazza Affari, from party entry to full dinner formulas",
-        "priceSummary": "160 / 70 / 40-50 EUR tiers",
+        "priceSummary": "160 / 80 / 40-50 EUR tiers",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "See TOM. The Ordinary Market"
@@ -123,7 +123,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "col1": "Finance district after-work crowd",
         "col2": "Choose MIB Piazza Affari for a business-friendly crowd, arriving with colleagues or with a mini-group from the same table.",
-        "col3": "MIB tiers 160 / 70 / 40-50 EUR, card checkout (20%)",
+        "col3": "MIB tiers 160 / 80 / 40-50 EUR, card checkout (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "See MIB Piazza Affari"
@@ -248,7 +248,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "TOM. The Ordinary Market e MIB",
         "district": "Via Molino delle Armi 16 e Piazza Affari",
         "formulaNote": "Fasce centrali condivise da TOM. e MIB Piazza Affari, dall'ingresso serata alle formule con cena completa",
-        "priceSummary": "Fasce 160 / 70 / 40-50 EUR",
+        "priceSummary": "Fasce 160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "Scopri TOM. The Ordinary Market"
@@ -296,7 +296,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "col1": "Pubblico after-work di Piazza Affari",
         "col2": "Scegli MIB Piazza Affari per un pubblico business, arrivando con colleghi o con il mini-gruppo dello stesso tavolo.",
-        "col3": "MIB fasce 160 / 70 / 40-50 EUR, checkout con carta (20%)",
+        "col3": "MIB fasce 160 / 80 / 40-50 EUR, checkout con carta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Scopri MIB Piazza Affari"
@@ -421,7 +421,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "TOM. The Ordinary Market y MIB",
         "district": "Via Molino delle Armi 16 y Piazza Affari",
         "formulaNote": "Tramos céntricos compartidos por TOM. y MIB Piazza Affari, desde la entrada de fiesta hasta fórmulas con cena completa",
-        "priceSummary": "Tramos 160 / 70 / 40-50 EUR",
+        "priceSummary": "Tramos 160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "Ver TOM. The Ordinary Market"
@@ -469,7 +469,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       {
         "col1": "Público after-work de Piazza Affari",
         "col2": "Elige MIB Piazza Affari para un ambiente de negocios, llegando con compañeros o con el minigrupo de la misma mesa.",
-        "col3": "MIB tramos 160 / 70 / 40-50 EUR, pago con tarjeta (20%)",
+        "col3": "MIB tramos 160 / 80 / 40-50 EUR, pago con tarjeta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Ver MIB Piazza Affari"
@@ -641,8 +641,8 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       },
       {
         "col1": "Cadre ou habitué de la finance",
-        "col2": "MIB Piazza Affari propose des formules à 160, 70 ou 40-50 EUR, idéales pour finir l'année sans organiser une table entière",
-        "col3": "160, 70 ou 40-50 EUR, carte et (20%)",
+        "col2": "MIB Piazza Affari propose des formules à 160, 80 ou 40-50 EUR, idéales pour finir l'année sans organiser une table entière",
+        "col3": "160, 80 ou 40-50 EUR, carte et (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Voir MIB Piazza Affari"
@@ -814,8 +814,8 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       },
       {
         "col1": "Berufstätige aus dem Finanzviertel",
-        "col2": "MIB Piazza Affari bietet Formeln zu 160, 70 oder 40-50 EUR, ideal, um das Jahr ohne Organisation eines ganzen Tisches zu beenden",
-        "col3": "160, 70 oder 40-50 EUR, Karte und (20%)",
+        "col2": "MIB Piazza Affari bietet Formeln zu 160, 80 oder 40-50 EUR, ideal, um das Jahr ohne Organisation eines ganzen Tisches zu beenden",
+        "col3": "160, 80 oder 40-50 EUR, Karte und (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari ansehen"
@@ -987,8 +987,8 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
       },
       {
         "col1": "Profissional do distrito financeiro",
-        "col2": "O MIB Piazza Affari oferece fórmulas de 160, 70 ou 40-50 EUR, ideais para fechar o ano sem organizar uma mesa inteira",
-        "col3": "160, 70 ou 40-50 EUR, cartão e (20%)",
+        "col2": "O MIB Piazza Affari oferece fórmulas de 160, 80 ou 40-50 EUR, ideais para fechar o ano sem organizar uma mesa inteira",
+        "col3": "160, 80 ou 40-50 EUR, cartão e (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Ver MIB Piazza Affari"
@@ -1113,7 +1113,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "Avond in het centrum bij Piazza Affari, met drie prijsniveaus voor verschillende budgetten en smaken",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Oudjaar bij MIB"
@@ -1171,7 +1171,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "h3_s2_1": "Drie formules voor één persoon",
     "s2_p1": "Stap één is de keuze van locatie en formule, en bij Single Pass draait alles om één persoon. Je kunt een plaats kiezen aan de Gran Cenone Social Table, waar je als individuele gast naast andere alleenreizigers en singles zit. Je kunt kiezen voor het Royal Buffet Social, een lossere avond met buffet en gedeelde tafels. En je kunt een individuele quota nemen in een gedeelde vip-tafel Privé, met de beleving van een afgeschermde tafel zonder de rekening van een heel tafelpakket. Elke formule heeft een eigen sfeer, een eigen leeftijdsbereik en een eigen prijs, dus lees de eventpagina van het gekozen adres voordat je verder gaat.",
     "h3_s2_2": "Waarom niet gewoon een hele tafel boeken",
-    "s2_p2": "Het probleem is eenvoudig te benoemen. Een vip-tafel in Milaan kost tussen 600 en 1.500 EUR en niemand reserveert die graag in zijn eentje op de laatste avond van het jaar. REPVBLIC Milano vraagt 600 of 1.200 EUR voor een tafel, 55 Milano 350 EUR, en voor een groep vrienden is dat prima, voor één persoon niet. Met een individuele quota betaal je alleen jouw deel en deel je de tafel met mensen die ook alleen komen. TOM. The Ordinary Market, Via Molino delle Armi 16, en MIB Piazza Affari, met formules van 160, 70 en 40 tot 50 EUR, zijn goede alternatieven als je een kleinere avond zoekt.",
+    "s2_p2": "Het probleem is eenvoudig te benoemen. Een vip-tafel in Milaan kost tussen 600 en 1.500 EUR en niemand reserveert die graag in zijn eentje op de laatste avond van het jaar. REPVBLIC Milano vraagt 600 of 1.200 EUR voor een tafel, 55 Milano 350 EUR, en voor een groep vrienden is dat prima, voor één persoon niet. Met een individuele quota betaal je alleen jouw deel en deel je de tafel met mensen die ook alleen komen. TOM. The Ordinary Market, Via Molino delle Armi 16, en MIB Piazza Affari, met formules van 160, 80 en 40 tot 50 EUR, zijn goede alternatieven als je een kleinere avond zoekt.",
     "h3_s2_3": "Wat je onthoudt van stap 1",
     "s2_bullets": [
       "Kies eerst de formule: een plaats aan de Gran Cenone Social Table, het Royal Buffet Social of een quota in een gedeelde vip-tafel Privé.",
@@ -1286,7 +1286,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "Вечер в центре у Piazza Affari, три ценовых уровня для разных бюджетов и вкусов",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Новый год в MIB"
@@ -1344,7 +1344,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "h3_s2_1": "Три формата для одного гостя",
     "s2_p1": "Первый шаг это выбор места и формата, и в Single Pass всё построено вокруг одного человека. Вы можете занять место за Gran Cenone Social Table, где индивидуальный гость сидит рядом с другими путешественниками и одиночками. Можно выбрать Royal Buffet Social, более свободный вечер с буфетом и общими столами. А можно взять индивидуальную квоту в общем VIP-столе Privé, получив атмосферу отдельного стола без счёта за целый пакет. У каждого формата своя атмосфера, свой возрастной диапазон и своя цена, поэтому перед выбором прочитайте страницу мероприятия нужного адреса.",
     "h3_s2_2": "Почему не бронировать стол целиком",
-    "s2_p2": "Проблему легко описать. VIP-стол в Милане стоит от 600 до 1.500 EUR, и никто не хочет бронировать его в одиночку в последнюю ночь года. REPVBLIC Milano просит 600 или 1.200 EUR за стол, 55 Milano 350 EUR, и для компании друзей это нормально, а для одного человека нет. С индивидуальной квотой вы платите только свою часть и делите стол с теми, кто тоже пришёл один. TOM. The Ordinary Market на Via Molino delle Armi 16 и MIB Piazza Affari с форматами 160, 70 и 40-50 EUR станут хорошей альтернативой, если вам нужен вечер поменьше и поспокойнее.",
+    "s2_p2": "Проблему легко описать. VIP-стол в Милане стоит от 600 до 1.500 EUR, и никто не хочет бронировать его в одиночку в последнюю ночь года. REPVBLIC Milano просит 600 или 1.200 EUR за стол, 55 Milano 350 EUR, и для компании друзей это нормально, а для одного человека нет. С индивидуальной квотой вы платите только свою часть и делите стол с теми, кто тоже пришёл один. TOM. The Ordinary Market на Via Molino delle Armi 16 и MIB Piazza Affari с форматами 160, 80 и 40-50 EUR станут хорошей альтернативой, если вам нужен вечер поменьше и поспокойнее.",
     "h3_s2_3": "Что запомнить после шага 1",
     "s2_bullets": [
       "Сначала выберите формат: место за Gran Cenone Social Table, Royal Buffet Social или квоту в общем VIP-столе Privé.",
@@ -1459,7 +1459,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "Piazza Affari yakınında merkezde bir gece, farklı bütçe ve zevkler için üç fiyat kademesi",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB'de yılbaşı"
@@ -1570,7 +1570,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "lead_pre": "搜索米兰跨年单身活动的人常常发现，场地要求独自买下整张餐桌，而更好的办法是",
     "lead_post": "，也就是只付一份个人名额。你只需在 nightlifemilan.com 刷卡支付，价格含 Concierge Service & Transaction Fees (20%)，随后选择年龄段和交流语言。自2026年12月26日起，你会被邀请进入经核实的 WhatsApp 小组，成员都是同桌的伙伴，因此 12月31日你不会独自走到门口。本文同时列出场地标价与线上结账价，例如 Pineta Milano 的 Buffet/Club 标价 40 EUR，线上结账为 48 EUR。",
     "deep_p2": "Pineta Milano 位于 Via Messina 38，目标客群为 18至29/32岁：Buffet/Club 标价 40 EUR，线上 48 EUR；Gran Cenone Moulin Rouge 标价 160 EUR，线上 192 EUR，另有共享 VIP 桌的个人份额。REPVBLIC Milano 位于 Piazza della Repubblica 12，面向 23至38岁的国际客群：晚间入场 45 EUR，线上 54 EUR，VIP桌600 EUR与1.200 EUR，通过 Single Pass 可以与其他单身客人分摊。55 Milano 位于 Via Piero della Francesca 55，适合 28至50岁：Buffet 100 EUR，线上 120 EUR；Cenone 160 EUR，线上 192 EUR；VIP 350 EUR。所有价格都会在付款前清楚展示。",
-    "deep_p3": "Just Me Milano 位于 Torre Branca，适合 25至50岁、喜欢国际氛围的客人：Dopocena 80 EUR，线上 96 EUR；Gran Cenone 300 EUR，线上 360 EUR。Bobino Milano 位于 Navigli，面向 30至50岁：Cenone 120 EUR，线上 144 EUR；Party 35至50 EUR，线上 42至60 EUR。此外还有位于 Via Molino delle Armi 16 的 TOM. The Ordinary Market，以及位于金融区的 MIB Piazza Affari，档位为 160、70与40-50 EUR。建议尽早预订，因为迷你小组将在 2026年12月26日开放，名额情况我们会如实显示，不会隐瞒已满的场地。",
+    "deep_p3": "Just Me Milano 位于 Torre Branca，适合 25至50岁、喜欢国际氛围的客人：Dopocena 80 EUR，线上 96 EUR；Gran Cenone 300 EUR，线上 360 EUR。Bobino Milano 位于 Navigli，面向 30至50岁：Cenone 120 EUR，线上 144 EUR；Party 35至50 EUR，线上 42至60 EUR。此外还有位于 Via Molino delle Armi 16 的 TOM. The Ordinary Market，以及位于金融区的 MIB Piazza Affari，档位为 160、80与40-50 EUR。建议尽早预订，因为迷你小组将在 2026年12月26日开放，名额情况我们会如实显示，不会隐瞒已满的场地。",
     "h3_s1_t1": "按年龄与价格比较场地",
     "thT1Formula": "形式与价格（标价 / 线上）",
     "t1Rows": [
@@ -1632,7 +1632,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "位于金融区中心的跨年夜，从入门入场到完整晚餐有多个价格档位",
-        "priceSummary": "档位 160、70与40-50 EUR",
+        "priceSummary": "档位 160、80与40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB 详情"
@@ -1743,7 +1743,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "lead_pre": "كل من يبحث عن رأس السنة للعزاب في ميلانو يجد غالباً عروضاً تُلزمه بدفع ثمن طاولة كاملة بمفرده، والحل الذي نقدمه هو",
     "lead_post": "، أي حصة فردية واحدة بدلاً من طاولة كاملة. تدفع بالبطاقة فقط عبر nightlifemilan.com مع رسوم Concierge Service & Transaction Fees (20%)، ثم تختار فئتك العمرية ولغة الحديث. اعتباراً من 26 ديسمبر 2026 تنضم إلى مجموعة واتساب موثقة تضم من يجلسون معك على الطاولة نفسها، فلا تدخل ليلة 31 ديسمبر وحدك. نعرض في هذا الدليل سعر القائمة وسعر الدفع عبر الموقع، مثل تذكرة Buffet/Club في Pineta Milano بسعر 40 EUR التي تصبح 48 EUR عند الحجز.",
     "deep_p2": "يستهدف Pineta Milano في Via Messina 38 الضيوف بين 18 و29/32 عاماً: تذكرة Buffet/Club بسعر 40 EUR وسعر الدفع عبر الموقع 48 EUR، وGran Cenone Moulin Rouge بسعر 160 EUR وعبر الموقع 192 EUR، إضافة إلى حصص في طاولة VIP مشتركة. أما REPVBLIC Milano في Piazza della Repubblica 12 فيستقبل جمهوراً دولياً بين 23 و38 عاماً: الدخول 45 EUR ثم 54 EUR عبر الموقع، وطاولات VIP بسعر 600 و1.200 EUR. ويناسب 55 Milano في Via Piero della Francesca 55 الأعمار بين 28 و50: Buffet بسعر 100 EUR ثم 120 EUR، وCenone بسعر 160 EUR ثم 192 EUR، وVIP بسعر 350 EUR. نوضح كل الأسعار قبل الدفع.",
-    "deep_p3": "يقدم Just Me Milano عند Torre Branca لضيوف بين 25 و50 عاماً وبأجواء دولية Dopocena بسعر 80 EUR ثم 96 EUR عبر الموقع، وGran Cenone بسعر 300 EUR ثم 360 EUR. ويقترح Bobino Milano في حي Navigli لمن هم بين 30 و50 عاماً Cenone بسعر 120 EUR ثم 144 EUR، وParty بين 35 و50 EUR ثم بين 42 و60 EUR عبر الموقع. وهناك أيضاً TOM. The Ordinary Market في Via Molino delle Armi 16، وMIB Piazza Affari بفئات 160 و70 و40-50 EUR. احجز مبكراً لأن المجموعات المصغرة تُفتح في 26 ديسمبر 2026، ونعرض مدى التوفر بصراحة.",
+    "deep_p3": "يقدم Just Me Milano عند Torre Branca لضيوف بين 25 و50 عاماً وبأجواء دولية Dopocena بسعر 80 EUR ثم 96 EUR عبر الموقع، وGran Cenone بسعر 300 EUR ثم 360 EUR. ويقترح Bobino Milano في حي Navigli لمن هم بين 30 و50 عاماً Cenone بسعر 120 EUR ثم 144 EUR، وParty بين 35 و50 EUR ثم بين 42 و60 EUR عبر الموقع. وهناك أيضاً TOM. The Ordinary Market في Via Molino delle Armi 16، وMIB Piazza Affari بفئات 160 و80 و40-50 EUR. احجز مبكراً لأن المجموعات المصغرة تُفتح في 26 ديسمبر 2026، ونعرض مدى التوفر بصراحة.",
     "h3_s1_t1": "مقارنة المواقع حسب الفئة العمرية والسعر",
     "thT1Formula": "الصيغة والسعر: القائمة / عبر الموقع",
     "t1Rows": [
@@ -1805,7 +1805,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "أمسية في قلب الحي المالي بعدة فئات سعرية من الدخول الميسر حتى العشاء الكامل",
-        "priceSummary": "الفئات 160 و70 و40-50 EUR",
+        "priceSummary": "الفئات 160 و80 و40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "تفاصيل MIB"
@@ -1916,7 +1916,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
     "lead_pre": "Kto szuka hasła sylwester single Mediolan, zwykle trafia na ofertę, w której sam musi opłacić cały stolik, a rozwiązaniem jest",
     "lead_post": ", czyli jedna indywidualna kwota zamiast całego stolika. Płacisz wyłącznie kartą na nightlifemilan.com, razem z opłatą Concierge Service & Transaction Fees (20%), a potem wybierasz wiek i język rozmowy. Od 26 grudnia 2026 trafiasz do zweryfikowanej grupy WhatsApp ze współgośćmi swojego stołu, więc 31 grudnia nie wchodzisz sam, tylko z ludźmi, których już znasz. Ceny w tym przewodniku zestawiają cenę katalogową z ceną online, na przykład Pineta Milano z biletem Buffet/Club za 40 EUR, który online kosztuje 48 EUR.",
     "deep_p2": "Pineta Milano przy Via Messina 38 celuje w gości w wieku 18-29 lat: Buffet/Club kosztuje 40 EUR w cenie katalogowej i 48 EUR online, Gran Cenone Moulin Rouge 160 EUR, a online 192 EUR, do tego dochodzą udziały we wspólnym stoliku VIP. REPVBLIC Milano, Piazza della Repubblica 12, przyjmuje publiczność międzynarodową w wieku 23-38 lat: wejście na wieczór 45 EUR, online 54 EUR, stoliki VIP 600 oraz 1.200 EUR, które w Single Pass dzielisz z innymi singlami. 55 Milano, Via Piero della Francesca 55, jest dla gości 28-50 lat: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR. Wszystkie ceny pokazujemy przed płatnością.",
-    "deep_p3": "Just Me Milano przy Torre Branca, dla gości 25-50 lat z międzynarodowym towarzystwem, oferuje Dopocena za 80 EUR, online 96 EUR, oraz Gran Cenone za 300 EUR, online 360 EUR. Bobino Milano na Navigli, dla gości 30-50 lat, sprzedaje Cenone za 120 EUR, online 144 EUR, a Party w widełkach 40-50 EUR, online 48-60 EUR. Jest też TOM. The Ordinary Market przy Via Molino delle Armi 16, a w finansowym centrum miasta MIB Piazza Affari z progami 160, 70 oraz 40-50 EUR. Rezerwuj wcześnie, bo mini-grupy otwierają się 26 grudnia 2026, a o dostępności informujemy otwarcie.",
+    "deep_p3": "Just Me Milano przy Torre Branca, dla gości 25-50 lat z międzynarodowym towarzystwem, oferuje Dopocena za 80 EUR, online 96 EUR, oraz Gran Cenone za 300 EUR, online 360 EUR. Bobino Milano na Navigli, dla gości 30-50 lat, sprzedaje Cenone za 120 EUR, online 144 EUR, a Party w widełkach 40-50 EUR, online 48-60 EUR. Jest też TOM. The Ordinary Market przy Via Molino delle Armi 16, a w finansowym centrum miasta MIB Piazza Affari z progami 160, 80 oraz 40-50 EUR. Rezerwuj wcześnie, bo mini-grupy otwierają się 26 grudnia 2026, a o dostępności informujemy otwarcie.",
     "h3_s1_t1": "Porównanie lokali według wieku i ceny",
     "thT1Formula": "Formuła i cena: katalogowa / online",
     "t1Rows": [
@@ -1978,7 +1978,7 @@ const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_A: Record<OpusLocaleA, OpusWaveGuideLe
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
         "formulaNote": "Wieczór w finansowym centrum miasta, kilka progów cenowych od dostępnego wejścia po pełne cenone",
-        "priceSummary": "Progi 160, 70 oraz 40-50 EUR",
+        "priceSummary": "Progi 160, 80 oraz 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Szczegóły MIB"

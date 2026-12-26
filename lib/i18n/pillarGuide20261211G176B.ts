@@ -73,7 +73,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Cină și petrecere într-un spațiu urban, alegere bună pentru grupuri mixte, alături de MIB Piazza Affari",
-        "priceSummary": "TOM. și MIB Piazza Affari: 160, 70 și 40-50 EUR",
+        "priceSummary": "TOM. și MIB Piazza Affari: 160, 80 și 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. Milano"
@@ -246,7 +246,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Вечеря и парти в градско пространство, добър избор за смесени групи, заедно с MIB Piazza Affari",
-        "priceSummary": "TOM. и MIB Piazza Affari: 160, 70 и 40-50 EUR",
+        "priceSummary": "TOM. и MIB Piazza Affari: 160, 80 и 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. Milano"
@@ -419,7 +419,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Večera i party u urbanom prostoru, dobar izbor za mješovite grupe, uz MIB Piazza Affari",
-        "priceSummary": "TOM. i MIB Piazza Affari: 160, 70 i 40-50 EUR",
+        "priceSummary": "TOM. i MIB Piazza Affari: 160, 80 i 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "TOM. Milano"
@@ -530,7 +530,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Kdo chce strávit silvestrovskou noc v Miláně mezi lidmi a ne u prázdného stolu, najde řešení v systému",
     "lead_post": "která umožňuje koupit jen jednu osobní kvótu místo celého stolu. Pineta Milano nabízí Buffet/Club za 40 EUR, online 48 EUR, a Gran Cenone Moulin Rouge za 160 EUR, online 192 EUR. REPVBLIC počítá vstup 45 EUR, online 54 EUR, 55 Milano Buffet 100 EUR, online 120 EUR. Platba probíhá pouze kartou na nightlifemilan.com, včetně Concierge Service a Transaction Fees (20%), a podporuje Klarnu, Scalapay, Affirm, Afterpay, Apple Pay a Google Pay. Od 26. prosince 2026 pak následuje ověřená skupina na WhatsAppu.",
     "deep_p2": "Pineta Milano ve Via Messina 38 míří na věkové pásmo 18-29 let, a pro samotného hosta je nejpřístupnější: Buffet/Club stojí 40 EUR v ceníku a 48 EUR při online pokladně, Gran Cenone Moulin Rouge 160 EUR a online 192 EUR. Kdo chce více komfortu, koupí kvótu sdíleného VIP stolu a sedí s ostatními z Single Pass. REPVBLIC na Piazza della Repubblica 12 přitahuje mezinárodní publikum 23-38 let, vstup na večer činí 45 EUR a online 54 EUR, zatímco celé VIP stoly za 600 a 1.200 EUR dávají smysl jen pro skupiny, proto se tu vyplatí individuální kvóta.",
-    "deep_p3": "55 Milano ve Via Piero della Francesca 55 cílí na 28-50 let: Buffet stojí 100 EUR a online 120 EUR, Cenone 160 EUR a online 192 EUR, VIP stůl 350 EUR. Just Me Milano pod Torre Branca přijímá mezinárodní hosty 25-50 let s Dopocena za 80 EUR, online 96 EUR, a Gran Cenone za 300 EUR, online 360 EUR. Bobino na Navigli oslovuje věk 30-50 s Cenone za 120 EUR, online 144 EUR, a Party za 40-50 EUR, online 48-60 EUR. Přidejte TOM. The Ordinary Market ve Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 70 a 40-50 EUR. Rezervujte brzy, místa u sdílených stolů se plní jako první.",
+    "deep_p3": "55 Milano ve Via Piero della Francesca 55 cílí na 28-50 let: Buffet stojí 100 EUR a online 120 EUR, Cenone 160 EUR a online 192 EUR, VIP stůl 350 EUR. Just Me Milano pod Torre Branca přijímá mezinárodní hosty 25-50 let s Dopocena za 80 EUR, online 96 EUR, a Gran Cenone za 300 EUR, online 360 EUR. Bobino na Navigli oslovuje věk 30-50 s Cenone za 120 EUR, online 144 EUR, a Party za 40-50 EUR, online 48-60 EUR. Přidejte TOM. The Ordinary Market ve Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 80 a 40-50 EUR. Rezervujte brzy, místa u sdílených stolů se plní jako první.",
     "h3_s1_t1": "Srovnání míst a individuálních kvót pro single",
     "thT1Formula": "Formule pro jednotlivce",
     "t1Rows": [
@@ -592,7 +592,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Večeře a oslava v prostoru s tržním duchem, vhodné pro dospělejší skupiny single hostů",
-        "priceSummary": "TOM. a MIB Piazza Affari: 160 / 70 / 40-50 EUR",
+        "priceSummary": "TOM. a MIB Piazza Affari: 160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "Zobrazit TOM. Milano"
@@ -703,7 +703,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Hvis du vil fejre nytårsaften i Milano blandt mennesker og ikke ved et tomt bord, finder du løsningen i systemet",
     "lead_post": "som lader dig købe én individuel plads i stedet for et helt bord. Pineta Milano tilbyder Buffet/Club til 40 EUR, online 48 EUR, og Gran Cenone Moulin Rouge til 160 EUR, online 192 EUR. REPVBLIC koster 45 EUR i entre, online 54 EUR, og 55 Milano Buffet 100 EUR, online 120 EUR. Betaling sker kun med kort på nightlifemilan.com inklusive Concierge Service og Transaction Fees (20%), og Klarna, Scalapay, Affirm, Afterpay, Apple Pay og Google Pay er aktive. Derefter følger WhatsApp-gruppen.",
     "deep_p2": "Pineta Milano på Via Messina 38 henvender sig til aldersgruppen 18-29 år, og er den mest tilgængelige indgang for en gæst alene: Buffet/Club koster 40 EUR i listepris og 48 EUR ved online kassen, Gran Cenone Moulin Rouge 160 EUR og online 192 EUR. Vil du have mere komfort, køber du en andel af det delte VIP-bord og sidder sammen med andre fra Single Pass. REPVBLIC på Piazza della Repubblica 12 tiltrækker et internationalt publikum på 23-38 år, aftenens entre er 45 EUR og online 54 EUR, mens hele VIP-borde til 600 og 1.200 EUR kun giver mening for grupper, derfor er en individuel andel klogere.",
-    "deep_p3": "55 Milano på Via Piero della Francesca 55 retter sig mod 28-50 år: Buffet koster 100 EUR og online 120 EUR, Cenone 160 EUR og online 192 EUR, VIP-bord 350 EUR. Just Me Milano ved Torre Branca tager imod internationale gæster på 25-50 år med Dopocena til 80 EUR, online 96 EUR, og Gran Cenone til 300 EUR, online 360 EUR. Bobino ved Navigli henvender sig til 30-50 år med Cenone til 120 EUR, online 144 EUR, og Party til 40-50 EUR, online 48-60 EUR. Dertil kommer TOM. The Ordinary Market på Via Molino delle Armi 16 og MIB Piazza Affari med priser på 160, 70 og 40-50 EUR. Book tidligt, for de delte borde fyldes først.",
+    "deep_p3": "55 Milano på Via Piero della Francesca 55 retter sig mod 28-50 år: Buffet koster 100 EUR og online 120 EUR, Cenone 160 EUR og online 192 EUR, VIP-bord 350 EUR. Just Me Milano ved Torre Branca tager imod internationale gæster på 25-50 år med Dopocena til 80 EUR, online 96 EUR, og Gran Cenone til 300 EUR, online 360 EUR. Bobino ved Navigli henvender sig til 30-50 år med Cenone til 120 EUR, online 144 EUR, og Party til 40-50 EUR, online 48-60 EUR. Dertil kommer TOM. The Ordinary Market på Via Molino delle Armi 16 og MIB Piazza Affari med priser på 160, 80 og 40-50 EUR. Book tidligt, for de delte borde fyldes først.",
     "h3_s1_t1": "Sammenligning af steder og individuelle andele for singler",
     "thT1Formula": "Formel for enkeltpersoner",
     "t1Rows": [
@@ -765,7 +765,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Middag og fest i et rum med markedsånd, velegnet til modne grupper af singler som vil sidde sammen",
-        "priceSummary": "TOM. og MIB Piazza Affari: 160 / 70 / 40-50 EUR",
+        "priceSummary": "TOM. og MIB Piazza Affari: 160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "Se TOM. Milano"
@@ -876,7 +876,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Kes soovib vana-aasta õhtu Milanos veeta inimeste keskel, mitte tühja laua taga, leiab lahenduse süsteemist",
     "lead_post": "mis võimaldab osta ühe isikliku koha terve laua asemel. Pineta Milano pakub Buffet/Club'i hinnaga 40 EUR, veebis 48 EUR, ning Gran Cenone Moulin Rouge'i hinnaga 160 EUR, veebis 192 EUR. REPVBLIC küsib sissepääsu eest 45 EUR, veebis 54 EUR, ja 55 Milano Buffet 100 EUR, veebis 120 EUR. Makse käib ainult kaardiga lehel nightlifemilan.com, koos Concierge Service ja Transaction Fees (20%) tasuga, ning Klarna, Scalapay, Affirm, Afterpay, Apple Pay ja Google Pay on aktiivsed. Seejärel ootab sind alates 20. detsembrist 2026 kontrollitud WhatsAppi grupp.",
     "deep_p2": "Pineta Milano aadressil Via Messina 38 on suunatud vanuserühmale 18-29 aastat, ja on üksi tulijale kõige ligipääsetavam: Buffet/Club maksab hinnakirjas 40 EUR ja veebikassas 48 EUR, Gran Cenone Moulin Rouge 160 EUR ning veebis 192 EUR. Kes soovib rohkem mugavust, ostab osa jagatud VIP-lauast ja istub koos teiste Single Passi külalistega. REPVBLIC aadressil Piazza della Repubblica 12 köidab rahvusvahelist publikut vanuses 23-38, õhtune sissepääs maksab 45 EUR ja veebis 54 EUR, samas kui terved VIP-lauad hinnaga 600 ja 1.200 EUR on mõistlikud vaid seltskondadele, seepärast on individuaalne osa targem valik ja tutvumine sujub loomulikumalt.",
-    "deep_p3": "55 Milano aadressil Via Piero della Francesca 55 on mõeldud vanusele 28-50: Buffet maksab 100 EUR ja veebis 120 EUR, Cenone 160 EUR ja veebis 192 EUR, VIP-laud 350 EUR. Just Me Milano Torre Branca juures võtab vastu rahvusvahelisi külalisi vanuses 25-50 ning pakub Dopocenat hinnaga 80 EUR, veebis 96 EUR, ja Gran Cenonet hinnaga 300 EUR, veebis 360 EUR. Bobino Naviglil pöördub vanuse 30-50 poole, Cenone 120 EUR, veebis 144 EUR, ja Party 40-50 EUR, veebis 48-60 EUR. Lisaks TOM. The Ordinary Market aadressil Via Molino delle Armi 16 ning MIB Piazza Affari hindadega 160, 70 ja 40-50 EUR. Broneeri varakult, sest jagatud lauad täituvad esimesena.",
+    "deep_p3": "55 Milano aadressil Via Piero della Francesca 55 on mõeldud vanusele 28-50: Buffet maksab 100 EUR ja veebis 120 EUR, Cenone 160 EUR ja veebis 192 EUR, VIP-laud 350 EUR. Just Me Milano Torre Branca juures võtab vastu rahvusvahelisi külalisi vanuses 25-50 ning pakub Dopocenat hinnaga 80 EUR, veebis 96 EUR, ja Gran Cenonet hinnaga 300 EUR, veebis 360 EUR. Bobino Naviglil pöördub vanuse 30-50 poole, Cenone 120 EUR, veebis 144 EUR, ja Party 40-50 EUR, veebis 48-60 EUR. Lisaks TOM. The Ordinary Market aadressil Via Molino delle Armi 16 ning MIB Piazza Affari hindadega 160, 80 ja 40-50 EUR. Broneeri varakult, sest jagatud lauad täituvad esimesena.",
     "h3_s1_t1": "Kohtade ja individuaalsete osade võrdlus single'itele",
     "thT1Formula": "Individuaalne formaat",
     "t1Rows": [
@@ -938,7 +938,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. The Ordinary Market",
         "district": "Via Molino delle Armi 16",
         "formulaNote": "Õhtusöök ja pidu turuhõnguga ruumis, sobib küpsematele single'ite seltskondadele, kes tahavad koos istuda",
-        "priceSummary": "TOM. ja MIB Piazza Affari: 160 / 70 / 40-50 EUR",
+        "priceSummary": "TOM. ja MIB Piazza Affari: 160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-tom-the-ordinary-market-milano",
         "anchorLabel": "Vaata TOM. Milano"
@@ -1111,7 +1111,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. ja MIB Piazza Affari",
         "district": "Via Molino delle Armi 16 ja Piazza Affari",
         "formulaNote": "TOM. The Ordinary Market ja MIB tarjoavat keskustan vaihtoehdon, jossa hinnat vaihtelevat illallisesta bileisiin",
-        "priceSummary": "MIB 160 / 70 / 40-50 EUR listahintana, kassalla (20%)",
+        "priceSummary": "MIB 160 / 80 / 40-50 EUR listahintana, kassalla (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1284,7 +1284,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. και MIB Piazza Affari",
         "district": "Via Molino delle Armi 16 και Piazza Affari",
         "formulaNote": "Το TOM. The Ordinary Market και το MIB προσφέρουν επιλογή στο κέντρο με τιμές από δείπνο έως πάρτι",
-        "priceSummary": "MIB 160 / 70 / 40-50 EUR στην τιμή καταλόγου, στο ταμείο (20%)",
+        "priceSummary": "MIB 160 / 80 / 40-50 EUR στην τιμή καταλόγου, στο ταμείο (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1457,7 +1457,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "TOM. és MIB Piazza Affari",
         "district": "Via Molino delle Armi 16 és Piazza Affari",
         "formulaNote": "A TOM. The Ordinary Market és a MIB belvárosi lehetőséget kínál, vacsorától a bulikig változó árakkal",
-        "priceSummary": "MIB 160 / 70 / 40-50 EUR listaáron, a pénztárban (20%)",
+        "priceSummary": "MIB 160 / 80 / 40-50 EUR listaáron, a pénztárban (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1568,7 +1568,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Chun Oíche Chinn Bliana a chaitheamh i Milano gan tábla iomlán a íoc leat féin, úsáid an córas dílis",
     "lead_post": "a thugann cuóta aonair duit ag cenone, ag buffet nó ag tábla VIP roinnte. Íocann tú le cárta amháin ar nightlifemilan.com, agus cuirtear Seirbhís Concierge agus Táillí Idirbheartaíochta (20%) leis an tsuim. Ó 26 Nollaig 2026 cuirtear isteach thú i mionghrúpa WhatsApp deimhnithe le do chomhghleacaithe tábla. Tá na praghsanna fíoraithe: Pineta ó 48 EUR ar líne, REPVBLIC 54 EUR, 55 Milano ó 120 EUR, Just Me 96 EUR don dopocena agus Bobino 144 EUR don chenone. Ní bheidh tú i d'aonar ag an doras.",
     "deep_p2": "Is é Pineta Milano ar Via Messina 38 an áit is oiriúnaí do dhaoine idir 18 agus 29 nó 32 bliana d'aois. Costaíonn an Buffet/Club 40 EUR ar phraghas liosta agus 48 EUR ar líne, agus an Gran Cenone Moulin Rouge 160 EUR ar phraghas liosta agus 192 EUR ar líne, chomh maith le cuótaí de thábla VIP roinnte. Tarraingíonn REPVBLIC Milano ar Piazza della Repubblica 12 slua idirnáisiúnta idir 23 agus 38 bliana: 45 EUR ar phraghas liosta, 54 EUR ar líne, agus tábla VIP ar 600 nó 1.200 EUR a roinntear idir an grúpa ar fad.",
-    "deep_p3": "Do dhaoine idir 28 agus 50, tá 55 Milano ar Via Piero della Francesca 55: buffet ar 100 EUR (120 EUR ar líne), cenone ar 160 EUR (192 EUR ar líne) agus tábla VIP ó 350 EUR. Ag Torre Branca, tairgeann Just Me Milano dopocena ar 80 EUR (96 EUR ar líne) agus Gran Cenone ar 300 EUR (360 EUR ar líne). Tá Bobino Milano ar na Navigli, le cenone ar 120 EUR (144 EUR ar líne) agus party ar 40-50 EUR (48-60 EUR ar líne). Tá TOM. The Ordinary Market ar Via Molino delle Armi 16, agus MIB Piazza Affari ar 160, 70 nó 40-50 EUR.",
+    "deep_p3": "Do dhaoine idir 28 agus 50, tá 55 Milano ar Via Piero della Francesca 55: buffet ar 100 EUR (120 EUR ar líne), cenone ar 160 EUR (192 EUR ar líne) agus tábla VIP ó 350 EUR. Ag Torre Branca, tairgeann Just Me Milano dopocena ar 80 EUR (96 EUR ar líne) agus Gran Cenone ar 300 EUR (360 EUR ar líne). Tá Bobino Milano ar na Navigli, le cenone ar 120 EUR (144 EUR ar líne) agus party ar 40-50 EUR (48-60 EUR ar líne). Tá TOM. The Ordinary Market ar Via Molino delle Armi 16, agus MIB Piazza Affari ar 160, 80 nó 40-50 EUR.",
     "h3_s1_t1": "Praghsanna liosta agus praghsanna ar líne de réir spriocghrúpa",
     "thT1Formula": "Foirmle agus praghas",
     "t1Rows": [
@@ -1630,7 +1630,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari, croílár Milano",
         "formulaNote": "Trí leibhéal praghais: cenone, ticéad meánach agus ticéad isteach don pháirtí i lár na cathrach",
-        "priceSummary": "160 / 70 / 40-50 EUR de réir na foirmle",
+        "priceSummary": "160 / 80 / 40-50 EUR de réir na foirmle",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Féach ar MIB"
@@ -1741,7 +1741,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Lai Vecgada vakaru Milānā pavadītu, nemaksājot vienatnē par veselu galdu, izmantojiet mūsu pašu izstrādāto, ļoti vienkāršo",
     "lead_post": ", kas dod individuālu kvotu cenonē, bufetē vai kopīgā VIP galdā. Maksājat tikai ar karti vietnē nightlifemilan.com, un summai tiek pieskaitīta Concierge pakalpojuma un darījumu maksa (20%). No 2026. gada 26. decembra jūs iekļauj verificētā WhatsApp mini-grupā ar galda biedriem. Cenas ir pārbaudītas: Pineta no 48 EUR tiešsaistē, REPVBLIC 54 EUR, 55 Milano no 120 EUR, Just Me dopocena 96 EUR un Bobino cenone 144 EUR. Pie durvīm jūs vairs nestāvēsiet viens.",
     "deep_p2": "Pineta Milano Via Messina 38 vislabāk piemērota jauniešiem vecumā no 18 līdz 29 vai 32 gadiem. Buffet/Club maksā 40 EUR pēc cenrāža un 48 EUR tiešsaistē, savukārt Gran Cenone Moulin Rouge ir 160 EUR pēc cenrāža un 192 EUR tiešsaistē, kā arī pieejamas kvotas kopīgā VIP galdā. REPVBLIC Milano Piazza della Repubblica 12 pulcē starptautisku publiku vecumā no 23 līdz 38 gadiem: ieeja 45 EUR pēc cenrāža un 54 EUR tiešsaistē, bet VIP galdi par 600 vai 1.200 EUR tiek sadalīti starp visu kompāniju, un neviens nemaksā viens.",
-    "deep_p3": "Vecumam no 28 līdz 50 gadiem piemērots 55 Milano Via Piero della Francesca 55: bufete par 100 EUR (120 EUR tiešsaistē), cenone par 160 EUR (192 EUR tiešsaistē) un VIP galds no 350 EUR. Pie Torre Branca Just Me Milano piedāvā dopocena par 80 EUR (96 EUR tiešsaistē) un Gran Cenone par 300 EUR (360 EUR tiešsaistē). Bobino Milano atrodas Navigli rajonā, ar cenone par 120 EUR (144 EUR tiešsaistē) un pēcvakariņu ballīti par 40-50 EUR (48-60 EUR tiešsaistē). TOM. The Ordinary Market ir Via Molino delle Armi 16, bet MIB Piazza Affari cenas ir 160, 70 un 40-50 EUR.",
+    "deep_p3": "Vecumam no 28 līdz 50 gadiem piemērots 55 Milano Via Piero della Francesca 55: bufete par 100 EUR (120 EUR tiešsaistē), cenone par 160 EUR (192 EUR tiešsaistē) un VIP galds no 350 EUR. Pie Torre Branca Just Me Milano piedāvā dopocena par 80 EUR (96 EUR tiešsaistē) un Gran Cenone par 300 EUR (360 EUR tiešsaistē). Bobino Milano atrodas Navigli rajonā, ar cenone par 120 EUR (144 EUR tiešsaistē) un pēcvakariņu ballīti par 40-50 EUR (48-60 EUR tiešsaistē). TOM. The Ordinary Market ir Via Molino delle Armi 16, bet MIB Piazza Affari cenas ir 160, 80 un 40-50 EUR.",
     "h3_s1_t1": "Cenrāža un tiešsaistes cenas pēc mērķauditorijas",
     "thT1Formula": "Formula un cena",
     "t1Rows": [
@@ -1803,7 +1803,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari, Milānas centrs",
         "formulaNote": "Trīs cenu līmeņi: cenone, vidējā biļete un ieeja ballītei pilsētas centrā",
-        "priceSummary": "160 / 70 / 40-50 EUR pēc formulas",
+        "priceSummary": "160 / 80 / 40-50 EUR pēc formulas",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Skatīt MIB"
@@ -1914,7 +1914,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
     "lead_pre": "Norėdami Naujųjų metų naktį Milane praleisti nemokėdami vieni už visą stalą, pasinaudokite mūsų sukurta paprasta",
     "lead_post": ", kuri suteikia individualią kvotą cenone, bufete ar bendrame VIP stale. Mokate tik kortele svetainėje nightlifemilan.com, o prie sumos pridedamas Concierge paslaugų ir sandorio mokestis (20%). Nuo 2026 m. gruodžio 26 d. jus įtraukia į patikrintą WhatsApp mini grupę su stalo kaimynais. Kainos patikrintos: Pineta nuo 48 EUR internetu, REPVBLIC 54 EUR, 55 Milano nuo 120 EUR, Just Me dopocena 96 EUR ir Bobino cenone 144 EUR. Prie durų jūs nebestovėsite vienas.",
     "deep_p2": "Pineta Milano, Via Messina 38, geriausiai tinka jaunimui nuo 18 iki 29 ar 32 metų. Buffet/Club kainuoja 40 EUR pagal kainyną ir 48 EUR internetu, o Gran Cenone Moulin Rouge yra 160 EUR pagal kainyną ir 192 EUR internetu, taip pat siūlomos kvotos bendrame VIP stale. REPVBLIC Milano, Piazza della Repubblica 12, renka tarptautinę publiką nuo 23 iki 38 metų: įėjimas 45 EUR pagal kainyną ir 54 EUR internetu, o VIP stalai už 600 arba 1.200 EUR dalijami tarp visos kompanijos, todėl niekas nemoka vienas.",
-    "deep_p3": "Vyresniems nuo 28 iki 50 metų tinka 55 Milano, Via Piero della Francesca 55: bufetas už 100 EUR (120 EUR internetu), cenone už 160 EUR (192 EUR internetu) ir VIP stalas nuo 350 EUR. Prie Torre Branca Just Me Milano siūlo dopocena už 80 EUR (96 EUR internetu) ir Gran Cenone už 300 EUR (360 EUR internetu). Bobino Milano yra Navigli rajone, cenone kainuoja 120 EUR (144 EUR internetu), o vakarėlis 40-50 EUR (48-60 EUR internetu). TOM. The Ordinary Market rasite Via Molino delle Armi 16, o MIB Piazza Affari kainos yra 160, 70 ir 40-50 EUR.",
+    "deep_p3": "Vyresniems nuo 28 iki 50 metų tinka 55 Milano, Via Piero della Francesca 55: bufetas už 100 EUR (120 EUR internetu), cenone už 160 EUR (192 EUR internetu) ir VIP stalas nuo 350 EUR. Prie Torre Branca Just Me Milano siūlo dopocena už 80 EUR (96 EUR internetu) ir Gran Cenone už 300 EUR (360 EUR internetu). Bobino Milano yra Navigli rajone, cenone kainuoja 120 EUR (144 EUR internetu), o vakarėlis 40-50 EUR (48-60 EUR internetu). TOM. The Ordinary Market rasite Via Molino delle Armi 16, o MIB Piazza Affari kainos yra 160, 80 ir 40-50 EUR.",
     "h3_s1_t1": "Kainyno ir internetinės kainos pagal tikslinę auditoriją",
     "thT1Formula": "Formulė ir kaina",
     "t1Rows": [
@@ -1976,7 +1976,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_B: Record<OpusLocaleB, OpusWave
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari, Milano centras",
         "formulaNote": "Trys kainų lygiai: cenone, vidutinis bilietas ir įėjimas į vakarėlį miesto centre",
-        "priceSummary": "160 / 70 / 40-50 EUR pagal formulę",
+        "priceSummary": "160 / 80 / 40-50 EUR pagal formulę",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Žiūrėti MIB"

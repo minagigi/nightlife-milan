@@ -365,7 +365,7 @@ function buildPersonaActivePartnerMatrixHtml(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 70 → 84 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
+      `160 → 192 EUR ${ui.gala} · 80 → 96 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -379,7 +379,7 @@ function buildPersonaActivePartnerMatrixHtml(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Lonato del Garda (BS) · Via Lavagnone 13',
       `${ui.gala}, ${ui.buffet} & ${ui.vip}`,
-      `130 / 70 / 20 EUR (${ui.listPriceLabel}) · ${ui.vip} 440-2.000 EUR`,
+      `130 / 70 / 25 EUR (${ui.listPriceLabel}) · ${ui.vip} 650-2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
   ];
@@ -429,7 +429,7 @@ function buildPersonaSharedSections(
     ],
     'g-172': [
       'Voya Rooftop 20F 300 EUR · Terme di Sirmione 198 EUR · QC Terme Milano TBA.',
-      "Just Me Cupola 300 / 80 EUR · Philipp's 350 / 100 / 70 EUR · JustMe Garda 130 / 70 / 20 EUR.",
+      "Just Me Cupola 300 / 80 EUR · Philipp's 350 / 100 / 70 EUR · JustMe Garda 130 / 70 / 25 EUR.",
       'ATMosfera Sold Out -> Bischeri 150 EUR · Bobino 120 EUR · Blue Note 115 EUR.',
       'Voya 85m Skyline · Sirmione 19:00-03:00 · Bormio & Livigno Chalets.',
       'Couples Private Tables · WhatsApp +39 351 912 7047 (20%).',

@@ -132,10 +132,10 @@ const IT_PACK: MibPack = {
     'Acquisto online confermato e Concierge WhatsApp +39 351 912 7047',
   ],
   sourceBasis:
-    'Programma, menù e listino ufficiali NYE27 MIB Milano (Via Gaetano Negri 10, Piazza Affari): Cenone 160€, Buffet 70€, Brindisi 23:30 50€, Dopo 00:00 40€, Tavolo cena 250€ (5 pax), Basic 300€ (4 pax), Privé 600€ (6 pax), Superprivé 1.200€ (10 pax).',
+    'Programma, menù e listino ufficiali NYE27 MIB Milano (Via Gaetano Negri 10, Piazza Affari): Cenone 160€, Buffet 80€, Brindisi 23:30 50€, Dopo 00:00 40€, Tavolo cena 250€ (5 pax), Basic 300€ (4 pax), Privé 600€ (6 pax), Superprivé 1.200€ (10 pax).',
   scheduleHeading: 'Programma Ufficiale 31 Dicembre 2026 · MIB Milano Piazza Affari',
   steps: [
-    'Accoglienza ospiti per Cenone Servito (160€) e Cena Buffet (70€) con flûte di benvenuto',
+    'Accoglienza ospiti per Cenone Servito (160€) e Cena Buffet (80€) con flûte di benvenuto',
     'Live Music & Piano Bar by Kent Funk durante il Gran Cenone di San Silvestro',
     'Apertura ingressi Formula Brindisi (50€) e inizio DJ Set House & Hip Hop',
     'Countdown di mezzanotte con Franciacorta Brut Conti Ducco, panettone e pandoro + ingressi 40€',
@@ -204,10 +204,10 @@ const EN_PACK: MibPack = {
     'Confirmed online booking & 24/7 WhatsApp Concierge +39 351 912 7047',
   ],
   sourceBasis:
-    'Official MIB Milano NYE27 brochure and menu (Via Gaetano Negri 10, Piazza Affari): Seated Dinner €160, Buffet €70, 23:30 Toast €50, After 00:00 €40, Dinner Table €250 (5 pax), Basic €300 (4 pax), Privé €600 (6 pax), Superprivé €1,200 (10 pax).',
+    'Official MIB Milano NYE27 brochure and menu (Via Gaetano Negri 10, Piazza Affari): Seated Dinner €160, Buffet €80, 23:30 Toast €50, After 00:00 €40, Dinner Table €250 (5 pax), Basic €300 (4 pax), Privé €600 (6 pax), Superprivé €1,200 (10 pax).',
   scheduleHeading: 'Official Schedule · December 31, 2026 at MIB Milano',
   steps: [
-    'Doors open for Seated Gala Dinner (€160) & Buffet Dinner (€70) with sparkling welcome flute',
+    'Doors open for Seated Gala Dinner (€160) & Buffet Dinner (€80) with sparkling welcome flute',
     'Live Music & Piano Bar with Kent Funk accompanying the New Year’s Eve dinner',
     'Midnight Toast entry (€50) opens & House / Hip Hop DJ sets kick off',
     'Midnight toast with Franciacorta Brut Conti Ducco, panettone & pandoro + €40 party entry',
@@ -334,7 +334,7 @@ const PACKS: Record<string, MibPack> = {
   nl: makeTranslatedPack(
     'Oud en Nieuw 2027 MIB Milaan · Grand Gala Dinner & Club op Piazza Affari',
     `MIB Milano · ${MIB_ADDR} · Donderdag 31 december 2026 · 20:00 – 05:30`,
-    'Oudejaarsavond 2027 bij MIB Milano (Via Gaetano Negri 10, Piazza Affari bij de Duomo): Grand Gala Dinner & Club van 20:00 tot 05:30 met Live Piano Bar door Kent Funk (20:30) en House & Hip Hop DJ Set (23:30). Galadiner €160, Buffet €70, 23:30 Toast €50, Na 00:00 €40 en VIP-tafels €250 / €300 / €600 / €1.200.',
+    'Oudejaarsavond 2027 bij MIB Milano (Via Gaetano Negri 10, Piazza Affari bij de Duomo): Grand Gala Dinner & Club van 20:00 tot 05:30 met Live Piano Bar door Kent Funk (20:30) en House & Hip Hop DJ Set (23:30). Galadiner €160, Buffet €80, 23:30 Toast €50, Na 00:00 €40 en VIP-tafels €250 / €300 / €600 / €1.200.',
     '20:30 Live Piano Bar Kent Funk · 23:30 – 05:30 House & Hip Hop DJ Set · 18+',
     'Feestelijk & Elegant Oudjaarsavond',
     'Galadiner €160 · Buffet €70 · 23:30 Toast €50 · Na 00:00 €40 · Tafels €250–€1.200',
@@ -394,7 +394,7 @@ const PACKS: Record<string, MibPack> = {
   ar: makeTranslatedPack(
     'رأس السنة 2027 في MIB ميلانو · عشاء غالا وسهرة نادي في ساحة أفاري',
     `MIB Milano · ${MIB_ADDR} · الخميس 31 ديسمبر 2026 · 20:00 – 05:30`,
-    'احتفل بليلة رأس السنة 2027 في MIB Milano (Via Gaetano Negri 10، Piazza Affari قرب الدومو): عشاء غالا فاخر 160€ مع موسيقى حية Kent Funk الساعة 20:30 وسهرة DJ House & Hip Hop من 23:30 حتى 05:30، بوفيه 70€، دخول نخب منتصف الليل 50€، دخول بعد منتصف الليل 40€ وطاولات VIP بسعر 250€ / 300€ / 600€ / 1,200€.',
+    'احتفل بليلة رأس السنة 2027 في MIB Milano (Via Gaetano Negri 10، Piazza Affari قرب الدومو): عشاء غالا فاخر 160€ مع موسيقى حية Kent Funk الساعة 20:30 وسهرة DJ House & Hip Hop من 23:30 حتى 05:30، بوفيه 80€، دخول نخب منتصف الليل 50€، دخول بعد منتصف الليل 40€ وطاولات VIP بسعر 250€ / 300€ / 600€ / 1,200€.',
     '20:30 موسيقى حية Kent Funk · 23:30 – 05:30 دي جي هاوس وهيب هوب · +18',
     'إطلالة مسائية أنيقة لليلة رأس السنة',
     'العشاء 160€ · البوفيه 70€ · دخول 23:30 بسعر 50€ · بعد 00:00 بسعر 40€ · الطاولات 250€–1,200€',

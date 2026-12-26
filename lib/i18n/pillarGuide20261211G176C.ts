@@ -11,7 +11,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Min jixtieq jiċċelebra Ras is-Sena f'Milan mingħajr kumpanija ma jridx jibqa' barra, u għalhekk jibda minn",
     "lead_post": ". Mejda VIP f'Milan tiswa bejn 600 u 1.500 EUR, u ħadd ma jixtieq jaħlilha waħdu. Is-sistema proprjetarja tagħna tħallik tħallas kwota individwali waħda bil-karta fuq nightlifemilan.com, mingħajr ma tixtri mejda sħiħa. Pineta tibda minn 48 EUR online minflok 40 EUR, REPVBLIC minn 54 EUR minflok 45 EUR, u l-Cenone ta' 55 Milano jiswa 192 EUR online minflok 160 EUR. Il-ħlas isir bil-karta biss, bis-Servizz ta' Concierge u Tariffi tat-Transazzjoni (20%), b'Klarna, Scalapay, Affirm, Afterpay, Apple Pay u Google Pay disponibbli. Mill-20 ta' Diċembru 2026 tidħol f'grupp WhatsApp ivverifikat.",
     "deep_p2": "Pineta Milano, f'Via Messina 38, hija l-għażla naturali għal min għandu bejn tmintax u disgħa u għoxrin sena, u f'xi każijiet sa tnejn u tletin. Il-Buffet u Club jiswa 40 EUR bil-prezz tal-lista u 48 EUR online, filwaqt li l-Gran Cenone Moulin Rouge jitla' minn 160 EUR għal 192 EUR online. Min ma jridx jixtri mejda sħiħa jista' jieħu kwota individwali f'mejda VIP kondiviża. REPVBLIC Milano, f'Piazza della Repubblica 12, jiġbed pubbliku internazzjonali bejn tlieta u għoxrin u tmienja u tletin sena: id-dħul tal-lejla huwa 45 EUR bil-lista u 54 EUR online, u l-mejda VIP jibdew minn 600 EUR u jaslu sa 1.200 EUR.",
-    "deep_p3": "55 Milano, f'Via Piero della Francesca 55, jindirizza pubbliku bejn tmienja u għoxrin u ħamsin sena: il-Buffet jiswa 100 EUR bil-lista u 120 EUR online, il-Cenone 160 EUR u 192 EUR online, u l-VIP 350 EUR. Just Me Milano, ħdejn it-Torre Branca, joffri Dopocena minn 80 għal 96 EUR u Gran Cenone minn 300 għal 360 EUR. Bobino, fuq in-Navigli, jaqdi lil min għandu bejn tletin u ħamsin sena bi Cenone minn 120 għal 144 EUR u Party minn 40-50 għal 48-60 EUR. Żid TOM. The Ordinary Market, f'Via Molino delle Armi 16, u MIB Piazza Affari bi prezzijiet ta' 160, 70 u 40-50 EUR. Ibbukkja kmieni.",
+    "deep_p3": "55 Milano, f'Via Piero della Francesca 55, jindirizza pubbliku bejn tmienja u għoxrin u ħamsin sena: il-Buffet jiswa 100 EUR bil-lista u 120 EUR online, il-Cenone 160 EUR u 192 EUR online, u l-VIP 350 EUR. Just Me Milano, ħdejn it-Torre Branca, joffri Dopocena minn 80 għal 96 EUR u Gran Cenone minn 300 għal 360 EUR. Bobino, fuq in-Navigli, jaqdi lil min għandu bejn tletin u ħamsin sena bi Cenone minn 120 għal 144 EUR u Party minn 40-50 għal 48-60 EUR. Żid TOM. The Ordinary Market, f'Via Molino delle Armi 16, u MIB Piazza Affari bi prezzijiet ta' 160, 80 u 40-50 EUR. Ibbukkja kmieni.",
     "h3_s1_t1": "Il-postijiet tas-Single Pass bi prezzijiet ivverifikati",
     "thT1Formula": "Formula u prezz",
     "t1Rows": [
@@ -184,7 +184,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Kto chce osláviť silvestrovskú noc v Miláne bez spoločnosti, nemusí zostať bokom, a preto začína od",
     "lead_post": ". VIP stôl v Miláne stojí od 600 do 1.500 EUR a nikto ho nechce platiť sám. Náš vlastný systém umožňuje zaplatiť jednu individuálnu vstupenku kartou na nightlifemilan.com bez kúpy celého stola. Pineta začína na 48 EUR online namiesto 40 EUR, REPVBLIC na 54 EUR namiesto 45 EUR a Cenone v 55 Milano stojí online 192 EUR namiesto 160 EUR. Platba prebieha iba kartou s poplatkom za concierge službu a transakčné poplatky (20%), dostupné sú Klarna, Scalapay, Affirm, Afterpay, Apple Pay a Google Pay. Od 26. decembra 2026 vstúpite do overenej WhatsApp skupiny.",
     "deep_p2": "Pineta Milano na Via Messina 38 je prirodzenou voľbou pre ľudí od osemnástich do dvadsiatich deviatich rokov, v niektorých prípadoch až do tridsiatich dvoch. Buffet a Club stojí 40 EUR podľa cenníka a 48 EUR online, zatiaľ čo Gran Cenone Moulin Rouge stúpa zo 160 EUR na 192 EUR online. Kto nechce kupovať celý stôl, môže si vziať individuálny podiel vo zdieľanom VIP stole. REPVBLIC Milano na Piazza della Repubblica 12 priťahuje medzinárodné publikum vo veku od dvadsiatich troch do tridsiatich ôsmich rokov: vstup na večer stojí 45 EUR podľa cenníka a 54 EUR online, VIP stoly začínajú na 600 EUR a siahajú až do 1.200 EUR.",
-    "deep_p3": "55 Milano na Via Piero della Francesca 55 cieli na ľudí od dvadsiatich ôsmich do päťdesiat rokov: Buffet stojí 100 EUR podľa cenníka a 120 EUR online, Cenone 160 EUR a online 192 EUR, VIP stôl 350 EUR. Just Me Milano pri Torre Branca ponúka Dopocena od 80 do 96 EUR a Gran Cenone od 300 do 360 EUR. Bobino na Navigli obsluhuje vekové pásmo tridsať až päťdesiat rokov, s Cenone od 120 do 144 EUR a Party od 40-50 do 48-60 EUR. Pridajte TOM. The Ordinary Market na Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 70 a 40-50 EUR. Rezervujte si miesto včas.",
+    "deep_p3": "55 Milano na Via Piero della Francesca 55 cieli na ľudí od dvadsiatich ôsmich do päťdesiat rokov: Buffet stojí 100 EUR podľa cenníka a 120 EUR online, Cenone 160 EUR a online 192 EUR, VIP stôl 350 EUR. Just Me Milano pri Torre Branca ponúka Dopocena od 80 do 96 EUR a Gran Cenone od 300 do 360 EUR. Bobino na Navigli obsluhuje vekové pásmo tridsať až päťdesiat rokov, s Cenone od 120 do 144 EUR a Party od 40-50 do 48-60 EUR. Pridajte TOM. The Ordinary Market na Via Molino delle Armi 16 a MIB Piazza Affari s cenami 160, 80 a 40-50 EUR. Rezervujte si miesto včas.",
     "h3_s1_t1": "Podniky systému Single Pass s overenými cenami",
     "thT1Formula": "Formula a cena",
     "t1Rows": [
@@ -357,7 +357,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Kdor želi silvestrsko noč v Milanu preživeti brez lastne družbe, ne mora ostati ob strani, zato začne pri",
     "lead_post": ". VIP miza v Milanu stane od 600 do 1.500 EUR in je nihče noče plačati sam. Naš lastni sistem omogoča, da s kartico na nightlifemilan.com plačate eno individualno vstopnino, brez nakupa cele mize. Pineta se začne pri 48 EUR na spletu namesto 40 EUR, REPVBLIC pri 54 EUR namesto 45 EUR, Cenone v 55 Milano pa stane na spletu 192 EUR namesto 160 EUR. Plačilo poteka samo s kartico, s pristojbino za concierge storitev in transakcijskimi stroški (20%), na voljo so Klarna, Scalapay, Affirm, Afterpay, Apple Pay in Google Pay. Od 26. decembra 2026 vstopite v preverjeno skupino WhatsApp.",
     "deep_p2": "Pineta Milano na naslovu Via Messina 38 je naravna izbira za osebe med osemnajstim in devetindvajsetim letom, v nekaterih primerih do dvaintridesetega. Buffet in Club stane 40 EUR po ceniku in 48 EUR na spletu, Gran Cenone Moulin Rouge pa se z 160 EUR dvigne na 192 EUR na spletu. Kdor noče kupiti cele mize, lahko vzame individualni delež pri skupni VIP mizi. REPVBLIC Milano na Piazza della Repubblica 12 privablja mednarodno občinstvo med triindvajsetim in osemintridesetim letom: vstop za večer stane 45 EUR po ceniku in 54 EUR na spletu, VIP mize pa se začnejo pri 600 EUR in dosežejo 1.200 EUR.",
-    "deep_p3": "55 Milano na naslovu Via Piero della Francesca 55 cilja na starost od osemindvajset do petdeset let: Buffet stane 100 EUR po ceniku in 120 EUR na spletu, Cenone 160 EUR oziroma 192 EUR na spletu, VIP miza pa 350 EUR. Just Me Milano ob Torre Branca ponuja Dopocena od 80 do 96 EUR in Gran Cenone od 300 do 360 EUR. Bobino ob Navigli streže starostni skupini od trideset do petdeset let, s Cenone od 120 do 144 EUR in Party od 40-50 do 48-60 EUR. Dodajte še TOM. The Ordinary Market na Via Molino delle Armi 16 in MIB Piazza Affari s cenami 160, 70 in 40-50 EUR. Mesto si zagotovite pravočasno.",
+    "deep_p3": "55 Milano na naslovu Via Piero della Francesca 55 cilja na starost od osemindvajset do petdeset let: Buffet stane 100 EUR po ceniku in 120 EUR na spletu, Cenone 160 EUR oziroma 192 EUR na spletu, VIP miza pa 350 EUR. Just Me Milano ob Torre Branca ponuja Dopocena od 80 do 96 EUR in Gran Cenone od 300 do 360 EUR. Bobino ob Navigli streže starostni skupini od trideset do petdeset let, s Cenone od 120 do 144 EUR in Party od 40-50 do 48-60 EUR. Dodajte še TOM. The Ordinary Market na Via Molino delle Armi 16 in MIB Piazza Affari s cenami 160, 80 in 40-50 EUR. Mesto si zagotovite pravočasno.",
     "h3_s1_t1": "Lokali sistema Single Pass s preverjenimi cenami",
     "thT1Formula": "Formula in cena",
     "t1Rows": [
@@ -591,8 +591,8 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
-        "formulaNote": "Central adress för en elegant kväll, med nivåerna 160, 70 och 40-50 EUR beroende på formel",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "formulaNote": "Central adress för en elegant kväll, med nivåerna 160, 80 och 40-50 EUR beroende på formel",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Nyår på MIB"
@@ -764,8 +764,8 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
-        "formulaNote": "Sentral adresse for en elegant kveld, med nivåene 160, 70 og 40-50 EUR avhengig av formel",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "formulaNote": "Sentral adresse for en elegant kveld, med nivåene 160, 80 og 40-50 EUR avhengig av formel",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Nyttår på MIB"
@@ -937,8 +937,8 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "venueLabel": "MIB Piazza Affari",
         "district": "Piazza Affari",
-        "formulaNote": "Miðlæg staðsetning fyrir fágað kvöld, með stigunum 160, 70 og 40-50 EUR eftir formi",
-        "priceSummary": "160 / 70 / 40-50 EUR",
+        "formulaNote": "Miðlæg staðsetning fyrir fágað kvöld, með stigunum 160, 80 og 40-50 EUR eftir formi",
+        "priceSummary": "160 / 80 / 40-50 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "Áramót á MIB"
@@ -1049,7 +1049,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Новорічна ніч у Мілані найкраще вдається в компанії, а самотньому гостю зазвичай ніхто не пропонує простого способу її знайти. Саме для цього створено",
     "lead_post": "для кожного, хто святкує сам: ви платите лише одну індивідуальну квоту, а не VIP-стіл за 600-1.500 EUR, який ніхто не хоче бронювати наодинці. Оберіть клуб, вкажіть вікову групу та розмовну мову, оплатіть карткою на nightlifemilan.com із Concierge Service & Transaction Fees (20%), і з 26 грудня 2026 вас додадуть до перевіреної міні-групи WhatsApp. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. та MIB мають офіційні ціни онлайн, наприклад 48 EUR за Buffet/Club у Pineta і 192 EUR за Gran Cenone.",
     "deep_p2": "Pineta Milano на Via Messina 38 орієнтована на гостей від 18 до 29 або 32 років: вхід Buffet/Club коштує 40 EUR за прейскурантом і 48 EUR онлайн, а Gran Cenone Moulin Rouge 160 EUR за прейскурантом і 192 EUR онлайн, причому частки спільного VIP-столу доступні окремо. REPVBLIC Milano на Piazza della Repubblica 12 збирає міжнародну публіку від 23 до 38 років: вхід на вечір 45 EUR, онлайн 54 EUR, VIP-столи 600 і 1.200 EUR для тих, хто бронює всю групу. 55 Milano на Via Piero della Francesca 55 приймає гостей від 28 до 50 років: Buffet 100 EUR, онлайн 120 EUR, Cenone 160 EUR, онлайн 192 EUR, а VIP 350 EUR.",
-    "deep_p3": "Just Me Milano біля Torre Branca обрали гості від 25 до 50 років з міжнародним колом: Dopocena коштує 80 EUR за прейскурантом і 96 EUR онлайн, Gran Cenone 300 EUR і 360 EUR онлайн. Bobino Milano на Навільї підходить тим, кому від 30 до 50: Cenone 120 EUR, онлайн 144 EUR, Party від 35 до 50 EUR за прейскурантом і від 42 до 60 EUR онлайн. TOM. The Ordinary Market на Via Molino delle Armi 16 і MIB Piazza Affari працюють на цифрах 160, 70 та від 40 до 50 EUR. Бронювати варто якнайраніше, бо найкращі місця за столом розходяться першими, а міні-групи відкриваються 26 грудня 2026.",
+    "deep_p3": "Just Me Milano біля Torre Branca обрали гості від 25 до 50 років з міжнародним колом: Dopocena коштує 80 EUR за прейскурантом і 96 EUR онлайн, Gran Cenone 300 EUR і 360 EUR онлайн. Bobino Milano на Навільї підходить тим, кому від 30 до 50: Cenone 120 EUR, онлайн 144 EUR, Party від 35 до 50 EUR за прейскурантом і від 42 до 60 EUR онлайн. TOM. The Ordinary Market на Via Molino delle Armi 16 і MIB Piazza Affari працюють на цифрах 160, 80 та від 40 до 50 EUR. Бронювати варто якнайраніше, бо найкращі місця за столом розходяться першими, а міні-групи відкриваються 26 грудня 2026.",
     "h3_s1_t1": "Клуби на Новий рік 2027: формули, адреси та ціни онлайн",
     "thT1Formula": "Формула для гостя без компанії",
     "t1Rows": [
@@ -1159,7 +1159,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "col1": "Гість, що шукає фінансовий район",
         "col2": "MIB Piazza Affari пропонує вечір у діловому центрі міста, зручний тим, хто живе чи працює поруч і не хоче їхати далеко",
-        "col3": "160 / 70 / 40-50 EUR, картка (20%)",
+        "col3": "160 / 80 / 40-50 EUR, картка (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1222,7 +1222,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Nata e Vitit të Ri në Milano shkon më mirë në shoqëri, por kush vjen vetëm rrallë gjen një rrugë të thjeshtë. Prandaj ekziston",
     "lead_post": "për këdo që feston vetëm: paguani vetëm një kuotë individuale, jo një tavolinë VIP prej 600-1.500 EUR që askush nuk dëshiron ta rezervojë i vetëm. Zgjidhni klubin, shënoni grupmoshën dhe gjuhën që flisni, paguani me kartë në nightlifemilan.com me Concierge Service & Transaction Fees (20%), dhe nga 20 dhjetori 2026 do të shtoheni në një mini-grup WhatsApp të verifikuar. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. dhe MIB kanë çmime zyrtare online, për shembull 48 EUR për Buffet/Club në Pineta dhe 192 EUR për Gran Cenone.",
     "deep_p2": "Pineta Milano në Via Messina 38 synon mysafirë nga 18 deri në 29 ose 32 vjeç: hyrja Buffet/Club kushton 40 EUR me listë çmimesh dhe 48 EUR online, ndërsa Gran Cenone Moulin Rouge kushton 160 EUR me listë dhe 192 EUR online, me kuota të tavolinës VIP të përbashkët në dispozicion. REPVBLIC Milano në Piazza della Repubblica 12 mbledh publik ndërkombëtar nga 23 deri në 38 vjeç: hyrja e mbrëmjes 45 EUR, online 54 EUR, tavolinat VIP 600 dhe 1.200 EUR për grupet që rezervojnë së bashku. 55 Milano në Via Piero della Francesca 55 pret mysafirë nga 28 deri në 50 vjeç: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR.",
-    "deep_p3": "Just Me Milano pranë Torre Branca zgjidhet nga mysafirë 25-50 vjeç me qarqe ndërkombëtare: Dopocena kushton 80 EUR me listë dhe 96 EUR online, Gran Cenone 300 EUR dhe 360 EUR online. Bobino Milano te Navigli i përshtatet atyre 30-50 vjeç: Cenone 120 EUR, online 144 EUR, Party nga 35 deri në 50 EUR me listë dhe nga 42 deri në 60 EUR online. TOM. The Ordinary Market në Via Molino delle Armi 16 dhe MIB Piazza Affari ndjekin shifrat 160, 70 dhe 40-50 EUR. Rezervoni sa më herët, sepse vendet më të mira në tavolinë mbarojnë të parat, dhe mini-grupet hapen më 26 dhjetor 2026.",
+    "deep_p3": "Just Me Milano pranë Torre Branca zgjidhet nga mysafirë 25-50 vjeç me qarqe ndërkombëtare: Dopocena kushton 80 EUR me listë dhe 96 EUR online, Gran Cenone 300 EUR dhe 360 EUR online. Bobino Milano te Navigli i përshtatet atyre 30-50 vjeç: Cenone 120 EUR, online 144 EUR, Party nga 35 deri në 50 EUR me listë dhe nga 42 deri në 60 EUR online. TOM. The Ordinary Market në Via Molino delle Armi 16 dhe MIB Piazza Affari ndjekin shifrat 160, 80 dhe 40-50 EUR. Rezervoni sa më herët, sepse vendet më të mira në tavolinë mbarojnë të parat, dhe mini-grupet hapen më 26 dhjetor 2026.",
     "h3_s1_t1": "Klubet për Vitin e Ri 2027: formula, adresa dhe çmime online",
     "thT1Formula": "Formula për mysafirin pa shoqëri",
     "t1Rows": [
@@ -1332,7 +1332,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "col1": "Mysafir që kërkon zonën financiare",
         "col2": "MIB Piazza Affari ofron një mbrëmje në qendrën e biznesit të qytetit, e përshtatshme për ata që banojnë a punojnë aty pranë",
-        "col3": "160 / 70 / 40-50 EUR, kartë (20%)",
+        "col3": "160 / 80 / 40-50 EUR, kartë (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1395,7 +1395,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
     "lead_pre": "Novogodišnja noć u Milanu najbolje prolazi u društvu, ali gostu koji dolazi sam retko ko nudi jednostavan način da ga pronađe. Zato postoji",
     "lead_post": "za svakoga ko slavi sam: plaćate samo jednu individualnu kvotu, a ne VIP sto od 600-1.500 EUR koji niko ne želi da rezerviše sam. Izaberite klub, upišite starosnu grupu i jezik kojim govorite, platite karticom na nightlifemilan.com uz Concierge Service & Transaction Fees (20%), a od 26. decembra 2026. bićete dodati u proverenu WhatsApp mini-grupu. Pineta, REPVBLIC, 55 Milano, Just Me, Bobino, TOM. i MIB imaju zvanične online cene, na primer 48 EUR za Buffet/Club u Pineti i 192 EUR za Gran Cenone.",
     "deep_p2": "Pineta Milano u Via Messina 38 cilja goste od 18 do 29 ili 32 godine: ulaz Buffet/Club košta 40 EUR po cenovniku i 48 EUR online, a Gran Cenone Moulin Rouge 160 EUR po cenovniku i 192 EUR online, uz kvote zajedničkog VIP stola. REPVBLIC Milano na Piazza della Repubblica 12 okuplja internacionalnu publiku od 23 do 38 godina: ulaz za večeras 45 EUR, online 54 EUR, VIP stolovi 600 i 1.200 EUR za društva koja rezervišu zajedno. 55 Milano u Via Piero della Francesca 55 dočekuje goste od 28 do 50 godina: Buffet 100 EUR, online 120 EUR, Cenone 160 EUR, online 192 EUR, VIP 350 EUR.",
-    "deep_p3": "Just Me Milano kod Torre Branca biraju gosti od 25 do 50 godina sa međunarodnim društvom: Dopocena košta 80 EUR po cenovniku i 96 EUR online, Gran Cenone 300 EUR i 360 EUR online. Bobino Milano na Navigliju odgovara onima od 30 do 50 godina: Cenone 120 EUR, online 144 EUR, Party od 35 do 50 EUR po cenovniku i od 42 do 60 EUR online. TOM. The Ordinary Market u Via Molino delle Armi 16 i MIB Piazza Affari prate brojke 160, 70 i 40-50 EUR. Rezervišite što ranije, jer se najbolja mesta za stolom prva rasprodaju, a mini-grupe se otvaraju 26. decembra 2026.",
+    "deep_p3": "Just Me Milano kod Torre Branca biraju gosti od 25 do 50 godina sa međunarodnim društvom: Dopocena košta 80 EUR po cenovniku i 96 EUR online, Gran Cenone 300 EUR i 360 EUR online. Bobino Milano na Navigliju odgovara onima od 30 do 50 godina: Cenone 120 EUR, online 144 EUR, Party od 35 do 50 EUR po cenovniku i od 42 do 60 EUR online. TOM. The Ordinary Market u Via Molino delle Armi 16 i MIB Piazza Affari prate brojke 160, 80 i 40-50 EUR. Rezervišite što ranije, jer se najbolja mesta za stolom prva rasprodaju, a mini-grupe se otvaraju 26. decembra 2026.",
     "h3_s1_t1": "Klubovi za Novu godinu 2027: formule, adrese i online cene",
     "thT1Formula": "Formula za gosta bez društva",
     "t1Rows": [
@@ -1505,7 +1505,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "col1": "Gost koji traži finansijski kvart",
         "col2": "MIB Piazza Affari nudi veče u poslovnom centru grada, pogodno za one koji žive ili rade u blizini i ne žele da putuju daleko",
-        "col3": "160 / 70 / 40-50 EUR, kartica (20%)",
+        "col3": "160 / 80 / 40-50 EUR, kartica (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1678,7 +1678,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "col1": "Gost koji traži noć u finansijskom centru",
         "col2": "MIB Piazza Affari nudi tri nivoa cijene, od 40-50 EUR do 160 EUR, pa se kvota bira prema budžetu.",
-        "col3": "160 / 70 / 40-50 EUR, kartica, naknada (20%)",
+        "col3": "160 / 80 / 40-50 EUR, kartica, naknada (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1851,7 +1851,7 @@ export const GSC_GUIDE_G176_SINGLESOCIALPASS_LEX_C: Record<OpusLocaleC, OpusWave
       {
         "col1": "Гостин што бара вечер во финансискиот центар",
         "col2": "MIB Piazza Affari нуди три нивоа на цена, од 40-50 EUR до 160 EUR, па квотата се бира според буџетот.",
-        "col3": "160 / 70 / 40-50 EUR, картичка, надомест (20%)",
+        "col3": "160 / 80 / 40-50 EUR, картичка, надомест (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"

@@ -11,9 +11,9 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h2_s1": "Why book a covered table outside central Milan",
     "h3_s1_intro": "Po Valley frost and full restaurants after 22:30",
     "lead_pre": "Outside Milan, Po Valley frost and packed restaurants make a covered table the smartest way to welcome 2027, so begin with the",
-    "lead_post": "where every venue below is bookable by card only on nightlifemilan.com, with Concierge Service & Transaction Fees (20%), or through the official card link sent on WhatsApp +39 351 912 7047. Apple Pay, Google Pay, Klarna and Scalapay are supported. Expect Le Rotonde di Garlasco for a served cenone, buffet and three dance floors, Number One Disco and Qi Clubbing in Franciacorta, Juliette Club & Restaurant and Magika around Cremona and Lodi, plus JustMe Garda Lake at 20, 70 or 130 EUR as an onward option.",
+    "lead_post": "where every venue below is bookable by card only on nightlifemilan.com, with Concierge Service & Transaction Fees (20%), or through the official card link sent on WhatsApp +39 351 912 7047. Apple Pay, Google Pay, Klarna and Scalapay are supported. Expect Le Rotonde di Garlasco for a served cenone, buffet and three dance floors, Number One Disco and Qi Clubbing in Franciacorta, Juliette Club & Restaurant and Magika around Cremona and Lodi, plus JustMe Garda Lake at 25, 70 or 130 EUR as an onward option.",
     "deep_p2": "Pavia and its province lead the southern belt. Le Rotonde di Garlasco is the historic multi-room megaclub of the area, offering a served cenone, a generous buffet and three dance floors that gather younger crowds and adult guests under one roof, so mixed groups never have to split up. The Oltrepo Pavese adds cellars and farmhouses among Pinot Nero and Bonarda hills for a calmer, wine-led evening. From Famagosta the A7 Milano-Genova road takes only 25 to 35 minutes, which makes a same-night return realistic with a designated driver. Reserve early, because the best tables around the dance floors disappear first, and confirm the final menu with our team before paying by card.",
-    "deep_p3": "Franciacorta suits guests who want sparkling wine country and serious dance floors. Number One Disco in Corte Franca is the long-standing multi-room arena of the area, while Qi Clubbing in Erbusco sits in the heart of the DOCG cellars. Villa Fenaroli Palace Hotel in Rezzato offers an eighteenth-century setting, with its price list and hours confirmed directly with the hotel at the final step, so we never promise figures we cannot verify. Those who want a lake finale can continue towards JustMe Garda Lake at 20, 70 or 130 EUR. Book in the first half of December, choose an arrival slot before 22:30 and keep your card receipt ready at the door.",
+    "deep_p3": "Franciacorta suits guests who want sparkling wine country and serious dance floors. Number One Disco in Corte Franca is the long-standing multi-room arena of the area, while Qi Clubbing in Erbusco sits in the heart of the DOCG cellars. Villa Fenaroli Palace Hotel in Rezzato offers an eighteenth-century setting, with its price list and hours confirmed directly with the hotel at the final step, so we never promise figures we cannot verify. Those who want a lake finale can continue towards JustMe Garda Lake at 25, 70 or 130 EUR. Book in the first half of December, choose an arrival slot before 22:30 and keep your card receipt ready at the door.",
     "h3_s1_t1": "Venues and routes at a glance",
     "thT1Formula": "Formula",
     "t1Rows": [
@@ -75,7 +75,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Lake Garda",
         "formulaNote": "Optional onward lake finale for guests continuing from Franciacorta, with three clear ticket tiers",
-        "priceSummary": "20 / 70 / 130 EUR",
+        "priceSummary": "25 / 70 / 130 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -123,7 +123,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Lake finale seekers",
         "col2": "Continue from Franciacorta towards Garda and choose the ticket tier that matches your group",
-        "col3": "20 / 70 / 130 EUR, card checkout (20%)",
+        "col3": "25 / 70 / 130 EUR, card checkout (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -145,13 +145,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Corte Franca and Erbusco: two clubs, one wine country",
     "s3_p1": "Franciacorta sits between Brescia and Lake Iseo, and its New Year's Eve offer mixes vineyards with serious nightlife. Number One Disco in Corte Franca is a historic multi-room arena, popular with groups that want different music styles under the same roof. Qi Clubbing in Erbusco belongs to the heart of the DOCG cellars, so it attracts guests who would rather toast with local sparkling wine than with generic bottles. Both venues fill quickly, and the best tables disappear well before the holidays. Choose your room by music taste, agree who drives, and complete the card checkout early so the reservation is fixed before the last weeks of December.",
     "h3_s3_2": "Villa Fenaroli and the road to Garda",
-    "s3_p2": "Villa Fenaroli Palace Hotel in Rezzato brings an eighteenth-century setting for guests who prefer elegance to a crowded floor. Its price list and hours are confirmed directly with the hotel at the final step, and we state that openly rather than invent figures. After Franciacorta some groups continue towards Lake Garda, where JustMe Garda Lake offers three clear tiers at 20, 70 and 130 EUR. Remember that Garda has its own dedicated guide, so here it appears only as an onward option. Whatever you choose, keep the evening simple: one main venue, one backup plan and a driver who stays sober until the return.",
+    "s3_p2": "Villa Fenaroli Palace Hotel in Rezzato brings an eighteenth-century setting for guests who prefer elegance to a crowded floor. Its price list and hours are confirmed directly with the hotel at the final step, and we state that openly rather than invent figures. After Franciacorta some groups continue towards Lake Garda, where JustMe Garda Lake offers three clear tiers at 25, 70 and 130 EUR. Remember that Garda has its own dedicated guide, so here it appears only as an onward option. Whatever you choose, keep the evening simple: one main venue, one backup plan and a driver who stays sober until the return.",
     "h3_s3_3": "Franciacorta comparison points",
     "s3_bullets": [
       "Number One Disco in Corte Franca is the historic multi-room arena, best for groups that want several music styles during the same night.",
       "Qi Clubbing in Erbusco sits among the DOCG cellars, which makes it the natural pick for lovers of Franciacorta sparkling wine.",
       "Villa Fenaroli Palace Hotel in Rezzato offers an eighteenth-century setting, with price list and hours confirmed directly with the hotel.",
-      "JustMe Garda Lake works as an onward option at 20, 70 or 130 EUR, depending on the ticket tier you select."
+      "JustMe Garda Lake works as an onward option at 25, 70 or 130 EUR, depending on the ticket tier you select."
     ],
     "h2_s4": "Cremona, Lodi and the Bassa: clubs, castles and motorways",
     "h3_s4_1": "Juliette Club & Restaurant and Magika",
@@ -184,9 +184,9 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h2_s1": "Perché prenotare un tavolo coperto fuori dal centro di Milano",
     "h3_s1_intro": "Gelo padano e ristoranti pieni dopo le 22:30",
     "lead_pre": "Fuori Milano il gelo della Pianura Padana e i ristoranti pieni rendono il tavolo coperto il modo più sicuro per aprire il 2027, quindi parti dalla",
-    "lead_post": "dove ogni locale qui sotto si prenota solo con carta su nightlifemilan.com, con Servizio di Conciergerie & Transaction Fees (20%), oppure con il link ufficiale di pagamento carta inviato su WhatsApp +39 351 912 7047. Sono supportati Apple Pay, Google Pay, Klarna e Scalapay. Troverai Le Rotonde di Garlasco con cenone servito, buffet e tre piste da ballo, Number One Disco e Qi Clubbing in Franciacorta, Juliette Club & Restaurant e Magika tra Cremona e Lodi, più JustMe Garda Lake a 20, 70 o 130 EUR come proseguimento.",
+    "lead_post": "dove ogni locale qui sotto si prenota solo con carta su nightlifemilan.com, con Servizio di Conciergerie & Transaction Fees (20%), oppure con il link ufficiale di pagamento carta inviato su WhatsApp +39 351 912 7047. Sono supportati Apple Pay, Google Pay, Klarna e Scalapay. Troverai Le Rotonde di Garlasco con cenone servito, buffet e tre piste da ballo, Number One Disco e Qi Clubbing in Franciacorta, Juliette Club & Restaurant e Magika tra Cremona e Lodi, più JustMe Garda Lake a 25, 70 o 130 EUR come proseguimento.",
     "deep_p2": "Pavia e la sua provincia guidano la cintura sud. Le Rotonde di Garlasco è lo storico megaclub multi-sala della zona, con cenone servito al tavolo, un buffet generoso e tre piste da ballo che riuniscono pubblico giovane e adulto sotto lo stesso tetto, così i gruppi misti non devono dividersi. L'Oltrepo Pavese aggiunge cantine e agriturismi tra le colline del Pinot Nero e della Bonarda per una serata più calma, guidata dal vino. Da Famagosta la A7 Milano-Genova richiede solo 25-35 minuti, quindi il rientro nella stessa notte è realistico con un guidatore designato. Prenota presto, perché i migliori tavoli vicino alle piste finiscono per primi, e conferma il menu finale con il nostro team prima di pagare con carta.",
-    "deep_p3": "La Franciacorta è perfetta per chi vuole il territorio delle bollicine e piste da ballo vere. Number One Disco a Corte Franca è la storica arena multi-sala della zona, mentre Qi Clubbing a Erbusco sorge nel cuore delle cantine DOCG. Villa Fenaroli Palace Hotel a Rezzato offre una cornice settecentesca, con listino e orari confermati direttamente con l'hotel nel passaggio finale, perché non promettiamo cifre che non possiamo verificare. Chi desidera un gran finale sul lago può proseguire verso JustMe Garda Lake a 20, 70 o 130 EUR. Prenota nella prima metà di dicembre, scegli un orario d'arrivo prima delle 22:30 e tieni pronta la ricevuta del pagamento con carta all'ingresso.",
+    "deep_p3": "La Franciacorta è perfetta per chi vuole il territorio delle bollicine e piste da ballo vere. Number One Disco a Corte Franca è la storica arena multi-sala della zona, mentre Qi Clubbing a Erbusco sorge nel cuore delle cantine DOCG. Villa Fenaroli Palace Hotel a Rezzato offre una cornice settecentesca, con listino e orari confermati direttamente con l'hotel nel passaggio finale, perché non promettiamo cifre che non possiamo verificare. Chi desidera un gran finale sul lago può proseguire verso JustMe Garda Lake a 25, 70 o 130 EUR. Prenota nella prima metà di dicembre, scegli un orario d'arrivo prima delle 22:30 e tieni pronta la ricevuta del pagamento con carta all'ingresso.",
     "h3_s1_t1": "Locali e itinerari in sintesi",
     "thT1Formula": "Formula",
     "t1Rows": [
@@ -248,7 +248,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Lago di Garda",
         "formulaNote": "Gran finale facoltativo sul lago per chi prosegue dalla Franciacorta, con tre livelli di biglietto chiari",
-        "priceSummary": "20 / 70 / 130 EUR",
+        "priceSummary": "25 / 70 / 130 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -296,7 +296,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Chi cerca il finale sul lago",
         "col2": "Prosegui dalla Franciacorta verso il Garda e scegli il livello di biglietto adatto al tuo gruppo",
-        "col3": "20 / 70 / 130 EUR, carta (20%)",
+        "col3": "25 / 70 / 130 EUR, carta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -318,13 +318,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Corte Franca ed Erbusco: due locali, un solo territorio del vino",
     "s3_p1": "La Franciacorta si trova tra Brescia e il Lago d'Iseo, e il suo Capodanno unisce vigneti e vita notturna seria. Number One Disco a Corte Franca è una storica arena multi-sala, molto amata dai gruppi che vogliono stili musicali diversi sotto lo stesso tetto. Qi Clubbing a Erbusco appartiene al cuore delle cantine DOCG, quindi attira chi preferisce brindare con le bollicine locali anziché con bottiglie generiche. Entrambi i locali si riempiono in fretta e i tavoli migliori spariscono molto prima delle feste. Scegli la sala in base ai gusti musicali, decidi chi guida e completa presto il pagamento con carta, così la prenotazione è fissata prima delle ultime settimane di dicembre.",
     "h3_s3_2": "Villa Fenaroli e la strada verso il Garda",
-    "s3_p2": "Villa Fenaroli Palace Hotel a Rezzato offre una cornice settecentesca per chi preferisce l'eleganza a una pista affollata. Listino e orari vengono confermati direttamente con l'hotel nel passaggio finale, e lo diciamo apertamente invece di inventare cifre. Dopo la Franciacorta alcuni gruppi proseguono verso il Lago di Garda, dove JustMe Garda Lake propone tre livelli chiari a 20, 70 e 130 EUR. Ricorda che il Garda ha una guida dedicata, quindi qui compare soltanto come opzione di proseguimento. Qualunque cosa scelga, mantieni la serata semplice: un locale principale, un piano di riserva e un guidatore che resta sobrio fino al rientro.",
+    "s3_p2": "Villa Fenaroli Palace Hotel a Rezzato offre una cornice settecentesca per chi preferisce l'eleganza a una pista affollata. Listino e orari vengono confermati direttamente con l'hotel nel passaggio finale, e lo diciamo apertamente invece di inventare cifre. Dopo la Franciacorta alcuni gruppi proseguono verso il Lago di Garda, dove JustMe Garda Lake propone tre livelli chiari a 25, 70 e 130 EUR. Ricorda che il Garda ha una guida dedicata, quindi qui compare soltanto come opzione di proseguimento. Qualunque cosa scelga, mantieni la serata semplice: un locale principale, un piano di riserva e un guidatore che resta sobrio fino al rientro.",
     "h3_s3_3": "Punti di confronto in Franciacorta",
     "s3_bullets": [
       "Number One Disco a Corte Franca è la storica arena multi-sala, perfetta per gruppi che vogliono più stili musicali nella stessa notte.",
       "Qi Clubbing a Erbusco sorge tra le cantine DOCG, ed è la scelta naturale per gli amanti delle bollicine della Franciacorta.",
       "Villa Fenaroli Palace Hotel a Rezzato offre una cornice settecentesca, con listino e orari confermati direttamente con l'hotel.",
-      "JustMe Garda Lake funziona come proseguimento a 20, 70 o 130 EUR, a seconda del livello di biglietto che scegli."
+      "JustMe Garda Lake funziona come proseguimento a 25, 70 o 130 EUR, a seconda del livello di biglietto che scegli."
     ],
     "h2_s4": "Cremona, Lodi e la Bassa: locali, castelli e autostrade",
     "h3_s4_1": "Juliette Club & Restaurant e Magika",
@@ -357,9 +357,9 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h2_s1": "Por qué reservar una mesa cubierta fuera del centro de Milán",
     "h3_s1_intro": "Frío del Po y restaurantes llenos después de las 22:30",
     "lead_pre": "Fuera de Milán, el frío del valle del Po y los restaurantes llenos hacen de la mesa cubierta la forma más segura de recibir 2027, así que empieza por la",
-    "lead_post": "donde cada local de abajo se reserva solo con tarjeta en nightlifemilan.com, con Servicio de Conserjería & Transaction Fees (20%), o mediante el enlace oficial de pago con tarjeta enviado por WhatsApp +39 351 912 7047. Se admiten Apple Pay, Google Pay, Klarna y Scalapay. Encontrarás Le Rotonde di Garlasco con cenone servido, buffet y tres pistas de baile, Number One Disco y Qi Clubbing en Franciacorta, Juliette Club & Restaurant y Magika entre Cremona y Lodi, además de JustMe Garda Lake a 20, 70 o 130 EUR como continuación.",
+    "lead_post": "donde cada local de abajo se reserva solo con tarjeta en nightlifemilan.com, con Servicio de Conserjería & Transaction Fees (20%), o mediante el enlace oficial de pago con tarjeta enviado por WhatsApp +39 351 912 7047. Se admiten Apple Pay, Google Pay, Klarna y Scalapay. Encontrarás Le Rotonde di Garlasco con cenone servido, buffet y tres pistas de baile, Number One Disco y Qi Clubbing en Franciacorta, Juliette Club & Restaurant y Magika entre Cremona y Lodi, además de JustMe Garda Lake a 25, 70 o 130 EUR como continuación.",
     "deep_p2": "Pavía y su provincia lideran el cinturón sur. Le Rotonde di Garlasco es el histórico megaclub multisala de la zona, con cenone servido en la mesa, un buffet generoso y tres pistas de baile que reúnen a público joven y adulto bajo el mismo techo, de modo que los grupos mixtos no tienen que separarse. El Oltrepo Pavese añade bodegas y agroturismos entre colinas de Pinot Nero y Bonarda para una velada más tranquila, guiada por el vino. Desde Famagosta la A7 Milán-Génova tarda solo 25 a 35 minutos, así que volver esa misma noche es realista con un conductor designado. Reserva pronto, porque las mejores mesas junto a las pistas se agotan primero, y confirma el menú final con nuestro equipo antes de pagar con tarjeta.",
-    "deep_p3": "Franciacorta encaja con quienes buscan tierra de espumosos y pistas de baile serias. Number One Disco en Corte Franca es la histórica arena multisala de la zona, mientras que Qi Clubbing en Erbusco se sitúa en el corazón de las bodegas DOCG. Villa Fenaroli Palace Hotel en Rezzato ofrece un marco del siglo dieciocho, con tarifas y horarios confirmados directamente con el hotel en el paso final, porque no prometemos cifras que no podamos verificar. Quien desee un final junto al lago puede continuar hacia JustMe Garda Lake a 20, 70 o 130 EUR. Reserva en la primera mitad de diciembre, elige una hora de llegada anterior a las 22:30 y ten lista la confirmación del pago con tarjeta en la puerta.",
+    "deep_p3": "Franciacorta encaja con quienes buscan tierra de espumosos y pistas de baile serias. Number One Disco en Corte Franca es la histórica arena multisala de la zona, mientras que Qi Clubbing en Erbusco se sitúa en el corazón de las bodegas DOCG. Villa Fenaroli Palace Hotel en Rezzato ofrece un marco del siglo dieciocho, con tarifas y horarios confirmados directamente con el hotel en el paso final, porque no prometemos cifras que no podamos verificar. Quien desee un final junto al lago puede continuar hacia JustMe Garda Lake a 25, 70 o 130 EUR. Reserva en la primera mitad de diciembre, elige una hora de llegada anterior a las 22:30 y ten lista la confirmación del pago con tarjeta en la puerta.",
     "h3_s1_t1": "Locales y rutas de un vistazo",
     "thT1Formula": "Fórmula",
     "t1Rows": [
@@ -421,7 +421,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Lago de Garda",
         "formulaNote": "Final opcional junto al lago para quienes continúan desde Franciacorta, con tres niveles de entrada claros",
-        "priceSummary": "20 / 70 / 130 EUR",
+        "priceSummary": "25 / 70 / 130 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -469,7 +469,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Quienes buscan final junto al lago",
         "col2": "Continúa desde Franciacorta hacia el Garda y elige el nivel de entrada que encaje con tu grupo",
-        "col3": "20 / 70 / 130 EUR, tarjeta (20%)",
+        "col3": "25 / 70 / 130 EUR, tarjeta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -491,13 +491,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Corte Franca y Erbusco: dos locales, una sola tierra del vino",
     "s3_p1": "Franciacorta se extiende entre Brescia y el lago de Iseo, y su Nochevieja mezcla viñedos con vida nocturna seria. Number One Disco en Corte Franca es una histórica arena multisala, muy querida por los grupos que quieren estilos musicales distintos bajo el mismo techo. Qi Clubbing en Erbusco pertenece al corazón de las bodegas DOCG, así que atrae a quienes prefieren brindar con espumoso local antes que con botellas genéricas. Ambos locales se llenan rápido y las mejores mesas desaparecen mucho antes de las fiestas. Elige la sala según tu gusto musical, decide quién conduce y completa pronto el pago con tarjeta para dejar la reserva fijada antes de las últimas semanas de diciembre.",
     "h3_s3_2": "Villa Fenaroli y el camino hacia el Garda",
-    "s3_p2": "Villa Fenaroli Palace Hotel en Rezzato ofrece un marco del siglo dieciocho para quienes prefieren la elegancia a una pista abarrotada. Sus tarifas y horarios se confirman directamente con el hotel en el paso final, y lo decimos abiertamente en lugar de inventar cifras. Tras Franciacorta, algunos grupos continúan hacia el lago de Garda, donde JustMe Garda Lake propone tres niveles claros a 20, 70 y 130 EUR. Recuerda que el Garda tiene su propia guía, por lo que aquí aparece solo como opción de continuación. Elijas lo que elijas, mantén la noche sencilla: un local principal, un plan de reserva y un conductor que permanezca sobrio hasta el regreso.",
+    "s3_p2": "Villa Fenaroli Palace Hotel en Rezzato ofrece un marco del siglo dieciocho para quienes prefieren la elegancia a una pista abarrotada. Sus tarifas y horarios se confirman directamente con el hotel en el paso final, y lo decimos abiertamente en lugar de inventar cifras. Tras Franciacorta, algunos grupos continúan hacia el lago de Garda, donde JustMe Garda Lake propone tres niveles claros a 25, 70 y 130 EUR. Recuerda que el Garda tiene su propia guía, por lo que aquí aparece solo como opción de continuación. Elijas lo que elijas, mantén la noche sencilla: un local principal, un plan de reserva y un conductor que permanezca sobrio hasta el regreso.",
     "h3_s3_3": "Puntos de comparación en Franciacorta",
     "s3_bullets": [
       "Number One Disco en Corte Franca es la histórica arena multisala, perfecta para grupos que quieren varios estilos musicales en la misma noche.",
       "Qi Clubbing en Erbusco se encuentra entre las bodegas DOCG y es la elección natural para los amantes del espumoso de Franciacorta.",
       "Villa Fenaroli Palace Hotel en Rezzato ofrece un marco del siglo dieciocho, con tarifas y horarios confirmados directamente con el hotel.",
-      "JustMe Garda Lake funciona como continuación a 20, 70 o 130 EUR, según el nivel de entrada que selecciones."
+      "JustMe Garda Lake funciona como continuación a 25, 70 o 130 EUR, según el nivel de entrada que selecciones."
     ],
     "h2_s4": "Cremona, Lodi y la Bassa: locales, castillos y autopistas",
     "h3_s4_1": "Juliette Club & Restaurant y Magika",
@@ -530,9 +530,9 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h2_s1": "Pourquoi réserver une table couverte hors du centre de Milan",
     "h3_s1_intro": "Gel de la plaine du Pô et restaurants pleins après 22h30",
     "lead_pre": "Hors de Milan, le gel de la plaine du Pô et les restaurants complets font de la table couverte la façon la plus sûre d'accueillir 2027, alors commencez par le",
-    "lead_post": "où chaque lieu ci-dessous se réserve uniquement par carte sur nightlifemilan.com, avec Service de Conciergerie & Transaction Fees (20%), ou via le lien officiel de paiement par carte envoyé sur WhatsApp +39 351 912 7047. Apple Pay, Google Pay, Klarna et Scalapay sont acceptés. Vous trouverez Le Rotonde di Garlasco avec cenone servi, buffet et trois pistes de danse, Number One Disco et Qi Clubbing en Franciacorta, Juliette Club & Restaurant et Magika entre Crémone et Lodi, ainsi que JustMe Garda Lake à 20, 70 ou 130 EUR en prolongement.",
+    "lead_post": "où chaque lieu ci-dessous se réserve uniquement par carte sur nightlifemilan.com, avec Service de Conciergerie & Transaction Fees (20%), ou via le lien officiel de paiement par carte envoyé sur WhatsApp +39 351 912 7047. Apple Pay, Google Pay, Klarna et Scalapay sont acceptés. Vous trouverez Le Rotonde di Garlasco avec cenone servi, buffet et trois pistes de danse, Number One Disco et Qi Clubbing en Franciacorta, Juliette Club & Restaurant et Magika entre Crémone et Lodi, ainsi que JustMe Garda Lake à 25, 70 ou 130 EUR en prolongement.",
     "deep_p2": "Pavie et sa province dominent la ceinture sud. Le Rotonde di Garlasco est le mégaclub historique multi-salles de la région, avec un cenone servi à table, un buffet généreux et trois pistes de danse qui réunissent public jeune et adulte sous le même toit, si bien que les groupes mixtes n'ont jamais à se séparer. L'Oltrepo Pavese ajoute caves et agritourismes parmi les collines de Pinot Nero et de Bonarda pour une soirée plus calme, guidée par le vin. Depuis Famagosta, l'A7 Milan-Gênes ne demande que 25 à 35 minutes, ce qui rend le retour dans la nuit réaliste avec un conducteur désigné. Réservez tôt, car les meilleures tables près des pistes partent en premier, et confirmez le menu final avec notre équipe avant de payer par carte.",
-    "deep_p3": "La Franciacorta convient à ceux qui veulent une terre de bulles et de vraies pistes de danse. Number One Disco à Corte Franca est la célèbre arène multi-salles de la région, tandis que Qi Clubbing à Erbusco se trouve au cœur des caves DOCG. Villa Fenaroli Palace Hotel à Rezzato offre un cadre du dix-huitième siècle, avec tarifs et horaires confirmés directement avec l'hôtel à l'étape finale, car nous ne promettons aucun chiffre que nous ne pouvons vérifier. Ceux qui veulent une fin de soirée au bord du lac peuvent poursuivre vers JustMe Garda Lake à 20, 70 ou 130 EUR. Réservez dans la première moitié de décembre, choisissez une arrivée avant 22h30 et gardez votre confirmation de paiement par carte prête à l'entrée.",
+    "deep_p3": "La Franciacorta convient à ceux qui veulent une terre de bulles et de vraies pistes de danse. Number One Disco à Corte Franca est la célèbre arène multi-salles de la région, tandis que Qi Clubbing à Erbusco se trouve au cœur des caves DOCG. Villa Fenaroli Palace Hotel à Rezzato offre un cadre du dix-huitième siècle, avec tarifs et horaires confirmés directement avec l'hôtel à l'étape finale, car nous ne promettons aucun chiffre que nous ne pouvons vérifier. Ceux qui veulent une fin de soirée au bord du lac peuvent poursuivre vers JustMe Garda Lake à 25, 70 ou 130 EUR. Réservez dans la première moitié de décembre, choisissez une arrivée avant 22h30 et gardez votre confirmation de paiement par carte prête à l'entrée.",
     "h3_s1_t1": "Lieux et itinéraires en un coup d'œil",
     "thT1Formula": "Formule",
     "t1Rows": [
@@ -594,7 +594,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Lac de Garde",
         "formulaNote": "Final optionnel au bord du lac pour ceux qui poursuivent depuis la Franciacorta, avec trois niveaux de billet clairs",
-        "priceSummary": "20 / 70 / 130 EUR",
+        "priceSummary": "25 / 70 / 130 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -642,7 +642,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Amateurs de final au lac",
         "col2": "Poursuivez depuis la Franciacorta vers le Garde et choisissez le niveau de billet adapté à votre groupe",
-        "col3": "20 / 70 / 130 EUR, carte (20%)",
+        "col3": "25 / 70 / 130 EUR, carte (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -664,13 +664,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Corte Franca et Erbusco: deux clubs, une seule terre du vin",
     "s3_p1": "La Franciacorta s'étend entre Brescia et le lac d'Iseo, et son Nouvel An mêle vignobles et vie nocturne sérieuse. Number One Disco à Corte Franca est une arène historique multi-salles, très appréciée des groupes qui veulent des styles musicaux variés sous le même toit. Qi Clubbing à Erbusco appartient au cœur des caves DOCG, il attire donc ceux qui préfèrent trinquer avec des bulles locales plutôt qu'avec des bouteilles quelconques. Les deux lieux se remplissent vite et les meilleures tables disparaissent bien avant les fêtes. Choisissez la salle selon vos goûts musicaux, décidez qui conduit et terminez tôt le paiement par carte afin que la réservation soit fixée avant les dernières semaines de décembre.",
     "h3_s3_2": "Villa Fenaroli et la route vers le Garde",
-    "s3_p2": "Villa Fenaroli Palace Hotel à Rezzato offre un cadre du dix-huitième siècle à ceux qui préfèrent l'élégance à une piste bondée. Ses tarifs et horaires sont confirmés directement avec l'hôtel à l'étape finale, et nous le disons ouvertement plutôt que d'inventer des chiffres. Après la Franciacorta, certains groupes poursuivent vers le lac de Garde, où JustMe Garda Lake propose trois niveaux clairs à 20, 70 et 130 EUR. Rappelons que le Garde a son propre guide, il n'apparaît donc ici que comme option de prolongement. Quel que soit votre choix, gardez la soirée simple: un lieu principal, un plan de secours et un conducteur sobre jusqu'au retour.",
+    "s3_p2": "Villa Fenaroli Palace Hotel à Rezzato offre un cadre du dix-huitième siècle à ceux qui préfèrent l'élégance à une piste bondée. Ses tarifs et horaires sont confirmés directement avec l'hôtel à l'étape finale, et nous le disons ouvertement plutôt que d'inventer des chiffres. Après la Franciacorta, certains groupes poursuivent vers le lac de Garde, où JustMe Garda Lake propose trois niveaux clairs à 25, 70 et 130 EUR. Rappelons que le Garde a son propre guide, il n'apparaît donc ici que comme option de prolongement. Quel que soit votre choix, gardez la soirée simple: un lieu principal, un plan de secours et un conducteur sobre jusqu'au retour.",
     "h3_s3_3": "Points de comparaison en Franciacorta",
     "s3_bullets": [
       "Number One Disco à Corte Franca est l'arène historique multi-salles, parfaite pour les groupes qui veulent plusieurs styles musicaux la même nuit.",
       "Qi Clubbing à Erbusco se trouve parmi les caves DOCG, c'est le choix naturel des amateurs de bulles de Franciacorta.",
       "Villa Fenaroli Palace Hotel à Rezzato offre un cadre du dix-huitième siècle, avec tarifs et horaires confirmés directement avec l'hôtel.",
-      "JustMe Garda Lake sert de prolongement à 20, 70 ou 130 EUR, selon le niveau de billet que vous sélectionnez."
+      "JustMe Garda Lake sert de prolongement à 25, 70 ou 130 EUR, selon le niveau de billet que vous sélectionnez."
     ],
     "h2_s4": "Crémone, Lodi et la Bassa: clubs, châteaux et autoroutes",
     "h3_s4_1": "Juliette Club & Restaurant et Magika",
@@ -767,7 +767,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Gardasee, weiter ab Franciacorta",
         "formulaNote": "Optionale Weiterfahrt vom Franciacorta zum See, mit drei Preisstufen für unterschiedliche Budgets.",
-        "priceSummary": "20 / 70 / 130 EUR, Karte (20%)",
+        "priceSummary": "25 / 70 / 130 EUR, Karte (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -814,8 +814,8 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       },
       {
         "col1": "Wer den Gardasee anhängen will",
-        "col2": "Nach Franciacorta weiter zum See reisen und die Stufen 20, 70 oder 130 EUR je nach Wunsch auswählen.",
-        "col3": "20 / 70 / 130 EUR, Karte (20%)",
+        "col2": "Nach Franciacorta weiter zum See reisen und die Stufen 25, 70 oder 130 EUR je nach Wunsch auswählen.",
+        "col3": "25 / 70 / 130 EUR, Karte (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Gardasee ansehen"
@@ -837,13 +837,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Zwischen Weinbergen und großen Tanzflächen",
     "s3_p1": "Franciacorta verbindet Spumante und Nachtleben auf kleinem Raum. Die Number One Disco in Corte Franca ist eine traditionsreiche Arena mit mehreren Bereichen, der Qi Clubbing in Erbusco liegt mitten in den DOCG-Weingütern und zieht Paare wie Freundesgruppen an. Beide Adressen füllen sich in der Silvesternacht schnell, deshalb lohnt es sich, einen Tisch frühzeitig zu sichern. Preise nennen wir erst nach Bestätigung durch den Betreiber, damit Sie keine Überraschung erleben. Gezahlt wird ausschließlich per Karte auf nightlifemilan.com mit Servizio di Conciergerie & Transaction Fees (20%).",
     "h3_s3_2": "Villa Fenaroli und die Weiterfahrt nach Garda",
-    "s3_p2": "Das Villa Fenaroli Palace Hotel in Rezzato ist eine historische Residenz aus dem achtzehnten Jahrhundert und eignet sich für Gäste, die ein elegantes Ambiente einem reinen Clubabend vorziehen. Preisliste und Uhrzeiten werden erst in der finalen Bestätigung mit dem Hotel genannt. Wer nach dem Abendessen noch weiterziehen will, erreicht von Franciacorta aus JustMe Garda Lake, wo die Stufen 20, 70 und 130 EUR zur Wahl stehen. Den Gardasee behandeln wir hier nur als Fortsetzung, die vollständige Beschreibung finden Sie in unserer eigenen Gardasee-Anleitung.",
+    "s3_p2": "Das Villa Fenaroli Palace Hotel in Rezzato ist eine historische Residenz aus dem achtzehnten Jahrhundert und eignet sich für Gäste, die ein elegantes Ambiente einem reinen Clubabend vorziehen. Preisliste und Uhrzeiten werden erst in der finalen Bestätigung mit dem Hotel genannt. Wer nach dem Abendessen noch weiterziehen will, erreicht von Franciacorta aus JustMe Garda Lake, wo die Stufen 25, 70 und 130 EUR zur Wahl stehen. Den Gardasee behandeln wir hier nur als Fortsetzung, die vollständige Beschreibung finden Sie in unserer eigenen Gardasee-Anleitung.",
     "h3_s3_3": "Franciacorta im Vergleich",
     "s3_bullets": [
       "Number One Disco in Corte Franca ist die erste Wahl für große Gruppen, die ihre Nacht auf mehreren Tanzflächen verbringen wollen.",
       "Qi Clubbing in Erbusco verbindet Weingut-Atmosphäre mit Clubprogramm und passt zu Gästen, die Wert auf einen stimmungsvollen Rahmen legen.",
       "Villa Fenaroli Palace Hotel in Rezzato bietet historischen Charme, aber Preisliste und Uhrzeiten stehen erst nach der Bestätigung des Hauses fest.",
-      "JustMe Garda Lake ist nur eine Weiterfahrtoption mit den drei Stufen 20, 70 und 130 EUR, nicht der Mittelpunkt dieser Seite."
+      "JustMe Garda Lake ist nur eine Weiterfahrtoption mit den drei Stufen 25, 70 und 130 EUR, nicht der Mittelpunkt dieser Seite."
     ],
     "h2_s4": "Cremona, Lodi und die Bassa Lombarda: Juliette, Magika und die Schlösser",
     "h3_s4_1": "Juliette Club & Restaurant und Magika",
@@ -940,7 +940,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Lago de Garda, depois da Franciacorta",
         "formulaNote": "Opção de continuar a viagem da Franciacorta até ao lago, com três níveis de preço para orçamentos diferentes.",
-        "priceSummary": "20 / 70 / 130 EUR, cartão (20%)",
+        "priceSummary": "25 / 70 / 130 EUR, cartão (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -987,8 +987,8 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       },
       {
         "col1": "Quem quer juntar o Lago de Garda",
-        "col2": "Depois da Franciacorta siga para o lago e escolha o nível de 20, 70 ou 130 EUR conforme o desejo.",
-        "col3": "20 / 70 / 130 EUR, cartão (20%)",
+        "col2": "Depois da Franciacorta siga para o lago e escolha o nível de 25, 70 ou 130 EUR conforme o desejo.",
+        "col3": "25 / 70 / 130 EUR, cartão (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Ver o Lago de Garda"
@@ -1010,13 +1010,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Entre vinhas e grandes pistas de dança",
     "s3_p1": "A Franciacorta junta espumante e vida noturna num espaço pequeno. A Number One Disco, em Corte Franca, é uma arena histórica com várias áreas, e o Qi Clubbing, em Erbusco, fica no meio das adegas DOCG e atrai casais e grupos de amigos. Ambos enchem depressa na noite de Réveillon, por isso convém garantir a mesa com antecedência. Só indicamos preços depois da confirmação do operador, para que não haja surpresas. O pagamento é exclusivamente por cartão em nightlifemilan.com, com Servizio di Conciergerie & Transaction Fees (20%), e a confirmação chega logo a seguir.",
     "h3_s3_2": "Villa Fenaroli e a continuação para o Garda",
-    "s3_p2": "O Villa Fenaroli Palace Hotel, em Rezzato, é uma residência histórica do século dezoito, adequada a quem prefere um ambiente elegante a uma noite apenas de clube. A tabela de preços e os horários só são comunicados na confirmação final com o hotel. Quem quer continuar depois do jantar chega da Franciacorta ao JustMe Garda Lake, onde pode escolher os níveis de 20, 70 e 130 EUR. Tratamos o Garda aqui apenas como seguimento da viagem, e a descrição completa está no nosso guia dedicado ao lago, sem repetir o conteúdo.",
+    "s3_p2": "O Villa Fenaroli Palace Hotel, em Rezzato, é uma residência histórica do século dezoito, adequada a quem prefere um ambiente elegante a uma noite apenas de clube. A tabela de preços e os horários só são comunicados na confirmação final com o hotel. Quem quer continuar depois do jantar chega da Franciacorta ao JustMe Garda Lake, onde pode escolher os níveis de 25, 70 e 130 EUR. Tratamos o Garda aqui apenas como seguimento da viagem, e a descrição completa está no nosso guia dedicado ao lago, sem repetir o conteúdo.",
     "h3_s3_3": "Franciacorta em comparação",
     "s3_bullets": [
       "A Number One Disco, em Corte Franca, é a primeira escolha para grupos grandes que querem passar a noite em várias pistas de dança.",
       "O Qi Clubbing, em Erbusco, combina ambiente de adega com programa de clube e serve quem valoriza um cenário com atmosfera.",
       "O Villa Fenaroli Palace Hotel, em Rezzato, oferece charme histórico, mas tabela de preços e horários só ficam fixos após a confirmação da casa.",
-      "O JustMe Garda Lake é apenas uma opção de continuação com os três níveis 20, 70 e 130 EUR, não o centro desta página."
+      "O JustMe Garda Lake é apenas uma opção de continuação com os três níveis 25, 70 e 130 EUR, não o centro desta página."
     ],
     "h2_s4": "Cremona, Lodi e a Bassa Lombarda: Juliette, Magika e os castelos",
     "h3_s4_1": "Juliette Club & Restaurant e Magika",
@@ -1113,7 +1113,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Gardameer, vervolg na Franciacorta",
         "formulaNote": "Optionele doorreis van Franciacorta naar het meer, met drie prijsniveaus voor verschillende budgetten.",
-        "priceSummary": "20 / 70 / 130 EUR, kaart (20%)",
+        "priceSummary": "25 / 70 / 130 EUR, kaart (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1160,8 +1160,8 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       },
       {
         "col1": "Wie het Gardameer wil toevoegen",
-        "col2": "Reis na Franciacorta door naar het meer en kies het niveau van 20, 70 of 130 EUR naar wens.",
-        "col3": "20 / 70 / 130 EUR, kaart (20%)",
+        "col2": "Reis na Franciacorta door naar het meer en kies het niveau van 25, 70 of 130 EUR naar wens.",
+        "col3": "25 / 70 / 130 EUR, kaart (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Gardameer bekijken"
@@ -1183,13 +1183,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Tussen wijngaarden en grote dansvloeren",
     "s3_p1": "Franciacorta combineert bubbels en nachtleven op kleine schaal. De Number One Disco in Corte Franca is een historische arena met meerdere zones, en Qi Clubbing in Erbusco ligt midden in de DOCG-wijngaarden en trekt koppels en vriendengroepen aan. Beide adressen lopen op oudejaarsavond snel vol, dus een tafel op tijd vastleggen loont. Prijzen noemen we pas na bevestiging door de uitbater, zodat je niet voor verrassingen komt te staan. Betalen gebeurt uitsluitend met kaart op nightlifemilan.com, met Servizio di Conciergerie & Transaction Fees (20%), en de bevestiging volgt direct.",
     "h3_s3_2": "Villa Fenaroli en de doorreis naar Garda",
-    "s3_p2": "Het Villa Fenaroli Palace Hotel in Rezzato is een historische residentie uit de achttiende eeuw, geschikt voor gasten die een elegante sfeer verkiezen boven een pure clubavond. Prijslijst en tijden worden pas in de laatste bevestiging met het hotel gemeld. Wie na het diner nog verder wil, bereikt vanuit Franciacorta JustMe Garda Lake, waar de niveaus 20, 70 en 130 EUR beschikbaar zijn. Het Gardameer behandelen we hier alleen als vervolg van de reis, de volledige beschrijving vind je in onze aparte gids voor het meer, zonder herhaling.",
+    "s3_p2": "Het Villa Fenaroli Palace Hotel in Rezzato is een historische residentie uit de achttiende eeuw, geschikt voor gasten die een elegante sfeer verkiezen boven een pure clubavond. Prijslijst en tijden worden pas in de laatste bevestiging met het hotel gemeld. Wie na het diner nog verder wil, bereikt vanuit Franciacorta JustMe Garda Lake, waar de niveaus 25, 70 en 130 EUR beschikbaar zijn. Het Gardameer behandelen we hier alleen als vervolg van de reis, de volledige beschrijving vind je in onze aparte gids voor het meer, zonder herhaling.",
     "h3_s3_3": "Franciacorta vergeleken",
     "s3_bullets": [
       "Number One Disco in Corte Franca is de eerste keuze voor grote groepen die de nacht op meerdere dansvloeren willen doorbrengen.",
       "Qi Clubbing in Erbusco combineert wijngaardsfeer met clubprogramma en past bij gasten die een sfeervolle omgeving belangrijk vinden.",
       "Villa Fenaroli Palace Hotel in Rezzato biedt historische charme, maar prijslijst en tijden liggen pas vast na bevestiging door het huis.",
-      "JustMe Garda Lake is slechts een doorreisoptie met de drie niveaus 20, 70 en 130 EUR, niet het middelpunt van deze pagina."
+      "JustMe Garda Lake is slechts een doorreisoptie met de drie niveaus 25, 70 en 130 EUR, niet het middelpunt van deze pagina."
     ],
     "h2_s4": "Cremona, Lodi en de Bassa Lombarda: Juliette, Magika en de kastelen",
     "h3_s4_1": "Juliette Club & Restaurant en Magika",
@@ -1286,7 +1286,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Озеро Гарда, продолжение после Франчакорты",
         "formulaNote": "Необязательное продолжение пути от Франчакорты к озеру, три уровня цен для разных бюджетов.",
-        "priceSummary": "20 / 70 / 130 EUR, карта (20%)",
+        "priceSummary": "25 / 70 / 130 EUR, карта (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1333,8 +1333,8 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       },
       {
         "col1": "Тем, кто хочет добавить озеро Гарда",
-        "col2": "После Франчакорты поезжайте дальше к озеру и выберите уровень 20, 70 или 130 EUR по желанию.",
-        "col3": "20 / 70 / 130 EUR, карта (20%)",
+        "col2": "После Франчакорты поезжайте дальше к озеру и выберите уровень 25, 70 или 130 EUR по желанию.",
+        "col3": "25 / 70 / 130 EUR, карта (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Посмотреть озеро Гарда"
@@ -1356,13 +1356,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Между виноградниками и большими танцполами",
     "s3_p1": "Франчакорта соединяет игристое вино и ночную жизнь на небольшом пространстве. Number One Disco в Корте-Франка - историческая арена с несколькими зонами, а Qi Clubbing в Эрбуско расположен прямо среди виноградников DOCG и привлекает пары и компании друзей. Оба адреса быстро заполняются в новогоднюю ночь, поэтому столик выгодно закрепить заранее. Цены мы называем только после подтверждения от организатора, чтобы вас не ждали неожиданности. Оплата проходит исключительно картой на сайте nightlifemilan.com с Servizio di Conciergerie & Transaction Fees (20%), а подтверждение приходит сразу.",
     "h3_s3_2": "Villa Fenaroli и продолжение пути к Гарде",
-    "s3_p2": "Villa Fenaroli Palace Hotel в Реццато - историческая резиденция восемнадцатого века, подходящая гостям, которые предпочитают элегантную обстановку обычному клубному вечеру. Прайс-лист и время начала сообщаются только в финальном подтверждении вместе с отелем. Тот, кто хочет продолжить после ужина, из Франчакорты доберется до JustMe Garda Lake, где доступны уровни 20, 70 и 130 EUR. Озеро Гарда мы рассматриваем здесь только как продолжение маршрута, а полное описание находится в нашем отдельном путеводителе по озеру без повторения материала.",
+    "s3_p2": "Villa Fenaroli Palace Hotel в Реццато - историческая резиденция восемнадцатого века, подходящая гостям, которые предпочитают элегантную обстановку обычному клубному вечеру. Прайс-лист и время начала сообщаются только в финальном подтверждении вместе с отелем. Тот, кто хочет продолжить после ужина, из Франчакорты доберется до JustMe Garda Lake, где доступны уровни 25, 70 и 130 EUR. Озеро Гарда мы рассматриваем здесь только как продолжение маршрута, а полное описание находится в нашем отдельном путеводителе по озеру без повторения материала.",
     "h3_s3_3": "Франчакорта в сравнении",
     "s3_bullets": [
       "Number One Disco в Корте-Франка - первый выбор для больших компаний, которые хотят провести ночь на нескольких танцполах.",
       "Qi Clubbing в Эрбуско соединяет атмосферу виноградников с клубной программой и подходит тем, кому важна красивая обстановка.",
       "Villa Fenaroli Palace Hotel в Реццато дарит исторический шарм, но прайс-лист и время начала фиксируются только после подтверждения отеля.",
-      "JustMe Garda Lake - всего лишь вариант продолжения с тремя уровнями 20, 70 и 130 EUR, а не центр этой страницы."
+      "JustMe Garda Lake - всего лишь вариант продолжения с тремя уровнями 25, 70 и 130 EUR, а не центр этой страницы."
     ],
     "h2_s4": "Кремона, Лоди и Нижняя Ломбардия: Juliette, Magika и замки",
     "h3_s4_1": "Juliette Club & Restaurant и Magika",
@@ -1441,7 +1441,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Garda Gölü",
         "formulaNote": "Franciacorta'dan sonra devam edilebilecek göl kenarı seçeneği, üç kademeli giriş",
-        "priceSummary": "20 / 70 / 130 EUR, (20%) kart",
+        "priceSummary": "25 / 70 / 130 EUR, (20%) kart",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1507,7 +1507,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Göl kenarı arayanlar",
         "col2": "Franciacorta'dan sonra Garda'ya geçmek isteyen gruplar JustMe Garda Lake girişlerini önceden kartla ayırtmalı",
-        "col3": "20 / 70 / 130 EUR, (20%) kart",
+        "col3": "25 / 70 / 130 EUR, (20%) kart",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1529,13 +1529,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Corte Franca ve Erbusco geceleri",
     "s3_p1": "Franciacorta, Brescia ile Iseo Gölü arasında uzanan ve köpüklü şarabıyla tanınan bir bölgedir; yılbaşında da gece hayatı bu kimliği yansıtır. Corte Franca'daki Number One Disco, bölgenin tarihi çok salonlu arenası olarak yıllardır büyük kalabalıkları ağırlar. Erbusco'daki Qi Clubbing ise Franciacorta DOCG mahzenlerinin tam merkezinde, daha şık ve butik bir gece atmosferi sunar. İki mekanda da masa ayırtmak, gece yarısı şampanya yerine yerel köpüklü şarabı rahatça yudumlamanın en kolay yoludur. Kesin giriş ve masa fiyatları onay aşamasında paylaşılır ve kartla ödenir.",
     "h3_s3_2": "Villa Fenaroli ve Garda'ya devam",
-    "s3_p2": "Rezzato'daki Villa Fenaroli Palace Hotel, on sekizinci yüzyıldan kalma tarihi bir konak olarak yılbaşı için zarif bir çerçeve sunar. Güncel liste fiyatı ve saatler, otelle yapılacak son teyit sırasında kesinleşir; bu nedenle burada rakam verilmez. Gecenin devamını isteyenler için Garda Gölü yakındır: JustMe Garda Lake üç kademeli girişle 20, 70 ve 130 EUR seçenekleri sunar. Garda rehberi ayrı bir yazının konusudur; bu sayfada yalnızca Franciacorta'dan sonra devam edilebilecek bir seçenek olarak anılır. Gece boyunca ulaşım için şoför ya da otel konaklaması planlamak en güvenlisidir.",
+    "s3_p2": "Rezzato'daki Villa Fenaroli Palace Hotel, on sekizinci yüzyıldan kalma tarihi bir konak olarak yılbaşı için zarif bir çerçeve sunar. Güncel liste fiyatı ve saatler, otelle yapılacak son teyit sırasında kesinleşir; bu nedenle burada rakam verilmez. Gecenin devamını isteyenler için Garda Gölü yakındır: JustMe Garda Lake üç kademeli girişle 25, 70 ve 130 EUR seçenekleri sunar. Garda rehberi ayrı bir yazının konusudur; bu sayfada yalnızca Franciacorta'dan sonra devam edilebilecek bir seçenek olarak anılır. Gece boyunca ulaşım için şoför ya da otel konaklaması planlamak en güvenlisidir.",
     "h3_s3_3": "Franciacorta seçeneklerini karşılaştırın",
     "s3_bullets": [
       "Number One Disco, Corte Franca'da bölgenin tarihi çok salonlu arenasıdır ve büyük gruplar için geniş masa seçenekleri sunar.",
       "Qi Clubbing, Erbusco'da Franciacorta DOCG mahzenlerinin kalbinde yer alır ve daha şık, butik bir gece atmosferi vaat eder.",
       "Villa Fenaroli Palace Hotel, Rezzato'da tarihi bir konaktır ve fiyat listesi ile saatler otelle son teyitte netleşir.",
-      "JustMe Garda Lake, Franciacorta sonrası devam seçeneği olarak 20, 70 ve 130 EUR kademeleriyle kartla rezerve edilebilir."
+      "JustMe Garda Lake, Franciacorta sonrası devam seçeneği olarak 25, 70 ve 130 EUR kademeleriyle kartla rezerve edilebilir."
     ],
     "h2_s4": "Cremona, Lodi ve Bassa Lombarda: kaleler ve kulüpler",
     "h3_s4_1": "Juliette Club & Restaurant ve Magika",
@@ -1556,7 +1556,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "faq1_q": "Pavia, Cremona ve Lodi yılbaşı için kapalı masa neden gerekli?",
     "faq1_a": "Aralık gecesinde Po Ovası soğuk ve sisli olur, restoranlar saat 22:30'dan sonra dolar ve ücretsiz meydanlarda oturacak yer bulunmaz. Kapalı bir masa sıcak, güvenli ve garantili bir yer sağlar. Fiyatlar onayda paylaşılır ve ödeme kartla, (20%) hizmet ücretiyle yapılır.",
     "faq2_q": "Franciacorta'dan sonra Garda Gölü'ne geçilebilir mi?",
-    "faq2_a": "Evet, JustMe Garda Lake Franciacorta'dan sonra devam edilebilecek bir seçenektir ve giriş kademeleri 20, 70 ve 130 EUR olarak belirtilir. Garda ayrı bir rehberde ayrıntılı anlatılır. Ödeme nightlifemilan.com üzerinden kartla yapılır ve (20%) Servis Concierge ve İşlem Ücretleri eklenir.",
+    "faq2_a": "Evet, JustMe Garda Lake Franciacorta'dan sonra devam edilebilecek bir seçenektir ve giriş kademeleri 25, 70 ve 130 EUR olarak belirtilir. Garda ayrı bir rehberde ayrıntılı anlatılır. Ödeme nightlifemilan.com üzerinden kartla yapılır ve (20%) Servis Concierge ve İşlem Ücretleri eklenir.",
     "faq3_q": "Castello di Malpaga ve Castello di Chignolo Po yılbaşı için uygun mu?",
     "faq3_a": "Castello di Malpaga 31 Aralık'ta resmen kapalıdır, bu yüzden önerilmez. Castello di Chignolo Po için ise programın güncellemesi sürmektedir ve kesin bilgi onaydan sonra paylaşılır. Alternatif olarak Juliette Club & Restaurant ile Magika Cremona ve Lodi hattında kartla ayırtılabilir, ücret (20%) olarak gösterilir."
   },
@@ -1614,7 +1614,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "加尔达湖",
         "formulaNote": "离开弗朗恰科尔塔后可继续前往的湖畔选择，设有三档入场价格",
-        "priceSummary": "20 / 70 / 130 EUR，刷卡 (20%)",
+        "priceSummary": "25 / 70 / 130 EUR，刷卡 (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1680,7 +1680,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "喜欢湖景的宾客",
         "col2": "想从弗朗恰科尔塔继续前往加尔达湖的团体，应提前刷卡预订 JustMe Garda Lake 的入场票",
-        "col3": "20 / 70 / 130 EUR，刷卡 (20%)",
+        "col3": "25 / 70 / 130 EUR，刷卡 (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1702,13 +1702,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "科尔泰弗兰卡与埃尔布斯科之夜",
     "s3_p1": "弗朗恰科尔塔位于布雷西亚与伊塞奥湖之间，以气泡酒闻名，跨年夜的夜生活也带着同样的气质。科尔泰弗兰卡的 Number One Disco 是当地历史悠久的多厅夜场，多年来接待着大规模人群。埃尔布斯科的 Qi Clubbing 则位于弗朗恰科尔塔 DOCG 酒庄的中心，氛围更加精致而小巧。在这两处预订桌位，是零点时轻松品尝本地气泡酒、而不必挤在吧台前的最简单方式。具体的入场与桌位价格会在确认阶段提供，并通过刷卡支付，整个流程清晰透明。",
     "h3_s3_2": "Villa Fenaroli 与继续前往加尔达湖",
-    "s3_p2": "雷扎托的 Villa Fenaroli Palace Hotel 是十八世纪的历史庄园，为跨年夜提供优雅的背景。最新价目表与时间将在与酒店最终确认时敲定，因此这里不给出数字。如果您希望把夜晚延续得更久，加尔达湖就在不远处：JustMe Garda Lake 设有三档入场价格，分别为 20、70 与 130 EUR。加尔达湖的详细内容属于另一篇指南，本页仅把它作为离开弗朗恰科尔塔之后的延伸选择。整晚的交通安排，最稳妥的做法是指定司机，或者直接预订酒店住宿。",
+    "s3_p2": "雷扎托的 Villa Fenaroli Palace Hotel 是十八世纪的历史庄园，为跨年夜提供优雅的背景。最新价目表与时间将在与酒店最终确认时敲定，因此这里不给出数字。如果您希望把夜晚延续得更久，加尔达湖就在不远处：JustMe Garda Lake 设有三档入场价格，分别为 25、70 与 130 EUR。加尔达湖的详细内容属于另一篇指南，本页仅把它作为离开弗朗恰科尔塔之后的延伸选择。整晚的交通安排，最稳妥的做法是指定司机，或者直接预订酒店住宿。",
     "h3_s3_3": "比较弗朗恰科尔塔的选择",
     "s3_bullets": [
       "Number One Disco 位于科尔泰弗兰卡，是当地历史悠久的多厅夜场，为大型团体提供宽敞的桌位选择与多样的音乐空间。",
       "Qi Clubbing 位于埃尔布斯科，处在弗朗恰科尔塔 DOCG 酒庄的核心，夜晚氛围更精致，也更适合小型聚会。",
       "Villa Fenaroli Palace Hotel 位于雷扎托，是十八世纪历史庄园，价目表与时间需与酒店做最终确认后才能公布。",
-      "JustMe Garda Lake 可作为离开弗朗恰科尔塔后的延伸选择，三档入场价格为 20、70 与 130 EUR，可刷卡预订。"
+      "JustMe Garda Lake 可作为离开弗朗恰科尔塔后的延伸选择，三档入场价格为 25、70 与 130 EUR，可刷卡预订。"
     ],
     "h2_s4": "克雷莫纳、洛迪与下伦巴第：城堡与夜总会",
     "h3_s4_1": "Juliette Club & Restaurant 与 Magika",
@@ -1729,7 +1729,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "faq1_q": "为什么帕维亚、克雷莫纳与洛迪的跨年夜需要预订室内桌位？",
     "faq1_a": "十二月的波河平原寒冷多雾，餐厅在晚上 22:30 之后基本客满，免费广场上也很难找到座位。室内桌位能保证温暖、安全且有保障的位置。价格在确认时提供，支付仅限刷卡，并加收礼宾服务与交易费用 (20%)。",
     "faq2_q": "从弗朗恰科尔塔可以继续前往加尔达湖吗？",
-    "faq2_a": "可以，JustMe Garda Lake 是离开弗朗恰科尔塔之后的延伸选择，入场价格分为 20、70 与 130 EUR 三档。加尔达湖的详细内容在另一篇指南中介绍。付款在 nightlifemilan.com 刷卡完成，并加收礼宾服务与交易费用 (20%)。",
+    "faq2_a": "可以，JustMe Garda Lake 是离开弗朗恰科尔塔之后的延伸选择，入场价格分为 25、70 与 130 EUR 三档。加尔达湖的详细内容在另一篇指南中介绍。付款在 nightlifemilan.com 刷卡完成，并加收礼宾服务与交易费用 (20%)。",
     "faq3_q": "Castello di Malpaga 与 Castello di Chignolo Po 适合跨年吗？",
     "faq3_a": "Castello di Malpaga 在12月31日正式关闭，因此不推荐。Castello di Chignolo Po 的节目仍在更新，确认后才会公布。作为替代，您可以在克雷莫纳和洛迪一带刷卡预订 Juliette Club & Restaurant 或 Magika，费用以 (20%) 标明。"
   },
@@ -1787,7 +1787,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "بحيرة غاردا",
         "formulaNote": "خيار على ضفة البحيرة لمواصلة السهرة بعد فرانشاكورتا، بثلاث فئات للدخول",
-        "priceSummary": "20 / 70 / 130 EUR، بطاقة (20%)",
+        "priceSummary": "25 / 70 / 130 EUR، بطاقة (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1853,7 +1853,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "من يفضلون البحيرة",
         "col2": "المجموعات التي تريد مواصلة السهرة من فرانشاكورتا إلى غاردا عليها حجز دخول JustMe Garda Lake مسبقا بالبطاقة",
-        "col3": "20 / 70 / 130 EUR، بطاقة (20%)",
+        "col3": "25 / 70 / 130 EUR، بطاقة (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -1875,13 +1875,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "ليالي كورتي فرانكا وإيربوسكو",
     "s3_p1": "تمتد فرانشاكورتا بين بريشيا وبحيرة إيزيو، وتشتهر بنبيذها الفوار، وتحمل حياتها الليلية في رأس السنة الطابع نفسه. يعد Number One Disco في كورتي فرانكا ساحة سهر تاريخية متعددة القاعات تستقبل الحشود الكبيرة منذ سنوات طويلة. أما Qi Clubbing في إيربوسكو فيقع في قلب أقبية فرانشاكورتا DOCG ويقدم أجواء أكثر أناقة وخصوصية. حجز طاولة في أي من المكانين هو أسهل طريقة لتذوق النبيذ الفوار المحلي عند منتصف الليل دون الازدحام عند البار. تصلكم أسعار الدخول والطاولات النهائية عند التأكيد، ويتم الدفع بالبطاقة بخطوات واضحة وشفافة.",
     "h3_s3_2": "Villa Fenaroli والمتابعة إلى غاردا",
-    "s3_p2": "يشكل Villa Fenaroli Palace Hotel في ريتسو، وهو قصر تاريخي من القرن الثامن عشر، إطارا أنيقا لليلة رأس السنة. يتم حسم قائمة الأسعار الحالية والمواعيد عند التأكيد النهائي مع الفندق، ولذلك لا نذكر أرقاما هنا. ولمن يرغب في إطالة السهرة، فبحيرة غاردا قريبة، إذ يقدم JustMe Garda Lake ثلاث فئات للدخول بسعر 20 و70 و130 EUR. تفاصيل غاردا تنتمي إلى دليل آخر، وتذكر هذه الصفحة المكان فقط كخيار لمواصلة السهرة بعد فرانشاكورتا. وأضمن طريقة للتنقل ليلا هي تعيين سائق أو حجز إقامة في فندق.",
+    "s3_p2": "يشكل Villa Fenaroli Palace Hotel في ريتسو، وهو قصر تاريخي من القرن الثامن عشر، إطارا أنيقا لليلة رأس السنة. يتم حسم قائمة الأسعار الحالية والمواعيد عند التأكيد النهائي مع الفندق، ولذلك لا نذكر أرقاما هنا. ولمن يرغب في إطالة السهرة، فبحيرة غاردا قريبة، إذ يقدم JustMe Garda Lake ثلاث فئات للدخول بسعر 25 و70 و130 EUR. تفاصيل غاردا تنتمي إلى دليل آخر، وتذكر هذه الصفحة المكان فقط كخيار لمواصلة السهرة بعد فرانشاكورتا. وأضمن طريقة للتنقل ليلا هي تعيين سائق أو حجز إقامة في فندق.",
     "h3_s3_3": "قارنوا خيارات فرانشاكورتا",
     "s3_bullets": [
       "Number One Disco في كورتي فرانكا ساحة سهر تاريخية متعددة القاعات تتيح خيارات طاولات واسعة للمجموعات الكبيرة وأنماطا موسيقية متنوعة.",
       "Qi Clubbing في إيربوسكو يقع في قلب أقبية فرانشاكورتا DOCG ويقدم أجواء ليلية أكثر أناقة وملاءمة للتجمعات الصغيرة.",
       "Villa Fenaroli Palace Hotel في ريتسو قصر تاريخي من القرن الثامن عشر، وقائمة أسعاره ومواعيده لا تنشر قبل التأكيد النهائي.",
-      "JustMe Garda Lake خيار لمواصلة السهرة بعد فرانشاكورتا بفئات 20 و70 و130 EUR، ويمكن حجزه مسبقا بالبطاقة."
+      "JustMe Garda Lake خيار لمواصلة السهرة بعد فرانشاكورتا بفئات 25 و70 و130 EUR، ويمكن حجزه مسبقا بالبطاقة."
     ],
     "h2_s4": "كريمونا ولودي وجنوب لومبارديا: القلاع والنوادي",
     "h3_s4_1": "Juliette Club & Restaurant وMagika",
@@ -1902,7 +1902,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "faq1_q": "لماذا تلزم طاولة مغطاة في رأس السنة ببافيا وكريمونا ولودي؟",
     "faq1_a": "ليل ديسمبر في سهل البو بارد وضبابي، والمطاعم تمتلئ بعد الساعة 22:30، ولا يوجد مكان للجلوس في الساحات المجانية. الطاولة المغطاة تضمن مكانا دافئا وآمنا ومؤكدا. تصلكم الأسعار عند التأكيد، ويتم الدفع بالبطاقة فقط مع رسم خدمة (20%).",
     "faq2_q": "هل يمكن الانتقال من فرانشاكورتا إلى بحيرة غاردا؟",
-    "faq2_a": "نعم، يعد JustMe Garda Lake خيارا لمواصلة السهرة بعد فرانشاكورتا، وتبلغ فئات الدخول 20 و70 و130 EUR. تفاصيل غاردا في دليل منفصل. يتم الدفع بالبطاقة عبر nightlifemilan.com مع إضافة خدمة الكونسيرج ورسوم المعاملات (20%).",
+    "faq2_a": "نعم، يعد JustMe Garda Lake خيارا لمواصلة السهرة بعد فرانشاكورتا، وتبلغ فئات الدخول 25 و70 و130 EUR. تفاصيل غاردا في دليل منفصل. يتم الدفع بالبطاقة عبر nightlifemilan.com مع إضافة خدمة الكونسيرج ورسوم المعاملات (20%).",
     "faq3_q": "هل تصلح قلعتا Malpaga وChignolo Po لرأس السنة؟",
     "faq3_a": "Castello di Malpaga مغلقة رسميا في 31 ديسمبر، لذلك لا ننصح بها. أما برنامج Castello di Chignolo Po فما زال قيد التحديث، وتنشر المعلومات بعد التأكيد. وكبديل يمكن حجز Juliette Club & Restaurant أو Magika في كريمونا ولودي بالبطاقة، والرسوم معلنة بصيغة (20%)."
   },
@@ -1960,7 +1960,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
         "venueLabel": "JustMe Garda Lake",
         "district": "Jezioro Garda",
         "formulaNote": "Opcja nad jeziorem na dalszy ciąg nocy po Franciacorcie, z trzema progami wejścia",
-        "priceSummary": "20 / 70 / 130 EUR, karta (20%)",
+        "priceSummary": "25 / 70 / 130 EUR, karta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -2026,7 +2026,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
       {
         "col1": "Fani widoku na jezioro",
         "col2": "Grupy chcące jechać z Franciacorty nad Gardę powinny wcześniej zarezerwować wejścia do JustMe Garda Lake kartą",
-        "col3": "20 / 70 / 130 EUR, karta (20%)",
+        "col3": "25 / 70 / 130 EUR, karta (20%)",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -2048,13 +2048,13 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "h3_s3_1": "Noce w Corte Franca i Erbusco",
     "s3_p1": "Franciacorta leży między Brescią a jeziorem Iseo i słynie z musującego wina, a jej sylwestrowe życie nocne ma ten sam charakter. Number One Disco w Corte Franca to historyczna wielosalowa arena, która od lat przyjmuje duże tłumy. Qi Clubbing w Erbusco znajduje się natomiast w sercu winnic Franciacorta DOCG i oferuje bardziej elegancką, butikową atmosferę. Rezerwacja stolika w każdym z tych miejsc to najprostszy sposób, by o północy spokojnie spróbować lokalnego wina musującego bez przepychania się przy barze. Ostateczne ceny wejść i stolików dostajecie przy potwierdzeniu, a płatność odbywa się kartą w przejrzystych krokach.",
     "h3_s3_2": "Villa Fenaroli i dalej nad Gardę",
-    "s3_p2": "Villa Fenaroli Palace Hotel w Rezzato, osiemnastowieczna rezydencja, daje eleganckie tło dla sylwestrowej nocy. Aktualny cennik i godziny ustala się przy ostatecznym potwierdzeniu z hotelem, dlatego nie podajemy tu liczb. Dla tych, którzy chcą przedłużyć wieczór, jezioro Garda leży blisko: JustMe Garda Lake oferuje trzy progi wejścia, 20, 70 i 130 EUR. Szczegóły dotyczące Gardy należą do osobnego przewodnika, a ta strona wymienia to miejsce tylko jako opcję na dalszy ciąg nocy po Franciacorcie. Najbezpieczniejszym rozwiązaniem na nocny transport jest wyznaczony kierowca albo rezerwacja noclegu w hotelu.",
+    "s3_p2": "Villa Fenaroli Palace Hotel w Rezzato, osiemnastowieczna rezydencja, daje eleganckie tło dla sylwestrowej nocy. Aktualny cennik i godziny ustala się przy ostatecznym potwierdzeniu z hotelem, dlatego nie podajemy tu liczb. Dla tych, którzy chcą przedłużyć wieczór, jezioro Garda leży blisko: JustMe Garda Lake oferuje trzy progi wejścia, 25, 70 i 130 EUR. Szczegóły dotyczące Gardy należą do osobnego przewodnika, a ta strona wymienia to miejsce tylko jako opcję na dalszy ciąg nocy po Franciacorcie. Najbezpieczniejszym rozwiązaniem na nocny transport jest wyznaczony kierowca albo rezerwacja noclegu w hotelu.",
     "h3_s3_3": "Porównajcie opcje we Franciacorcie",
     "s3_bullets": [
       "Number One Disco w Corte Franca to historyczna wielosalowa arena, która daje szerokie możliwości stolików dużym grupom i różne klimaty muzyczne.",
       "Qi Clubbing w Erbusco leży w sercu winnic Franciacorta DOCG i oferuje elegantszą noc, lepszą dla mniejszych, bardziej kameralnych spotkań.",
       "Villa Fenaroli Palace Hotel w Rezzato to osiemnastowieczna rezydencja, a jej cennik i godziny ogłaszamy dopiero po ostatecznym potwierdzeniu z hotelem.",
-      "JustMe Garda Lake to opcja na dalszy ciąg nocy po Franciacorcie w progach 20, 70 i 130 EUR, którą można zarezerwować kartą."
+      "JustMe Garda Lake to opcja na dalszy ciąg nocy po Franciacorcie w progach 25, 70 i 130 EUR, którą można zarezerwować kartą."
     ],
     "h2_s4": "Cremona, Lodi i Dolna Lombardia: zamki i kluby",
     "h3_s4_1": "Juliette Club & Restaurant i Magika",
@@ -2075,7 +2075,7 @@ const GSC_GUIDE_G182_PAVIACREMONAFRANCIACORTA_LEX_A: Record<OpusLocaleA, OpusWav
     "faq1_q": "Dlaczego na sylwestra w Pavii, Cremonie i Lodi potrzebny jest stolik w zamkniętej sali?",
     "faq1_a": "Grudniowa noc na Nizinie Padańskiej jest zimna i mglista, restauracje zapełniają się po 22:30, a na darmowych placach brakuje miejsc siedzących. Stolik w zamkniętej sali gwarantuje ciepłe, bezpieczne i potwierdzone miejsce. Ceny podajemy przy potwierdzeniu, a płatność wyłącznie kartą z opłatą (20%).",
     "faq2_q": "Czy z Franciacorty można pojechać dalej nad jezioro Garda?",
-    "faq2_a": "Tak, JustMe Garda Lake to opcja na dalszy ciąg nocy po Franciacorcie, a progi wejścia to 20, 70 i 130 EUR. Szczegóły dotyczące Gardy znajdują się w osobnym przewodniku. Płatność odbywa się kartą na nightlifemilan.com z doliczoną Opłatą za Obsługę Concierge i Transakcje (20%).",
+    "faq2_a": "Tak, JustMe Garda Lake to opcja na dalszy ciąg nocy po Franciacorcie, a progi wejścia to 25, 70 i 130 EUR. Szczegóły dotyczące Gardy znajdują się w osobnym przewodniku. Płatność odbywa się kartą na nightlifemilan.com z doliczoną Opłatą za Obsługę Concierge i Transakcje (20%).",
     "faq3_q": "Czy zamki Malpaga i Chignolo Po nadają się na sylwestra?",
     "faq3_a": "Castello di Malpaga jest oficjalnie zamknięty 31 grudnia, więc go nie polecamy. Program Castello di Chignolo Po jest nadal w aktualizacji, a informacje podamy po potwierdzeniu. Jako alternatywę można zarezerwować kartą Juliette Club & Restaurant lub Magika w okolicach Cremony i Lodi, z opłatą oznaczoną jako (20%)."
   }

@@ -88,7 +88,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'For Reggaeton og Dembow leder PERREO XL @ Gate Milano (Via Valtellina 21) med billetter 20–50 EUR og bord 500/600 EUR ved siden av Aria Club Milano 150 m fra San Siro (ukebord 250–500+ EUR).',
       navigliEastDetail: 'Ved Navigli frister Bobino Milano med "BOBINO LEGENDS" (Middag 120 EUR, entré 40–50 EUR, bord 200–250 EUR) og Bischeri (150 EUR middag / 40 EUR entré); østover tilbyr Magazzini Generali We Love 2000 (30 EUR) plus buffé (80 EUR) og Pelledoca fast 120 EUR middag.',
-      gardaTomDetail: 'TOM. The Ordinary Market holder nyttårspriser TBA på WhatsApp-henvendelse; JustMe Garda Lake nær Sirmione tilbyr klubb 20 EUR, buffé 70 EUR, galla 130 EUR og VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market holder nyttårspriser TBA på WhatsApp-henvendelse; JustMe Garda Lake nær Sirmione tilbyr klubb 25 EUR, buffé 70 EUR, galla 130 EUR og VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: ledende Reggaeton-klubb i Via Valtellina 21 fra 20 EUR',
         'Aria Club Milano: ideell etter kamper og konserter på San Siro med sen bordgaranti',
@@ -97,7 +97,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
         'Magazzini Generali: 2000-tallsfest til 30 EUR og scenebord opptil 900 EUR',
         'Pelledoca Milano: komplett 120 EUR meny inkl. DOCG-viner og klubb 00:30',
         'TOM. The Ordinary Market: House & Nu-Disco; priser oppgis via Concierge',
-        'JustMe Garda Lake: utmerket partnerklubb ved Gardasjøen fra 20 EUR',
+        'JustMe Garda Lake: utmerket partnerklubb ved Gardasjøen fra 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Klubber Milano Guide',
@@ -173,7 +173,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       tocquevilleRates: 'NYE Bekreftet: Forsalg Damer 35 EUR / Herrer 45 EUR (1 drink) · Døren 70 EUR · Bord 600–2.500 EUR',
       tomRates: 'Nyttår 2027 TBA / Priser bekreftes via WhatsApp',
       gattopardoRates: 'Uke fra 20 EUR / Bord 300–1.200 EUR · NYE: 600 EUR/pers. min. spend',
-      gardaRates: 'NYE Bekreftet: Klubb 20 EUR, Buffé 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Bekreftet: Klubb 25 EUR, Buffé 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Skjorte',
       dressBlackTie: 'Black Tie / Aftenantrekk',
       dressUrbanChic: 'Urban Chic / Velkledd',
@@ -276,7 +276,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Fyrir Reggaeton og Dembow er PERREO XL @ Gate Milano leiðandi með miðum á 20–50 EUR og borðum 500/600 EUR ásamt Aria Club Milano í 150 m fjarlægð frá San Siro (helgarborð 250–500+ EUR).',
       navigliEastDetail: 'Við Navigli er Bobino Milano með "BOBINO LEGENDS" (Kvöldverður 120 EUR, miðar 40–50 EUR, borð 200–250 EUR) og Bischeri (Kvöldverður 150 EUR / innganga 40 EUR); austan megin býður Magazzini Generali We Love 2000 (30 EUR) og Pelledoca fast 120 EUR gala.',
-      gardaTomDetail: 'TOM. The Ordinary Market heldur áramótaverðum TBA eftir beiðni; JustMe Garda Lake nærri Sirmione opnar á 20 EUR klúbb, 70 EUR hlaðborð, 130 EUR gala og VIP 440–2.000 EUR.',
+      gardaTomDetail: 'TOM. The Ordinary Market heldur áramótaverðum TBA eftir beiðni; JustMe Garda Lake nærri Sirmione opnar á 25 EUR klúbb, 70 EUR hlaðborð, 130 EUR gala og VIP 650–2.000 EUR.',
       bullets: [
         'PERREO XL @ Gate Milano: fremsti Reggaeton klúbbur Mílanó á Via Valtellina 21 frá 20 EUR',
         'Aria Club Milano: tilvalinn eftir leiki á San Siro með haldi á borðum',
@@ -285,7 +285,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
         'Magazzini Generali: aldamótapartý á 30 EUR og VIP borð upp í 900 EUR',
         'Pelledoca Milano: heill 120 EUR kvöldverður með vínum og klúbb frá 00:30',
         'TOM. The Ordinary Market: House & Nu-Disco; verð staðfest á WhatsApp',
-        'JustMe Garda Lake: samstarfsklúbbur við Garda-vatn frá 20 EUR',
+        'JustMe Garda Lake: samstarfsklúbbur við Garda-vatn frá 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Klúbbar Mílanó Handbók',
@@ -361,7 +361,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       tocquevilleRates: 'NYE Staðfest: Forsala Konur 35 EUR / Karlar 45 EUR (1 drykkur) · Við dyrnar 70 EUR · Borð 600–2.500 EUR',
       tomRates: 'Áramót 2027 TBA / Verð staðfest beint á WhatsApp',
       gattopardoRates: 'Vika frá 20 EUR / Borð 300–1.200 EUR · NYE: 600 EUR/mann min. spend',
-      gardaRates: 'NYE Staðfest: Klúbbur 20 EUR, Hlaðborð 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Staðfest: Klúbbur 25 EUR, Hlaðborð 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Skyrta',
       dressBlackTie: 'Black Tie / Hátíðarbúningur',
       dressUrbanChic: 'Urban Chic / Snyrtilegt',
@@ -464,7 +464,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     reggaetonNavigliSanSiro: {
       gateAriaDetail: 'Reggaeton-, Dembow- ja Latin Urban -ystävien ykkönen on PERREO XL @ Gate Milano (Via Valtellina 21) porrastetuilla 20–50 EUR lipuilla ja 500/600 EUR pöydillä, sekä vain 150 metrin päässä San Siron stadionista sijaitseva Aria Club Milano (viikkopöydät 250–500+ EUR; aattoviitteet 45–55 EUR lippu, 130 EUR gaala).',
       navigliEastDetail: 'Naviglin kanavilla Bobino Milano järjestää "BOBINO LEGENDS" -aattonsa (Illallinen 120 EUR, jälkisisäänpääsy aalloittain 40–50 EUR sis. 2 juomaa, pöydät 200–250 EUR) lähellä Bischeri Milanoa (Viale Gorizia 8: illallinen 150 EUR / sisäänpääsy 40 EUR). Kaakossa Magazzini Generali yhdistää Casino Night -buffetin (80 EUR) ja We Love 2000 -juhlan (30 EUR; pöydät 300–900 EUR), kun taas Pelledoca kattaa 120 EUR kiinteän gaalamenun viineineen ja avaa klubin klo 00:30.',
-      gardaTomDetail: 'Colonne di San Lorenzossa sijaitseva TOM. The Ordinary Market pitää vuoden 2027 aattohinnat TBA-statuksella suoraan Conciergelta vahvistettavina. Gardajärven Lonato del Gardassa JustMe Garda Lake kutsuu yli 21-vuotiaita 20 EUR klubilipulla, 70 EUR buffetilla, 130 EUR illallisella ja 440–2.000 EUR VIP-pöydillä.',
+      gardaTomDetail: 'Colonne di San Lorenzossa sijaitseva TOM. The Ordinary Market pitää vuoden 2027 aattohinnat TBA-statuksella suoraan Conciergelta vahvistettavina. Gardajärven Lonato del Gardassa JustMe Garda Lake kutsuu yli 21-vuotiaita 25 EUR klubilipulla, 70 EUR buffetilla, 130 EUR illallisella ja 650–2.000 EUR VIP-pöydillä.',
       bullets: [
         'PERREO XL @ Gate Milano: Via Valtellina 21 kaupungin tunnetuin Reggaeton-klubi 20 EUR:sta alkaen',
         'Aria Club Milano: täydellinen valinta San Siron otteluiden ja konserttien jälkeen',
@@ -473,7 +473,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
         'Magazzini Generali: 2000-luvun hitit 30 EUR lipulla ja näyttävät lavapöydät 900 EUR',
         'Pelledoca Milano: perinteikäs 120 EUR uudenvuodengaala DOCG-viineillä ja yökerholla',
         'TOM. The Ordinary Market: tyylikäs bistro ja underground House; aattohinnat WhatsAppista',
-        'JustMe Garda Lake: upea sisarklubi Gardajärvellä lähellä kylpylöitä alk. 20 EUR',
+        'JustMe Garda Lake: upea sisarklubi Gardajärvellä lähellä kylpylöitä alk. 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Reggaeton Klubit Milano 35 Kielellä',
@@ -549,7 +549,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       tocquevilleRates: 'NYE Vahvistettu: Ennakko Naiset 35 EUR / Miehet 45 EUR (1 juoma) · Ovelta 70 EUR · Pöydät 600–2.500 EUR',
       tomRates: 'Uusivuosi 2027 TBA / Hinnat varmistetaan suoraan WhatsAppissa',
       gattopardoRates: 'Viikko alk. 20 EUR / Pöydät 300–1.200 EUR · NYE: 600 EUR/hlö min. spend',
-      gardaRates: 'NYE Vahvistettu: Klubi 20 EUR, Buffetti 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Vahvistettu: Klubi 25 EUR, Buffetti 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Kauluspaita',
       dressBlackTie: 'Black Tie / Juhlapuku',
       dressUrbanChic: 'Urban Chic / Siisti',
@@ -661,7 +661,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
         'Magazzini Generali: 2000ndate pidu 30 EUR ja lauad kuni 900 EUR',
         'Pelledoca Milano: 120 EUR õhtusöök veinidega ja disko avamine 00:30',
         'TOM. The Ordinary Market: House & Nu-Disco; aastavahetuse hinnad WhatsAppist',
-        'JustMe Garda Lake: partnerklubi Garda järvel alates 20 EUR',
+        'JustMe Garda Lake: partnerklubi Garda järvel alates 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Reggaetoni Klubid Milanos Teejuht',
@@ -737,7 +737,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       tocquevilleRates: 'NYE Kinnitatud: Eelmüük Naised 35 EUR / Mehed 45 EUR (1 jook) · Uksel 70 EUR · Lauad 600–2.500 EUR',
       tomRates: 'Aastavahetus 2027 TBA / Hinnad kinnitatakse otse WhatsAppis',
       gattopardoRates: 'Nädal al. 20 EUR / Lauad 300–1.200 EUR · NYE: 600 EUR/in min. spend',
-      gardaRates: 'NYE Kinnitatud: Klubi 20 EUR, Buffé 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Kinnitatud: Klubi 25 EUR, Buffé 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Kraega särk',
       dressBlackTie: 'Black Tie / Pidulik',
       dressUrbanChic: 'Urban Chic / Hoolitsetud',
@@ -849,7 +849,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
         'Magazzini Generali: cóisir na 2000idí ar 30 EUR agus boird suas le 900 EUR',
         'Pelledoca Milano: dinnéar socraithe 120 EUR le fíonta DOCG agus club ag 00:30',
         'TOM. The Ordinary Market: House & Nu-Disco; praghsanna tríd an Concierge',
-        'JustMe Garda Lake: club comhpháirtíochta ar Loch Garda ó 20 EUR',
+        'JustMe Garda Lake: club comhpháirtíochta ar Loch Garda ó 25 EUR',
       ],
       ctas: {
         reggaetonHub: 'Mol Clubanna Reggaeton Milano',
@@ -925,7 +925,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       tocquevilleRates: 'NYE Deimhnithe: Réamhdhíol Mná 35 EUR / Fir 45 EUR (1 deoch) · Ag an doras 70 EUR · Boird 600–2.500 EUR',
       tomRates: 'Oíche Chinn Bhliana 2027 TBA / Praghsanna ar WhatsApp',
       gattopardoRates: 'Seacht. ó 20 EUR / Boird 300–1.200 EUR · NYE: 600 EUR/duine min. spend',
-      gardaRates: 'NYE Deimhnithe: Club 20 EUR, Buifé 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
+      gardaRates: 'NYE Deimhnithe: Club 25 EUR, Buifé 70 EUR, Gala 130 EUR, VIP 650–2.000 EUR',
       dressSmartChic: 'Smart Chic / Léine',
       dressBlackTie: 'Black Tie / Galánta',
       dressUrbanChic: 'Urban Chic / Slachtmhar',

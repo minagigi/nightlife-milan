@@ -204,7 +204,7 @@ function renderTermeGuide(locale: LocaleCode): TermeRendered {
       'JustMe Garda Lake · Just Me in Rouge',
       'Lonato del Garda (BS) · Via Lavagnone 13',
       l.statusPartner,
-      `130 / 70 / 20 EUR (156 / 84 / 24 EUR ${uiS3.online})`,
+      `130 / 70 / 25 EUR (156 / 84 / 30 EUR ${uiS3.online})`,
       p.garda.justMeDetail,
       linkTag(justMeGardaUrl, p.garda.ctaLabel),
     ],
@@ -296,7 +296,7 @@ ${p.sirmione.scheduleRows
     [
       'Orsa Maggiore Lecco & JustMe Garda Lake',
       'Lecco (LC) & Lonato del Garda (BS)',
-      `Lecco 100-140 EUR · Garda 130 / 70 / 20 EUR ((20%) ${uiS3.online})`,
+      `Lecco 100-140 EUR · Garda 130 / 70 / 25 EUR ((20%) ${uiS3.online})`,
       linkTag(leccoUrl, l.bookAction),
     ],
     [

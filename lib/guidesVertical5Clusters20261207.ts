@@ -1699,7 +1699,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Desenzano / Lonato · Via Lavagnone 13',
       scrubSharedPlainText(pb.jm_row_garda, locale),
-      `130 / 70 / 20 EUR (156 / 84 / 24 EUR ${lx.online20Short}) · ${ui.vip} 440 - 2.000 EUR`,
+      `130 / 70 / 25 EUR (156 / 84 / 30 EUR ${lx.online20Short}) · ${ui.vip} 650 - 2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -1790,7 +1790,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} · ${ui.club}`,
-      `160 EUR (192 EUR) ${ui.gala} · 70 EUR (84 EUR) ${ui.buffet} · 40 - 50 EUR ${ui.club}`,
+      `160 EUR (192 EUR) ${ui.gala} · 80 EUR (96 EUR) ${ui.buffet} · 40 - 50 EUR ${ui.club}`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -2354,9 +2354,9 @@ function buildG157Tables(locale: LocaleCode): [string, string] {
       ],
       [
         jmGarda?.title || 'JustMe Garda Lake · Just Me in Rouge',
-        `${ui.gala} 130 EUR (156 EUR) · ${gardaBuffetLabel} 70 EUR (84 EUR) · ${ui.club} 20 EUR (24 EUR ${lx.online20Short})`,
+        `${ui.gala} 130 EUR (156 EUR) · ${gardaBuffetLabel} 70 EUR (84 EUR) · ${ui.club} 25 EUR (30 EUR ${lx.online20Short})`,
         '31/12/2026 · 20:30 - 05:00 · Via Lavagnone 13, Lonato / Desenzano',
-        `${gardaBuffetDetails} · ${ui.vip} 440 - 2.000 EUR`,
+        `${gardaBuffetDetails} · ${ui.vip} 650 - 2.000 EUR`,
         `${linkTag(nyeGardaHref, 'JustMe Garda Lake', locale)} · ${linkTag(g147Href, ui.ancLombardiaNye, locale)}`,
       ],
       [

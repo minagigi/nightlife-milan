@@ -560,8 +560,8 @@ const GUIDE_META: Record<
     categoryIt: "Capodanno Single Fuori Porta · Lago di Garda & Alpi",
     readTimeEn: '12 min read',
     readTimeIt: '12 min di lettura',
-    badgeEn: "JustMe Garda 20/70/130 · Como · Aprica 5-Day",
-    badgeIt: "JustMe Garda 20/70/130 · Como · Aprica 5gg",
+    badgeEn: "JustMe Garda 25/70/130 · Como · Aprica 5-Day",
+    badgeIt: "JustMe Garda 25/70/130 · Como · Aprica 5gg",
   },
   'g-176': {
     categoryEn: "Singles Shared Tables & WhatsApp Mini-Groups 2027",
@@ -584,8 +584,8 @@ const GUIDE_META: Record<
     categoryIt: "Capodanno Lago di Garda & Desenzano 2027 · Club & Gala",
     readTimeEn: '12 min read',
     readTimeIt: '12 min di lettura',
-    badgeEn: "JustMe Garda 20/70/130 · Coco Beach · Desenzano",
-    badgeIt: "JustMe Garda 20/70/130 · Coco Beach · Desenzano",
+    badgeEn: "JustMe Garda 25/70/130 · Coco Beach · Desenzano",
+    badgeIt: "JustMe Garda 25/70/130 · Coco Beach · Desenzano",
   },
   'g-179': {
     categoryEn: "Lake Como, Lecco & Lake Maggiore NYE 2027 · Galas",

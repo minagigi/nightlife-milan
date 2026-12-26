@@ -404,7 +404,7 @@ const FAQS_IT: Array<{ q: string; a: string }> = [
   },
   {
     q: 'Tutti gli 8 club organizzano il veglione di Capodanno 2027 (31 dicembre 2026)?',
-    a: 'Sì: nella sezione Capodanno 2027 di questa pagina trovi le 8 schede ufficiali dedicate a VITA Privé Brescia (cenoni 120€ / 160€), Capogiro Curno (Buffet+Club da 45€ e Tavolo VIP 390€), Number One Corte Franca (Tavoli VIP da 140€ a 450€), Setai Club, Hype Club Cortenuova, Tiky Klub Seriate, Zero Club Bergamo e Qi Clubbing Erbusco (20:30 Cena a Buffet + 23:30 Open Club), oltre a Bobadilla Dalmine e Bolgia Osio Sopra.',
+    a: 'Sì: nella sezione Capodanno 2027 di questa pagina trovi le 8 schede ufficiali dedicate a VITA Privé Brescia (cenoni 120€ / 160€), Capogiro Curno (Buffet+Club 55€ e Tavolo VIP 390€), Number One Corte Franca (Tavoli VIP da 140€ a 450€), Setai Club, Hype Club Cortenuova, Tiky Klub Seriate, Zero Club Bergamo e Qi Clubbing Erbusco (20:30 Cena a Buffet + 23:30 Open Club), oltre a Bobadilla Dalmine e Bolgia Osio Sopra.',
   },
   {
     q: 'Quali sono le serate speciali di dicembre 2026 oltre ai weekend regolari?',
@@ -447,7 +447,7 @@ const FAQS_EN: Array<{ q: string; a: string }> = [
   },
   {
     q: 'Do all 8 clubs host dedicated New Year’s Eve 2027 events on December 31, 2026?',
-    a: 'Yes: every single club has its own dedicated New Year’s Eve 2027 event page linked in this hub, including direct online booking for VITA Privé Brescia (€120 / €160), Capogiro Curno (Buffet+Club from €45 & €390 VIP Table), and Number One Corte Franca (€140–€450 VIP Tables), plus WhatsApp VIP table concierge (+39 351 912 7047) across all venues.',
+    a: 'Yes: every single club has its own dedicated New Year’s Eve 2027 event page linked in this hub, including direct online booking for VITA Privé Brescia (€120 / €160), Capogiro Curno (Buffet+Club €55 & €390 VIP Table), and Number One Corte Franca (€140–€450 VIP Tables), plus WhatsApp VIP table concierge (+39 351 912 7047) across all venues.',
   },
   {
     q: 'What December 2026 holiday events run alongside regular weekly nights?',
@@ -581,7 +581,7 @@ export function getBergamoBresciaHubCopy35(rawLocale: string): BergamoBresciaHub
         'Apri la scheda completa di ciascun locale per indirizzo esatto, listino tavoli e cene, dress code, galleria fotografica e collegamento diretto al suo Capodanno 2027.',
       nyeHeading: 'Capodanno 2027 a Bergamo e Brescia: Tutti gli 8 Veglioni del 31 Dicembre',
       nyeSubtitle:
-        'Gran Cenoni serviti (VITA Privé 160€, VITA Mood & Food 120€, Bobadilla 140€), Buffet+Club (Capogiro da 45€) e Tavoli VIP con bottiglia (Number One da 140€, Bolgia da 100€) fino alle 05:00.',
+        'Gran Cenoni serviti (VITA Privé 160€, VITA Mood & Food 120€, Bobadilla 140€), Buffet+Club (Capogiro 55€) e Tavoli VIP con bottiglia (Number One da 140€, Bolgia da 100€) fino alle 05:00.',
       matrixHeading: 'Confronto Rapido Asse A4 & A35: Caselli, Minuti da Milano, Età e Musica',
       matrixSubtitle:
         'Scegli il locale ideale per il tuo gruppo confrontando uscita autostradale, distanza reale, fascia d’età e formula cenone o tavolo VIP.',
@@ -659,7 +659,7 @@ export function getBergamoBresciaHubCopy35(rawLocale: string): BergamoBresciaHub
     nyeHeading:
       cmp?.nyeHeading || 'New Year’s Eve 2027 in Bergamo & Brescia: All 8 Official Club Galas',
     nyeSubtitle:
-      'Seated Gala Dinners (VITA Privé €160, VITA Mood & Food €120, Bobadilla €140), Buffet+Club (Capogiro from €45), and VIP Bottle Tables (Number One from €140, Bolgia from €100) running until 05:00.',
+      'Seated Gala Dinners (VITA Privé €160, VITA Mood & Food €120, Bobadilla €140), Buffet+Club (Capogiro €55), and VIP Bottle Tables (Number One from €140, Bolgia from €100) running until 05:00.',
     matrixHeading:
       cmp?.matrixHeading || 'A4 / A35 Corridor Comparison Matrix: Exits, Drive Time, Age & Music',
     matrixSubtitle:

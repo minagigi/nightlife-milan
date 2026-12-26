@@ -359,7 +359,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Desenzano / Lonato · Via Lavagnone 13',
       'Lake Garda Gala, Buffet & Club',
-      `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${lx.online20Short}) · ${ui.vip} 440-2.000 EUR`,
+      `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${lx.online20Short}) · ${ui.vip} 650-2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -450,7 +450,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
-      `160 EUR (192 EUR) ${ui.gala} · 70 EUR (84 EUR) ${ui.buffet} · 40-50 EUR ${ui.club}`,
+      `160 EUR (192 EUR) ${ui.gala} · 80 EUR (96 EUR) ${ui.buffet} · 40-50 EUR ${ui.club}`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -1024,7 +1024,7 @@ function buildJustMeAdditiveHtml(guideId: 'g-15' | 'g-147', locale: LocaleCode):
       [
         'JustMe Garda Lake · Desenzano / Lonato (31/12/2026)',
         lx.jm_row_garda,
-        `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${lx.online20Short}) · VIP 440-2.000 EUR`,
+        `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${lx.online20Short}) · VIP 650-2.000 EUR`,
         linkTag(jmGardaNye, 'JustMe Garda Lake NYE 2027', locale),
       ],
       [
@@ -1048,7 +1048,7 @@ function buildJustMeAdditiveHtml(guideId: 'g-15' | 'g-147', locale: LocaleCode):
   const primaryHref = guideId === 'g-15' ? jmMilanoNye : jmGardaNye;
   return {
     p1Href: jmOrthodox,
-    p1Html: `${linkTag(primaryHref, guideId === 'g-15' ? 'Just Me Milano NYE 2027 (80 / 300 EUR)' : 'JustMe Garda Lake NYE 2027 (20 / 70 / 130 EUR)', locale)} · ${linkTag(jmOrthodox, lx.jm_orth_anc, locale)}.`,
+    p1Html: `${linkTag(primaryHref, guideId === 'g-15' ? 'Just Me Milano NYE 2027 (80 / 300 EUR)' : 'JustMe Garda Lake NYE 2027 (25 / 70 / 130 EUR)', locale)} · ${linkTag(jmOrthodox, lx.jm_orth_anc, locale)}.`,
     blockHtml: `${BOOST_HTML_MARKER}\n<h3>${escapeHtml(lx.jm_h3, locale)}</h3>\n<p>${escapeHtml(bodyP, locale)} ${linkTag(jmMilanoNye, 'Just Me Milano NYE 2027', locale)} · ${linkTag(jmGardaNye, 'JustMe Garda Lake NYE 2027', locale)} · ${linkTag(jmOrthodox, lx.jm_orth_anc, locale)}.</p>\n${table}`,
     cleanFaq: [lx.jm_h3, bodyP],
   };

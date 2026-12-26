@@ -157,13 +157,13 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop and the Winter Skyline",
     "s4_p1": "Voya Rooftop occupies the 20th floor of a glazed building in CityLife, and its panoramic aperitivo continues throughout the winter. The glass keeps the room warm and quiet enough to talk, so it is the strongest choice in the guide for singles who want conversation with a view. On 31 December the Gran Cenone of six courses costs 300 EUR. A note on another skyline option: Ceresio 7 is closed from 31 December to 3 January and reopens on 4 January, so plan your January evening accordingly. Reserve Voya well before Christmas, as the dining room is seated and capacity is limited.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 and Camparino",
-    "s4_p2": "Around the Navigli, Darsena and Piazza Affari, Bobino Milano is the historic post-office salotto where colleagues become friends, and its Bobino Legends night costs 120 EUR with other tickets from 35 to 50 EUR. TOM. The Ordinary Market suits a relaxed first drink, while I Bischeri charges 150 EUR on 31 December. MIB Piazza Affari offers 160, 70 and 40 to 50 EUR tiers. For a quieter close, 1930 Cocktail Bar and Camparino are the speakeasy and classic counters where talking is the whole point. Sadly BackDoor43 is Sold Out on 31 December, so do not count on it for that night.",
+    "s4_p2": "Around the Navigli, Darsena and Piazza Affari, Bobino Milano is the historic post-office salotto where colleagues become friends, and its Bobino Legends night costs 120 EUR with other tickets from 35 to 50 EUR. TOM. The Ordinary Market suits a relaxed first drink, while I Bischeri charges 150 EUR on 31 December. MIB Piazza Affari offers 160, 80 and 40 to 50 EUR tiers. For a quieter close, 1930 Cocktail Bar and Camparino are the speakeasy and classic counters where talking is the whole point. Sadly BackDoor43 is Sold Out on 31 December, so do not count on it for that night.",
     "h3_s4_3": "A Sample Evening Route",
     "s4_bullets": [
       "Start at 19:00 with aperitivo at Voya Rooftop in CityLife, where the glass room is quiet enough for real conversation.",
       "Move by taxi or metro to Bobino Milano on the Navigli for a relaxed second drink among the post-office crowd.",
       "Finish the evening at 1930 Cocktail Bar or Camparino, where the counter is small and conversation is the real entertainment.",
-      "For New Year's Eve, check MIB Piazza Affari at 160, 70 or 40 to 50 EUR, and book by card only (20%)."
+      "For New Year's Eve, check MIB Piazza Affari at 160, 80 or 40 to 50 EUR, and book by card only (20%)."
     ],
     "s5_p1": "Dress code on New Year's Eve leans elegant: dark tailoring or a cocktail dress at Voya Rooftop, Philipp's and 55 Milano, smart casual at REPVBLIC and Bobino. The age range is wide, with most singles between about 28 and 50. Arrive before 22:00 to avoid the queue at the door, carry a valid photo ID, and keep your confirmation ready on your phone. Staff at these venues appreciate a calm, respectful entry. Capodanno Ortodosso on 13 January 2027 at Just Me Milano is the second big singles night of the month, with tickets at 20, 60 and 80 EUR.",
     "s5_p2": "Singles can book alone, as a pair, or as a group, and the best table for a solo guest is a shared one, where seating is mixed and introductions are easy. Be aware of honest limits. BackDoor43 is Sold Out on 31 December, and Ceresio 7 is closed from 31 December to 3 January, reopening on 4 January, so neither can be part of your New Year plan. If your first choice is unavailable, pick the next venue on the same district ladder: Pineta for dinner, REPVBLIC for conversation, Just Me Milano for dancing.",
@@ -330,13 +330,13 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop e lo skyline invernale",
     "s4_p1": "Voya Rooftop occupa il 20° piano di un edificio vetrato a CityLife e il suo aperitivo panoramico continua per tutto l'inverno, cosa rara per un rooftop. Il vetro tiene la sala calda e abbastanza silenziosa per parlare, quindi è la scelta più forte della guida per i single che vogliono conversare con vista. Il 31 dicembre il Gran Cenone di sei portate costa 300 EUR. Un'avvertenza su un altro locale con skyline: Ceresio 7 è chiuso dal 31 dicembre al 3 gennaio e riapre il 4 gennaio, quindi pianificate di conseguenza la vostra serata di gennaio. Prenotate Voya con largo anticipo, perché la sala è seduta e la capienza è limitata.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 e Camparino",
-    "s4_p2": "Tra Navigli, Darsena e Piazza Affari, Bobino Milano è lo storico salotto post-ufficio dove i colleghi diventano amici; la serata Bobino Legends costa 120 EUR e gli altri biglietti vanno da 35 a 50 EUR. TOM. The Ordinary Market va bene per un primo drink rilassato, mentre I Bischeri costa 150 EUR il 31 dicembre. MIB Piazza Affari propone fasce da 160, 70 e 40-50 EUR. Per chiudere con calma, 1930 Cocktail Bar e Camparino sono lo speakeasy e il banco classico dove parlare è tutto. BackDoor43 purtroppo è Sold Out il 31 dicembre, quindi non contateci per quella notte.",
+    "s4_p2": "Tra Navigli, Darsena e Piazza Affari, Bobino Milano è lo storico salotto post-ufficio dove i colleghi diventano amici; la serata Bobino Legends costa 120 EUR e gli altri biglietti vanno da 35 a 50 EUR. TOM. The Ordinary Market va bene per un primo drink rilassato, mentre I Bischeri costa 150 EUR il 31 dicembre. MIB Piazza Affari propone fasce da 160, 80 e 40-50 EUR. Per chiudere con calma, 1930 Cocktail Bar e Camparino sono lo speakeasy e il banco classico dove parlare è tutto. BackDoor43 purtroppo è Sold Out il 31 dicembre, quindi non contateci per quella notte.",
     "h3_s4_3": "Un percorso serale di esempio",
     "s4_bullets": [
       "Iniziate alle 19:00 con l'aperitivo a Voya Rooftop, a CityLife, dove la sala vetrata è abbastanza tranquilla per una vera conversazione.",
       "Spostatevi in taxi o metro a Bobino Milano, sui Navigli, per un secondo drink rilassato tra il pubblico post-ufficio.",
       "Chiudete la serata da 1930 Cocktail Bar o al Camparino, dove il bancone è piccolo e la conversazione è il vero spettacolo.",
-      "Per Capodanno guardate MIB Piazza Affari a 160, 70 o 40-50 EUR e prenotate solo con carta (20%)."
+      "Per Capodanno guardate MIB Piazza Affari a 160, 80 o 40-50 EUR e prenotate solo con carta (20%)."
     ],
     "s5_p1": "Il dress code di Capodanno è elegante: sartoriale scuro o abito da cocktail a Voya Rooftop, Philipp's e 55 Milano, smart casual a REPVBLIC e Bobino. La fascia d'età è ampia, con la maggior parte dei single tra circa 28 e 50 anni. Arrivate prima delle 22:00 per evitare la coda all'ingresso, portate un documento valido e tenete la conferma pronta sul telefono. Il personale apprezza un ingresso calmo e rispettoso. Il Capodanno Ortodosso del 13 gennaio 2027 al Just Me Milano è la seconda grande notte single del mese, con biglietti a 20, 60 e 80 EUR.",
     "s5_p2": "I single possono prenotare da soli, in coppia o in gruppo, e il tavolo migliore per chi è solo è uno condiviso, dove i posti sono misti e le presentazioni sono facili. Siamo trasparenti sui limiti. BackDoor43 è Sold Out il 31 dicembre e Ceresio 7 è chiuso dal 31 dicembre al 3 gennaio, riaprendo il 4 gennaio, quindi nessuno dei due può far parte del vostro piano di Capodanno. Se la prima scelta non è disponibile, passate al locale successivo della stessa scala di zona: Pineta per la cena, REPVBLIC per la conversazione, Just Me Milano per ballare.",
@@ -503,13 +503,13 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop y el skyline de invierno",
     "s4_p1": "Voya Rooftop ocupa el piso 20 de un edificio acristalado en CityLife y su aperitivo panorámico continúa durante todo el invierno. El cristal mantiene la sala cálida y lo bastante silenciosa para charlar, así que es la opción más fuerte de la guía para solteros que quieren conversar con vistas. El 31 de diciembre el Gran Cenone de seis platos cuesta 300 EUR. Ojo: Ceresio 7 está cerrado del 31 de diciembre al 3 de enero y reabre el 4 de enero, así que planificad en consecuencia vuestra noche de enero. Reservad Voya con mucha antelación, porque la sala es sentada y el aforo es limitado.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 y Camparino",
-    "s4_p2": "Entre Navigli, Darsena y Piazza Affari, Bobino Milano es el histórico salón tras la oficina donde los compañeros se hacen amigos; su noche Bobino Legends cuesta 120 EUR y las demás entradas van de 35 a 50 EUR. TOM. The Ordinary Market va bien para una primera copa relajada, mientras que I Bischeri cuesta 150 EUR el 31 de diciembre. MIB Piazza Affari ofrece tramos de 160, 70 y 40-50 EUR. Para cerrar con calma, 1930 Cocktail Bar y Camparino son el speakeasy y la barra clásica donde hablar lo es todo. BackDoor43 lamentablemente está Sold Out el 31 de diciembre, así que no contéis con él esa noche.",
+    "s4_p2": "Entre Navigli, Darsena y Piazza Affari, Bobino Milano es el histórico salón tras la oficina donde los compañeros se hacen amigos; su noche Bobino Legends cuesta 120 EUR y las demás entradas van de 35 a 50 EUR. TOM. The Ordinary Market va bien para una primera copa relajada, mientras que I Bischeri cuesta 150 EUR el 31 de diciembre. MIB Piazza Affari ofrece tramos de 160, 80 y 40-50 EUR. Para cerrar con calma, 1930 Cocktail Bar y Camparino son el speakeasy y la barra clásica donde hablar lo es todo. BackDoor43 lamentablemente está Sold Out el 31 de diciembre, así que no contéis con él esa noche.",
     "h3_s4_3": "Un recorrido nocturno de ejemplo",
     "s4_bullets": [
       "Empieza a las 19:00 con el aperitivo en Voya Rooftop, en CityLife, donde la sala acristalada es lo bastante tranquila para conversar de verdad.",
       "Desplázate en taxi o metro a Bobino Milano, en los Navigli, para una segunda copa relajada entre el público de después de la oficina.",
       "Cierra la noche en 1930 Cocktail Bar o en Camparino, donde la barra es pequeña y la conversación es el verdadero espectáculo.",
-      "Para Nochevieja mira MIB Piazza Affari a 160, 70 o 40-50 EUR y reserva solo con tarjeta (20%)."
+      "Para Nochevieja mira MIB Piazza Affari a 160, 80 o 40-50 EUR y reserva solo con tarjeta (20%)."
     ],
     "s5_p1": "El código de vestimenta de Nochevieja es elegante: traje oscuro o vestido de cóctel en Voya Rooftop, Philipp's y 55 Milano, y smart casual en REPVBLIC y Bobino. El rango de edad es amplio, con la mayoría de los solteros entre unos 28 y 50 años. Llegad antes de las 22:00 para evitar la cola en la puerta, llevad un documento válido y tened la confirmación lista en el móvil. El Año Nuevo Ortodoxo del 13 de enero de 2027 en Just Me Milano es la segunda gran noche de solteros del mes, con entradas a 20, 60 y 80 EUR.",
     "s5_p2": "Los solteros pueden reservar solos, en pareja o en grupo, y la mejor mesa para quien va solo es una compartida, donde los asientos son mixtos y las presentaciones son fáciles. Somos transparentes con los límites. BackDoor43 está Sold Out el 31 de diciembre y Ceresio 7 está cerrado del 31 de diciembre al 3 de enero, y reabre el 4 de enero, así que ninguno puede formar parte de vuestro plan de Nochevieja. Si la primera opción no está disponible, pasad al siguiente local de la misma escalera de zona: Pineta para cenar, REPVBLIC para conversar y Just Me Milano para bailar.",
@@ -676,7 +676,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop au vingtième étage et la parenthèse Ceresio 7",
     "s4_p1": "Voya Rooftop occupe le vingtième étage vitré de CityLife, ce qui permet un aperitivo panoramique tout l'hiver, sans froid et sans bruit excessif. C'est le bon choix pour une conversation posée avec la skyline de Milan comme décor. Le 31 décembre, le Gran Cenone de six plats est à 300 EUR. Un point de transparence: Ceresio 7 est fermé du 31 décembre au 3 janvier et rouvre le 4 janvier, il ne faut donc pas le prévoir pour le Nouvel An ni pour les premiers jours de janvier. Pour réserver Voya, utilisez uniquement la carte sur nightlifemilan.com, avec Service de Conciergerie et Frais de transaction (20%).",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 et Camparino",
-    "s4_p2": "Dans le quartier des Navigli et de la Darsena, Bobino Milano est le salon historique d'après-bureau, et Bobino Legends propose le 31 décembre des formules à 120 EUR ou de 35 à 50 EUR. TOM. The Ordinary Market complète l'offre pour un verre décontracté, I Bischeri affiche 150 EUR le 31 décembre, et MIB Piazza Affari propose 160, 70 ou 40 à 50 EUR. Pour le reste de l'année, le speakeasy 1930 Cocktail Bar et le Camparino conviennent aux conversations calmes. BackDoor43 est Sold Out le 31 décembre, mieux vaut le savoir avant de planifier votre soirée.",
+    "s4_p2": "Dans le quartier des Navigli et de la Darsena, Bobino Milano est le salon historique d'après-bureau, et Bobino Legends propose le 31 décembre des formules à 120 EUR ou de 35 à 50 EUR. TOM. The Ordinary Market complète l'offre pour un verre décontracté, I Bischeri affiche 150 EUR le 31 décembre, et MIB Piazza Affari propose 160, 80 ou 40 à 50 EUR. Pour le reste de l'année, le speakeasy 1930 Cocktail Bar et le Camparino conviennent aux conversations calmes. BackDoor43 est Sold Out le 31 décembre, mieux vaut le savoir avant de planifier votre soirée.",
     "h3_s4_3": "Itinéraire type pour une soirée à CityLife et aux Navigli",
     "s4_bullets": [
       "Commencez par Voya Rooftop vers 19h pour l'aperitivo panoramique, quand la vue sur la skyline permet de parler sans élever la voix.",
@@ -849,7 +849,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop im zwanzigsten Stock und der Fall Ceresio 7",
     "s4_p1": "Das Voya Rooftop liegt im verglasten zwanzigsten Stock von CityLife und bietet den ganzen Winter einen Panorama-Aperitivo ohne Kälte und ohne übermäßigen Lärm. Es ist die richtige Wahl für ein ruhiges Gespräch mit der Skyline von Mailand als Kulisse. An Silvester kostet der Gran Cenone mit sechs Gängen 300 EUR. Ein Hinweis in aller Offenheit: Das Ceresio 7 ist vom 31. Dezember bis 3. Januar geschlossen und öffnet am 4. Januar wieder, planen Sie es daher weder für Silvester noch für die ersten Januartage ein. Für Voya bezahlen Sie ausschließlich per Karte auf nightlifemilan.com, mit Concierge-Service und Transaktionsgebühren (20%).",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 und Camparino",
-    "s4_p2": "Im Viertel Navigli und Darsena ist Bobino Milano der historische Salon nach Feierabend, und Bobino Legends bietet an Silvester Formeln zu 120 EUR oder zu 35 bis 50 EUR. TOM. The Ordinary Market ergänzt das Angebot für einen lockeren Drink, I Bischeri verlangt am 31. Dezember 150 EUR, und MIB Piazza Affari bietet 160, 70 oder 40 bis 50 EUR. Für den Rest des Jahres eignen sich die Speakeasy-Bar 1930 Cocktail Bar und das Camparino für ruhige Gespräche. BackDoor43 ist am 31. Dezember Sold Out, das sollten Sie vor der Planung Ihres Abends wissen.",
+    "s4_p2": "Im Viertel Navigli und Darsena ist Bobino Milano der historische Salon nach Feierabend, und Bobino Legends bietet an Silvester Formeln zu 120 EUR oder zu 35 bis 50 EUR. TOM. The Ordinary Market ergänzt das Angebot für einen lockeren Drink, I Bischeri verlangt am 31. Dezember 150 EUR, und MIB Piazza Affari bietet 160, 80 oder 40 bis 50 EUR. Für den Rest des Jahres eignen sich die Speakeasy-Bar 1930 Cocktail Bar und das Camparino für ruhige Gespräche. BackDoor43 ist am 31. Dezember Sold Out, das sollten Sie vor der Planung Ihres Abends wissen.",
     "h3_s4_3": "Typische Route für einen Abend in CityLife und Navigli",
     "s4_bullets": [
       "Starten Sie gegen 19 Uhr im Voya Rooftop mit dem Panorama-Aperitivo, wenn der Blick auf die Skyline ein Gespräch ohne laute Stimme erlaubt.",
@@ -1022,7 +1022,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop no vigésimo andar e o caso do Ceresio 7",
     "s4_p1": "O Voya Rooftop ocupa o vigésimo andar envidraçado de CityLife, o que permite um aperitivo panorâmico durante todo o inverno, sem frio e sem ruído excessivo. É a escolha certa para uma conversa calma com a skyline de Milão como cenário. A 31 de dezembro, o Gran Cenone de seis pratos custa 300 EUR. Uma nota de transparência: o Ceresio 7 está fechado de 31 de dezembro a 3 de janeiro e reabre a 4 de janeiro, por isso não o planeie para o Réveillon nem para os primeiros dias de janeiro. Para reservar o Voya, utilize apenas cartão em nightlifemilan.com, com Serviço de Concierge e Taxas de Transação (20%).",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 e Camparino",
-    "s4_p2": "No bairro dos Navigli e da Darsena, o Bobino Milano é o salão histórico depois do trabalho, e o Bobino Legends propõe a 31 de dezembro fórmulas a 120 EUR ou de 35 a 50 EUR. O TOM. The Ordinary Market completa a oferta para um copo descontraído, o I Bischeri cobra 150 EUR a 31 de dezembro e o MIB Piazza Affari propõe 160, 70 ou 40 a 50 EUR. No resto do ano, o speakeasy 1930 Cocktail Bar e o Camparino convêm a conversas calmas. O BackDoor43 está Sold Out a 31 de dezembro, convém saber antes de planear a sua noite.",
+    "s4_p2": "No bairro dos Navigli e da Darsena, o Bobino Milano é o salão histórico depois do trabalho, e o Bobino Legends propõe a 31 de dezembro fórmulas a 120 EUR ou de 35 a 50 EUR. O TOM. The Ordinary Market completa a oferta para um copo descontraído, o I Bischeri cobra 150 EUR a 31 de dezembro e o MIB Piazza Affari propõe 160, 80 ou 40 a 50 EUR. No resto do ano, o speakeasy 1930 Cocktail Bar e o Camparino convêm a conversas calmas. O BackDoor43 está Sold Out a 31 de dezembro, convém saber antes de planear a sua noite.",
     "h3_s4_3": "Percurso típico para uma noite em CityLife e nos Navigli",
     "s4_bullets": [
       "Comece no Voya Rooftop por volta das 19h para o aperitivo panorâmico, quando a vista sobre a skyline permite falar sem levantar a voz.",
@@ -1161,7 +1161,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Groep van vier tot zes",
         "col2": "Reserveer een gedeelde tafel bij MIB of I Bischeri en regel vooraf wie betaalt, zodat de avond zonder gedoe begint",
-        "col3": "MIB 160 / 70 / 40-50 EUR, I Bischeri 150 EUR",
+        "col3": "MIB 160 / 80 / 40-50 EUR, I Bischeri 150 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1195,7 +1195,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop en het winteraperitief",
     "s4_p1": "Voya Rooftop ligt op de twintigste verdieping van CityLife, achter glazen wanden die het hele winterseizoen een panoramisch aperitief toelaten. Het geluid is zacht, de tafels staan dicht bij het raam, en een gesprek met een onbekende begint er meestal over het uitzicht. Op 31 december serveert Voya een Gran Cenone van zes gangen voor 300 EUR. Let op dat Ceresio 7 van 31 december tot en met 3 januari gesloten is en op 4 januari weer opent, dus reken niet op dat adres voor oudejaarsavond. Boek Voya vroeg, want de tafels bij het raam zijn als eerste vol.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 en Camparino",
-    "s4_p2": "Aan de Navigli begint de avond bij Bobino Milano, een historische salon waar kantoorcollega's en singles na het werk naast elkaar staan. Op 31 december kost Bobino Legends 120 EUR, met lagere opties van 35 tot 50 EUR. TOM. The Ordinary Market is informeler, I Bischeri vraagt 150 EUR op 31 december, en MIB bij Piazza Affari kost 160, 70 of 40 tot 50 EUR. Voor een cocktail in stilte kies je de speakeasy 1930 Cocktail Bar of Camparino. BackDoor43 is op 31 december uitverkocht, dus zoek een alternatief in plaats van te wachten.",
+    "s4_p2": "Aan de Navigli begint de avond bij Bobino Milano, een historische salon waar kantoorcollega's en singles na het werk naast elkaar staan. Op 31 december kost Bobino Legends 120 EUR, met lagere opties van 35 tot 50 EUR. TOM. The Ordinary Market is informeler, I Bischeri vraagt 150 EUR op 31 december, en MIB bij Piazza Affari kost 160, 80 of 40 tot 50 EUR. Voor een cocktail in stilte kies je de speakeasy 1930 Cocktail Bar of Camparino. BackDoor43 is op 31 december uitverkocht, dus zoek een alternatief in plaats van te wachten.",
     "h3_s4_3": "Route voor een avond in dit gebied",
     "s4_bullets": [
       "Begin om zeven uur met een aperitief bij Voya Rooftop, waar het uitzicht het gesprek opent en het geluid zacht blijft.",
@@ -1334,7 +1334,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Компания из четырёх-шести человек",
         "col2": "Закажите общий стол в MIB или I Bischeri и заранее решите, кто платит, чтобы вечер начался без суеты",
-        "col3": "MIB 160 / 70 / 40-50 EUR, I Bischeri 150 EUR",
+        "col3": "MIB 160 / 80 / 40-50 EUR, I Bischeri 150 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1368,7 +1368,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop и зимний аперитив",
     "s4_p1": "Voya Rooftop находится на двадцатом этаже СитиЛайф, за стеклянными стенами, которые позволяют проводить панорамный аперитив всю зиму. Звук здесь тихий, столы стоят у окна, и разговор с незнакомым человеком обычно начинается с вида. 31 декабря Voya подаёт Gran Cenone из шести блюд за 300 евро. Обратите внимание, что Ceresio 7 закрыт с 31 декабря по 3 января и снова откроется 4 января, поэтому не рассчитывайте на этот адрес в новогоднюю ночь. Бронируйте Voya заранее, потому что столы у окна заполняются первыми.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 и Camparino",
-    "s4_p2": "На Навильи вечер начинается в Bobino Milano, исторической гостиной, где после работы рядом стоят коллеги и одиночки. 31 декабря Bobino Legends стоит 120 евро, есть и варианты от 35 до 50 евро. TOM. The Ordinary Market проще по атмосфере, I Bischeri просит 150 евро 31 декабря, а MIB у Пьяцца Аффари стоит 160, 70 или от 40 до 50 евро. Для коктейля в тишине выберите спикизи 1930 Cocktail Bar или Camparino. BackDoor43 31 декабря распродан, поэтому ищите альтернативу, а не ждите.",
+    "s4_p2": "На Навильи вечер начинается в Bobino Milano, исторической гостиной, где после работы рядом стоят коллеги и одиночки. 31 декабря Bobino Legends стоит 120 евро, есть и варианты от 35 до 50 евро. TOM. The Ordinary Market проще по атмосфере, I Bischeri просит 150 евро 31 декабря, а MIB у Пьяцца Аффари стоит 160, 80 или от 40 до 50 евро. Для коктейля в тишине выберите спикизи 1930 Cocktail Bar или Camparino. BackDoor43 31 декабря распродан, поэтому ищите альтернативу, а не ждите.",
     "h3_s4_3": "Маршрут на один вечер",
     "s4_bullets": [
       "Начните в семь вечера с аперитива в Voya Rooftop, где вид открывает разговор, а звук остаётся тихим.",
@@ -1507,7 +1507,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       {
         "col1": "Dört ila altı kişilik grup",
         "col2": "MIB veya I Bischeri'de ortak masa ayırtın ve akşamın sorunsuz başlaması için kimin ödeyeceğini önceden belirleyin",
-        "col3": "MIB 160 / 70 / 40-50 EUR, I Bischeri 150 EUR",
+        "col3": "MIB 160 / 80 / 40-50 EUR, I Bischeri 150 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-mib-milano-piazza-affari",
         "anchorLabel": "MIB Piazza Affari"
@@ -1541,7 +1541,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop ve kış aperitifi",
     "s4_p1": "Voya Rooftop, CityLife'ın yirminci katında, bütün kış boyunca panoramik aperitife izin veren cam duvarların ardında yer alır. Ses sakindir, masalar pencerenin yanındadır ve yabancı biriyle sohbet genellikle manzara üzerinden başlar. 31 Aralık'ta Voya, altı servisli bir Gran Cenone sunar ve bunun fiyatı 300 EUR'dur. Ceresio 7'nin 31 Aralık'tan 3 Ocak'a kadar kapalı olduğunu ve 4 Ocak'ta yeniden açılacağını unutmayın; bu nedenle yılbaşı gecesi için bu adrese güvenmeyin. Voya'yı erken ayırtın, çünkü pencere kenarındaki masalar ilk dolan masalardır.",
     "h3_s4_2": "Bobino, TOM., I Bischeri, MIB, 1930 ve Camparino",
-    "s4_p2": "Navigli'de akşam, iş çıkışında meslektaşların ve single olanların yan yana durduğu tarihi bir salon olan Bobino Milano'da başlar. 31 Aralık'ta Bobino Legends 120 EUR'dur ve 35 ile 50 EUR arasında daha düşük seçenekler de vardır. TOM. The Ordinary Market daha rahat bir atmosfer sunar, I Bischeri 31 Aralık'ta 150 EUR ister ve Piazza Affari yakınındaki MIB 160, 70 veya 40 ile 50 EUR'dur. Sessiz bir kokteyl için 1930 Cocktail Bar speakeasy'yi ya da Camparino'yu seçin. BackDoor43 31 Aralık'ta tükendi, bu yüzden beklemek yerine bir alternatif arayın.",
+    "s4_p2": "Navigli'de akşam, iş çıkışında meslektaşların ve single olanların yan yana durduğu tarihi bir salon olan Bobino Milano'da başlar. 31 Aralık'ta Bobino Legends 120 EUR'dur ve 35 ile 50 EUR arasında daha düşük seçenekler de vardır. TOM. The Ordinary Market daha rahat bir atmosfer sunar, I Bischeri 31 Aralık'ta 150 EUR ister ve Piazza Affari yakınındaki MIB 160, 80 veya 40 ile 50 EUR'dur. Sessiz bir kokteyl için 1930 Cocktail Bar speakeasy'yi ya da Camparino'yu seçin. BackDoor43 31 Aralık'ta tükendi, bu yüzden beklemek yerine bir alternatif arayın.",
     "h3_s4_3": "Bir akşam için güzergah",
     "s4_bullets": [
       "Akşamı saat yedide Voya Rooftop'ta bir aperitifle başlatın; manzara sohbeti açar ve ses seviyesi gün boyu sakin kalır.",
@@ -1714,12 +1714,12 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop:20层的冬季全景开胃酒",
     "s4_p1": "Voya Rooftop 位于 20层的玻璃空间，整个冬天都提供全景开胃酒，即使天气寒冷也可以安心坐在室内欣赏米兰天际线。这里的音量低，是整个米兰最适合认真谈话的场所之一，特别适合第一次约会或者想安静认识新朋友的单身人士。12月31日的 Gran Cenone 为六道菜，价格 300 欧元。需要注意的是，Ceresio 7 在12月31日至 1月3日期间休息，1月4日重新营业，所以跨年夜不要把它列入计划。",
     "h3_s4_2": "运河区、达尔塞纳与证券广场",
-    "s4_p2": "Bobino Milano 是运河区历史悠久的下班后沙龙，12月31日有 Bobino Legends，价格为 120 欧元或 35至50 欧元。TOM. The Ordinary Market 适合轻松的傍晚聊天，I Bischeri 在12月31日为 150 欧元。证券广场的 MIB 在12月31日有 160、70 以及 40至50 欧元几档价格。1930 Cocktail Bar 是一家隐秘的地下酒吧，Camparino 是传统的开胃酒场所。BackDoor43 在12月31日已经售罄，请不要再把它列入计划。",
+    "s4_p2": "Bobino Milano 是运河区历史悠久的下班后沙龙，12月31日有 Bobino Legends，价格为 120 欧元或 35至50 欧元。TOM. The Ordinary Market 适合轻松的傍晚聊天，I Bischeri 在12月31日为 150 欧元。证券广场的 MIB 在12月31日有 160、80 以及 40至50 欧元几档价格。1930 Cocktail Bar 是一家隐秘的地下酒吧，Camparino 是传统的开胃酒场所。BackDoor43 在12月31日已经售罄，请不要再把它列入计划。",
     "h3_s4_3": "路线与清单",
     "s4_bullets": [
       "先在 Voya Rooftop 享用全景开胃酒，再决定是否前往其他区域，因为那里的安静程度最适合初次交谈。",
       "Bobino Milano 适合下班后直接前往，Bobino Legends 在12月31日价格为 120 欧元或 35至50 欧元。",
-      "MIB 证券广场在 12月31日有 160、70和40至50 欧元几档，I Bischeri 为150 欧元，请按预算选择。",
+      "MIB 证券广场在 12月31日有 160、80和40至50 欧元几档，I Bischeri 为150 欧元，请按预算选择。",
       "BackDoor43 在12月31日已售罄，Ceresio 7 在12月31日至 1月3日休息，1月4日重新营业。"
     ],
     "s5_p1": "关于着装和年龄，森皮奥内公园与科莫大道一带偏时尚，建议穿整洁的晚装，避免运动鞋和过于休闲的服装。布雷拉和共和广场的人群更国际化，年龄跨度从二十多岁到四十多岁。屋顶和晚餐场所偏正式，俱乐部则更自由，但仍应避免过于随意的穿着。请携带有效的身份证件，部分场所会在入口核对年龄。各个场所的入场规则可能在跨年夜更严格，建议提前确认并准时到达。",
@@ -1887,12 +1887,12 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop: أبيريتيفو بانورامي شتوي في الطابق العشرين",
     "s4_p1": "يقع Voya Rooftop في فضاء مزجج بالطابق العشرين ويقدم أبيريتيفو بانوراميًا طوال الشتاء، فيمكنك الجلوس في الداخل بدفء والاستمتاع بأفق ميلانو حتى في البرد. الصوت هنا منخفض، وهو من أنسب الأماكن في المدينة للحديث الجاد، خاصة للعزاب في أول لقاء أو من يريد التعرف بهدوء. عشاء Gran Cenone في 31 ديسمبر من ست أطباق بسعر 300 يورو. وتنبه إلى أن Ceresio 7 مغلق من 31 ديسمبر إلى 3 يناير ويعود للعمل في 4 يناير، فلا تضعه في خطة ليلة رأس السنة.",
     "h3_s4_2": "نافيلي ودارسينا وساحة أفاري",
-    "s4_p2": "Bobino Milano صالون تاريخي لما بعد العمل، وفي 31 ديسمبر تُقام أمسية Bobino Legends بسعر 120 يورو أو من 35 إلى 50 يورو. ويناسب TOM. The Ordinary Market أمسيات الحديث الخفيف، وسعر I Bischeri في 31 ديسمبر 150 يورو. أما MIB في ساحة أفاري فله في 31 ديسمبر أسعار 160 و70 ومن 40 إلى 50 يورو. ويمثل 1930 Cocktail Bar حانة سرية على الطراز القديم بينما Camparino مكان تقليدي للأبيريتيفو. أما BackDoor43 فقد نفدت تذاكره في 31 ديسمبر، فلا تخططوا له.",
+    "s4_p2": "Bobino Milano صالون تاريخي لما بعد العمل، وفي 31 ديسمبر تُقام أمسية Bobino Legends بسعر 120 يورو أو من 35 إلى 50 يورو. ويناسب TOM. The Ordinary Market أمسيات الحديث الخفيف، وسعر I Bischeri في 31 ديسمبر 150 يورو. أما MIB في ساحة أفاري فله في 31 ديسمبر أسعار 160 و80 ومن 40 إلى 50 يورو. ويمثل 1930 Cocktail Bar حانة سرية على الطراز القديم بينما Camparino مكان تقليدي للأبيريتيفو. أما BackDoor43 فقد نفدت تذاكره في 31 ديسمبر، فلا تخططوا له.",
     "h3_s4_3": "مسار وقائمة تحقق",
     "s4_bullets": [
       "ابدأ بأبيريتيفو بانورامي في Voya Rooftop ثم قرر وجهتك التالية، فهدوء المكان يناسب أول حديث جاد مع شخص جديد.",
       "Bobino Milano مناسب للذهاب مباشرة بعد العمل، وأمسية Bobino Legends في 31 ديسمبر بسعر 120 يورو أو من 35 إلى 50 يورو.",
-      "MIB في ساحة أفاري له أسعار 160 و70 ومن 40 إلى 50 يورو، وI Bischeri بسعر 150 يورو، فاختر بحسب ميزانيتك.",
+      "MIB في ساحة أفاري له أسعار 160 و80 ومن 40 إلى 50 يورو، وI Bischeri بسعر 150 يورو، فاختر بحسب ميزانيتك.",
       "نفدت تذاكر BackDoor43 في 31 ديسمبر، وCeresio 7 مغلق من 31 ديسمبر إلى 3 يناير ويعود في 4 يناير."
     ],
     "s5_p1": "بالنسبة لقواعد اللباس والفئة العمرية، تميل منطقة بارك سيمبيوني وكورسو كومو إلى الأناقة، فيُنصح بلباس سهرة مرتب وتجنب الأحذية الرياضية والملابس غير الرسمية. جمهور بريرا وساحة الجمهورية أكثر دولية وتتراوح أعمارهم من العشرينات إلى الأربعينات. الأسطح وأماكن العشاء أكثر رسمية، بينما النوادي أكثر حرية لكن يفضل تجنب المظهر العشوائي. احمل هوية سارية فبعض الأماكن تتحقق من العمر عند الباب، وقد تتشدد قواعد الدخول ليلة رأس السنة، لذا تأكد مسبقًا وصل في الموعد.",
@@ -2060,12 +2060,12 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h3_s4_1": "Voya Rooftop: zimowe panoramiczne aperitivo na dwudziestym piętrze",
     "s4_p1": "Voya Rooftop mieści się w przeszklonej przestrzeni na dwudziestym piętrze i przez całą zimę serwuje panoramiczne aperitivo, więc można siedzieć w cieple i podziwiać panoramę Mediolanu nawet w mróz. Dźwięk jest tu cichy, a lokal należy do najlepszych w mieście do poważnej rozmowy, szczególnie dla singli na pierwszym spotkaniu lub tych, którzy chcą spokojnie kogoś poznać. Gran Cenone 31 grudnia składa się z sześciu dań i kosztuje 300 EUR. Pamiętaj, że Ceresio 7 jest zamknięty od 31 grudnia do 3 stycznia i otwiera się ponownie 4 stycznia, więc nie planuj go na Sylwestra.",
     "h3_s4_2": "Navigli, Darsena i Piazza Affari",
-    "s4_p2": "Bobino Milano to historyczny salonik po pracy, a 31 grudnia odbywa się tam wieczór Bobino Legends w cenie 120 EUR lub od 35 do 50 EUR. TOM. The Ordinary Market pasuje do lekkich wieczornych rozmów, a I Bischeri kosztuje 31 grudnia 150 EUR. MIB na Piazza Affari ma 31 grudnia ceny 160, 70 oraz od 40 do 50 EUR. Lokal 1930 Cocktail Bar to ukryty speakeasy w dawnym stylu, a Camparino to tradycyjne miejsce na aperitivo. Bilety do BackDoor43 31 grudnia są wyprzedane, więc nie warto na nie liczyć.",
+    "s4_p2": "Bobino Milano to historyczny salonik po pracy, a 31 grudnia odbywa się tam wieczór Bobino Legends w cenie 120 EUR lub od 35 do 50 EUR. TOM. The Ordinary Market pasuje do lekkich wieczornych rozmów, a I Bischeri kosztuje 31 grudnia 150 EUR. MIB na Piazza Affari ma 31 grudnia ceny 160, 80 oraz od 40 do 50 EUR. Lokal 1930 Cocktail Bar to ukryty speakeasy w dawnym stylu, a Camparino to tradycyjne miejsce na aperitivo. Bilety do BackDoor43 31 grudnia są wyprzedane, więc nie warto na nie liczyć.",
     "h3_s4_3": "Trasa i lista kontrolna",
     "s4_bullets": [
       "Zacznij od panoramicznego aperitivo w Voya Rooftop i dopiero potem wybierz dalszy cel, bo cisza tego miejsca sprzyja pierwszej poważnej rozmowie.",
       "Bobino Milano nadaje się na wejście prosto po pracy, a wieczór Bobino Legends 31 grudnia kosztuje 120 EUR lub od 35 do 50 EUR.",
-      "MIB na Piazza Affari ma ceny 160, 70 i od 40 do 50 EUR, a I Bischeri 150 EUR, więc wybierz według budżetu.",
+      "MIB na Piazza Affari ma ceny 160, 80 i od 40 do 50 EUR, a I Bischeri 150 EUR, więc wybierz według budżetu.",
       "Bilety do BackDoor43 31 grudnia są wyprzedane, a Ceresio 7 jest zamknięty od 31 grudnia do 3 stycznia i wraca 4 stycznia."
     ],
     "s5_p1": "Jeśli chodzi o dress code i wiek gości, okolica Parco Sempione i Corso Como stawia na elegancję, więc wybierz schludny strój wieczorowy i unikaj sportowych butów oraz zbyt swobodnych ubrań. Publiczność w Brerze i na Piazza della Repubblica jest bardziej międzynarodowa, w wieku od dwudziestu do czterdziestu lat. Dachy i lokale z kolacją są bardziej formalne, kluby swobodniejsze, ale nadal lepiej unikać niedbałego wyglądu. Weź ważny dokument tożsamości, bo niektóre lokale sprawdzają wiek przy wejściu, a w Sylwestra zasady bywają surowsze, więc sprawdź je wcześniej i przyjdź punktualnie.",

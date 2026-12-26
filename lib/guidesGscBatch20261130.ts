@@ -843,7 +843,7 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
         'JustMe Garda Lake (Lonato BS)',
         'Via Lavagnone 13, Lonato del Garda (BS)',
         pt.berT3Garda,
-        `20/70/130 → 24/84/156 EUR (${ui.online})`,
+        `25/70/130 → 30/84/156 EUR (${ui.online})`,
         linkTag(gardaNye, tl.statusConfirmed, locale),
       ],
       [

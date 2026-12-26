@@ -179,7 +179,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
       ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', '75 EUR Adults · 40 EUR Kids U12 + DJ', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato · Brescia (A4 Est)', tl.statusTba, tl.dressEveningElegance, linkTag(fenNye, tl.statusTba, locale)],
       ['Bobino Milano (Bobino Legends)', 'Navigli · P.le Stazione Genova 4 (M2)', '120 EUR Gala · 40-50 EUR Party', tl.dressSmartChic, linkTag(bobNye, tl.statusConfirmed, locale)],
-      ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 20 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
+      ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 25 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
       ['Il Marchese Milano (Amaro Bar & DJ)', 'Scala / Brera · Via dei Bossi 3 (M1/M3)', '150 EUR Gala · 60 EUR 00:30', tl.dressEveningElegance, linkTag(marcNye, 'WhatsApp +39 351 912 7047', locale)],
       ['Pineta Milano (Moulin Rouge Show)', 'Garibaldi · Via Messina 38 (M5 Cenisio)', '160 EUR Gala · 40 EUR Buffet', tl.dressSmartChic, linkTag(pinNye, tl.statusConfirmed, locale)],
       ['55 Milano (1.000 mq Loft)', 'Sempione · Via P. della Francesca 55', '160 EUR Gala · 100 EUR Buffet', tl.dressEveningElegance, linkTag(fifNye, tl.statusConfirmed, locale)],
@@ -330,7 +330,7 @@ function renderBaita2027Guide(locale: LocaleCode): RenderedGuide {
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Lago di Garda (until 03:00)', l.statusConfirmed, '198 EUR', l.rowSirmioneIncl, linkTag(sirmioneUrl, l.bookAction, locale)],
       ['QC Terme Bormio / S. Pellegrino / Milano', 'SO · BG · MI Official Free Waitlist', l.statusTba, l.tbaLabel, l.rowQcBoIncl, linkTag(qcBoUrl, l.waitlistAction, locale)],
       ['Hotel Barchetta & Terminus Como', 'Como (CO) · Piazza Cavour & Lungo Lario', l.statusConfirmed, '175 / 240 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction, locale)],
-      ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS) · 20:30 - 05:00', l.statusPartner, '20 / 70 / 130 EUR', 'Club Ticket · Buffet · Gala · VIP 440-2.000', linkTag(gardaUrl, l.bookAction, locale)],
+      ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS) · 20:30 - 05:00', l.statusPartner, '25 / 70 / 130 EUR', 'Club Ticket · Buffet · Gala · VIP 650-2.000', linkTag(gardaUrl, l.bookAction, locale)],
     ],
     locale,
     true,
@@ -570,7 +570,7 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
   const bresciaGardaTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['JustMe Garda Lake · Just Me in Rouge', 'Via Lavagnone 13, Lonato / Desenzano (BS)', 'Singing Gala Dinner, Rouge Show & House', '20 Entry · 70 Buffet · 130 Gala · VIP 440-2.000', linkTag(gardaUrl, tl.statusConfirmed, locale)],
+      ['JustMe Garda Lake · Just Me in Rouge', 'Via Lavagnone 13, Lonato / Desenzano (BS)', 'Singing Gala Dinner, Rouge Show & House', '25 Entry · 70 Buffet · 130 Gala · VIP 650-2.000', linkTag(gardaUrl, tl.statusConfirmed, locale)],
       ['Villa Fenaroli Palace Hotel', 'Via Mazzini 14, Rezzato (BS)', '18th-Century Villa Gala Dinner & DJ Set', tl.statusTba, linkTag(fenUrl, tl.statusTba, locale)],
       ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', 'Municipal Live Concert & Midnight Toast', '0 EUR (Free Public Square)', linkTag(loggiaUrl, tl.statusConfirmed, locale)],
       ['Coco Beach Club Lago di Garda', 'Via Catullo 5, Lonato del Garda (BS)', 'Dinner Show, Wintergarden & Mainroom', '15 / 20-25 EUR · Gala 120-150 · VIP 640', linkTag(cocoUrl, tl.statusConfirmed, locale)],
@@ -597,7 +597,7 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
       ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', `0 EUR (${tl.statusConfirmed})`, linkTag(piazzaCat, tl.statusConfirmed, locale)],
-      ['JustMe Garda Lake · Just Me in Rouge', 'Lonato del Garda (BS) · Via Lavagnone 13', `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${lx7.online})`, linkTag(gardaUrl, tl.statusConfirmed, locale)],
+      ['JustMe Garda Lake · Just Me in Rouge', 'Lonato del Garda (BS) · Via Lavagnone 13', `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${lx7.online})`, linkTag(gardaUrl, tl.statusConfirmed, locale)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato (BS) · Via Mazzini 14', tl.statusTba, linkTag(fenUrl, tl.statusTba, locale)],
       ['Coco Beach Club Lago di Garda', 'Lonato del Garda (BS) · Via Catullo 5', `15 / 20-25 EUR · 120-150 EUR Gala`, linkTag(cocoUrl, tl.statusConfirmed, locale)],
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Garda Peninsula (19:00 - 03:00)', `198 EUR (${lx7.transfer})`, linkTag(sirmUrl, tl.statusConfirmed, locale)],

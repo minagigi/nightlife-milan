@@ -319,7 +319,7 @@ export function buildS1ActivePartnerMatrixHtml(locale: LocaleCode): string {
       'MIB Milano (Piazza Affari)',
       'Duomo / Cordusio · Via Gaetano Negri 10',
       `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 70 → 84 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
+      `160 → 192 EUR ${ui.gala} · 80 → 96 EUR ${ui.buffet} · 40-50 → 48-60 EUR ${ui.club} (${ui.online})`,
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -340,7 +340,7 @@ export function buildS1ActivePartnerMatrixHtml(locale: LocaleCode): string {
       'JustMe Garda Lake (Just Me in Rouge)',
       'Lonato del Garda (BS) · Via Lavagnone 13',
       `${ui.gala}, ${ui.buffet} & ${ui.vip}`,
-      `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 440-2.000 EUR`,
+      `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online}) · ${ui.vip} 650-2.000 EUR`,
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale),
     ],
   ];
@@ -507,7 +507,7 @@ function renderBaitaMotoslittaTermeMontagna2027Guide(locale: LocaleCode): Render
       ['QC Terme Bagni Nuovi & Vecchi Bormio', 'Valdidentro / Bormio (SO)', ui.tbaWaitlistWa, linkTag(qcBormioUrl, tp.labels.waitlistAction, locale)],
       ['QC Terme San Pellegrino & Milano', 'San Pellegrino (BG) & Porta Romana (MI)', ui.tbaWaitlistWa, linkTag(qcSpUrl, tp.labels.waitlistAction, locale)],
       ['Fiaccolata Maestri di Sci', 'Livigno · Bormio · Ponte di Legno', lx.rowTorchFree, linkTag(torchUrl, tl.statusConfirmed, locale)],
-      ['JustMe Garda Lake (Just Me in Rouge)', 'Via Lavagnone 13 · Lonato del Garda (BS)', `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online})`, linkTag(gardaUrl, tl.statusConfirmed, locale)],
+      ['JustMe Garda Lake (Just Me in Rouge)', 'Via Lavagnone 13 · Lonato del Garda (BS)', `25 / 70 / 130 EUR (30 / 84 / 156 EUR ${ui.online})`, linkTag(gardaUrl, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

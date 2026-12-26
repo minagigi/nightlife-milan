@@ -283,7 +283,7 @@ function renderCenaCantataGuide(locale: LocaleCode): RenderedGuide {
       ['After-Dinner Dancefloor VIP Upgrade', 'Bottle Service from 23:30', '300 - 400 EUR', tl.dressSmartChic],
       ['Keep Your Table All Night (8 - 12 pax)', 'Birthday, Hen, Stag & Graduation Groups', '550 - 900 EUR', tl.dressSmartChic],
       ['Front-Stage Dinner Table + Champagne Show', 'Super Privé · Corporate & Celebration', '1.000 - 2.200 EUR', tl.dressEveningElegance],
-      [`MIB ${lx.city} · ${lx.nye} Seated Gala`, 'Via Gaetano Negri 10 (Piazza Affari)', '160 EUR · Buffet 70 EUR', tl.dressEveningElegance],
+      [`MIB ${lx.city} · ${lx.nye} Seated Gala`, 'Via Gaetano Negri 10 (Piazza Affari)', '160 EUR · Buffet 80 EUR', tl.dressEveningElegance],
       [`55 ${lx.city} · ${lx.nye} La Dolce Vita Gala`, 'Via Piero della Francesca 55 (Sempione)', '160 EUR · Buffet 100 EUR', tl.dressEveningElegance],
       [`Church 81 · ${lx.nye} Eyes Wide Shut Dinner`, 'Via della Chiesa Rossa 81 (Navigli)', '90 EUR Fixed Rate', tl.dressEveningElegance],
     ],
@@ -297,7 +297,7 @@ function renderCenaCantataGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', tl.justMeRates, '80 / 300 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['The Grace Club Milano', 'Via Benedetto Marcello 32 (Loreto)', '45-70 EUR Dinner Show', 'Gala Dinner (WhatsApp)', linkTag(graceNye, tl.statusConfirmed)],
       ['Il Gattopardo Milano (Deconsecrated Church)', 'Via Piero della Francesca 47 (Sempione)', tl.gattopardoRates, '600 EUR', linkTag(gattoNye, tl.statusConfirmed)],
-      ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 (M1 Cordusio 200 m)', '45-70 EUR · VIP 250-1.500 EUR', '160 / 70 / 50 / 40 EUR', linkTag(mibNye, tl.statusConfirmed)],
+      ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 (M1 Cordusio 200 m)', '45-70 EUR · VIP 250-1.500 EUR', '160 / 80 / 50 / 40 EUR', linkTag(mibNye, tl.statusConfirmed)],
       ['55 Milano (FiftyFive Sempione)', 'Via Piero della Francesca 55 (1.000 sqm Loft)', tl.fiftyFiveRates, '160 / 100 / 30-50 EUR', linkTag(fifNye, tl.statusConfirmed)],
       ['Church 81 Milano', 'Via della Chiesa Rossa 81 (Free Parking)', '40-60 EUR Singing Dinner', '90 EUR Eyes Wide Shut', linkTag(churchNye, tl.statusConfirmed)],
     ],
@@ -415,14 +415,14 @@ function renderMibGuide(locale: LocaleCode): RenderedGuide {
       ['MIB · Financial District Privé (8 - 10 pax)', 'Raised Privé · Hostess Service', '450 - 700 EUR', tl.dressEveningElegance],
       ['MIB · Stage & Console Table (10 - 12 pax)', 'Front-Stage Super Privé · Security', '800 - 1.500 EUR', tl.dressEveningElegance],
       [`MIB · ${lx.nye} Seated Gala Dinner (from 20:00)`, 'Welcome Drink, Coat Check, 1 Wine per 2', '160 EUR', tl.dressEveningElegance],
-      [`MIB · ${lx.nye} Buffet / Toast / After-Midnight`, 'Kent Funk Live Piano Bar · 18+ · until 05:30', '70 / 50 / 40 EUR', tl.dressEveningElegance],
+      [`MIB · ${lx.nye} Buffet / Toast / After-Midnight`, 'Kent Funk Live Piano Bar · 18+ · until 05:30', '80 / 50 / 40 EUR', tl.dressEveningElegance],
     ],
   );
 
   const affariTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      ['MIB Milano (Music In Business)', 'Via Gaetano Negri 10 (M1 Cordusio 200 m)', '15-25 EUR · VIP 250-1.500 EUR', '160 / 70 / 50 / 40 EUR · Tables 250-1.200 EUR', linkTag(mibNye, tl.statusConfirmed)],
+      ['MIB Milano (Music In Business)', 'Via Gaetano Negri 10 (M1 Cordusio 200 m)', '15-25 EUR · VIP 250-1.500 EUR', '160 / 80 / 50 / 40 EUR · Tables 250-1.200 EUR', linkTag(mibNye, tl.statusConfirmed)],
       ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (Portello)', tl.voyaRates, tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed)],
       ['Armani Privé Milano', 'Via Gastone Pisoni 1 (M3 Montenapoleone)', '25-40 EUR · VIP 500-5.000 EUR', tl.statusTba, linkTag(armaniClub, tl.statusTba)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', tl.justMeRates, '80 / 300 EUR', linkTag(justMeNye, tl.statusConfirmed)],

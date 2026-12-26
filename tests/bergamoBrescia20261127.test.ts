@@ -82,7 +82,7 @@ test('All 8 Bergamo & Brescia clubs, 24 active nights, and 8 Capodanno 2027 shee
 
   const expectedPriceFrom: Record<string, number> = {
     'capodanno-vita-prive-brescia': 120,
-    'capodanno-capogiro-curno-bergamo': 45,
+    'capodanno-capogiro-curno-bergamo': 55,
     'capodanno-number-one-brescia': 140,
     'capodanno-setai-club-bergamo': 0,
     'capodanno-hype-club-cortenuova-bergamo': 0,

@@ -11,8 +11,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Why singles leave Milan on 31 December and how a 1-3 night escape beats a 7-night agency package",
     "h3_s1_intro": "The short getaway for people travelling alone",
     "lead_pre": "If you are single on 31 December 2026, the smartest plan is a short escape from the city, and the easiest place to begin is",
-    "lead_post": "on the southern shore of Lake Garda, 1h15 from Milan by the A4 or the high-speed train. The Just Me in Rouge Dinner & Dance costs 20 EUR after dinner, 70 EUR for the Royal Buffet and 130 EUR for the served Gran Cenone. You pay by card only on nightlifemilan.com, with the Concierge Service & Transaction Fees (20%) added at checkout, and you can have a confirmed place within minutes instead of waiting days for an agency quote.",
-    "deep_p2": "Most single-traveller packages sold by agencies run seven nights, require a deposit weeks ahead and bundle you with a stranger in a shared room. The format we suggest is lighter: one, two or three nights, one hotel you choose yourself and one evening that is already organised. At JustMe Garda Lake, Via Lavagnone 13 in Lonato del Garda, the Just Me in Rouge format is built for people who arrive alone, with a dinner and dance programme, a Royal Buffet at 70 EUR and VIP tables from 440 to 2.000 EUR for those who prefer a base for the night.",
+    "lead_post": "on the southern shore of Lake Garda, 1h15 from Milan by the A4 or the high-speed train. The Just Me in Rouge Dinner & Dance costs 25 EUR after dinner, 70 EUR for the Royal Buffet and 130 EUR for the served Gran Cenone. You pay by card only on nightlifemilan.com, with the Concierge Service & Transaction Fees (20%) added at checkout, and you can have a confirmed place within minutes instead of waiting days for an agency quote.",
+    "deep_p2": "Most single-traveller packages sold by agencies run seven nights, require a deposit weeks ahead and bundle you with a stranger in a shared room. The format we suggest is lighter: one, two or three nights, one hotel you choose yourself and one evening that is already organised. At JustMe Garda Lake, Via Lavagnone 13 in Lonato del Garda, the Just Me in Rouge format is built for people who arrive alone, with a dinner and dance programme, a Royal Buffet at 70 EUR and VIP tables from 650 to 2.000 EUR for those who prefer a base for the night.",
     "deep_p3": "Timing matters more than most travellers expect. The Single Pass mini-groups open on WhatsApp from 26/12/2026, so you can meet the people you will share a table, a ride or a ski day with before you leave home. Book the venue first, then the hotel, because the best rooms near the lake and the mountains disappear early. Everything is confirmed by card on nightlifemilan.com, with Apple Pay, Google Pay, Klarna and Scalapay available, and our team answers questions on WhatsApp at +39 351 912 7047 every day.",
     "h3_s1_t1": "Decision grid: lake, thermal water or mountain",
     "thT1Formula": "Format for solo guests",
@@ -21,7 +21,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance, a social evening made for single guests, 1h15 from Milan",
-        "priceSummary": "20 EUR dopocena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, VIP tables 440-2.000 EUR",
+        "priceSummary": "25 EUR dopocena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, VIP tables 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake New Year's Eve"
@@ -91,7 +91,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "You want a social night close to home",
         "col2": "Choose JustMe Garda Lake, arrive by A4 or high-speed train in 1h15 and pick the Royal Buffet or Gran Cenone for easy conversation.",
-        "col3": "20-130 EUR + (20%) card checkout",
+        "col3": "25-130 EUR + (20%) card checkout",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -131,7 +131,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Garda for singles: Just Me in Rouge and the Sirmione thermal New Year",
     "h3_s2_1": "JustMe Garda Lake, a table for people who arrive alone",
-    "s2_p1": "Via Lavagnone 13 sits between Lonato del Garda and Desenzano, a quick drive from the lake and one of the easiest places to reach from Milan, with the A4 motorway or the high-speed train doing most of the work in about 1h15. Just Me in Rouge Dinner & Dance is a format where nobody is expected to bring a group. The dopocena entrance costs 20 EUR, the Royal Buffet 70 EUR and the served Gran Cenone 130 EUR, while VIP tables run from 440 to 2.000 EUR. Pick the buffet if you like to move between tables and meet people, or the served dinner if you want a fixed seat and a calmer pace.",
+    "s2_p1": "Via Lavagnone 13 sits between Lonato del Garda and Desenzano, a quick drive from the lake and one of the easiest places to reach from Milan, with the A4 motorway or the high-speed train doing most of the work in about 1h15. Just Me in Rouge Dinner & Dance is a format where nobody is expected to bring a group. The dopocena entrance costs 25 EUR, the Royal Buffet 70 EUR and the served Gran Cenone 130 EUR, while VIP tables run from 650 to 2.000 EUR. Pick the buffet if you like to move between tables and meet people, or the served dinner if you want a fixed seat and a calmer pace.",
     "h3_s2_2": "Terme di Sirmione, the only confirmed thermal tariff for 2027",
     "s2_p2": "The SPA & Thermal Garden in Piazza Don A. Piatti 1, the former Aquaria, is the single thermal venue with an official 2027 tariff already confirmed and bookable at 198 EUR. From 19:00 to 03:00 guests move between steaming thermal pools with a view over the lake, saunas and aufguss rituals, with live music and a DJ set that build toward a toast in the water at midnight. It suits solo travellers well because the format is relaxed, nobody needs a partner and the evening runs at your own speed, with a ride back to Desenzano or the station easy to arrange afterwards.",
     "h3_s2_3": "What to remember about Garda",
@@ -184,8 +184,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Perché i single lasciano Milano il 31 dicembre e come una fuga di 1-3 notti batte i pacchetti da 7 notti delle agenzie",
     "h3_s1_intro": "La fuga breve per chi viaggia da solo",
     "lead_pre": "Se il 31 dicembre 2026 sei single, la mossa più intelligente è una breve fuga dalla città, e il punto di partenza più comodo è",
-    "lead_post": "sulla sponda sud del Lago di Garda, a 1h15 da Milano con l'autostrada A4 o il treno ad alta velocità. Il format Just Me in Rouge Dinner & Dance costa 20 EUR dopocena, 70 EUR il Royal Buffet e 130 EUR il Gran Cenone servito. Paghi solo con carta su nightlifemilan.com, con il Servizio di Conciergerie & Transaction Fees (20%) aggiunto al checkout, e hai il posto confermato in pochi minuti invece di aspettare giorni un preventivo.",
-    "deep_p2": "La maggior parte dei pacchetti per viaggiatori singoli venduti dalle agenzie dura sette notti, chiede un acconto settimane prima e ti mette in camera con uno sconosciuto. Il formato che proponiamo è più leggero: una, due o tre notti, un hotel scelto da te e una serata già organizzata. A JustMe Garda Lake, in Via Lavagnone 13 a Lonato del Garda, il format Just Me in Rouge nasce per chi arriva da solo, con cena e dance, un Royal Buffet a 70 EUR e Tavoli VIP da 440 a 2.000 EUR per chi preferisce avere una base per tutta la notte.",
+    "lead_post": "sulla sponda sud del Lago di Garda, a 1h15 da Milano con l'autostrada A4 o il treno ad alta velocità. Il format Just Me in Rouge Dinner & Dance costa 25 EUR dopocena, 70 EUR il Royal Buffet e 130 EUR il Gran Cenone servito. Paghi solo con carta su nightlifemilan.com, con il Servizio di Conciergerie & Transaction Fees (20%) aggiunto al checkout, e hai il posto confermato in pochi minuti invece di aspettare giorni un preventivo.",
+    "deep_p2": "La maggior parte dei pacchetti per viaggiatori singoli venduti dalle agenzie dura sette notti, chiede un acconto settimane prima e ti mette in camera con uno sconosciuto. Il formato che proponiamo è più leggero: una, due o tre notti, un hotel scelto da te e una serata già organizzata. A JustMe Garda Lake, in Via Lavagnone 13 a Lonato del Garda, il format Just Me in Rouge nasce per chi arriva da solo, con cena e dance, un Royal Buffet a 70 EUR e Tavoli VIP da 650 a 2.000 EUR per chi preferisce avere una base per tutta la notte.",
     "deep_p3": "La tempistica conta più di quanto si pensi. I mini-gruppi WhatsApp Single Pass si aprono dal 26/12/2026, così conosci le persone con cui condividerai un tavolo, un passaggio o una giornata sugli sci prima ancora di partire. Prenota prima la serata, poi l'hotel, perché le camere migliori vicino al lago e in montagna spariscono presto. Tutto si conferma con carta su nightlifemilan.com, con Apple Pay, Google Pay, Klarna e Scalapay disponibili, e il nostro team risponde ogni giorno su WhatsApp al +39 351 912 7047.",
     "h3_s1_t1": "Griglia di scelta: lago, acqua termale o montagna",
     "thT1Formula": "Formula per chi è solo",
@@ -194,7 +194,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance, serata sociale pensata per ospiti single, a 1h15 da Milano",
-        "priceSummary": "20 EUR dopocena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, Tavoli VIP 440-2.000 EUR",
+        "priceSummary": "25 EUR dopocena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, Tavoli VIP 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake Capodanno"
@@ -264,7 +264,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Vuoi una serata sociale vicino a casa",
         "col2": "Scegli JustMe Garda Lake, arriva in 1h15 con A4 o treno ad alta velocità e prendi Royal Buffet o Gran Cenone per conversare con più facilità.",
-        "col3": "20-130 EUR + (20%) checkout a carta",
+        "col3": "25-130 EUR + (20%) checkout a carta",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -304,7 +304,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Garda per single: Just Me in Rouge e il Capodanno termale di Sirmione",
     "h3_s2_1": "JustMe Garda Lake, un tavolo per chi arriva da solo",
-    "s2_p1": "Via Lavagnone 13 si trova tra Lonato del Garda e Desenzano, a pochi minuti dal lago e tra i punti più facili da raggiungere da Milano, con l'autostrada A4 o il treno ad alta velocità che fanno quasi tutto il lavoro in circa 1h15. Just Me in Rouge Dinner & Dance è un format in cui nessuno deve portare un gruppo. L'ingresso dopocena costa 20 EUR, il Royal Buffet 70 EUR e il Gran Cenone servito 130 EUR, mentre i Tavoli VIP vanno da 440 a 2.000 EUR. Scegli il buffet se ti piace muoverti tra i tavoli e conoscere gente, oppure la cena servita se vuoi un posto fisso e un ritmo più calmo.",
+    "s2_p1": "Via Lavagnone 13 si trova tra Lonato del Garda e Desenzano, a pochi minuti dal lago e tra i punti più facili da raggiungere da Milano, con l'autostrada A4 o il treno ad alta velocità che fanno quasi tutto il lavoro in circa 1h15. Just Me in Rouge Dinner & Dance è un format in cui nessuno deve portare un gruppo. L'ingresso dopocena costa 25 EUR, il Royal Buffet 70 EUR e il Gran Cenone servito 130 EUR, mentre i Tavoli VIP vanno da 650 a 2.000 EUR. Scegli il buffet se ti piace muoverti tra i tavoli e conoscere gente, oppure la cena servita se vuoi un posto fisso e un ritmo più calmo.",
     "h3_s2_2": "Terme di Sirmione, l'unica tariffa termale confermata per il 2027",
     "s2_p2": "La SPA & Thermal Garden di Piazza Don A. Piatti 1, ex Aquaria, è l'unica struttura termale con tariffa ufficiale 2027 già confermata e prenotabile a 198 EUR. Dalle 19:00 alle 03:00 gli ospiti si muovono tra piscine termali fumanti con vista sul lago, saune e rituali aufguss, con live music e DJ set che crescono fino al brindisi in acqua a mezzanotte. Si adatta bene a chi viaggia da solo perché il formato è rilassato, nessuno ha bisogno di un partner e la serata scorre al tuo ritmo, con un passaggio verso Desenzano o la stazione facile da organizzare dopo.",
     "h3_s2_3": "Cosa ricordare del Garda",
@@ -357,8 +357,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Por qué los solteros dejan Milán el 31 de diciembre y cómo una escapada de 1-3 noches supera a los paquetes de 7 noches de las agencias",
     "h3_s1_intro": "La escapada breve para quien viaja solo",
     "lead_pre": "Si el 31 de diciembre de 2026 estás soltero, la jugada más inteligente es una escapada corta de la ciudad, y el punto de partida más cómodo es",
-    "lead_post": "en la orilla sur del Lago de Garda, a 1h15 de Milán por la autopista A4 o en tren de alta velocidad. El formato Just Me in Rouge Dinner & Dance cuesta 20 EUR después de la cena, 70 EUR el Royal Buffet y 130 EUR el Gran Cenone servido. Pagas solo con tarjeta en nightlifemilan.com, con el Servicio de Conciergerie y Transaction Fees (20%) añadido en el checkout, y tienes tu plaza confirmada en minutos en lugar de esperar días por un presupuesto.",
-    "deep_p2": "La mayoría de los paquetes para viajeros solteros que venden las agencias duran siete noches, piden un depósito semanas antes y te ponen en habitación con un desconocido. El formato que proponemos es más ligero: una, dos o tres noches, un hotel que eliges tú y una velada ya organizada. En JustMe Garda Lake, en Via Lavagnone 13 en Lonato del Garda, el formato Just Me in Rouge está pensado para quien llega solo, con cena y baile, un Royal Buffet a 70 EUR y Mesas VIP de 440 a 2.000 EUR para quien prefiere una base durante toda la noche.",
+    "lead_post": "en la orilla sur del Lago de Garda, a 1h15 de Milán por la autopista A4 o en tren de alta velocidad. El formato Just Me in Rouge Dinner & Dance cuesta 25 EUR después de la cena, 70 EUR el Royal Buffet y 130 EUR el Gran Cenone servido. Pagas solo con tarjeta en nightlifemilan.com, con el Servicio de Conciergerie y Transaction Fees (20%) añadido en el checkout, y tienes tu plaza confirmada en minutos en lugar de esperar días por un presupuesto.",
+    "deep_p2": "La mayoría de los paquetes para viajeros solteros que venden las agencias duran siete noches, piden un depósito semanas antes y te ponen en habitación con un desconocido. El formato que proponemos es más ligero: una, dos o tres noches, un hotel que eliges tú y una velada ya organizada. En JustMe Garda Lake, en Via Lavagnone 13 en Lonato del Garda, el formato Just Me in Rouge está pensado para quien llega solo, con cena y baile, un Royal Buffet a 70 EUR y Mesas VIP de 650 a 2.000 EUR para quien prefiere una base durante toda la noche.",
     "deep_p3": "El momento de reservar importa más de lo que se cree. Los mini-grupos de WhatsApp Single Pass se abren desde el 26/12/2026, así que conoces a quienes compartirán mesa, trayecto o jornada de esquí antes incluso de salir de casa. Reserva primero la velada y después el hotel, porque las mejores habitaciones cerca del lago y de la montaña desaparecen pronto. Todo se confirma con tarjeta en nightlifemilan.com, con Apple Pay, Google Pay, Klarna y Scalapay disponibles, y nuestro equipo responde cada día por WhatsApp en el +39 351 912 7047.",
     "h3_s1_t1": "Guía de decisión: lago, agua termal o montaña",
     "thT1Formula": "Fórmula para quien viaja solo",
@@ -367,7 +367,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance, velada social pensada para invitados solteros, a 1h15 de Milán",
-        "priceSummary": "20 EUR después de cena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, Mesas VIP 440-2.000 EUR",
+        "priceSummary": "25 EUR después de cena, 70 EUR Royal Buffet, 130 EUR Gran Cenone, Mesas VIP 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake Nochevieja"
@@ -437,7 +437,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Quieres una noche social cerca de casa",
         "col2": "Elige JustMe Garda Lake, llega en 1h15 por la A4 o en tren de alta velocidad y escoge Royal Buffet o Gran Cenone para conversar con más facilidad.",
-        "col3": "20-130 EUR + (20%) checkout con tarjeta",
+        "col3": "25-130 EUR + (20%) checkout con tarjeta",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake"
@@ -477,7 +477,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Garda para solteros: Just Me in Rouge y la Nochevieja termal de Sirmione",
     "h3_s2_1": "JustMe Garda Lake, una mesa para quien llega solo",
-    "s2_p1": "Via Lavagnone 13 se encuentra entre Lonato del Garda y Desenzano, a pocos minutos del lago y entre los puntos más fáciles de alcanzar desde Milán, con la autopista A4 o el tren de alta velocidad haciendo casi todo el trabajo en unos 1h15. Just Me in Rouge Dinner & Dance es un formato en el que nadie necesita llevar un grupo. La entrada después de la cena cuesta 20 EUR, el Royal Buffet 70 EUR y el Gran Cenone servido 130 EUR, mientras que las Mesas VIP van de 440 a 2.000 EUR. Elige el buffet si te gusta moverte entre mesas y conocer gente, o la cena servida si prefieres un asiento fijo y un ritmo más tranquilo.",
+    "s2_p1": "Via Lavagnone 13 se encuentra entre Lonato del Garda y Desenzano, a pocos minutos del lago y entre los puntos más fáciles de alcanzar desde Milán, con la autopista A4 o el tren de alta velocidad haciendo casi todo el trabajo en unos 1h15. Just Me in Rouge Dinner & Dance es un formato en el que nadie necesita llevar un grupo. La entrada después de la cena cuesta 25 EUR, el Royal Buffet 70 EUR y el Gran Cenone servido 130 EUR, mientras que las Mesas VIP van de 650 a 2.000 EUR. Elige el buffet si te gusta moverte entre mesas y conocer gente, o la cena servida si prefieres un asiento fijo y un ritmo más tranquilo.",
     "h3_s2_2": "Terme di Sirmione, la única tarifa termal confirmada para 2027",
     "s2_p2": "La SPA & Thermal Garden de Piazza Don A. Piatti 1, antes Aquaria, es la única instalación termal con tarifa oficial 2027 ya confirmada y reservable a 198 EUR. De 19:00 a 03:00 los invitados pasan entre piscinas termales humeantes con vista al lago, saunas y rituales aufguss, con música en vivo y un DJ set que crece hasta el brindis dentro del agua a medianoche. Encaja bien con quien viaja solo porque el formato es relajado, nadie necesita pareja y la velada va a tu ritmo, con un trayecto hasta Desenzano o la estación fácil de organizar después.",
     "h3_s2_3": "Qué recordar sobre Garda",
@@ -530,8 +530,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Pourquoi les célibataires quittent Milan le 31",
     "h3_s1_intro": "Le format de 1 à 3 nuits face aux forfaits d'agence",
     "lead_pre": "Le réveillon le plus simple pour un célibataire qui quitte Milan en 1h15 par l'A4 ou le train à grande vitesse se vit au",
-    "lead_post": "à Lonato del Garda, Via Lavagnone 13, entre Lonato et Desenzano. La formule Just Me in Rouge Dinner & Dance propose l'entrée après-dîner à 20 EUR, le Royal Buffet à 70 EUR, le Gran Cenone servi à 130 EUR et des tables VIP de 440 à 2.000 EUR. Tout se règle uniquement par carte sur nightlifemilan.com, avec le Service de Conciergerie & Transaction Fees (20%) ajouté au paiement en ligne. Des mini-groupes WhatsApp Single Pass ouvrent dès le 26/12/2026, pour arriver sur place en connaissant déjà quelques visages.",
-    "deep_p2": "Le JustMe Garda Lake, Via Lavagnone 13, structure la nuit en trois niveaux faciles à comparer quand on voyage seul. L'entrée après-dîner à 20 EUR convient à celui qui dîne déjà ailleurs sur le lac, le Royal Buffet à 70 EUR offre un dîner à son rythme avec la possibilité de circuler entre les tables, et le Gran Cenone servi à 130 EUR installe chacun à une table avec service complet. Les tables VIP de 440 à 2.000 EUR s'adressent plutôt aux groupes constitués grâce au Single Pass. Dans chaque cas, le Service de Conciergerie & Transaction Fees (20%) s'ajoute au moment du paiement par carte sur nightlifemilan.com.",
+    "lead_post": "à Lonato del Garda, Via Lavagnone 13, entre Lonato et Desenzano. La formule Just Me in Rouge Dinner & Dance propose l'entrée après-dîner à 25 EUR, le Royal Buffet à 70 EUR, le Gran Cenone servi à 130 EUR et des tables VIP de 650 à 2.000 EUR. Tout se règle uniquement par carte sur nightlifemilan.com, avec le Service de Conciergerie & Transaction Fees (20%) ajouté au paiement en ligne. Des mini-groupes WhatsApp Single Pass ouvrent dès le 26/12/2026, pour arriver sur place en connaissant déjà quelques visages.",
+    "deep_p2": "Le JustMe Garda Lake, Via Lavagnone 13, structure la nuit en trois niveaux faciles à comparer quand on voyage seul. L'entrée après-dîner à 25 EUR convient à celui qui dîne déjà ailleurs sur le lac, le Royal Buffet à 70 EUR offre un dîner à son rythme avec la possibilité de circuler entre les tables, et le Gran Cenone servi à 130 EUR installe chacun à une table avec service complet. Les tables VIP de 650 à 2.000 EUR s'adressent plutôt aux groupes constitués grâce au Single Pass. Dans chaque cas, le Service de Conciergerie & Transaction Fees (20%) s'ajoute au moment du paiement par carte sur nightlifemilan.com.",
     "deep_p3": "Pour une alternative plus calme, les Terme di Sirmione - SPA & Thermal Garden, anciennement Aquaria, Piazza Don A. Piatti 1, ouvrent de 19:00 à 03:00 pour 198 EUR. On y trouve des piscines thermales fumantes avec vue sur le lac, des saunas, des séances d'aufguss, de la musique live, un DJ set et un toast porté dans l'eau à minuit. C'est la seule structure thermale dont le tarif 2027 est déjà confirmé et réservable. Contrairement aux forfaits d'agence de sept nuits, une à trois nuits suffisent. Réservez tôt, car les places sont limitées, et payez par carte avec Apple Pay, Google Pay, Klarna ou Scalapay, les frais (20%) étant indiqués avant la validation.",
     "h3_s1_t1": "Comparatif des escapades : lac, montagne, thermes",
     "thT1Formula": "Formule et tarifs",
@@ -540,7 +540,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance à 1h15 de Milan, soirée facile pour célibataires.",
-        "priceSummary": "20 EUR après-dîner, 70 EUR buffet, 130 EUR cenone, VIP 440-2.000 EUR avec (20%) de frais",
+        "priceSummary": "25 EUR après-dîner, 70 EUR buffet, 130 EUR cenone, VIP 650-2.000 EUR avec (20%) de frais",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Voir le JustMe Garda Lake"
@@ -610,7 +610,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Premier réveillon seul",
         "col2": "Choisissez le JustMe Garda Lake : une nuit, aucun hébergement imposé, retour possible à Milan le lendemain par l'A4 ou le train.",
-        "col3": "20-130 EUR, VIP 440-2.000 EUR, paiement carte avec (20%)",
+        "col3": "25-130 EUR, VIP 650-2.000 EUR, paiement carte avec (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Réserver au JustMe Garda Lake"
@@ -656,7 +656,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h3_s2_3": "À retenir pour le Garda",
     "s2_bullets": [
       "Le JustMe Garda Lake se trouve Via Lavagnone 13, à environ 1h15 de Milan par l'A4 ou en train à grande vitesse jusqu'à Desenzano.",
-      "Après-dîner 20 EUR, Royal Buffet 70 EUR, Gran Cenone servi 130 EUR : trois niveaux pour choisir selon votre budget de voyageur solo.",
+      "Après-dîner 25 EUR, Royal Buffet 70 EUR, Gran Cenone servi 130 EUR : trois niveaux pour choisir selon votre budget de voyageur solo.",
       "Les Terme di Sirmione à 198 EUR, de 19:00 à 03:00, restent la seule tarification thermale 2027 déjà confirmée et réservable.",
       "Les deux options se paient uniquement par carte sur nightlifemilan.com, avec le Service de Conciergerie & Transaction Fees (20%) affiché au paiement."
     ],
@@ -703,8 +703,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Warum Singles Mailand am 31. verlassen",
     "h3_s1_intro": "Das 1-3-Nächte-Format gegen Agenturpakete",
     "lead_pre": "Der einfachste Silvesterabend für Singles, die Mailand in nur 1h15 über die A4 oder per Hochgeschwindigkeitszug verlassen, findet statt im",
-    "lead_post": "in Lonato del Garda, Via Lavagnone 13, zwischen Lonato und Desenzano. Das Format Just Me in Rouge Dinner & Dance bietet den Eintritt nach dem Dinner für 20 EUR, das Royal Buffet für 70 EUR, das servierte Gran Cenone für 130 EUR und VIP-Tische von 440 bis 2.000 EUR. Bezahlt wird ausschließlich per Karte auf nightlifemilan.com, wobei der Concierge-Service & Transaction Fees (20%) beim Online-Checkout hinzukommt. Ab dem 26/12/2026 öffnen die WhatsApp-Minigruppen Single Pass, damit Sie vor Ort schon einige Gesichter kennen.",
-    "deep_p2": "Das JustMe Garda Lake in der Via Lavagnone 13 gliedert die Nacht in drei Stufen, die sich für Alleinreisende leicht vergleichen lassen. Der Eintritt nach dem Dinner für 20 EUR passt zu allen, die schon anderswo am See gegessen haben, das Royal Buffet für 70 EUR erlaubt ein Abendessen im eigenen Tempo mit Bewegung zwischen den Tischen, und das servierte Gran Cenone für 130 EUR gibt jedem einen festen Platz mit vollem Service. VIP-Tische von 440 bis 2.000 EUR eignen sich eher für Gruppen, die über Single Pass entstanden sind. In jedem Fall kommt beim Kartenzahlen auf nightlifemilan.com der Concierge-Service & Transaction Fees (20%) hinzu.",
+    "lead_post": "in Lonato del Garda, Via Lavagnone 13, zwischen Lonato und Desenzano. Das Format Just Me in Rouge Dinner & Dance bietet den Eintritt nach dem Dinner für 25 EUR, das Royal Buffet für 70 EUR, das servierte Gran Cenone für 130 EUR und VIP-Tische von 650 bis 2.000 EUR. Bezahlt wird ausschließlich per Karte auf nightlifemilan.com, wobei der Concierge-Service & Transaction Fees (20%) beim Online-Checkout hinzukommt. Ab dem 26/12/2026 öffnen die WhatsApp-Minigruppen Single Pass, damit Sie vor Ort schon einige Gesichter kennen.",
+    "deep_p2": "Das JustMe Garda Lake in der Via Lavagnone 13 gliedert die Nacht in drei Stufen, die sich für Alleinreisende leicht vergleichen lassen. Der Eintritt nach dem Dinner für 25 EUR passt zu allen, die schon anderswo am See gegessen haben, das Royal Buffet für 70 EUR erlaubt ein Abendessen im eigenen Tempo mit Bewegung zwischen den Tischen, und das servierte Gran Cenone für 130 EUR gibt jedem einen festen Platz mit vollem Service. VIP-Tische von 650 bis 2.000 EUR eignen sich eher für Gruppen, die über Single Pass entstanden sind. In jedem Fall kommt beim Kartenzahlen auf nightlifemilan.com der Concierge-Service & Transaction Fees (20%) hinzu.",
     "deep_p3": "Als ruhigere Alternative öffnen die Terme di Sirmione - SPA & Thermal Garden, früher Aquaria, an der Piazza Don A. Piatti 1 von 19:00 bis 03:00 für 198 EUR. Geboten werden dampfende Thermalbecken mit Seeblick, Saunen, Aufguss, Live Music, ein DJ Set und ein Toast im Wasser um Mitternacht. Es ist die einzige Thermalanlage, deren Tarif für 2027 bereits bestätigt und buchbar ist. Anders als die siebentägigen Pakete der Reisebüros genügen hier ein bis drei Nächte. Wer früh bucht, sichert sich einen Platz, denn die Kapazität ist begrenzt. Bezahlt wird per Karte, auch mit Apple Pay, Google Pay, Klarna oder Scalapay, mit (20%) Gebühr vor der Bestätigung.",
     "h3_s1_t1": "Vergleich der Kurztrips: See, Berge, Thermen",
     "thT1Formula": "Format und Preise",
@@ -713,7 +713,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance, 1h15 von Mailand entfernt, ein unkomplizierter Abend für Singles.",
-        "priceSummary": "20 EUR nach dem Dinner, 70 EUR Buffet, 130 EUR Cenone, VIP 440-2.000 EUR plus (20%) Gebühr",
+        "priceSummary": "25 EUR nach dem Dinner, 70 EUR Buffet, 130 EUR Cenone, VIP 650-2.000 EUR plus (20%) Gebühr",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "JustMe Garda Lake ansehen"
@@ -783,7 +783,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Erster Silvester allein",
         "col2": "Das JustMe Garda Lake wählen: eine Nacht, keine Unterkunftspflicht, Rückfahrt nach Mailand am nächsten Tag per A4 oder Zug.",
-        "col3": "20-130 EUR, VIP 440-2.000 EUR, Kartenzahlung mit (20%)",
+        "col3": "25-130 EUR, VIP 650-2.000 EUR, Kartenzahlung mit (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Im JustMe Garda Lake buchen"
@@ -829,7 +829,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h3_s2_3": "Das Wichtigste zum Gardasee",
     "s2_bullets": [
       "Das JustMe Garda Lake liegt in der Via Lavagnone 13, etwa 1h15 von Mailand entfernt, über die A4 oder per Hochgeschwindigkeitszug bis Desenzano.",
-      "Nach dem Dinner 20 EUR, Royal Buffet 70 EUR, Gran Cenone serviert 130 EUR: drei Stufen, passend zum Budget von Alleinreisenden.",
+      "Nach dem Dinner 25 EUR, Royal Buffet 70 EUR, Gran Cenone serviert 130 EUR: drei Stufen, passend zum Budget von Alleinreisenden.",
       "Die Terme di Sirmione für 198 EUR, von 19:00 bis 03:00, sind die einzige bereits bestätigte und buchbare Thermalanlage für 2027.",
       "Beide Optionen werden ausschließlich per Karte auf nightlifemilan.com bezahlt, mit dem Concierge-Service & Transaction Fees (20%) beim Checkout."
     ],
@@ -876,8 +876,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Por que os solteiros saem de Milão no dia 31",
     "h3_s1_intro": "O formato de 1 a 3 noites contra os pacotes de agência",
     "lead_pre": "O réveillon mais simples para quem viaja sozinho e sai de Milão em 1h15 pela A4 ou de trem de alta velocidade acontece no",
-    "lead_post": "em Lonato del Garda, Via Lavagnone 13, entre Lonato e Desenzano. O formato Just Me in Rouge Dinner & Dance oferece entrada pós-jantar por 20 EUR, Royal Buffet por 70 EUR, Gran Cenone servido por 130 EUR e mesas VIP de 440 a 2.000 EUR. O pagamento é feito somente com cartão em nightlifemilan.com, e o Serviço de Concierge & Transaction Fees (20%) é acrescentado no checkout online. Os minigrupos de WhatsApp Single Pass abrem a partir de 26/12/2026, para chegar ao local já conhecendo alguns rostos.",
-    "deep_p2": "O JustMe Garda Lake, na Via Lavagnone 13, organiza a noite em três níveis fáceis de comparar para quem viaja sozinho. A entrada pós-jantar por 20 EUR serve a quem já jantou em outro ponto do lago, o Royal Buffet por 70 EUR permite jantar no próprio ritmo e circular entre as mesas, e o Gran Cenone servido por 130 EUR garante a cada convidado um lugar fixo com serviço completo. As mesas VIP de 440 a 2.000 EUR combinam mais com grupos formados pelo Single Pass. Em todos os casos, o Serviço de Concierge & Transaction Fees (20%) é somado no pagamento com cartão em nightlifemilan.com.",
+    "lead_post": "em Lonato del Garda, Via Lavagnone 13, entre Lonato e Desenzano. O formato Just Me in Rouge Dinner & Dance oferece entrada pós-jantar por 25 EUR, Royal Buffet por 70 EUR, Gran Cenone servido por 130 EUR e mesas VIP de 650 a 2.000 EUR. O pagamento é feito somente com cartão em nightlifemilan.com, e o Serviço de Concierge & Transaction Fees (20%) é acrescentado no checkout online. Os minigrupos de WhatsApp Single Pass abrem a partir de 26/12/2026, para chegar ao local já conhecendo alguns rostos.",
+    "deep_p2": "O JustMe Garda Lake, na Via Lavagnone 13, organiza a noite em três níveis fáceis de comparar para quem viaja sozinho. A entrada pós-jantar por 25 EUR serve a quem já jantou em outro ponto do lago, o Royal Buffet por 70 EUR permite jantar no próprio ritmo e circular entre as mesas, e o Gran Cenone servido por 130 EUR garante a cada convidado um lugar fixo com serviço completo. As mesas VIP de 650 a 2.000 EUR combinam mais com grupos formados pelo Single Pass. Em todos os casos, o Serviço de Concierge & Transaction Fees (20%) é somado no pagamento com cartão em nightlifemilan.com.",
     "deep_p3": "Como alternativa mais tranquila, as Terme di Sirmione - SPA & Thermal Garden, antigas Aquaria, na Piazza Don A. Piatti 1, funcionam das 19:00 às 03:00 por 198 EUR. Há piscinas termais fumegantes com vista para o lago, saunas, aufguss, live music, DJ set e brinde dentro da água à meia-noite. É a única estrutura termal com tarifa 2027 já confirmada e disponível para reserva. Ao contrário dos pacotes de agência de sete noites, aqui bastam de uma a três noites. Reservar cedo garante lugar, pois a capacidade é limitada. O pagamento aceita Apple Pay, Google Pay, Klarna e Scalapay, com (20%) de taxa antes da confirmação.",
     "h3_s1_t1": "Comparativo das escapadas: lago, montanha, termas",
     "thT1Formula": "Formato e tarifas",
@@ -886,7 +886,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance a 1h15 de Milão, noite descomplicada para quem viaja sozinho.",
-        "priceSummary": "20 EUR pós-jantar, 70 EUR buffet, 130 EUR cenone, VIP 440-2.000 EUR com (20%) de taxa",
+        "priceSummary": "25 EUR pós-jantar, 70 EUR buffet, 130 EUR cenone, VIP 650-2.000 EUR com (20%) de taxa",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Ver o JustMe Garda Lake"
@@ -956,7 +956,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Primeiro réveillon sozinho",
         "col2": "Escolher o JustMe Garda Lake: uma noite, sem hospedagem obrigatória, e volta a Milão no dia seguinte pela A4 ou de trem.",
-        "col3": "20-130 EUR, VIP 440-2.000 EUR, cartão com (20%)",
+        "col3": "25-130 EUR, VIP 650-2.000 EUR, cartão com (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Reservar no JustMe Garda Lake"
@@ -1002,7 +1002,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h3_s2_3": "O essencial sobre o Garda",
     "s2_bullets": [
       "O JustMe Garda Lake fica na Via Lavagnone 13, a cerca de 1h15 de Milão pela A4 ou de trem de alta velocidade até Desenzano.",
-      "Pós-jantar 20 EUR, Royal Buffet 70 EUR, Gran Cenone servido 130 EUR: três níveis para escolher conforme o orçamento de quem viaja sozinho.",
+      "Pós-jantar 25 EUR, Royal Buffet 70 EUR, Gran Cenone servido 130 EUR: três níveis para escolher conforme o orçamento de quem viaja sozinho.",
       "As Terme di Sirmione por 198 EUR, das 19:00 às 03:00, são a única tarifa termal de 2027 já confirmada e disponível para reserva.",
       "Ambas as opções são pagas somente com cartão em nightlifemilan.com, com o Serviço de Concierge & Transaction Fees (20%) exibido no checkout."
     ],
@@ -1049,8 +1049,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Waarom singles op 31 december Milaan verlaten",
     "h3_s1_intro": "Het format van 1 tot 3 nachten in plaats van een week",
     "lead_pre": "Wie alleen reist wil geen starre week vol verplichtingen, maar twee of drie nachten met echte sfeer, en die begint het eenvoudigst bij",
-    "lead_post": "(Via Lavagnone 13, Lonato del Garda / Desenzano), op 1 uur en 15 minuten van Milaan via de A4 of met de hogesnelheidstrein. De avond heet Dinner & Dance: het dopocena kost 20 EUR, de Royal Buffet 70 EUR en het Gran Cenone aan tafel 130 EUR, terwijl VIP-tafels tussen 440 en 2.000 EUR liggen. Alles boek je direct met de kaart op nightlifemilan.com, inclusief Concierge Service & Transaction Fees (20%), zonder trage reisbureaus en zonder pakketten van zeven nachten die jouw agenda bepalen.",
-    "deep_p2": "Het kernidee van deze gids is eenvoudig: een korte ontsnapping uit de stad, zonder gedoe en zonder wachttijd op een offerte. Aan het Gardameer is Just Me in Rouge Dinner & Dance de sociale keuze voor wie alleen komt. Het dopocena kost 20 EUR en past bij wie na een rustig diner nog wil dansen. De Royal Buffet voor 70 EUR geeft vrijheid om tussen tafels en gesprekken te schuiven, terwijl het Gran Cenone aan tafel voor 130 EUR een vaste plek en vaste tafelgenoten biedt. Een VIP-tafel van 440 tot 2.000 EUR deel je met nieuwe kennissen.",
+    "lead_post": "(Via Lavagnone 13, Lonato del Garda / Desenzano), op 1 uur en 15 minuten van Milaan via de A4 of met de hogesnelheidstrein. De avond heet Dinner & Dance: het dopocena kost 25 EUR, de Royal Buffet 70 EUR en het Gran Cenone aan tafel 130 EUR, terwijl VIP-tafels tussen 650 en 2.000 EUR liggen. Alles boek je direct met de kaart op nightlifemilan.com, inclusief Concierge Service & Transaction Fees (20%), zonder trage reisbureaus en zonder pakketten van zeven nachten die jouw agenda bepalen.",
+    "deep_p2": "Het kernidee van deze gids is eenvoudig: een korte ontsnapping uit de stad, zonder gedoe en zonder wachttijd op een offerte. Aan het Gardameer is Just Me in Rouge Dinner & Dance de sociale keuze voor wie alleen komt. Het dopocena kost 25 EUR en past bij wie na een rustig diner nog wil dansen. De Royal Buffet voor 70 EUR geeft vrijheid om tussen tafels en gesprekken te schuiven, terwijl het Gran Cenone aan tafel voor 130 EUR een vaste plek en vaste tafelgenoten biedt. Een VIP-tafel van 650 tot 2.000 EUR deel je met nieuwe kennissen.",
     "deep_p3": "Wie liever tot rust komt dan danst, kiest de Terme di Sirmione - SPA & Thermal Garden, de vroegere Aquaria, aan Piazza Don A. Piatti 1 in Sirmione. Dit is de enige thermale locatie waarvan het tarief voor 2027 al officieel bevestigd en boekbaar is: 198 EUR voor een avond van 19:00 tot 03:00 met stomende thermale zwembaden met uitzicht op het meer, sauna's, aufguss, livemuziek, een dj-set en een toost in het water. Boek op tijd, want de plaatsen zijn beperkt, en reken bij het afrekenen op de Concierge Service & Transaction Fees (20%), uitsluitend met de kaart.",
     "h3_s1_t1": "Vergelijking van de beste uitjes buiten Milaan",
     "thT1Formula": "Formule en sfeer",
@@ -1059,7 +1059,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "Just Me in Rouge, Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Dinner & Dance met dopocena, buffet of cenone aan tafel, op 1 uur 15 van Milaan met auto of trein",
-        "priceSummary": "20 / 70 / 130 EUR, VIP 440-2.000 EUR",
+        "priceSummary": "25 / 70 / 130 EUR, VIP 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Boek Just Me Garda"
@@ -1169,13 +1169,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Gardameer voor singles: Just Me in Rouge en Sirmione",
     "h3_s2_1": "Dinner & Dance in Lonato del Garda",
-    "s2_p1": "Just Me in Rouge Dinner & Dance werkt voor singles omdat het format uitnodigt tot kennismaking: een diner, een dansvloer en een publiek dat bewust voor een gezamenlijke avond kiest. Het adres is Via Lavagnone 13 in Lonato del Garda, bij Desenzano, en vanuit Milaan bereik je het in ongeveer 1 uur en 15 minuten via de A4 of met de hogesnelheidstrein. Kom je alleen, dan is het dopocena van 20 EUR de lichtste manier om aan te sluiten, terwijl de Royal Buffet van 70 EUR en het Gran Cenone van 130 EUR meer tijd geven om tafelgenoten te leren kennen.",
+    "s2_p1": "Just Me in Rouge Dinner & Dance werkt voor singles omdat het format uitnodigt tot kennismaking: een diner, een dansvloer en een publiek dat bewust voor een gezamenlijke avond kiest. Het adres is Via Lavagnone 13 in Lonato del Garda, bij Desenzano, en vanuit Milaan bereik je het in ongeveer 1 uur en 15 minuten via de A4 of met de hogesnelheidstrein. Kom je alleen, dan is het dopocena van 25 EUR de lichtste manier om aan te sluiten, terwijl de Royal Buffet van 70 EUR en het Gran Cenone van 130 EUR meer tijd geven om tafelgenoten te leren kennen.",
     "h3_s2_2": "Terme di Sirmione als rustige tegenhanger",
     "s2_p2": "De Terme di Sirmione - SPA & Thermal Garden, vroeger bekend als Aquaria, bieden een heel andere nieuwjaarsnacht: warm water, stoom boven het meer en een ontspannen publiek. Het tarief van 198 EUR is het enige thermale tarief voor 2027 dat al bevestigd is. Je krijgt van 19:00 tot 03:00 toegang tot thermale zwembaden met uitzicht, sauna's, aufguss, livemuziek en een dj-set, en om middernacht volgt een toost in het water. Voor singles is dit ideaal: je hoeft niets te regelen, de sfeer is open en gesprekken ontstaan vanzelf bij de sauna of aan de rand van het bad.",
     "h3_s2_3": "Wat je van het Gardameer moet onthouden",
     "s2_bullets": [
       "Just Me in Rouge ligt op 1 uur en 15 minuten van Milaan via de A4 of met de hogesnelheidstrein, ideaal voor een korte reis.",
-      "Het dopocena kost 20 EUR, de Royal Buffet 70 EUR en het Gran Cenone aan tafel 130 EUR, VIP-tafels van 440 tot 2.000 EUR.",
+      "Het dopocena kost 25 EUR, de Royal Buffet 70 EUR en het Gran Cenone aan tafel 130 EUR, VIP-tafels van 650 tot 2.000 EUR.",
       "Terme di Sirmione kost 198 EUR en loopt van 19:00 tot 03:00, met thermale zwembaden, sauna's, aufguss en een toost in het water.",
       "Je betaalt altijd met de kaart op nightlifemilan.com, met Concierge Service & Transaction Fees (20%) bij het afrekenen."
     ],
@@ -1204,7 +1204,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "Sluit je aan bij een Single Pass minigroep op WhatsApp vanaf 26/12/2026, zodat je al mensen kent bij aankomst."
     ],
     "s5_p1": "De kleding hangt af van de bestemming. Bij Just Me in Rouge Dinner & Dance past elegante avondkleding, met een rood accent als knipoog naar de naam, en een leeftijd vanaf dertig tot veertig jaar voelt het meest natuurlijk. In de Terme di Sirmione draag je een badpak, badjas en slippers, en voor de aufguss geldt de gebruikelijke saunaetiquette. In de bergen kies je warme lagen en waterdichte schoenen voor de baita, vooral wanneer je met de sneeuwscooter wordt gebracht. Kom op tijd, want de ingang sluit niet voor niets na het diner.",
-    "s5_p2": "Wees eerlijk over de beschikbaarheid. Voor 2027 is alleen Terme di Sirmione officieel bevestigd en boekbaar, voor 198 EUR. QC Terme Milano, Bormio en San Pellegrino staan nog op de wachtlijst met status TBA, dus plan er niet op. Het Palace Hotel Como is uitverkocht. Reis je alleen, boek dan liever een plaats aan een gedeelde tafel of in een Single Pass minigroep, in plaats van een eigen VIP-tafel van 440 tot 2.000 EUR. Groepen van vier of meer personen kunnen samen een VIP-tafel nemen en de kosten delen.",
+    "s5_p2": "Wees eerlijk over de beschikbaarheid. Voor 2027 is alleen Terme di Sirmione officieel bevestigd en boekbaar, voor 198 EUR. QC Terme Milano, Bormio en San Pellegrino staan nog op de wachtlijst met status TBA, dus plan er niet op. Het Palace Hotel Como is uitverkocht. Reis je alleen, boek dan liever een plaats aan een gedeelde tafel of in een Single Pass minigroep, in plaats van een eigen VIP-tafel van 650 tot 2.000 EUR. Groepen van vier of meer personen kunnen samen een VIP-tafel nemen en de kosten delen.",
     "s6_p1": "Het afrekenen is eenvoudig en veilig. Je betaalt uitsluitend met de kaart op nightlifemilan.com, of via de officiële betaallink die we via WhatsApp op +39 351 912 7047 sturen. Bij het afrekenen komt Concierge Service & Transaction Fees (20%) bij de prijs, en alleen voor World Winter Week Aprica geldt (15%). Apple Pay, Google Pay, Klarna en Scalapay worden ondersteund, zodat je het bedrag ook in delen kunt betalen. Vanaf 26/12/2026 openen we de Single Pass minigroepen op WhatsApp, zodat je al weet wie er meereist voordat je instapt.",
     "s6_p2": "Reis je met de auto, dan neem je vanuit Milaan de A4 richting Brescia en Desenzano, in ongeveer 1 uur en 15 minuten. Met de hogesnelheidstrein stap je uit in Desenzano del Garda en pak je een taxi naar Lonato. Wie in Sirmione drinkt, laat de auto beter staan en reserveert een taxi of overnachting, omdat de parkeerplaatsen in de oude kern beperkt zijn. Voor de bergen reken je op een rit van twee tot vier uur, met sneeuwkettingen in de auto. Naar Como pak je de trein vanuit Milano Centrale of Cadorna.",
     "faq1_q": "Kan ik als single een eenpersoonskamer boeken?",
@@ -1222,8 +1222,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Почему одиночки уезжают из Милана 31 декабря",
     "h3_s1_intro": "Формат на 1-3 ночи вместо недельного пакета",
     "lead_pre": "Тот, кто едет один, не хочет неделю по жёсткой программе, ему нужны две-три ночи с живой компанией, и проще всего начать с вечера",
-    "lead_post": "(Via Lavagnone 13, Лонато-дель-Гарда / Дезенцано), в 1 часе 15 минутах от Милана по трассе A4 или на скоростном поезде. Формат Dinner & Dance: вход после ужина стоит 20 EUR, Royal Buffet 70 EUR, Gran Cenone с обслуживанием за столом 130 EUR, а VIP-столы от 440 до 2.000 EUR. Всё бронируется сразу картой на nightlifemilan.com, вместе с Concierge Service & Transaction Fees (20%), без медленных турагентств и без жёстких недельных пакетов, которые навязывают чужой график.",
-    "deep_p2": "Главная идея этого гида проста: короткий побег из города без лишних хлопот и без долгого ожидания расчёта от агентства. На озере Гарда вечер Just Me in Rouge Dinner & Dance подходит тем, кто приезжает один и хочет знакомиться. Вход после ужина за 20 EUR выбирают те, кто поужинал спокойно и хочет потанцевать. Royal Buffet за 70 EUR даёт свободу перемещаться между столами и разговорами, а Gran Cenone за столом за 130 EUR гарантирует постоянное место и постоянных соседей. VIP-стол от 440 до 2.000 EUR можно разделить с новыми знакомыми.",
+    "lead_post": "(Via Lavagnone 13, Лонато-дель-Гарда / Дезенцано), в 1 часе 15 минутах от Милана по трассе A4 или на скоростном поезде. Формат Dinner & Dance: вход после ужина стоит 25 EUR, Royal Buffet 70 EUR, Gran Cenone с обслуживанием за столом 130 EUR, а VIP-столы от 650 до 2.000 EUR. Всё бронируется сразу картой на nightlifemilan.com, вместе с Concierge Service & Transaction Fees (20%), без медленных турагентств и без жёстких недельных пакетов, которые навязывают чужой график.",
+    "deep_p2": "Главная идея этого гида проста: короткий побег из города без лишних хлопот и без долгого ожидания расчёта от агентства. На озере Гарда вечер Just Me in Rouge Dinner & Dance подходит тем, кто приезжает один и хочет знакомиться. Вход после ужина за 25 EUR выбирают те, кто поужинал спокойно и хочет потанцевать. Royal Buffet за 70 EUR даёт свободу перемещаться между столами и разговорами, а Gran Cenone за столом за 130 EUR гарантирует постоянное место и постоянных соседей. VIP-стол от 650 до 2.000 EUR можно разделить с новыми знакомыми.",
     "deep_p3": "Тем, кто предпочитает отдых танцам, подойдут Terme di Sirmione - SPA & Thermal Garden, бывшая Aquaria, по адресу Piazza Don A. Piatti 1 в Сирмионе. Это единственная термальная локация, чей тариф на 2027 год уже официально подтверждён и доступен для бронирования: 198 EUR за вечер с 19:00 до 03:00, с дымящимися термальными бассейнами с видом на озеро, саунами, ауфгусом, живой музыкой, диджей-сетом и тостом прямо в воде. Бронируйте заранее, места ограничены, и учитывайте при оплате Concierge Service & Transaction Fees (20%), оплата только картой.",
     "h3_s1_t1": "Сравнение лучших вариантов за пределами Милана",
     "thT1Formula": "Формат и атмосфера",
@@ -1232,7 +1232,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "Just Me in Rouge, Garda Lake",
         "district": "Лонато-дель-Гарда / Дезенцано",
         "formulaNote": "Dinner & Dance с входом после ужина, буфетом или сеном за столом, 1 час 15 минут от Милана на машине или поезде",
-        "priceSummary": "20 / 70 / 130 EUR, VIP 440-2.000 EUR",
+        "priceSummary": "25 / 70 / 130 EUR, VIP 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Забронировать Just Me Garda"
@@ -1348,7 +1348,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h3_s2_3": "Что запомнить об озере Гарда",
     "s2_bullets": [
       "Just Me in Rouge находится в 1 часе 15 минутах от Милана по трассе A4 или на скоростном поезде, идеально для короткой поездки.",
-      "Вход после ужина стоит 20 EUR, Royal Buffet 70 EUR, Gran Cenone за столом 130 EUR, VIP-столы от 440 до 2.000 EUR.",
+      "Вход после ужина стоит 25 EUR, Royal Buffet 70 EUR, Gran Cenone за столом 130 EUR, VIP-столы от 650 до 2.000 EUR.",
       "Terme di Sirmione стоят 198 EUR и работают с 19:00 до 03:00, с термальными бассейнами, саунами, ауфгусом и тостом в воде.",
       "Оплата всегда картой на nightlifemilan.com, при оформлении добавляется Concierge Service & Transaction Fees (20%)."
     ],
@@ -1377,7 +1377,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "Вступите в мини-группу Single Pass в WhatsApp с 26/12/2026, чтобы по приезде уже знать своих попутчиков."
     ],
     "s5_p1": "Одежда зависит от места. На Just Me in Rouge Dinner & Dance уместен элегантный вечерний образ с красным акцентом как намёком на название, а возраст от тридцати до сорока лет чувствуется самым естественным. В Terme di Sirmione берите купальник, халат и тапочки, для ауфгуса действует обычный сауна-этикет. В горах выбирайте тёплые слои и непромокаемую обувь для бáиты, особенно если вас везут на снегоходе. Приходите вовремя, ведь вход после ужина закрывается не случайно.",
-    "s5_p2": "Будьте честны в вопросе наличия. На 2027 год официально подтверждены и доступны только Terme di Sirmione за 198 EUR. QC Terme Milano, Bormio и San Pellegrino пока в списке ожидания со статусом TBA, поэтому на них не стоит строить планы. Palace Hotel Como распродан. Если вы едете один, выбирайте место за общим столом или мини-группу Single Pass, а не собственный VIP-стол за 440-2.000 EUR. Группы от четырёх человек могут взять VIP-стол вместе и разделить расходы.",
+    "s5_p2": "Будьте честны в вопросе наличия. На 2027 год официально подтверждены и доступны только Terme di Sirmione за 198 EUR. QC Terme Milano, Bormio и San Pellegrino пока в списке ожидания со статусом TBA, поэтому на них не стоит строить планы. Palace Hotel Como распродан. Если вы едете один, выбирайте место за общим столом или мини-группу Single Pass, а не собственный VIP-стол за 650-2.000 EUR. Группы от четырёх человек могут взять VIP-стол вместе и разделить расходы.",
     "s6_p1": "Оформление простое и безопасное. Вы платите только картой на nightlifemilan.com или по официальной ссылке для оплаты картой, которую мы присылаем в WhatsApp на номер +39 351 912 7047. При оформлении к цене добавляется Concierge Service & Transaction Fees (20%), и только для World Winter Week Априка действует (15%). Поддерживаются Apple Pay, Google Pay, Klarna и Scalapay, так что сумму можно разделить на части. С 26/12/2026 мы открываем мини-группы Single Pass в WhatsApp, чтобы вы заранее знали, кто едет с вами.",
     "s6_p2": "Если вы едете на машине, из Милана берите трассу A4 в сторону Брешии и Дезенцано, в пути около 1 часа 15 минут. На скоростном поезде выходите в Дезенцано-дель-Гарда и берите такси до Лонато. Кто пьёт в Сирмионе, лучше оставить машину и заказать такси или ночлег, потому что парковок в старом центре мало. В горы закладывайте от двух до четырёх часов в пути, с цепями противоскольжения в багажнике. До Комо удобно добраться поездом с Milano Centrale или Cadorna.",
     "faq1_q": "Можно ли одиночке забронировать одноместный номер?",
@@ -1395,8 +1395,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Tek gidenler neden 31 Aralık'ta Milano'yu terk ediyor",
     "h3_s1_intro": "Bir haftalık paket yerine 1-3 gecelik format",
     "lead_pre": "Yalnız seyahat eden biri katı bir haftalık paket değil, gerçek insanlarla geçen bir iki gece ister ve bunun en kolay başlangıç noktası",
-    "lead_post": "(Via Lavagnone 13, Lonato del Garda / Desenzano) gecesidir ve Milano'ya A4 otoyolu ya da hızlı trenle 1 saat 15 dakika uzaklıktadır. Format Dinner & Dance: akşam yemeğinden sonra giriş 20 EUR, Royal Buffet 70 EUR, masada servisli Gran Cenone 130 EUR, VIP masalar ise 440 ile 2.000 EUR arasındadır. Her şeyi nightlifemilan.com üzerinden kartla anında ayırtırsınız, Concierge Service & Transaction Fees (20%) dahil, yavaş seyahat acenteleri ve sizin programınızı belirleyen yedi gecelik paketler olmadan.",
-    "deep_p2": "Bu rehberin temel fikri basit: şehirden kısa, sorunsuz bir kaçış, acentelerden gelecek teklifi beklemeden. Garda Gölü'nde Just Me in Rouge Dinner & Dance, tek başına gelenler için sosyal bir seçimdir. 20 EUR olan akşam yemeği sonrası giriş, sakin bir yemekten sonra dans etmek isteyenlere uyar. 70 EUR'luk Royal Buffet masalar ve sohbetler arasında dolaşma özgürlüğü verir, 130 EUR'luk masada servisli Gran Cenone ise sabit bir yer ve sabit masa arkadaşları sunar. 440 ile 2.000 EUR arasındaki bir VIP masayı yeni tanıştığınız kişilerle paylaşabilirsiniz.",
+    "lead_post": "(Via Lavagnone 13, Lonato del Garda / Desenzano) gecesidir ve Milano'ya A4 otoyolu ya da hızlı trenle 1 saat 15 dakika uzaklıktadır. Format Dinner & Dance: akşam yemeğinden sonra giriş 25 EUR, Royal Buffet 70 EUR, masada servisli Gran Cenone 130 EUR, VIP masalar ise 650 ile 2.000 EUR arasındadır. Her şeyi nightlifemilan.com üzerinden kartla anında ayırtırsınız, Concierge Service & Transaction Fees (20%) dahil, yavaş seyahat acenteleri ve sizin programınızı belirleyen yedi gecelik paketler olmadan.",
+    "deep_p2": "Bu rehberin temel fikri basit: şehirden kısa, sorunsuz bir kaçış, acentelerden gelecek teklifi beklemeden. Garda Gölü'nde Just Me in Rouge Dinner & Dance, tek başına gelenler için sosyal bir seçimdir. 25 EUR olan akşam yemeği sonrası giriş, sakin bir yemekten sonra dans etmek isteyenlere uyar. 70 EUR'luk Royal Buffet masalar ve sohbetler arasında dolaşma özgürlüğü verir, 130 EUR'luk masada servisli Gran Cenone ise sabit bir yer ve sabit masa arkadaşları sunar. 650 ile 2.000 EUR arasındaki bir VIP masayı yeni tanıştığınız kişilerle paylaşabilirsiniz.",
     "deep_p3": "Dans yerine dinlenmeyi tercih edenler için Sirmione'deki Piazza Don A. Piatti 1 adresinde Terme di Sirmione - SPA & Thermal Garden, eski adıyla Aquaria, doğru seçimdir. 2027 tarifesi resmen onaylanmış ve rezervasyona açık olan tek termal mekan burasıdır: 19:00 ile 03:00 arasındaki gece için 198 EUR, göl manzaralı buharlı termal havuzlar, saunalar, aufguss, canlı müzik, DJ seti ve suda kadeh kaldırma ile birlikte. Yerler sınırlı olduğu için erken ayırtın ve ödeme sırasında Concierge Service & Transaction Fees (20%) tutarını hesaba katın, ödeme yalnızca kartladır.",
     "h3_s1_t1": "Milano dışındaki en iyi kaçamakların karşılaştırması",
     "thT1Formula": "Format ve atmosfer",
@@ -1405,7 +1405,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "Just Me in Rouge, Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Yemek sonrası giriş, büfe ya da masada cenone ile Dinner & Dance, Milano'dan arabayla veya trenle 1 saat 15 dakika",
-        "priceSummary": "20 / 70 / 130 EUR, VIP 440-2.000 EUR",
+        "priceSummary": "25 / 70 / 130 EUR, VIP 650-2.000 EUR",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Just Me Garda'yı ayırt"
@@ -1515,13 +1515,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Tek gidenler için Garda Gölü: Just Me in Rouge ve Sirmione",
     "h3_s2_1": "Lonato del Garda'da Dinner & Dance",
-    "s2_p1": "Just Me in Rouge Dinner & Dance, tek gidenler için işe yarar çünkü format tanışmaya davet eder: bir akşam yemeği, bir dans pisti ve ortak bir gece için bilinçli seçim yapmış bir kalabalık. Adres Via Lavagnone 13, Lonato del Garda, Desenzano yakınında ve Milano'dan A4 otoyolu ya da hızlı trenle yaklaşık 1 saat 15 dakikada ulaşılır. Tek başınıza geliyorsanız 20 EUR'luk yemek sonrası giriş katılmanın en hafif yoludur, 70 EUR'luk Royal Buffet ve 130 EUR'luk Gran Cenone ise masa arkadaşlarınızı tanımak için daha fazla zaman verir.",
+    "s2_p1": "Just Me in Rouge Dinner & Dance, tek gidenler için işe yarar çünkü format tanışmaya davet eder: bir akşam yemeği, bir dans pisti ve ortak bir gece için bilinçli seçim yapmış bir kalabalık. Adres Via Lavagnone 13, Lonato del Garda, Desenzano yakınında ve Milano'dan A4 otoyolu ya da hızlı trenle yaklaşık 1 saat 15 dakikada ulaşılır. Tek başınıza geliyorsanız 25 EUR'luk yemek sonrası giriş katılmanın en hafif yoludur, 70 EUR'luk Royal Buffet ve 130 EUR'luk Gran Cenone ise masa arkadaşlarınızı tanımak için daha fazla zaman verir.",
     "h3_s2_2": "Sakin alternatif olarak Terme di Sirmione",
     "s2_p2": "Eskiden Aquaria olarak bilinen Terme di Sirmione - SPA & Thermal Garden, bambaşka bir yılbaşı gecesi sunar: sıcak su, gölün üzerinde buhar ve rahat bir kalabalık. 198 EUR'luk tarife, 2027 için onaylanmış tek termal tarifedir. 19:00 ile 03:00 arasında manzaralı termal havuzlara, saunalara, aufguss'a, canlı müziğe ve DJ setine erişirsiniz, gece yarısı ise suda kadeh kaldırılır. Tekler için ideal: hiçbir şey organize etmeniz gerekmez, ortam açıktır ve sohbetler sauna önünde ya da havuz kenarında kendiliğinden başlar.",
     "h3_s2_3": "Garda Gölü için akılda tutulacaklar",
     "s2_bullets": [
       "Just Me in Rouge, Milano'ya A4 otoyolu ya da hızlı trenle 1 saat 15 dakika uzaklıkta, kısa bir kaçamak için ideal.",
-      "Yemek sonrası giriş 20 EUR, Royal Buffet 70 EUR, masada Gran Cenone 130 EUR, VIP masalar 440 ile 2.000 EUR arasında.",
+      "Yemek sonrası giriş 25 EUR, Royal Buffet 70 EUR, masada Gran Cenone 130 EUR, VIP masalar 650 ile 2.000 EUR arasında.",
       "Terme di Sirmione 198 EUR, 19:00 ile 03:00 arası açık, termal havuzlar, saunalar, aufguss ve suda kadeh kaldırma ile.",
       "Ödeme her zaman nightlifemilan.com üzerinden kartla yapılır, ödeme sırasında Concierge Service & Transaction Fees (20%) eklenir."
     ],
@@ -1550,7 +1550,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "26/12/2026'dan itibaren WhatsApp'taki Single Pass mini grubuna katılın, böylece vardığınızda insanları zaten tanıyorsunuz."
     ],
     "s5_p1": "Kıyafet mekâna göre değişir. Just Me in Rouge Dinner & Dance'te şık bir gece kıyafeti, ismine gönderme yapan kırmızı bir detayla uygundur ve otuzlu ile kırklı yaşlar en doğal hissettirir. Terme di Sirmione'de mayo, bornoz ve terlik getirin, aufguss için olağan sauna görgü kuralları geçerlidir. Dağda baita için sıcak katmanlar ve su geçirmez ayakkabı seçin, özellikle kar motosikletiyle taşınacaksanız. Zamanında gelin, çünkü yemek sonrası giriş boşuna kapanmaz.",
-    "s5_p2": "Müsaitlik konusunda dürüst olalım. 2027 için yalnızca Terme di Sirmione resmen onaylı ve 198 EUR ile rezervasyona açıktır. QC Terme Milano, Bormio ve San Pellegrino hâlâ TBA durumuyla bekleme listesindedir, bu yüzden planınızı onlara bağlamayın. Palace Hotel Como tükendi. Yalnız seyahat ediyorsanız 440-2.000 EUR'luk kendi VIP masanız yerine ortak masada bir yer ya da Single Pass mini grubu seçin. Dört kişi ve üzeri gruplar bir VIP masayı birlikte alıp masrafı paylaşabilir.",
+    "s5_p2": "Müsaitlik konusunda dürüst olalım. 2027 için yalnızca Terme di Sirmione resmen onaylı ve 198 EUR ile rezervasyona açıktır. QC Terme Milano, Bormio ve San Pellegrino hâlâ TBA durumuyla bekleme listesindedir, bu yüzden planınızı onlara bağlamayın. Palace Hotel Como tükendi. Yalnız seyahat ediyorsanız 650-2.000 EUR'luk kendi VIP masanız yerine ortak masada bir yer ya da Single Pass mini grubu seçin. Dört kişi ve üzeri gruplar bir VIP masayı birlikte alıp masrafı paylaşabilir.",
     "s6_p1": "Ödeme basit ve güvenlidir. Yalnızca nightlifemilan.com üzerinden kartla ya da WhatsApp'tan +39 351 912 7047 numarasından gönderdiğimiz resmi kart ödeme bağlantısıyla ödersiniz. Ödeme sırasında fiyata Concierge Service & Transaction Fees (20%) eklenir, yalnızca World Winter Week Aprica için (15%) geçerlidir. Apple Pay, Google Pay, Klarna ve Scalapay desteklenir, böylece tutarı parçalara bölebilirsiniz. 26/12/2026'dan itibaren WhatsApp'ta Single Pass mini gruplarını açıyoruz, böylece yola çıkmadan kimlerle gittiğinizi bilirsiniz.",
     "s6_p2": "Arabayla geliyorsanız Milano'dan A4 otoyoluyla Brescia ve Desenzano yönüne gidin, yaklaşık 1 saat 15 dakika sürer. Hızlı trenle Desenzano del Garda'da inin ve Lonato'ya taksi tutun. Sirmione'de içki içecekseniz arabayı bırakıp taksi ya da konaklama ayarlamanız daha iyidir, çünkü eski merkezde park yeri sınırlıdır. Dağlar için iki ila dört saatlik yol payı bırakın ve bagajda kar zinciri bulundurun. Como'ya Milano Centrale ya da Cadorna'dan trenle kolayca ulaşılır.",
     "faq1_q": "Tek başıma gidiyorsam tek kişilik oda ayırtabilir miyim?",
@@ -1563,13 +1563,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
   "zh": {
     "title": "2027米兰周边单身跨年：加尔达湖、阿尔卑斯山与温泉1至3晚游",
     "disp": "2027单身跨年出逃",
-    "exc": "想离开米兰跨年的独自出行单身旅人，可在加尔达湖、阿尔卑斯山与温泉之间选择1至3晚行程，JustMe Garda Lake 晚会20 EUR起，在官网刷卡即时预订，12月26日起可加入单身通行证WhatsApp小组。",
+    "exc": "想离开米兰跨年的独自出行单身旅人，可在加尔达湖、阿尔卑斯山与温泉之间选择1至3晚行程，JustMe Garda Lake 晚会25 EUR起，在官网刷卡即时预订，12月26日起可加入单身通行证WhatsApp小组。",
     "primaryAnc": "JustMe Garda Lake 加尔达湖之夜",
     "h2_s1": "单身旅人为什么选择12月31日离开米兰",
     "h3_s1_intro": "1至3晚的灵活出行，取代为期七晚的旅行社套餐",
     "lead_pre": "对不想在城市里度过除夕的单身旅人来说，2027年最简单的选择是一晚的湖畔之行，也就是",
-    "lead_post": "，位于 Lonato del Garda的Via Lavagnone 13，距离米兰约一小时十五分钟，可走 A4 高速公路，也可乘高铁前往。Just Me in Rouge Dinner & Dance 晚会的餐后入场价为 20 EUR，Royal Buffet为70 EUR，Gran Cenone 席位服务为 130 EUR，VIP 餐桌从 440 EUR到2.000 EUR 不等。付款只接受在 nightlifemilan.com 使用银行卡完成，结账时会加收 Servizio di Conciergerie & Transaction Fees (20%)。",
-    "deep_p2": "JustMe Garda Lake 位于 Via Lavagnone 13，处在 Lonato del Garda与Desenzano 的交界，从米兰出发无论走 A4 高速公路还是乘高铁，大约都是一小时十五分钟。Just Me in Rouge Dinner & Dance 这个夜晚设有四档入场方式。餐后入场 20 EUR，适合已经吃过晚餐、只想加入舞池的人。Royal Buffet为70 EUR，可以自由用餐，没有死板的固定菜单。Gran Cenone 由服务人员送到餐桌，价格为 130 EUR。VIP 餐桌从 440 EUR到2.000 EUR，更适合结伴同行的朋友小团体。",
+    "lead_post": "，位于 Lonato del Garda的Via Lavagnone 13，距离米兰约一小时十五分钟，可走 A4 高速公路，也可乘高铁前往。Just Me in Rouge Dinner & Dance 晚会的餐后入场价为 25 EUR，Royal Buffet为70 EUR，Gran Cenone 席位服务为 130 EUR，VIP 餐桌从 650 EUR到2.000 EUR 不等。付款只接受在 nightlifemilan.com 使用银行卡完成，结账时会加收 Servizio di Conciergerie & Transaction Fees (20%)。",
+    "deep_p2": "JustMe Garda Lake 位于 Via Lavagnone 13，处在 Lonato del Garda与Desenzano 的交界，从米兰出发无论走 A4 高速公路还是乘高铁，大约都是一小时十五分钟。Just Me in Rouge Dinner & Dance 这个夜晚设有四档入场方式。餐后入场 25 EUR，适合已经吃过晚餐、只想加入舞池的人。Royal Buffet为70 EUR，可以自由用餐，没有死板的固定菜单。Gran Cenone 由服务人员送到餐桌，价格为 130 EUR。VIP 餐桌从 650 EUR到2.000 EUR，更适合结伴同行的朋友小团体。",
     "deep_p3": "湖边的第二个选择是位于 Sirmione的Terme di Sirmione - SPA & Thermal Garden，前身是 Aquaria，地址为 Piazza Don A. Piatti 1。这是目前唯一已经确认 2027年官方价格并可预订的温泉场所，票价 198 EUR，时间从 19:00到03:00，包含热气升腾、可远眺湖景的温泉池、桑拿、aufguss 仪式、现场音乐与 DJ 表演，以及在水中举杯的跨年祝酒。建议尽早预订，不必等待价格尚未公布的场所。银行卡支付在 nightlifemilan.com 完成，订单末尾会显示 (20%) 的服务费。",
     "h3_s1_t1": "米兰以外的七种单身跨年方案",
     "thT1Formula": "形式与价格",
@@ -1578,7 +1578,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance，餐后入场、自助餐或席位晚宴，另有 VIP 餐桌可选",
-        "priceSummary": "20 EUR、70 EUR、130 EUR，VIP 440-2.000 EUR，结账加收 (20%) 服务费",
+        "priceSummary": "25 EUR、70 EUR、130 EUR，VIP 650-2.000 EUR，结账加收 (20%) 服务费",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "查看JustMe Garda Lake"
@@ -1648,7 +1648,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "只想外出一晚的湖畔单身旅人",
         "col2": "选择 JustMe Garda Lake，走A4 高速公路或乘高铁前往，第二天就能回到米兰，不必在山里过夜",
-        "col3": "20 EUR起，银行卡结账加收 (20%) 服务费",
+        "col3": "25 EUR起，银行卡结账加收 (20%) 服务费",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "预订JustMe Garda Lake"
@@ -1688,13 +1688,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "加尔达湖单身之夜：JustMe Garda Lake与Terme di Sirmione",
     "h3_s2_1": "JustMe之夜的整体节奏",
-    "s2_p1": "对独自出行的人来说，JustMe Garda Lake 最大的好处是晚餐与舞蹈都在同一个地方进行，不必在城市里到处寻找同伴。Just Me in Rouge Dinner & Dance 把餐桌和舞池连成一个晚上，而不同的入场档次可以对应不同预算：餐后入场 20 EUR，Royal Buffet 70 EUR，Gran Cenone 席位服务 130 EUR。位于 Lonato del Garda的Via Lavagnone 13 距离米兰约一小时十五分钟，可以下午出发，第二天清晨返回。建议加入单身通行证小组，这样走进大厅时，身边已经有认识的面孔。",
+    "s2_p1": "对独自出行的人来说，JustMe Garda Lake 最大的好处是晚餐与舞蹈都在同一个地方进行，不必在城市里到处寻找同伴。Just Me in Rouge Dinner & Dance 把餐桌和舞池连成一个晚上，而不同的入场档次可以对应不同预算：餐后入场 25 EUR，Royal Buffet 70 EUR，Gran Cenone 席位服务 130 EUR。位于 Lonato del Garda的Via Lavagnone 13 距离米兰约一小时十五分钟，可以下午出发，第二天清晨返回。建议加入单身通行证小组，这样走进大厅时，身边已经有认识的面孔。",
     "h3_s2_2": "Terme di Sirmione，独自出行者的平静一夜",
     "s2_p2": "Terme di Sirmione - SPA & Thermal Garden 前身是 Aquaria，根据我们掌握的资料，它是目前唯一已确认 2027年官方价格并可预订的温泉场所，票价 198 EUR。整个晚上从 19:00 持续到 03:00，包含热气升腾、可远眺湖景的温泉池、桑拿、aufguss 仪式、现场音乐、DJ 表演，以及在水中举杯的跨年祝酒。对单身旅人而言，这种形式既不需要伴侣，也不需要预订餐桌，在池边闲聊就能自然认识新朋友。地址是 Sirmione的Piazza Don A. Piatti 1，银行卡支付后订单上会清楚显示 (20%) 的服务费。",
     "h3_s2_3": "加尔达湖单身出行要点",
     "s2_bullets": [
-      "JustMe Garda Lake 是一晚的行程，距离米兰约一小时十五分钟，餐后入场从 20 EUR起，第二天轻松返回城市。",
-      "Royal Buffet 70 EUR与Gran Cenone 130 EUR 提供两种不同的晚餐方式，VIP 餐桌从 440 EUR 起适合结伴同行者。",
+      "JustMe Garda Lake 是一晚的行程，距离米兰约一小时十五分钟，餐后入场从 25 EUR起，第二天轻松返回城市。",
+      "Royal Buffet 70 EUR与Gran Cenone 130 EUR 提供两种不同的晚餐方式，VIP 餐桌从 650 EUR 起适合结伴同行者。",
       "Terme di Sirmione 票价 198 EUR，时间从 19:00到03:00，是目前唯一已经确认 2027年价格的温泉场所。",
       "单身通行证 WhatsApp 小组从 2026年12月26日开放，让这趟旅程从认识的面孔开始，而不是从陌生的人群开始。"
     ],
@@ -1723,7 +1723,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "把返程安排在 1月1日：从加尔达湖大约一小时十五分钟，从山区则需要多留一些时间应对路况。"
     ],
     "s5_p1": "着装要看场地。JustMe Garda Lake的Dinner & Dance 之夜名为 rouge，可以选择带一点红色元素的正式服装；Terme di Sirmione 遵循温泉场所的规定，请按照前台说明准备泳衣、拖鞋和毛巾。在山里，保暖和舒适永远排在第一位：厚外套、防滑的鞋子，再加上几层衣物，尤其是乘雪地摩托或雪地车前往木屋晚宴的时候。目标客群是成年单身旅人和结伴出行的朋友，而科莫的场地我们明确说明面向成年人。请准时到达，因为入场和晚餐都有固定时间。",
-    "s5_p2": "对独自出行的人来说，最合适的是预订单个席位，对小团体则是预订餐桌：JustMe Garda Lake的VIP 餐桌从 440 EUR到2.000 EUR。关于可订性我们坦诚相告：温泉类场所中，只有 Terme di Sirmione 已经确认 2027年价格；QC Terme Milano、Bormio和San Pellegrino 仍在候补名单，状态为 TBA；Palace Hotel Como 已经售罄。我们不承诺尚不存在的席位，也不假装一切都有空位，因为我们希望你今天选择的，是真正能够预订的方案。",
+    "s5_p2": "对独自出行的人来说，最合适的是预订单个席位，对小团体则是预订餐桌：JustMe Garda Lake的VIP 餐桌从 650 EUR到2.000 EUR。关于可订性我们坦诚相告：温泉类场所中，只有 Terme di Sirmione 已经确认 2027年价格；QC Terme Milano、Bormio和San Pellegrino 仍在候补名单，状态为 TBA；Palace Hotel Como 已经售罄。我们不承诺尚不存在的席位，也不假装一切都有空位，因为我们希望你今天选择的，是真正能够预订的方案。",
     "s6_p1": "预订只能在 nightlifemilan.com 使用银行卡完成，或者通过 WhatsApp +39 351 912 7047 发送的官方银行卡支付链接完成。下单时会加收 Servizio di Conciergerie & Transaction Fees (20%)，World Winter Week Aprica 则为 (15%)。支持 Apple Pay、Google Pay、Klarna和Scalapay，因此既可以一键确认，也可以分期支付。单身通行证 WhatsApp 小组从 2026年12月26日开放，方便大家在出发之前商量好同行方式和集合时间。建议把付款确认保存好，入场时备用。",
     "s6_p2": "从米兰前往 Lonato del Garda的JustMe Garda Lake，大约需要一小时十五分钟，可以走 A4 高速公路，也可以乘高铁，到Via Lavagnone 13 的最后一段，最方便的是自驾或提前约好的出租车。前往 Sirmione 请在傍晚之前安排好停车，因为午夜之后湖边道路往往车多。山区的夜晚结束得更早，请先确认谁来开车，饮酒之后绝不要驾驶。冬季请携带防滑链或使用冬季轮胎，返程最好安排在 1月1日下午。",
     "faq1_q": "我可以一个人去加尔达湖跨年吗？",
@@ -1741,8 +1741,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "لماذا يغادر العزاب ميلانو في 31 ديسمبر",
     "h3_s1_intro": "من ليلة إلى ثلاث ليال بدلاً من أسبوع كامل مع وكالة سفر",
     "lead_pre": "بالنسبة إلى العزاب الذين يفضلون مغادرة ميلانو ليلة رأس السنة 2027، فإن أسهل خيار لليلة واحدة على الماء هو",
-    "lead_post": "في لوناتو ديل غاردا، عند العنوان Via Lavagnone 13، على بعد ساعة وخمس عشرة دقيقة من ميلانو عبر الطريق السريع A4 أو بالقطار فائق السرعة. تبلغ تذكرة الدخول بعد العشاء لسهرة Just Me in Rouge Dinner & Dance مبلغ 20 EUR، ويبلغ Royal Buffet مبلغ 70 EUR، وGran Cenone المقدم إلى الطاولة 130 EUR، بينما تبدأ طاولات VIP من 440 EUR وتصل إلى 2.000 EUR. يتم الدفع بالبطاقة فقط على nightlifemilan.com مع Servizio di Conciergerie & Transaction Fees (20%) عند إتمام الطلب.",
-    "deep_p2": "يقع JustMe Garda Lake عند العنوان Via Lavagnone 13 على حدود لوناتو ديل غاردا وديزينزانو، ولذلك تستغرق الرحلة من ميلانو نحو ساعة وخمس عشرة دقيقة سواء عبر الطريق السريع A4 أو بالقطار فائق السرعة. تقدم سهرة Just Me in Rouge Dinner & Dance أربع طرق للدخول. تبلغ تذكرة ما بعد العشاء 20 EUR وتناسب من تناول طعامه قبل ذلك ويريد الانضمام إلى الرقص. ويمنحك Royal Buffet بسعر 70 EUR عشاءً حراً بلا قائمة جامدة، بينما يبلغ سعر Gran Cenone المقدم إلى الطاولة 130 EUR. أما طاولات VIP من 440 إلى 2.000 EUR فهي الأنسب لمجموعات الأصدقاء الذين يسافرون معاً.",
+    "lead_post": "في لوناتو ديل غاردا، عند العنوان Via Lavagnone 13، على بعد ساعة وخمس عشرة دقيقة من ميلانو عبر الطريق السريع A4 أو بالقطار فائق السرعة. تبلغ تذكرة الدخول بعد العشاء لسهرة Just Me in Rouge Dinner & Dance مبلغ 25 EUR، ويبلغ Royal Buffet مبلغ 70 EUR، وGran Cenone المقدم إلى الطاولة 130 EUR، بينما تبدأ طاولات VIP من 650 EUR وتصل إلى 2.000 EUR. يتم الدفع بالبطاقة فقط على nightlifemilan.com مع Servizio di Conciergerie & Transaction Fees (20%) عند إتمام الطلب.",
+    "deep_p2": "يقع JustMe Garda Lake عند العنوان Via Lavagnone 13 على حدود لوناتو ديل غاردا وديزينزانو، ولذلك تستغرق الرحلة من ميلانو نحو ساعة وخمس عشرة دقيقة سواء عبر الطريق السريع A4 أو بالقطار فائق السرعة. تقدم سهرة Just Me in Rouge Dinner & Dance أربع طرق للدخول. تبلغ تذكرة ما بعد العشاء 25 EUR وتناسب من تناول طعامه قبل ذلك ويريد الانضمام إلى الرقص. ويمنحك Royal Buffet بسعر 70 EUR عشاءً حراً بلا قائمة جامدة، بينما يبلغ سعر Gran Cenone المقدم إلى الطاولة 130 EUR. أما طاولات VIP من 650 إلى 2.000 EUR فهي الأنسب لمجموعات الأصدقاء الذين يسافرون معاً.",
     "deep_p3": "الخيار الثاني على البحيرة هو Terme di Sirmione - SPA & Thermal Garden، المعروف سابقاً باسم Aquaria، في العنوان Piazza Don A. Piatti 1 في سيرميوني. وهو المنشأة الحرارية الوحيدة التي أُكدت تعرفتها الرسمية لعام 2027 وصارت قابلة للحجز بسعر 198 EUR، من الساعة 19:00 حتى 03:00، مع مسابح حرارية يتصاعد منها البخار وتطل على البحيرة، وساونا، وطقوس aufguss، وموسيقى حية، وعرض DJ، ونخب رأس السنة داخل الماء. من الأفضل الحجز مبكراً بدلاً من انتظار منشآت لم تُعلن أسعارها بعد. الدفع بالبطاقة على nightlifemilan.com، وتظهر رسوم (20%) في نهاية الطلب.",
     "h3_s1_t1": "سبعة اقتراحات لرأس السنة للعزاب خارج ميلانو",
     "thT1Formula": "الصيغة والسعر",
@@ -1751,7 +1751,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "لوناتو ديل غاردا / ديزينزانو",
         "formulaNote": "سهرة Just Me in Rouge Dinner & Dance، دخول بعد العشاء أو بوفيه أو عشاء مقدم إلى الطاولة وطاولات VIP",
-        "priceSummary": "20 EUR و70 EUR و130 EUR، وVIP من 440 إلى 2.000 EUR، مع رسوم (20%) عند الدفع",
+        "priceSummary": "25 EUR و70 EUR و130 EUR، وVIP من 650 إلى 2.000 EUR، مع رسوم (20%) عند الدفع",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "اكتشف JustMe Garda Lake"
@@ -1821,7 +1821,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "أعزب يريد ليلة واحدة على البحيرة",
         "col2": "اختر JustMe Garda Lake واصل عبر الطريق السريع A4 أو القطار فائق السرعة وعد إلى ميلانو في اليوم التالي دون مبيت في الجبل",
-        "col3": "من 20 EUR، مع دفع بالبطاقة ورسوم (20%)",
+        "col3": "من 25 EUR، مع دفع بالبطاقة ورسوم (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "احجز JustMe Garda Lake"
@@ -1861,13 +1861,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "بحيرة غاردا للعزاب: JustMe Garda Lake وTerme di Sirmione",
     "h3_s2_1": "إيقاع أمسية JustMe خطوة بخطوة",
-    "s2_p1": "بالنسبة إلى من يسافر وحده، أكبر ميزة في JustMe Garda Lake أن العشاء والرقص يجتمعان في مكان واحد، فلا حاجة إلى البحث عن رفقة في أرجاء المدينة. تجمع سهرة Just Me in Rouge Dinner & Dance بين المائدة وحلبة الرقص، ويتيح اختيار نوع الدخول تكييف الميزانية: 20 EUR بعد العشاء، و70 EUR لـ Royal Buffet، و130 EUR لـ Gran Cenone المقدم إلى الطاولة. يقع المكان في Via Lavagnone 13 في لوناتو ديل غاردا على بعد ساعة وخمس عشرة دقيقة من ميلانو، فيمكنك المغادرة بعد الظهر والعودة صباحاً. ومن الحكمة الانضمام إلى فريق Single Pass الصغير كي تدخل القاعة بين وجوه تعرفها.",
+    "s2_p1": "بالنسبة إلى من يسافر وحده، أكبر ميزة في JustMe Garda Lake أن العشاء والرقص يجتمعان في مكان واحد، فلا حاجة إلى البحث عن رفقة في أرجاء المدينة. تجمع سهرة Just Me in Rouge Dinner & Dance بين المائدة وحلبة الرقص، ويتيح اختيار نوع الدخول تكييف الميزانية: 25 EUR بعد العشاء، و70 EUR لـ Royal Buffet، و130 EUR لـ Gran Cenone المقدم إلى الطاولة. يقع المكان في Via Lavagnone 13 في لوناتو ديل غاردا على بعد ساعة وخمس عشرة دقيقة من ميلانو، فيمكنك المغادرة بعد الظهر والعودة صباحاً. ومن الحكمة الانضمام إلى فريق Single Pass الصغير كي تدخل القاعة بين وجوه تعرفها.",
     "h3_s2_2": "Terme di Sirmione، ليلة هادئة لمن يسافر وحده",
     "s2_p2": "يُعد Terme di Sirmione - SPA & Thermal Garden، المعروف سابقاً باسم Aquaria، بحسب المعلومات المتوفرة لدينا المنشأة الحرارية الوحيدة التي أُكدت تعرفتها لعام 2027 وصارت قابلة للحجز بسعر 198 EUR. تمتد الأمسية من الساعة 19:00 حتى 03:00 وتشمل مسابح حرارية يتصاعد منها البخار وتطل على البحيرة، وساونا، وطقوس aufguss، وموسيقى حية، وعرض DJ، ونخباً داخل الماء. هذه الصيغة مريحة لمن يسافر وحده لأنها لا تتطلب رفيقاً ولا طاولة محجوزة، والحديث ينشأ بشكل طبيعي عند حافة المسبح. العنوان Piazza Don A. Piatti 1 في سيرميوني. الدفع بالبطاقة على nightlifemilan.com مع رسوم Servizio di Conciergerie & Transaction Fees (20%) الظاهرة عند الطلب.",
     "h3_s2_3": "أهم ما يجب تذكره لعزاب غاردا",
     "s2_bullets": [
-      "JustMe Garda Lake ليلة واحدة على بعد ساعة وخمس عشرة دقيقة من ميلانو، والدخول بعد العشاء من 20 EUR، فالعودة في اليوم التالي سهلة.",
-      "يقدم Royal Buffet بسعر 70 EUR وGran Cenone بسعر 130 EUR طريقتين مختلفتين للعشاء، وتناسب طاولات VIP من 440 EUR المجموعات الأكبر.",
+      "JustMe Garda Lake ليلة واحدة على بعد ساعة وخمس عشرة دقيقة من ميلانو، والدخول بعد العشاء من 25 EUR، فالعودة في اليوم التالي سهلة.",
+      "يقدم Royal Buffet بسعر 70 EUR وGran Cenone بسعر 130 EUR طريقتين مختلفتين للعشاء، وتناسب طاولات VIP من 650 EUR المجموعات الأكبر.",
       "تبلغ تذكرة Terme di Sirmione مبلغ 198 EUR من 19:00 إلى 03:00، وهي المنشأة الحرارية الوحيدة المؤكدة لعام 2027 حتى الآن.",
       "تُفتح مجموعات WhatsApp الصغيرة Single Pass في 26 ديسمبر 2026، فتبدأ الرحلة بوجوه مألوفة بدلاً من حشد من الغرباء."
     ],
@@ -1896,7 +1896,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "خطط للعودة في 1 يناير: من غاردا خلال ساعة وخمس عشرة دقيقة، ومن الجبل مع هامش زمني كافٍ للطريق."
     ],
     "s5_p1": "يختلف الزي بحسب المكان. في JustMe Garda Lake تحمل الأمسية اسم rouge، فاختر ملابس أنيقة بلمسة حمراء، وفي Terme di Sirmione تسري قواعد المنشأة الحرارية، فأحضر ملابس السباحة والنعال والمنشفة وفق تعليمات الاستقبال. أما في الجبل فالراحة والدفء أولاً: سترة ثقيلة وحذاء جيد التثبيت وطبقات من الملابس، خاصة لعشاء الكوخ الذي تصل إليه بالدراجة الثلجية أو آلة تمهيد الثلج. الفئة المستهدفة هي العزاب البالغون والأصدقاء الذين يسافرون معاً، ونذكر صراحة أن أماكن كومو موجهة إلى جمهور بالغ. احرص على الحضور في الموعد لأن للدخول والعشاء أوقاتاً ثابتة.",
-    "s5_p2": "بالنسبة إلى من يسافر وحده، الأفضل حجز مقعد فردي، وللمجموعات حجز طاولة: تبلغ طاولات VIP في JustMe Garda Lake من 440 إلى 2.000 EUR. ونحن صريحون بشأن التوافر. فمن بين المنشآت الحرارية وحدها Terme di Sirmione لديها تعرفة مؤكدة لعام 2027، أما QC Terme Milano وBormio وSan Pellegrino فهي في قائمة الانتظار بحالة TBA، وقد نفدت غرف Palace Hotel Como بالكامل. لا نَعِد بمقاعد غير موجودة ولا نوهم بأن كل شيء متاح، لأننا نريد أن يكون اختيارك اليوم قائماً على ما يمكن حجزه فعلاً.",
+    "s5_p2": "بالنسبة إلى من يسافر وحده، الأفضل حجز مقعد فردي، وللمجموعات حجز طاولة: تبلغ طاولات VIP في JustMe Garda Lake من 650 إلى 2.000 EUR. ونحن صريحون بشأن التوافر. فمن بين المنشآت الحرارية وحدها Terme di Sirmione لديها تعرفة مؤكدة لعام 2027، أما QC Terme Milano وBormio وSan Pellegrino فهي في قائمة الانتظار بحالة TBA، وقد نفدت غرف Palace Hotel Como بالكامل. لا نَعِد بمقاعد غير موجودة ولا نوهم بأن كل شيء متاح، لأننا نريد أن يكون اختيارك اليوم قائماً على ما يمكن حجزه فعلاً.",
     "s6_p1": "يتم الحجز بالبطاقة فقط على nightlifemilan.com أو عبر رابط الدفع الرسمي بالبطاقة المرسل على WhatsApp إلى الرقم +39 351 912 7047. تُضاف عند الطلب رسوم Servizio di Conciergerie & Transaction Fees (20%)، وفي World Winter Week Aprica (15%). تُدعم Apple Pay وGoogle Pay وKlarna وScalapay، فيمكنك تأكيد الدفع بلمسة واحدة أو تقسيمه. تُفتح مجموعات WhatsApp الصغيرة Single Pass في 26 ديسمبر 2026، وتتيح لكم الاتفاق على طريقة الوصول المشترك وموعد اللقاء قبل الانطلاق. يُنصح بالاحتفاظ بتأكيد الدفع لاستخدامه عند الدخول.",
     "s6_p2": "تصل من ميلانو إلى JustMe Garda Lake في لوناتو ديل غاردا خلال نحو ساعة وخمس عشرة دقيقة، عبر الطريق السريع A4 أو بالقطار فائق السرعة، ويفضل قطع المرحلة الأخيرة إلى Via Lavagnone 13 بالسيارة أو بسيارة أجرة تُطلب مسبقاً. وفي سيرميوني رتّب موقف السيارة قبل المساء، لأن الطرق على البحيرة تزدحم عادة بعد منتصف الليل. وفي الجبل تنتهي الليلة أبكر، فحدّد من سيقود ولا تقد أبداً بعد شرب الكحول. في الشتاء احمل سلاسل العجلات أو استخدم إطارات شتوية، وخطط للعودة بعد ظهر 1 يناير.",
     "faq1_q": "هل يمكنني السفر وحدي لرأس السنة على بحيرة غاردا؟",
@@ -1914,8 +1914,8 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     "h2_s1": "Dlaczego single wyjeżdżają z Mediolanu 31 grudnia",
     "h3_s1_intro": "Od jednej do trzech nocy zamiast tygodnia z biurem podróży",
     "lead_pre": "Dla singli, którzy wolą opuścić Mediolan, w 2027 roku najprostszym wyborem na jedną noc nad wodą jest",
-    "lead_post": "w Lonato del Garda, przy Via Lavagnone 13, godzinę i piętnaście minut od Mediolanu autostradą A4 lub pociągiem szybkiej kolei. Format Just Me in Rouge Dinner & Dance kosztuje 20 EUR po kolacji, 70 EUR za Royal Buffet i 130 EUR za Gran Cenone serwowane do stołu, a stoliki VIP zaczynają się od 440 EUR i sięgają 2.000 EUR. Płatność odbywa się wyłącznie kartą na nightlifemilan.com, z opłatą Servizio di Conciergerie & Transaction Fees (20%) naliczaną przy zamówieniu.",
-    "deep_p2": "JustMe Garda Lake leży przy Via Lavagnone 13, na granicy Lonato del Garda i Desenzano, więc dojazd z Mediolanu zajmuje około godziny i piętnastu minut, czy to autostradą A4, czy pociągiem szybkiej kolei. Wieczór Just Me in Rouge Dinner & Dance ma cztery poziomy wejścia. Samo wejście po kolacji kosztuje 20 EUR i pasuje komuś, kto zjadł wcześniej i chce dołączyć do tańca. Royal Buffet za 70 EUR daje swobodną kolację bez sztywnego menu, a Gran Cenone serwowane do stołu kosztuje 130 EUR. Stoliki VIP, od 440 do 2.000 EUR, sprawdzają się dla grup przyjaciół, które podróżują razem.",
+    "lead_post": "w Lonato del Garda, przy Via Lavagnone 13, godzinę i piętnaście minut od Mediolanu autostradą A4 lub pociągiem szybkiej kolei. Format Just Me in Rouge Dinner & Dance kosztuje 25 EUR po kolacji, 70 EUR za Royal Buffet i 130 EUR za Gran Cenone serwowane do stołu, a stoliki VIP zaczynają się od 650 EUR i sięgają 2.000 EUR. Płatność odbywa się wyłącznie kartą na nightlifemilan.com, z opłatą Servizio di Conciergerie & Transaction Fees (20%) naliczaną przy zamówieniu.",
+    "deep_p2": "JustMe Garda Lake leży przy Via Lavagnone 13, na granicy Lonato del Garda i Desenzano, więc dojazd z Mediolanu zajmuje około godziny i piętnastu minut, czy to autostradą A4, czy pociągiem szybkiej kolei. Wieczór Just Me in Rouge Dinner & Dance ma cztery poziomy wejścia. Samo wejście po kolacji kosztuje 25 EUR i pasuje komuś, kto zjadł wcześniej i chce dołączyć do tańca. Royal Buffet za 70 EUR daje swobodną kolację bez sztywnego menu, a Gran Cenone serwowane do stołu kosztuje 130 EUR. Stoliki VIP, od 650 do 2.000 EUR, sprawdzają się dla grup przyjaciół, które podróżują razem.",
     "deep_p3": "Drugą propozycją nad jeziorem są Terme di Sirmione - SPA & Thermal Garden, dawniej Aquaria, przy Piazza Don A. Piatti 1 w Sirmione. To jedyny obiekt termalny z oficjalną taryfą 2027 już potwierdzoną i dostępną do rezerwacji, w cenie 198 EUR, od 19:00 do 03:00, z parującymi basenami termalnymi z widokiem na jezioro, saunami, seansami aufguss, muzyką na żywo, setem DJ i toastem w wodzie. Rezerwację warto zrobić wcześnie, zamiast czekać na obiekty, których cennik wciąż nie jest znany. Kartą płacisz na nightlifemilan.com, a opłata (20%) pojawia się na końcu zamówienia.",
     "h3_s1_t1": "Siedem pomysłów na Sylwestra dla singli poza Mediolanem",
     "thT1Formula": "Formuła i cena",
@@ -1924,7 +1924,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
         "venueLabel": "JustMe Garda Lake",
         "district": "Lonato del Garda / Desenzano",
         "formulaNote": "Just Me in Rouge Dinner & Dance, wejście po kolacji, buffet lub cenone do stołu, stoliki VIP",
-        "priceSummary": "20 EUR, 70 EUR, 130 EUR, VIP 440-2.000 EUR, opłata (20%) przy zamówieniu",
+        "priceSummary": "25 EUR, 70 EUR, 130 EUR, VIP 650-2.000 EUR, opłata (20%) przy zamówieniu",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Zobacz JustMe Garda Lake"
@@ -1994,7 +1994,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       {
         "col1": "Single na jedną noc nad jeziorem",
         "col2": "Wybierz JustMe Garda Lake, dojedź autostradą A4 lub koleją szybkiej prędkości i wróć następnego dnia bez noclegu w górach",
-        "col3": "Od 20 EUR, kartą, opłata (20%)",
+        "col3": "Od 25 EUR, kartą, opłata (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-justme-garda-lake",
         "anchorLabel": "Zarezerwuj JustMe Garda Lake"
@@ -2034,13 +2034,13 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
     ],
     "h2_s2": "Jezioro Garda dla singli: JustMe Garda Lake i termy w Sirmione",
     "h3_s2_1": "Wieczór JustMe nad jeziorem, krok po kroku",
-    "s2_p1": "Dla osoby podróżującej samotnie największą zaletą JustMe Garda Lake jest to, że kolacja i taniec odbywają się w jednym miejscu, więc nie trzeba szukać towarzystwa po całym mieście. Format Just Me in Rouge Dinner & Dance łączy stół i parkiet, a wybór wejścia pozwala dopasować budżet: 20 EUR po kolacji, 70 EUR za Royal Buffet, 130 EUR za Gran Cenone serwowane do stołu. Obiekt przy Via Lavagnone 13 w Lonato del Garda leży godzinę i piętnaście minut od Mediolanu, więc można wyjechać po południu i wrócić rano. Dobrym pomysłem jest dołączenie do mini-grupy Single Pass, żeby wejść na salę wśród osób, które już się poznały.",
+    "s2_p1": "Dla osoby podróżującej samotnie największą zaletą JustMe Garda Lake jest to, że kolacja i taniec odbywają się w jednym miejscu, więc nie trzeba szukać towarzystwa po całym mieście. Format Just Me in Rouge Dinner & Dance łączy stół i parkiet, a wybór wejścia pozwala dopasować budżet: 25 EUR po kolacji, 70 EUR za Royal Buffet, 130 EUR za Gran Cenone serwowane do stołu. Obiekt przy Via Lavagnone 13 w Lonato del Garda leży godzinę i piętnaście minut od Mediolanu, więc można wyjechać po południu i wrócić rano. Dobrym pomysłem jest dołączenie do mini-grupy Single Pass, żeby wejść na salę wśród osób, które już się poznały.",
     "h3_s2_2": "Terme di Sirmione, spokojna noc dla osoby podróżującej samotnie",
     "s2_p2": "Terme di Sirmione - SPA & Thermal Garden, dawniej Aquaria, to według naszych danych jedyny obiekt termalny z potwierdzoną i dostępną do rezerwacji taryfą na 2027 rok, w cenie 198 EUR. Wieczór trwa od 19:00 do 03:00 i obejmuje parujące baseny termalne z widokiem na jezioro, sauny, seanse aufguss, muzykę na żywo, set DJ oraz toast w wodzie. Dla singla to wygodna formuła, bo nie wymaga partnera ani stolika, a rozmowa rodzi się naturalnie przy basenie. Adres to Piazza Don A. Piatti 1 w Sirmione. Płatność kartą na nightlifemilan.com, z opłatą Servizio di Conciergerie & Transaction Fees (20%) widoczną przy zamówieniu.",
     "h3_s2_3": "Najważniejsze wnioski dla singla nad Gardą",
     "s2_bullets": [
-      "JustMe Garda Lake to jedna noc, godzina i piętnaście minut z Mediolanu, wejście po kolacji od 20 EUR, więc łatwo wrócić następnego dnia.",
-      "Royal Buffet za 70 EUR i Gran Cenone za 130 EUR dają dwie różne formy kolacji, a stoliki VIP od 440 EUR są dla większych grup.",
+      "JustMe Garda Lake to jedna noc, godzina i piętnaście minut z Mediolanu, wejście po kolacji od 25 EUR, więc łatwo wrócić następnego dnia.",
+      "Royal Buffet za 70 EUR i Gran Cenone za 130 EUR dają dwie różne formy kolacji, a stoliki VIP od 650 EUR są dla większych grup.",
       "Terme di Sirmione kosztują 198 EUR, trwają od 19:00 do 03:00 i są jedyną potwierdzoną dotąd taryfą termalną na 2027 rok.",
       "Mini-grupy WhatsApp Single Pass otwierają się 26 grudnia 2026, dzięki czemu wyjazd zaczyna się od znajomych twarzy, a nie od tłumu obcych."
     ],
@@ -2069,7 +2069,7 @@ const GSC_GUIDE_G175_SINGLEGARDAMONTAGNA_LEX_A: Record<OpusLocaleA, OpusWaveGuid
       "Zaplanuj powrót na 1 stycznia: z Gardy w godzinę i piętnaście minut, z gór z zapasem czasu na drogę."
     ],
     "s5_p1": "Dress code zależy od miejsca. Na JustMe Garda Lake wieczór nosi nazwę rouge, więc warto wybrać strój elegancki z czerwonym akcentem, a na Terme di Sirmione obowiązują zasady obiektu termalnego, dlatego zabierz kostium, klapki i ręcznik zgodnie z instrukcją recepcji. W górach wygoda ma pierwszeństwo: ciepła kurtka, buty z dobrą przyczepnością i warstwy ubrań, zwłaszcza na kolację w chacie, do której dojeżdża się skuterem śnieżnym lub ratrakiem. Docelowa grupa to dorośli single i znajomi podróżujący razem, a w Como mówimy wprost o publiczności dorosłej. Przychodź punktualnie, bo wejścia i kolacje mają stałe godziny.",
-    "s5_p2": "Dla osoby podróżującej samotnie najlepsza jest rezerwacja pojedynczego miejsca, a dla grup stolik: stoliki VIP w JustMe Garda Lake kosztują od 440 do 2.000 EUR. Bądźmy szczerzy co do dostępności. Z obiektów termalnych tylko Terme di Sirmione ma potwierdzoną taryfę 2027, a QC Terme Milano, Bormio i San Pellegrino są na liście oczekujących i mają status TBA. Palace Hotel Como jest wyprzedany. Nie obiecujemy miejsc, których jeszcze nie ma, i nie udajemy, że oferta jest pełna, bo wolimy, żeby wybór dotyczył tego, co naprawdę można dziś zarezerwować.",
+    "s5_p2": "Dla osoby podróżującej samotnie najlepsza jest rezerwacja pojedynczego miejsca, a dla grup stolik: stoliki VIP w JustMe Garda Lake kosztują od 650 do 2.000 EUR. Bądźmy szczerzy co do dostępności. Z obiektów termalnych tylko Terme di Sirmione ma potwierdzoną taryfę 2027, a QC Terme Milano, Bormio i San Pellegrino są na liście oczekujących i mają status TBA. Palace Hotel Como jest wyprzedany. Nie obiecujemy miejsc, których jeszcze nie ma, i nie udajemy, że oferta jest pełna, bo wolimy, żeby wybór dotyczył tego, co naprawdę można dziś zarezerwować.",
     "s6_p1": "Rezerwacja odbywa się wyłącznie kartą na nightlifemilan.com albo przez oficjalny link do płatności kartą wysłany na WhatsApp pod numer +39 351 912 7047. Przy zamówieniu doliczana jest opłata Servizio di Conciergerie & Transaction Fees (20%), a dla World Winter Week Aprica (15%). Obsługiwane są Apple Pay, Google Pay, Klarna i Scalapay, więc płatność można rozłożyć lub zatwierdzić jednym dotknięciem. Mini-grupy WhatsApp Single Pass otwierają się 26 grudnia 2026 i pozwalają ustalić wspólny dojazd oraz godzinę spotkania, zanim ruszycie w drogę. Zachowaj potwierdzenie płatności na wejście.",
     "s6_p2": "Do JustMe Garda Lake w Lonato del Garda dojedziesz z Mediolanu w około godzinę i piętnaście minut, autostradą A4 albo pociągiem szybkiej kolei, a ostatni odcinek do Via Lavagnone 13 najwygodniej pokonać samochodem lub taksówką zamówioną z wyprzedzeniem. Do Sirmione zaplanuj parking przed wieczorem, bo po północy ruch na drogach nad jeziorem bywa gęsty. W górach noc kończy się wcześniej, więc ustal, kto prowadzi, i nigdy nie wsiadaj za kierownicę po alkoholu. Zimą weź łańcuchy lub opony zimowe, a powrót zaplanuj na 1 stycznia po południu.",
     "faq1_q": "Czy mogę pojechać sam lub sama na Sylwestra nad Gardę?",
