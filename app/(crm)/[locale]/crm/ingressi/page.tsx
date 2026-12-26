@@ -48,7 +48,7 @@ export default async function IngressiPage({
   const query = await searchParams;
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const view = VIEWS.find(([id]) => id === query.v)?.[0] || 'lista';
-  const event = findEvent(query.e) || INGRESSI_EVENTS[0];
+  const event = (view !== 'lead' && findEvent(query.e)) || INGRESSI_EVENTS[0];
   const filter = FILTERS.find(([id]) => id === query.f)?.[0] || 'tutti';
   const q = typeof query.q === 'string' ? query.q.slice(0, 80) : '';
   const { tickets, entries } = await loadIngressi(event);
@@ -100,7 +100,7 @@ export default async function IngressiPage({
         {toCollect > 0 && view !== 'tavoli' && (
           <p className="c360-card ing-avviso"><b>{toCollect === 1 ? 'Un tavolo' : `${toCollect} tavoli`} da incassare al locale.</b> <a href={`${crmPath}/ingressi?v=tavoli&e=${event.id}`}>Vedi i tavoli</a></p>
         )}
-        {view === 'lead' && <LeadView crmPath={crmPath} query={query} />}
+        {view === 'lead' && <LeadView crmPath={crmPath} query={query} tickets={tickets} entries={entries} />}
         {view === 'tavoli' && <TablesView event={event} tickets={tickets} entries={entries} tables={tables} bottles={bottleGroups(tickets, entries)} limits={limits} esito={query.esito} crmPath={crmPath} />}
         {view === 'lista' && (
           <>

@@ -1,6 +1,7 @@
 import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
+import { INGRESSI_EVENTS, loadIngressi } from '@/lib/ingressi';
 import { fetchLiveLeads, syncMetaLeads } from '@/lib/metaLeads';
-import { filterFormLeads, formLeadsCsv, listFormLeads, parseLeadFilters } from '@/lib/metaLeadsList';
+import { filterByQr, filterFormLeads, formLeadsCsv, listFormLeads, mergeFormLeads, parseLeadFilters, qrLookup } from '@/lib/metaLeadsList';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -12,10 +13,12 @@ export async function GET(request: Request) {
   if (denied) return denied;
   const filters = parseLeadFilters(Object.fromEntries(new URL(request.url).searchParams));
   try {
-    const { configured, incomplete, leads } = await listFormLeads();
+    const [{ configured, incomplete, leads }, { tickets, entries }] = await Promise.all([listFormLeads(), loadIngressi(INGRESSI_EVENTS[0])]);
     // Un file a metà sembrerebbe completo: meglio nessun file.
     if (!configured || incomplete) return privateJson({ ok: false, error: 'ELENCO_INCOMPLETO' }, 502);
-    return new Response(formLeadsCsv(filterFormLeads(leads, filters)), {
+    const lookup = qrLookup(tickets, entries);
+    const rows = filterByQr(filterFormLeads(mergeFormLeads(leads, tickets), filters), filters.qr, lookup);
+    return new Response(formLeadsCsv(rows, lookup), {
       headers: {
         'Content-Type': 'text/csv; charset=utf-8',
         'Content-Disposition': 'attachment; filename="lead-da-moduli.csv"',

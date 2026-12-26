@@ -8,7 +8,10 @@ import {
   loadNoMergeTokens,
 } from '@/lib/crmCustomer360';
 import { todayInRome } from '@/lib/eventDateParse';
-import { NO_AD, NO_AD_LABEL, filterFormLeads, listFormLeads, parseLeadFilters, summarizeByAd } from '@/lib/metaLeadsList';
+import type { Entry, Ticket } from '@/lib/ingressi';
+import {
+  NO_AD, NO_AD_LABEL, SITE_FORM, countQr, filterByQr, filterFormLeads, listFormLeads, mergeFormLeads, parseLeadFilters, qrLabel, qrLookup, summarizeByAd,
+} from '@/lib/metaLeadsList';
 import { listAllCartDrafts, listAllOrdersDetailed } from '@/lib/single-pass/store';
 
 const PAGE = 200;
@@ -16,13 +19,17 @@ const WHEN = new Intl.DateTimeFormat('it-IT', {
   timeZone: 'Europe/Rome', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit',
 });
 
-/** Scheda «Lead da moduli»: chi ha compilato un modulo Meta, con l'inserzione di provenienza. */
+/** Scheda «Lead da moduli»: chi ha compilato un modulo Meta o quello del sito, da dove arriva e se ha il QR. */
 export default async function LeadView({
   crmPath,
   query,
+  tickets,
+  entries,
 }: {
   crmPath: string;
   query: Record<string, string | string[] | undefined>;
+  tickets: Ticket[];
+  entries: Record<string, Entry>;
 }) {
   const now = new Date();
   const filters = parseLeadFilters(query);
@@ -49,15 +56,18 @@ export default async function LeadView({
     return customer ? rowById.get(customer.id) || null : null;
   };
 
-  const inEvent = filterFormLeads(meta?.leads || [], { ...filters, a: '', q: '' });
+  const lookup = qrLookup(tickets, entries);
+  const inEvent = filterFormLeads(mergeFormLeads(meta?.leads || [], tickets), { ...filters, a: '', q: '' });
+  const qrCount = countQr(inEvent, lookup);
   const ads = summarizeByAd(inEvent);
-  const rows = filterFormLeads(inEvent, filters);
+  const rows = filterByQr(filterFormLeads(inEvent, filters), filters.qr, lookup);
   const href = (next: Partial<typeof filters>) => {
     const f = { ...filters, ...next };
     const sp = new URLSearchParams({ v: 'lead' });
     if (f.e !== 'aston') sp.set('e', f.e);
     if (f.a) sp.set('a', f.a);
     if (f.q) sp.set('q', f.q);
+    if (f.qr) sp.set('qr', f.qr);
     return `?${sp.toString()}`;
   };
   const here = `${crmPath}/ingressi${href({})}`;
@@ -68,24 +78,28 @@ export default async function LeadView({
       <CrmUnreadNotice count={unread.length} />
       <h2 className="c360-display">Lead da moduli ({inEvent.length})</h2>
       <p className="c360-muted">
-        Chi ha compilato un modulo su Facebook o Instagram negli ultimi 90 giorni, con l&apos;inserzione da cui è arrivato.
+        Chi ha compilato un modulo su Facebook o Instagram negli ultimi 90 giorni, con l&apos;inserzione da cui è arrivato, e chi si è
+        iscritto dalla pagina dell&apos;Aston sul sito. Chi era già in lista e compila il modulo del sito non compare una seconda volta.
+      </p>
+      <p>
+        <b>{qrCount.con}</b> {qrCount.con === 1 ? 'numero' : 'numeri'} in lista col QR per l&apos;Aston, <b>{qrCount.senza}</b> senza.
       </p>
       {(!meta || !meta.configured || meta.incomplete) && (
         <p role="alert" className="crm-unread">
-          {meta?.incomplete ? 'Un modulo non si è letto da Meta: l’elenco non è completo.' : 'Meta non risponde: l’elenco con le inserzioni non è disponibile.'}{' '}
-          Ricarica tra poco. I contatti già salvati sono in <a href={taggedHref}>Clienti, etichetta Modulo Meta</a>.
+          {meta?.incomplete ? 'Un modulo non si è letto da Meta: l’elenco non è completo.' : 'Meta non risponde: qui sotto vedi solo chi si è iscritto dal sito.'}{' '}
+          Ricarica tra poco. I contatti di Facebook e Instagram già salvati sono in <a href={taggedHref}>Clienti, etichetta Modulo Meta</a>.
         </p>
       )}
 
       <section className="c360-card" aria-label="Contatti per inserzione">
-        <h2 className="c360-display">Da quale inserzione</h2>
+        <h2 className="c360-display">Da dove arrivano</h2>
         {ads.length === 0 ? (
           <p className="c360-muted">Nessun contatto.</p>
         ) : (
           <ul className="lm-ads">
             {ads.map((ad) => (
               <li key={ad.key}>
-                <a href={`${crmPath}/ingressi${href({ a: ad.key, q: '' })}`} aria-current={filters.a === ad.key ? 'true' : undefined}>
+                <a href={`${crmPath}/ingressi${href({ a: ad.key, q: '', qr: '' })}`} aria-current={filters.a === ad.key ? 'true' : undefined}>
                   <strong>{ad.count}</strong>
                   <span><b>{ad.adName}</b>{ad.campaignName && <small>{ad.campaignName}</small>}</span>
                 </a>
@@ -93,7 +107,7 @@ export default async function LeadView({
             ))}
           </ul>
         )}
-        {filters.a && <a className="c360-btn c360-btn--ghost" href={`${crmPath}/ingressi${href({ a: '' })}`}>Mostra tutte le inserzioni</a>}
+        {filters.a && <a className="c360-btn c360-btn--ghost" href={`${crmPath}/ingressi${href({ a: '' })}`}>Mostra tutti</a>}
       </section>
 
       <form method="get" action={`${crmPath}/ingressi`} role="search" className="c360-card c360-form-grid">
@@ -102,6 +116,13 @@ export default async function LeadView({
           <select name="e" defaultValue={filters.e}>
             <option value="aston">Aston al Madison, 26 dicembre</option>
             <option value="tutti">Tutti i moduli</option>
+          </select>
+        </label>
+        <label>QR per l&apos;Aston
+          <select name="qr" defaultValue={filters.qr}>
+            <option value="">Tutti</option>
+            <option value="si">In lista col QR</option>
+            <option value="no">Senza QR</option>
           </select>
         </label>
         <label>Nome, numero o email<input name="q" defaultValue={filters.q} /></label>
@@ -117,6 +138,7 @@ export default async function LeadView({
           <ul className="lm-list">
             {rows.slice(0, PAGE).map((l) => {
               const client = clientOf(l.whatsapp);
+              const qr = lookup(l);
               return (
                 <li key={l.id}>
                   <div>
@@ -130,8 +152,10 @@ export default async function LeadView({
                     {l.campaignName && <span>Campagna: {l.campaignName}</span>}
                     {l.adsetName && <span>Gruppo: {l.adsetName}</span>}
                     {l.platform && <span>{l.platform}</span>}
+                    {l.adKey === SITE_FORM && <span>{l.people === '1' ? 'Una persona' : `${l.people} persone`}</span>}
                   </div>
                   <div>
+                    {qr && <span className={`c360-badge c360-badge--${qr.valid ? 'ok' : 'warn'}`}>{qrLabel(qr)}</span>}
                     <span className="c360-badge c360-badge--info">{client ? client.stageLabel : 'Senza scheda nel CRM'}</span>
                     {client && (
                       <a
@@ -149,7 +173,7 @@ export default async function LeadView({
           </ul>
         )}
         {rows.length > PAGE && <p className="c360-muted">Mostro i primi {PAGE}. Scarica l&apos;elenco per averli tutti.</p>}
-        {rows.length > 0 && (
+        {rows.length > 0 && meta?.configured && !meta.incomplete && (
           <a className="c360-btn c360-btn--ghost" href={`/api/crm/meta-leads${href({})}`}>Scarica l&apos;elenco per Excel</a>
         )}
       </section>
