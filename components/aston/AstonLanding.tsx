@@ -143,7 +143,7 @@ export default function AstonLanding({ locale, title, privacy, prefix, crumbs }:
         <div className={s.shots} id="galleria-seo-standard" role="region" aria-label={c.h2_night} tabIndex={0}>
           {SHOTS.map(([img, line]) => (
             <figure key={img} data-in="up">
-              <Image src={`${DIR}/${img}.webp`} alt={c.night_bullets[line]} width={1000} height={1200} quality={78} sizes="(max-width: 640px) 80vw, 440px" />
+              <Image src={`${DIR}/${img}.webp`} alt={c.night_bullets[line]} width={1000} height={1200} quality={80} sizes="(max-width: 640px) 80vw, 440px" />
               <figcaption>{c.night_bullets[line]}</figcaption>
             </figure>
           ))}
